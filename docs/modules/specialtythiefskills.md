@@ -1,0 +1,42 @@
+# Specialty - Thieving Skills
+
+`modules/specialtythiefskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Eric Stevens
+**Requires:** None
+
+## Summary
+One of the three core specialties (code `TS`): rogue tricks that weaken the enemy or multiply the player's attack and defense.
+
+## What it does
+- Offered on the new-day specialty choice as "Stealing from the rich and giving to yourself (Thieving Skills)".
+- Uses per day: floor(skill / 3), plus the core `specialtybonus` if this is the player's specialty; every third skill level grants an immediate extra use.
+- Fight skills (all 5 rounds):
+
+| Skill | Cost | Effect |
+|---|---|---|
+| Insult | 1 | Enemy attack x0.5 |
+| Poison Blade | 2 | Player attack x2 (buff named "Poison Attack") |
+| Hidden Attack | 3 | Enemy attack x0 |
+| Backstab | 5 | Player attack x3 and defense x3 |
+
+## Settings
+None.
+
+## Player preferences
+| Preference | Description | Default |
+|---|---|---|
+| skill | Skill points in Thieving Skills | 0 |
+| uses | Uses of Thieving Skills allowed | 0 |
+
+## Hooks
+- `choose-specialty`: offers the specialty on the new-day specialty choice page (only when the player has none).
+- `set-specialty`: shows the backstory page when it is picked.
+- `specialtycolor`, `specialtynames`, `specialtymodules`: register the code, color, display name and module name with the core.
+- `incrementspecialty`: +1 skill when the player has this specialty; every 3rd level also gives +1 use immediately.
+- `newday`: sets uses to floor(skill/3), plus the core `specialtybonus` setting if this is the active specialty.
+- `fightnav-specialties`: adds the skill links to the fight nav when uses allow.
+- `apply-specialties`: applies the chosen skill and deducts its cost, or a 1-round "exhausted" message if not enough uses.
+- `dragonkill`: resets skill and uses to 0.
+
+## Database & files
+- Install migrates the old core `accounts.thievery` / `thieveryuses` columns into module prefs, drops them, and converts `specialty='3'` to `'TS'`.
+- Uninstall clears `specialty` for every account with `TS`.

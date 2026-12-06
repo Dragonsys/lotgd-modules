@@ -1,0 +1,45 @@
+# Specialty - Mystical Powers
+
+`modules/specialtymysticpower.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Eric Stevens
+**Requires:** None
+
+## Summary
+One of the three core specialties (code `MP`): elemental magic with regeneration, area damage, life steal and a damage-reflecting aura.
+
+## What it does
+- Offered on the new-day specialty choice as "Dabbling in mystical forces (Mystical Powers)".
+- Uses per day: floor(skill / 3), plus the core `specialtybonus` if this is the player's specialty; every third skill level grants an immediate extra use.
+- Fight skills (all 5 rounds):
+
+| Skill | Cost | Effect |
+|---|---|---|
+| Regeneration | 1 | Heals `level` HP per round; also heals companions (aura) |
+| Earth Fist | 2 | 1 minion, 1 to level*3 damage, hits all enemies (area damage) |
+| Siphon Life | 3 | Heals the player for 100% of damage dealt |
+| Lightning Aura | 5 | Reflects 200% of damage received |
+
+## Settings
+None.
+
+## Player preferences
+| Preference | Description | Default |
+|---|---|---|
+| skill | Skill points in Mystical Powers | 0 |
+| uses | Uses of Mystical Powers allowed | 0 |
+
+## Hooks
+- `choose-specialty`: offers the specialty on the new-day specialty choice page (only when the player has none).
+- `set-specialty`: shows the backstory page when it is picked.
+- `specialtycolor`, `specialtynames`, `specialtymodules`: register the code, color, display name and module name with the core.
+- `incrementspecialty`: +1 skill when the player has this specialty; every 3rd level also gives +1 use immediately.
+- `newday`: sets uses to floor(skill/3), plus the core `specialtybonus` setting if this is the active specialty.
+- `fightnav-specialties`: adds the skill links to the fight nav when uses allow.
+- `apply-specialties`: applies the chosen skill and deducts its cost, or a 1-round "exhausted" message if not enough uses.
+- `dragonkill`: resets skill and uses to 0.
+
+## Database & files
+- Install migrates the old core `accounts.magic` / `magicuses` columns into module prefs, drops them, and converts `specialty='2'` to `'MP'`.
+- Uninstall clears `specialty` for every account with `MP`.
+
+## Notes
+- Uses a doubled `%%` color code in nav labels to survive sprintf formatting (commented in source).
