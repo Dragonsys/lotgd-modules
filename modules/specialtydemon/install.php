@@ -1,0 +1,12 @@
+<?
+	module_addhook("choose-specialty");
+	module_addhook("set-specialty");
+	module_addhook("fightnav-specialties");
+	module_addhook("apply-specialties");
+	module_addhook("newday");
+	module_addhook("incrementspecialty");
+	module_addhook("specialtynames");
+	module_addhook("specialtymodules");
+	module_addhook("specialtycolor");
+	module_addhook("dragonkill");
+?>

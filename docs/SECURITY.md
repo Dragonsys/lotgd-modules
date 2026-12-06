@@ -1,0 +1,87 @@
+# Security and data-damage summary
+
+This page collects the most serious problems found while documenting the modules in this repo. Each module's own page (`docs/modules/<module>.md`) has the details under **Notes**. These are third-party modules written for PHP 5-era servers; none of them has been patched here.
+
+How findings were judged:
+
+- LotGD core (`lib/forcednavigation.php`) only accepts a request whose full URI, query string included, matches a link the game just offered. So a player cannot jump to an un-offered `op=` or change a value in a link. Those cases are not listed as exploits.
+- Form (POST) values are player-controlled, and so is everything in a module that sets `override_forced_nav` or `allowanonymous`, or a PHP file that runs on its own when requested directly.
+- Core does not escape input. These modules relied on PHP's old `magic_quotes_gpc`, so unescaped SQL is injectable on any PHP 5.4 or later.
+
+## 1. Files that are dangerous just by being on a web server
+
+These run when someone requests them directly, with no login. Do not copy this repo's `modules/` folder to a live server without removing them.
+
+| File | Problem |
+|---|---|
+| `modules/index.php` ("Mod Hack") | Runs for anyone who opens `/modules/`. Writes the `X-Forwarded-For` header into SQL unescaped (SQL injection). Uses `mysql_*`, so it crashes on PHP 7+. |
+| `modules/uploadavatars/uploadgif.php`, `uploadjpg.php` | Upload pages with no login check. They keep the client's file name and trust the client's MIME type, so anyone can upload a `.php` file and run it. |
+| `modules/witchhut.php`, `modules/racesaur.php`, `modules/racecentaur.php`, `modules/dwarvengemshop.php` | Top-level `op=download` code prints the module's own source when requested directly (source disclosure only). |
+
+## 2. Exploitable without logging in
+
+| Module | Problem |
+|---|---|
+| marriage_faq | `op` goes into `require("modules/marriage_faq/$op.php")`: anyone can run any `.php` file on the server. |
+| aboutdownload | `file` goes into `require_once("modules/$file.php")` for logged-out visitors (path inclusion); any module's source can be downloaded. |
+| forum | Admin operations have no permission check: anyone can delete or prune every post. SQL injection and stored/reflected XSS. |
+| emoticons | Anyone can upload files (including `../` paths), delete emoticons and add script to every chat line. |
+| faqaddon | SQL injection through `faqid`/`questionid`; anyone can delete FAQ content. |
+| forgottenmail | SQL injection through the posted email; reveals which emails have accounts. |
+| creationaddon | SQL injection; anyone can edit the bad-names list. |
+| credits | SQL injection and XSS through `author`. |
+| advertising (original set) | SQL injection in banner lookups; banner upload can store a `.php` file in a web folder. |
+| topwebgames (original set) | Vote callback skips the nav check and puts `acctid` into SQL unquoted: anyone can grant gems or inject SQL. |
+| smfbridge | Registration login and email go unescaped into the SMF forum database; forum passwords stored in plain text. |
+| bblock | Mails the admin on every reload of an anonymous page; may ban all logged-out visitors once any permanent ban exists. |
+
+## 3. Any logged-in player can run code, inject SQL or reach staff powers
+
+| Module | Problem |
+|---|---|
+| avatars | Any player can use the admin page (approve, delete, ban avatars) and upload a `.php` file as an avatar (remote code execution). |
+| codestring_search | Any player can search core files, including `dbconnect.php` (database password); path traversal in the source viewer. |
+| multichecker | Any player can read every account's IP address, cookie ID and email; SQL injection. |
+| quotes | Any player can read every chat area (grotto, clan halls), inject SQL, and plant script shown on every page. |
+| outbox | Any player can delete the whole mail table or read other players' mail (SQL injection). |
+| friendlist, grotto_warriorsonline, inventorypopup, magicmirror, marriage, su_viewlastpage, callformod | Nav check turned off and URL values go into SQL: SQL injection by any player, plus module-specific abuse (break others' friendships, marry anyone, read other clans' rooms, read any player's last page, mail anyone). |
+| clanwar, disaster, serverbalance, massmail, marriageconvert, mailaspetition, sitefaq, rsequip | Staff actions with no permission check: start/end clan wars, mail every account, run data conversions, file petitions as others, rewrite FAQs (stored XSS), delete or move anyone's items. |
+| clanmoderate, clanvault, clanforge, dwellings, dwinns, dwitems, house, houseloungekeys, jewmod, jailinator, deputymoderator, bloodbank, pointstransfer, easterbank, elvinbank, dartpotion, deckofmanythings, dianfall, hojsrest, masons, lostruins, mysticalshop, petshop, playergames, prankstore, ruinworld2, springsoul, streetpham, sweets, newnews | Form fields go into SQL unescaped: SQL injection by the players who can reach the form. |
+| doppleganger, letteropener, jobs, perws, statuegallery, bbcodes | Player-written text shown as raw HTML to staff or other players (stored XSS). |
+
+Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
+
+## 4. Economy exploits (unlimited gold, gems, points or stats)
+
+Negative or fractional amounts typed into forms: bazaar, hiddenchest, den, darkden, moneyvault, qpconversion, SeaendithasSmithe, statuegallery, vessaclan, vessa, vypera, derek, dragoneggs, elis_fightspec, housebedroomvault, clantrees (original set).
+
+Prices taken from hidden form fields: additionalrooms, basicitemshop, parkprizes, giftshoppe (original set).
+
+Unchecked or broken sales and rewards: magicarena (sell items you don't own), jewmod (unlimited item copies), storage (duplicates items), petshop (sell pays twice), mysterygems (everything free), cirrhosis, revive and scrollofescape (free), ornament and turkey (pay 300–500x the fee), tell and mysticsea (multiply carried gold), trading (gem arbitrage), cookiejar, pitofdoom and wellenutorf (real donation points from free events), specialtypaladin (repeatable 100-point refund), samurai (free level), temporal (free resurrection), torshop (unlimited forest fights), townfinance (leader can drain the treasury), jailbreak (jailed players drain everyone's bank gold daily).
+
+Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, burg/castle, rainbowquest, garrisons, forestcorpse.
+
+## 5. Install, uninstall or new-day code that damages other players' data
+
+| Module | Problem |
+|---|---|
+| ahg | Installer replaces core `lib/experience.php` with a file that is not in the download, breaking the game. |
+| Many specialty modules (specialtycharms, specialtymagician, specialtydraconicmagic, specialtytelekinesis, specialtyvengeance, specialtyquidditch, blackknight, canadianinja, geek, greyknight and others) | Install converts every account with specialty `1` or `2` to their own code; uninstall clears another specialty's code (e.g. Mystical Powers, Dark Arts, Tactics), wiping those players. Several modules share the same specialty code. |
+| raceformorianmonk | Uninstall strips the race from every Felyne player. |
+| racerobot | Install wipes every player's specialty once. |
+| racelycan, raceraver | Every player on the server loses alignment each new day. |
+| raceselkie | Marks every Selkie as married to account 1 each new day. |
+| lodgegems, lodgegold, race_prerequisites | Each purchase wipes the player's Lodge purchase record (`donationconfig`). |
+| supriv | Resets the bladder and odor prefs for every player each new day. |
+| delallcomments | Deletes all commentary in one click with no confirmation. |
+| dagnpc, violetnpc, villageevents | Create real, loginable NPC accounts with high stats. |
+| advertisingtracker | Archives password hashes, emails and IPs into its own table. |
+| dppaypal | PayPal recipient and notify URL are hard-coded to the original developers. |
+
+## 6. Modules that break the whole site on current PHP
+
+These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
+
+## Files left out of the import
+
+`racecentaur`'s download contained an unrelated text file with an old DragonPrime FTP login. It was not added to this repo.

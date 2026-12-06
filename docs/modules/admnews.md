@@ -1,0 +1,28 @@
+# Add News
+
+`modules/admnews.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Arune - Kevin Hatfield
+**Requires:** None
+**Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
+
+## Summary
+Lets moderators post a custom line to the Daily News.
+
+## What it does
+- Players with the Audit Moderation flag see "Add News" on the news page.
+- The page has a one-line form. On submit, the news gets `"<text>" <player name> announces.`
+
+## Settings
+None.
+
+## Player preferences
+None.
+
+## Hooks
+- `news-intercept`: adds the nav.
+
+## Database & files
+Writes to `news` through core `addnews()`.
+
+## Notes
+- The run page does not re-check the superuser flag; it relies on the nav.
+- `admnews_run` ends with `return($args)` on an undefined variable (harmless notice).

@@ -1,0 +1,33 @@
+# Popular Player Themes
+
+`modules/popular_theme.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+**Requires:** None
+**Source:** popular_theme_v0.0.1.zip from dragonprime-reborn.ca
+
+## Summary
+A small superuser report listing every installed template (theme) and which players use it. Harmless and read-only apart from recording each player's theme.
+
+## What it does
+- Because the chosen theme lives in a browser cookie, the module copies it into a player pref (`skin`) every time a player logs in or out. If the session has no template, the server default (`defaultskin`, normally `jade.htm`) is recorded.
+- Grotto: **Mechanics > Popular Player Themes** opens a table of all `templates/*.htm` files, sorted by name, with a count and the names of players whose recorded theme matches. The footer row shows how many unlocked accounts have not logged in or out since install.
+- Clicking a theme name sets a template cookie in the admin's browser (via JavaScript) and records it as the admin's own pref, so the admin can try the theme.
+
+## Settings
+None.
+
+## Player preferences
+| Preference | Description | Default |
+|---|---|---|
+| skin | The player's theme (template name without `.htm`) | (empty) |
+
+## Hooks
+- `player-login`, `player-logout`: store the current template name in the `skin` pref.
+- `superuser`: adds the grotto nav link.
+
+## Database & files
+No tables. Reads `module_userprefs` and `accounts`; reads the `templates/` directory.
+
+## Notes
+- The JavaScript cookie uses a Unix timestamp as `expires`, which browsers do not accept as a date, so the cookie only lasts for the browser session.
+- `opendir('templates')` is called twice; the first handle is never closed (harmless).
+- The run page has no superuser check of its own; it is reached only through the grotto link.

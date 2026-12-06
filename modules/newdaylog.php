@@ -1,0 +1,52 @@
+<?php
+
+
+function newdaylog_getmoduleinfo(){
+    $info = array(
+        "name"=>"Newday Log (put certain stuff into the debuglog on a player newday to track stuff down)",
+        "version"=>"1.0",
+        "author"=>"`2Oliver Brendel",
+        "category"=>"Administrative",
+        "download"=>"http://lotgd-downloads.com",
+      
+    );
+    return $info;
+}
+
+function newdaylog_install(){
+	module_addhook_priority("newday",INT_MAX);
+    return true;
+}
+
+function newdaylog_uninstall(){
+    return true;
+}
+
+function newdaylog_dohook($hookname,$args){
+    global $session;
+    switch($hookname){
+		case "newday":
+			require_once("lib/debuglog.php");
+			$message=sprintf(
+				"%s started the newday as Level %s with %s DKs with %s gold, %s gems, %s maxhp, level %s weapon, level %s armor, %s favors, mount %s.",
+				sanitize($session['user']['name']),
+				$session['user']['level'],
+				$session['user']['dragonkills'],
+				$session['user']['gold'],
+				$session['user']['gems'],
+				$session['user']['maxhitpoints'],
+				$session['user']['weapondmg'],
+				$session['user']['armordef'],
+				$session['user']['deathpower'],
+				$session['user']['hashorse']
+				);
+			debuglog($message,$session['user']['acctid']);
+		break;
+	}
+    return $args;
+}
+
+function newdaylog_run () {
+}
+
+?>

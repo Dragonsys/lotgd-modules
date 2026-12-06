@@ -1,0 +1,7 @@
+OPEN: 
+	'lib/commentary.php'
+SEARCH FOR: 
+	output_notl("<div id='previewtext'></div></form>",true);
+INSERT BELOW (on a new line):
+	modulehook("commentarytrail",array());
+SAVE AND UPLOAD;

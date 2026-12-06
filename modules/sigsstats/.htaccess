@@ -1,0 +1,12 @@
+#
+# No directory listings.
+#
+IndexIgnore *
+
+
+#
+# Force .html to run as php script.
+#
+#AddType application/x-httpd-php .jpeg .jpg
+#AddType application/x-httpd-php .png
+#AddType application/x-httpd-php .gif

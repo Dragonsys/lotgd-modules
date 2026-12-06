@@ -1,0 +1,29 @@
+#####################################################
+###### @CREDITS #####################################
+@Project - Race Lycan
+
+@Initial Release Information.
+	-	Game ware, Legend of the Green Dragon.
+	- 	Include Type, Module 
+	- 	Started, November 1st 2005. (2005.11.1).
+	- 	Initial release for project beta testing and evaluations 
+		commenced November 3rd 2005. (2005.11.3).
+		
+@Author and Contributor Credits.
+   -	Original Author/Concept, Lord Zeus of http://quest4dragon.com/
+	- 	Original Author/Concept Contact, None;
+	- 	Original Creation, November 1st 2005. (2005.11.1).
+	- 	Original Beta Release, November 3rd 2005. (2005.11.3).
+	-	Original Description, Race - Lycan
+	
+	-	Contributing Author, Twisted of http://quest4dragon.com/
+	- 	Contributing Author Contact, None;
+	- 	Contributing Creation, November 1st 2005. (2005.11.1).
+	- 	Contributing Beta Release, November 3rd 2005. (2005.11.3).
+	-	Contributing Description, Race - Lycan
+	
+	-	Contributing Author, Perelda of http://dragonmaiden.com/
+	- 	Contributing Author Contact, None;
+	- 	Contributing Creation, November 1st 2005. (2005.11.1).
+	- 	Contributing Beta Release, November 3rd 2005. (2005.11.3).
+	-	Contributing Description, Race - Lycan

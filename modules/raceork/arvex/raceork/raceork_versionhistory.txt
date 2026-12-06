@@ -1,0 +1,16 @@
+Rasse - Ork
+
+Sir Arvex; © 2005
+Erstmalig auf Anagromataf.de erschienen
+Bugs und Fehler an arvex@anagromataf.de
+
+Version-Infos:
+ 	V1.00 - Erster Offizieller Release
+ 	V1.01 - Racialbenefit wurde ergänzt da 'schema' fehlte
+ 	      - Install basierte noch auf anderer Rasse jetzt stimmt es mit Überprüfung auf Rasse Trolle
+ 	      - Beim Uninstall wurde eine überflüssige Anpassung des Aufenthaltsortes vorgenommen
+ 	V1.02 - Modul alignment wird nicht mehr zwingend benötigt wäre aber Sinnvoll
+ 	      - Modul ist Übersetzungsfähig
+ 	      - Thx an Antic für seine Mithilfe
+ 	V1.03 - Datei aufgesplittet 
+ 	      - Codecleanup

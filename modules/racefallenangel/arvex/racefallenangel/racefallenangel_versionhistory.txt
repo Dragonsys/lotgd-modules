@@ -1,0 +1,18 @@
+Rasse - Gefallener Engel
+
+Sir Arvex; © 2005
+Erstmalig auf Anagromataf.de erschienen
+Bugs und Fehler an arvex@anagromataf.de
+
+Version-Infos:
+ 	V1.0 - Erster Offizieller Release
+ 	V1.01 - Typo und Code cleanup
+ 	V1.02 - PvPadjust und Racialbenefit angeglichen
+ 	V1.03 - Einstellung PvPadjust erweitert. Dem Gegner werden konfigurierbare Lebenspunkte abgezogen
+ 	V1.04 - Battle-defeat/Graveyard überarbeitet, alle Kämpfe die verlorengehen zwingen den User im Schattenreich zu bleiben
+ 	V1.05 - Und nochmals einen Fehler bei Battle-defeat behoben, den ich beim letzten mal neu reingesetz habe.
+ 	V1.06 - PvPadjust und Racialbenefit nochmals überarbeitet
+ 	V1.07 - Basierend auf der Gesinnung werden beim neuen Tag temporäre Lebenspunkte vergeben - Inspiriert von der Rasse Angel
+ 	V1.08 - Basierend auf der Gesinnung werden beim neuen Tag Lebenspunkte abgezogen
+ 	V1.09 - Temporäre Lebenspunkte werden anhand der maximalen Lebenspunkte berechnet
+ 	V1.10 - Rasse für beide Geschlechter wählbar - Setrace editiert - Codecleanup - Aufsplittung in einzelne Dateien

@@ -1,0 +1,14 @@
+<?php
+module_addhook("chooserace");
+module_addhook("setrace");
+module_addhook("newday");
+module_addhook("villagetext");
+module_addhook("travel");
+module_addhook("charstats");
+module_addhook("validlocation");
+module_addhook("moderate");
+module_addhook("changesetting");
+module_addhook("raceminedeath");
+module_addhook("pointsdesc");
+module_addhook("everyhit");
+?>

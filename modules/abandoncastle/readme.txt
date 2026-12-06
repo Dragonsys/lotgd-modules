@@ -1,0 +1,1 @@
+drop images into the main images folder NOT the images folder in the Modules folder.

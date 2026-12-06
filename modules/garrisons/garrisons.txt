@@ -1,0 +1,50 @@
+Module: Garrison's Training Center
+for Legend of the Green Dragon 1.x
+Version 3.2 (04/14/07)
+by Gary Hartzell
+
+Description:
+Enter the Training Center to receive some extra help in your quest to slay the Green Dragon. Train with Court early on, and once you have become a more
+advanced warrior, train with the Great Garrison, himself. Many admin configurable options can help fit this module to your LoGD game.
+
+Installation:
+1. Upload to your LoGD modules directory
+2. Log into LoGD, enter the Module Manager in the Superuser Grotto
+3. Find "Garrison's Training Center" and click "Install"
+4. From the next screen, again find "Garrison's Training Center" and click "Settings"
+5. Choose your desired settings and save your changes
+6. Click "Activate"
+
+Version History
+
+v3.2 (04/14/07)
+- Settings for min and max dragonkills needed to visit
+- If you are already in full health, Bruno may give you temp hitpoints
+- Fixed a bug where Garrison was granting attack where he should have been granting maxhitpoints
+
+v3.1 (01/17/07)
+- The cost for training with Garrison can be increased by dk
+- With the above setting, there is also a setting for a maximum a lesson will cost
+
+v 3.01  (04/01/06)
+- Added debuglog statements
+
+v 3.0 (02/06/06)
+- The following settings are now admin configurable:
+	1. How much Court and Garrison charge, and whether it's in gold and gems
+	2. What level Garrison becomes available
+	3. How many turns can be lost by training with either man
+	4. How many lessons you can have with either between dragon kills
+	5. Whether Bruno charges in gold or gems
+- Stiffing Court will cost the player in health
+  - Removed some redundant code
+
+v 2.01 (01/25/06)
+- Fixed a bug where if you didn't have enough gp for a massage, you couldn't go back that day
+- Added admin configurable cost for a massage
+
+v 2.0 (01/07/06)
+- Converted to be LoGD 1.x compatible
+
+v 1.0 (08/05/04)
+- First release (LoGD 0.97)

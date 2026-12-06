@@ -1,0 +1,262 @@
+<?php
+page_header("The Mill");
+    if (get_module_pref('lastworked') < date("Y-m-d H:i:s",strtotime("-604800 seconds")) and get_module_pref('job') == 2){
+        output("You have been fired for not showing up for work for too long!");
+        set_module_pref('job',0);
+        set_module_pref('jobexp',200);
+    }
+    output("`c`b`&The Mill`0`b`c`n`n");
+    if ($op == ""){
+        output("This is a mill, at a mill flour is produced for use by the villagers.`n");
+        $sql = "SELECT acctid FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE modulename='jobs' and setting='job' and value ='2'";
+        $result = db_query($sql);
+        for ($i=0;$i<db_num_rows($result);$i++){
+        $row = db_fetch_assoc($result);
+        $sql2 = "SELECT name,value FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE acctid = '".$row['acctid']."' and modulename='jobs' and setting='jobexp'";
+        $result2 = db_query($sql2);
+        $row2 = db_fetch_assoc($result2);
+            if ($row2['value'] > $top){
+                $top = $row2['value'];
+                $plaque = $row2['name'];
+            }
+        }
+    if ($plaque <> ""){
+        output("`7On a Plaque it says our top employee ");
+        output("%s`7.`n",$plaque); 
+    }
+    }
+    if (get_module_pref('jobapp') == 2){
+        output("You wonder if you will get the job here that you applied for.`n");
+    }else{
+    if (get_module_pref('job') < 2 and get_module_pref('jobapp') <> 2 and $op == ""){
+        output("You see a sign on the outside of the mill that says help wanted.  You realize that a job");
+        output("would be a great way to earn some gold.  Good hard work can cleanse the soul.`n");
+        addnav("Apply for a Job","runmodule.php?module=jobs&place=mill&op=apply");
+    }
+    if (get_module_pref('job') == 2){
+        if (get_module_pref('jobworked')==0 and $op == ""){
+        output("You come back to the mill.  As you are employed here it would be good to work at least 1");
+        output("shift if you intend to keep your job.`n");
+        if ($session['user']['turns'] > 0) addnav("Work","runmodule.php?module=jobs&place=mill&op=work");
+        }else{
+        if (get_module_pref('jobworked')==1){
+        output("You have already worked today, come back again tommorow.`n");
+            }
+        }
+        addnav("Quit your job","runmodule.php?module=jobs&place=mill&op=quit");
+    }
+    if (get_module_pref('job') == 7){
+        if (get_module_pref('jobworked')==0 and $op == ""){
+        output("You come back to the mill.  As you are management here it would be good to work at least 1");
+        output("shift if you intend to keep your job.`n");
+        if ($session['user']['turns'] > 0) addnav("Work","runmodule.php?module=jobs&place=mill&op=work");
+        }else{
+        if (get_module_pref('jobworked')==1){
+        output("You have already worked today, come back again tommorow.`n");
+            }
+        }
+        addnav("Quit your job","runmodule.php?module=jobs&place=mill&op=quit");
+    }
+    if (get_module_pref('job') > 2 and get_module_pref('job') <> 7){
+        output("You have fond memories of many a hard day working on the mill.  Hard work like that helped");
+        output("to build character and make you the successful person you are today.`n");
+    }
+    }
+    if ($op == "quit"){
+        output("Are you sure you want to quit your job?");
+        addnav("Yes","runmodule.php?module=jobs&place=mill&op=yesquit");
+        addnav("No","runmodule.php?module=jobs&place=mill");
+    }
+    if ($op == "yesquit"){
+        output("Your letter of resignation has been submitted, you no longer work here.");
+        set_module_pref('job',0);
+        addnews("%s`7 quit their job at the mill today.",$session['user']['name']);
+    }
+    if ($op == "apply"){
+        output("<big><big><big><span style=\"font-weight: bold;\">Job Application<br></span><small><small><small>",true);
+        output("`n`7Name: %s`7.`n",$session['user']['name']);
+        output("`7Postion Applied for: Mill Worker`n");
+        output("<form action='runmodule.php?module=jobs&place=mill&op=applied' method='POST'>",true);
+        output("<script language='JavaScript'>document.getElementById('bet').focus();</script>",true); 
+        output("<p>Are you currently Employed? <input type=\"checkbox\" name=\"C1\" value=\"ON\">yes",true);
+        output("<input type=\"checkbox\" name=\"C2\" value=\"ON\">no</p>",true);
+        output("<p>Are you currently wanted for any crimes? <input type=\"checkbox\" name=\"C3\" value=\"ON\">yes",true);
+        output("<input type=\"checkbox\" name=\"C4\" value=\"ON\">no</p>",true);
+        output("<p>Please give a short reason why you would be qualified for this job: <input type=\"text\" name=\"T1\" size=\"37\"></p>",true);
+        output("<p><input type=\"submit\" value=\"Submit\" name=\"B1\"><input type=\"reset\" value=\"Reset\" name=\"B2\"></p>",true);
+        output("</form>",true);
+        addnav("","runmodule.php?module=jobs&place=mill&op=applied");
+    }
+    if ($op == "applied"){
+        if (get_module_pref('jobexp')>250){
+        set_module_pref('jobapp',2);
+        $mailmessage=$session['user']['name'];
+        $mailmessage.=" has applied for a job at the mill. ";
+        if ($C1 == "ON"){
+            $mailmessage.=" They are currently employed. ";
+        }else{
+            $mailmessage.=" They are not currently employed. ";
+        }
+        if ($C3 == "ON"){
+            $mailmessage.=" They say that they are currently wanted for crimes against society. ";
+        }else{
+            $mailmessage.=" They say that they are currently not wanted for any crimes. ";
+        }
+        $mailmessage.=" They comment: ";
+        $mailmessage.=$T1;
+        set_module_pref('reason',$mailmessage);     
+        $sql = "SELECT acctid,value FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE modulename='jobs' and setting='email' and value ='1'";
+        $result = db_query($sql);
+        for ($i=0;$i<db_num_rows($result);$i++){
+        $row = db_fetch_assoc($result);
+        if ($row['value'] == 1){
+        systemmail($row['acctid'],"`2Job Application`2",$mailmessage);  
+            }
+        }
+        output("Job application sent to Human Resources.");
+    }else{
+        output("`7The lady looks at your application and shakes her head.  She says \"I am sorry ");
+        output("%s`7 but you do not have enough job experience to work here.  I ",$session['user']['name']);
+        output("suggest you work at the farm for a while and get more work experience.  We only ");
+        output("hire experienced workers here.\"  You feel a little dejected but think maybe a little more ");
+        output("job experience would be good.`n");
+    }
+    }
+    if ($op == "work"){
+        if (get_module_pref('drunkeness','drinks')>65 and get_module_pref('job') == 2){
+            output("The Foreman stops you...... \"How dare you show up to work in this condition!\"");
+            output("\"Go sober up!\"");
+            $session['user']['experience']-=3;
+            villagenav();
+        }else{
+        if ($shifts < 1){
+            output("How many shifts (turns) would you like to work? (5 Max)`n");
+            output("<form action='runmodule.php?module=jobs&place=mill&op=work' method='POST'>",true);
+            output("<p><input type=\"text\" name=\"shifts\" size=\"37\"></p>",true);
+            output("<p><input type=\"submit\" value=\"Submit\" name=\"B1\"><input type=\"reset\" value=\"Reset\" name=\"B2\"></p>",true);
+            output("</form>",true);
+            addnav("","runmodule.php?module=jobs&place=mill&op=work");
+        }else if ($shifts > 5){
+            output("You cannot work more than 5 shifts!");
+            addnav("Continue","runmodule.php?module=jobs&place=mill&op=work");  
+        }else if ($shifts > $session['user']['turns']){
+            output("You can only work".$session['user']['turns']."shifts!");
+            addnav("Continue","runmodule.php?module=jobs&place=mill&op=work");  
+        }else{
+            output("You put your time in and work for ".$shifts." shifts.`n");
+            if (get_module_pref('job') == 2){
+            for ($i=1;$i<$shifts+1;$i++){
+            output("Shift %s: ",$i);
+            $a=1;
+            if (get_module_pref('drunkeness','drinks')>32 and e_rand(1,2)==2) $a=9;
+            switch(e_rand($a,9)){
+                case 1:
+                output("You make flour.`n");
+                break;
+                case 2:
+                output("You clean the machinery.`n");
+                break;
+                case 3:
+                output("You sweep the floor.`n");
+                break;
+                case 4:
+                output("You fix machinery.`n");
+                break;
+                case 5:
+                output("You bag flour.`n");
+                break;
+                case 6:
+                output("You pick bugs out of the wheat.`n");
+                break;
+                case 7:
+                output("You carry wheat into the mill.`n");
+                break;
+                case 8:
+                output("You load flour onto wagons.`n");
+                break;
+                case 9:
+                output("You slack off for a while.`n");
+                set_module_pref('jobexp',(get_module_pref('jobexp') - 1)); 
+                break;
+                }
+            }
+            }
+            if ($shifts == 1) output("You hardly worked at all.`n");
+            if ($shifts == 2) output("You worked for a little while, you will never be the top employee that way.`n");
+            if ($shifts == 3) output("You worked a decent amount of time, keep up the good work.`n");
+            if ($shifts == 4) output("You worked for quite a while!  You are a hard worker, keep it up!`n");
+            if ($shifts == 5) output("You are a workhorse!  Keep it up and you will be moving on up!`n");
+            $millincpay=get_module_setting("millincpay","jobs");
+            //make the increase pay variable into a percentage
+            $millincpay1= $millincpay/100 +1;
+            //make the multiplier a variable based on the number of shifts
+            $millpay1= get_module_setting("millpay1","jobs");
+            $millpay2= $millpay1*$millincpay1;
+            $millpay3= $millpay1*$millincpay1*$millincpay1;
+            $millpay4= $millpay1*$millincpay1*$millincpay1*$millincpay1;
+            $millpay5= $millpay1*$millincpay1*$millincpay1*$millincpay1*$millincpay1;
+            //calculate the pay based on the number of shifts worked
+            if ($shifts == 1) $paid1 = $millpay1;
+            if ($shifts == 2) $paid1 = $millpay1 + $millpay2;
+            if ($shifts == 3) $paid1 = $millpay1 + $millpay2 + $millpay3;
+            if ($shifts == 4) $paid1 = $millpay1 + $millpay2 + $millpay3 + $millpay4;
+            if ($shifts == 5) $paid1 = $millpay1 + $millpay2 + $millpay3 + $millpay4 + $millpay5;
+            //make payment an integer after multiplying by percentages
+            $paid=round($paid1);
+            $session['user']['gold']+=$paid;
+            if (get_module_pref('job') == 7){
+                $session['user']['gold']+=($shifts*70);
+                $paid+=$shifts*70;
+            }
+            output("You are paid $paid gold for working today.");
+            $session['user']['turns']-=$shifts;
+            $experience=((e_rand(30,90)*$shifts)+$session['user']['level'])/5;
+            if (get_module_pref('job')>5){
+                $experience+=((e_rand(130,180)*$shifts)+$session['user']['level'])/5;
+            }
+            set_module_pref('jobexp',(get_module_pref('jobexp') + $experience)); 
+            set_module_pref('jobworked',1);
+            if (is_module_active('odor')){
+                set_module_pref('odor', get_module_pref('odor','odor') + 2,'odor');
+            }
+            if (is_module_active('usechow')){
+                set_module_pref('hunger', get_module_pref('hunger','usechow') + $shifts,'usechow');
+            }
+            set_module_pref('jobexp',(get_module_pref('jobexp') + ($shifts*2)));
+            set_module_pref('lastworked',date("Y-m-d H:i:s"));
+            set_module_setting('mill',(get_module_setting('mill') + $shifts));
+            $sql = "SELECT value FROM ".db_prefix('module_userprefs')." WHERE modulename='jobs' and setting='job' and value='2'";
+            $result = db_query($sql);
+            for ($i=0;$i<db_num_rows($result);$i++){
+            $row = db_fetch_assoc($result);
+            $sql2 = "SELECT value,name FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE modulename='jobs' and setting='jobexp' and userid = '".$row['userid']."'";
+            $result2 = db_query($sql2);
+            $row2 = db_fetch_assoc($result2);
+            if ($row2['value'] > $topjob){
+            $topjob = $row2['value'];
+            $plaque = $row2['name'];
+            if ($row2['name']==$session['user']['name']){
+                output("You are the Top Employee!  You have a Millers Maddness!");
+                apply_buff('millmadness',array("name"=>"`4Millers Maddness","rounds"=>15,"wearoff"=>"`4Your millers maddness fades.","atkmod"=>1.25,"roundmsg"=>"`4You've got millers maddness going, your attack is amazing!.","activate"=>"offense"));
+            }
+        }
+        }
+    }
+    }       
+    }
+    $sql = "SELECT name FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE modulename='jobs' and setting='job' and value ='7' LIMIT 1";
+    $result = db_query($sql);
+    $row = db_fetch_assoc($result);
+    if ($row['name'] <> ""){
+        output("`nManagement: ".$row['name']);
+    }
+    output("`nCurrent Employees`n");
+    $sql = "SELECT name FROM ".db_prefix('module_userprefs')." LEFT JOIN ".db_prefix('accounts')." ON (acctid = userid) WHERE modulename='jobs' and setting='job' and value ='2' ORDER BY name";
+        $result = db_query($sql);
+        for ($i=0;$i<db_num_rows($result);$i++){
+        $row = db_fetch_assoc($result);
+        output("`2- %s `2-`n",$row['name']);
+        }
+    villagenav();
+    page_footer();
+?>

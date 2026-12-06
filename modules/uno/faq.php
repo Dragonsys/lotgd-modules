@@ -1,0 +1,51 @@
+<?php
+function uno_faq_private(){
+	$name = get_module_setting("gamename");
+	popup_header(array("%s Instructions",full_sanitize($name)));
+	output("`n`n`c`b`#*Instructions for %s*`#`b`c`n",$name);
+	output("`#So, you have either been invited to play or are hosting a game of %s`n. But how do you play?`#.",$name);
+	output_notl("`n`n");
+	output("First, when it is your turn to play, you'll get a \"Ye Olde Mail\" telling you so.");
+	output("Go to %s`#'s Gameparlour and find \"List the current games\". This will take you to a list of all the games currently in progress.",get_module_setting("owner","playergames"));
+	output("To the right of one will be a link telling you to \"Play your turn\". Click here and the fun begins!");
+	output_notl("`n`n");
+	output("At the top of your screen you will see the top card, and under that the cards you have in your hand.");
+	output("The object is to match the colour or number/type of one of your cards to the top card.");
+	output("For example, if the top card is a red `\$7`#, you should play a `\$red`# card, or a 7 card of any colour.");
+	output("Note that a W or `^W`1D`\$4`# can be played at any time, no matter what the top card is.");
+	output("Also note that if the top card is a coloured *, you can play any card of that colour.");
+	output("To play a card, simply click on it.");
+	output_notl("`n`n");
+	output("If you have no playable cards, you can draw one from the pile by clicking on Draw.");
+	output("If the card you draw can be played, click \"Play this Card\"; if the card cannot be played, click Pass.");
+	output("You MUST either play the drawn card or Pass in order to complete your turn.");
+	output("If the top card is a `^W`1D`\$4`# or a DT, special instructions may appear telling you that you must play either a DT or WD4, or click Draw if you do not possess one of these cards.");
+	output("If the top card is a `^W`1D`\$4`# or a DT and no special instructions appear, you can play as normal.");
+	output_notl("`n`n");
+	output("The game continues in this fashion until one player has used up all of the cards in their hand.");
+	output_notl("`n`n");
+	output("There are some cards that do special things in the game. They are:");
+	rawoutput("<dl><dt>");
+	output("R");
+	rawoutput("</dt><dd>");
+	output("Reverses the game order.");
+	rawoutput("</dd><dt>");
+	output("S");
+	rawoutput("</dt><dd>");
+	output("Skips the next player.");
+	rawoutput("</dd><dt>");
+	output("W");
+	rawoutput("</dt><dd>");
+	output("Allows you to choose what colour can be played.");
+	rawoutput("</dd><dt>");
+	output("DT");
+	rawoutput("</dt><dd>");
+	output("Makes the next player draw two cards.");
+	rawoutput("</dd><dt>");
+	output("WD4");
+	rawoutput("</dt><dd>");
+	output("Makes the next player draw four cards and allows you to choose what colour can be played.");
+	rawoutput("</dd></dl>");
+	popup_footer();
+}
+?>
