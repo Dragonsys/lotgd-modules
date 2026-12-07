@@ -563,7 +563,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
 | ❌ | 🟡 | ❌ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ❌ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
-| ❌ | 🟢 | 📋 | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
+| ❌ | 🟢 | 🚧 | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
 | ❌ | 🔴 | ❌ | [Door Arena](modules/doorarena.md) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | 🟢 | 📋 | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. |
 | ❌ | 🟢 | 📋 | [Dragon Any Level](modules/dragonanylevel.md) | Lets players seek out the Green Dragon before level 15. |
