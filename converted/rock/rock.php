@@ -40,7 +40,6 @@ function rock_runevent($type) {
 	$op = httpget('op');
 	$from = "forest.php?";
 
-	page_header();
 
 	switch ($op) {
 		case "":
@@ -52,7 +51,7 @@ function rock_runevent($type) {
 					$gold = $session['user']['level'] * 15;
 					$session['user']['gold'] += $gold;
 					output("`&You find `^%s`& pieces of gold.`n`n", $gold);
-					debuglog("Recieved %s gold after find rock.", $gold);
+					debuglog("received $gold gold after finding a rock.");
 					break;
 				case 2:
 					output("You pickup the rock and throw it away but it bounces off a nearby tree and strikes you right in the middle of your forehead. `n`n");
@@ -60,7 +59,7 @@ function rock_runevent($type) {
 					addnews("%s gets hit by a small liddle rock.... boo hoo...",$session['user']['name']);
 					if ($session['user']['charm'] > 0) $session['user']['charm']--;
 					break;
-				case 3:
+				case 3: case 4:
 					output("you decide to leave the rock where it is and continue on.`n`n");
 					output("You find yourself back in the forest.");
 					break;
