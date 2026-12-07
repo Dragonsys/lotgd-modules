@@ -12,4 +12,4 @@ Besides the original DragonPrime set, this repo includes 1,267 community modules
 
 ## License
 
-Legend of the Green Dragon is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 2.0, and the modules here are shared on the same terms. The originals in `modules/` keep their authors' credits and any license they name; the conversions in [converted/](converted/README.md) and the documentation are released under that license. See [LICENSE](LICENSE), which also says how an author can ask for a module to be removed.
+Legend of the Green Dragon is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 2.0, and the original modules in `modules/` are shared on the same terms, keeping their authors' credits and any license they name. The conversions in [converted/](converted/README.md) and the documentation are released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. See [LICENSE](LICENSE), which also says how an author can ask for a module to be removed.

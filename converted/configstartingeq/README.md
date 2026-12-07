@@ -7,7 +7,7 @@
 ## What it does
 Lets the admin change the names of the starting weapon and armor from the usual Fists and T-Shirt. New characters get
 the configured names, and so do players after a dragon kill. Only the names change; attack, defence and values stay as
-the core sets them. Released under CC BY-NC-SA 2.5.
+the core sets them. The original was released under CC BY-NC-SA 2.5; this conversion is released under CC BY-NC-SA 4.0.
 
 ## Installing on Resurrection
 1. Copy `configstartingeq.php` into the game's `modules/` folder.

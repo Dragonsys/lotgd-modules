@@ -4,6 +4,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 // This module released under the Creative Commons
 // Attribution-NonCommercial-ShareAlike 2.5 licence, available here:
 // http://creativecommons.org/licenses/by-nc-sa/2.5/
+// This converted version is released under the Creative Commons
+// Attribution-NonCommercial-ShareAlike 4.0 International licence:
+// https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 // Version 1.0: First and hopefully only release
 //              Functionality of the module should be trivial enough to prevent
