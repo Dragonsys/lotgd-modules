@@ -2036,7 +2036,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
 | ❌ | 🔴 | ❌ | [Gem's Eternal Mysteries](modules/mysterygems.md) | A village gem shop (G.E.M.) where players buy cheap magic stones that give a random good, bad or terrible effect on hitpoints, gems, turns, experience, mount or favor. |
 | ❌ | 🟡 | ❌ | [Hepzibah the Spook](modules/hepzibah.md) | A Halloween village event: a creepy old woman hands the player a free pizza voucher for the Marquee. |
-| ❌ | 🟢 | 📋 | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
+| ❌ | 🟢 | 🚧 | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
 | ❌ | 🔴 | ❌ | [Needy Beggar](modules/beggar.md) | A village event with an old beggar who asks for a coin. |
 | ❌ | 🟡 | ❌ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
 | ❌ | 🟡 | ❌ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
