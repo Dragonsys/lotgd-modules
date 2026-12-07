@@ -180,7 +180,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. |
 | ❌ | 🔴 | ❌ | [Superuser Messaging](modules/supermessage.md) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
-| ❌ | 🟢 | 📋 | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
+| ❌ | 🟢 | 🚧 | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
 | ❌ | 🔴 | ❌ | [The Scriptor](modules/scriptor.md) | An admin statistics page in the grotto showing counts of players by mount, sex, marriage, specialty, race, location, alive/dead, level, and totals of gold and gems. |
 | ❌ | 🔴 | ❌ | [The Watcher](modules/watcher.md) | An admin cheat-monitoring tool. |
 | ❌ | 🔴 | ❌ | [Title Change](modules/titlechange2.md) | A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. |
