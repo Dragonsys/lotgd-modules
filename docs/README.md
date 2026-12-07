@@ -1749,7 +1749,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | 🚧 | [Age](modules/age.md) | Shows the character's age in the stat bar. |
 | ❌ | 🟡 | ❌ | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
-| ❌ | 🟢 | 📋 | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
+| ❌ | 🟢 | 🚧 | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
 | ❌ | 🟢 | 📋 | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟡 | ❌ | [Collectibles HoF](modules/collecthof.md) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
 | ❌ | 🟢 | 📋 | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
