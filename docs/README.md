@@ -1386,7 +1386,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ❌ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. |
-| ❌ | 🟢 | 📋 | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
+| ❌ | 🟢 | 🚧 | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
 | ❌ | 🟢 | 📋 | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
 | ❌ | 🟢 | 📋 | [Top Donators](modules/topdonators.md) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
