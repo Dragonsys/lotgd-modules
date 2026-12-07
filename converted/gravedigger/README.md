@@ -1,0 +1,37 @@
+# Grave Digger
+
+`gravedigger.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A short forest event: the player meets the grave digger's corpse cart. With `chance`% probability the player catches
+"the English Sweats", "a cold" or "a virus" (flavour only) and gets the buff "Corpse Sickness" (20 rounds, attack and
+defense × 0.9). Otherwise the player steps out of the way and nothing happens.
+
+## Installing on Resurrection
+1. Copy `gravedigger.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'gravedigger'` to `resurrection_bundled_modules()` and
+   `'gravedigger' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| chance | range 30–90, step 5 | Chance (%) the player gets sick | 60 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The `chance` setting is read as an integer.
+- `if ($randx==1 or 4)` is left as it was: it is always true, but the later checks for 2 and 3 override it, so the
+  illness names come out as the author meant and nothing throws.
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/gravedigger.php`](../../modules/gravedigger.php),
+[`docs/modules/gravedigger.md`](../../docs/modules/gravedigger.md).
