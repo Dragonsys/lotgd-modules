@@ -6,6 +6,9 @@
 ## Summary
 Adjusts how many donator points a donation earns based on its size, to encourage fewer, larger donations (small ones earn less, large ones earn a bonus).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It changes donator points in the `donation_adjustments` hook. Resurrection fires that hook only when a payment transaction is credited (`resurrection_donation_credit()` in `lib/admin_authority.php`, when a transaction id is present), and its payment handling is disabled. Points staff grant by hand skip the hook, so the module never changes anything. Its `donator_point_messages` text on the Lodge would describe a rule that never applies.
+
 ## What it does
 When a donation is processed, its points are multiplied by the rate of the highest range the dollar amount reaches. With defaults:
 

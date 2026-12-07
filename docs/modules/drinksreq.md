@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin restrict individual Exotic Drinks to a range of dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Its only settings are per-drink values (the `mindk` and `maxdk` drink object preferences). Resurrection's drinks editor refuses to save drink object preferences (`modules/drinks/misc_functions.php` answers "No supported drink object preferences"), and `resurrection_object_types()` in `lib/typed_editor.php` lists only mounts, creatures and companions ("Drinks object editing remains disabled"). The limits stay 0, so the module can never restrict a drink.
+
 ## What it does
 Adds two fields to each drink in the drinks editor. When the inn's drink list is built, any drink whose minimum DK is above the player's DK count, or whose (non-zero) maximum DK is below it, has its buy link blocked.
 
