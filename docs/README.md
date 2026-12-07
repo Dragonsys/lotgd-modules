@@ -698,7 +698,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Jewelry Monster](modules/jewelmonster.md) | A forest special fight against a Gorgon-like monster that is weaker the more jewelry (from `jeweler`) the player wears. |
 | ❌ | 🔴 | ❌ | [Lady Erwin - The White Rat](modules/ladyerwin.md) | A forest event in which the player meets a white rat, "Lady Erwin", and can pet, feed, kick or walk away from her. |
 | ❌ | 🟢 | 📋 | [LadyLake](modules/ladylake.md) | A forest event at a sacred lake: the player can gaze at their reflection, which tells them their charm and may raise or lower it, or toss in a gold coin for a small random reward or penalty. |
-| ❌ | 🟢 | 📋 | [Leprechaun](modules/lep.md) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. |
+| ❌ | 🟢 | 🚧 | [Leprechaun](modules/lep.md) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. |
 | ❌ | 🟢 | 📋 | [Lightning Rod](modules/lightningrod.md) | A harsh forest event: lightning strikes the player's weapon. |
 | ❌ | 🔴 | ❌ | [Lonestrider's Band](modules/thieves.md) | A forest special where the elven thief Lonestrider and his gang demand a share of the player's gems. |
 | ❌ | 🟢 | 📋 | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
