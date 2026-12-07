@@ -738,7 +738,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
 | ❌ | 🟡 | ❌ | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
 | ❌ | 🟡 | ❌ | [Random Encounter](modules/randomencounter.md) | A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. |
-| ❌ | 🟢 | 📋 | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
+| ❌ | 🟢 | 🚧 | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
 | ❌ | 🟢 | 🚧 | [Random Forest Healer](modules/forestheal.md) | A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away. |
 | ❌ | 🟢 | 🚧 | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
 | ❌ | 🟢 | 🚧 | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
