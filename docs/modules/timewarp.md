@@ -7,6 +7,9 @@
 ## Summary
 A forest event with a swirling time warp in a puddle; jumping in gives the player an extra new day, limited to a set number of uses per day.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Jumping into the time warp gives the player an extra new day. Resurrection allows one normal new day per game day: `resurrection_newday_eligible()` in `lib/newday_daily.php` checks the `lastnewday` marker and `newday.php` refuses a second one. A trial conversion could only give the day by setting `lastnewday` back to the previous game day before sending the player to `newday.php`, which defeats one of the core's daily safeguards, so it was not kept.
+
 ## What it does
 - Forest special event (weight 20). The player can **Jump in** or **Leave it be**.
 - Jumping, if the player has used the warp fewer than `allowed` times (default 1) and no warp is in progress, sends them to `newday.php` for a full new day (fresh forest fights, HP, etc.).

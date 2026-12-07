@@ -7,6 +7,9 @@
 ## Summary
 Lets admins give a creature up to six "hit areas" (e.g. a head, a lens, a battery) that the player can aim for in combat. Each area has its own hit-point pool; aiming changes the creature's stats for that round, and destroying an area can permanently weaken (or strengthen) the creature or deal bonus damage. From Improbable Island.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It adds fields to the enemy (`target1`..`target6`, `creaturestartinghealth`, `phase`, `oldhitpoints`, `revert`) and relies on the PHP AI script `ai/creaturetargetai.php`. Resurrection's `src/Game/ForestCombatState.php` throws "Unexpected combat field" for any enemy key outside its fixed list, and `execute_ai_script()` runs only the bundled behaviours (`CreatureAi::supported()`). The "Aim for" links would not show, and the fight would stop with an error.
+
 ## What it does
 - For creatures with `usetargets` on, the fight nav gets "Aim for the <target>" links for every area that still has hit points.
 - Aiming at an area: for that round the creature's attack and defence are multiplied by the area's `hitatk`/`hitdef`, and the area's `hitmsg` is shown. Damage dealt that round is taken from both the creature and the area's pool.
