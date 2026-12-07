@@ -882,7 +882,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
 | ❌ | 🟢 | 📋 | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (e.g. |
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
-| ❌ | 🟢 | 📋 | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
+| ❌ | 🟢 | 🚧 | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
 | ❌ | 🟡 | ❌ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
 | ❌ | 🔴 | ❌ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
 | ❌ | 🟢 | ❌ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |

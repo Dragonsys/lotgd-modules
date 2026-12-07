@@ -1,0 +1,40 @@
+# Date Display on Index
+
+`timeindex.php` · **Category:** General · **Version:** 0.11 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Shows the current real-world date ("Today is: Monday the 1st of January, 2007") in large text on the game's front
+(login) page, either above the login form or centred at the foot of the page, in a colour the administrator picks.
+
+## Installing on Resurrection
+1. Copy `timeindex.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'timeindex'` to `resurrection_bundled_modules()` and
+   `'timeindex' => '0.11'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| hook | Where it displays: 1 Above Login, 2 Below Template Selector (page foot) | 1 |
+| color | Colour code of the text | 3 (Dark Cyan) |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The colour setting is read as a string.
+- **Display fix:** the date format was written in a double-quoted string, where `\e` is the escape control character,
+  and its `of` was not escaped (`o` is the ISO year in `date()`), so on any PHP since 5.4 the line read like
+  "Monday \th[ESC] 1st 2007f January, 2007". The format is now `'l \t\h\e jS \o\f F, Y'`, which prints
+  "Monday the 1st of January, 2007" as the author meant.
+
+## Limits on Resurrection
+- In the colour list "Bright Cyan" uses code `3`, the same as Dark Cyan, so the list shows only one choice for `3`
+  (as in the original; there is no Bright Cyan).
+- Resurrection's front page has no template selector; with `hook` = 2 the date shows at the foot of the page's
+  content. The date uses the server's PHP time zone.
+
+## Original
+The unconverted module and its documentation: [`modules/timeindex.php`](../../modules/timeindex.php),
+[`docs/modules/timeindex.md`](../../docs/modules/timeindex.md).
