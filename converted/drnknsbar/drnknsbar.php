@@ -14,9 +14,9 @@ function drnknsbar_getmoduleinfo()
 		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>"",
-		"requires"=>array(
-			"drinks"=>"1.1|John J. Collins`nHeavily modified by JT Traub, core_module"
-		)
+		// No "requires" entry: on Resurrection 1.1.0 a module with requirements that is loaded on the dragon point page
+		// (this one is, through charstats) stops the new day after a dragon kill (see README). The drinks module is
+		// bundled; without it the bar simply reads Sober.
 	);
 	return $info;
 }
