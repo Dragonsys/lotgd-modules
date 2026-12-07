@@ -899,7 +899,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Fertigkeiten](modules/fertigkeiten.md) | Base module of the German "Fertigkeiten" (skills) system. |
 | ❌ | 🟡 | ❌ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. |
 | ❌ | 🟢 | 📋 | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. |
-| ❌ | 🟢 | 📋 | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
+| ❌ | 🟢 | 🚧 | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
 | ❌ | 🟡 | ❌ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
 | ❌ | 🔴 | ❌ | [Hall of Fame: Clan Dragon Kills](modules/hofclandk.md) | Adds a Hall of Fame page ranking clans by the total dragon kills of their members. |
