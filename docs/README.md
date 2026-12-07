@@ -660,7 +660,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
 | ❌ | 🟢 | 🚧 | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
 | ❌ | 🟡 | ❌ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. |
-| ❌ | 🟢 | 📋 | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
+| ❌ | 🟢 | 🚧 | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
 | ❌ | 🟡 | ❌ | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
 | ❌ | 🟡 | ❌ | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
