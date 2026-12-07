@@ -8,35 +8,42 @@ Attribution-NonCommercial-ShareAlike 2.0 license:
     https://creativecommons.org/licenses/by-nc-sa/2.0/legalcode
 
 The modules are add-ons to that game and were shared by their authors for other
-LotGD servers to install. They are distributed here on the same terms.
+LotGD servers to install.
 
 modules/
-    The original modules, unchanged. Each one remains the work of the author or
-    authors named in it, with the copyright notices and license statements it
-    carries. Where a module names its own license, that license applies.
+    The original modules, unchanged, shared on the same terms as the game. Each
+    one remains the work of the author or authors named in it, with the
+    copyright notices and license statements it carries. Where a module names
+    its own license, that license applies.
 
 converted/
     Modules adapted by Eric Baugh to run on Legend of the Green Dragon
     Resurrection. These adaptations are released under the Creative Commons
-    Attribution-NonCommercial-ShareAlike 2.0 license, except where the
-    original names its own license, which then applies to the conversion too
-    (configstartingeq: Creative Commons Attribution-NonCommercial-ShareAlike
-    2.5). Each one keeps its original authors' credits; its README lists every
-    change made from the original and links to it.
+    Attribution-NonCommercial-ShareAlike 4.0 International license:
+
+        https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+    The ShareAlike terms of the originals' licenses (2.0, and 2.5 for
+    configstartingeq) allow an adaptation to be released under a later version
+    of the same license. Each one keeps its original authors' credits and
+    copyright notices; its README lists every change made from the original and
+    links to it.
 
 docs/
     Documentation written for this repository, released under the Creative
-    Commons Attribution-NonCommercial-ShareAlike 2.0 license.
+    Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 
-In short, you may copy, change and share this work if you:
+In short, you may copy, change and share the conversions and documentation if
+you:
 
   - Attribution: keep the original authors' credits and copyright notices,
-    give credit for the conversion, and say what you changed;
-  - NonCommercial: do not use it primarily for commercial advantage or
-    private monetary compensation;
-  - ShareAlike: share anything you make from it under this same license.
+    give credit for the conversion, link to the license, and say what you
+    changed;
+  - NonCommercial: do not use them primarily for commercial advantage or
+    monetary compensation;
+  - ShareAlike: share anything you make from them under this same license.
 
-This summary does not replace the license; read the legal code at the link
+This summary does not replace the licenses; read the legal code at the links
 above.
 
 Removal requests

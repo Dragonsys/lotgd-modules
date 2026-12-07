@@ -11,8 +11,10 @@ on a server yet.
 
 ## License
 
-The converted modules are released under the Creative Commons Attribution-NonCommercial-ShareAlike 2.0 license
-([legal code](https://creativecommons.org/licenses/by-nc-sa/2.0/legalcode)), the license of Legend of the Green Dragon.
+The converted modules are released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+license ([legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)). Legend of the Green Dragon and the
+original modules are under version 2.0 of the same license (configstartingeq under 2.5), whose ShareAlike terms allow
+an adaptation to use a later version.
 Each one keeps its original authors' credits, and its README lists every change made from the original. If you share
 or change one, keep those credits, do not use it for commercial gain, and share your version under the same license.
 Authors who want a module removed can ask; see [LICENSE](../LICENSE).
