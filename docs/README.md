@@ -988,7 +988,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
 | ❌ | 🟢 | 🚧 | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
 | ❌ | 🟢 | 🚧 | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
-| ❌ | 🟢 | 📋 | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
+| ❌ | 🟢 | 🚧 | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
 | ❌ | 🟡 | ❌ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
 | ❌ | 🟢 | 📋 | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | 🚧 | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
