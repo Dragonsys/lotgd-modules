@@ -785,7 +785,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
 | ❌ | 🟢 | 🚧 | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
 | ❌ | 🟡 | ❌ | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
-| ❌ | 🟢 | 📋 | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
+| ❌ | 🟢 | 🚧 | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🟡 | ❌ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
 | ❌ | 🟢 | 📋 | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
