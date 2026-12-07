@@ -2,7 +2,7 @@
 
 `weatherplus.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Lightbringer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event modelled on Stonehenge: the weather goes wild and the player finds a staff with a button. Pressing it

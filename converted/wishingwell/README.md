@@ -2,7 +2,7 @@
 
 `wishingwell.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** DaFish, updated by Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event: the player finds a wishing well with a slide down into it and may ride it wishing for power, speed,

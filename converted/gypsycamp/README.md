@@ -2,7 +2,7 @@
 
 `gypsycamp.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event: the player wanders into a gypsy camp and picks one of eight activities (bread, water, wine, Spanish

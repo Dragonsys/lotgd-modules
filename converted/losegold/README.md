@@ -2,7 +2,7 @@
 
 `losegold.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kevin Hatfield - Arune
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event with no choices or settings: the player somehow drops all the gold they are carrying. Gold on hand is

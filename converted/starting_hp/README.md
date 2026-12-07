@@ -2,7 +2,7 @@
 
 `starting_hp.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Gary Hartzell, Special Thanks to Dave S and Shadow Raven
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Caps a player's maximum hit points after a dragon kill. With `perdk` above 0, max HP is capped at `perdk` times the

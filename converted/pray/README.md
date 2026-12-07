@@ -2,7 +2,7 @@
 
 `pray.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Steve McCorry, Cleaned by: Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A graveyard event where a dead player may stop and pray to Ramius. Praying gives a 2 in 3 chance to gain `favor`

@@ -2,7 +2,7 @@
 
 `listspam_blocker.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Eric Stevens
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Rate-limits the public "List Warriors" page (`list.php`) by class-C subnet (the first three parts of the visitor's IP

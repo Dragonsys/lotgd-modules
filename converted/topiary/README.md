@@ -2,7 +2,7 @@
 
 `topiary.php` · **Category:** Gardens · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Flavour only: adds "the Topiary" under "View" in the Gardens. The page describes hedges trimmed into six configurable

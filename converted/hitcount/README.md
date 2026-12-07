@@ -2,7 +2,7 @@
 
 `hitcount.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Shows a simple hit counter, "Current Hit Count: N", on the game's front (login) page, and adds 1 to the stored count on

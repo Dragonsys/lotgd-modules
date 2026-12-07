@@ -2,7 +2,7 @@
 
 `ladyorgent.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Qwyxzl
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A village event: a gentleman (seen by female players) or a lady (seen by male players) passes through the square, and

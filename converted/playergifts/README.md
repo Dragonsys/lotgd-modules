@@ -2,7 +2,7 @@
 
 `playergifts.php` · **Category:** Donator Rewards · **Version:** 2.0 · **Author:** Talisman, based on Shannon Brown's addgems
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Gives every player a one-time gift of gems and/or gold with a message at their next new day, for example as a thank-you

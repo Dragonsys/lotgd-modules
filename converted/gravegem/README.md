@@ -2,7 +2,7 @@
 
 `gravegem.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Harry Balzitch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A graveyard special event for dead players. The player spots shiny stones on the ground and picks up 6 gems.

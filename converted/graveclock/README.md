@@ -2,7 +2,7 @@
 
 `graveclock.php` · **Category:** Graveyard · **Version:** 2.0 · **Author:** CortalUX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Shows dead players, in the graveyard description, how long it is until the next game day, using the `newDayStr`

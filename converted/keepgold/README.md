@@ -2,7 +2,7 @@
 
 `keepgold.php` · **Category:** Dragonkill · **Version:** 2.0 · **Author:** Christian Rutsch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 At a dragon kill, before the game resets the account, it saves `howmuch` percent of the player's gold on hand (if

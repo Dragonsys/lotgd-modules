@@ -2,7 +2,7 @@
 
 `hollowtreefind.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jeffrey Riddle, fixes by Tela
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A short forest event with no choices: the player reaches into a hollow tree. With `gemsgain`% chance they find

@@ -2,7 +2,7 @@
 
 `findgold3.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, based on Eric Stevens Findgold
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 An additional (not replacement) find-gold forest event: the player finds between level × `mingold` and level ×

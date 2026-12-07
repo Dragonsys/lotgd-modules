@@ -2,7 +2,7 @@
 
 `showcharm.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Joshua Ecklund
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Charm" line (in yellow) under "Vital Info" in the character stats, showing the player's exact charm value.

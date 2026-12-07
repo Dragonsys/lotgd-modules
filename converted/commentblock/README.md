@@ -2,7 +2,7 @@
 
 `commentblock.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Shannon Brown
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Cuts down moderation work on a small server (it was written for tournament play) by hiding some social areas. In the

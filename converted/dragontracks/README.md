@@ -2,7 +2,7 @@
 
 `dragontracks.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A one-screen flavour event in the forest (chance 25): the player finds fresh dragon tracks and fails to follow them.

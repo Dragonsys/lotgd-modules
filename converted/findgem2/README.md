@@ -2,7 +2,7 @@
 
 `findgem2.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** Robert, updated version of Eric Stevens Findgem
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A replacement for the core Find Gem forest event: the player finds one gem, shown with one of ten random flavour

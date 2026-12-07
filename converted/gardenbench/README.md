@@ -2,7 +2,7 @@
 
 `gardenbench.php` · **Category:** Gardens · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A flavour-only place in the gardens: "Sit on a bench" under "View" shows one random scene. Usually you sit and watch

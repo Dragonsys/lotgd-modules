@@ -2,7 +2,7 @@
 
 `gardensounds.php` · **Category:** Garden · **Version:** 2.0 · **Author:** WebPixie
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds an occasional ambient line to the gardens page: each time the gardens load there is a `howoften` percent chance of

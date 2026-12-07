@@ -2,7 +2,7 @@
 
 `mountage.php` · **Category:** General · **Version:** 2.0 · **Author:** Enhas
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Mounts grow older by one day at each of the player's new days. From `ageweak` days on there is a 1-in-5 chance each new

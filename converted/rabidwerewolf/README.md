@@ -2,7 +2,7 @@
 
 `rabidwerewolf.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Enhas, based on tatmonster by Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event (weight 75) in which a rabid werewolf catches the player's scent. A player of the Werewolf race is left

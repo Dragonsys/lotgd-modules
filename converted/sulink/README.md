@@ -2,7 +2,7 @@
 
 `sulink.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Superuser" section with a "Superuser Grotto" link (key X) to the navigation of most pages for staff (any

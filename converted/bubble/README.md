@@ -2,7 +2,7 @@
 
 `bubble.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kalazaar
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. On a 1-13 roll the player

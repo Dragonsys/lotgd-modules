@@ -2,7 +2,7 @@
 
 `mountdkdisplay.php` · **Category:** Mounts · **Version:** 2.0 · **Author:** Iori and Kickme
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a mount's dragon-kill requirement ("DK", its `mountdkcost`) and its database ID ("ID") to the Features column of

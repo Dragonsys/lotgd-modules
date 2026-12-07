@@ -2,7 +2,7 @@
 
 `bankedgold.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Kurt P., fixes by SexyCook
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Banked Gold" line under Personal Info in the character stats, showing the player's bank balance (`goldinbank`)

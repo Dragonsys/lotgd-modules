@@ -2,7 +2,7 @@
 
 `davinci.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Enhas
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A small forest event: the painter DaVinci asks the player to sit for a portrait. Accepting costs 1 to `maxfflost`

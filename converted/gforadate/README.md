@@ -2,7 +2,7 @@
 
 `gforadate.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Gives every player a gift of gems at their first new day within 24 hours after a date the administrator chooses, with

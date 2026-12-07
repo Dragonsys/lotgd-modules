@@ -2,7 +2,7 @@
 
 `critter.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Rowne-Wuff Mastaile
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A short forest event with no choices: a shifting, many-coloured "Wolf" appears. If the player's experience is not above

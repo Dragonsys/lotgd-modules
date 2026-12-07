@@ -2,7 +2,7 @@
 
 `soulgem.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** JT Traub
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A small graveyard event for dead players: they find a glowing red gem, which gives one extra grave fight (torment)

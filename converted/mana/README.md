@@ -2,7 +2,7 @@
 
 `mana.php` · **Category:** Specialties · **Version:** 2.0 · **Author:** Thanatos
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A base "mana" resource for other spell modules. It shows current/maximum mana under Vital Info in the character stats

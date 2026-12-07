@@ -2,7 +2,7 @@
 
 `entwoods.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** John McNally, based on Trollbridge by Sneakabout
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event (weight 40) modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an

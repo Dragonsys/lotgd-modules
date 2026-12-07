@@ -2,7 +2,7 @@
 
 `mayndung.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Alan Thomson
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A comic forest event (weight 100) in which the player trips a wire and wakes up in Dungeon Master Maynerd's torture
