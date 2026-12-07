@@ -1975,7 +1975,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Soup Kitchen](modules/soupkitchen.md) | A small flavour shop in the village ("senseless mod" per its own description): players can rob it once a day for a few gold at the cost of the same amount of charm, or donate gold to gain charm. |
 | ❌ | 🔴 | ❌ | [Statue Gallery](modules/statuegallery.md) | A village gallery where players with enough dragon kills can spend gems to commission a statue of themselves (or a pet or object) with a custom name and inscription, shown in a public gallery. |
 | ❌ | 🔴 | ❌ | [Street Pharmacist](modules/streetpham.md) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. |
-| ❌ | 🟢 | 📋 | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
+| ❌ | 🟢 | 🚧 | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
 | ❌ | 🔴 | ❌ | [Tactical Studio](modules/tactics.md) | An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios. |
 | ❌ | 🟡 | ❌ | [TalentWagon](modules/talentwagon.md) | A village job board where charming players perform as minstrel, actor, dancer or piper for gold; the job's charm requirement decides success or a humiliating failure. |
 | ❌ | 🔴 | ❌ | [Tattoo DK Rewards](modules/tatdk.md) | Gives players bonus charm, gems and/or gold after a dragon kill, scaled by how many tattoos they have from the Petra module. |
