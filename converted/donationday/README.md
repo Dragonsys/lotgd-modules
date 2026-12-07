@@ -10,10 +10,13 @@ Each new day the player gets a few points (default 1), and each dragon kill give
 
 ## Installing on Resurrection
 1. Copy `donationday.php` and the `donationday/` folder into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'donationday'` to `resurrection_bundled_modules()` and
-   `'donationday' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `donationday` 2.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'donationday'` to `resurrection_bundled_modules()` and
+   `'donationday' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`
+   instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 4. Optional: `donationday/donationday.sql` adds a German translation of the dragon-kill message. Run it by hand in the
    database (add your table prefix to `translations` if the server uses one).
 

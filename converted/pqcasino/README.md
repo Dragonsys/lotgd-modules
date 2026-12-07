@@ -15,10 +15,13 @@ lobby page so other casino game modules can add links there.
    its page code in `modules/lib/pqcasino.php`; the layout is kept).
 2. Copy the 53 card images from `pqcasino/images/` into the game's own `images/` folder (the page shows
    `images/<card>of<suit>.gif`).
-3. Resurrection only installs modules on its bundled list. Add `'pqcasino'` to `resurrection_bundled_modules()` and
-   `'pqcasino' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page, install the module, then activate it.
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqcasino` 3.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'pqcasino'` to `resurrection_bundled_modules()` and
+   `'pqcasino' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |

@@ -15,10 +15,14 @@ preferences. No images are included: you supply your own.
 2. Put your own GIFs in the game's `images/` folder, named `village-desc`, `dragonkill`, `forestsearch`, `gardens`,
    `graveyard`, `gypsy`, `inn-desc`, `lodge`, `newday`, `rock` and `stables-desc`, each with a `...drunk.gif`
    variant (for example `gardens.gif` and `gardensdrunk.gif`).
-3. Resurrection only installs modules on its bundled list. Add `'addimages'` to `resurrection_bundled_modules()` and
-   `'addimages' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page, install the module, then activate it, and turn on the places you have images for.
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `addimages` 2.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'addimages'` to `resurrection_bundled_modules()` and
+   `'addimages' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+4. In the game, open the Modules page and its Not installed list, install the module, then activate it, and turn on
+   the places you have images for.
 
 ## Settings
 | Setting | Description | Type | Default |
