@@ -7,6 +7,9 @@
 ## Summary
 A grotto tool for staff to fight any creature (or up to 20 copies of it) to test creature A.I. scripts, with optional stat scaling and no rewards by default.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Creature tester works, but only the two bundled creature behaviours exist to test. Details: `src/Game/CreatureAi.php:11-14` `supported()` accepts only `bundled:gypsy-bandit` and one legacy script; any other AI script throws (`lib/extended-battle.php:518-524`). Fighting creatures with scaled stats still works. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - "Creature Testing" appears in the grotto for megausers and players with the `access` pref (they also need grotto access).
 - **Select:** a drop-down of all creatures grouped by level, or only those with an A.I. script if `scriptonly` is on, plus the number of enemies (1–20). "Complete Heal" restores full HP for free.

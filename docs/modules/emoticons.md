@@ -7,6 +7,9 @@
 ## Summary
 Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. As shipped its management pages are open to anyone, including logged-out visitors; do not enable without fixing that.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Clickable smiley bar under the chat box never shows; code-to-image conversion works. Details: It draws the bar on hook 'commentarytrail', which core never fires (not in docs/MODULE-AUTHOR-GUIDE.md:117-141 "Every hook that fires"); viewcommentary (lib/commentary.php:564) still fires for the conversion. Could move to another hook. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Commentary**: every comment line containing a stroke (e.g. `*grin*`) has it replaced with `<img src='./images/emoticons/grin.gif'/>` for players with `user_display` on. 55 emoticons are inserted at install.
 - **Clickable smilies**: a JavaScript row of smiley buttons that append the stroke to the comment box. Shown via the `commentarytrail` hook if you apply the core patch, otherwise as a fallback in the village and grotto footers (until the patch is detected).

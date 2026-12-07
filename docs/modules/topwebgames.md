@@ -6,6 +6,9 @@
 ## Summary
 Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. The external site may no longer exist, and the vote callback is insecure.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Vote reward works server-side; the remote TWG banner image in the stats panel is blocked by the CSP. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: src/Http/SecurityHeaders.php:19 sends img-src 'self' (and script-src 'self'), so the topwebgames.com banner image cannot load; the vote link, callback and gem reward are porting work (callback needs verification). (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Only active when `id` (your Top Web Games ID) is set.
 - **Lodge**: "Write a Comment" link to the TWG comments form (opens in a new window).

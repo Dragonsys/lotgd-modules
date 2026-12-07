@@ -7,6 +7,9 @@
 ## Summary
 A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. Outcomes range from gems, forest fights and permanent hitpoints to death, lost favor, a free new day or a fight with the Dragon King.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** The "gift of a New Day" outcome cannot give a second new day. Details: Sets lasthit to force a new day; resurrection_newday_eligible() uses the lastnewday marker (lib/newday_daily.php:126-131), so the gift does nothing. Rest of the event (gems, fights, Dragon King fight) is fine. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Forest special event (chance 100). The player finds an ivy-covered cave and can enter it (nothing happens), run (nothing happens) or back away, which drops them into a cavern.
 - In the cavern: "Close your eyes" costs 4 forest fights (not below 0) and ends the event. "Continue" shows five tunnels; each pick rolls 1–5:

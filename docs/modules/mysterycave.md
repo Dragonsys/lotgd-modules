@@ -7,6 +7,9 @@
 ## Summary
 A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** One of ten cave outcomes is a free new day, which core refuses; the other nine work. Details: Case 1 resets `lasthit` to give a new day (`mysterycave.php:72-76`). Core uses the `lastnewday` marker before `lasthit` (`lib/newday_daily.php:126-131`), so this outcome does nothing. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Forest event, chance 100 unless the player already saw it today.
 - The player can "Look" inside (goes to `runmodule.php?module=mysterycave&op=look`) or return to the forest.

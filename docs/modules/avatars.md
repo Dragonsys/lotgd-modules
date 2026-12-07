@@ -7,6 +7,9 @@
 ## Summary
 Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. **It has serious security holes (see Notes) and should not be enabled on a public server as-is.**
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Avatar by remote image URL is blocked; uploaded avatars still work. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Pref takes an external image URL; `img-src 'self'` at `src/Http/SecurityHeaders.php:19`. Upload-to-server option (after security fixes) is unaffected. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Preferences**: players enter an avatar URL (`user_avatar`) and can choose whether to see avatars in bios. Popup navs "Upload Avatar (gif/jpg/png)" when `uploads` is on (PNG only if `pngType`). Uploads may cost `cost` gold; files are saved as `<ptda>/<acctid>.<type>` and the URL is set automatically, replacing the player's previous upload.
 - **Approval**: if `picApprove` is on, new avatars must be approved; until then the bio shows "This image has not been approved" and the player gets a mail. Players with `alApprove`, or superusers when `suApprove` is on, skip approval.

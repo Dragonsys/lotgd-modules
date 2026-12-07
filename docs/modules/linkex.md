@@ -7,6 +7,9 @@
 ## Summary
 A simple page listing up to ten partner websites (name, description, optional banner), linked from the login page, villages and/or the Shades.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Partner banner images from other sites are blocked by the Content Security Policy; the links work. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Banner URLs are admin-entered external images (docs: banner1-10, showbN). Core sends `img-src 'self'` (src/Http/SecurityHeaders.php:19). Text links and descriptions are unaffected; banners hosted on the game's own server would still show. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Optional "Link Exchange" nav on the home page, in villages and in the Shades, each under a configurable nav heading.
 - The page shows every link whose `showN` is on: site name as a link opening in a new window, description, and banner image if `showbN` is on. The return nav matches where it was opened from (login page, village, shades).

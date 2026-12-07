@@ -7,6 +7,9 @@
 ## Summary
 The core of Christian Rutsch's item system: database tables for items, player inventories and item buffs, an admin Item Editor, and hooks that let items be used from the forest, village, shades, training ground, fight menu and at new day. Shops and other modules (basicitemshop, inventorypopup, inv_statvalues, etc.) build on it.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Using items from the fight menu is impossible in forest and dragon fights; other item uses work. Details: Registers `fightnav-specialties`/`apply-specialties` (inventory/install.php:92-93) for in-fight item use. Same core limits as above: lib/fightnav.php:51-56, forest.php:27-29, lib/forest_combat.php:96, lib/dragon_combat.php:145, lib/specialty_combat.php:21-31. Village, forest menu, shades, training and new-day uses are unaffected. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Item Editor** (Grotto, Edit Users permission): create/edit items (class, name, description, gold/gem value, weight, droppable, min level/DK, buff, charges, custom nav link, hidden flag, PHP effect code `execvalue` with activation text, activation places, find/lose/DK-lose chances, sellable/buyable, unique per server/player, equippable and slot), set other modules' item object prefs, list and delete items (also removes them from all inventories), "take" an item for testing, and create/edit/list/delete item buffs.
 - **Using items:** items flagged for an activation place show under an "Items" nav section in the forest, village, shades and training ground, and in the fight menu. Activating applies the item's buff and/or runs its `execvalue` effect, then uses one charge or removes the item. Items flagged for "Newday" activate automatically each new day.

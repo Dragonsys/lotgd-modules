@@ -6,6 +6,9 @@
 ## Summary
 Ad provider for the `advertising` module that supplies two SplitReason (merchandise store) affiliate banners.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Remote banner images blocked by page policy; images can be copied to the server instead. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Hard-coded `<img src="http://www.splitreason.com/...">`; `img-src 'self'` at `src/Http/SecurityHeaders.php:19`. Plain affiliate links with local copies of the banners work. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 For 468x60 banner slots only, adds two linked SplitReason banner images using your affiliate tracking ID. Other sizes get nothing.
 
