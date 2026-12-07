@@ -1609,7 +1609,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Site Rules](modules/siterules.md) | A simple "The Law" page listing up to 10 rules and 15 notes typed into the module settings, linked from the village. |
+| ❌ | 🟢 | 🚧 | [Site Rules](modules/siterules.md) | A simple "The Law" page listing up to 10 rules and 15 notes typed into the module settings, linked from the village. |
 | ❌ | 🟢 | 📋 | [Staff Rules](modules/staffrules.md) | A page in the superuser grotto listing up to ten staff rules and ten notes, entered by the admin in the module settings. |
 
 ## Serialised Editor
