@@ -612,7 +612,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Black Unicorn](modules/blunicorn.md) | A forest event where the player must fight a Black Unicorn and can try to capture it as a mount. |
 | ❌ | 🟢 | 📋 | [Bluff Fight](modules/blufffight.md) | A forest event where a man in a Green Dragon costume guards a cave of treasure. |
 | ❌ | 🟢 | 🚧 | [Bluspring's Encounter](modules/bluspring.md) | A forest event for players who already challenged their master today: beat Bluspring at a small contest and you may challenge your master again. |
-| ❌ | 🟢 | 📋 | [bobcat](modules/bobcat.md) | A one-line event: a bobcat stalks the player, who drops a gem while running away. |
+| ❌ | 🟢 | 🚧 | [bobcat](modules/bobcat.md) | A one-line event: a bobcat stalks the player, who drops a gem while running away. |
 | ❌ | 🟢 | 📋 | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
 | ❌ | 🔴 | ❌ | [Bridge of Death](modules/bridge.md) | A Monty Python and the Holy Grail spoof: the bridgekeeper asks three questions. |
 | ❌ | 🟡 | ❌ | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
