@@ -50,7 +50,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
 | ❌ | 🟡 | ❌ | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |
 | ❌ | 🔴 | ❌ | [Additional Module Operations](modules/last_installed.md) | An admin helper for the module manager. |
-| ❌ | 🟢 | 📋 | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
+| ❌ | 🟢 | 🚧 | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
 | ❌ | 🔴 | ❌ | [Admin Functions from Bio](modules/adfuncbio.md) | Puts three admin actions on a player's bio page: give a new day, fix navs, and kill the player. |
 | ❌ | 🔴 | ❌ | [Admin Hammer](modules/adminhammer.md) | A punishment tool for staff. |
 | ❌ | 🔴 | ❌ | [Admin News Item Creator](modules/newnews.md) | A Grotto tool for staff to post a custom entry into the Daily News, dated today or any other date. |
