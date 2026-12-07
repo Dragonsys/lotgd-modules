@@ -1,0 +1,55 @@
+# Points Wage
+
+`pointswage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Red Yates
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Pays staff (or anyone) a regular wage in donator points. Staff set a `wage` and an optional `reason` on a player's
+module preferences in Accounts. A server-wide counter advances once per game day; every `period` game days (28 by
+default) each player with a non-zero wage gets that many points added to their donation total and an in-game mail,
+"You have received N donation points for <reason>." Only accounts with the Donation Editor flag may save anyone's
+preferences for this module.
+
+## Installing on Resurrection
+1. Copy `pointswage.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'pointswage'` to `resurrection_bundled_modules()` and
+   `'pointswage' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| period | How many game days between each payday | int | 28 |
+| day | Day in period (the counter) | int | 0 |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| wage | Donation Points Wage | int | 0 |
+| reason | Reason For Wage | string (no type given; Resurrection reads it as a string) | wages |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the colour code from the author (`` `$Red Yates ``): Resurrection shows the author as plain escaped text.
+- The `SELECT` and the `UPDATE` now bind their values (`?` placeholders) instead of pasting the account id and wage
+  into the SQL; the id and wage are cast to integers.
+- A negative wage can no longer push `donation` below 0: the update is `GREATEST(0, CAST(donation AS SIGNED) + ?)`.
+  `donation` is unsigned and strict MariaDB refuses a negative value (which would stop the daily run); 1.1.2 on
+  non-strict MySQL stored 0 in that case too.
+- Cast `day` and `period` to integers before counting and comparing (module settings are strings).
+- `superuser` is read with `?? 0` (the daily run has no signed-in player); `lib/systemmail.php` is required before
+  `systemmail()` is used.
+
+## Limits on Resurrection
+- The `validatesettings` hook no longer fires on Resurrection (its registration is kept and is harmless), so the
+  module's own settings (`period`, `day`) can be changed by any staff member who may edit module settings, not only
+  Donation Editors. The `validateprefs` guard on players' wage preferences still works.
+- The `newday-runonce` hook runs in Resurrection's daily maintenance, once per game day, inside a transaction.
+- Negative wages are still paid (they subtract points, down to 0), as in the original.
+- The pay notice is in-game mail (`systemmail()`); a player who chose email notices gets one through the game's own
+  mail function, as with any system mail.
+
+## Original
+The unconverted module and its documentation: [`modules/pointswage.php`](../../modules/pointswage.php),
+[`docs/modules/pointswage.md`](../../docs/modules/pointswage.md).
