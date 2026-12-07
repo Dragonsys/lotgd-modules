@@ -1,0 +1,39 @@
+# Showing Off
+
+`showoff.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Steve McCorry
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A small forest event: the player comes across a crowd and may show off or pass on by. Showing off gives, 2 times in
+3, `charm` charm and `gold` × level gold rolled at the player's feet; the other time the crowd pelts the player with
+tomatoes and they lose `charm` charm. Passing by does nothing.
+
+## Installing on Resurrection
+1. Copy `showoff.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'showoff'` to `resurrection_bundled_modules()` and
+   `'showoff' => '0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| charm | int | Charm gained or lost for showing off | 5 |
+| gold | int | Gold gained, multiplied by level | 100 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard; removed the closing `?>`.
+- The `gold` and `charm` settings are read as integers (a setting is a string; `''` in arithmetic is a TypeError in
+  PHP 8).
+- The tomato result no longer takes charm below 0 (`charm` is unsigned on strict MariaDB, so a negative value stops
+  the page). In 1.1.2 on non-strict MySQL a negative charm was stored as 0 anyway.
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/showoff.php`](../../modules/showoff.php),
+[`docs/modules/showoff.md`](../../docs/modules/showoff.md).
