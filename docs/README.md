@@ -1652,7 +1652,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Black Knight](modules/blackknight.md) | A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. |
 | ❌ | 🟡 | ❌ | [Gunsmanship](modules/gunsmanship.md) | A gun-themed player specialty (code `GS`) with four combat skills. |
-| ❌ | 🟢 | 📋 | [Mana Core](modules/mana.md) | A base "mana" resource for other skill/spell modules to use. |
+| ❌ | 🟢 | 🚧 | [Mana Core](modules/mana.md) | A base "mana" resource for other skill/spell modules to use. |
 | ❌ | 🔴 | ❌ | [Skill Editor](modules/skilleditor.md) | A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies). |
 | ❌ | 🔴 | ❌ | [Specialty - Alchemist](modules/specialtyalchemist.md) | An alchemy specialty (code `XX`) with four combat skills. |
 | ❌ | 🔴 | ❌ | [Specialty - Arcane Runes](modules/specialtyarcanerunes.md) | A rune-magic specialty (code `AR`) with four combat skills. |
