@@ -15,7 +15,8 @@ function newdaylog_getmoduleinfo(){
 }
 
 function newdaylog_install(){
-	module_addhook_priority("newday",INT_MAX);
+	// The hooks table's priority is a signed INT; the game's INT_MAX (4294967295) does not fit.
+	module_addhook_priority("newday",2147483647);
     return true;
 }
 

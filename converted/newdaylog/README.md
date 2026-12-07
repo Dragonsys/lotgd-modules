@@ -24,6 +24,8 @@ None.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the colour code from the author (`` `2Oliver Brendel ``): Resurrection shows the author as plain escaped text.
 - The player's name is passed to `sanitize()` as a string.
+- The `newday` hook's priority was `INT_MAX` (4294967295), which the hooks table's signed `INT` column refuses on
+  a strict database (install failed); it is now 2147483647, the largest it holds, so the hook still runs last.
 
 ## Limits on Resurrection
 - One debug log row per player new day, as before; prune the debug log on busy servers.
