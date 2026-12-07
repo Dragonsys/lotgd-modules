@@ -37,6 +37,8 @@ and wake with extra hit points and some gems.
 - Cast the experience lost, hit points gained and gems found to integers after `round()` (PHP 8 float-to-int
   deprecation when stored).
 - The experience loss keeps experience at 0 or more (`max(0, ...)`): `experience` is unsigned and strict MariaDB refuses a negative value.
+- The settings' labels used `` `n `` for line breaks, which Resurrection's settings page shows as text; they are
+  now spaces.
 
 ## Limits on Resurrection
 - None known. There is still no daily limit (as in the original).

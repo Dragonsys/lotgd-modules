@@ -19,11 +19,11 @@ function critter_getmoduleinfo(){
 		"category"=>"Forest Specials",
 	        "settings"=>array(
                         "Critter Encounter Module Settings,title",
-                        "critterexp"=>"Experience cost`n(negative modifier):,floatrange,0,1,0.05|0.3",
-			"critterhit"=>"Temp Hitpoints Boost`n(positive modifier),floatrange,0,5,0.05|0.8",
-			"crittergem"=>"Gems found (* level`n- positive modifier):,floatrange,0,5,0.05|0.2",
-			"critterrnd"=>"Critter only seeks`npeople with a minimum`nrandom exp of 0 to:,int|600",
-			"critteresc"=>"Player has a 1 in ?`nchance of escaping`n(default: 1):,int|10",
+                        "critterexp"=>"Experience cost (negative modifier):,floatrange,0,1,0.05|0.3",
+			"critterhit"=>"Temp Hitpoints Boost (positive modifier),floatrange,0,5,0.05|0.8",
+			"crittergem"=>"Gems found (* level - positive modifier):,floatrange,0,5,0.05|0.2",
+			"critterrnd"=>"Critter only seeks people with a minimum random exp of 0 to:,int|600",
+			"critteresc"=>"Player has a 1 in ? chance of escaping (default: 1):,int|10",
 		),
 	);
 	return $info;
