@@ -844,7 +844,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Gardens Roster](modules/gardensroster.md) | Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see..."). |
 | ❌ | 🟢 | ❌ | [Gartenareale (Garden Areas)](modules/gardenareas.md) | German-language module that adds four extra roleplay chat areas to the gardens, each with a short description and its own commentary section. |
 | ❌ | 🔴 | ❌ | [Lily Pond](modules/lilypond.md) | A once-a-day spot in the gardens where a sober player can relax by a pond for a small random bonus. |
-| ❌ | 🟢 | 📋 | [Tale Teller](modules/taleteller.md) | Flavour only: a storyteller in the Gardens who tells one of 14 darkly twisted fairy tale summaries at random. |
+| ❌ | 🟢 | 🚧 | [Tale Teller](modules/taleteller.md) | Flavour only: a storyteller in the Gardens who tells one of 14 darkly twisted fairy tale summaries at random. |
 | ❌ | 🔴 | ❌ | [Temple of Shadow and Light](modules/temple.md) | A forest event where players help or harm people in distress to shift their alignment and earn points, and a temple in the Gardens where those points buy specialty uses, attack or defense. |
 | ❌ | 🟢 | 🚧 | [the Tablet](modules/tablet.md) | Flavour only: a memorial stone tablet in the Gardens dedicated to the heroes of a city who fell to the Green Dragon. |
 | ❌ | 🟢 | 📋 | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
