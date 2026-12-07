@@ -955,7 +955,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Town Finance System](modules/townfinance.md) | Adds a City Hall to the village with a town treasury fed by taxes. |
 | ❌ | 🟢 | 🚧 | [Turn cap for dragonkillers](modules/turnscap.md) | Caps the number of forest turns a player can have at the start of a new day. |
 | ❌ | 🔴 | ❌ | [Tynan the Bodybuilder](modules/tynan.md) | A gym where players spend forest fights to shift stats between attack, defense and max hitpoints. |
-| ❌ | 🟢 | 📋 | [Weather](modules/weather.md) | Picks a random weather description each game day and shows it in the villages, gardens, Shades and login page. |
+| ❌ | 🟢 | 🚧 | [Weather](modules/weather.md) | Picks a random weather description each game day and shows it in the villages, gardens, Shades and login page. |
 | ❌ | 🔴 | ❌ | [WeatherFX](modules/weatherfx.md) | Cosmetic add-on to Talisman's weather module: shows animated rain, snow or falling soot on the village, gardens and shades pages when the current weather matches. |
 | ❌ | 🔴 | ❌ | [Who's There](modules/whosthere.md) | Rewrite of "Who's Here" that lists the other players currently at a chat section, shown above that section's commentary. |
 
