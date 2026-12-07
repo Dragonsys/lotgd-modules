@@ -680,7 +680,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Gem's Gnome](modules/gnomogemme.md) | A forest gambling event: a gnome with a bag of gems lets the player pay gems to guess dice rolls on dice with an increasing number of faces. |
 | ❌ | 🟡 | ❌ | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
 | ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
-| ❌ | 🟢 | 📋 | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
+| ❌ | 🟢 | 🚧 | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
 | ✅ | — | ✅ | [Glowing Stream](modules/glowingstream.md) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
 | ❌ | 🟢 | 🚧 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
