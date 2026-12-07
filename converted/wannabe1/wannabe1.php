@@ -36,7 +36,7 @@ function wannabe1_runevent($type){
     output(" `iYou are quick!`i Your `b%s`b `2protects you and are not injured. `n`n",$session['user']['armor']);
     output(" You fight with the `b`4Wannabe Knight`b `2until he turns and runs away! `n`n");
     output("`& You think to yourself there must be a clan of wannabe near here. `n");
-    output("` ^You have gained %s experience for this encounter. ",$exp);
+    output("`^You have gained %s experience for this encounter. ",$exp);
     $session['user']['alive']=true;
     $session['user']['experience']+=$exp;
 //  debuglog("encountered the Wannabe Knight and got $val experience");

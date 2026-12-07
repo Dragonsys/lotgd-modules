@@ -24,6 +24,7 @@ None.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - The experience gained is cast to an integer after rounding (`round()` returns a float).
+- The experience line began with `` ` ^ `` (a stray space), which printed as text; it is now `` `^ `` (yellow).
 
 ## Limits on Resurrection
 None known. As in the original, a formatting typo (`` ` ^ ``) leaves the experience line uncoloured, and the event
