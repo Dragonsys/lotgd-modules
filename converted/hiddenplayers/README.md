@@ -1,0 +1,45 @@
+# Hidden Players
+
+`hiddenplayers.php` · **Category:** Administrative · **Version:** 20050509 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Replaces the "Characters Online" list on the login (home) page so that chosen accounts, such as staff, are left out
+of it. It lists logged-in, unlocked accounts active within the login timeout, highest level first, skipping anyone
+whose `hidden` preference is set. Admins mark accounts as hidden in the Accounts editor (module preferences).
+
+## Installing on Resurrection
+1. Copy `hiddenplayers.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'hiddenplayers'` to `resurrection_bundled_modules()` and
+   `'hiddenplayers' => '20050509'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+| Preference | Description | Default |
+|---|---|---|
+| hidden | Is user hidden? (bool) | 0 |
+
+## Changes from the original
+- Replaced the short open tag `<?` with `<?php`, added the entry guard and removed the closing `?>`.
+- Removed `define("ALLOW_ANONYMOUS", true)` from the hook: it did nothing useful, and on a page that already defines
+  the constant (the home page does) it raised a warning, which is fatal on Resurrection.
+- Initialised `$onlinecount_players` to 0 (it was read undefined, a warning).
+- The login-timeout cut-off date is now a bound parameter instead of being written into the SQL text; the timeout
+  setting is cast to an integer.
+- Removed two unused variables holding table names.
+
+## Limits on Resurrection
+- As in the original, the heading "Characters Online (N Player)" counts every online account, hidden ones included,
+  so the number can give hidden players away; only the count the game stores (`OnlineCount`) leaves them out. This was
+  kept unchanged.
+- The game caches the list (`charlisthomepage`), so a change to someone's `hidden` preference shows once that cache
+  is refreshed, as in 1.1.2.
+- One preference lookup per online player, as in the original.
+
+## Original
+The unconverted module and its documentation: [`modules/hiddenplayers.php`](../../modules/hiddenplayers.php),
+[`docs/modules/hiddenplayers.md`](../../docs/modules/hiddenplayers.md).
