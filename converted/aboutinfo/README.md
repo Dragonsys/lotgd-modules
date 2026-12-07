@@ -1,0 +1,37 @@
+# About Page Server Info
+
+`aboutinfo.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Lets the admin add free text (colour codes and HTML) to the game's About page without editing `about.php`. When the
+`info` setting is not empty, it is shown at the end of the About page, with line breaks kept.
+
+## Installing on Resurrection
+1. Copy `aboutinfo.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'aboutinfo'` to `resurrection_bundled_modules()` and
+   `'aboutinfo' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| info | Server info text shown on the About page (textarea) | (empty) |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- Added a settings note that images must be on this server and that style attributes and scripts are blocked (the
+  Content Security Policy). Nothing else changed.
+
+## Limits on Resurrection
+- The text is still printed as raw HTML (only trusted admins can edit it), but the game's Content Security Policy
+  blocks anything in it that loads from another site (images), inline `style` attributes, `<style>`, `<font>`
+  and scripts. Use colour codes and images stored on the game's own server.
+- A textarea setting holds at most 4096 bytes on Resurrection.
+- The info key `allow_anonymous` does nothing (the module has no page of its own), as in 1.1.2.
+
+## Original
+The unconverted module and its documentation: [`modules/aboutinfo.php`](../../modules/aboutinfo.php),
+[`docs/modules/aboutinfo.md`](../../docs/modules/aboutinfo.md).
