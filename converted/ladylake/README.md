@@ -1,0 +1,44 @@
+# LadyLake
+
+`ladylake.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Excalibur & Strider of OGSI / Legendgard
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event at a sacred lake. The player can gaze at their reflection, which tells them their charm and may raise
+or lower it, or toss in a gold coin (costing the coin and a forest fight) for a gem, a 4-round double-attack buff, a
+visit from the elf thief LoneStrider (Elf players gain charm, others may lose 1–4 gems) or a 3-round swarm of biting
+faeries. Leaving costs a forest fight.
+
+## Installing on Resurrection
+1. Copy `ladylake.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'ladylake'` to `resurrection_bundled_modules()` and
+   `'ladylake' => '1.03'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the `<br>` from the author text (author text is shown escaped).
+- The forest fight a coin toss costs (with or without gold) never takes turns below 0: `turns` is unsigned and strict
+  MariaDB refuses -1, which killed the page. This is what 1.1.2 on non-strict MySQL stored anyway. ("Return to
+  Forest" already checked for a turn left.)
+- The faerie swarm's damage bonus (`round(dragonkills × 0.1)`) is cast to an integer.
+- **Bug fix (changes the debug log only):** `debuglog("lost %s gems at the pool",$gemloss)` passed the gem count as the
+  log's target account, so the entry read a literal "%s" and was filed against account 1–4. It now logs
+  "lost N gems at the pool" against the player.
+
+## Limits on Resurrection
+- LoneStrider's kinder branch checks for the race "Elf", which the bundled `raceelf` module uses, so it works here.
+- The module documentation notes that "Return to Forest" with 0 turns left kept the player in the event. On
+  Resurrection the event adds no link there, so the game clears it and shows the forest, as it does after every other
+  final choice.
+- The faerie swarm buff's translation schema is `modules-ladylake` (a typo for `module-ladylake`); it is left as is,
+  since it only affects which translation namespace the buff's text is looked up in.
+
+## Original
+The unconverted module and its documentation: [`modules/ladylake.php`](../../modules/ladylake.php),
+[`docs/modules/ladylake.md`](../../docs/modules/ladylake.md).
