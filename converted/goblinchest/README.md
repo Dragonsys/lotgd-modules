@@ -1,0 +1,36 @@
+# Goblin Chest
+
+`goblinchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event: two goblins argue over a wooden chest. The player can open it or walk away. Opening it gives one of
+six equally likely results: `gems` gems, 1 gold, a Dark Cloud debuff (10 rounds, defence x0.8, attack x0.9),
+`mingold` gold, a bonk on the head (hitpoints x0.95) or `maxgold` gold.
+
+## Installing on Resurrection
+1. Copy `goblinchest.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'goblinchest'` to `resurrection_bundled_modules()` and
+   `'goblinchest' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| gems | Gems found in the chest (1–10) | 1 |
+| mingold | "Minimum" gold in the chest (1–25) | 10 |
+| maxgold | "Maximum" gold in the chest (5–100, step 5) | 25 |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The settings are read as integers.
+- The hitpoints after the bonk are cast to an integer (`round()` returns a float).
+
+## Limits on Resurrection
+- As in the original, "minimum" and "maximum" gold are two fixed results; no amount in between is rolled. Kept.
+
+## Original
+The unconverted module and its documentation: [`modules/goblinchest.php`](../../modules/goblinchest.php),
+[`docs/modules/goblinchest.md`](../../docs/modules/goblinchest.md).
