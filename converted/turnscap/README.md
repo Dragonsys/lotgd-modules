@@ -1,0 +1,37 @@
+# Turn cap for dragonkillers
+
+`turnscap.php` · **Category:** General · **Version:** 20070207 · **Author:** Sixf00t4
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Caps the number of forest turns a player can have at the start of a new day, for servers where buffs, mounts and
+other modules stack up very large turn counts. On each new day a player with more than `cap` turns is cut down to
+`cap` and told that `who` wants them to spend more time helping in the village. Turns gained later in the day are not
+capped.
+
+## Installing on Resurrection
+1. Copy `turnscap.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'turnscap'` to `resurrection_bundled_modules()` and
+   `'turnscap' => '20070207'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| cap | What is the cap? | int | 100 |
+| who | Who is imposing the cap? | text | The Gods |
+
+## Changes from the original
+- Replaced the short open tag `<?` with `<?php` and added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Cast the `cap` setting to an integer before comparing and storing it (settings are strings).
+- The stored turn count is kept at 0 or more (`turns` is unsigned), in case the cap is set below 0.
+
+## Limits on Resurrection
+- None known. As in the original, modules that add turns in their own `newday` hook after this one runs are not capped.
+
+## Original
+The unconverted module and its documentation: [`modules/turnscap.php`](../../modules/turnscap.php),
+[`docs/modules/turnscap.md`](../../docs/modules/turnscap.md).
