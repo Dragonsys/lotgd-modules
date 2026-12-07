@@ -1,0 +1,37 @@
+# Dead Cat
+
+`deadcat.php` · **Category:** Graveyard Specials · **Version:** 1.4 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A tiny graveyard event with no choices: the dead player sees something running at them and drops a tombstone on it.
+Two times in five it was a cat, and Ramius is pleased: +1 torment (grave fight) and `minfav`-`maxfav` favour
+(3-8 by default). Otherwise there was nothing there, or it was only a big hairy bug.
+
+## Installing on Resurrection
+1. Copy `deadcat.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'deadcat'` to `resurrection_bundled_modules()` and
+   `'deadcat' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| name | Who grants the favour (display only) | string | Ramius |
+| minfav | Minimum favour | range 1-25 | 3 |
+| maxfav | Maximum favour | range 2-50 | 8 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Cast the favour settings to integers before `e_rand()` (an empty string there is a TypeError in PHP 8), and the
+  favour roll to an integer (`e_rand()` returns a float when both ends are equal).
+
+## Limits on Resurrection
+- None known.
+
+## Original
+The unconverted module and its documentation: [`modules/deadcat.php`](../../modules/deadcat.php),
+[`docs/modules/deadcat.md`](../../docs/modules/deadcat.md).
