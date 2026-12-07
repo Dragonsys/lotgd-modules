@@ -529,7 +529,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Death](modules/death.md) | A random event that simply kills the player (drinking a strange vial, or a bucket of acid falling on them) with no choice and no way to avoid it. |
+| ❌ | 🟢 | 🚧 | [Death](modules/death.md) | A random event that simply kills the player (drinking a strange vial, or a bucket of acid falling on them) with no choice and no way to avoid it. |
 
 ## Exclusive
 
