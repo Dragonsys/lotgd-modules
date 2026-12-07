@@ -1878,7 +1878,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Calle Trader](modules/calletrader.md) | Vernon's market stall: trades calle shells for gems (the currency used to reach the High City) and sells caravan tickets to the Ghost Town and Ice Town. |
 | ❌ | 🔴 | ❌ | [Cemetery Spook Module](modules/cemetery.md) | A cross-world chat gimmick: living players in one village get an "Old Cemetery" where they can whisper to the dead, and dead players in the Shades can "haunt" that village. |
 | ❌ | 🔴 | ❌ | [Charmed One's Shop](modules/charmshop.md) | A village shop (themed on the TV show Charmed) that gives either extra forest fights or an attack buff, a limited number of times per day. |
-| ❌ | 🟢 | 📋 | [Chat Combat](modules/chatcombat.md) | Three role-play chat rooms for "typed" combat. |
+| ❌ | 🟢 | 🚧 | [Chat Combat](modules/chatcombat.md) | Three role-play chat rooms for "typed" combat. |
 | ❌ | 🔴 | ❌ | [Christmas Ornament Contest](modules/ornament.md) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ❌ | [City Events](modules/cityevents.md) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
 | ❌ | 🟡 | ❌ | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
