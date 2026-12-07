@@ -1366,7 +1366,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Abandoned Castle Maze](modules/abandoncastle.md) | Meant to be a dangerous maze dungeon reached from the village or a forest event. |
-| ❌ | 🟢 | 📋 | [Add Images](modules/addimages.md) | Shows a centred picture at the top of common locations (village, inn, forest, gardens, etc.), with a separate "drunk" picture when the player is drunk. |
+| ❌ | 🟢 | 🚧 | [Add Images](modules/addimages.md) | Shows a centred picture at the top of common locations (village, inn, forest, gardens, etc.), with a separate "drunk" picture when the player is drunk. |
 | ❌ | 🔴 | ❌ | [Amulets](modules/amulets.md) | Twenty unique amulets, each held by at most one player at a time, handed out by a god in a forest or travel event. |
 | ❌ | 🔴 | ❌ | [bannerman2](modules/bannerman2.md) | Shows one randomly chosen block of raw HTML (an ad or banner code) at the bottom of every page, with a simple editor for the codes. |
 | ❌ | 🔴 | ❌ | [Battle Arena](modules/battlearena.md) | A village arena where players pay gold and a turn to fight a ladder of ten fixed gladiators, earning "battle points", gold and a spot on a ranking list. |
