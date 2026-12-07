@@ -2046,7 +2046,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
 | ❌ | 🔴 | ❌ | [The Avatars](modules/theavatars.md) | A random event that can strike almost anywhere: the player is pulled into a fog and meets one of three Avatars (good, balance, evil). |
 | ❌ | 🔴 | ❌ | [The Barrel](modules/barrel.md) | A village event: two men leave a barrel behind the bank. |
-| ❌ | 🟢 | 📋 | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
+| ❌ | 🟢 | 🚧 | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
 | ❌ | 🟡 | ❌ | [The Little Old Lady](modules/littleoldlady.md) | A village event: a little old lady with groceries walks by and the player can help her, trip her or ignore her. |
 | ❌ | 🔴 | ❌ | [The Vampire](modules/ethvampire.md) | A random event in which a vampire bites the player once per dragon kill. |
 | ❌ | 🟡 | ❌ | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
