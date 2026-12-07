@@ -990,7 +990,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
 | ❌ | 🟢 | 🚧 | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
 | ❌ | 🟡 | ❌ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
-| ❌ | 🟢 | 📋 | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
+| ❌ | 🟢 | 🚧 | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | 🚧 | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
 | ❌ | 🟡 | ❌ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
 | ❌ | 🟡 | ❌ | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
