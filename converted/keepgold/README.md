@@ -1,0 +1,47 @@
+# Keep Money
+
+`keepgold.php` · **Category:** Dragonkill · **Version:** 1.0 · **Author:** Christian Rutsch
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+At a dragon kill, before the game resets the account, it saves `howmuch` percent of the player's gold on hand (if
+`gold` is on) and of their bank gold (if `bank` is on). After the reset it sets gold and bank to the saved amounts and
+clears them. Both options are off by default, so nothing is kept until an admin turns them on.
+
+## Installing on Resurrection
+1. Copy `keepgold.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'keepgold'` to `resurrection_bundled_modules()` and
+   `'keepgold' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| howmuch | Percent of gold kept after a dragon kill | int | 50 |
+| gold | Keep gold on hand? | bool | 0 |
+| bank | Keep gold in bank? | bool | 0 |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| gold | Saved gold (wiped right after the dragon kill) | hidden | 0 |
+| bank | Saved bank gold (wiped right after the dragon kill) | hidden | 0 |
+
+## Changes from the original
+- Replaced the short open tag `<?` with `<?php` (doc Notes: with `short_open_tag` off the module did not load).
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Cast the `howmuch` setting, the player's gold and bank, and the saved prefs to integers (a `''` setting is a
+  TypeError in PHP 8 arithmetic; `round()` returns a float).
+- Gold on hand is kept at 0 or more (`max(0, ...)`): `gold` is unsigned and strict MariaDB refuses a negative value,
+  which a negative `howmuch` would have stored. Bank gold is signed (debt), so it is unchanged: a player in debt keeps
+  that share of the debt, as in the original.
+
+## Limits on Resurrection
+- As in the original, the `dragonkill` hook always overwrites gold and bank with the saved values (0 if an option is
+  off), replacing any starting gold the game or another module set before it.
+
+## Original
+The unconverted module and its documentation: [`modules/keepgold.php`](../../modules/keepgold.php),
+[`docs/modules/keepgold.md`](../../docs/modules/keepgold.md).

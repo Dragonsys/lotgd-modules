@@ -466,7 +466,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | 🚧 | [Keep Favor](modules/keepfavor.md) | A tiny module that lets players keep their favor with Ramius (`deathpower`) through a dragon kill instead of having it reset. |
-| ❌ | 🟢 | 📋 | [Keep Money](modules/keepgold.md) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. |
+| ❌ | 🟢 | 🚧 | [Keep Money](modules/keepgold.md) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. |
 
 ## Dragonpoint Spending
 
