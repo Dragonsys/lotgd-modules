@@ -170,7 +170,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Site FaQs](modules/sitefaq.md) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. |
 | ❌ | 🟢 | 🚧 | [Spam blocker - list.php](modules/listspam_blocker.md) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
 | ❌ | 🟡 | ❌ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
-| ❌ | 🟢 | 📋 | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
+| ❌ | 🟢 | 🚧 | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
 | ❌ | 🟡 | ❌ | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
 | ❌ | 🔴 | ❌ | [Staff MotD/To-Do List](modules/gmotd.md) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. |
 | ❌ | 🔴 | ❌ | [Staff Notes](modules/staffnote.md) | Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only. |
