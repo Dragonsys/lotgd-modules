@@ -703,7 +703,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Lonestrider's Band](modules/thieves.md) | A forest special where the elven thief Lonestrider and his gang demand a share of the player's gems. |
 | ❌ | 🟢 | 🚧 | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
 | ❌ | 🟢 | 🚧 | [Lose Gems](modules/losegem.md) | A forest special where the player falls off a cliff and loses some gems. |
-| ❌ | 🟢 | 📋 | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
+| ❌ | 🟢 | 🚧 | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
 | ❌ | 🔴 | ❌ | [Lost Little Girl](modules/littlegirl.md) | Based on a LORD2 event: the player meets a lost girl in the forest and can escort her. |
 | ❌ | 🟡 | ❌ | [Lost Sorceress](modules/lostsorceress.md) | A forest special where the player meets a lost young sorceress and can help her, ignore her or rob her, each with random rewards or penalties and optional alignment changes. |
 | ❌ | 🟢 | 📋 | [Lu-Tze, History Monk](modules/lutze.md) | A forest and travel random event based on Lu-Tze from Terry Pratchett's Discworld. |
