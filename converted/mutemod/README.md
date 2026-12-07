@@ -1,0 +1,49 @@
+# Mute Moderation
+
+`mutemod.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Sneakabout
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Lets staff with comment-editing rights mute a player from the commentary, either permanently or for a number of game
+days, from the player's bio. A temporary mute lasts one day, each "Extend" adds a day, and the count drops by one on
+each of the player's new days (not on a resurrection). A muted player who tries to post is shown a message saying so.
+The module fires `mute` and `tempmute` hooks so other modules can log the action.
+
+## Installing on Resurrection
+1. Copy `mutemod.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'mutemod'` to `resurrection_bundled_modules()` and
+   `'mutemod' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| muted | Is this person muted? | bool | 0 |
+| tempmute | For how many days is the player muted for? | int | 0 |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The mute actions were GET links on `bio.php` (`&op=mute` and so on) that changed preferences from the `bioinfo`
+  hook. They are now POST buttons, shown in the bio under "Mute Player Options", that post to the module's own page
+  (`runmodule.php?module=mutemod&op=...&id=...`) with a one-use action token. That page checks `SU_EDIT_COMMENTS`
+  itself (the original had no permission check of its own), applies the action, shows the same message and offers
+  "Return to the bio". A GET of that page, or an unknown action, is refused with `resurrection_refuse_page()`.
+- Because of that, the links moved from the nav column into the bio text as buttons, and the action's message now
+  shows on its own page rather than in the bio (the extra page that version 1.1 had removed is back).
+- The `biocomment` refresh check is gone with the old GET handling (Resurrection has no `biocomment` module).
+- The `ret` value and account id are checked (`is_string()`, `(int)`) before they go into a link.
+- The `tempmute` preference is cast to an integer wherever it is counted or compared; `$args['resurrection']` and
+  `$args['acctid']` are read with `??`.
+- Replaced a Windows-1252 apostrophe ("player's") with a plain one, so the file is valid UTF-8.
+
+## Limits on Resurrection
+- The `mute` and `tempmute` hooks are fired as before, but no Resurrection module listens to them.
+- Un-mute still fires no hook (as in the original).
+
+## Original
+The unconverted module and its documentation: [`modules/mutemod.php`](../../modules/mutemod.php),
+[`docs/modules/mutemod.md`](../../docs/modules/mutemod.md).
