@@ -1,0 +1,34 @@
+# Mushroom Strength
+
+`mushstrength.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event: a tired player finds a mushroom patch and may take a bite or leave it. A bite is a coin flip: either a
+full heal and +1 attack, or -1 attack; either way it costs a forest turn if the player has one. Leaving does nothing.
+The attack change lasts until the next dragon kill. It is the original of the later Mushroom Forest Event
+(`mushrooms`); do not run both.
+
+## Installing on Resurrection
+1. Copy `mushstrength.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'mushstrength'` to `resurrection_bundled_modules()` and
+   `'mushstrength' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The bad bite lowers attack only while it is above 0, because `attack` is an unsigned column on strict MariaDB (a
+  negative value would stop the page). 1.1.2 on non-strict MySQL stored 0 in that case anyway.
+
+## Limits on Resurrection
+- The `changesetting` hook is registered but never handled (as in 1.1.2); it is harmless and kept.
+- After a bite the event adds no links, so the forest ends the event and shows its normal page (as in 1.1.2).
+
+## Original
+The unconverted module and its documentation: [`modules/mushstrength.php`](../../modules/mushstrength.php),
+[`docs/modules/mushstrength.md`](../../docs/modules/mushstrength.md).
