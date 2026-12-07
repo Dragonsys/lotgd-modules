@@ -690,7 +690,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
 | ❌ | 🟢 | 📋 | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |
 | ❌ | 🟢 | 🚧 | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
-| ❌ | 🟢 | 📋 | [Hall of Myths](modules/hallofmyth.md) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
+| ❌ | 🟢 | 🚧 | [Hall of Myths](modules/hallofmyth.md) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
 | ❌ | 🟡 | ❌ | [Heads Hunter](modules/headhunters.md) | An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. |
 | ❌ | 🟢 | 📋 | [Hollow Tree Finds](modules/hollowtreefind.md) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
 | ❌ | 🟢 | 📋 | [Hoodlems](modules/hoodlems.md) | A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one. |
