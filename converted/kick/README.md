@@ -1,0 +1,44 @@
+# Kick Player
+
+`kick.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Adds a "Kick Player" link under Superuser in a player's bio for staff with user-editing rights. The link opens a page
+that explains the action and asks for confirmation; confirming marks the player as logged off and, if the `lock`
+setting is on, also locks their account.
+
+## Installing on Resurrection
+1. Copy `kick.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'kick'` to `resurrection_bundled_modules()` and
+   `'kick' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| lock | Does kicking a player lock their account? | bool | 0 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- `kick_install()` read `$session` without `global` (an undefined variable, fatal on Resurrection); added `global $session`.
+- The bio link now takes the account id from the `biostat` hook's arguments instead of the global `$target`, cast to an integer.
+- The "Kick" confirmation is now a POST form with a one-use action token (`resurrection_content_form()` /
+  `resurrection_consume_action()`) instead of a GET link, because it changes the database.
+- The run page now checks `SU_EDIT_USERS` itself (`check_su_access()`); the original relied only on the bio link.
+- The `UPDATE` uses a bound parameter for the account id instead of pasting it into the SQL.
+- **Behaviour change (bug fix):** the original built `SET loggedin=0 AND locked=1`, which MySQL reads as
+  `loggedin = (0 AND locked=1)`, so the `lock` setting never locked anything. It is now `SET loggedin=0, locked=1`, so
+  with `lock` on the account really is locked.
+
+## Limits on Resurrection
+- Setting `loggedin=0` does not end the player's session; it only marks them offline (as in the original).
+- The page still ends with a village link, though it is reached from a bio.
+
+## Original
+The unconverted module and its documentation: [`modules/kick.php`](../../modules/kick.php),
+[`docs/modules/kick.md`](../../docs/modules/kick.md).
