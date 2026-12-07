@@ -7,6 +7,9 @@
 ## Summary
 A joke re-text of `raceimp`: a male-only monkey race living in the Elf village, with an attack buff based on charm.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered to male characters with at least `mindk` dragon kills (default 5). Home city is the Elf village (`raceelf`) or the capital; the player is moved there.
 - **New day:** permanent "Monkie poop throwing" buff, attack modifier `1 + (1 + monkie) / attack`, where `monkie = round(charm / divide)` capped at `max` (default 5) — up to +6 effective attack (PvP and training).

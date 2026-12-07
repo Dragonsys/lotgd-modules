@@ -7,6 +7,9 @@
 ## Summary
 A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. Good-aligned Draconis are heavily penalized. Other modules (e.g. `racedarkpixie`) use its village.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `alignment` is installed. Also renames race `draconis` to `Draconis` and moves `village-Cecrops` commentary to `village-Draconis`.
 - **Race choice:** offered with at least `mindk` dragon kills (0) and `cost` unspent donation points (0). Choosing it lowers alignment by 5. With `cities`, home city and location become Cecrops. (Unlike similar modules, it does not charge the `cost` points.)

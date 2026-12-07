@@ -7,6 +7,9 @@
 ## Summary
 A German-language Ork race that lives in the Troll village. Orks get a level-scaling attack buff, and with the `alignment` module evil Orks get extra PvP fights while "good" Orks lose one.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered (German text about growing up in servitude). Home city is the Troll village (`racetroll`) or the capital; brand-new characters are moved there.
 - **Setrace:** with `alignment`, the player loses `loss` alignment (default 10) each time the race is chosen.

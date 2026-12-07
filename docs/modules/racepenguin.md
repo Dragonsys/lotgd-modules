@@ -7,6 +7,9 @@
 ## Summary
 A cute Penguin race living in the `icetown` village, plus a premium "Emperor Penguin" variant bought in the Hunter's Lodge for donation points. Penguins carry a permanent "cold" aura that damages enemies each round; Emperors also get an extra forest fight and a free belly-slide to Ice Town.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice (Penguin):** offered once the player has `mindk` dragon kills (default 1). +2 charm when chosen.
 - **Emperor Penguin:** the Lodge shows "Waddle like an Emperor Penguin (`cost` points)" (default 100) to players with enough DKs who have not bought it. Confirming spends the points, sets race "Emperor Penguin" immediately and sets the home city. Afterwards the race page also offers Emperor Penguin (+4 charm when chosen).

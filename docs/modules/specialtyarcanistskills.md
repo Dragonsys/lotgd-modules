@@ -7,6 +7,9 @@
 ## Summary
 A spellcaster specialty (code `AS`) with four combat skills, including dragon-form transformations, plus a book in Lonny's Castle library that raises the skill. Available from 0 DKs by default.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code PS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty, at least `mindk` dragon kills and at least `cost` unspent donation points. Choosing it adds `cost` to `donationspent`.
 - **Fight skills** (cost in use points):

@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge item bought with donation points: a dead player can drink it in the Shades to come back to life with a fresh new day.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Lodge item whose purpose is an extra full new day from the Shades. Details: Same as revive: newday.php gives one new day per game day only, lib/newday_daily.php:126-131 and 193-199. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Lodge:** "Revival Potion (N points)" costs `serumcost` donation points (default 100). A player can carry only one.
 - **Shades:** if the player owns one, "Use Revival Potion" appears. Using it consumes the potion and sends the player to `newday.php`, which gives them a full new day.

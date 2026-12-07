@@ -7,6 +7,9 @@
 ## Summary
 A Lodge item meant to cost donation points: during a fight the player reads the scroll to escape to the village, at the cost of a charm point. Because of missing `global $session` lines it costs nothing.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The escape scroll is a fight action; core fights never show module fight links. Details: fightnav-specialties is not called in forest fights (lib/fightnav.php:8-11, 50-54; lib/forest_combat.php:62-71 fixed forms); dragon uses resurrection_dragon_forms (lib/dragon_combat.php:44-63); PvP/graveyard refuse extra actions (pvp.php:48-51, graveyard.php:5-10). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Lodge:** "Scroll of Escape (N Points each)" link; each purchase adds a scroll.
 - **In fights:** while the player owns scrolls, the fight navigation shows "Scroll of Escape (N Left)", linking to `village.php?eventhandler=module-scrollofescape`.

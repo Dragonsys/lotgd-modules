@@ -7,6 +7,9 @@
 ## Summary
 A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. It has a defense bonus and gem finds, but a gold formula bug multiplies forest gold by 230. Do not enable without fixing it.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racehuman` is installed.
 - **Race choice:** offered only to female characters with at least `mindk` dragon kills (default 50). The intro text still talks about "Succubi". With `cities`, home city and location become the Human village (capital if inactive).

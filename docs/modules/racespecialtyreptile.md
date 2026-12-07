@@ -7,6 +7,9 @@
 ## Summary
 A combined race and specialty: a Reptile race with its own city (Sslyther) and stable, plus a "Reptile Powers" specialty only Reptiles may take, split into magic, melee and ranged sub-schools. It is also written as a template for making other race/specialty pairs (see `racespecialtylion`). The in-combat specialty skills never appear because of a bug (see Notes).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race and a new specialty; new day refuses both. Details: Sets a new race and specialty code; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll, and specialty must be DA/MP/TS (same lines). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race:** offered to players with at least `dklimit` dragon kills (default 3). Reptiles get +1 forest fight every new day. Home city is the module's own village (`villagename`, default Sslyther); new characters start there.
 - **Village:** with `cities` active, travel links ("Safer Travel" from the capital, "More Dangerous Travel" from elsewhere, superuser link), custom village text, clock/calendar lines, renamed navs ("The Modern Horrors", "Ale Soaked Pit", etc.), its own commentary section, and an always-available stable ("The Snake Pit", owner `stableowner`) with fully replaced stable texts. Listed as a stable location.

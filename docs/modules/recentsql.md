@@ -6,6 +6,9 @@
 ## Summary
 An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds history/favourites to the Raw SQL page, which Resurrection removed. Details: rawsql.php is removed (404), docs/CHANGES-FROM-1.1.2.md:18; its hooks rawsql-execsql/execphp/modsql/modphp never fire, docs/MODULE-AUTHOR-GUIDE.md:598-599; no rawsql.php in core root. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 On `rawsql.php` (available only to admins with raw SQL access):
 - Every executed SQL or PHP statement is added to that admin's recent list (max `max_history`, default 10; duplicates removed).

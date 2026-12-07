@@ -7,6 +7,9 @@
 ## Summary
 A donator race bought in the Hunter's Lodge. Dragon Riders fight with a fire-breathing dragon minion and a defense bonus, and live in the Elf village. Newer version of `racedrider`; enable only one.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Buying (Lodge):** players who have not bought it see "Acquire Dragon Rider blood (N points)". With at least `cost` (100) unspent points, confirming spends them, sets `bought` and changes the race immediately.
 - **Race choice:** once bought, offered at every race selection. Home city is the Elf village (capital if `raceelf` is inactive); new characters (age 0) are moved there.

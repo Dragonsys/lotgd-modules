@@ -6,6 +6,9 @@
 ## Summary
 A joke specialty whose powers summon attacking chickens. Optionally only selectable after a minimum number of dragon kills and during a full moon.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code CM); core accepts only DA/MP/TS from the bundled modules. Details: (S): code CM is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Shown on the new-day specialty choice as "Working on a farm with a lot of chickens (Chicken Mage)", code `CM`, only if the player has at least `mindks` dragon kills.
 - If `reqmoons` is on and the `moons` module is active, it is only offered when at least one enabled moon is full (its position between 50% and 62% of its cycle). If `moons` is not active, the moon check is skipped.

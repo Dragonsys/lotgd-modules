@@ -7,6 +7,9 @@
 ## Summary
 A charm/seduction specialty (code `SE`). Free within a dragon-kill range (22–41 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code SE); core accepts only DA/MP/TS from the bundled modules. Details: (S): code SE is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
 - **Lodge purchase:** outside the range the Lodge shows "Study Seductive Skills (`cost` points)"; accepting sets the specialty, spends `cost` points and sets `bought`, which expires after `dklast` dragon kills.

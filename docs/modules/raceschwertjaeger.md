@@ -7,6 +7,9 @@
 ## Summary
 A German-language player race ("sword hunters") with its own village, Khorinis. It gives attack and defence bonuses and can optionally cost donation points to pick. Several of the advertised perks (extra gems, less gold) are not actually hooked up.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen when the player has at least `mindk` dragon kills (default 0) and at least `cost` unspent donation points (default 0). Choosing it deducts `cost` donation points.
 - **Own village** (`villagename`, default Khorinis) when `cities` is active: travel links from the capital ("Safer Travel") and other cities ("More Dangerous Travel"), a superuser travel link, custom German village text, clock, calendar line and newest-player line, and its own commentary section `village-Schwertjaeger`. New characters start there and become its newest resident.

@@ -7,6 +7,9 @@
 ## Summary
 A vain human offshoot race that lives in the human city. Adonys gain charm every day but lose the same number of forest fights, and take less damage in battle.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at race selection once the player has `mindk` dragon kills. Choosing it sets the player's home city to the racehuman village (via the cities module, if active). New characters are moved there and recorded as the city's newest player.
 - **Newday:**

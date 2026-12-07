@@ -7,6 +7,9 @@
 ## Summary
 A high-level specialty ("Summon Mythical Creatures") available only after `mindk` dragon kills (default 100). Its skills are very strong and, because of a bug, never use up any points.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty ("CA", Summon Mythical Creatures); new day refuses any specialty but DA/MP/TS. Details: castellan.php:69 sets `$spec = "CA"` and offers it via choose-specialty / newday.php?setspecialty=CA. Core: lib/newday_daily.php:96-97 `resurrection_newday_validate()` throws "Invalid bundled identity" unless specialty is DA/MP/TS; lib/specialty_onboarding.php:14 maps only the three bundled specialty modules. A player who picks it can no longer get a new day. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - On new day, players with at least `mindk` dragon kills and no specialty can choose Castellan.
 - Skill levels: each specialty increment adds a skill level; every 3 levels gives an extra daily use. Daily uses = skill ÷ 3, plus the server's specialty bonus for Castellan players.

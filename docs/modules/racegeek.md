@@ -7,6 +7,9 @@
 ## Summary
 A joke computer-geek race with a defense bonus and its own village, "Program Files". A copy of the Toki (`racebunny`) template, with the same unregistered gem/gold hooks. The village text includes adult references ("booze and porn sites").
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (0) and `cost` unspent donation points (0); choosing it deducts `cost`. With `cities`, home city and location become Program Files.
 - **Combat buff "Binary Field"** (each new day, permanent, PvP and training): defense +2+floor(level/5).

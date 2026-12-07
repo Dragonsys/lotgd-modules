@@ -7,6 +7,9 @@
 ## Summary
 A mind-over-matter specialty (code `TK`) built from the core Dark Arts module, available to everyone. Its uninstall routine wipes the wrong specialty.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code TK); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97 throws "Invalid bundled identity" for any specialty other than DA/MP/TS; lib/specialty_onboarding.php:13-21 offers only the three bundled specialty modules, and lib/specialty_combat.php:58-62 has combat skills only for DA/MP/TS. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** always offered at new day.
 - **Fight skills:**

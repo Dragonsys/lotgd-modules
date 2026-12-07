@@ -7,6 +7,9 @@
 ## Summary
 A monk race living in the Troll village, built from the core Felyne code. It has a defense bonus and a chance to recharge Monk specialty uses after forest fights. Its uninstall wrongly resets all Felyne players (see Notes).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racetroll` is installed.
 - **Race choice:** offered with at least `mindk` dragon kills (0). Home city is the Troll village (capital if inactive); new characters (age 0) are moved there.

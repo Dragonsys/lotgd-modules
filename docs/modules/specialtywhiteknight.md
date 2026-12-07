@@ -7,6 +7,9 @@
 ## Summary
 A holy-knight specialty (code `WK`) for good-aligned players, with healing and strong buff skills. Gated by alignment, dragon kills and donation points; raises alignment every day.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WK); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player's alignment pref (from the alignment module) is at least `alignment`, they have `mindk` dragon kills and `cost` unspent donation points.
 - **Fight skills:**

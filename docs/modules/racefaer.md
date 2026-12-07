@@ -7,6 +7,9 @@
 ## Summary
 A female-only race living in the Elf village, with a defense bonus that grows with the player's charm (capped). Unlocked after a few dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `raceelf` is installed.
 - **Race choice:** offered to female characters with at least `mindk` dragon kills (default 5). With `cities`, home city and location become the Elf village (capital if inactive).

@@ -7,6 +7,9 @@
 ## Summary
 The Byrd race (pet Hawk minion, more attack, less defense) with its own treetop village, Neergreve, and a temple where players buy short attack buffs. Same race as `racebyrd`, which instead lives in the Elf village; enable only one of the two.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (default 3). With `cities`, home city becomes Neergreve; new characters (age 0) are moved there.
 - **Combat:** identical to `racebyrd` — each new day a permanent "Byrd's Hawk" buff (minion hitting 0 to 1+ceil(level/3), attack ×1.2, defense ×0.85, enemies deal 10% more damage); in PvP the defender's Hawk attacks the attacker and the defender gets +20% attack, −15% defense, −10% HP (stripped after PvP).

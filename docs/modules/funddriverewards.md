@@ -6,6 +6,9 @@
 ## Summary
 Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Rewards depend on funddrive's donation percentage, which can never rise without payments. Details: Requires funddrive (funddriverewards.php:23-24) and reads its `funddrive_getpercent` hook (funddriverewards.php:41). funddrive is incompatible for a core reason (no payments recorded: CHANGES-FROM-1.1.2.md:19, no `paylog` insert anywhere in core), so the fund-drive target is never reached by real donations. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **New day** (if `giveff`): when the fund drive percent is at least `ffstartat`, every player gets 1 extra forest fight per `ffperpct` percent above that point (rounded up), up to `maxff`. Shown as "funddriverewards: N" in the turn breakdown. The explanation is printed on every new day, even when 0 fights are given.
 - **Healer** (if `giveheal`): above `healstartat` percent, healing cost is reduced by `healperpct` percent per percent above that point, up to `maxheal` percent. The explanation is printed at the healer.

@@ -7,6 +7,9 @@
 ## Summary
 Lets admins add their own petition status categories (for example per staff member) to the petition viewer.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds custom petition statuses; core's status list is fixed, it never fires petition-status and it refuses unknown statuses. Details: Only hook is `petition-status`, which core never fires (not in any core `modulehook()`). The statuses are a const list in `lib/petition_status.php:9-18`, used by `viewpetition.php:31`, and a posted status outside it is refused with "Invalid petition status." (`viewpetition.php:44-46`). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - When `categories` is set, the petition status list becomes: Top Level, Escalated, Unhandled, then the custom categories (status numbers 50, 51, ...), then In-Progress, Bug, Awaiting Points, Informational, Closed.
 - Staff can then move petitions into these categories in the core petition viewer.

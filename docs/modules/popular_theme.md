@@ -7,6 +7,9 @@
 ## Summary
 A small superuser report listing every installed template (theme) and which players use it. Harmless and read-only apart from recording each player's theme.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Reports which skin each player uses; core has one template, skins and the template cookie are removed. Details: Records the template cookie at login/logout and lists `templates/*.htm`. Core always loads `resurrection.htm` (`lib/template.php:37`, `lib/pageparts.php:845-852`), and nothing reads or sets the `template` cookie (`docs/CHANGES-FROM-1.1.2.md`, Phase 5 task 15). Only one template ships, so the report shows nothing useful. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Because the chosen theme lives in a browser cookie, the module copies it into a player pref (`skin`) every time a player logs in or out. If the session has no template, the server default (`defaultskin`, normally `jade.htm`) is recorded.
 - Grotto: **Mechanics > Popular Player Themes** opens a table of all `templates/*.htm` files, sorted by name, with a count and the names of players whose recorded theme matches. The footer row shows how many unlocked accounts have not logged in or out since install.

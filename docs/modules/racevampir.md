@@ -7,6 +7,9 @@
 ## Summary
 A German-language Vampire race from the "Fertigkeiten" (skills) package. Vampires wake each day with extra hit points and a bloodlust combat buff that lasts a random number of rounds; once it wears off they fight slightly worse for the rest of the day. Good alignment hurts them. The code uses PHP syntax removed in PHP 8.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** players below `mindk` dragon kills (default 35) see a description saying the race unlocks later; others can pick it. Home city is the `racehuman` village; new characters start there and become its newest resident.
 - **Every new day:**

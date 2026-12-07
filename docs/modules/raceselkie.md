@@ -7,6 +7,9 @@
 ## Summary
 A rare water-fey race that only unlocks for experienced Elf or Human players skilled in Mystical Powers. Selkies are weaker fighters but gain charm and extra Mystical Powers skill. A bug in the new-day code changes every Selkie's marriage on each new day, so this module should not be enabled without fixing it.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Unlocking:** at each dragon kill (`header-dragon`), `naturepotential` is set if the player is an Elf or Human with Mystical Powers skill (`specialtymysticpower` pref `skill`) of 16 or more, or is already a Selkie; otherwise it is cleared.
 - **Race choice:** shown only with `naturepotential` and at least `mindk` dragon kills (default 10). Home city is the `raceelf` village.

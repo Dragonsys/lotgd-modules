@@ -7,6 +7,9 @@
 ## Summary
 A Samurai race living in the Human village, with a defense buff, frequent gem finds that also raise attack permanently, and almost no mine deaths. A missing setting makes Samurai earn ten times normal creature gold, so it is badly unbalanced as shipped.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 0). Home city is the Human village (`racehuman`) or the capital; brand-new characters are moved there.
 - **New day:** "Samurai Tanto" buff for 200 rounds: `+3 + floor(level/5)` defense, but enemy damage ×1.4 (PvP and training).

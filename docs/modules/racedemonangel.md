@@ -7,6 +7,9 @@
 ## Summary
 A donator-only race bought in the Hunter's Lodge. Demonic Angels get a damaging magic minion and a defense bonus, and live in the `towndonate` donator town.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Buying (Lodge):** players whose lifetime donation points are at least `requiredpoints` (1000) and who have not bought it see "Acquire Demon and Angel blood (N points)". Confirming costs `cost` (100) spendable points, sets `bought` and changes the player's race immediately.
 - **Race choice:** once bought, the race is offered at every race selection (e.g. after a dragon kill). Home city is the `towndonate` village (capital if inactive); new characters (age 0) are moved there.

@@ -7,6 +7,9 @@
 ## Summary
 An assassin-style martial specialty (code `HT`) with enemy-weakening skills. Available from 25 dragon kills by default. Balanced and cleanly written apart from swapped nav labels.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code HT); core accepts only DA/MP/TS from the bundled modules. Details: (S): code HT is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty, at least `mindk` dragon kills and `cost` unspent points.
 - **Fight skills** (cost in use points, all 5 rounds; nav labels for 2 and 3 are swapped, see Notes):

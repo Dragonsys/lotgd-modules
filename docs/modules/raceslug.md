@@ -7,6 +7,9 @@
 ## Summary
 A joke player race that lives in the human city. Slugs regenerate a little health each round and sometimes find extra gold, but take slightly more damage. The race selection text is broken.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 0). Home city is the `racehuman` village; new characters with `cities` start there.
 - **Combat buff "Slug Healing"** (every new day, permanent, PvP and training): regenerates about 1 HP per round (formula 1 + (2+floor(level/5))/defence); enemies deal ×1.05 damage.

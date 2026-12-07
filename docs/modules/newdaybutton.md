@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge item bought with donation points that adds a "Get Newday" link in the village and the Shades, giving the player instant new days up to a limit.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Lodge perk giving instant new days on demand; core allows one new day per game day. Details: Adds "Get Newday" links to `newday.php` in village/shades (`newdaybutton.php:58,65`). Refused by `resurrection_newday_eligible()` (`lib/newday_daily.php:126-131`, refusal at `:193-199`). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Lodge: "Buy The Newday Button (N points)" for `cost` points. If the player has enough available points and does not own it, they can confirm; points are added to `donationspent` and `hasbutton` is set.
 - Owners see "Get Newday" (a direct link to `newday.php`) in the village and the Shades while `buttonuse` <= `times`.

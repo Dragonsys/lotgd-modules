@@ -7,6 +7,9 @@
 ## Summary
 A bird-folk race with a large defense bonus and its own village, Cliff Side. The author's first module; it has a bug that changes every village's chat section (see Notes) and should be fixed before use.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (default 0) and `cost` unspent donation points (default 0); choosing it deducts `cost` points. With `cities`, home city and location become Cliff Side.
 - **Combat buff "Sharp Claws"** (each new day, permanent, PvP and training): defense +2+floor(level/2).

@@ -7,6 +7,9 @@
 ## Summary
 The original, free version of the Dragon Rider race (living in the Elf village). It has severe balance bugs: forest gold ×10 and a frequent bonus that permanently raises attack. Superseded by the donator version `racedragonr`; enable only one, and preferably not this one without fixes.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (0). Home city is the Elf village (capital if `raceelf` is inactive); new characters (age 0) are moved there.
 - **Combat buff "Dragon Help"** (each new day, 200 rounds, PvP and training): defense +3+floor(level/5), enemies deal 40% more damage.

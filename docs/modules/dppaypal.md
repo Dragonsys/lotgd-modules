@@ -7,6 +7,9 @@
 ## Summary
 Adds an extra PayPal donation button to the page footer. The recipient account and payment callback are hardcoded to the DragonPrime developers, so as shipped the money does not go to your server.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a PayPal donate button; payments are disabled and the PayPal area is always emptied. Details: Writes into the footer's {paypal} slot, which lib/pageparts.php:301-304 replaces with ''; PayPal/payment handling removed (docs/CHANGES-FROM-1.1.2.md:19). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - On every page, adds a PayPal "Donate" form to the footer's PayPal area, with the character name as item name and `login:host/URI` as item number, in USD, using the image `modules/dppaypal/paypal.gif`.
 

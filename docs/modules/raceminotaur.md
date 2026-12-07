@@ -7,6 +7,9 @@
 ## Summary
 A male-only, fully configurable "levelling" race from Thanatos's RacePack (same code as `raceharpy` and `raceorc`). Defaults: +5 forest fights, +2 PvP fights and +100 hit points every day, attack ×1.8, defense ×1.3, enemy damage ×0.9, no mine deaths. The race gains levels from battle wins, and the per-level gold bonus grows very large.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered to male characters with at least `dk_req` dragon kills (default 4), if the player's `race_on` pref is set (default yes). Text: "Deep in the Underground Labyrinth of <start village>, home to the fierce Minotaur".
 - **Setrace:** with `cities`, sets the home city to `startloc`; brand-new characters are moved there.

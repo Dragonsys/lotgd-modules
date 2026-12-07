@@ -7,6 +7,9 @@
 ## Summary
 A player race of Giants with extra hit points and attack that grows with level, plus their own village (Elbaf by default) when `cities` is active. Giants die in the mine very often by default.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered on the race selection page. Choosing it sets the `cities` home city to the giant village; brand-new characters start there and become the village's "newest" resident.
 - **Buff:** each new day a permanent "Giantish Endurance" buff gives +10 max hit points (works in PvP and training).

@@ -6,6 +6,9 @@
 ## Summary
 A premium player race bought with donator points in the Hunter's Lodge. Storm Giants hit enemies with a boulder every round and get extra defence.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Purchase:** the Lodge shows "Acquire Storm Giant blood (N points)" (`cost`, default 100) until bought. With enough unspent points the player confirms; the points are spent, `bought` is set and the player's race is changed to Storm Giant at once. After that, Storm Giant appears on the race choice screen for that player (e.g. after a dragon kill).
 - **Home city:** the `racedwarf` village (main village if `racedwarf` is inactive); new characters start there with `cities`.

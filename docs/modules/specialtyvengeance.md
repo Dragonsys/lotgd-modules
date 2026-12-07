@@ -7,6 +7,9 @@
 ## Summary
 A forest-magic revenge specialty (code `VN`) for a survivor of a dragon attack, with four skills. Optionally gated by dragon kills and donation points.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code VN); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97 ("Invalid bundled identity"); lib/specialty_onboarding.php:13-21 (choices only DA/MP/TS from bundled modules); lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` dragon kills and `cost` unspent donation points (nothing is spent).
 - **Fight skills:**

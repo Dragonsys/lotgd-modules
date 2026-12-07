@@ -7,6 +7,9 @@
 ## Summary
 A dark variant of the core Felyne (cat) race with a defense bonus. Much of the module is unfinished: the village, gem bonus and gold loss do not work, and the race name contains a colour code. Not recommended without fixes.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (default 3). The intro text is cut off and prints "In the city of 1, your race of Dark Felynes, ".
 - **Home city:** always the capital (it looks for a module named "raceDakar Si", which does not exist). New characters (age 0) are moved there.

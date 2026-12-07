@@ -7,6 +7,9 @@
 ## Summary
 A sneaky Halfling race meant to live in the Gnome village: +30% creature gold, a defense buff, thief specialty, and fewer PvP fights. A bug sets the player's location and home city to an empty value on race selection.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 7) and `cost` unspent donation points (checked, not spent).
 - **Setrace:** sets specialty to 3 (Thieving Skills in core), lowers max hit points by 20/15/10 if above 200/150/100, and (with `cities`) sets home city and location.

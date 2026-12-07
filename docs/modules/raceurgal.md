@@ -7,6 +7,9 @@
 ## Summary
 A player race based on the Urgals of the Inheritance books, with its own fire-and-brimstone village (Orthiad). Urgals get a small defence bonus. It is an edit of an older "Fiend" race module and still carries some leftovers from it.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 0). On choosing, home city is set to the Urgal village; new characters become its newest resident.
 - **Combat buff "Urgal Awareness"** (every new day, permanent, PvP and training): defence increased by about 1+floor(level/5).

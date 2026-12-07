@@ -7,6 +7,9 @@
 ## Summary
 A basic stealth/assassin specialty (code `NI`) with four combat skills, available to everyone with no restrictions.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code NI); core accepts only DA/MP/TS from the bundled modules. Details: (S): code NI is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** always offered on the new-day specialty screen.
 - **Fight skills** (all 5 rounds):

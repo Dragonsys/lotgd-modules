@@ -7,6 +7,9 @@
 ## Summary
 A forest event ("a strange light") that can temporarily transform the player into a special race (default "Ice Lizard") for a number of days, with its own combat skill and aura buffs. It cannot be picked at race selection. Has a bug that can remove the Forest link from the capital (see Notes).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Turns the player into a temporary race (Ice Lizard); new day refuses that race. Details: The event sets accounts.race to a non-bundled race; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Forest event** (weight 100): the player sees a strange light (players already of this race just walk on).
   - **Get away:** roll 1–22 — usually nothing (7/22) or a dodged missile (4/22); 1/22 a 30-round strong aura, 1/22 a 60-round weak aura; 6/22 frozen: lose 1–5 turns and 10–50% of current HP; 1/22 a 50-round "Frost Curse" (−10% attack/defense, enemies +10%); 2/22 scared by a magic mushroom: −1 charm and a news item.

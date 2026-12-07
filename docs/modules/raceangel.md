@@ -7,6 +7,9 @@
 ## Summary
 A high-level "good" player race with a defense bonus and its own cloud village, Sidhielar. Only players with enough dragon kills and good alignment can pick it. Companion to `racedemon`.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered when the player has at least `mindk` dragon kills (default 18) and their `alignment` pref is above the alignment module's `goodalign` setting.
 - **Home city:** with `cities`, the home city becomes the Angel village; brand-new characters (age 0) are also moved there.

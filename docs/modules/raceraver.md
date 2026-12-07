@@ -7,6 +7,9 @@
 ## Summary
 A copy of `racelycan` re-themed as party-going Ravers living in the Goth village. It inherits the Lycan's bugs (about ×4 attack, alignment loss for every player) and adds a crash: its new-day code calls a function from `raceLycan`.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 50). Home city is the `racegoth` village (or the capital); the player is moved there.
 - **New day (all players):** if `alignment` is active, every player loses `alignment-loss` alignment (default 1).

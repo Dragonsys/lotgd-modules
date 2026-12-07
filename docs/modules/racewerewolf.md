@@ -7,6 +7,9 @@
 ## Summary
 A temporary race: Humans who have been infected (by the `rabidwerewolf` forest event) may turn into Werewolves on a full-moon new day. They stay Werewolves for a set number of game days with a strong attack buff, optionally with a bounty on their head, then turn back into Humans.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Turns infected Humans into a Werewolf race; new day refuses that race. Details: Sets accounts.race to Werewolf for days at a time; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Not offered on the race choice screen. A Human whose `cantransform` pref is set (by `rabidwerewolf`) has a 1-in-3 chance each new day of transforming when the moons are "full" (only one moon enabled and it is full, or at least two moons full; a moon counts as full when its position is below 62% of its cycle). Transforming clears `cantransform` and posts a news item.
 - **While a Werewolf** (each new day):

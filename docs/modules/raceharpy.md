@@ -7,6 +7,9 @@
 ## Summary
 A female-only, fully configurable "levelling" race from Thanatos's RacePack (siblings: `raceminotaur`, `raceorc`). With default settings it is very strong: +10 forest fights and +70 hit points every day, attack ×1.9, defense ×1.5, enemy damage ×0.7, creature gold ×1.4, and no mine deaths. The race also gains levels from battle wins that raise these bonuses further.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered to female characters with at least `dk_req` dragon kills (default 0), and only if the player's `race_on` pref is set (default yes). Text: "High on cliffs of <start village>, home to the lethal Harpy."
 - **Setrace:** with `cities`, sets the home city to `startloc`; brand-new characters are moved there.

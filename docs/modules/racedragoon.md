@@ -7,6 +7,9 @@
 ## Summary
 A donator race bought in the Hunter's Lodge and usable after enough dragon kills. Dragoons get an attack bonus and more often avoid being ambushed, but their dragon blood burns them for a few HP each round.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Buying (Lodge):** players who have not bought it see "Acquire the secrets of Dragoon (N points)". With `cost` (1000) unspent points, confirming spends them and sets `bought`. If the player already has `mindk` (15) dragon kills the race changes immediately; otherwise it becomes available once they reach that many.
 - **Race choice:** offered when bought and the player has at least `mindk` dragon kills. Home city: see Notes (normally the capital). New characters (age 0) are moved there.

@@ -7,6 +7,9 @@
 ## Summary
 A demonic specialty (code `DP`) that summons daemons and lowers the player's alignment when chosen and every day after. Free to choose within a dragon-kill range (9–28 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code DP); core accepts only DA/MP/TS from the bundled modules. Details: (S): code DP is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it. When chosen there, alignment drops by `loss` (40) if the alignment module is active.
 - **Lodge purchase:** outside the DK range the Lodge shows "Study Daemonic Powers (`cost` points)". J. C. Petersen checks points and that it is not already bought; the potion sets the specialty immediately, spends `cost` points and sets `bought`. After `dklast` dragon kills `bought` is cleared. (The alignment loss does not apply to a Lodge purchase, since `set-specialty` is not run.)

@@ -7,6 +7,9 @@
 ## Summary
 An old (0.9.8-era) German-language lizard-folk race ("Echse", from LoGD ext GER) with its own underground cave city, Zachazzas, and a "Zoo" stable. Its only bonus is +1 permanent max HP.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered (German text about hatching from an egg in a hole in the wasteland). Race name stored as "Echse". Sets the `cities` home city and moves the player there.
 - **Setrace:** +1 max hit point each time the race is chosen.

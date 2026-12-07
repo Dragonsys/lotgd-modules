@@ -7,6 +7,9 @@
 ## Summary
 An unarmed Monk specialty (code `MN`). Monks fight with fists and a T-shirt: every fight, the module strips their weapon and armour and recalculates attack and defence from level and dragon points. Monks also find less gold. The file uses PHP's short open tag and `each()`, so it fails on many modern setups.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code MN); core accepts only DA/MP/TS from the bundled modules. Details: (S): code MN is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty, at least `mindk` dragon kills and total donation points of at least `cost` (nothing is charged). Choosing it gives +1 attack and +1 defence (overwritten at the next fight).
 - **Every fight (Monks only):** when the fight nav is built, armour is set to "T-Shirt" and weapon to "Fists", weapon/armour damage, defence and resale values are zeroed, and attack and defence are reset to level x 2 plus the attack/defence dragon points spent. Any other permanent attack/defence bonuses are lost.

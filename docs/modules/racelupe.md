@@ -7,6 +7,9 @@
 ## Summary
 A wolf-folk race with a tribal encampment village (Thundarulf), a short daily ancestral-spirits combat buff, and an optional "spirit ride" that teleports the player home at the cost of all HP and turns.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered. Sets the `cities` home city and moves the player there.
 - **New day:** "Ancestral Spirits" buff, attack and defense ×1.4 for 5 rounds (survives new day). The turn breakdown shows "Race (Lupine): 1" but no turn is added.

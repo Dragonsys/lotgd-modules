@@ -7,6 +7,9 @@
 ## Summary
 An evil undead race that lives in the Vampire city. Liches are physically weak (less defense, take more damage) but gain an extra specialty level every time they beat their trainer.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 10) and `cost` unspent donation points (checked, not spent). Home city is the Vampire village (`racevampire`) or the capital; the player is moved there.
 - **Setrace:** -5 alignment (if `alignment` is active) each time the race is chosen.

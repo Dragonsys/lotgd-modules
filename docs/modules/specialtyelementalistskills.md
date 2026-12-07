@@ -7,6 +7,9 @@
 ## Summary
 An elemental-summoning specialty (code `EL`). Free to choose within a dragon-kill range (38–57 by default). It is meant to be buyable in the Hunter's Lodge outside that range, but the Lodge link points at a misspelled module name and does not work.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code EL); core accepts only DA/MP/TS from the bundled modules. Details: (S): code EL is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
 - **Lodge purchase (broken):** the Lodge shows "Study Elementalist Skills (`cost` points)", but it links to `module=specialtyselementalist`, which does not exist. The run code itself (J. C. Petersen, points check, potion sets specialty, spends `cost`, sets `bought`, expires after `dklast` DKs) matches the other DaveS specialties.

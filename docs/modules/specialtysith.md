@@ -7,6 +7,9 @@
 ## Summary
 A Star Wars "dark side of the Force" specialty (code `FS`) with four Force powers. Can optionally keep skill levels across dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code FS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code FS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has at least `mindk` dragon kills and `cost` unspent donation points. No points are actually spent.
 - **Fight skills:**

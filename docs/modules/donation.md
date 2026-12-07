@@ -7,6 +7,9 @@
 ## Summary
 Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Donation-goal bar and perks read PayPal income, which Resurrection never records. Details: Totals come from the paylog table filled by payment.php, which is removed (docs/CHANGES-FROM-1.1.2.md:19, payments disabled); its bar goes into the {paypal} area, which page_footer() always empties (lib/pageparts.php:301-304). The goal is never reached, so no perks. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Footer**: under the PayPal links, shows `donatetext`, the goal amount (if `show_goal`), a coloured progress bar, the percentage (if `use_precent`), and the dollar amount received this month (if `show_current`). The total is this calendar month's sum of `amount − txfee` from the core `paylog` table, compared with `need`.
 - **Rewards once the goal is reached** (for all players, donors or not):

@@ -7,6 +7,9 @@
 ## Summary
 Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. Intended for ad-free skins for supporters.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Sells access to "donator" skins; Resurrection has one template and no skin choice. Details: lib/template.php:35-36: skins and skin selection are gone (only templates/resurrection.htm exists; cookie and defaultskin are not read), so there is no skin to restrict or sell. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Lodge**: "Donator-Only Skins" nav (hidden once the player has permanent access). Options:
   - Permanent access for `buyingpoints` (1000) donation points; free for players whose lifetime donation points are at least `freebiepoints` (5000).

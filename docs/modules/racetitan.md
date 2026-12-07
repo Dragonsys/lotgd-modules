@@ -7,6 +7,9 @@
 ## Summary
 A half-god player race with its own city, Promethopolis, whose daily bonuses depend on the player's alignment (from the `alignment` module). Good Titans get extra hit points and forest fights; neutral or evil Titans get an attack penalty.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills and `cost` unspent donation points (both default 0). Note that, unlike similar modules, the donation cost is only a threshold and is never deducted.
 - On choosing: +5 alignment (`align("5")`), home city set to the Titan village, and new characters become its newest resident.

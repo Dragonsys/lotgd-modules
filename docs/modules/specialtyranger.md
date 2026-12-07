@@ -7,6 +7,9 @@
 ## Summary
 A nature specialty (code `RS`, "Ranger Senses") with animal and plant skills. Free within a dragon-kill range (4–23 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code RS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code RS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
 - **Lodge purchase:** outside the range the Lodge shows "Study Ranger (`cost` points)". Accepting sets the specialty immediately, spends `cost` points and sets `bought`; it expires after `dklast` dragon kills.

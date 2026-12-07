@@ -7,6 +7,9 @@
 ## Summary
 A neutral-knight specialty (code `GK`) restricted to players with middling alignment, part of a set with the White and Black Knights. Its skills are strong (10-round x2–x3 boosts, one making the enemy unable to attack).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code GK); core accepts only DA/MP/TS from the bundled modules. Details: (S): code GK is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty whose `alignment` pref is strictly between `lowalignment` and `highalignment`, with at least `mindk` dragon kills and `cost` unspent points. On choosing, alignment is raised by `gain` (if the alignment module is active).
 - **Fight skills** (cost in use points):
