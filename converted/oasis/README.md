@@ -1,0 +1,36 @@
+# oasis
+
+`oasis.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A graveyard event: the dead player finds an oasis, where a sprite offers gold, gems or wisdom. Asking for gold or
+gems angers her, and the player's soul points and grave fights drop to 0. Asking for wisdom gives two of three gifts
+(one time in four all three): 2-4 gems, 300-1500 gold, and a "Continue" link to `newday.php` ("A new life").
+
+## Installing on Resurrection
+1. Copy `oasis.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'oasis'` to `resurrection_bundled_modules()` and
+   `'oasis' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` and the blank lines after it at the end of the file (they were sent as output).
+
+## Limits on Resurrection
+- **The "A new life" gift does nothing here.** In 1.1.2 a visit to `newday.php` gave a full new day (and brought the
+  dead player back) at any time. Resurrection's `newday.php` gives a new day only once per game day, through its own
+  POST form; when the day's new day is already done it says "Your normal New Day is already complete for this game
+  day" and offers Continue. The link is kept as it was (it is harmless), so the gold and gem gifts work and the third
+  gift is only text. A core change would be needed to grant a free new day, which is outside these rules.
+- The event's choices stay GET links, as the bundled events' do.
+
+## Original
+The unconverted module and its documentation: [`modules/oasis.php`](../../modules/oasis.php),
+[`docs/modules/oasis.md`](../../docs/modules/oasis.md).
