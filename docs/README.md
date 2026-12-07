@@ -805,7 +805,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Easter Egg](modules/easteregg.md) | A forest special where the player finds a painted egg. |
+| ❌ | 🟢 | 🚧 | [Easter Egg](modules/easteregg.md) | A forest special where the player finds a painted egg. |
 
 ## Forums
 

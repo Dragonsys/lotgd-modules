@@ -1,0 +1,48 @@
+# Easter Egg
+
+`easteregg.php` · **Category:** Forest Specials - Holiday · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event in which the player finds a brightly painted egg and may pick it up or leave it. During the configured
+Easter window (`daystart` to `daystart` + `daylasts`) picking it up pays: 1 in 10 the egg breaks and holds `findgem`
+gems, otherwise the Easter Bunny thanks the player with `mingold`–`maxgold` gold. Outside the window it is just a painted
+egg. The event can turn up all year; only the reward is limited to the window.
+
+## Installing on Resurrection
+1. Copy `easteregg.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'easteregg'` to `resurrection_bundled_modules()` and
+   `'easteregg' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| daystart | string | What day is Easter this year (a date and time such as `2006-04-16 00:00:00`) | 2006-04-16 00:00:00 |
+| daylasts | string | How long the event lasts (such as `24 hours` or `2 days`) | 24 hours |
+| mingold | range 5–100, step 5 | Min gold the Easter bunny pays | 25 |
+| maxgold | range 25–500, step 25 | Max gold the Easter bunny pays | 100 |
+| findgem | range 1–100, step 1 | Gems found on the rare (10%) outcome | 1 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- `daystart` was a `dayrange` setting and `daylasts` a `datelength` setting; Resurrection supports neither, and either
+  would make the module unconfigurable. Both are now `string` settings with the same defaults, and their labels say
+  what to type. They are read exactly as before (`strtotime()`).
+- `mingold`, `maxgold` and `findgem` are read as integers, and the gold roll is an integer (an empty setting would
+  otherwise be a PHP 8 TypeError in `e_rand()`, and `e_rand()` can return a float).
+- If `daystart` cannot be read as a date, the egg simply has no reward (the original reached the same result by
+  passing `false` on into `strtotime()`).
+
+## Limits on Resurrection
+- As in the original, the event fires all year at chance 100 and `daystart` must be set by hand each year; deactivate
+  the module outside Easter if you do not want the empty egg showing up.
+
+## Original
+The unconverted module and its documentation: [`modules/easteregg.php`](../../modules/easteregg.php),
+[`docs/modules/easteregg.md`](../../docs/modules/easteregg.md).
