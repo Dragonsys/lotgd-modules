@@ -2,11 +2,11 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted**
-- 🚧 **Converted - Not Tested**
-- ❌ **Not Converted**
-- 📋 **Planned**
-- ➖ **Not planned**
+- ✅ **Converted** (24)
+- 🚧 **Converted - Not Tested** (211)
+- ❌ **Not Converted** (1209)
+- 📋 **Planned** (0)
+- ➖ **Not planned** (10)
 
 One page per module in `modules/` (1454 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -713,7 +713,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
 | ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
-| ❌ | 🟢 | 📋 | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. |
+| ❌ | 🟢 | ❌ | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. |
 | ❌ | 🟢 | 🚧 | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
 | ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
