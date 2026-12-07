@@ -1,0 +1,37 @@
+# Chains from the Shades
+
+`chains.php` · **Category:** General · **Version:** 1.0 · **Author:** Gary Hartzell
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+On a new day right after being resurrected (spirits below -2), a player has a `chance`% (default 25) of rising from
+the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their attack by 0.7 and defence by 0.9 for
+`roundsinchains` rounds.
+
+## Installing on Resurrection
+1. Copy `chains.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'chains'` to `resurrection_bundled_modules()` and
+   `'chains' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| chance | Percent chance of rising in chains | 25 |
+| roundsinchains | Rounds the chains last | (none; set it after installing) |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- `chance` and `roundsinchains` are cast to integers.
+- **Behaviour fix:** Resurrection refuses a buff whose rounds are not -1 or 1 to 100000, and the new day page would
+  die. While `roundsinchains` is unset (or 0, or below -1) no chains are applied and no message is shown; in 1.1.2
+  such a buff did little or nothing (the doc's Notes). A value above 100000 is held at 100000. -1 (until removed) works.
+
+## Limits on Resurrection
+- Set `roundsinchains` after installing, or the module does nothing.
+
+## Original
+The unconverted module and its documentation: [`modules/chains.php`](../../modules/chains.php),
+[`docs/modules/chains.md`](../../docs/modules/chains.md).
