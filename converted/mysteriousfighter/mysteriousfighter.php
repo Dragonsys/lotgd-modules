@@ -143,6 +143,8 @@ function mysteriousfighter_runevent($type,$link) {
 							"damageshield"=>2,
 							"effectmsg"=>"Your counterattack is triggered, and you return {damage} damage!",
 							"effectfailmsg"=>"There is nothing to counter!",
+							// Resurrection's training and PvP refuse a damageshield buff without effectnodmgmsg; empty adds no text.
+							"effectnodmgmsg"=>"",
 							"schema"=>"module-mysteriousfighter",
 						)
 					);

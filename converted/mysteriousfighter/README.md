@@ -30,6 +30,8 @@ None.
   negative value and the page dies (1.1.2 on non-strict MySQL stored 0).
 - The specialty "uses" values in the (disabled) skills branch are cast to integers before adding 1, so a missing
   preference (`''`) cannot throw a TypeError on PHP 8. The branch is still dead code, as in the original.
+- The Counter buff (`damageshield`) gets an empty `effectnodmgmsg`: Resurrection's training and PvP refuse to start
+  while a damage-shield buff lacks one ("Training unavailable"). Empty adds no text, as in the original.
 
 ## Limits on Resurrection
 - The Red Mage's "teach three specialties" branch never runs (the original's condition is always false); the player
