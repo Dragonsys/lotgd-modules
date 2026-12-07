@@ -658,7 +658,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Find Gold II](modules/findgold2.md) | Replacement for the core Find Gold forest event: the player finds level-scaled gold, with one of ten random flavour texts. |
 | ❌ | 🟢 | 🚧 | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |
 | ❌ | 🟢 | 🚧 | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
-| ❌ | 🟢 | 📋 | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
+| ❌ | 🟢 | 🚧 | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
 | ❌ | 🟡 | ❌ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. |
 | ❌ | 🟢 | 📋 | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |

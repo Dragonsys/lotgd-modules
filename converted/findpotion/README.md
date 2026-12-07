@@ -1,0 +1,35 @@
+# Find Potion
+
+`findpotion.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Peter Corcoran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event: the player trips over a small bottle and may leave it or pick it up and drink it. Drinking succeeds
+about 1 time in 3 up to 25 dragon kills (less often above that) for +2 charm; otherwise the player loses half their
+current hitpoints.
+
+## Installing on Resurrection
+1. Copy `findpotion.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'findpotion'` to `resurrection_bundled_modules()` and
+   `'findpotion' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard.
+- The hitpoint loss is cast to an integer (`round()` returns a float).
+
+## Limits on Resurrection
+- The `travel` event (chance 100) never fires: it belongs to the Cities module, which Resurrection does not have.
+  The registration is kept because it is harmless. Only the forest event (chance 20) runs, so on Resurrection this
+  event is seen much less often than on a 1.1.2 server with Cities.
+- As in the original, the "below 0 becomes 1" guard never triggers: a player with 1 HP loses 1 and is left alive at
+  0 HP (the forest then refuses to start a fight until they heal).
+
+## Original
+The unconverted module and its documentation: [`modules/findpotion.php`](../../modules/findpotion.php),
+[`docs/modules/findpotion.md`](../../docs/modules/findpotion.md).
