@@ -34,6 +34,9 @@ days); a player with fewer turns is told there is no paycheck after a resurrecti
 - Removed the closing `?>` at the end of the file.
 - The settings are cast to integers before they are compared or multiplied (a blank setting is a fatal PHP 8 warning).
 - The new gold total is kept at 0 or more (gold is unsigned; only a negative payment setting could go below).
+- The `turns` setting's label had a comma in it ("...many turns, he gets a check"), which is the field separator,
+  so the rest of the label was read as the type and Resurrection refused the settings page ("Invalid or stale
+  settings"). The label is reworded without the comma.
 
 ## Limits on Resurrection
 - As in the original: the message shows the per-level rate, not the amount paid; the age bands are one day off from
