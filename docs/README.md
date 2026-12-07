@@ -89,7 +89,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Core Program Nav Mover](modules/coremove.md) | Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street). |
 | ❌ | 🔴 | ❌ | [Creation Addon](modules/creationaddon.md) | Adds checks to the character creation page: minimum-age, terms and privacy-policy checkboxes, an optional birthday, and a "bad names" word filter with its own admin editor. |
 | ❌ | 🔴 | ❌ | [Creature A.I. Script Tester](modules/aitest.md) | A grotto tool for staff to fight any creature (or up to 20 copies of it) to test creature A.I. |
-| ❌ | 🟢 | 📋 | [Day Randomizer](modules/dayrandomizer.md) | Occasionally changes the server's game-days-per-real-day setting at random, so some real days have more or fewer game days than usual. |
+| ❌ | 🟢 | 🚧 | [Day Randomizer](modules/dayrandomizer.md) | Occasionally changes the server's game-days-per-real-day setting at random, so some real days have more or fewer game days than usual. |
 | ❌ | 🔴 | ❌ | [Delete All Comments](modules/delallcomments.md) | Adds a "Delete All" link to the commentary moderation page that wipes every chat line in the game in one click. |
 | ❌ | 🔴 | ❌ | [Deputy Moderator](modules/deputymoderator.md) | Lets staff deputize ordinary players to delete comments in one specific commentary area, without giving them grotto access. |
 | ❌ | 🔴 | ❌ | [Developer Test Module](modules/devtest.md) | A testing page for developers that other modules can hook into, plus cheat tools for privileged testers to add or remove gold and gems. |
