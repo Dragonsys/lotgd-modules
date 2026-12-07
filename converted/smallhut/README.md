@@ -29,6 +29,8 @@ No player preferences.
 - Added the entry guard; removed the closing `?>`.
 - `minhp` and `maxhp` are read as integers, and the random gain is cast to an integer (`e_rand()` returns a float when
   both ends are equal).
+- A player at full hitpoints was trapped: the event stayed pending, so "Return to Forest" showed the hut again every
+  time. The event now ends there.
 
 ## Limits on Resurrection
 None known. As in the original, the tea can heal slightly above maximum hitpoints, and "Return to Forest" is offered

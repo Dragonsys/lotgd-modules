@@ -53,6 +53,8 @@ function smallhut_runevent($type){
 			addnav("(E) Enter the hut",$from."op=enterhut");
 		}else{
 			output("`n`2 You are full of vigor and have no time to waste, so you decide to continue your journey. ");
+			// The event ends here: the original left it pending, so "Return to Forest" showed the hut again, endlessly.
+			$session['user']['specialinc'] = "";
 		}
 	}elseif ($op=="enterhut"){
 		switch(e_rand(1,5)){
