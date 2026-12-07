@@ -35,7 +35,7 @@ function nationflag_dohook($hookname,$args){
 			$grab = (string)get_module_pref("user_nationality","nationflag",$args['acctid'] ?? 0);
 			if ($grab != "none" && $grab != ""){
 				$splice = explode(".",$grab);
-				$img = "<center><img src='./modules/nationflag/".htmlspecialchars(rawurlencode($grab), ENT_QUOTES, 'UTF-8')."' alt=''></center>".htmlspecialchars(ucfirst($splice[0]), ENT_QUOTES, 'UTF-8');
+				$img = "<center><img src='./images/nationflag/".htmlspecialchars(rawurlencode($grab), ENT_QUOTES, 'UTF-8')."' alt=''></center>".htmlspecialchars(ucfirst($splice[0]), ENT_QUOTES, 'UTF-8');
 				addnavheader("Nationality");
 				addnav("$img","!!!addraw!!!",true);
 			}
@@ -47,7 +47,7 @@ function nationflag_dohook($hookname,$args){
 				$splice = explode(".",$grab);
 				$splice = str_replace("_"," ",$splice);
 				output("`^Nationality: ");
-				rawoutput("<img src='./modules/nationflag/".htmlspecialchars(rawurlencode($grab), ENT_QUOTES, 'UTF-8')."' alt=''>");
+				rawoutput("<img src='./images/nationflag/".htmlspecialchars(rawurlencode($grab), ENT_QUOTES, 'UTF-8')."' alt=''>");
 				output("`@(%s)`n",ucwords($splice[0]));
 			}
 			break;
@@ -55,11 +55,11 @@ function nationflag_dohook($hookname,$args){
 	return $args;
 }
 function nationflag_getlist($dir){
-	$no = array(".","..","Thumbs.db");
 	$files = array();
 	if (is_dir($dir) && ($handle = opendir($dir))){
 		while (false !== ($file = readdir($handle))){
-			if (!in_array($file,$no)) array_push($files, $file);
+			// Only image files count: this skips ".", "..", Thumbs.db and folders such as Synology's @eaDir.
+			if (is_file($dir.$file) && preg_match('/^[^.@][^\/]*\.(jpe?g|gif|png)$/i', $file)) array_push($files, $file);
 		}
 		closedir($handle);
 	}
@@ -68,7 +68,7 @@ function nationflag_getlist($dir){
 }
 function nationflag_list(){
 	$list = ",none,None";
-	$grab = nationflag_getlist(__DIR__ . "/nationflag/");
+	$grab = nationflag_getlist(dirname(__DIR__) . "/images/nationflag/");
 	foreach($grab AS $id => $nationality){
 		// A comma or pipe in a file name would break the enum declaration.
 		if (strpbrk($nationality, ",|") !== false) continue;
