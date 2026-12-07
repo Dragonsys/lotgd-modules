@@ -653,7 +653,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ❌ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. |
 | ❌ | 🟢 | 🚧 | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
-| ❌ | 🟢 | 📋 | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
+| ❌ | 🟢 | 🚧 | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
 | ✅ | — | ✅ | [Find Gold](modules/findgold.md) | Simple special event: the player finds some gold, scaled by level. |
 | ❌ | 🟢 | 📋 | [Find Gold II](modules/findgold2.md) | Replacement for the core Find Gold forest event: the player finds level-scaled gold, with one of ten random flavour texts. |
 | ❌ | 🟢 | 📋 | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |

@@ -1,0 +1,34 @@
+# Find Gems II
+
+`findgem2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens Findgem
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A replacement for the core Find Gem forest event: the player finds one gem, shown with one of ten random flavour
+texts (a pouch under a shrub, a sparkling stone, a wizard's stick, a corpse and so on). Logged in the debug log.
+
+## Installing on Resurrection
+1. Copy `findgem2.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'findgem2'` to `resurrection_bundled_modules()` and
+   `'findgem2' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it. It is meant to be used instead of the
+   bundled `findgem` module; deactivate that one, or gem finds double.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard.
+- Removed the `<br>` from the author text (author text is shown escaped); it reads "Robert, updated version of ...".
+
+## Limits on Resurrection
+- The `travel` event (chance 20) never fires: it belongs to the Cities module, which Resurrection does not have. The
+  registration is kept because it is harmless; only the forest event runs.
+- Unlike the bundled `findgem`, this event is not one of Resurrection's secured events (no confirmation step); it
+  gives its gem when it fires, as in 1.1.2.
+
+## Original
+The unconverted module and its documentation: [`modules/findgem2.php`](../../modules/findgem2.php),
+[`docs/modules/findgem2.md`](../../docs/modules/findgem2.md).
