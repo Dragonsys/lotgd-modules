@@ -917,7 +917,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Messenger Contacts](modules/messengercontacts.md) | Lets players enter AIM, Yahoo, MSN, ICQ and web page contacts in their preferences and shows them as icons or text in their bio. |
 | ❌ | 🔴 | ❌ | [MightyE Blogs Public Release](modules/mightyblogs.md) | A simple staff/news blog inside the game. |
 | ❌ | 🔴 | ❌ | [Moderate Roleplay](modules/mod_rp.md) | Tools for roleplay moderators: they can post "system" narration lines into any commentary area under a blank NPC account, and add a custom description text to each village. |
-| ❌ | 🟢 | 📋 | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
+| ❌ | 🟢 | 🚧 | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
 | ❌ | 🔴 | ❌ | [Most Populated Cities](modules/popcities.md) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. |
 | ❌ | 🔴 | ❌ | [Most Recent Accounts](modules/recentaccounts.md) | Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
