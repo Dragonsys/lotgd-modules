@@ -1,0 +1,36 @@
+# Praying to Ramius
+
+`pray.php` · **Category:** Graveyard Specials · **Version:** 0.1 · **Author:** Steve McCorry, Cleaned by: Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A graveyard event where a dead player may stop and pray to Ramius. Praying gives a 2 in 3 chance to gain `favor`
+favor (10 by default) and a 1 in 3 chance to lose that much, or all favor if the player has no more than that.
+Choosing to move on does nothing.
+
+## Installing on Resurrection
+1. Copy `pray.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'pray'` to `resurrection_bundled_modules()` and
+   `'pray' => '0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| favor | Favor gained or lost by praying to Ramius | int | 10 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Removed the `<br>` from the author text (author text is shown escaped).
+- Cast the `favor` setting to an integer (a `''` setting is a TypeError in PHP 8 arithmetic).
+
+## Limits on Resurrection
+- Graveyard events only fire when the game's `gravechance` setting is above 0 (it defaults to 0); this was also true in 1.1.2.
+- The choices stay GET links, as the bundled random events' do.
+
+## Original
+The unconverted module and its documentation: [`modules/pray.php`](../../modules/pray.php),
+[`docs/modules/pray.md`](../../docs/modules/pray.md).
