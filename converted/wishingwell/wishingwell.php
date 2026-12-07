@@ -6,7 +6,7 @@ function wishingwell_getmoduleinfo(){
 	$info = array(
 		"name"=>"Wishingwell",
 		"version"=>"2.0",
-		"author"=>"`@DaFish, `7updated by `2Robert`0, Converted by Eric Baugh",
+		"author"=>"`@DaFish, `7updated by `2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

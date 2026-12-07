@@ -8,7 +8,7 @@ function sucreate_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser: Create a Character from the Grotto",
 		"version"=>"2.0",
-		"author"=>"Catscradler, Converted by Eric Baugh",
+		"author"=>"Catscradler<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 	);

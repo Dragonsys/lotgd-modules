@@ -11,7 +11,7 @@ function drnknsbar_getmoduleinfo()
 	$info = array(
 		"name"=>"Drunkness Bar",
 		"version"=>"2.0",
-		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer`0, Converted by Eric Baugh",
+		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>"",
 		"requires"=>array(

@@ -8,7 +8,7 @@ function playergifts_getmoduleinfo(){
 	$info = array(
 		"name"=>"Player Gifting Module",
 		"version"=>"2.0",
-		"author"=>"`4Talisman`n`@based on Shannon Brown's addgems`0, Converted by Eric Baugh",
+		"author"=>"`4Talisman`n`@based on Shannon Brown's addgems`0<br>Converted by Eric Baugh",
 		"category"=>"Donator Rewards",
 		"download"=>"",
 		"settings"=>array(

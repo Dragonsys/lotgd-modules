@@ -7,7 +7,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function activity_getmoduleinfo(){
 	$info = array(
 		"name"=>"Activity Core",
-		"author"=>"Daniel Kalchev, Converted by Eric Baugh",
+		"author"=>"Daniel Kalchev<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

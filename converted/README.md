@@ -9,6 +9,14 @@ The originals in `modules/` are left as they were. A module's status is shown in
 [docs/README.md](../docs/README.md): 🚧 Converted - Not Tested means its converted copy is here but has not been tried
 on a server yet.
 
+## License
+
+The converted modules are released under the Creative Commons Attribution-NonCommercial-ShareAlike 2.0 license
+([legal code](https://creativecommons.org/licenses/by-nc-sa/2.0/legalcode)), the license of Legend of the Green Dragon.
+Each one keeps its original authors' credits, and its README lists every change made from the original. If you share
+or change one, keep those credits, do not use it for commercial gain, and share your version under the same license.
+Authors who want a module removed can ask; see [LICENSE](../LICENSE).
+
 ## What a conversion changes
 
 Resurrection's rules for modules are in its `docs/MODULE-AUTHOR-GUIDE.md`. In short, a converted module:

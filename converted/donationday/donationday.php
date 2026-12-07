@@ -7,7 +7,7 @@ function donationday_getmoduleinfo(){
 	$infos = array(
 		"name"=>"Donation Day",
 		"version"=>"2.0",
-		"author"=>"Oliver Brendel, Converted by Eric Baugh",
+		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"description"=>"Get Donationpoints on a new day and after a dk",

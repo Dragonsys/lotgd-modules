@@ -6,7 +6,7 @@ function staffrules_getmoduleinfo(){
 	$info = array(
 
 		"name"=>"Staff Rules",
-                "author"=>"Christopher King, Converted by Eric Baugh",
+                "author"=>"Christopher King<br>Converted by Eric Baugh",
                 "version"=>"2.0",
                 "category"=>"Rule Modules",
                                 "download"=>"",

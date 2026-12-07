@@ -9,7 +9,7 @@ function pvpimmunity_getmoduleinfo(){
 	$info = array(
 		"name"=>"PVP Immunity",
 		"version"=>"2.0",
-		"author"=>"JT Traub, Converted by Eric Baugh",
+		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"PVP",
 		"download"=>"",
 		"prefs"=>array(

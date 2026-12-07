@@ -4,7 +4,7 @@ function addpayment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Additional Payment Methods",
 		"version"=>"2.0",
-		"author"=>"`!`bRolland`b`0, Converted by Eric Baugh",
+		"author"=>"`!`bRolland`b`0<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
 		"download"=>"",

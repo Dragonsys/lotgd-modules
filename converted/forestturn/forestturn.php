@@ -7,7 +7,7 @@ function forestturn_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Turn win/lose",
 		"version"=>"2.0",
-		"author"=>"JT Traub, based on code from 4winz, Converted by Eric Baugh",
+		"author"=>"JT Traub, based on code from 4winz<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

@@ -49,7 +49,7 @@ function ladylake_getmoduleinfo(){
 	$info = array(
 		"name"=>"LadyLake",
 		"version"=>"2.0",
-		"author"=>"Excalibur & Strider of OGSI / Legendgard, Converted by Eric Baugh",
+		"author"=>"Excalibur & Strider of OGSI / Legendgard<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",	
 	);

@@ -6,7 +6,7 @@ function kids_getmoduleinfo(){
 		"version" => "2.0",
 		"download" => "",
 		"vertxtloc"=>"http://legendofsix.com/",
-		"author"=>"Sixf00t4, Converted by Lurch, Converted by Eric Baugh",
+		"author"=>"Sixf00t4, Converted by Lurch<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"settings"=>array(
 			"Kids Settings, title",

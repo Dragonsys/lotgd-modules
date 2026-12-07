@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function weather_getmoduleinfo(){
 	$info = array(
 		"name"=>"Weather",
-		"author"=>"`4Talisman`0, Converted by Eric Baugh",
+		"author"=>"`4Talisman`0<br>Converted by Eric Baugh",
 		"version"=>"3.0",
 		"category"=>"General",
 		"download"=>"",

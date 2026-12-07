@@ -7,7 +7,7 @@ function gemtrader_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Gem Trader",
 		"version"=>"2.0",
-		"author"=>"Gary Hartzell, Converted by Eric Baugh",
+		"author"=>"Gary Hartzell<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
 "download"=>"",
 "settings"=>array(

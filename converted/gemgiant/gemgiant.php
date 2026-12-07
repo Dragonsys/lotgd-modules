@@ -34,7 +34,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 
 function gemgiant_getmoduleinfo()
          {$info = array("name"=>"Gem Giant",
-                        "author"=>"Jake Taft (Zanzaras), Converted by Eric Baugh",
+                        "author"=>"Jake Taft (Zanzaras)<br>Converted by Eric Baugh",
                         "version"=>"2.0",
                         "category"=>"Forest Specials",
                         "description"=>"The players encounter a giant in the forest that robs them of gems and gold.",

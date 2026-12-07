@@ -4,7 +4,7 @@ function coremove_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Program Nav Mover",
 		"version"=>"2.0",
-		"author"=>"DaveS, idea by bodinxx, Converted by Eric Baugh",
+		"author"=>"DaveS, idea by bodinxx<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

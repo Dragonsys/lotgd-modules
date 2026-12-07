@@ -5,7 +5,7 @@ function newdaystats_getmoduleinfo(){
 	$info = array(
 		"name"=>"New Day Info in Stats",
 		"version"=>"1.0",
-		"author"=>"Derek0, Converted by Eric Baugh",
+		"author"=>"Derek0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>"",
 	);

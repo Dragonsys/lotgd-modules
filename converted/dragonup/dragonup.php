@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dragonup_getmoduleinfo(){
         $info = array(
                 "name"=>"Dragon PowerUp",
-               "author"=>"Kevin Hatfield changes by Oliver Brendel, Converted by Eric Baugh",
+               "author"=>"Kevin Hatfield changes by Oliver Brendel<br>Converted by Eric Baugh",
                 "version"=>"2.0",
                 "category"=>"Dragon",
 				"vertxtloc"=>"http://www.dragonprime.net/users/khatfield/",

@@ -11,7 +11,7 @@ function lep_getmoduleinfo(){
 	$info = array(
 		"name"=>"Leprechaun",
 		"version"=>"2.0",
-		"author"=>"`2Robert, `7Converted by: Arune`0, Converted by Eric Baugh",
+		"author"=>"`2Robert, `7Converted by: Arune`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

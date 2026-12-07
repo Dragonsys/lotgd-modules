@@ -4,7 +4,7 @@ function coreblocker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Block Core Programs",
 		"version"=>"2.0",
-		"author"=>"DaveS, idea by Daddlertl and Nightborn, Converted by Eric Baugh",
+		"author"=>"DaveS, idea by Daddlertl and Nightborn<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

@@ -36,7 +36,7 @@ function brambles_getmoduleinfo(){
 	$info = array(
 		"name"=>"Brambles",
 		"version"=>"1.0",
-		"author"=>"LoneStrider of Legendgard, Converted by Eric Baugh",
+		"author"=>"LoneStrider of Legendgard<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

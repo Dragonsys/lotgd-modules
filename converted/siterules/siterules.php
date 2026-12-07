@@ -6,7 +6,7 @@ function siterules_getmoduleinfo(){
 	$info = array(
 
 		"name"=>"Site Rules",
-                "author"=>"Christopher King, Converted by Eric Baugh",
+                "author"=>"Christopher King<br>Converted by Eric Baugh",
                 "version"=>"2.0",
                 "category"=>"Rule Modules",
                 "download"=>"",

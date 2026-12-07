@@ -7,7 +7,7 @@ function findpotion_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Potion",
 		"version"=>"2.0",
-		"author"=>"Peter Corcoran, Converted by Eric Baugh",
+		"author"=>"Peter Corcoran<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

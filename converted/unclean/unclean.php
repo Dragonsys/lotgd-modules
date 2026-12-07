@@ -15,7 +15,7 @@ function unclean_getmoduleinfo()
 	$info = array(
 		"name"=>"Unclean Commentary Tracker",
 		"category"=>"Administrative",
-		"author"=>"dying, Converted by Eric Baugh",
+		"author"=>"dying<br>Converted by Eric Baugh",
 		"version"=> "1.0",
 		"download"=>"",
 		"settings"=> array(

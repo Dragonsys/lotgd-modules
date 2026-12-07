@@ -4,7 +4,7 @@ function aboutyou_getmoduleinfo(){
 	$info = array(
 		"name"=>"About Your Site",
 		"version"=>"2.0",
-		"author"=>"DaveS, Converted by Eric Baugh",
+		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
 		"download"=>"",

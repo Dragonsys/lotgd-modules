@@ -4,7 +4,7 @@ function hollowtreefind_getmoduleinfo() {
 	$info = array (
 		"name"=>"Hollow Tree Finds",
 		"version"=>"2.0",
-		"author"=>"Jeffrey Riddle, fixes by `%Tela`0, Converted by Eric Baugh",
+		"author"=>"Jeffrey Riddle, fixes by `%Tela`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array (

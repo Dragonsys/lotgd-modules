@@ -8,7 +8,7 @@ function clannews_getmoduleinfo()
 	$info = array(
 		"name"=>"Clan News",
 		"category"=>"Clan",
-		"author"=>"dying, Converted by Eric Baugh",
+		"author"=>"dying<br>Converted by Eric Baugh",
 		"version"=> "1.0",
 		"download"=>"",
 		"settings"=> array(

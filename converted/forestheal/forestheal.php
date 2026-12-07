@@ -28,7 +28,7 @@ function forestheal_getmoduleinfo(){
 	$info = array(
 		"name"=>"Random Forest Healer",
 		"version"=>"2.0",
-		"author"=>"Joshua Ecklund, Converted by Eric Baugh",
+		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
                 "download"=>"",
 		"settings"=>array(

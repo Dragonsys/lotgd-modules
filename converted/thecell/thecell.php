@@ -5,7 +5,7 @@ function thecell_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Cell",
 		"version"=>"3.0",
-		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
+		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",

@@ -14,7 +14,7 @@ function pointswage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Points Wage",
 		"version"=>"2.0",
-		"author"=>"Red Yates, Converted by Eric Baugh",
+		"author"=>"Red Yates<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

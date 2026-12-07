@@ -9,7 +9,7 @@ function hoodlems_getmoduleinfo(){
 	$info = array(
 	"name"=>"Hoodlems",
 	"version"=>"2.0",
-	"author"=>"Fliquid, Converted by Eric Baugh",
+	"author"=>"Fliquid<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
 	"download"=>"",
 	"settings"=>array(

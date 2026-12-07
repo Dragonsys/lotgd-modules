@@ -5,7 +5,7 @@ function drunkdisp_getmoduleinfo(){
   	$info = array(
     		"name"=>"Drunk Display",
     		"version"=>"2.0",
-    		"author"=>"`!Hex`0, Converted by Eric Baugh",
+    		"author"=>"`!Hex`0<br>Converted by Eric Baugh",
     		"category"=>"Stat Display",
     		"download"=>"",
     		"settings"=>array(

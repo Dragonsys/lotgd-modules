@@ -11,7 +11,7 @@ function smile_getmoduleinfo(){
    $info = array(
     "name"=>"Guiniveres Smile",
     "version"=>"2.0",
-    "author"=>"`2Robert `7- Converted By: Arune`0, Converted by Eric Baugh",
+    "author"=>"`2Robert `7- Converted By: Arune`0<br>Converted by Eric Baugh",
     "category"=>"Forest Specials",
     "download"=>"",
     "settings"=>array(

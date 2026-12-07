@@ -10,7 +10,7 @@ function adminsbday_getmoduleinfo(){
 	$info = array(
 		"name"=>"SysAdmin's Birth Day Gifts module",
 		"version"=>"2.0",
-		"author"=>"Daniel Kalchev, Converted by Eric Baugh",
+		"author"=>"Daniel Kalchev<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
                 "settings"=>array(

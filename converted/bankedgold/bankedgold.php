@@ -10,7 +10,7 @@ function bankedgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Banked Gold Display",
 		"version"=>"2.0",
-		"author"=>"Kurt P., fixes by SexyCook, Converted by Eric Baugh",
+		"author"=>"Kurt P., fixes by SexyCook<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>""
 	);

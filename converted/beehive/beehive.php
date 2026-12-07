@@ -7,7 +7,7 @@ function beehive_getmoduleinfo(){
 	$info = array(
 	"name"=>"Bee Hive",
 	"version"=>"2.0",
-	"author"=>"`2Robert`0, Converted by Eric Baugh",
+	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
 	"download"=>"",
 	"settings"=>array(

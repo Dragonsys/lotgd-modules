@@ -13,7 +13,7 @@ function graveofdragons_getmoduleinfo(){
     $info = array(
         "name"=>"Grave of Dragons",
         "version"=>"2.0",
-        "author"=>"Nightwind, Converted by Eric Baugh",
+        "author"=>"Nightwind<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
         "download"=>"",
 		"settings"=>array(

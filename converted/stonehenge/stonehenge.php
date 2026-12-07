@@ -7,7 +7,7 @@ function stonehenge_getmoduleinfo(){
 	$info = array(
 		"name"=>"Stonehenge",
 		"version"=>"2.0",
-		"author"=>"Colin Harvie, updates by JT Traub, Converted by Eric Baugh",
+		"author"=>"Colin Harvie, updates by JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

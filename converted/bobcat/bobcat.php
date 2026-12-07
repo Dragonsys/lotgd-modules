@@ -6,7 +6,7 @@ function bobcat_getmoduleinfo(){
 	$info = array(
 		"name"=>"bobcat",
 		"version"=>"2.0",
-		"author"=>"Gator, based on tutorial by Shannon Brown, Converted by Eric Baugh",
+		"author"=>"Gator, based on tutorial by Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

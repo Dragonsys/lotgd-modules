@@ -8,7 +8,7 @@ function violetpond_getmoduleinfo(){
         $info = array(
         "name"=>"Violet Pond",
         "version"=>"2.0",
-        "author"=>"`2Robert`0, Converted by Eric Baugh",
+        "author"=>"`2Robert`0<br>Converted by Eric Baugh",
         "download"=>"",
         "category"=>"Forest Specials",
         "settings"=>array(

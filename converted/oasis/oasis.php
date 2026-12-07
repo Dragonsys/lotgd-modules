@@ -14,7 +14,7 @@ function oasis_getmoduleinfo(){
 	$info = array(
 		"name"=>"oasis",
 		"version"=>"2.0",
-		"author"=>"Zachery Delafosse, Converted by Eric Baugh",
+		"author"=>"Zachery Delafosse<br>Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
 	);
 	return $info;

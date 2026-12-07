@@ -18,7 +18,7 @@ function autolevel_getmoduleinfo()
 		"name"=>"Auto Level Up",
 		"description"=>"Allow players to auto level up in the forest instead of fighting a Master.",
 		"version"=>"2.0.0",
-		"author"=>"`4Thanatos`2, modified by `@MarcTheSlayer`0, Converted by Eric Baugh",
+		"author"=>"`4Thanatos`2, modified by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"download"=>"",
 		"category"=>"Forest",
 		"settings"=>array(

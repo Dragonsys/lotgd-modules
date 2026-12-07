@@ -1,0 +1,45 @@
+License
+
+This repository collects modules written by many authors for Legend of the
+Green Dragon (LotGD), a game by Eric Stevens and JT Traub, continued by the
+DragonPrime Development Team. LotGD is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 2.0 license:
+
+    https://creativecommons.org/licenses/by-nc-sa/2.0/legalcode
+
+The modules are add-ons to that game and were shared by their authors for other
+LotGD servers to install. They are distributed here on the same terms.
+
+modules/
+    The original modules, unchanged. Each one remains the work of the author or
+    authors named in it, with the copyright notices and license statements it
+    carries. Where a module names its own license, that license applies.
+
+converted/
+    Modules adapted by Eric Baugh to run on Legend of the Green Dragon
+    Resurrection. These adaptations are released under the Creative Commons
+    Attribution-NonCommercial-ShareAlike 2.0 license, except where the
+    original names its own license, which then applies to the conversion too
+    (configstartingeq: Creative Commons Attribution-NonCommercial-ShareAlike
+    2.5). Each one keeps its original authors' credits; its README lists every
+    change made from the original and links to it.
+
+docs/
+    Documentation written for this repository, released under the Creative
+    Commons Attribution-NonCommercial-ShareAlike 2.0 license.
+
+In short, you may copy, change and share this work if you:
+
+  - Attribution: keep the original authors' credits and copyright notices,
+    give credit for the conversion, and say what you changed;
+  - NonCommercial: do not use it primarily for commercial advantage or
+    private monetary compensation;
+  - ShareAlike: share anything you make from it under this same license.
+
+This summary does not replace the license; read the legal code at the link
+above.
+
+Removal requests
+
+If you wrote one of these modules and do not want it shared or converted here,
+open an issue on this repository or contact its owner, and it will be removed.

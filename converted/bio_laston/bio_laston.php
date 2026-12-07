@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bio_laston_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bio: Last On",
-		"author"=>"Chris Vorndran, `6Idea: `2Robert`0, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran, `6Idea: `2Robert`0<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 	);

@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function donatorkills_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donator Kills",
-		"author"=>"Maynard Price, Converted by Eric Baugh",
+		"author"=>"Maynard Price<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Forest",
 		"download"=>"",

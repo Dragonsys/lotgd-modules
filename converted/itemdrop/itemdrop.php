@@ -19,7 +19,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function itemdrop_getmoduleinfo(){
 	$info = array(
 		"name"=>"Item Drop Module",
-		"author"=>"Turock, Converted by Eric Baugh",
+		"author"=>"Turock<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Forest",
         "download"=>"",

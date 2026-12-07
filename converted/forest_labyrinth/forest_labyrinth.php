@@ -7,7 +7,7 @@ function forest_labyrinth_getmoduleinfo()
 	(
 		"name"		=> "Forest Labyrinth",
 		"version"	=> "2.0",
-		"author"	=> "RPGSL and Joker, Converted by Eric Baugh",
+		"author"	=> "RPGSL and Joker<br>Converted by Eric Baugh",
 		"category"	=> "RPGSL",
 		"download"	=> "",
 		"vertxtloc" => "http://www.rpdragon.com/",

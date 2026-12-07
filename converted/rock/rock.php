@@ -11,7 +11,7 @@ function rock_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Strange Rock",
 		"version"=>"2.0",
-		"author"=>"Lurch, Converted by Eric Baugh",
+		"author"=>"Lurch<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
     	"download"=>"",
 	);

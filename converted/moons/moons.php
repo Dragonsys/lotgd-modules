@@ -7,7 +7,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function moons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Moons",
-		"author"=>"JT Traub, Converted by Eric Baugh",
+		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

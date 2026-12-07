@@ -12,7 +12,7 @@ function mutemod_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mute Moderation",
 		"version"=>"2.0",
-		"author"=>"Sneakabout, Converted by Eric Baugh",
+		"author"=>"Sneakabout<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"prefs"=>array(

@@ -4,7 +4,7 @@ function findlodgecoupons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Lodge Coupons",
 		"version"=>"2.0",
-		"author"=>"umk, based on Find Gold by Eric Stevens, Converted by Eric Baugh",
+		"author"=>"umk, based on Find Gold by Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
 		"download"=>"",
 		"settings"=>array(

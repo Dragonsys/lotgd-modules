@@ -5,7 +5,7 @@ function mountage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mount Age",
 		"version"=>"2.0",
-		"author"=>"Enhas, Converted by Eric Baugh",
+		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"settings"=>array(

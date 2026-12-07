@@ -7,7 +7,7 @@ function distress_getmoduleinfo(){
 	$info = array(
 		"name"=>"Damsel In Distress",
 		"version"=>"2.0",
-		"author"=>"Joe Naylor and Matt Clift, Converted by Eric Baugh",
+		"author"=>"Joe Naylor and Matt Clift<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

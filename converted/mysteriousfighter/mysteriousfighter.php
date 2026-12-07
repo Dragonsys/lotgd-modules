@@ -5,7 +5,7 @@ function mysteriousfighter_getmoduleinfo() {
 	$info = array(
 		"name"=>"mysteriousfighter",
 		"version"=>"1.0",
-		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix`0, Converted by Eric Baugh",
+		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"description"=>"For fans of 8-bit Theatre, this forest event should be good for some laughs."

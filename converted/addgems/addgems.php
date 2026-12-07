@@ -11,7 +11,7 @@ function addgems_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add Gems module",
 		"version"=>"2.0",
-		"author"=>"Shannon Brown, Converted by Eric Baugh",
+		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Village",
 		"download"=>"",
 		"prefs"=>array(

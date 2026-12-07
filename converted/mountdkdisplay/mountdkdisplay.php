@@ -4,7 +4,7 @@ function mountdkdisplay_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mount DK and ID Display for Mount Editor",
 		"version"=>"2.0",
-		"author"=>"Iori and Kickme, Converted by Eric Baugh",
+		"author"=>"Iori and Kickme<br>Converted by Eric Baugh",
 		"category"=>"Mounts",
 		"download"=>"",
 		"settings"=>array(

@@ -6,7 +6,7 @@ function ladyorgent_getmoduleinfo(){
     $info = array(
         "name"=>"Lady or Gentleman",
         "version"=>"2.0",
-        "author"=>"Qwyxzl, Converted by Eric Baugh",
+        "author"=>"Qwyxzl<br>Converted by Eric Baugh",
         "category"=>"Village Specials",
         "download"=>"",
         "settings"=>array(

@@ -11,7 +11,7 @@ function travelers_getmoduleinfo(){
 	$info = array(
 	"name"=>"Travelers",
 	"version"=>"2.0",
-	"author"=>"`2Robert `7- Converted by: Arune`0, Converted by Eric Baugh",
+	"author"=>"`2Robert `7- Converted by: Arune`0<br>Converted by Eric Baugh",
 	"download"=>"",
 	"category"=>"Forest Specials",
 	);

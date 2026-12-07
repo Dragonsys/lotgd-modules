@@ -9,7 +9,7 @@ function graveclock_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Graveyard Clock",
 		"version"=>"2.0",
-		"author"=>"`@CortalUX`0, Converted by Eric Baugh",
+		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"category"=>"Graveyard",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"download"=>"",

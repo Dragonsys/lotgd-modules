@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function sulink_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser Link",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"version"=>"1.0",
 		"category"=>"Administrative",
 		"download"=>"",
