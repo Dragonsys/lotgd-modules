@@ -187,7 +187,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Title Filter at Creation](modules/createfiltertitle.md) | Blocks new character names that start or end with a dragon-kill title (e.g. |
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. |
 | ❌ | 🔴 | ❌ | [Tourney Lock Module](modules/tourneylock.md) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
-| ❌ | 🟢 | 📋 | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
+| ❌ | 🟢 | 🚧 | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
 | ❌ | 🟡 | ❌ | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
 | ❌ | 🟢 | ❌ | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
 | ❌ | 🔴 | ❌ | [Varied Villages](modules/variedvillage.md) | Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. |
