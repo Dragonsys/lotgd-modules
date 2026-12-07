@@ -29,8 +29,8 @@ Resurrection's module manager installs only those 24. Any other module is refuse
 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.
 
-- 🟢 **Easy** (246): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
-- 🟡 **Medium** (337): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
+- 🟢 **Easy** (245): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
+- 🟡 **Medium** (338): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
 - 🔴 **Hard** (847): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
@@ -578,7 +578,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Isolde Banking](modules/isoldebanking.md) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
 | ❌ | 🟢 | 🚧 | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
 | ❌ | 🟡 | ❌ | [Keep Track of Monster Kills](modules/monsterkills.md) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
-| ❌ | 🟢 | 📋 | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
+| ❌ | 🟡 | ❌ | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
 | ❌ | 🟢 | 🚧 | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
 | ❌ | 🔴 | ❌ | [Ocean Quest](modules/oceanquest.md) | A large quest area reached from the forest: the Docks, with fishing, a pub, a trade store and ships. |
 | ❌ | 🔴 | ❌ | [Penguin Overlord](modules/penguin.md) | A once-per-dragon-kill forest boss: the player visits a penguin city and fights the radioactive Penguin Overlord, whose stats scale from the player's own. |
@@ -1601,7 +1601,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Race - Archdemon](modules/racearchdemon_city.md) | A high-level "evil" race with its own village (Vicus Nefastus). |
 | ❌ | 🟡 | ❌ | [Race - Greedy Samurai](modules/racegreedy_samurai.md) | A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. |
 | ❌ | 🔴 | ❌ | [Super Dragon Slots](modules/superslots.md) | A 3x3 slot machine for the PQ Casino with eight paylines, a progressive jackpot, a progressive mini-jackpot and gem prizes. |
-| ❌ | 🟢 | 📋 | [Time Warp](modules/timewarp.md) | A forest event with a swirling time warp in a puddle; jumping in gives the player an extra new day, limited to a set number of uses per day. |
+| ❌ | 🟢 | ➖ | [Time Warp](modules/timewarp.md) | A forest event with a swirling time warp in a puddle; jumping in gives the player an extra new day, limited to a set number of uses per day. |
 | ❌ | 🔴 | ❌ | [Turn Tavern](modules/turntavern.md) | A village tavern that sells extra forest turns for gold, with a daily limit. |
 | ❌ | 🔴 | ❌ | [Usechow Bathroom Module](modules/usechow_bathroom.md) | Adds a paid bathroom to Draco's Diner (from usechow). |
 
