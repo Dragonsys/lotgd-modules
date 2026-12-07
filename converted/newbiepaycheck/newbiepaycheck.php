@@ -15,7 +15,7 @@ function newbiepaycheck_getmoduleinfo(){
 			"payment2"=>"How much gold per level per day for age interval 6-10?,int|100",
 			"payment3"=>"How much gold per level per day for age interval 11-15?,int|75",
 			"payment4"=>"How much gold per level per day for age interval 16-20?,int|50",
-			"turns"=>"If on a newday a player has more than this many turns, he gets a check,int|6",
+			"turns"=>"A player with more than this many turns on a new day gets a check,int|6",
 			"gamename"=>"The acronym of your game which is displayed once to new players,text|LoGD",
 			"dk"=>"Only players at or lower than this many dks will get the paycheck,int|4",
 		),
