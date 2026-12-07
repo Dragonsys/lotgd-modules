@@ -130,7 +130,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Letter opener](modules/letteropener.md) | A staff tool for reading players' private mail (Ye Olde Mail). |
 | ❌ | 🔴 | ❌ | [Link Exchange](modules/linkex.md) | A simple page listing up to ten partner websites (name, description, optional banner), linked from the login page, villages and/or the Shades. |
 | ❌ | 🔴 | ❌ | [Linkchecker for your installed modules](modules/linkchecker.md) | An admin tool that checks whether the "download" URL of every installed module still works, and lists the results in a table. |
-| ❌ | 🟢 | 📋 | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
+| ❌ | 🟢 | 🚧 | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
 | ❌ | 🔴 | ❌ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
 | ❌ | 🔴 | ❌ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🔴 | ❌ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |

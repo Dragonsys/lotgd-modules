@@ -1,0 +1,45 @@
+# Lockdown
+
+`lockdown.php` · **Category:** Administrative · **Version:** 0.16 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A prank or punishment tool. Staff set the `lockdown` (permanent) or `templock` (until the next new day) preference on a
+player in Accounts; while either is on, the player is killed and sent to the Shades whenever they enter the village,
+open a staff page or reach the end of a bio. `templock` is cleared at the player's next new day.
+
+## Installing on Resurrection
+1. Copy `lockdown.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'lockdown'` to `resurrection_bundled_modules()` and
+   `'lockdown' => '0.16'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| lockdown | Is this user on lockdown? | bool | 0 |
+| templock | Is this user temporarily locked down | bool | 0 |
+| count | This user has been locked down this many times | int | 0 |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Cast the `count` preference to an integer before incrementing it (incrementing `''` is deprecated in PHP 8.3+).
+- **Behaviour change (bug fix):** `$sesssion['user']['alive'] = false` was a typo, so the player was never set dead;
+  `shades.php` sends a living player back to the village, which redirected to the Shades again, an endless redirect
+  loop. It now sets `$session['user']['alive'] = false`, so a locked-down player really ends up dead in the Shades
+  (as the module's description intends).
+- **Behaviour change (bug fix):** the `count` increment came after `redirect()`, which exits, so it never ran. It now
+  runs before the redirect, so `count` really counts lockdowns.
+
+## Limits on Resurrection
+- On Resurrection the `superuser` hook fires on every staff page while the staff shell builds its navigation, so a
+  locked-down staff member is sent to the Shades from any staff page, not only the Grotto.
+- `lockdown_run()` is empty (as in the original); the module has no page of its own.
+
+## Original
+The unconverted module and its documentation: [`modules/lockdown.php`](../../modules/lockdown.php),
+[`docs/modules/lockdown.md`](../../docs/modules/lockdown.md).
