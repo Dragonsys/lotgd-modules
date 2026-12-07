@@ -105,7 +105,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Elite Hindrance](modules/elitehindrance.md) | Difficulty scaling for veteran players: once a player passes a dragon-kill threshold, every enemy they fight gets a percentage boost to attack and defence that grows with further dragon kills. |
 | ❌ | 🟡 | ❌ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
 | ❌ | 🔴 | ❌ | [Faq Addon](modules/faqaddon.md) | A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. |
-| ❌ | 🟢 | 📋 | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
+| ❌ | 🟢 | 🚧 | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
 | ❌ | 🟡 | ❌ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. |
 | ❌ | 🔴 | ❌ | [Finding Commentary](modules/findcomm.md) | Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts. |
 | ❌ | 🔴 | ❌ | [First YOM](modules/firstyom.md) | Sends a welcome in-game mail (Ye Olde Mail) to every newly created character. |
