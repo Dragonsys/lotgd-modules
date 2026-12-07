@@ -1,0 +1,43 @@
+# Lightning Rod
+
+`lightningrod.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer, tweaked by Enderandrew
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A harsh forest event: lightning strikes the player's weapon, and what happens depends on the player's spirits for the
+day. In Resurrected, Very Low or Low spirits the player dies and loses 5% of their experience; in Normal spirits they
+survive but lose all remaining forest turns; in High spirits they survive with 5% of their hitpoints only if they were
+above 95% health, otherwise they die; in Very High spirits they find level × 25–75 gold and lose one turn.
+
+## Installing on Resurrection
+1. Copy `lightningrod.php` and the `lightningrod/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'lightningrod'` to `resurrection_bundled_modules()` and
+   `'lightningrod' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None. No player preferences.
+
+## Changes from the original
+- Added the entry guard; removed the closing `?>`.
+- Removed the `<br>` from the author text (author text is shown escaped); it reads "Lightbringer, tweaked by Enderandrew".
+- The red colour code before "Very Low", "Low", "High" and "Very High" was written `` `$Very `` inside double-quoted
+  strings, so PHP read `$Very`, `$Low` and `$High` as (undefined) variables. On PHP 8 under Resurrection that warning
+  is fatal; the `$` is now escaped. **Visible change:** the spirits word now shows in red as the author meant; in 1.1.2
+  the word was swallowed (the text read "`` ` Low ``" or similar).
+- The 5% experience loss is rounded to a whole number (`(int)round(...)`); the original stored a float in an integer
+  column.
+- The hitpoints left in High spirits and the gold found in Very High spirits are cast to integers.
+- The turn lost in Very High spirits never takes turns below 0 (the `turns` column is unsigned on strict MariaDB).
+- The support folder's `readme.txt` is copied unchanged.
+
+## Limits on Resurrection
+- None known. The event is very punishing (chance 100, death in most spirits); consider lowering its chance in the
+  module's event settings. The news text's pronouns are wrong as in the original ("found only him charred remains").
+
+## Original
+The unconverted module and its documentation: [`modules/lightningrod.php`](../../modules/lightningrod.php),
+[`modules/lightningrod/`](../../modules/lightningrod/),
+[`docs/modules/lightningrod.md`](../../docs/modules/lightningrod.md).
