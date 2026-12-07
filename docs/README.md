@@ -985,7 +985,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [Altar of Ramius](modules/ramiusaltar.md) | A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. |
 | ❌ | 🟢 | 📋 | [Dead Cat](modules/deadcat.md) | A tiny graveyard event: the dead player squashes something with a tombstone; if it was a cat, Ramius is pleased. |
 | ❌ | 🟢 | 📋 | [Dieing Warrior](modules/dieingwarrior.md) | A small graveyard special: a dying warrior begs for water, and the outcome randomly costs or gains the player some favor with the underworld lord. |
-| ❌ | 🟢 | 📋 | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
+| ❌ | 🟢 | 🚧 | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
 | ❌ | 🟢 | 📋 | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
 | ❌ | 🟢 | 📋 | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
 | ❌ | 🟢 | 📋 | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
