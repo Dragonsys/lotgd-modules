@@ -1,0 +1,39 @@
+# Fallen Samurai II
+
+`fallensam2.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A more generous variant of Fallen Samurai, with no choices: the player finds a dead samurai, takes level × `mingold`
+to level × `maxgold` gold from his pouch, and reads his journal for +2 attack, +2 defence and +1000 experience.
+
+## Installing on Resurrection
+1. Copy `fallensam2.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'fallensam2'` to `resurrection_bundled_modules()` and
+   `'fallensam2' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| mingold | range 10–300 | Minimum gold to find (multiplied by level) | 10 |
+| maxgold | range 100–1500 | Maximum gold to find (multiplied by level) | 100 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard; line endings normalised to LF.
+- The settings are read as integers, and the gold found is cast to an integer (`e_rand()` can return a float).
+- The slider ranges were 200–300 and 800–1500, which the defaults (10 and 100) lie outside. Resurrection refuses a
+  value outside its range, so the settings could not be saved as they stood. The lower bounds are lowered to the
+  defaults (10 and 100); the defaults and upper bounds are unchanged, so the gold found is as before.
+
+## Limits on Resurrection
+- No limit on how often it fires: +2 attack, +2 defence and 1000 experience each time can unbalance a server (as in
+  the original; stats reset at the next dragon kill).
+
+## Original
+The unconverted module and its documentation: [`modules/fallensam2.php`](../../modules/fallensam2.php),
+[`docs/modules/fallensam2.md`](../../docs/modules/fallensam2.md).
