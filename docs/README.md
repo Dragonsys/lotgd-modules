@@ -1377,7 +1377,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. |
 | ❌ | 🔴 | ❌ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
 | ❌ | 🟡 | ❌ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
-| ❌ | 🟢 | 📋 | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
+| ❌ | 🟢 | 🚧 | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
 | ❌ | 🟡 | ❌ | [Huts](modules/huts.md) | Three villager huts (Abby, Blayze, Hopper by default) that players can search for loot when the owner is out, or chat with when the owner is home. |
 | ❌ | 🔴 | ❌ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
 | ❌ | 🔴 | ❌ | [Lonny's Castle](modules/lonnycastle.md) | A large explorable castle reached from one village. |

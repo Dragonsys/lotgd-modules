@@ -1,0 +1,38 @@
+# Home Navs
+
+`homenavs.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Lets the admin add up to ten custom links, each under its own heading, to the navigation of the home (login) page,
+for example to a forum or a wiki. A slot shows only when its heading, name and link are all filled in. The links open
+in a new window.
+
+## Installing on Resurrection
+1. Copy `homenavs.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'homenavs'` to `resurrection_bundled_modules()` and
+   `'homenavs' => '1.12'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it, and fill in the slots in its settings.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| nav1heading ... nav10heading | Nav heading for slot N | text | empty |
+| nav1name ... nav10name | Link text for slot N | text | empty |
+| nav1link ... nav10link | Link address for slot N | text | empty |
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- **Bug fix that changes what the module does:** the loop ran over slots 0 to 9, so slot 10 never showed (and slot 0
+  does not exist). It now runs over slots 1 to 10.
+
+## Limits on Resurrection
+- The uninstall message still says "Installing", as in the original.
+- Use ordinary `http(s)://` addresses; a `javascript:` link would be blocked by the game's Content Security Policy.
+
+## Original
+The unconverted module and its documentation: [`modules/homenavs.php`](../../modules/homenavs.php),
+[`docs/modules/homenavs.md`](../../docs/modules/homenavs.md).
