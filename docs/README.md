@@ -682,7 +682,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
 | ❌ | 🟢 | 📋 | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
 | ✅ | — | ✅ | [Glowing Stream](modules/glowingstream.md) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
-| ❌ | 🟢 | 📋 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
+| ❌ | 🟢 | 🚧 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
 | ❌ | 🟢 | 📋 | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
 | ❌ | 🟢 | 📋 | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
