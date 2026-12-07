@@ -32,13 +32,16 @@ hook it fires, or read its settings.
 | moon3name | Name of the third moon | Lurani |
 | moon3cycle | Days in the third moon's cycle (10–60) | 37 |
 | moon3place | Place in cycle (1–60) | random on install |
+| placed | Shown only: whether the install has placed the moons | (set by the install) |
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The three `moonNplace` settings had an empty default, which does not fit their `range` type; the default is now 1.
-  So that install still places each moon at a random point in its cycle, it now checks whether a place is stored
-  rather than reading the (now non-empty) default.
+  The game stores that default before the module's install runs, so a stored place cannot show whether the moons were
+  placed: a view-only `placed` setting (no default) is set once the install has put each moon at a random point in its
+  cycle, and a reinstall keeps the current places. (The conversion first checked `moon1place`, which never fired, so
+  every moon started new.)
 - Places and cycles are read as integers before they are incremented, compared or passed to `e_rand()` (`''` in
   arithmetic is a TypeError on PHP 8, and incrementing `''` is deprecated); moon names are passed as strings.
 - The player's location is read with `?? ''` when checking for the dwarven village.
