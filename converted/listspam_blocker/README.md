@@ -1,0 +1,47 @@
+# Spam blocker - list.php
+
+`listspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Rate-limits the public "List Warriors" page (`list.php`) by class-C subnet (the first three parts of the visitor's IP
+address). Each hit counts once, or five times when the `c` parameter starts with `1-`. Once a subnet passes 20 counted
+hits, visitors from it who are not signed in get a "Too many accesses... try again tomorrow" page; signed-in players
+are never blocked. About one hit in 50 clears out subnets first seen more than a day ago.
+
+## Installing on Resurrection
+1. Copy `listspam_blocker.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'listspam_blocker'` to `resurrection_bundled_modules()` and
+   `'listspam_blocker' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None declared. The module keeps its counters in an undeclared module setting, `lists` (a serialized array of
+subnet => add time and access count).
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- `$_GET['c']` is read with `?? ''` (it is often missing; an undefined key is fatal on Resurrection).
+- The subnet is built with `?? ''` for the second and third parts, so an IPv6 address (no dots) no longer reads
+  undefined array keys; an IPv6 visitor is counted by its whole address.
+- The access count and add time are read with `?? 0` and cast to integers, and the final over-the-limit check uses
+  `?? 0`, because the cleanup can remove the visitor's own entry just before it is read.
+- The signed-in check uses `empty()` so a missing `loggedin` key cannot throw.
+- `unserialize()` of the stored list is called with `allowed_classes => false` (it only ever holds arrays).
+- Removed the unreachable `exit()` after `page_footer()` (which already ends the request).
+- **Behaviour change (bug fix):** the cleanup compared each add time with `date("-1 day")`, which is a formatted date
+  string, not a time, so nothing was ever removed and a subnet that passed 20 hits stayed blocked forever. It now uses
+  `strtotime("-1 day")`, so a subnet's counter really does reset about a day after it was first seen, as the block
+  message ("in the last 24 hours ... try again tomorrow") always said.
+
+## Limits on Resurrection
+- The whole list is still rewritten to the module setting on every `list.php` hit, and `debug($lists)` still dumps the
+  tracked subnets to staff who see debug output (as in the original).
+- The block page rebuilds the template header itself, as the original did; it has the standard title and no scene alt
+  text of its own.
+
+## Original
+The unconverted module and its documentation: [`modules/listspam_blocker.php`](../../modules/listspam_blocker.php),
+[`docs/modules/listspam_blocker.md`](../../docs/modules/listspam_blocker.md).
