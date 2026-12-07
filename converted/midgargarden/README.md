@@ -1,0 +1,45 @@
+# Garden of Honor
+
+`midgargarden.php` · **Category:** Village · **Version:** 1.0 · **Author:** Gilwen
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A small decorative village location. A "Garden of Honor" link in the village's fight section leads through an
+entrance to the garden, where players can read a "white rock" inscription honouring the village chief, or sit on the
+benches, which hold a 30-line commentary area (section `midgargarden`). The rock text ends with the placeholder
+"Enter name of village chief", which the readme (`midgargarden/gardenofhonor.txt`) says admins should edit in the
+source.
+
+## Installing on Resurrection
+1. Copy `midgargarden.php` and the `midgargarden/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'midgargarden'` to `resurrection_bundled_modules()` and
+   `'midgargarden' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| midgargardenloc | Where do the gardens appear? (village name) | the game's village name |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- Translated the German settings title and label to English ("Midgar Gardens - Settings", "Where do the gardens
+  appear? (village name)"); the originals also had mis-encoded umlauts.
+- `midgargardenloc` was type `location` (a select of the Cities module's places), which Resurrection does not save
+  (the module could not be configured); it is now `text`, holding the village name, with the same default.
+- Removed `require_once("common.php")` from the top of the file (the game has already loaded it; loading it again from
+  the upgrade command would be wrong).
+- The `changesetting` hook's `setting`, `old` and `new` keys are read with `?? ''`.
+
+## Limits on Resurrection
+- The `newday` hook is registered but the module does nothing with it (as in the original); harmless, kept.
+- The rock still reads "Enter name of village chief" until you edit that line in `midgargarden_run()`.
+- The commentary section is not added to the Moderation list (no `moderate` hook, as in the original).
+- The module reads an undeclared pref `looktoday` it never uses (as in the original); it reads back empty, harmlessly.
+- The `` `9 `` colour mentioned in the readme is not used by the module itself.
+
+## Original
+The unconverted module and its documentation: [`modules/midgargarden.php`](../../modules/midgargarden.php),
+[`modules/midgargarden/`](../../modules/midgargarden/), [`docs/modules/midgargarden.md`](../../docs/modules/midgargarden.md).
