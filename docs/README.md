@@ -676,7 +676,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Fruit Tree](modules/fruittree.md) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
 | ❌ | 🟢 | 🚧 | [Geisha Girls](modules/geisha.md) | One-screen forest event: the player chases off a bandit and receives a gold reward. |
 | ❌ | 🟢 | 🚧 | [Geisha Wagon](modules/geishawagon.md) | A forest event with mildly adult-themed text: a wagon of Geisha offers "service" for a gem. |
-| ❌ | 🟢 | 📋 | [Gem Giant](modules/gemgiant.md) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
+| ❌ | 🟢 | 🚧 | [Gem Giant](modules/gemgiant.md) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
 | ❌ | 🔴 | ❌ | [Gem's Gnome](modules/gnomogemme.md) | A forest gambling event: a gnome with a bag of gems lets the player pay gems to guess dice rolls on dice with an increasing number of faces. |
 | ❌ | 🟡 | ❌ | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
 | ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
