@@ -685,7 +685,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
 | ❌ | 🟢 | 🚧 | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
-| ❌ | 🟢 | 📋 | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
+| ❌ | 🟢 | 🚧 | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
 | ❌ | 🟡 | ❌ | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
 | ❌ | 🟢 | 📋 | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
 | ❌ | 🟢 | 📋 | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |

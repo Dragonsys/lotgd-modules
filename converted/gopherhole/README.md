@@ -1,0 +1,40 @@
+# Gopher Hole
+
+`gopherhole.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A one-screen forest event with no choices: the player steps into a gopher hole and traps a sleeping leprechaun, who
+pays a random amount of gold between level × `mingold` and level × `maxgold` for his freedom. The find is logged in
+the debug log.
+
+## Installing on Resurrection
+1. Copy `gopherhole.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'gopherhole'` to `resurrection_bundled_modules()` and
+   `'gopherhole' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| mingold | range 100–300 | Minimum gold to find (multiplied by level) | 100 |
+| maxgold | range 100–1000 | Maximum gold to find (multiplied by level) | 100 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The settings are read as integers and the gold found is cast to an integer (`get_module_setting()` returns a string;
+  `e_rand()` can return a float).
+- `maxgold`'s range was 500–1000, which its default (100) lies outside. Resurrection refuses a value outside its range,
+  so the settings could not be saved as they stood. Its lower bound is lowered to the default (100); the default and
+  upper bound are unchanged, so the gold found is as before (exactly level × 100 until an admin raises `maxgold`).
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/gopherhole.php`](../../modules/gopherhole.php),
+[`docs/modules/gopherhole.md`](../../docs/modules/gopherhole.md).
