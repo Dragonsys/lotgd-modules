@@ -7,7 +7,7 @@
 ## What it does
 Puts a "Petition Viewer" link under a "Superuser" nav heading on every page for staff with petition rights
 (`SU_EDIT_PETITIONS`), except the Grotto and the petition viewer itself, so they can reach petitions without going
-through the Grotto. Each staff member can turn the link off in Preferences ("Show petition link?"); that preference is
+through the Grotto. Each staff member can turn the link off on an options page linked from Preferences ("Show petition link?"); that preference is
 only offered to accounts with petition rights.
 
 ## Installing on Resurrection
@@ -22,7 +22,7 @@ None.
 
 | Preference | Description | Type | Default |
 |---|---|---|---|
-| check_link | Show petition link? | bool | 1 |
+| showlink | Show petition link? | bool | 1 |
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
@@ -33,6 +33,12 @@ None.
 - `superuser` is read with `?? 0` and cast to an integer, and the link is only considered for a signed-in account
   (a signed-out visitor has no staff flags, so nothing it saw changes; this avoids reading a preference with no account).
 - `petlink/readme.txt` is copied unchanged.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `check_` prefix
+  (`check_link` → `showlink`) and moved to the module's own page, `runmodule.php?module=petlink&op=options`: a POST form with a one-use
+  action token, linked as "Petition link" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
+  Only staff with `SU_EDIT_PETITIONS` get the link and the page (the `checkuserpref` hook that hid the field is gone).
 
 ## Limits on Resurrection
 - On staff pages Resurrection shows the staff shell, whose side navigation already has Petitions; there the extra

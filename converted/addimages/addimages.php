@@ -48,7 +48,7 @@ function addimages_getmoduleinfo(){
 		),
 		"prefs"=>array(
 			"Add Images Module User Preferences,title",
-			"user_addimages"=>"Display Location Images?,bool|1",
+			"showimages"=>"Display Location Images?,bool|1",
 		),
 	);
 	return $info;
@@ -83,8 +83,16 @@ function addimages_install(){
 	module_addhook("newday");
 	module_addhook("rock");
 	module_addhook("stables-desc");
+	module_addhook("footer-prefs");
+	addimages_renameprefs(array("user_addimages"=>"showimages"));
 	//bank hook?  armor and weapon hooks?
 	return true;
+}
+
+function addimages_optionfields(){
+	return array(
+		"showimages"=>array("bool", "Display Location Images?"),
+	);
 }
 
 function addimages_uninstall(){
@@ -94,7 +102,11 @@ function addimages_uninstall(){
 
 function addimages_dohook($hookname,$args){
 	global $session;
-	if (get_module_pref("user_addimages") == 1){
+	if ($hookname == "footer-prefs") {
+		addimages_optionsnav();
+		return $args;
+	}
+	if (get_module_pref("showimages") == 1){
 		// The dragon and forest settings are named for the place, not the hook.
 		$settingnames = array("dragonkill"=>"dragon", "forestsearch"=>"forest");
 		if (get_module_setting($settingnames[$hookname] ?? $hookname)){
@@ -106,4 +118,103 @@ function addimages_dohook($hookname,$args){
 		}
 	}
 	return $args;
+}
+
+// Player options page. Resurrection's Preferences page refuses every module preference a player posts (prefs.php keeps
+// user_ and check_ preferences fail-closed), so this module's player options have no user_ prefix and are set here, on
+// the module's own page, reached from a link on Preferences. Each field is a type and a label: bool, int (min, max),
+// text (max length), textarea (max length) or enum (value => label).
+function addimages_optionsnav(){
+	addnav("Module Options");
+	addnav("Location images","runmodule.php?module=addimages&op=options");
+}
+
+function addimages_optionvalue($field, $posted){
+	if ($field[0] == "bool") {
+		if ($posted === null) return "0";
+		return $posted === "1" ? "1" : null;
+	}
+	if (!is_string($posted)) return null;
+	switch ($field[0]) {
+	case "int":
+		if (!preg_match('/\A-?[0-9]+\z/', $posted)) return null;
+		$value = (int)$posted;
+		return ($value < $field[2] || $value > $field[3]) ? null : (string)$value;
+	case "text":
+	case "textarea":
+		$posted = str_replace("\r\n", "\n", $posted);
+		return mb_strlen($posted) > $field[2] ? null : $posted;
+	case "enum":
+		return array_key_exists($posted, $field[2]) ? $posted : null;
+	}
+	return null;
+}
+
+function addimages_optioncontrol($key, $field, $value){
+	$name = htmlspecialchars($key, ENT_QUOTES, 'UTF-8');
+	$label = htmlspecialchars(full_sanitize(translate_inline($field[1])), ENT_QUOTES, 'UTF-8');
+	$value = (string)$value;
+	$shown = htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+	switch ($field[0]) {
+	case "bool":
+		return "<p><label><input type='checkbox' name='$name' value='1'".($value ? " checked" : "")."> $label</label></p>";
+	case "int":
+		return "<p><label>$label <input type='number' name='$name' min='".(int)$field[2]."' max='".(int)$field[3]."' step='1' value='$shown'></label></p>";
+	case "text":
+		return "<p><label>$label <input type='text' name='$name' maxlength='".(int)$field[2]."' value='$shown'></label></p>";
+	case "textarea":
+		return "<p><label>$label<br><textarea name='$name' rows='8' cols='60' maxlength='".(int)$field[2]."'>$shown</textarea></label></p>";
+	case "enum":
+		$out = "<p><label>$label <select name='$name'>";
+		foreach ($field[2] as $option => $text) {
+			$out .= "<option value='".htmlspecialchars((string)$option, ENT_QUOTES, 'UTF-8')."'".((string)$option === $value ? " selected" : "").">"
+				.htmlspecialchars(full_sanitize(translate_inline($text)), ENT_QUOTES, 'UTF-8')."</option>";
+		}
+		return $out."</select></label></p>";
+	}
+	return "";
+}
+
+function addimages_run(){
+	global $session;
+	$back = array('Back to Preferences', 'prefs.php');
+	if (httpget('op') !== 'options') {
+		resurrection_refuse_page(404, 'There is no such page.', 'Location Image Options', 'There is no such page.', $back);
+	}
+	require_once("lib/content_editor.php");
+	$fields = addimages_optionfields();
+	$url = "runmodule.php?module=addimages&op=options";
+	$context = (string)$session['user']['acctid'].":options";
+	page_header("Location Image Options");
+	if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
+		resurrection_consume_action("addimages-options", $context);
+		$values = array();
+		foreach ($fields as $key => $field) {
+			$values[$key] = addimages_optionvalue($field, $_POST[$key] ?? null);
+			if ($values[$key] === null) {
+				resurrection_refuse_page(400, 'That option value is not allowed. Nothing was changed.', 'Location Image Options',
+					'That option value is not allowed. Nothing was changed.', array('Back to the options', $url));
+			}
+		}
+		foreach ($values as $key => $value) set_module_pref($key, $value);
+		output("`@Your options are saved.`0`n`n");
+	}
+	if ($fields) {
+		rawoutput(resurrection_content_form($url, "addimages-options", $context));
+		foreach ($fields as $key => $field) rawoutput(addimages_optioncontrol($key, $field, get_module_pref($key)));
+		rawoutput("<button class='".resurrection_button_class(true)."'>".htmlspecialchars(translate_inline("Save"), ENT_QUOTES, 'UTF-8')."</button></form>");
+	}
+	addnav("Return");
+	addnav("Back to Preferences", "prefs.php");
+	page_footer();
+}
+
+// Moves 1.1.2's user_ and check_ preference names to this module's new ones. A player's old value wins over a row
+// already stored under the new name.
+function addimages_renameprefs($names){
+	$table = db_prefix("module_userprefs");
+	foreach ($names as $old => $new) {
+		db_query("DELETE n FROM $table n JOIN $table o ON o.modulename=n.modulename AND o.userid=n.userid WHERE n.modulename=? AND n.setting=? AND o.setting=?", true, ["addimages", $new, $old]);
+		db_query("UPDATE $table SET setting=? WHERE modulename=? AND setting=?", true, [$new, "addimages", $old]);
+	}
 }

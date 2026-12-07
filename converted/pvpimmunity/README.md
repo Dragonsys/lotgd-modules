@@ -5,7 +5,7 @@
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
 ## What it does
-Lets players opt out of player-versus-player fighting with a "Willing to engage in PvP?" option on their Preferences
+Lets players opt out of player-versus-player fighting with a "Willing to engage in PvP?" option on an options page linked from their Preferences
 page. Unwilling players are removed from everyone's PvP target list, and the village "Slay Other Players" link and the
 inn's "Who's upstairs?" link are hidden from them. The choice can be changed only once per dragon kill: changing it, or
 attacking someone in PvP, locks it until the next dragon kill. Willing, unlocked players are warned before their first
@@ -24,12 +24,18 @@ Player preferences:
 | Preference | Description | Default |
 |---|---|---|
 | locked | Is this player blocked from changing their immunity status? (bool) | 1 |
-| check_willing | Willing to engage in PvP? (bool, the player sets it in Preferences) | 1 |
+| willing | Willing to engage in PvP? (bool, the player sets it on the options page) | 1 |
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
-- Nothing else needed changing.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `check_` prefix
+  (`check_willing` → `willing`) and moved to the module's own page, `runmodule.php?module=pvpimmunity&op=options`: a POST form with a one-use
+  action token, linked as "PvP immunity" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
+  The `checkuserpref` and `notifyuserprefchange` hooks are gone with the Preferences field: while the choice is
+  locked the page shows it read-only, and changing it locks it until the next dragon kill, as before.
 
 ## Limits on Resurrection
 - The `heidi-end` hook never fires: it belongs to the Heidi module, which Resurrection does not have. The registration

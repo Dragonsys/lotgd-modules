@@ -5,9 +5,9 @@
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
 ## What it does
-Players can add extra details to their bio from their Preferences page: age, height, eye and hair colour (when the
+Players can add extra details to their bio from an options page linked from Preferences: age, height, eye and hair colour (when the
 admin allows physical stats) and an extra block of text (when the admin allows it). They show in the bio once the
-player turns the display on. The Preferences page shows the character limit, and text over it is cut to the limit.
+player turns the display on. The options page shows the character limit, and text over it is cut to the limit when it is saved.
 
 ## Installing on Resurrection
 1. Copy `additionalbioinfos.php` into the game's `modules/` folder.
@@ -25,20 +25,23 @@ player turns the display on. The Preferences page shows the character limit, and
 
 | Preference | Description | Default |
 |---|---|---|
-| user_showbioinfo | Show this info in the bio | 0 |
-| user_additionalbioinfo | Additional bio text (textarea) | (empty) |
-| user_age | Age, 0–120 (0 = not set) | 0 |
-| user_height | Height in cm, 80–215 (80 = not set) | 120 |
-| user_eyecolour | Eye colour (colour codes allowed) | (empty) |
-| user_haircolour | Hair colour (colour codes allowed) | (empty) |
+| showbioinfo | Show this info in the bio | 0 |
+| additionalbioinfo | Additional bio text (textarea) | (empty) |
+| age | Age, 0–120 (0 = not set) | 0 |
+| height | Height in cm, 80–215 (80 = not set) | 120 |
+| eyecolour | Eye colour (colour codes allowed) | (empty) |
+| haircolour | Hair colour (colour codes allowed) | (empty) |
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The extra text is read as a string before `str_replace()`/`strlen()` (a player without it gave `null`, a PHP 8
   deprecation), and `charlimit` is cast to an integer before the arithmetic.
-- The Preferences footer now writes the preference only when it cuts the text; before it wrote it on every view of
-  Preferences, with the same value. The result is the same.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preferences lost their `user_` prefix
+  (`user_showbioinfo` → `showbioinfo`, `user_additionalbioinfo` → `additionalbioinfo`, `user_age` → `age`, `user_height` → `height`, `user_eyecolour` → `eyecolour`, `user_haircolour` → `haircolour`) and moved to the module's own page, `runmodule.php?module=additionalbioinfos&op=options`: a POST form with a one-use
+  action token, linked as "Additional bio information" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 - A textarea preference holds at most 4096 bytes on Resurrection, so a `charlimit` above that has no effect (the

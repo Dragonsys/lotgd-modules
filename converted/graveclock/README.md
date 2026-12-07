@@ -24,16 +24,21 @@ text (for example "A sinister demon hangs upon the door, chanting that the new d
 
 | Preference | Description | Type | Default |
 |---|---|---|---|
-| user_showTime | See the time till the next new day in the Graveyard | bool | Yes |
+| showTime | See the time till the next new day in the Graveyard | bool | Yes |
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - **Behaviour change (bug fix):** the hook read the preference `showTime`, but the module declares `user_showTime`,
-  so the clock never showed and the module did nothing. It now reads `user_showTime`, so the clock shows in the
+  so the clock never showed and the module did nothing. It now reads the declared preference (named `showTime` again since the options page, see below), so the clock shows in the
   graveyard for every player who has not turned it off.
 - The `graveclock/` folder holds only the original `readme.txt`, copied unchanged.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `user_` prefix
+  (`user_showTime` → `showTime`) and moved to the module's own page, `runmodule.php?module=graveclock&op=options`: a POST form with a one-use
+  action token, linked as "Graveyard clock" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 - As in the original, the `newDay` setting is never read; use the player preference to hide the clock.

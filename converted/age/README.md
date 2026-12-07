@@ -18,11 +18,16 @@ Adds "Age" under Vital Info in the character stats: the core `age` field (days p
 ## Settings
 | Preference | Description | Default |
 |---|---|---|
-| user_showspec | Do you wish for Age to be displayed (bool) | Yes |
+| showspec | Do you wish for Age to be displayed (bool) | Yes |
 
 ## Changes from the original
 - Version raised from 1.0b to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `user_` prefix
+  (`user_showspec` → `showspec`) and moved to the module's own page, `runmodule.php?module=age&op=options`: a POST form with a one-use
+  action token, linked as "Age display" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 None known.
