@@ -119,7 +119,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Grotto Links](modules/grotlink.md) | A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access. |
 | ❌ | 🟢 | 🚧 | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
 | ❌ | 🔴 | ❌ | [Grotto Warriors Online](modules/grotto_warriorsonline.md) | Adds Grotto links that open popups listing who is online and the newest registered players, with a short bio view, so staff do not have to leave the Grotto. |
-| ❌ | 🟢 | 📋 | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
+| ❌ | 🟢 | 🚧 | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
 | ❌ | 🟡 | ❌ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
 | ❌ | 🟡 | ❌ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
 | ❌ | 🟡 | ❌ | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
