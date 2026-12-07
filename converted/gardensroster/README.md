@@ -1,0 +1,40 @@
+# Gardens Roster
+
+`gardensroster.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Shows which signed-in players are in the gardens: "Looking around the Gardens you see..." followed by their names (the
+viewer is shown as "Yourself"). Entering the gardens marks the player as there; visiting the village clears the mark.
+Only players marked, signed in and active within the login timeout are listed; nothing is shown if nobody is there.
+
+## Installing on Resurrection
+1. Copy `gardensroster.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'gardensroster'` to `resurrection_bundled_modules()` and
+   `'gardensroster' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+No module settings.
+
+| Preference | Type | Description | Default |
+|---|---|---|---|
+| ingardens | bool | Is this user in the Gardens? | 0 |
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- The roster query now binds its values (module name, preference name, value and the cut-off time) as `?` parameters
+  instead of writing them into the SQL text. The cut-off time is computed the same way (now minus `LOGINTIMEOUT`
+  seconds, 300 if the setting is missing). The preference value is compared as the text `'1'`, which is how
+  `set_module_pref()` and the Accounts page store it.
+
+## Limits on Resurrection
+- As in the original, the mark is cleared only in the village, so a player who leaves the gardens another way stays
+  listed until they visit the village or their login times out.
+
+## Original
+The unconverted module and its documentation: [`modules/gardensroster.php`](../../modules/gardensroster.php),
+[`docs/modules/gardensroster.md`](../../docs/modules/gardensroster.md).
