@@ -40,6 +40,8 @@ None.
 - The `tempmute` preference is cast to an integer wherever it is counted or compared; `$args['resurrection']` and
   `$args['acctid']` are read with `??`.
 - Replaced a Windows-1252 apostrophe ("player's") with a plain one, so the file is valid UTF-8.
+- Each mute button has its own token scope (`mutemod-<action>`). With one shared scope, the bio's second button replaced
+  the first one's token, so "Mute player" always came back as an expired action.
 
 ## Limits on Resurrection
 - The `mute` and `tempmute` hooks are fired as before, but no Resurrection module listens to them.
