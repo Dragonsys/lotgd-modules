@@ -733,7 +733,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
 | ❌ | 🟡 | ❌ | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
 | ❌ | 🟢 | 🚧 | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
-| ❌ | 🟢 | 📋 | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
+| ❌ | 🟢 | 🚧 | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
 | ❌ | 🟡 | ❌ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
 | ❌ | 🟡 | ❌ | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
