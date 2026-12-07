@@ -1,0 +1,42 @@
+# Coin Flip
+
+`coinflip.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event where a little dwarf offers the player a coin-flip bet for a fixed amount of gold (`goldbetamount`,
+5000 by default). If the player plays, they win that much gold with a `coinflipchance`% chance (50% by default) and
+lose it otherwise. Declining just earns a taunt.
+
+## Installing on Resurrection
+1. Copy `coinflip.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'coinflip'` to `resurrection_bundled_modules()` and
+   `'coinflip' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| coinflipchance | Chance the player will be right (%) | range 1-100 | 50 |
+| goldbetamount | How much the player must wager to play | range 250-10000, step 250 | 5000 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Cast both settings to integers (settings are strings; gold must stay an integer).
+- **Behaviour fix:** the event now ends after the player plays or declines (`specialinc` is cleared). In the original
+  it never ended, so the player stayed in the event and could repeat the bet forever (listed in the doc's Notes).
+- **Behaviour fix:** a player who does not have the wager is now turned away ("No gold, no game!") with no change to
+  their gold. In the original, losing took the wager anyway and could leave the player with negative gold (listed in
+  the doc's Notes).
+- The two play outcomes are now `if`/`elseif` with the new gold check; `and` became `&&`. Same results otherwise.
+- Losing the bet keeps gold at 0 or more (`max(0, ...)`): `gold` is unsigned and strict MariaDB refuses a negative value. The new gold check already prevents it; this is a safeguard.
+
+## Limits on Resurrection
+- None known. The Yes/No choices stay GET links, as the bundled random events' do.
+
+## Original
+The unconverted module and its documentation: [`modules/coinflip.php`](../../modules/coinflip.php),
+[`docs/modules/coinflip.md`](../../docs/modules/coinflip.md).
