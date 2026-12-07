@@ -869,7 +869,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Avatars](modules/avatars.md) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
 | ❌ | 🔴 | ❌ | [Background Music](modules/background_music.md) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. |
 | ❌ | 🟡 | ❌ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
-| ❌ | 🟢 | 📋 | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
+| ❌ | 🟢 | 🚧 | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
 | ❌ | 🔴 | ❌ | [Bio: Personal Website](modules/perws.md) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
 | ❌ | 🟡 | ❌ | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
 | ❌ | 🟢 | 📋 | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
