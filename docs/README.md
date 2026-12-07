@@ -701,7 +701,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Leprechaun](modules/lep.md) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. |
 | ❌ | 🟢 | 🚧 | [Lightning Rod](modules/lightningrod.md) | A harsh forest event: lightning strikes the player's weapon. |
 | ❌ | 🔴 | ❌ | [Lonestrider's Band](modules/thieves.md) | A forest special where the elven thief Lonestrider and his gang demand a share of the player's gems. |
-| ❌ | 🟢 | 📋 | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
+| ❌ | 🟢 | 🚧 | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
 | ❌ | 🟢 | 📋 | [Lose Gems](modules/losegem.md) | A forest special where the player falls off a cliff and loses some gems. |
 | ❌ | 🟢 | 📋 | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
 | ❌ | 🔴 | ❌ | [Lost Little Girl](modules/littlegirl.md) | Based on a LORD2 event: the player meets a lost girl in the forest and can escort her. |
