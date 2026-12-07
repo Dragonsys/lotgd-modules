@@ -982,7 +982,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Altar of Ramius](modules/ramiusaltar.md) | A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. |
+| ❌ | 🟢 | 🚧 | [Altar of Ramius](modules/ramiusaltar.md) | A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. |
 | ❌ | 🟢 | 🚧 | [Dead Cat](modules/deadcat.md) | A tiny graveyard event: the dead player squashes something with a tombstone; if it was a cat, Ramius is pleased. |
 | ❌ | 🟢 | 🚧 | [Dieing Warrior](modules/dieingwarrior.md) | A small graveyard special: a dying warrior begs for water, and the outcome randomly costs or gains the player some favor with the underworld lord. |
 | ❌ | 🟢 | 🚧 | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
