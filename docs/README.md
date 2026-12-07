@@ -873,7 +873,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Bio: Personal Website](modules/perws.md) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
 | ❌ | 🟡 | ❌ | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
 | ❌ | 🟢 | 🚧 | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
-| ❌ | 🟢 | 📋 | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
+| ❌ | 🟢 | 🚧 | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
 | ❌ | 🟢 | 🚧 | [Chains from the Shades](modules/chains.md) | A penalty for being resurrected: a resurrected player may wake up wrapped in chains that weaken them in combat for a number of rounds. |
 | ❌ | 🟡 | ❌ | [Change Player](modules/changeplayer.md) | A developer utility, with no player-facing content. |
 | ❌ | 🔴 | ❌ | [City Preferences Addon](modules/cityprefs.md) | A library/editor module that gives each city an id so other modules can store per-city settings (`prefs-city` object prefs). |

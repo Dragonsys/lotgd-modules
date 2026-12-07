@@ -1,0 +1,45 @@
+# Carry over turns
+
+`turns.php` · **Category:** General · **Version:** 1.3.0 · **Author:** kickme
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Unused forest fights carry over to the next game day, up to a limit. Just before a new day the player's remaining
+forest fights are saved; on the new day they are added to the fresh allotment with the message "You gain X forest
+fights due to not using them yesterday!". The limit applies either to the number carried over (default, 200) or to the
+total after carry-over.
+
+## Installing on Resurrection
+1. Copy `turns.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'turns'` to `resurrection_bundled_modules()` and
+   `'turns' => '1.3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| max | What the limit applies to: 0 the carried-over amount, 1 the total turns | 0 |
+| amount | Maximum turns allowed | 200 |
+
+| Preference | Description | Default |
+|---|---|---|
+| turns | Turns saved for carry-over (should be zero between days) | 0 |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The `amount` setting, the game's turns setting, the saved turns and the player's turns are read as integers before
+  arithmetic and comparisons (`''` in arithmetic is a TypeError on PHP 8).
+- The player's forest fights are kept at 0 or more after the carry-over: a negative carry (from other modules'
+  penalties, as the doc's Notes say) could otherwise go below 0, which strict MariaDB refuses in the unsigned `turns`
+  column.
+
+## Limits on Resurrection
+- As in the original: in "Total" mode the module does nothing unless `amount` is above the game's forest fights per
+  day, and with the default 200 players who skip days can bank many forest fights.
+- It also carries turns over on a resurrection new day (Ramius), as 1.1.2's `newday-intercept` did.
+
+## Original
+The unconverted module and its documentation: [`modules/turns.php`](../../modules/turns.php),
+[`docs/modules/turns.md`](../../docs/modules/turns.md).
