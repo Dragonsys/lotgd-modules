@@ -1580,7 +1580,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | 🚧 | [Donation points for DKs](modules/dkdonationreward.md) | Gives players free donation points every N dragon kills, with an optional message on the dragon-kill screen. |
-| ❌ | 🟢 | 📋 | [Newbie gem gift](modules/newbiegemgift.md) | Gives each new player a one-time gift of gems, with a thank-you message, after a set number of new days. |
+| ❌ | 🟢 | 🚧 | [Newbie gem gift](modules/newbiegemgift.md) | Gives each new player a one-time gift of gems, with a thank-you message, after a set number of new days. |
 
 ## RPG
 
