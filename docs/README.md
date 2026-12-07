@@ -72,7 +72,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Bio Alt](modules/bioalt.md) | Staff tool that adds "possible alts" lookups to character bios, matching other accounts by IP address or by unique (cookie) ID. |
 | ❌ | 🟡 | ❌ | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
 | ❌ | 🟡 | ❌ | [Bio Viewing](modules/bioviewing.md) | Shows extra character details (gold, bank, gems, experience, stats, hitpoints, turns, PvP fights, favor, last on) in player bios. |
-| ❌ | 🟢 | 📋 | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
+| ❌ | 🟢 | 🚧 | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ❌ | [Blocker](modules/blocker.md) | Blocks new account registrations whose email address matches a block list, optionally only warning the admin. |
 | ❌ | 🟡 | ❌ | [Bonus Interest](modules/interest.md) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
 | ❌ | 🔴 | ❌ | [Brendan Blocker](modules/bblock.md) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. |

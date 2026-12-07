@@ -1,0 +1,47 @@
+# Block Core Programs
+
+`coreblocker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS, idea by Daddlertl and Nightborn
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Lets an admin hide chosen core village locations from the village navigation without editing core files. For each
+location switched on (Gardens, Curious Looking Rock, Gypsy, Hall of Fame, Stables, Bank, Hunter's Lodge, Daily News,
+Inn, List of Players, FAQ, Mercenary Camp, PvP) its village link disappears. Links to the same pages from other places
+are not affected.
+
+## Installing on Resurrection
+1. Copy `coreblocker.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'coreblocker'` to `resurrection_bundled_modules()` and
+   `'coreblocker' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| gardens | Block the Gardens? | 0 |
+| rock | Block the Curious Looking Rock? | 0 |
+| gypsy | Block the Gypsy? | 0 |
+| hof | Block the Hall of Fame? | 0 |
+| stables | Block the Stables? | 0 |
+| bank | Block the Bank? | 0 |
+| inn | Block the Inn? | 0 |
+| list | Block the List of Players? | 0 |
+| faq | Block the Faq? | 0 |
+| lodge | Block the Hunter's Lodge? | 0 |
+| news | Block the Daily News? | 0 |
+| mercenarycamp | Block the Mercenary Camp? | 0 |
+| pvp | Block pvp? | 0 |
+
+All are `bool`.
+
+## Changes from the original
+- Added the entry guard and removed the closing `?>`.
+
+## Limits on Resurrection
+- Only the village links are hidden; other pages that link to the same places still reach them, as in the original.
+
+## Original
+The unconverted module and its documentation: [`modules/coreblocker.php`](../../modules/coreblocker.php),
+[`docs/modules/coreblocker.md`](../../docs/modules/coreblocker.md).
