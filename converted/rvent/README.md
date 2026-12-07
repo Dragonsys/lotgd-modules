@@ -1,0 +1,38 @@
+# Random Events
+
+`rvent.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A flavour forest event with five short scenes (a rabbit hole, a wounded peasant, an abandoned wagon, bandits robbing
+travellers, the sheriff's posse). The text and a small reward (1-3 gold or favor, or the loss of a turn) depend on
+whether the player is good, evil or neutral according to the alignment module; without that module every player is
+neutral.
+
+## Installing on Resurrection
+1. Copy `rvent.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'rvent'` to `resurrection_bundled_modules()` and
+   `'rvent' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard; removed the closing `?>`.
+- `$alignment`, `$good` and `$evil` were undefined when the alignment module is not active (an undefined variable is
+  fatal on Resurrection). They now start at 0, which keeps every player neutral, as the original's comparisons of
+  undefined values did. With alignment active they are read as integers.
+- The rabbit hole's lost turn never takes turns below 0 (`turns` is unsigned on strict MariaDB).
+
+## Limits on Resurrection
+- Resurrection does not ship the alignment module, so unless you add a converted one every player gets the neutral
+  text and reward.
+- As in the original, `case 7` is listed twice (the peasant scene only appears on a roll of 2) and a roll of 6 shows
+  nothing. Left unchanged, as it does not break anything.
+
+## Original
+The unconverted module and its documentation: [`modules/rvent.php`](../../modules/rvent.php),
+[`docs/modules/rvent.md`](../../docs/modules/rvent.md).
