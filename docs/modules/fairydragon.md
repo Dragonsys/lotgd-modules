@@ -7,6 +7,9 @@
 ## Summary
 A rare forest find: a tiny "fairy dragon" companion that the player names. It fights alongside them in forest and dragon fights, earns experience, learns three combat spells, brings small gifts, and dies of old age after a set number of days unless it gains enough experience to become immortal. A limited number exist on the server at once.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** The pet's three combat spells cannot be used in core fights; the pet itself works. Details: Spells use fightnav-specialties/apply-specialties with ?fd=; not fired on forest.php (lib/fightnav.php:52-57), extra keys refused (forest.php:27-30, lib/forest_combat.php:96, pvp.php:51, train.php:5). (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Finding**: forest event with chance `fairychance` (default 10) for players without one. If the server's pool is used up nothing happens; players below `fairydk` DKs only glimpse it. Otherwise "Take Fairy Dragon" → random sex → name it (up to `fdnamemax` characters; blank = `defaultname`). News: "… discovered a Fairy Dragon".
 - **Combat** (forest and dragon fights): if `fdauto`, an automatic attack buff deals `mindamage`–`maxdamage` per round. Each forest/dragon victory gives the pet `fdexp` + player level experience.

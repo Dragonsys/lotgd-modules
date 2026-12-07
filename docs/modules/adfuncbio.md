@@ -7,6 +7,9 @@
 ## Summary
 Puts three admin actions on a player's bio page: give a new day, fix navs, and kill the player. Access goes by the Edit Users flag and/or a per-player pref.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** "Give a new day" admin action cannot give a second new day the same game day. Details: Sets `lasthit` to grant a new day; core checks the `lastnewday` marker first (`lib/newday_daily.php:126-130` `resurrection_newday_eligible()`). Fix navs and kill actions are unaffected. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - On a bio, staff who pass the `runfrom` check get "Give Newday", "Fix Navs" and (if `hakil`) "Kill Player" under "Admin Functions".
   - `runfrom` 0: superuser flag Edit Users. 1: the viewer's `ha` pref. 2: both.

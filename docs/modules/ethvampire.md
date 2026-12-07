@@ -7,6 +7,9 @@
 ## Summary
 A random event in which a vampire bites the player once per dragon kill. Most victims just lose half their turns and HP; one in three is turned evil (alignment set to 0) and, if the `racevamp` module is active, turned into a Vampire.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Turning victims into the Vampire race is impossible; the bite itself works. Details: Sets race 'Vampire' (ethvampire.php:119,180) only when racevamp is active; any non-bundled race fails lib/newday_daily.php:96-97 "Invalid bundled identity". (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Happens in the village or the forest depending on `where` (chosen at install time), with chance `villagechance` / `forestchance` (default 10), and only if the player has not been bitten since their last dragon kill.
 - The player is attacked and clicks "Wake Up". Then:

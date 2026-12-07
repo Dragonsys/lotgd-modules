@@ -7,6 +7,9 @@
 ## Summary
 A companion pet found in a forest event. The gargoyle attacks automatically in forest and dragon fights, gains experience, learns up to three castable spells, ages and eventually dies unless it earns immortality. Copy of Eth's Fairy Dragon with a gargoyle theme. Uses a bare constant (`case forest:`) that is a fatal error on PHP 8.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Pet's castable spells cannot be used in forest or dragon fights; its automatic attack still works. Details: Spells are offered through `fightnav-specialties` with `op=fight&gg=N` links and run in `apply-specialties` (gargoyle.php:384-420). On forest.php core never fires `fightnav-specialties` (lib/fightnav.php:51-56), forest GET keys are limited to op,c,type,auto,newtarget (lib/forest_combat.php:96) and dragon GET keys to op,c,nointro (lib/dragon_combat.php:145); the specialty round only calls the player's own specialty module (lib/specialty_combat.php:21-31). The auto-attack buff via the `battle` hook (gargoyle.php:169-200) passes BuffState. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Finding one**: forest special event with chance `gargoylechance` (default 10), not offered to players who already own a gargoyle or a Fairy Dragon. If the server-wide pool is used up, or the player has fewer than `gargoyledk` DKs, nothing happens. Otherwise the player can **Take Gargoyle** and name it (up to `ggnamemax` characters, colour codes allowed; blank gives `defaultname`), or leave it. Gender is random. A news line is posted. A player who already owns one and reaches the event can **Ditch the gargoyle**.
 - **Battle**: in forest and dragon fights the pet adds a permanent-round attack buff for `mindamage`–`maxdamage` damage per round (if `ggauto`). Flavour text for graveyard, PvP and training fights. After a forest/dragon win it gains `ggexp` + player level experience.

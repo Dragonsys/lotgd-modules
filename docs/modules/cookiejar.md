@@ -7,6 +7,9 @@
 ## Summary
 A village "steal a cookie" jar with 32 equally likely random results, from small boosts to death, a sex change or a free new day. Many results are generous or permanent, and several are buggy.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** One of 32 jar outcomes (case 32) is a free new day, which core refuses; the rest is fine. Details: cookiejar.php:503-510 links "NEW DAY" to newday.php. Core: lib/newday_daily.php:126-130 `resurrection_newday_eligible()` allows one new day per game day. Drop or replace that outcome when porting. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Village** (every village, "Fun Player Stuff"): "The Cookie Jar", shown while the player is under the daily, per-DK and lifetime limits.
 - **Steal a Cookie** counts one attempt and rolls 1–32:

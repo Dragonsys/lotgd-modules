@@ -7,6 +7,9 @@
 ## Summary
 A German-language add-on for the execution square (`richtplatz`) at the city gate. The executioner's room lets players pay off bounties, buy a race change, trade arena points for goods, or fight the executioner. The gallows is a random event page tied to alignment. Several outcomes are very unbalanced: free level-ups past 15, permanent stat gains, and large bank payouts.
 
+## Resurrection compatibility
+**Works on Resurrection v1.1.0, with one part lost.** Race change offers non-bundled races (Felyne, Storm); picking one stops that player's new day. Details: Race-change nav list includes `rasse=Felyne` and `rasse=Storm` (henkerstube.php ~276-283), applied at new day (henkerstube.php:137-150). lib/newday_daily.php:96-97 refuses any race but Human/Elf/Dwarf/Troll. The other features (bounties, arena goods, executioner fight) and the four bundled races are unaffected. (Core file paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 All text is German. The executioner's name comes from `henkername`. Helper pages are in `modules/stadttor/` (`henker_main.php`, `galgen.php`, `kopfgeld.php`, `rechja.php`, `rechnein.php`, `arena.php`, `arena_handel.php`).
 
