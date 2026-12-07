@@ -251,7 +251,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Backpack](modules/backpack.md) | A backpack sold in the General Store that gives a "Backpack" inventory page in the village. |
-| ❌ | 🟢 | 📋 | [General Store](modules/generalstore.md) | An empty village shop framework. |
+| ❌ | 🟢 | 🚧 | [General Store](modules/generalstore.md) | An empty village shop framework. |
 
 ## Boosts
 
