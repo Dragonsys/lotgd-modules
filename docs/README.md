@@ -837,7 +837,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Diancecht's Waterfall](modules/dianfall.md) | A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. |
 | ❌ | 🟢 | 🚧 | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
 | ❌ | 🟡 | ❌ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
-| ❌ | 🟢 | 📋 | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
+| ❌ | 🟢 | 🚧 | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
 | ❌ | 🟡 | ❌ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ❌ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
 | ❌ | 🔴 | ❌ | [Gardener](modules/gardener.md) | A once-per-day quiz that teaches the rules of the Gardens chat area: a gardener asks a true/false question about Gardens etiquette and rewards correct answers with gold or a gem. |
