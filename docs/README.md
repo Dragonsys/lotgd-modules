@@ -136,7 +136,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |
 | ❌ | 🟡 | ❌ | [Most Donators Ranking](modules/mostdonators.md) | Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire. |
 | ❌ | 🔴 | ❌ | [Mundane Module Manager Links](modules/mngmods.md) | A tiny admin convenience module: adds a "Manage Modules" shortcut to the village, forest and shades for superusers who can manage modules. |
-| ❌ | 🟢 | 📋 | [Mute Moderation](modules/mutemod.md) | Lets staff mute players from commentary, either permanently or for a number of game days, from the player's bio page. |
+| ❌ | 🟢 | 🚧 | [Mute Moderation](modules/mutemod.md) | Lets staff mute players from commentary, either permanently or for a number of game days, from the player's bio page. |
 | ❌ | 🔴 | ❌ | [Name Change Alert](modules/changenamealert.md) | Companion to `changename`: locks out players who are still using a forced placeholder name (the changename "basename" plus a number) until they petition for a new name. |
 | ❌ | 🔴 | ❌ | [Name Change module](modules/changename.md) | Moderator tool for forcibly renaming players with inappropriate names to a numbered placeholder (e.g. |
 | ❌ | 🟢 | 🚧 | [Newbie Mute](modules/faqmute.md) | Stops new players (no dragon kills) from posting chat comments until they have opened the FAQ. |
