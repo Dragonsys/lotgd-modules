@@ -1,0 +1,43 @@
+# Starting HP
+
+`starting_hp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Gary Hartzell, Special Thanks to Dave S and Shadow Raven
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Caps a player's maximum hit points after a dragon kill. With `perdk` above 0, max HP is capped at `perdk` times the
+player's dragon kills; with `overall` above 0, it is capped at `overall`. It then asks the `hprecalc` hook again, sets
+max HP from the result and fully heals the player.
+
+## Installing on Resurrection
+1. Copy `starting_hp.php` and the `starting_hp/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'starting_hp'` to `resurrection_bundled_modules()` and
+   `'starting_hp' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| perdk | Max HP a player can start with per dragon kill (-1 = no limit) | int | -1 |
+| overall | Max HP a player can start with regardless of dragon kills (-1 = no limit) | int | -1 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Removed the `<br>` from the author text (author text is shown escaped).
+- `$dkpoints` was never set (a PHP 8 warning, fatal here); it is now set to 0, which is what the original used.
+  Behaviour unchanged.
+- Cast the settings and dragon kills to integers before arithmetic, and the recalculated max HP to an integer.
+- The recalculated max HP is kept at 0 or more (`max(0, ...)`): `maxhitpoints` is unsigned and strict MariaDB refuses a
+  negative value. In practice the value is never negative.
+- `starting_hp/readme.txt` is copied unchanged (its install steps are 1.1.2's; follow the steps above instead).
+
+## Limits on Resurrection
+- As in the original, calling `hprecalc` a second time lets modules that change HP in that hook apply their change
+  again. The bundled Fairy and Cedrik's potions modules answer it: with their `carrydk` setting off they subtract their
+  extra HP from `extra` a second time (their pref is already 0 by then, so in practice they subtract 0).
+
+## Original
+The unconverted module and its documentation: [`modules/starting_hp.php`](../../modules/starting_hp.php),
+[`modules/starting_hp/`](../../modules/starting_hp/), [`docs/modules/starting_hp.md`](../../docs/modules/starting_hp.md).
