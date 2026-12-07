@@ -327,7 +327,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Clan Forge](modules/clanforge.md) | Clan members can forge custom-named weapons and armour for gems, equip them or put them in a clan shop for other members to buy, and compete in forge-level Hall of Fame lists. |
 | ❌ | 🔴 | ❌ | [Clan Member Cap](modules/clanmembercap.md) | Puts a ceiling on how many players a clan can hold. |
 | ❌ | 🔴 | ❌ | [Clan Moderation](modules/clanmoderate.md) | Lets clan leaders (and officers, if Clan Options allows) delete comments from their own clan hall chat, using a copy of the core moderation screen. |
-| ❌ | 🟢 | 📋 | [Clan News](modules/clannews.md) | Shows the latest news items about a clan's members in that clan's hall. |
+| ❌ | 🟢 | 🚧 | [Clan News](modules/clannews.md) | Shows the latest news items about a clan's members in that clan's hall. |
 | ❌ | 🔴 | ❌ | [Clan Options](modules/clanoptions.md) | Gives clan leaders a small options page (minimum dragon kills, auto-accept of applicants, officer access) and a private "High Fountain" chat room for leaders and officers. |
 | ❌ | 🔴 | ❌ | [Clan PvP Contest](modules/clanpvpcontest.md) | Runs a recurring contest in which clans compete for the most PvP wins. |
 | ❌ | 🔴 | ❌ | [Clan PvP Tracking](modules/clanpvptrack.md) | Counts every player's lifetime PvP wins and shows clan rankings by total PvP wins in the Hall of Fame and in each clan hall. |
