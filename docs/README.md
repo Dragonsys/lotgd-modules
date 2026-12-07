@@ -1279,7 +1279,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Display charm in Bio](modules/biocharm.md) | Meant to show a player's charm in their bio, but it shows the viewer's own charm instead. |
+| ❌ | 🟢 | 🚧 | [Display charm in Bio](modules/biocharm.md) | Meant to show a player's charm in their bio, but it shows the viewer's own charm instead. |
 
 ## Mounts
 

@@ -1,0 +1,34 @@
+# Display charm in Bio
+
+`biocharm.php` · **Category:** Moi · **Version:** 1.0 · **Author:** moi
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Adds a "Charm: N" line to the stats on every character biography page.
+
+## Installing on Resurrection
+1. Copy `biocharm.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'biocharm'` to `resurrection_bundled_modules()` and
+   `'biocharm' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- **Bug fix that changes what the module shows:** the original printed `$session['user']['charm']`, the charm of the
+  person *viewing* the bio, on every bio. It now reads the charm of the player whose bio is shown, with one bound
+  query (`SELECT charm FROM accounts WHERE acctid=?`), because the account row the `biostat` hook receives has no
+  charm column.
+
+## Limits on Resurrection
+- None known. Note that this shows every player's charm to everyone who opens their bio, which the game itself keeps
+  private.
+
+## Original
+The unconverted module and its documentation: [`modules/biocharm.php`](../../modules/biocharm.php),
+[`docs/modules/biocharm.md`](../../docs/modules/biocharm.md).
