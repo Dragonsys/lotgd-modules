@@ -607,7 +607,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Aris Stones HoF](modules/stones_hof.md) | A Hall of Fame page listing the 20 "Aris' Stones" and which player currently owns each one. |
 | ❌ | 🔴 | ❌ | [Aris' Stones](modules/aris_stones.md) | Twenty unique magic stones found at a forest/travel spring, each owned by one player at a time and giving a bonus every new day (one is cursed). |
 | ❌ | 🟢 | 🚧 | [Battered Shrine](modules/batteredshrine.md) | A forest event where a knight at a dragon-ravaged shrine asks for a gem; in return a squire archer accompanies the player for a number of combat rounds. |
-| ❌ | 🟢 | 📋 | [Bee Hive](modules/beehive.md) | A one-page forest event: the player breaks open an old bee hive and either gains or loses 2 forest fights. |
+| ❌ | 🟢 | 🚧 | [Bee Hive](modules/beehive.md) | A one-page forest event: the player breaks open an old bee hive and either gains or loses 2 forest fights. |
 | ❌ | 🔴 | ❌ | [Bellerophontes' Turm](modules/bellerophontes.md) | A long German-language forest event: the player tries to reach the tower of the Greek hero Bellerophon and then chooses how to approach it. |
 | ❌ | 🔴 | ❌ | [Black Unicorn](modules/blunicorn.md) | A forest event where the player must fight a Black Unicorn and can try to capture it as a mount. |
 | ❌ | 🟢 | 📋 | [Bluff Fight](modules/blufffight.md) | A forest event where a man in a Green Dragon costume guards a cave of treasure. |
