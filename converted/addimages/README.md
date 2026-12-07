@@ -28,7 +28,7 @@ preferences. No images are included: you supply your own.
 
 | Preference | Description | Type | Default |
 |---|---|---|---|
-| user_addimages | Display Location Images? | bool | Yes |
+| showimages | Display Location Images? | bool | Yes |
 
 ## Changes from the original
 - Version raised from 1.13 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
@@ -39,6 +39,11 @@ preferences. No images are included: you supply your own.
   hooks now read the `dragon` and `forest` settings. The image file names are unchanged (`dragonkill.gif`,
   `forestsearch.gif`).
 - The drunkenness preference is cast to an integer before it is compared.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `user_` prefix
+  (`user_addimages` → `showimages`) and moved to the module's own page, `runmodule.php?module=addimages&op=options`: a POST form with a one-use
+  action token, linked as "Location images" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 - The `...drunk` settings still do nothing, as in the original.

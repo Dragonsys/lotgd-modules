@@ -5,7 +5,7 @@
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
 ## What it does
-Players pick their nationality in their preferences from a drop-down built from the flag images in
+Players pick their nationality on an options page linked from Preferences, from a drop-down built from the flag images in
 `images/nationflag/` (193 countries). On a player's bio page the flag and country name are shown, either in the
 nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Country)".
 
@@ -24,7 +24,7 @@ nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Coun
 
 | Preference | Description | Default |
 |---|---|---|
-| user_nationality | What is your nationality? (one choice per flag file) | None |
+| nationality | What is your nationality? (one choice per flag file) | None |
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
@@ -44,6 +44,11 @@ nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Coun
 - The `acctid` from the hook is read with `?? 0`, and the pref is cast to string.
 - The stored file name and the country label are escaped (and URL-encoded in the `src`) before they go into markup
   (doc Notes: raw pref in HTML). Added `alt=''` to the images.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `user_` prefix
+  (`user_nationality` → `nationality`) and moved to the module's own page, `runmodule.php?module=nationflag&op=options`: a POST form with a one-use
+  action token, linked as "Nationality" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 - The images are local, so the Content Security Policy (`img-src 'self'`) allows them.

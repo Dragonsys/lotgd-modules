@@ -25,7 +25,7 @@ reaches the next level, they gain a level (+1 level, +10 max HP and a full heal,
 
 | Preference | Description | Type | Default |
 |---|---|---|---|
-| user_autotrain | Level up automatically? | bool | No |
+| autotrain | Level up automatically? | bool | No |
 
 ## Changes from the original
 - Version raised from 1.0.2 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
@@ -43,6 +43,11 @@ reaches the next level, they gain a level (+1 level, +10 max HP and a full heal,
   module handling that hook that reads its arguments (as for a master) does not throw on an empty array. Other
   modules see the forest foe where they would have seen nothing.
 - Author colour codes kept; there was no HTML in the author text.
+- **Player options page.** Resurrection's Preferences page refuses every module preference a player posts, so while
+  this module was active nobody could save Preferences. The player preference lost its `user_` prefix
+  (`user_autotrain` → `autotrain`) and moved to the module's own page, `runmodule.php?module=autolevel&op=options`: a POST form with a one-use
+  action token, linked as "Automatic level up" under "Module Options" on Preferences. Installing or reinstalling the module
+  moves each player's stored value to the new name.
 
 ## Limits on Resurrection
 - `battle-victory` fires once per defeated foe, and in any fight (module fights and PvP too), as in 1.1.2.
