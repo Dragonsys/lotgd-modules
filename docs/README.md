@@ -928,7 +928,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
 | ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. |
 | ❌ | 🔴 | ❌ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
-| ❌ | 🟢 | 📋 | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
+| ❌ | 🟢 | 🚧 | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🟡 | ❌ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
 | ❌ | 🟡 | ❌ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. |
