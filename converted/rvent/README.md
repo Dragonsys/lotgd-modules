@@ -27,6 +27,8 @@ None.
   fatal on Resurrection). They now start at 0, which keeps every player neutral, as the original's comparisons of
   undefined values did. With alignment active they are read as integers.
 - The rabbit hole's lost turn never takes turns below 0 (`turns` is unsigned on strict MariaDB).
+- The roll is 1-10, but the cases were 1/7, 2/7, 3/8, 4/9 and 5/10: a 6 showed an empty event and the second 7 was
+  never reached. The peasant case is now 2/6, so each of the five events has the same 1 in 5 chance.
 
 ## Limits on Resurrection
 - Resurrection does not ship the alignment module, so unless you add a converted one every player gets the neutral

@@ -59,7 +59,7 @@ function rvent_runevent($type){
 			$session['user']['turns'] = max(0, $session['user']['turns'] - 1);
 		}
 		break;
-		case 2: case 7:
+		case 2: case 6:
 		output("`n`2 A peasant staggers towards you, with a Hunters Arrow lodged in his back. ");
 		output("`n`n `6Please help me! `2he struggles to say as he falls to your feet. ");
 		if ($alignment > $good){
