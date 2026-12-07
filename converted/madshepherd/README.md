@@ -35,6 +35,8 @@ One player preference, shown only (not editable):
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
+- The `` `9 `` colour code on the victory text ("Some `9gems") is not a colour in 1.1.2 or Resurrection and printed as
+  text; it is now `` `! `` (light blue).
 - **The fight is handed to the forest.** In 1.1.2 the event ran the fight itself, inside the event (`battle.php` and
   `fightnav()` while `specialinc` was set, with its own creature type `madshepherd`). Resurrection refuses that: its
   forest combat will not run while an event is pending, and it only continues stored fights of the forest's own

@@ -127,7 +127,7 @@ function madshepherd_dohook( $hookname , $args ){
 			$text = '`n`n`n`2With a last and heavy blow of your %s the shepherd finally falls onto the ground.`n'
 			       .'You have gained `7%s `2experience from this fight!`n`n'
 				   .'But then you notice a couple of strange things in the bushes where the shepherd was coming from. `n'
-				   .'Some `9gems`2, a bag filled with `^gold`2 coins and a strange chest. But because of the shepherds approaching dog you have to hurry and choose quickly.`n`n';
+				   .'Some `!gems`2, a bag filled with `^gold`2 coins and a strange chest. But because of the shepherds approaching dog you have to hurry and choose quickly.`n`n';
 			output( $text , $session['user']['weapon'] , $expgained );
 
 			// The event goes on after the fight: the forest adds no navs of its own while an event is pending, and the
