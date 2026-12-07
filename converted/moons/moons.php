@@ -28,6 +28,7 @@ function moons_getmoduleinfo(){
 			"moon3name"=>"The name of the third moon,|Lurani",
 			"moon3cycle"=>"Days in the third moons lunar cycle,range,10,60,1|37",
 			"moon3place"=>"Place in cycle?,range,1,60,1|1",
+			"placed"=>"Moons placed in their cycles at install?,viewonly",
 
 		)
 	);
@@ -74,17 +75,18 @@ function moons_install(){
 	module_addhook("forest-desc");
 	module_addhook("journey-desc"); // for the worldmap
 
-	// The place settings now default to 1 (a default must fit its type), so
-	// look at the stored value to see whether the moons were placed yet.
+	// The game stores the place settings' default (1) before this runs, so a stored place cannot tell whether the moons
+	// were placed; the view-only "placed" setting has no default and is set once they are.
 	global $module_settings;
 	load_module_settings("moons");
-	if (empty($module_settings['moons']['moon1place'])) {
+	if (empty($module_settings['moons']['placed'])) {
 		$place = (int)e_rand(1, (int)get_module_setting("moon1cycle", "moons"));
 		set_module_setting("moon1place", $place, "moons");
 		$place = (int)e_rand(1, (int)get_module_setting("moon2cycle", "moons"));
 		set_module_setting("moon2place", $place, "moons");
 		$place = (int)e_rand(1, (int)get_module_setting("moon3cycle", "moons"));
 		set_module_setting("moon3place", $place, "moons");
+		set_module_setting("placed", "yes", "moons");
 	}
 
 	return true;
