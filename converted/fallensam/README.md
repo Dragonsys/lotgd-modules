@@ -1,0 +1,38 @@
+# Fallen Samurai
+
+`fallensam.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A tiny forest special with no choices: the player stumbles over a dead samurai and takes the gold in his pouch,
+between level × `mingold` and level × `maxgold` gold (10 to 100 per level with the defaults).
+
+## Installing on Resurrection
+1. Copy `fallensam.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'fallensam'` to `resurrection_bundled_modules()` and
+   `'fallensam' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| mingold | range 10–200 | Minimum gold to find (multiplied by level) | 10 |
+| maxgold | range 100–1000 | Maximum gold to find (multiplied by level) | 100 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard; line endings normalised to LF.
+- The settings are read as integers, and the gold found is cast to an integer (`e_rand()` can return a float).
+- The slider ranges were 100–200 and 500–1000, which the defaults (10 and 100) lie outside. Resurrection refuses a
+  value outside its range, so the settings could not be saved as they stood. The lower bounds are lowered to the
+  defaults (10 and 100); the defaults and upper bounds are unchanged, so the gold found is as before.
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/fallensam.php`](../../modules/fallensam.php),
+[`docs/modules/fallensam.md`](../../docs/modules/fallensam.md).
