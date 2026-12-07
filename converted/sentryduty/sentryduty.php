@@ -19,8 +19,8 @@ function sentryduty_getmoduleinfo(){
 	"settings"=>array(
 		"Sentry Duty - Settings,title",
 		"turns"=>"Turns lost doing duty?,range,2,10,1|2",
-		"vnamef"=>"Name of female, player waves hello to?,|Violet",
-		"vnamem"=>"Name of male, player waves hello to?,|Seth",
+		"vnamef"=>"Name of the woman the player waves hello to?,text|Violet",
+		"vnamem"=>"Name of the man the player waves hello to?,text|Seth",
 	),
 		"prefs"=>array(
 		"Sentry Duty - player prefs,title",

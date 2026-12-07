@@ -41,6 +41,9 @@ reminds the player whether duty has been done, and a dragon kill clears it.
 - Turns now stop at 0. A player needs only 3 turns to be drafted while the cost can be set up to 10, and Resurrection's
   strict database refuses a negative value for this unsigned column, so the page would have stopped (1.1.2 on
   non-strict MySQL stored 0 as well).
+- The two name settings' labels had a comma in them ("Name of female, player waves hello to?"), which is the
+  field separator, so the rest of the label was read as the type and Resurrection refused the settings page ("Invalid or
+  stale settings"). The labels are reworded without the comma and the type is `text`.
 
 ## Limits on Resurrection
 - Village events only fire when the game's `villagechance` setting is above 0 (it defaults to 0); this was also true in 1.1.2.
