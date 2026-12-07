@@ -177,7 +177,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
 | ❌ | 🔴 | ❌ | [SU-Priv Module](modules/supriv.md) | Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day. |
 | ❌ | 🔴 | ❌ | [Superuser IP Access Control](modules/suipcontrol.md) | Restricts each superuser's admin powers to a list of IP addresses or subnets they set in their module prefs. |
-| ❌ | 🟢 | 📋 | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
+| ❌ | 🟢 | 🚧 | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. |
 | ❌ | 🔴 | ❌ | [Superuser Messaging](modules/supermessage.md) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
 | ❌ | 🟢 | 🚧 | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
