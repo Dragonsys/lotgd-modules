@@ -741,7 +741,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
 | ❌ | 🟢 | 🚧 | [Random Forest Healer](modules/forestheal.md) | A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away. |
 | ❌ | 🟢 | 🚧 | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
-| ❌ | 🟢 | 📋 | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
+| ❌ | 🟢 | 🚧 | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
 | ❌ | 🔴 | ❌ | [Riddling Gnome](modules/riddles.md) | A forest event where a gnome asks a riddle from a database of 157 classic riddles. |
 | ❌ | 🔴 | ❌ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. |
 | ❌ | 🟡 | ❌ | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
