@@ -151,7 +151,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
 | ❌ | 🔴 | ❌ | [Player Buff Manager](modules/buffmanage.md) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ❌ | [Player Companion Manager](modules/companionmanage.md) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
-| ❌ | 🟢 | 📋 | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
+| ❌ | 🟢 | 🚧 | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
 | ❌ | 🔴 | ❌ | [Polling For Propositions](modules/polling.md) | A simple two- or three-option poll for staff, shown in the Superuser Grotto (e.g. |
 | ❌ | 🔴 | ❌ | [Popular Player Themes](modules/popular_theme.md) | A small superuser report listing every installed template (theme) and which players use it. |
 | ❌ | 🔴 | ❌ | [Popup Banners](modules/popupbanners.md) | Adds an admin-supplied block of HTML/JavaScript (intended for a pop-under ad network) to the page header ad area on every page. |
