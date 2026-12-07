@@ -847,7 +847,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Tale Teller](modules/taleteller.md) | Flavour only: a storyteller in the Gardens who tells one of 14 darkly twisted fairy tale summaries at random. |
 | ❌ | 🔴 | ❌ | [Temple of Shadow and Light](modules/temple.md) | A forest event where players help or harm people in distress to shift their alignment and earn points, and a temple in the Gardens where those points buy specialty uses, attack or defense. |
 | ❌ | 🟢 | 🚧 | [the Tablet](modules/tablet.md) | Flavour only: a memorial stone tablet in the Gardens dedicated to the heroes of a city who fell to the Green Dragon. |
-| ❌ | 🟢 | 📋 | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
+| ❌ | 🟢 | 🚧 | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
 | ❌ | 🟢 | 📋 | [Wooden Horse](modules/woodenhorse.md) | A tiny flavour addition to the gardens: the player can sit on a children's wooden horse and gets one of three short humorous texts. |
 
 ## General
