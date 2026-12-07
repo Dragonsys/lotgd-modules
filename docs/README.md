@@ -714,7 +714,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
 | ❌ | 🟢 | 📋 | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. |
-| ❌ | 🟢 | 📋 | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
+| ❌ | 🟢 | 🚧 | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
 | ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
 | ❌ | 🟢 | 📋 | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
