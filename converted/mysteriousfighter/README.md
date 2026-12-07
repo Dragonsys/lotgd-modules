@@ -1,0 +1,40 @@
+# mysteriousfighter
+
+`mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 0.85 · **Author:** ThriceBornPhoenix
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A comic forest event parodying the 8-bit Theater web comic: a dim fighter in red armour is looking for his lost
+friends. The player can escape, or talk to him and offer to help. Helping rolls one of six outcomes: a thief takes
+some gold, a red mage gives 4% more experience, a black mage may halve the player's hitpoints, a white mage or a
+black belt gives a 10-round buff ("Protect" or "Counter"), the player gets lost and loses a forest turn, or a villain
+runs past and nothing happens.
+
+## Installing on Resurrection
+1. Copy `mysteriousfighter.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'mysteriousfighter'` to `resurrection_bundled_modules()` and
+   `'mysteriousfighter' => '0.85'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The experience bonus (x1.04) and the halved hitpoints are rounded to integers (they were floats; 1.1.2's MySQL
+  rounded them when saving, which is what the rounding now does).
+- The lost forest turn is taken only if the player has one. Turns are an unsigned column: strict MariaDB refuses a
+  negative value and the page dies (1.1.2 on non-strict MySQL stored 0).
+- The specialty "uses" values in the (disabled) skills branch are cast to integers before adding 1, so a missing
+  preference (`''`) cannot throw a TypeError on PHP 8. The branch is still dead code, as in the original.
+
+## Limits on Resurrection
+- The Red Mage's "teach three specialties" branch never runs (the original's condition is always false); the player
+  always gets the experience bonus, as in 1.1.2.
+- The event calls `page_header()` again with its own title; this is harmless (it only sets the page title).
+
+## Original
+The unconverted module and its documentation: [`modules/mysteriousfighter.php`](../../modules/mysteriousfighter.php),
+[`docs/modules/mysteriousfighter.md`](../../docs/modules/mysteriousfighter.md).
