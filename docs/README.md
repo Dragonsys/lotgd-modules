@@ -174,7 +174,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
 | ❌ | 🔴 | ❌ | [Staff MotD/To-Do List](modules/gmotd.md) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. |
 | ❌ | 🔴 | ❌ | [Staff Notes](modules/staffnote.md) | Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only. |
-| ❌ | 🟢 | 📋 | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
+| ❌ | 🟢 | 🚧 | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
 | ❌ | 🔴 | ❌ | [SU-Priv Module](modules/supriv.md) | Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day. |
 | ❌ | 🔴 | ❌ | [Superuser IP Access Control](modules/suipcontrol.md) | Restricts each superuser's admin powers to a list of IP addresses or subnets they set in their module prefs. |
 | ❌ | 🟢 | 📋 | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
