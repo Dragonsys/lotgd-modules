@@ -1,0 +1,48 @@
+# Thunder Storm
+
+`thunderstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event with no choices: the player is caught in a thunder storm and soaked to the bone. On a 1–6 roll they
+may catch a cold (2 or 4, lasting `colddays` days) or the flu (3 or 5, lasting `fludays` days); on 1 or 6 nothing
+happens. Each new day while ill, a cold costs `minloss` forest turns and the flu `maxloss`; both can apply at once,
+and repeated storms add to the days left.
+
+## Installing on Resurrection
+1. Copy `thunderstorm.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'thunderstorm'` to `resurrection_bundled_modules()` and
+   `'thunderstorm' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| minloss | range 1–10 | Turns lost per new day with a cold | 1 |
+| maxloss | range 2–20 | Turns lost per new day with the flu | 3 |
+| colddays | range 1–20 | How many days a cold lasts | 2 |
+| fludays | range 1–20 | How many days the flu lasts | 4 |
+
+| Preference | Type | Description | Default |
+|---|---|---|---|
+| hascold | bool | Has a cold (in fact counted alongside the days, never read) | 0 |
+| cdaysleft | int | Days of cold left | 0 |
+| hasflu | bool | Has the flu (in fact counted alongside the days, never read) | 0 |
+| fdaysleft | int | Days of flu left | 0 |
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- The settings and the days-left preferences are read as integers.
+- The new-day turn loss now stops at 0 turns (`max(0, ...)`). The original could take turns below 0, which strict
+  MariaDB refuses for the unsigned `turns` column (the page would die); non-strict MySQL stored 0, so play is the same.
+
+## Limits on Resurrection
+- `hascold` and `hasflu` are declared as `bool` but the module counts them up and down like the days left. They are
+  never read, so this does nothing in play; on the Accounts page their checkbox may show a count as ticked.
+
+## Original
+The unconverted module and its documentation: [`modules/thunderstorm.php`](../../modules/thunderstorm.php),
+[`docs/modules/thunderstorm.md`](../../docs/modules/thunderstorm.md).
