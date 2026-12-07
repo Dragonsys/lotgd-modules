@@ -710,7 +710,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Mad Shepherd](modules/madshepherd.md) | A forest event where looking at a stray sheep provokes a fight with its shepherd. |
 | ❌ | 🟢 | 🚧 | [Magic Clown Chest](modules/clownchest.md) | A forest event with a charm-locked chest. |
 | ❌ | 🟢 | 🚧 | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
-| ❌ | 🟢 | 📋 | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
+| ❌ | 🟢 | 🚧 | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
 | ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
 | ❌ | 🟢 | 📋 | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. |
