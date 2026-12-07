@@ -9,6 +9,15 @@ See [SECURITY.md](SECURITY.md) for the most serious security and data-damage pro
 Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php` matches the full request URI, query string included, against the links the game just offered), so only form (POST) values and modules that set `override_forced_nav` or `allowanonymous` are treated as player-exploitable. Core does not escape input; these modules were written for the old PHP `magic_quotes_gpc` setting, so "unescaped SQL" findings apply on any PHP 5.4 or later.
 
 
+## Bundled with Resurrection
+
+[Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) v1.1.0 ships 24 of these modules, the ones that came with LoGD 1.1.2. They are marked **Bundled with Resurrection.** in the tables below. Resurrection's copies are modified versions of the files here, reworked for PHP 8.4 and its security rules under the same version numbers, so on a Resurrection server use its copies, not these. A fresh Resurrection install activates 23 of them; Five Sixes Dice Game is installed but left inactive.
+
+[Cedrik's Potion Shop](modules/cedrikspotions.md), [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md), [Dag Durnick Bounties](modules/dag.md), [Dark Horse Tavern](modules/darkhorse.md), [Dice Game for DarkHorse](modules/game_dice.md), [Exotic Drinks](modules/drinks.md), [Find Gems](modules/findgem.md), [Find Gold](modules/findgold.md), [Five Sixes Dice Game](modules/game_fivesix.md), [Foilwench](modules/foilwench.md), [Forest Fairy](modules/fairy.md), [Glowing Stream](modules/glowingstream.md), [Gnomish Outhouse](modules/outhouse.md), [Gold Mine](modules/goldmine.md), [Race - Dwarf](modules/racedwarf.md), [Race - Elf](modules/raceelf.md), [Race - Human](modules/racehuman.md), [Race - Troll](modules/racetroll.md), [Seth the Bard's Songs](modules/sethsong.md), [Specialty - Dark Arts](modules/specialtydarkarts.md), [Specialty - Mystical Powers](modules/specialtymysticpower.md), [Specialty - Thieving Skills](modules/specialtythiefskills.md), [Stones Game for DarkHorse](modules/game_stones.md), [Violet and Seth Lovers](modules/lovers.md).
+
+Resurrection's module manager installs only those 24. Any other module is refused as "Not a bundled module" (`resurrection_module_bundled()` in its `lib/module_manager.php`), and its `docs/MODULE-POLICY.md` says no more modules will be added to its releases. Using any other module from here on Resurrection means adding it to the bundled list in your server's own copy and porting it to the rules in its `docs/MODULE-AUTHOR-GUIDE.md`, one module at a time.
+
+
 ## About
 
 | Module | Summary |
@@ -384,9 +393,9 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | Module | Summary |
 |---|---|
 | [Black Jack Game for DarkHorse](modules/game_black_jack.md) | Adds a simple blackjack game to the old man's table in the Dark Horse Tavern. |
-| [Dice Game for DarkHorse](modules/game_dice.md) | A simple gambling game with the old man in the Dark Horse Tavern: both sides roll one die up to three times, highest kept roll wins the bet. |
-| [Five Sixes Dice Game](modules/game_fivesix.md) | A jackpot dice game at the Dark Horse Tavern: pay a small fee to roll five dice; five sixes wins the growing jackpot, three or four sixes win a share of it. |
-| [Stones Game for DarkHorse](modules/game_stones.md) | A gambling game at the Dark Horse Tavern: the old man draws pairs of coloured stones from a bag, and the player bets on whether pairs will match or not. |
+| [Dice Game for DarkHorse](modules/game_dice.md) | **Bundled with Resurrection.** A simple gambling game with the old man in the Dark Horse Tavern: both sides roll one die up to three times, highest kept roll wins the bet. |
+| [Five Sixes Dice Game](modules/game_fivesix.md) | **Bundled with Resurrection.** A jackpot dice game at the Dark Horse Tavern: pay a small fee to roll five dice; five sixes wins the growing jackpot, three or four sixes win a share of it. |
+| [Stones Game for DarkHorse](modules/game_stones.md) | **Bundled with Resurrection.** A gambling game at the Dark Horse Tavern: the old man draws pairs of coloured stones from a bag, and the player bets on whether pairs will match or not. |
 
 ## Der Platz der Voelker
 
@@ -546,7 +555,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Forest Nav for Golinda](modules/golinda_eznav.md) | Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link. |
 | [Forst Modification inspired by XChrisX](modules/forestmod.md) | Convenience navs in the forest: a "Complete Healing" link that heals without visiting the healer, and "till the end" search links that fight a forest creature automatically to the finish. |
 | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
-| [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
+| [Gnomish Outhouse](modules/outhouse.md) | **Bundled with Resurrection.** A joke forest location with a paid and a free toilet. |
 | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. |
 | [Isolde Banking](modules/isoldebanking.md) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
 | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
@@ -594,10 +603,10 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
 | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
 | [Cora im Wald (Cora in the Forest)](modules/cora.md) | A German-language joke forest event: the player finds Cora (a ranting woman, name configurable) stuck in a tree and can help her, taunt her, fight her or walk away. |
-| [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md) | A forest special and occasional village visitor: Crazy Audrey and her baskets of kittens (the animal is configurable). |
+| [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md) | **Bundled with Resurrection.** A forest special and occasional village visitor: Crazy Audrey and her baskets of kittens (the animal is configurable). |
 | [Critter](modules/critter.md) | A short forest event where a shifting, many-coloured "Wolf" either ignores the player, or knocks them out and trades experience for a hit-point boost and gems. |
 | [Damsel In Distress](modules/distress.md) | Simple forest special. |
-| [Dark Horse Tavern](modules/darkhorse.md) | Core forest/travel special: a hidden tavern in the mist with a bartender who sells information on other players, a commentary area, and an old man who hosts gambling mini-games supplied by other modules. |
+| [Dark Horse Tavern](modules/darkhorse.md) | **Bundled with Resurrection.** Core forest/travel special: a hidden tavern in the mist with a bartender who sells information on other players, a commentary area, and an old man who hosts gambling mini-games supplied by other modules. |
 | [Dark Sorceress](modules/darksorceress.md) | A forest event with a "helpless" young sorceress whose reaction depends on the player's choice and alignment. |
 | [Das kleine Wesen im Wald (The Little Creature in the Forest)](modules/kleineswesen.md) | A German-language forest event: the player finds a fingernail-sized creature that looks like a known character, the last player (or NPC) who was shrunk. |
 | [DaVinci the Painter](modules/davinci.md) | A small forest event: a painter offers gold, based on the player's charm, in exchange for sitting for a portrait, which costs a few forest fights. |
@@ -625,9 +634,9 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
 | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. |
 | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
-| [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
+| [Find Gems](modules/findgem.md) | **Bundled with Resurrection.** Simplest possible special event: the player finds one gem. |
 | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
-| [Find Gold](modules/findgold.md) | Simple special event: the player finds some gold, scaled by level. |
+| [Find Gold](modules/findgold.md) | **Bundled with Resurrection.** Simple special event: the player finds some gold, scaled by level. |
 | [Find Gold II](modules/findgold2.md) | Replacement for the core Find Gold forest event: the player finds level-scaled gold, with one of ten random flavour texts. |
 | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |
 | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
@@ -637,8 +646,8 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
 | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
 | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
-| [Foilwench](modules/foilwench.md) | Classic forest special: an old woman offers to teach the player's specialty in exchange for a gem. |
-| [Forest Fairy](modules/fairy.md) | Classic forest special: a fairy asks for a gem. |
+| [Foilwench](modules/foilwench.md) | **Bundled with Resurrection.** Classic forest special: an old woman offers to teach the player's specialty in exchange for a gem. |
+| [Forest Fairy](modules/fairy.md) | **Bundled with Resurrection.** Classic forest special: a fairy asks for a gem. |
 | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
 | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
 | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
@@ -654,9 +663,9 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
 | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
 | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
-| [Glowing Stream](modules/glowingstream.md) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
+| [Glowing Stream](modules/glowingstream.md) | **Bundled with Resurrection.** A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
-| [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
+| [Gold Mine](modules/goldmine.md) | **Bundled with Resurrection.** Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
 | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
 | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
 | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
@@ -1025,21 +1034,21 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Arcade Game](modules/arcadegame.md) | An arcade machine in the inn. |
 | [Breakin Module](modules/breakin.md) | Adds a hidden back door to the inn, reached from the capital's stables, letting players with PvP fights left try to sneak in and attack sleeping inn guests. |
 | [Cedrik's Lottery](modules/lottery.md) | A daily lottery run from the inn. |
-| [Cedrik's Potion Shop](modules/cedrikspotions.md) | Modular version of the classic "give Cedrik gems for a potion" bartender option in the inn. |
+| [Cedrik's Potion Shop](modules/cedrikspotions.md) | **Bundled with Resurrection.** Modular version of the classic "give Cedrik gems for a potion" bartender option in the inn. |
 | [Christmas Stocking](modules/stocking.md) | A seasonal inn fireplace with its own chat area. |
-| [Dag Durnick Bounties](modules/dag.md) | Core bounty system. |
+| [Dag Durnick Bounties](modules/dag.md) | **Bundled with Resurrection.** Core bounty system. |
 | [Drink DK Requirement](modules/drinksreq.md) | Lets the admin restrict individual Exotic Drinks to a range of dragon kills. |
-| [Exotic Drinks](modules/drinks.md) | Core drinks and drunkenness system for the inn bar. |
+| [Exotic Drinks](modules/drinks.md) | **Bundled with Resurrection.** Core drinks and drunkenness system for the inn bar. |
 | [Flirt with Others](modules/flirt.md) | Player-to-player flirting at the Inn: send one flirt a day to an unmarried player of the opposite sex, who can accept or ignore it for an experience gain or loss. |
 | [Free Ale](modules/freeale.md) | Players can pay for a round of ale at the Inn bar; the paid ales are then free for other players (one free ale per player per day). |
 | [Inn Backdoor](modules/backdoor.md) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. |
 | [Inn Cellar](modules/cellar.md) | Adds an explorable cellar to the inn with a daily number of "cellar moves". |
 | [Kneipenerweiterungen (Inn Extensions)](modules/kneipenerweiterung.md) | German-language additions to the inn: buy a round of free ale for everyone, die of alcohol poisoning when too drunk, and a paid bulletin board ("Schwarzes Brett") shown in the inn description. |
 | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
-| [Seth the Bard's Songs](modules/sethsong.md) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
+| [Seth the Bard's Songs](modules/sethsong.md) | **Bundled with Resurrection.** The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | [Six's Super Six](modules/supersix.md) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. |
 | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
-| [Violet and Seth Lovers](modules/lovers.md) | The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
+| [Violet and Seth Lovers](modules/lovers.md) | **Bundled with Resurrection.** The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
 
 ## Inn Specials
 
@@ -1456,9 +1465,9 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Race - Dragoon](modules/racedragoon.md) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. |
 | [Race - Drakling](modules/racedrakling.md) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. |
 | [Race - Drow](modules/racedrow.md) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. |
-| [Race - Dwarf](modules/racedwarf.md) | The core Dwarf player race. |
+| [Race - Dwarf](modules/racedwarf.md) | **Bundled with Resurrection.** The core Dwarf player race. |
 | [Race - Elemental](modules/raceelemental.md) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). |
-| [Race - Elf](modules/raceelf.md) | The core Elf player race. |
+| [Race - Elf](modules/raceelf.md) | **Bundled with Resurrection.** The core Elf player race. |
 | [Race - Equine](modules/racehorse.md) | A horse-folk race whose only bonus is 20 extra travel points per day, plus its own grassland village (Breyar by default) with a re-themed stable. |
 | [Race - Faerie](modules/racefaer.md) | A female-only race living in the Elf village, with a defense bonus that grows with the player's charm (capped). |
 | [Race - Felyne](modules/racecat.md) | A cat-people player race that lives in the human city. |
@@ -1481,7 +1490,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Race - Halfling](modules/racehalf.md) | A simple Halfling race with +20% creature gold and its own western village, "Overthere". |
 | [Race - Halfling](modules/racehalfling.md) | A sneaky Halfling race meant to live in the Gnome village: +30% creature gold, a defense buff, thief specialty, and fewer PvP fights. |
 | [Race - Harpy](modules/raceharpy.md) | A female-only, fully configurable "levelling" race from Thanatos's RacePack (siblings: `raceminotaur`, `raceorc`). |
-| [Race - Human](modules/racehuman.md) | The core Human player race. |
+| [Race - Human](modules/racehuman.md) | **Bundled with Resurrection.** The core Human player race. |
 | [Race - Imp](modules/raceimp.md) | A male-only Imp race living in the Elf village, with an attack buff based on the player's charm. |
 | [Race - Joker](modules/racejoker.md) | A chaotic "Improbable Island" race whose stats are re-rolled at random every day, with its own village (AceHigh) and four once-per-use combat powers. |
 | [Race - Kittymorph](modules/racekittymorph.md) | An "Improbable Island" cat-person race: more attack and charm, less defense, extra travel, bonus favor in the graveyard and a "Nude Fighting" combat power, with its own village (Kittania). |
@@ -1514,7 +1523,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Race - Storm Giant](modules/racestorm.md) | A premium player race bought with donator points in the Hunter's Lodge. |
 | [Race - Titan (city)](modules/racetitan.md) | A half-god player race with its own city, Promethopolis, whose daily bonuses depend on the player's alignment (from the `alignment` module). |
 | [Race - Toki](modules/racebunny.md) | A rabbit-folk race ("Toki") with a defense bonus and its own hill village, Under Hill. |
-| [Race - Troll](modules/racetroll.md) | The core Troll player race. |
+| [Race - Troll](modules/racetroll.md) | **Bundled with Resurrection.** The core Troll player race. |
 | [Race - Urgal](modules/raceurgal.md) | A player race based on the Urgals of the Inheritance books, with its own fire-and-brimstone village (Orthiad). |
 | [Race - Vampire](modules/racevamp.md) | A Vampire race whose attack bonus grows with the player's favour with Ramius. |
 | [Race - Vampire](modules/racevampire.md) | A fully configurable Vampire race with a race-level system: every `cre_req` wins raises the player's Vampire level, which increases the race bonuses. |
@@ -1646,7 +1655,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Specialty - Cleric](modules/specialtycleric.md) | A healing-focused D&D Cleric specialty (code `CL`). |
 | [Specialty - Combat Tactics](modules/specialtycombattactics.md) | A modern-military specialty (code `CT`) built on the core Dark Arts template: backup troops, a knife ambush, disarm and a flashbang. |
 | [Specialty - Daemonic Powers](modules/specialtydaemon.md) | A demonic specialty (code `DP`) that summons daemons and lowers the player's alignment when chosen and every day after. |
-| [Specialty - Dark Arts](modules/specialtydarkarts.md) | One of the three core specialties (code `DA`): necromantic powers including a skeleton companion, a voodoo strike, a damage-halving curse and a total disable. |
+| [Specialty - Dark Arts](modules/specialtydarkarts.md) | **Bundled with Resurrection.** One of the three core specialties (code `DA`): necromantic powers including a skeleton companion, a voodoo strike, a damage-halving curse and a total disable. |
 | [Specialty - Diebeskünste (Thieving Skills, Fertigkeiten version)](modules/specialtythiefskillsfw.md) | A German replacement for the core Thieving Skills specialty, part of the "Fertigkeiten" skill system. |
 | [Specialty - Draconic Magic](modules/specialtydraconicmagic.md) | A mana-based specialty (code `DM`) for Thanatos's Mana Core. |
 | [Specialty - Dragoon Specialty](modules/specialtydragoon.md) | A warrior specialty (code `dgr`) themed on fighting the Green Dragon, with mild heal/defence/attack buffs and one strong 10-round fury. |
@@ -1670,7 +1679,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Specialty - Merchant Skills](modules/specialtymerchantskills.md) | A wealthy-merchant specialty (code `ME`) whose skills are themed on money (flashing wealth, bribes, hired help). |
 | [Specialty - Monk Skills](modules/specialtymonkskills.md) | An unarmed Monk specialty (code `MN`). |
 | [Specialty - Mystical Powers](modules/specialtymysticalpowers.md) | A mana-based specialty (code `MP`) for Thanatos's Mana Core. |
-| [Specialty - Mystical Powers](modules/specialtymysticpower.md) | One of the three core specialties (code `MP`): elemental magic with regeneration, area damage, life steal and a damage-reflecting aura. |
+| [Specialty - Mystical Powers](modules/specialtymysticpower.md) | **Bundled with Resurrection.** One of the three core specialties (code `MP`): elemental magic with regeneration, area damage, life steal and a damage-reflecting aura. |
 | [Specialty - Nekomancer](modules/specialtynekomancer.md) | A cat-summoning specialty (code `NM`) with five skills, a "Class Proficiency" level that grows over time, and extra perks for Felyne-race players. |
 | [Specialty - Ninja](modules/specialtyninja.md) | A basic stealth/assassin specialty (code `NI`) with four combat skills, available to everyone with no restrictions. |
 | [Specialty - Paladin](modules/specialtypaladin.md) | A holy-warrior specialty (code `PL`, "Paladin Gifts") whose daily uses depend on good alignment. |
@@ -1688,7 +1697,7 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 | [Specialty - Swordsman](modules/specialtyswordsman.md) | A plain fighter specialty (code `SW`) with four melee skills, available to everyone. |
 | [Specialty - Tactics](modules/specialtytacticsskills.md) | A strategy specialty (code `TA`, "Tactics Skills") with four combat skills, unlocked by dragon kills. |
 | [Specialty - Telekinesis](modules/specialtytelekinesis.md) | A mind-over-matter specialty (code `TK`) built from the core Dark Arts module, available to everyone. |
-| [Specialty - Thieving Skills](modules/specialtythiefskills.md) | One of the three core specialties (code `TS`): rogue tricks that weaken the enemy or multiply the player's attack and defense. |
+| [Specialty - Thieving Skills](modules/specialtythiefskills.md) | **Bundled with Resurrection.** One of the three core specialties (code `TS`): rogue tricks that weaken the enemy or multiply the player's attack and defense. |
 | [Specialty - Unholy Powers](modules/specialtydemon.md) | A dark-magic specialty (code `UP`) whose powers come from the death overlord (Ramius). |
 | [Specialty - Vengeance](modules/specialtyvengeance.md) | A forest-magic revenge specialty (code `VN`) for a survivor of a dragon attack, with four skills. |
 | [Specialty - Waffenmeister (Weapon Master)](modules/specialtywaffenmeister.md) | A German weapon-master specialty (code `WM`) from the "Fertigkeiten" package, meant to replace the core Thieving Skills as the basic fighter specialty (since the Fertigkeiten thief now needs Sneaking skill). |

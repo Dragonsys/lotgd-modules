@@ -3,6 +3,8 @@
 `modules/raceelf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None (city features need `cities`)
 
+> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
+
 ## Summary
 The core Elf player race. Elves get a defence bonus and (with `cities`) their own forest village, Glorfindal, with a themed weapon shop.
 

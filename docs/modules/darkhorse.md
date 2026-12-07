@@ -3,6 +3,8 @@
 `modules/darkhorse.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None
 
+> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
+
 ## Summary
 Core forest/travel special: a hidden tavern in the mist with a bartender who sells information on other players, a commentary area, and an old man who hosts gambling mini-games supplied by other modules. Mounts can be flagged to know the way, giving their riders a permanent forest link.
 
