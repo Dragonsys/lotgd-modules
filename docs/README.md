@@ -778,7 +778,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
 | ❌ | 🟡 | ❌ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ❌ | [The Punishers - Swift and Sharp](modules/punishers.md) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
-| ❌ | 🟢 | 📋 | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
+| ❌ | 🟢 | 🚧 | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
 | ❌ | 🔴 | ❌ | [The Squirrel Lady](modules/squirrellady.md) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
 | ❌ | 🟢 | 🚧 | [The Strange Rock](modules/rock.md) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
 | ❌ | 🟡 | ❌ | [The Villain's Cave](modules/villain.md) | A forest and travel event where the player is knocked out and wakes up tied to a table in the cave of Balufac, a would-be world ruler who explains his evil plan. |
