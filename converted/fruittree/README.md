@@ -1,0 +1,35 @@
+# Fruit Tree
+
+`fruittree.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event with no choices: the player finds a peach, pear or apple tree and eats some fruit. 60% of the time flies
+follow them (two buffs: Fruit Fly, 40 rounds, defence x0.9; Annoying Fly, 50 rounds, attack x0.9); otherwise, if
+wounded, they gain about 10% of their current hitpoints.
+
+## Installing on Resurrection
+1. Copy `fruittree.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'fruittree'` to `resurrection_bundled_modules()` and
+   `'fruittree' => '1.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The hitpoint gain is rounded to a whole number (`(int)round(...)`); the original added a fraction, which 1.1.2's
+  integer column rounded on save anyway, and which can raise fatal "implicit conversion from float" deprecations on
+  PHP 8.
+
+## Limits on Resurrection
+- As in the original, the fruit pick `if ($randx==1 or 4)` is always true, so a peach comes up half the time; kept.
+- As in the original, the hitpoint gain is not capped at maximum hitpoints; kept.
+- `fruittree_dohook()` prints an "Un-Installing" line, but the module registers no hooks, so it is never called.
+
+## Original
+The unconverted module and its documentation: [`modules/fruittree.php`](../../modules/fruittree.php),
+[`docs/modules/fruittree.md`](../../docs/modules/fruittree.md).
