@@ -828,7 +828,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Garden Sounds](modules/gardensounds.md) | Adds an occasional random atmosphere line (birds, wind, a squirrel, children playing, etc.) to the gardens page. |
+| ❌ | 🟢 | 🚧 | [Garden Sounds](modules/gardensounds.md) | Adds an occasional random atmosphere line (birds, wind, a squirrel, children playing, etc.) to the gardens page. |
 
 ## Gardens
 
