@@ -1,0 +1,52 @@
+# Auto Level Up
+
+`autolevel.php` · **Category:** Forest · **Version:** 1.0.2 · **Author:** Thanatos, modified by MarcTheSlayer
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+An opt-in player preference that levels the character up automatically after a winning fight once they have enough
+experience, instead of challenging their master at the training ground. For players who turn it on, the training
+ground link is hidden in the village; after a victory below `levellimit`, if experience plus the fight's experience
+reaches the next level, they gain a level (+1 level, +10 max HP and a full heal, +5 soul points, +1 attack, +1 defense,
++1 specialty use). Referral rewards are paid and companions level up as in core training.
+
+## Installing on Resurrection
+1. Copy `autolevel.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'autolevel'` to `resurrection_bundled_modules()` and
+   `'autolevel' => '1.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| levellimit | Maximum level that can be gained | int | 15 |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| user_autotrain | Level up automatically? | bool | No |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- The referral reward `UPDATE` now binds the award and the referrer's id as parameters instead of writing them into
+  the SQL text.
+- Added `require_once('lib/systemmail.php')` before the referral `systemmail()` call (the doc's Notes: it relied on
+  core having loaded it).
+- Cast `levellimit` to an integer; read the fight's experience as `$args['creatureexp'] ?? 0` (a fight whose foe has
+  no `creatureexp` would have thrown an undefined-key error).
+- Companion level-up reads `attackperlevel`, `defenseperlevel` and `maxhitpointsperlevel` with `?? 0`, as
+  Resurrection's own training code does, and skips the loop if there is no companion list.
+- The `training-victory` hook is now called with the defeated foe's data (`$args`) instead of no arguments, so a
+  module handling that hook that reads its arguments (as for a master) does not throw on an empty array. Other
+  modules see the forest foe where they would have seen nothing.
+- Author colour codes kept; there was no HTML in the author text.
+
+## Limits on Resurrection
+- `battle-victory` fires once per defeated foe, and in any fight (module fights and PvP too), as in 1.1.2.
+- The master can still come to the player through the game's auto-challenge in the village, as in 1.1.2.
+
+## Original
+The unconverted module and its documentation: [`modules/autolevel.php`](../../modules/autolevel.php),
+[`docs/modules/autolevel.md`](../../docs/modules/autolevel.md).

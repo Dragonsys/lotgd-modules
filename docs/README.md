@@ -557,7 +557,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
+| ❌ | 🟢 | 🚧 | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
