@@ -1,0 +1,43 @@
+# Newbie Start
+
+`newbstart.php` · **Category:** Administrative · **Version:** Build 1.00 · **Author:** Middleclaw
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Gives each player a one-time starting bonus at their first new day after the module is active: `gems1` gems, `gold1`
+gold and `favor1` x 100 favor. No message is shown. Players who already existed when the module was installed also
+get it at their next new day, because the preference starts at 0.
+
+## Installing on Resurrection
+1. Copy `newbstart.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'newbstart'` to `resurrection_bundled_modules()` and
+   `'newbstart' => 'Build 1.00'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| gems1 | Gems to grant a starting player | range 0-50 | 5 |
+| favor1 | Resurrections to grant a starting player (x100 favor) | range 0-25 | 5 |
+| gold1 | Gold to grant a starting player | range 0-50000, step 1000 | 5000 |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| bonus | Has the user received a bonus? | int | 0 |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the colour code from the author (`` `1Middleclaw ``): Resurrection shows the author as plain escaped text.
+- Cast the three settings and the `bonus` preference to integers before they are used in arithmetic (module settings
+  are strings; PHP 8 rules).
+
+## Limits on Resurrection
+- The version is kept as written, `Build 1.00`. It is not a plain number, but Resurrection compares versions with
+  `version_compare()`, which finds it equal to itself, so registering it as `'Build 1.00'` works. A later release
+  should use a plain number.
+
+## Original
+The unconverted module and its documentation: [`modules/newbstart.php`](../../modules/newbstart.php),
+[`docs/modules/newbstart.md`](../../docs/modules/newbstart.md).
