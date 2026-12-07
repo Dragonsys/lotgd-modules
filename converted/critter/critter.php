@@ -53,7 +53,7 @@ function critter_runevent($type)
 	output("The twist happens to be the trees, you could've sworn they were evergreens, now they appear to be cherry blossoms.");
 	output("In fact, you're not even sure if they're that.  You look around a bit more and there're some forms of flora that you can't even begin to identify.");
 	output("Flora... and fauna.");
-  	output("`n`nBefore you is a peculiar--you try for words but the closest you could gather is '`". e_rand(1,9) ."Wolf`5'.");
+  	output("`n`nBefore you is a peculiar--you try for words but the closest you could gather is '`". e_rand(1,7) ."Wolf`5'.");
 	output("It looks almost demonic with its many shifting colours and thusly you ready yourself for battle and inch towards your %s, yet... it speaks.", $session['user']['weapon']);
 	output("\"`6There will be no need for that,`5\" the words echo. You can't be sure whether they were spoken by the Wolf or not.");
 	output("You cast your gaze around worriedly and then back to the Wolf which confirms.`n`n");
