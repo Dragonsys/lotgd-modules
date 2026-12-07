@@ -81,7 +81,7 @@ checkday();
 	
 		addnav("Back to the Village","village.php");
 	}elseif($op=="enter"){
-		output("`2You enter the Garden of Honor. Many colored flowers, like `^yellow roses`2, `9light blue forget-me-nots`2 and fresh `@green trees`2 are giving peace to this place");
+		output("`2You enter the Garden of Honor. Many colored flowers, like `^yellow roses`2, `!light blue forget-me-nots`2 and fresh `@green trees`2 are giving peace to this place");
 		output("In the middle of the garden, surrounded by roses and tulips, you can see a `&white`2 rock.`n`n");
 		output("Beyond the trees are wooden benches, filled with tired warriors, searching for peace.");
 		output("Where do you want to go?");

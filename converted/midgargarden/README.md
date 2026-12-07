@@ -33,13 +33,14 @@ source.
 - Removed `require_once("common.php")` from the top of the file (the game has already loaded it; loading it again from
   the upgrade command would be wrong).
 - The `changesetting` hook's `setting`, `old` and `new` keys are read with `?? ''`.
+- The `` `9 `` colour code on the garden's "light blue forget-me-nots" is not a colour in 1.1.2 or Resurrection and
+  printed as text; it is now `` `! `` (light blue).
 
 ## Limits on Resurrection
 - The `newday` hook is registered but the module does nothing with it (as in the original); harmless, kept.
 - The rock still reads "Enter name of village chief" until you edit that line in `midgargarden_run()`.
 - The commentary section is not added to the Moderation list (no `moderate` hook, as in the original).
 - The module reads an undeclared pref `looktoday` it never uses (as in the original); it reads back empty, harmlessly.
-- The `` `9 `` colour mentioned in the readme is not used by the module itself.
 
 ## Original
 The unconverted module and its documentation: [`modules/midgargarden.php`](../../modules/midgargarden.php),
