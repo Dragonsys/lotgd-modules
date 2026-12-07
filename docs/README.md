@@ -903,7 +903,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
 | ❌ | 🟡 | ❌ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
 | ❌ | 🔴 | ❌ | [Hall of Fame: Clan Dragon Kills](modules/hofclandk.md) | Adds a Hall of Fame page ranking clans by the total dragon kills of their members. |
-| ❌ | 🟢 | 📋 | [Hit Counter](modules/hitcount.md) | Shows a simple hit counter on the login (index) page and counts each view. |
+| ❌ | 🟢 | 🚧 | [Hit Counter](modules/hitcount.md) | Shows a simple hit counter on the login (index) page and counts each view. |
 | ❌ | 🔴 | ❌ | [Improbable Travel Agents](modules/catapult.md) | A comic travel agency (from Improbable Island) that catapults the player to any other village for gold. |
 | ❌ | 🔴 | ❌ | [Information Center](modules/infocenter.md) | A small popup help/info system: an "Information Center" link in every page footer opens a contents page with up to ten admin-written text pages, optional FAQ/petition links and up to five extra external links. |
 | ❌ | 🔴 | ❌ | [Language Selector](modules/languageselect.md) | Adds a language dropdown to the home (login) page and to the character creation form, using the server's configured language list. |
