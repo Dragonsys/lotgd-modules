@@ -7,6 +7,9 @@
 ## Summary
 A German weapon-master specialty (code `WM`) from the "Fertigkeiten" package, meant to replace the core Thieving Skills as the basic fighter specialty (since the Fertigkeiten thief now needs Sneaking skill). All text is in German. On PHP 7+ its specialty-choice hook is a fatal error (see Notes).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WM); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day once the player has `mindk` dragon kills.
 - **Fight skills:**

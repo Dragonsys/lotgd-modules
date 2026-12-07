@@ -7,6 +7,9 @@
 ## Summary
 A German-language Druid specialty (code `DR`) from the "Fertigkeiten" (skills) system. Only neutral-aligned players with enough "Kochen und Pflanzenkunde" (cooking and herbalism) skill can choose it, and its powers stop working if the player leaves neutral alignment. All player text is in German.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code DR); core accepts only DA/MP/TS from the bundled modules. Details: (S): code DR is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty who have at least `mindk` dragon kills, a fertigkeiten "kochen" value of at least `minkochen`, and (if alignment is active) alignment between the alignment module's `evilalign` and `goodalign` settings (neutral).
 - **Fight skills** (shown only while neutral; cost in use points):

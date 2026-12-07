@@ -7,6 +7,9 @@
 ## Summary
 An alignment-based Paladin race with its own village, LightHaven: the better the player's alignment, the more daily hit points and forest fights. As written the selection link sets the race "paladin" (lowercase), so none of the race effects ever apply; if fixed, the bonuses are very large.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills and `cost` unspent donation points (checked, not spent). The link is `setrace=paladin` while all checks compare against "Paladin".
 - **Intended setrace:** sets the `cities` home city and moves the player to LightHaven.

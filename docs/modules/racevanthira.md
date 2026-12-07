@@ -7,6 +7,9 @@
 ## Summary
 A German-language race of "wanderers between worlds" from the Fertigkeiten package. Vanthira can resurrect from the graveyard with less favour, get random short buffs or debuffs after fights, and are pushed toward neutral alignment. The code uses PHP syntax removed in PHP 8.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** players below `mindk` dragon kills (default 10) see the description with a "not yet available" note; others can pick it. Home city is the `racehuman` village; new characters start there.
 - **On choosing:** if the player's custom title is Ramius' slave ("Ramius' Sklave/Sklavin"), it is cleared, the name is rebuilt from title + login, and a news item announces the escape.

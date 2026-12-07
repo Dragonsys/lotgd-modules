@@ -7,6 +7,9 @@
 ## Summary
 A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. High DK requirement by default.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 20). Home city is the Human village (`racehuman`) or the capital; brand-new characters are moved there.
 - **New day:** "Samurai Chi" buff for 150 rounds: defense bonus of `2 + floor(level/5)` points, but enemy damage ×1.6 (PvP and training).

@@ -7,6 +7,9 @@
 ## Summary
 Lets players be a young Green Dragon after a few dragon kills: a fire-breath minion and a defense bonus, living in the Human village. It requires the `specialtygreendragon` module, and the setrace code wipes the player's specialty.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (default 3). New characters (DK 0, age 0) get the Human village (capital if `racehuman` is inactive) as home city.
 - **Combat buff "Green Dragon's Flame"** (each new day, permanent, PvP and training): a fire-breath minion hitting for 0 to 3+ceil(level/2) per round, and defense +2+floor(level/3).

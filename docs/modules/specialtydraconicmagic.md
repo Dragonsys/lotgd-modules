@@ -7,6 +7,9 @@
 ## Summary
 A mana-based specialty (code `DM`) for Thanatos's Mana Core. Instead of fixed skills and daily use points, its spells come from the `skills` table (type "Draconic Magic") that an admin fills with the Skill Editor module; casting costs mana and slowly levels the specialty up.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code DM); core accepts only DA/MP/TS from the bundled modules. Details: (S): code DM is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen ("Emulating Dragons") to players with no specialty and at least `dkreq` dragon kills.
 - **Fight nav:** for players with this specialty, lists every row in `skills` whose `type` is "Draconic Magic", whose `manacost` is at most the player's current mana and whose `levelreq` is at most the specialty level. With an empty table (the Mana Core default) nothing is shown.

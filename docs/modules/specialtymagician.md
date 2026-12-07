@@ -7,6 +7,9 @@
 ## Summary
 A stage-magician specialty (code `MA`) with rabbit-themed skills. Free to choose within a dragon-kill range (18–37 by default). The Lodge link and the uninstall routine were copied from other modules without being changed, so buying it in the Lodge does not work and uninstalling it damages another specialty.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty; core offers and runs only the three bundled specialty modules. Details: (S). Reuses code MP so newday_daily.php:96-97 passes, but specialty_onboarding.php:14 maps MP only to specialtymysticpower, so this module is never chosen nor used in combat (specialty_combat.php:21-24). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
 - **Lodge purchase (broken):** outside the DK range the Lodge shows "Study Arcane Runes (`cost` points)" linking to `module=specialtyarcanerunes`, i.e. it sells Arcane Runes, not Magician. This module's own run page (J. C. Petersen, points check, sets specialty `MA`, spends `cost`, sets `bought`) is never linked.

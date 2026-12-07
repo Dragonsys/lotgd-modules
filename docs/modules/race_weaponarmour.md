@@ -7,6 +7,9 @@
 ## Summary
 A race_creator add-on that renames the 15 weapon and 15 armour levels and can make them cheaper for each created race, but only in that race's home village. It can also limit the weapon and armour shops to the race's home village.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Add-on that only works for race_creator races, which cannot be used. Details: Requires race_creator, whose created races fail lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll; the add-on has no purpose without them. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - On `modify-weapon` and `modify-armor` (run once for each item row in the shops), it checks whether the player is in their race's `racevillage`. If so, it loads the race's prefs once per request, takes the discount percentage off `value`, and replaces the item name for that damage level when a name is set.
 - On `village`, if the player is outside their race's home village and the race has the shop restriction on, it blocks `weapons.php` and/or `armor.php`. Inside the home village, it unblocks both shops, which also cancels any block another module placed on them.

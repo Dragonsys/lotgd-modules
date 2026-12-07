@@ -7,6 +7,9 @@
 ## Summary
 A juggler specialty (code `JA`), based on Hand Techniques, whose skills spend the player's gold and, at the top level, throw away the player's weapon and armour for good. Available from 10 dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code JA); core accepts only DA/MP/TS from the bundled modules. Details: (S): code JA is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty and at least `mindk` dragon kills.
 - **Fight skills** (cost in use points):

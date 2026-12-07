@@ -7,6 +7,9 @@
 ## Summary
 A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. Created races have only a home city, mine-death chance, a DK requirement and a flat +10% experience bonus. Several parts are buggy.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Race Editor exists to create new database races; any player of one cannot get a new day. Details: Created races set accounts.race to a new name; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll, so those players' new days stop. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Grotto > Editors > **Race Editor** (users with `SU_EDIT_MOUNTS`): list races with Edit/Delete links, and an Add Race form.
 - Each race has: base name (stored in `accounts.race`), formal name, author, "choose race" text (shown on the race selection page), "race chosen" text, home location, mine death chance (0–100) and minimum dragon kills.

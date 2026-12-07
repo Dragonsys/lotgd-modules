@@ -7,6 +7,9 @@
 ## Summary
 A psychic specialty (code `PE`) with anticipation, damage, healing and a blast skill. Unlocked by dragon kills and charges donation points when chosen.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code PE); core accepts only DA/MP/TS from the bundled modules. Details: (S): code PE is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day once the player has `mindk` dragon kills. Choosing it adds `cost` to the player's spent donation points.
 - **Fight skills:**

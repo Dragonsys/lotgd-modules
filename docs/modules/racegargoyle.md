@@ -7,6 +7,9 @@
 ## Summary
 A slow, tough cave race living in the Dwarf village: roughly double defense and an extra PvP fight a day, but a quarter of the day's forest fights lost.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racedwarf` is installed.
 - **Race choice:** offered with at least `mindk` dragon kills (default 1). With `cities`, home city and location become the Dwarf village (capital if inactive).

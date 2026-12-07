@@ -7,6 +7,9 @@
 ## Summary
 A player specialty (chosen at new day) with four combat skills themed on soul/elemental power. Generated with Lonny Luberts' Module Builder; it has the template's bugs and uses the plain number "7" as its specialty code.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code 7); core accepts only DA/MP/TS from the bundled modules. Details: (S): code 7 is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Available at specialty choice for players with at least `mindk` dragon kills (default 10). Choosing it charges `cost` lodge points (default 0).
 - Standard specialty mechanics: skill levels from `incrementspecialty` (a use point every 3 levels), daily uses = skill/3 (+1 for own specialty, with the "specialtybonus" message), reset at dragon kill.

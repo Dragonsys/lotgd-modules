@@ -7,6 +7,9 @@
 ## Summary
 A Star Trek-themed copy of the core Human race: one extra forest fight per day, plus a "space city" village (Quo'nos) with its own stable. The default village name's apostrophe breaks the module's unescaped SQL.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered (the text is still the Human one about "the city of men"). Sets the `cities` home city; brand-new characters are moved there.
 - **New day:** +1 forest fight.

@@ -7,6 +7,9 @@
 ## Summary
 A moon-magic specialty (code `LP`) built with Lonny's Module Builder template. Its buff values are extreme (e.g. x51 attack, x55 defence and +level+500 HP per round for 5 points), so it will trivialise combat if enabled unchanged. specialtygothrocker is a re-texted copy with identical numbers.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code LP); core accepts only DA/MP/TS from the bundled modules. Details: (S): code LP is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty and at least `mindk` dragon kills. Only a nav link is shown (the description is printed without a link). Choosing it adds `cost` to `donationspent` (no points check).
 - **Fight skills** (cost in use points):

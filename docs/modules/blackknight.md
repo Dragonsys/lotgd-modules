@@ -7,6 +7,9 @@
 ## Summary
 A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. Two of the four skills do no damage because of a search-and-replace error, and the install step changes other players' specialties. Not recommended without fixes.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (BK); a player who picks it can no longer get a new day. Details: Adds specialty code `BK` (choose-specialty/set-specialty; install also moves specialty '1' to 'BK'). `lib/newday_daily.php:96-97` `resurrection_newday_validate()` throws "Invalid bundled identity" unless specialty is DA/MP/TS, so the new day (and Ramius resurrection, `lib/ramius_resurrection.php:56`) refuses every BK player. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing**: at new day, players without a specialty can pick "Killing a lot of woodland creatures (Black Knight)".
 - **Uses**: each new day uses = skill / 3, plus the game's `specialtybonus` if this is the player's specialty. Every 3 skill levels gives an extra use. Skill and uses reset at dragon kill.

@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge item bought with donation points that the player can later use to get an immediate new day. Gems are stackable.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Its whole purpose is an instant extra new day bought with Lodge points; core allows one new day per game day. Details: chronosgem.php:103-112 ("usegem") only decrements the gem and links to newday.php expecting a fresh day. Core: lib/newday_daily.php:126-130 `resurrection_newday_eligible()` returns false once lastnewday equals today, and lib/newday_daily.php:174,193 run the new day only when eligible, so the gem is consumed for nothing. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Lodge**: "Buy a Chronos Gem (N points)" link. If the player has at least `cost` unspent donation points they are offered Yes/No; Yes spends `cost` points and adds one gem to `hasgem`.
 - **Village**: while the player holds at least one gem, a "Use a Chronos Gem" link appears in the village's "other" nav section. Using it removes one gem, writes a debuglog entry, and sends the player to `newday.php`, giving a full new day.

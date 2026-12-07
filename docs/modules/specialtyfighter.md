@@ -7,6 +7,9 @@
 ## Summary
 A D&D-style Fighter specialty (code `FI`) with straightforward attack/defence feats and a Lonny's Castle library book. Part of the same series as specialtybarbarian.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code FI); core accepts only DA/MP/TS from the bundled modules. Details: (S): code FI is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty and at least `mindk` dragon kills. Choosing it adds `cost` (default 5) to `donationspent` without checking points.
 - **Fight skills** (cost in use points):

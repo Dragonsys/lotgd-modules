@@ -7,6 +7,9 @@
 ## Summary
 A configurable "levelling" Orc race from Thanatos's RacePack (same code as `raceharpy` and `raceminotaur`, without the gold bonus). Defaults: +10 forest fights and +50 hit points every day, attack ×2, enemy damage ×0.8, no mine deaths; the race gains levels from battle wins that raise attack, turns and HP.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered to both sexes with at least `dk_req` dragon kills (default 0), if the player's `race_on` pref is set (default yes). One-line text "The Orcs, a brutish race indeed..".
 - **Setrace:** with `cities`, sets the home city to `startloc` and moves the player there.

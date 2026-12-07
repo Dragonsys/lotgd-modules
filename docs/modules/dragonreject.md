@@ -7,6 +7,9 @@
 ## Summary
 A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. The attack can miss, hurt the enemy or burn the player.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Its purpose is a fight-menu special attack; core fights never show or accept module abilities. Details: Uses fightnav-specialties + apply-specialties with ?reject= links. On forest.php the hook is not fired, only bundled specialty forms (lib/fightnav.php:52-57); forest.php:27-30 refuses skill/l and lib/forest_combat.php:96 refuses other GET keys; dragon fight uses only bundled forms (lib/specialty_combat.php:48-75); pvp.php:51, train.php:5, lib/graveyard_combat.php:87 refuse extra keys. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Forest event (chance 100). If the player does not already have a Dragon Reject with uses left, they gain one with `maxuses` (default 10) attacks. Otherwise the dragon just "senses a brethren".
 - In combat a "Reject Attack!" nav appears while uses remain. Each use rolls 1–100:

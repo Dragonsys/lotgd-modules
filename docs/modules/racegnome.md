@@ -7,6 +7,9 @@
 ## Summary
 A gem-obsessed Gnome race with its own village (Elysombra by default). Gnomes find extra gems in forest fights and get bonus hit points each day based on how many gems they carry, at the cost of 10% attack.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills and at least `cost` unspent donation points (the points are only checked, not spent). Sets the `cities` home city and moves the player to the gnome village; brand-new characters become its "newest" resident.
 - **New day:** the player gains `level × gems / 2` hit points (not capped) and gets a permanent "Crystal Obsession" buff: attack ×0.9, damage taken ×1.05 (works in PvP and training). If `marriedto` is 1, +1 charm every day.

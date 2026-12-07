@@ -7,6 +7,9 @@
 ## Summary
 A re-skin of CortalUX's `racespecialtyreptile` template as a Lion race with its own city (Raor) and a "Lion Powers" specialty. The conversion is incomplete: the race name is capitalised inconsistently, so Lion players can never pick the specialty, and much of the text still describes reptiles.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race and a new specialty; new day refuses both. Details: Sets a new race and specialty code; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll, and specialty must be DA/MP/TS (same lines). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 Identical in structure to `racespecialtyreptile` (see that doc), with these values:
 - **Race "Lion"**, offered at `dklimit` dragon kills (default 3); +1 forest fight per new day; own village `villagename` (default Raor) with travel links, commentary section and a stable run by `stableowner` (default Noil Repeek).

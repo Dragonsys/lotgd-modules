@@ -7,6 +7,9 @@
 ## Summary
 A weather-magic specialty (code `ST`, "Weather Control") with four combat skills, plus a button in the village (and Shades) that lets the player spend a use point to change the `weather` module's current weather.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code ST); core accepts only DA/MP/TS from the bundled modules. Details: (S): code ST is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` dragon kills and a lifetime donation total of at least `cost` (no points are spent).
 - **Fight skills:**

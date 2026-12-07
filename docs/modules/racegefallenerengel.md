@@ -7,6 +7,9 @@
 ## Summary
 A German "fallen angel" race with its own village, Glorfindal (a copy of the Elf village text). Its daily buff roughly doubles both attack and defense, which is far stronger than any core race. Unrelated to `racefallenangel` despite the name.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered (no DK requirement). With `cities`, home city becomes Glorfindal; new characters (age 0) are moved there.
 - **Combat buff "Engelsinne"** (each new day, permanent, PvP and training): `defmod` = 2 + (1+floor(level/5))/defense and `atkmod` = 2 + (1+floor(level/5))/defense — i.e. about double attack and double defense.

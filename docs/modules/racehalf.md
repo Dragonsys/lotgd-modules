@@ -7,6 +7,9 @@
 ## Summary
 A simple Halfling race with +20% creature gold and its own western village, "Overthere". It uses the same race name "Halfling" as `racehalfling`, so do not run both.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** always offered. Sets the `cities` home city to the Halfling village; brand-new characters start there.
 - **Forest fights:** creature gold ×1.2 (fixed).

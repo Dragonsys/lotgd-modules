@@ -7,6 +7,9 @@
 ## Summary
 A dwelling type for Sixf00t4's Dwellings system: faerie trees that only characters of the Faerie race can establish and enter. Others can only talk to the occupants through the knot hole.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Dwelling type usable only by the Faerie race, which cannot exist on Resurrection. Details: Hard-coded race == 'Faerie' (faerietrees.php:84,94; requires racefaer); a non-bundled race fails lib/newday_daily.php:96-97 "Invalid bundled identity", so racefaer is itself incompatible. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - In each city where the city pref `showfaerietrees` is on, the dwellings hamlet mentions faint lights from faerie trees. Faerie players with at least `dkreq` DKs get "Establish a Faerie tree" (build cost, keys, sleeping, coffers and limits are handled by the `dwellings` core using this module's settings).
 - Dwellings list: "Show Only Types → Faerie trees" filter.

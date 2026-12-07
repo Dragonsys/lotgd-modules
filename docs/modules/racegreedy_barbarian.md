@@ -7,6 +7,9 @@
 ## Summary
 A Barbarian variant that earns extra forest experience and has its own sky city (Hrothgar by default) with a "Misty Cloud" ale bar. The gold setting's default actually halves creature gold.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 5). The description says "Male Specific" but there is no sex check. Sets the `cities` home city to the barbarian village and moves the player there.
 - **Forest fights:** creature experience ×`exp`% (default 130%) and creature gold ×`gold`% (default 50%, i.e. half gold, even though the setting's range is 100-200).

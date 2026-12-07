@@ -7,6 +7,9 @@
 ## Summary
 A high-level "evil" race with its own village (Vicus Nefastus). Archdemons get a demon minion, random healing, charm and hitpoint bonuses on new days, all tied to staying at low (evil) alignment. Optionally costs donation points. Mirror image of `racearchangel_city`.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race with its own village; new day refuses that race. Details: Sets accounts.race to a non-bundled race; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racevamp` or `racedemon` is installed and `alignment` is active.
 - **Race choice:** offered with at least `mindk` dragon kills (default 20), `cost` unspent donation points (default 0) and alignment at most `maxal` (default 33). Choosing it deducts `cost` donation points; with `cities` the home city and location become the Archdemon village.

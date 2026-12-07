@@ -7,6 +7,9 @@
 ## Summary
 A "guardian angel" race (from the TV show Charmed) living in the human city. Whitelighters regenerate a little health each combat round, get a gem bonus and a large PvP defence bonus, but find less gold and take slightly more damage.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 0). Home city is the `racehuman` village; new characters start there.
 - **Combat buff "Healing Touch"** (every new day, permanent, PvP and training): regenerates about 1 HP per round (formula 1 + (5+floor(level/5))/defence); enemies deal ×1.05 damage.

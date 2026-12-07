@@ -7,6 +7,9 @@
 ## Summary
 A joke "warrior" specialty (code `WS`) built from the core Dark Arts module. Free within a dragon-kill range (1–20 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WS); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
 - **Lodge purchase:** outside the range the Lodge shows "Study Warrior Skills (`cost` points)"; accepting sets the specialty, spends `cost` points and sets `bought`, which expires after `dklast` dragon kills.

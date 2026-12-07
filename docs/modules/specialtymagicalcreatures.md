@@ -7,6 +7,9 @@
 ## Summary
 A Harry Potter themed specialty (code `MC`) that summons magical creatures in combat. Modest buffs, same numbers as specialtygreendragon. Its uninstall uses the wrong code.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code CM); core accepts only DA/MP/TS from the bundled modules. Details: (S): code CM is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen (as "Care of Magical Creatues", sic) to players with no specialty and at least `mindks` dragon kills.
 - **Fight skills** (cost in use points, all 5 rounds):

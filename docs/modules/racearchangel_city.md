@@ -7,6 +7,9 @@
 ## Summary
 A high-level "good" race with its own village (Vicus Sanctum). Archangels get a cherub minion, random healing during fights, charm and hitpoint bonuses on new days, all tied to staying at high alignment. Optionally costs donation points. Several parts of it are broken (see Notes).
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race with its own village; new day refuses that race. Details: Sets accounts.race to a non-bundled race; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered when the player has `mindk` dragon kills (default 20), at least `cost` unspent donation points (default 0) and alignment of at least `minal` (default 66). Choosing it deducts `cost` donation points.
 - **Home city:** with `cities`, home city and location become the Archangel village.

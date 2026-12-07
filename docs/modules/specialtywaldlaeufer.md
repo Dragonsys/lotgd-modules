@@ -7,6 +7,9 @@
 ## Summary
 A German forest-ranger specialty (code `WA`) from the "Fertigkeiten" package. It needs minimum Archery (Bogen) and Sneaking (Schleichen) skill values and a non-evil alignment. All text is in German.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WA); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` dragon kills, `bogen` at least `minbogen`, `schleichen` at least `minschleichen`, and (with alignment active) alignment not below the alignment module's `evilalign` threshold. The same checks gate `specialtynames`, so the specialty only appears elsewhere (e.g. Cedrik's specialty change) when eligible.
 - **Fight skills** (hidden while the player's alignment is evil):

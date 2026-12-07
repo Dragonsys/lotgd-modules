@@ -7,6 +7,9 @@
 ## Summary
 A German lizard-folk race ("Echse") that lives in the Human village and sometimes regenerates after forest fights by shedding its skin. Part of the German "Fertigkeiten" (skills) system package, but it does not depend on it. All player text is German.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racehuman` is installed.
 - **Race choice:** always offered. With `cities`, home city and location become the Human village (capital if inactive).

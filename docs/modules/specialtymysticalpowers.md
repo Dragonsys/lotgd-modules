@@ -7,6 +7,9 @@
 ## Summary
 A mana-based specialty (code `MP`) for Thanatos's Mana Core. Instead of fixed skills and daily use points, its spells come from the `skills` table (type "Mystical Powers") that an admin fills with the Skill Editor module; casting costs mana and slowly levels the specialty up.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty; core offers and runs only the three bundled specialty modules. Details: (S). Reuses code MP so newday_daily.php:96-97 passes, but specialty_onboarding.php:14 maps MP only to specialtymysticpower, so this module is never chosen nor used in combat (specialty_combat.php:21-24). (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered on the new-day specialty screen ("Dabbling in mystical forces") to players with no specialty and at least `dkreq` dragon kills.
 - **Fight nav:** for players with this specialty, lists every row in `skills` whose `type` is "Mystical Powers", whose `manacost` is at most the player's current mana and whose `levelreq` is at most the specialty level. With an empty table (the Mana Core default) nothing is shown.

@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (235)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1209)
+- ❌ **Not Converted** (1009)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (10)
+- ➖ **Not planned** (210)
 
 One page per module in `modules/` (1454 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -29,10 +29,10 @@ Resurrection's module manager installs only those 24. Any other module is refuse
 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.
 
-- 🟢 **Easy** (235): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
-- 🟡 **Medium** (338): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
-- 🔴 **Hard** (847): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
-- ⚪ **Incompatible** (10): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
+- 🟢 **Easy** (234): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
+- 🟡 **Medium** (247): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
+- 🔴 **Hard** (739): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
+- ⚪ **Incompatible** (210): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
 
@@ -99,9 +99,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
 | ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
 | ❌ | 🟡 | ❌ | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
-| ❌ | 🟡 | ❌ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. |
+| ❌ | ⚪ | ➖ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. |
-| ❌ | 🔴 | ❌ | [DP PayPal Button](modules/dppaypal.md) | Adds an extra PayPal donation button to the page footer. |
+| ❌ | ⚪ | ➖ | [DP PayPal Button](modules/dppaypal.md) | Adds an extra PayPal donation button to the page footer. **Incompatible:** Adds a PayPal donate button; payments are disabled and the PayPal area is always emptied. |
 | ❌ | 🔴 | ❌ | [Dwellings Moderate](modules/dwellings_moderate.md) | An admin helper that lists every dwelling's chat and coffers log in the commentary moderation screen, so moderators can jump straight to them. |
 | ❌ | 🔴 | ❌ | [Elite Hindrance](modules/elitehindrance.md) | Difficulty scaling for veteran players: once a player passes a dragon-kill threshold, every enemy they fight gets a percentage boost to attack and defence that grows with further dragon kills. |
 | ❌ | 🟡 | ❌ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
@@ -113,8 +113,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Fixnavs in petitions](modules/petitionfixnavs.md) | Adds one-click "fix navs" buttons to the petition viewer for the common "I'm stuck on a page" petition, plus "close and next" shortcuts. |
 | ❌ | 🟡 | ❌ | [Forest Preferences](modules/forestprefs.md) | Server-wide tuning of forest creatures and turns: multipliers for creature gold, experience, HP, attack and defense, creature bonuses scaled to the player's own stats, extra daily turns, weaker creatures for players with no dragon kills, and an optional "auto-train" that levels players up without fighting their master. |
 | ❌ | 🔴 | ❌ | [Forgotten Password Recovery by Mail Input](modules/forgottenmail.md) | Lets a logged-out user request the forgotten-password email by entering their email address instead of their character name. |
-| ❌ | 🔴 | ❌ | [Fund Drive Indicator](modules/funddrive.md) | Shows a monthly donation-goal indicator (text, bar or medallion graphic) next to the PayPal donation button in the page footer, based on donations recorded in the payment log. |
-| ❌ | 🔴 | ❌ | [Fund Drive Rewards](modules/funddriverewards.md) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. |
+| ❌ | ⚪ | ➖ | [Fund Drive Indicator](modules/funddrive.md) | Shows a monthly donation-goal indicator (text, bar or medallion graphic) next to the PayPal donation button in the page footer, based on donations recorded in the payment log. **Incompatible:** Shows donation-goal progress from PayPal payments; payments are removed, so nothing is ever recorded. |
+| ❌ | ⚪ | ➖ | [Fund Drive Rewards](modules/funddriverewards.md) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. **Incompatible:** Rewards depend on funddrive's donation percentage, which can never rise without payments. |
 | ❌ | 🔴 | ❌ | [Game Events](modules/gameevents.md) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🟡 | ❌ | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ❌ | [Grotto Links](modules/grotlink.md) | A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access. |
@@ -135,7 +135,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
 | ❌ | 🔴 | ❌ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🔴 | ❌ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |
-| ❌ | 🟡 | ❌ | [Most Donators Ranking](modules/mostdonators.md) | Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire. |
+| ❌ | ⚪ | ➖ | [Most Donators Ranking](modules/mostdonators.md) | Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire. **Incompatible:** Ranks donors by PayPal payment totals; payments are disabled, so the core records none. |
 | ❌ | 🔴 | ❌ | [Mundane Module Manager Links](modules/mngmods.md) | A tiny admin convenience module: adds a "Manage Modules" shortcut to the village, forest and shades for superusers who can manage modules. |
 | ❌ | 🟢 | ✅ | [Mute Moderation](modules/mutemod.md) | Lets staff mute players from commentary, either permanently or for a number of game days, from the player's bio page. |
 | ❌ | 🔴 | ❌ | [Name Change Alert](modules/changenamealert.md) | Companion to `changename`: locks out players who are still using a forced placeholder name (the changename "basename" plus a number) until they petition for a new name. |
@@ -147,20 +147,20 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | ⚪ | ➖ | [NewDAY! Module](modules/newdayfun.md) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. **Incompatible:** Resurrection allows one new day per game day, so the extra "New Day" link only reaches a refusal. |
 | ❌ | 🟢 | ✅ | [No New Account Creation](modules/nocreate.md) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
 | ❌ | ⚪ | ➖ | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. **Incompatible:** Resurrection always empties the template's PayPal area, so the ad has nowhere to show. |
-| ❌ | 🔴 | ❌ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. |
+| ❌ | ⚪ | ➖ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. **Incompatible:** Adds custom petition statuses; core's status list is fixed, it never fires petition-status and it refuses unknown statuses. |
 | ❌ | 🟡 | ❌ | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
 | ❌ | 🟢 | ✅ | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
 | ❌ | 🔴 | ❌ | [Player Buff Manager](modules/buffmanage.md) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ❌ | [Player Companion Manager](modules/companionmanage.md) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
 | ❌ | 🟢 | ✅ | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
 | ❌ | 🔴 | ❌ | [Polling For Propositions](modules/polling.md) | A simple two- or three-option poll for staff, shown in the Superuser Grotto (e.g. |
-| ❌ | 🔴 | ❌ | [Popular Player Themes](modules/popular_theme.md) | A small superuser report listing every installed template (theme) and which players use it. |
+| ❌ | ⚪ | ➖ | [Popular Player Themes](modules/popular_theme.md) | A small superuser report listing every installed template (theme) and which players use it. **Incompatible:** Reports which skin each player uses; core has one template, skins and the template cookie are removed. |
 | ❌ | 🔴 | ❌ | [Popup Banners](modules/popupbanners.md) | Adds an admin-supplied block of HTML/JavaScript (intended for a pop-under ad network) to the page header ad area on every page. |
 | ❌ | 🔴 | ❌ | [PQ LotGD Utils](modules/lotgdutil.md) | A bundle of admin utilities (MySQL process killer, admin notices, log cleanup, code search, nav fixer, module version checker, letter opener, developer test area, character reset). |
 | ❌ | ⚪ | ➖ | [Prorated Donator Points](modules/prorate_donations.md) | Adjusts how many donator points a donation earns based on its size, to encourage fewer, larger donations (small ones earn less, large ones earn a bonus). **Incompatible:** Resurrection has payments disabled, so the donation hook it adjusts never runs for a real donation. |
 | ❌ | 🔴 | ❌ | [Proxy Blocker](modules/proxyblock.md) | Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. |
-| ❌ | 🔴 | ❌ | [Race Editor](modules/race.md) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. |
-| ❌ | 🔴 | ❌ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. |
+| ❌ | ⚪ | ➖ | [Race Editor](modules/race.md) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. **Incompatible:** Race Editor exists to create new database races; any player of one cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. **Incompatible:** Adds history/favourites to the Raw SQL page, which Resurrection removed. |
 | ❌ | 🟡 | ❌ | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
 | ❌ | 🔴 | ❌ | [Rules Accept](modules/rulesaccept.md) | Forces every player to click "Accept rules" before they can use the village. |
 | ❌ | 🔴 | ❌ | [Schafweide](modules/schafweide.md) | German-language admin tool against players with unsuitable names. |
@@ -426,7 +426,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [PdV - Diebstahl](modules/pdvdiebstahl.md) | German pickpocket system for the Platz der Voelker: a player "goes on a theft tour" and the next eligible player who walks onto the square is either robbed or catches the thief, who is fined from the bank. |
 | ❌ | 🔴 | ❌ | [PdV - Erzieherin](modules/pdverzieherin.md) | German festival stall where a governess teaches manners: players trade gems for charm points, up to 250 charm. |
 | ❌ | 🔴 | ❌ | [PdV - Hütchenspieler (Shell Game Hustler)](modules/hspieler.md) | A German-language stall for the "Platz der Völker" festival square (wettkampf module): Trajan the shell-game hustler lets players bet gold on finding a pea under one of three cups and hires out henchmen for gems. |
-| ❌ | 🔴 | ❌ | [PdV - Missionar](modules/pdvmissionar.md) | German festival stall for the Vanthira race: a "missionary" converts players of other races into Vanthira by killing them, and frees "slaves of Ramius" for gems. |
+| ❌ | ⚪ | ➖ | [PdV - Missionar](modules/pdvmissionar.md) | German festival stall for the Vanthira race: a "missionary" converts players of other races into Vanthira by killing them, and frees "slaves of Ramius" for gems. **Incompatible:** Converts players to the Vanthira race, which stops their new day; also requires the racevanthira race module. |
 | ❌ | 🔴 | ❌ | [PdV - Schmied](modules/pdvschmied.md) | German festival stall where two travelling smiths permanently improve the player's current weapon or armor once. |
 | ❌ | 🔴 | ❌ | [PdV - Spezialhändler, Fertigkeitenitems](modules/fertitemhaendler.md) | An unfinished (version 0.1) trader stall for the Platz der Voelker festival that sells items giving permanent bonuses to the Fertigkeiten skills. |
 | ❌ | 🔴 | ❌ | [PdV - Tätowierer](modules/pdvtaet.md) | German festival stall run by the troll Phral: players buy free-text tattoos on 35 body locations, which then show in their bio. |
@@ -502,7 +502,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Dwellings Cost Wood](modules/dwcostwood.md) | Adds wood from the `lumberyard` module as an extra building cost for Dwellings. |
 | ❌ | 🔴 | ❌ | [Dwellings Plunder The Dwelling](modules/dwellings_plunder.md) | Lets players break into other players' dwellings in the same village to steal gold from the coffers. |
 | ❌ | 🔴 | ❌ | [Dwellings PvP](modules/dwellings_pvp.md) | Allows player-vs-player attacks on characters sleeping in dwellings, and lets dwelling owners hire guards that make their dwelling immune. |
-| ❌ | 🔴 | ❌ | [Faerie Tree Dwellings](modules/faerietrees.md) | A dwelling type for Sixf00t4's Dwellings system: faerie trees that only characters of the Faerie race can establish and enter. |
+| ❌ | ⚪ | ➖ | [Faerie Tree Dwellings](modules/faerietrees.md) | A dwelling type for Sixf00t4's Dwellings system: faerie trees that only characters of the Faerie race can establish and enter. **Incompatible:** Dwelling type usable only by the Faerie race, which cannot exist on Resurrection. |
 | ❌ | 🔴 | ❌ | [Farmhouse Dwellings](modules/farmhouses.md) | A dwelling type for Sixf00t4's Dwellings system: farmhouses, a mid-priced home with more keys and bigger coffers than the basic types, available from 3 dragon kills. |
 | ❌ | 🔴 | ❌ | [Furniture Store](modules/furniture.md) | A shop in the Dwellings hamlet that sells chairs, tables and beds for player dwellings. |
 | ❌ | 🔴 | ❌ | [Itemssystem for Dwellings](modules/dwitems.md) | A village shop ("Maeher's Household Supply") selling furnishings for player dwellings. |
@@ -636,7 +636,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Doom and Gloom](modules/doomgloom.md) | A Ramius-themed forest special: on a grey road a ghostly carriage approaches, and the player can pray, wait, or run. |
 | ❌ | 🔴 | ❌ | [Doppleganger](modules/doppleganger.md) | A forest special that honours experienced players: a shapeshifter takes the name, weapon and armour of a random qualifying player and duels whoever meets it, shouting that player's staff-approved battle cries. |
 | ❌ | 🔴 | ❌ | [Dragon Queen](modules/dragonqueen.md) | A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. |
-| ❌ | 🔴 | ❌ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. |
+| ❌ | ⚪ | ➖ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. **Incompatible:** Its purpose is a fight-menu special attack; core fights never show or accept module abilities. |
 | ❌ | 🟢 | ✅ | [Dragon Tracks](modules/dragontracks.md) | A one-screen flavour event: the player finds fresh dragon tracks in the forest and fails to follow them. |
 | ❌ | 🟡 | ❌ | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
 | ❌ | 🟡 | ❌ | [Druid](modules/druid.md) | Forest special where an old druid offers a bowl of broth. |
@@ -898,7 +898,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). |
 | ❌ | 🔴 | ❌ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten](modules/fertigkeiten.md) | Base module of the German "Fertigkeiten" (skills) system. |
-| ❌ | 🟡 | ❌ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. |
+| ❌ | ⚪ | ➖ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. **Incompatible:** Banks missed game days to spend later as extra new days; core allows one new day per game day. |
 | ❌ | ⚪ | ➖ | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. **Incompatible:** Resurrection's new day refuses races and specialties outside the bundled ones, so its forced values would block every new day. |
 | ❌ | 🟢 | ✅ | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
@@ -924,7 +924,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
 | ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
 | ❌ | 🟡 | ❌ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
-| ❌ | 🔴 | ❌ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. |
+| ❌ | ⚪ | ➖ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. **Incompatible:** Admin-defined specialty classes with their own codes; any non-bundled specialty stops the player's new day. |
 | ❌ | 🟡 | ❌ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
 | ❌ | 🔴 | ❌ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
 | ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. |
@@ -1192,10 +1192,10 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
 | ❌ | 🔴 | ❌ | [Buy a blog](modules/buyablog.md) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
 | ❌ | 🔴 | ❌ | [Buy travel](modules/lodgetravel.md) | Intended to let players spend Lodge points on extra daily travels between cities. |
-| ❌ | 🟡 | ❌ | [Chronos Gem](modules/chronosgem.md) | A Hunter's Lodge item bought with donation points that the player can later use to get an immediate new day. |
+| ❌ | ⚪ | ➖ | [Chronos Gem](modules/chronosgem.md) | A Hunter's Lodge item bought with donation points that the player can later use to get an immediate new day. **Incompatible:** Its whole purpose is an instant extra new day bought with Lodge points; core allows one new day per game day. |
 | ❌ | 🔴 | ❌ | [Custom Equipment](modules/customeq.md) | Hunter's Lodge purchase that lets players spend donator points to give their weapon and armour custom names. |
 | ❌ | 🔴 | ❌ | [Delete Commentary](modules/commentdelete.md) | A Hunter's Lodge item: players spend donation points on "magic ink" to delete their own most recent comment anywhere in the game. |
-| ❌ | 🔴 | ❌ | [Donator Skin](modules/donatorskin.md) | Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. |
+| ❌ | ⚪ | ➖ | [Donator Skin](modules/donatorskin.md) | Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. **Incompatible:** Sells access to "donator" skins; Resurrection has one template and no skin choice. |
 | ❌ | 🟡 | ❌ | [Dragon points reset](modules/dragonpoints.md) | A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points. |
 | ❌ | 🟡 | ❌ | [Extended Mount Buff Rounds](modules/lodgemountbuff.md) | A Hunter's Lodge purchase: for donator points, the player's mount buff lasts longer (by a percentage) for a number of game days. |
 | ❌ | 🔴 | ❌ | [Extra Forest Fights](modules/extrafights.md) | Hunter's Lodge (donation points) item: spend points for one extra forest fight per game day for a set number of days. |
@@ -1213,13 +1213,13 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Name Color Change](modules/namecolorchange.md) | A Hunter's Lodge perk that lets donators recolor their character name (same letters, new color codes) once they reach a donation threshold, and again every additional block of points. |
 | ❌ | 🔴 | ❌ | [Name Colorization](modules/namecolor.md) | A Hunter's Lodge item that lets donators add colour codes (and optionally bold/italics) to their character name for donation points. |
 | ❌ | 🔴 | ❌ | [Named Mounts](modules/namedmount.md) | A Hunter's Lodge item that lets donators give their mount a personal name, shown as "Name the Mountname". |
-| ❌ | 🟡 | ❌ | [Newday Button](modules/newdaybutton.md) | A Hunter's Lodge item bought with donation points that adds a "Get Newday" link in the village and the Shades, giving the player instant new days up to a limit. |
+| ❌ | ⚪ | ➖ | [Newday Button](modules/newdaybutton.md) | A Hunter's Lodge item bought with donation points that adds a "Get Newday" link in the village and the Shades, giving the player instant new days up to a limit. **Incompatible:** Lodge perk giving instant new days on demand; core allows one new day per game day. |
 | ❌ | 🔴 | ❌ | [Ostrich Lodge Award](modules/ostrichlodge.md) | Lets players spend donation points in the Hunter's Lodge on an Ostrich Egg mount from Garland's Stables. |
 | ❌ | 🔴 | ❌ | [Point Parlor](modules/pointparlor.md) | A Lodge shop where players spend donation points on permanent stat boosts, gold, experience, favor, items for other modules, a level-20 weapon/armor, and extra new days. |
 | ❌ | 🔴 | ❌ | [Points Transfer](modules/pointstransfer.md) | Lets players give some of their donator points to another player from the Hunter's Lodge, optionally anonymously and with a note. |
-| ❌ | 🟡 | ❌ | [Revival Potion](modules/revivalpotion.md) | A Hunter's Lodge item bought with donation points: a dead player can drink it in the Shades to come back to life with a fresh new day. |
-| ❌ | 🔴 | ❌ | [Revive Serum](modules/revive.md) | Tournament add-on: a Lodge item that lets a dead player come back from the Shades with a new day, limited to five purchases per tournament. |
-| ❌ | 🟡 | ❌ | [Scroll Of Escape](modules/scrollofescape.md) | A Lodge item meant to cost donation points: during a fight the player reads the scroll to escape to the village, at the cost of a charm point. |
+| ❌ | ⚪ | ➖ | [Revival Potion](modules/revivalpotion.md) | A Hunter's Lodge item bought with donation points: a dead player can drink it in the Shades to come back to life with a fresh new day. **Incompatible:** Lodge item whose purpose is an extra full new day from the Shades. |
+| ❌ | ⚪ | ➖ | [Revive Serum](modules/revive.md) | Tournament add-on: a Lodge item that lets a dead player come back from the Shades with a new day, limited to five purchases per tournament. **Incompatible:** Lodge item whose purpose is an extra full new day from the Shades. |
+| ❌ | ⚪ | ➖ | [Scroll Of Escape](modules/scrollofescape.md) | A Lodge item meant to cost donation points: during a fight the player reads the scroll to escape to the village, at the cost of a charm point. **Incompatible:** The escape scroll is a fight action; core fights never show module fight links. |
 | ❌ | 🔴 | ❌ | [Smoke Bomb](modules/smokebomb.md) | A Hunter's Lodge item: players spend donation points on smoke bombs, which let them escape Lonestrider's thieves forest event instead of paying or fighting. |
 | ❌ | 🔴 | ❌ | [Title Change](modules/titlechange.md) | A Hunter's Lodge reward that lets donors set a custom title (the prefix before their name). |
 | ❌ | 🔴 | ❌ | [User Rename](modules/namechange.md) | A German-language Lodge option meant to let players change their character name (and login) for donation points. |
@@ -1386,7 +1386,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
 | ❌ | 🔴 | ❌ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ❌ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
-| ❌ | 🔴 | ❌ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. |
+| ❌ | ⚪ | ➖ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. **Incompatible:** Firing the ranged weapon is a fight action; core fights accept no module actions. |
 | ❌ | 🟢 | ✅ | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
 | ❌ | 🟢 | ✅ | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
@@ -1451,116 +1451,116 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Race/Specialty - Lion](modules/racespecialtylion.md) | A re-skin of CortalUX's `racespecialtyreptile` template as a Lion race with its own city (Raor) and a "Lion Powers" specialty. |
-| ❌ | 🔴 | ❌ | [Race/Specialty - Reptile](modules/racespecialtyreptile.md) | A combined race and specialty: a Reptile race with its own city (Sslyther) and stable, plus a "Reptile Powers" specialty only Reptiles may take, split into magic, melee and ranged sub-schools. |
+| ❌ | ⚪ | ➖ | [Race/Specialty - Lion](modules/racespecialtylion.md) | A re-skin of CortalUX's `racespecialtyreptile` template as a Lion race with its own city (Raor) and a "Lion Powers" specialty. **Incompatible:** Adds a new race and a new specialty; new day refuses both. |
+| ❌ | ⚪ | ➖ | [Race/Specialty - Reptile](modules/racespecialtyreptile.md) | A combined race and specialty: a Reptile race with its own city (Sslyther) and stable, plus a "Reptile Powers" specialty only Reptiles may take, split into magic, melee and ranged sub-schools. **Incompatible:** Adds a new race and a new specialty; new day refuses both. |
 
 ## Races
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Race - Adony](modules/raceadony.md) | A vain human offshoot race that lives in the human city. |
-| ❌ | 🟡 | ❌ | [Race - Amazon](modules/raceamaz.md) | A female-only player race unlocked after a number of dragon kills. |
-| ❌ | 🔴 | ❌ | [Race - Angel](modules/raceangel.md) | A high-level "good" player race with a defense bonus and its own cloud village, Sidhielar. |
-| ❌ | 🔴 | ❌ | [Race - Archangel](modules/racearchangel_city.md) | A high-level "good" race with its own village (Vicus Sanctum). |
-| ❌ | 🟡 | ❌ | [Race - Barbarian](modules/racebarb.md) | A male-only race unlocked after a few dragon kills. |
-| ❌ | 🟡 | ❌ | [Race - Birdy](modules/racebirdy.md) | A bird-folk race with a large defense bonus and its own village, Cliff Side. |
-| ❌ | 🟡 | ❌ | [Race - Byrd](modules/racebyrd.md) | A winged tree-dwelling race that lives in the Elf village. |
-| ❌ | 🔴 | ❌ | [Race - Byrd (city)](modules/racebyrdc.md) | The Byrd race (pet Hawk minion, more attack, less defense) with its own treetop village, Neergreve, and a temple where players buy short attack buffs. |
-| ❌ | 🔴 | ❌ | [Race - canadian](modules/racecanadian.md) | A joke race (Canadians "jazzed on Timmy's") that copies the core Human race: extra forest fights each day, plus a village (Ottawa) with its own rebranded stable, "Petland". |
-| ❌ | 🔴 | ❌ | [Race - Celestial](modules/racecelestial.md) | A cloud-dwelling race with a small combat buff and its own village, Tyranith. |
-| ❌ | 🔴 | ❌ | [Race - Centaur](modules/racecentaur.md) | A horse-folk race that lives in the Human village and gets extra travel between cities each day. |
+| ❌ | ⚪ | ➖ | [Race - Adony](modules/raceadony.md) | A vain human offshoot race that lives in the human city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Amazon](modules/raceamaz.md) | A female-only player race unlocked after a number of dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Angel](modules/raceangel.md) | A high-level "good" player race with a defense bonus and its own cloud village, Sidhielar. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Archangel](modules/racearchangel_city.md) | A high-level "good" race with its own village (Vicus Sanctum). **Incompatible:** Adds a new race with its own village; new day refuses that race. |
+| ❌ | ⚪ | ➖ | [Race - Barbarian](modules/racebarb.md) | A male-only race unlocked after a few dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Birdy](modules/racebirdy.md) | A bird-folk race with a large defense bonus and its own village, Cliff Side. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Byrd](modules/racebyrd.md) | A winged tree-dwelling race that lives in the Elf village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Byrd (city)](modules/racebyrdc.md) | The Byrd race (pet Hawk minion, more attack, less defense) with its own treetop village, Neergreve, and a temple where players buy short attack buffs. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - canadian](modules/racecanadian.md) | A joke race (Canadians "jazzed on Timmy's") that copies the core Human race: extra forest fights each day, plus a village (Ottawa) with its own rebranded stable, "Petland". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Celestial](modules/racecelestial.md) | A cloud-dwelling race with a small combat buff and its own village, Tyranith. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Centaur](modules/racecentaur.md) | A horse-folk race that lives in the Human village and gets extra travel between cities each day. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | 🟢 | ❌ | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
-| ❌ | 🔴 | ❌ | [Race - Cyclops](modules/racecyclops.md) | A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. |
-| ❌ | 🟡 | ❌ | [Race - Dark Elf](modules/racedarkelf.md) | A Dark Elf race with a very small defense bonus and its own gloomy village, Kemsley. |
-| ❌ | 🟡 | ❌ | [Race - Dark Felyne](modules/racedarkfelyne.md) | A dark variant of the core Felyne (cat) race with a defense bonus. |
-| ❌ | 🟡 | ❌ | [Race - Dark Pixie](modules/racedarkpixie.md) | A small attack-bonus race that lives in the Draconis village. |
-| ❌ | 🔴 | ❌ | [Race - Demon](modules/racedemon.md) | A high-level "evil" player race with an attack bonus and its own underworld village, Tartaros. |
-| ❌ | 🔴 | ❌ | [Race - Demonic Angel](modules/racedemonangel.md) | A donator-only race bought in the Hunter's Lodge. |
-| ❌ | 🟡 | ❌ | [Race - Deryni](modules/racederyni.md) | A Human-style race (one extra forest fight a day) with its own forest village, Cor Culdi, whose stables are rebranded as "Pandora's Ranch". |
-| ❌ | 🔴 | ❌ | [Race - Donator only Dragon Rider](modules/racedragonr.md) | A donator race bought in the Hunter's Lodge. |
-| ❌ | 🔴 | ❌ | [Race - Draconis (city)](modules/racedraconis.md) | A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. |
-| ❌ | 🟡 | ❌ | [Race - Draconus](modules/racedraconus.md) | A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. |
-| ❌ | 🟡 | ❌ | [Race - Dragon Rider](modules/racedrider.md) | The original, free version of the Dragon Rider race (living in the Elf village). |
-| ❌ | 🔴 | ❌ | [Race - Dragoon](modules/racedragoon.md) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. |
-| ❌ | 🔴 | ❌ | [Race - Drakling](modules/racedrakling.md) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. |
-| ❌ | 🟡 | ❌ | [Race - Drow](modules/racedrow.md) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. |
+| ❌ | ⚪ | ➖ | [Race - Cyclops](modules/racecyclops.md) | A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Dark Elf](modules/racedarkelf.md) | A Dark Elf race with a very small defense bonus and its own gloomy village, Kemsley. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Dark Felyne](modules/racedarkfelyne.md) | A dark variant of the core Felyne (cat) race with a defense bonus. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Dark Pixie](modules/racedarkpixie.md) | A small attack-bonus race that lives in the Draconis village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Demon](modules/racedemon.md) | A high-level "evil" player race with an attack bonus and its own underworld village, Tartaros. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Demonic Angel](modules/racedemonangel.md) | A donator-only race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Deryni](modules/racederyni.md) | A Human-style race (one extra forest fight a day) with its own forest village, Cor Culdi, whose stables are rebranded as "Pandora's Ranch". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Donator only Dragon Rider](modules/racedragonr.md) | A donator race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Draconis (city)](modules/racedraconis.md) | A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Draconus](modules/racedraconus.md) | A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Dragon Rider](modules/racedrider.md) | The original, free version of the Dragon Rider race (living in the Elf village). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Dragoon](modules/racedragoon.md) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Drakling](modules/racedrakling.md) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Drow](modules/racedrow.md) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | ✅ | [Race - Dwarf](modules/racedwarf.md) | The core Dwarf player race. |
-| ❌ | 🔴 | ❌ | [Race - Elemental](modules/raceelemental.md) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). |
+| ❌ | ⚪ | ➖ | [Race - Elemental](modules/raceelemental.md) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | ✅ | [Race - Elf](modules/raceelf.md) | The core Elf player race. |
-| ❌ | 🟡 | ❌ | [Race - Equine](modules/racehorse.md) | A horse-folk race whose only bonus is 20 extra travel points per day, plus its own grassland village (Breyar by default) with a re-themed stable. |
-| ❌ | 🟡 | ❌ | [Race - Faerie](modules/racefaer.md) | A female-only race living in the Elf village, with a defense bonus that grows with the player's charm (capped). |
-| ❌ | 🟡 | ❌ | [Race - Felyne](modules/racecat.md) | A cat-people player race that lives in the human city. |
-| ❌ | 🟡 | ❌ | [Race - Ferengi](modules/raceferengi.md) | A Star Trek joke race that is a near-copy of the core Human race: one extra forest fight a day and its own village, Ferenginar, with Bertold's Bestiary as the stable. |
-| ❌ | 🔴 | ❌ | [Race - Fiend](modules/racefiend.md) | A fire-and-brimstone race with a small defense bonus and its own village, Pythirian. |
-| ❌ | 🔴 | ❌ | [Race - Formorian Monk](modules/raceformorianmonk.md) | A monk race living in the Troll village, built from the core Felyne code. |
-| ❌ | 🟡 | ❌ | [Race - Gargoyle](modules/racegargoyle.md) | A slow, tough cave race living in the Dwarf village: roughly double defense and an extra PvP fight a day, but a quarter of the day's forest fights lost. |
-| ❌ | 🟡 | ❌ | [Race - Geek](modules/racegeek.md) | A joke computer-geek race with a defense bonus and its own village, "Program Files". |
-| ❌ | 🔴 | ❌ | [Race - Gefallener Engel (Fallen Angel)](modules/racefallenangel.md) | A German high-level donator race, "Fallen Angel", living in the Vampire village. |
-| ❌ | 🟡 | ❌ | [Race - Ghoul](modules/raceghoul.md) | An undead race living in the Vampire village that gets extra hitpoints each day based on its favor with Ramius. |
-| ❌ | 🟡 | ❌ | [Race - Giant](modules/racegiant.md) | A player race of Giants with extra hit points and attack that grows with level, plus their own village (Elbaf by default) when `cities` is active. |
-| ❌ | 🟡 | ❌ | [Race - Gnome (city)](modules/racegnome.md) | A gem-obsessed Gnome race with its own village (Elysombra by default). |
-| ❌ | 🟡 | ❌ | [Race - God](modules/racegod.md) | A male-only, high-DK "God" race with a flat +30% attack buff. |
-| ❌ | 🟡 | ❌ | [Race - Goddess](modules/racegoddess.md) | Intended as the female-only counterpart of `racegod` (+30% attack, high DK requirement). |
-| ❌ | 🔴 | ❌ | [Race - Goth](modules/racegoth.md) | A Goth race (based on the Vampire race) whose attack bonus grows with the player's favor with Ramius, plus its own village, "Music City". |
-| ❌ | 🟡 | ❌ | [Race - Greedy Barbarian](modules/racegreedy_barbarian.md) | A Barbarian variant that earns extra forest experience and has its own sky city (Hrothgar by default) with a "Misty Cloud" ale bar. |
-| ❌ | 🟡 | ❌ | [Race - Greedy Dwarf](modules/racegreedydwarf.md) | A Dwarf variant whose attack bonus is meant to grow with the gold on hand, and which earns extra creature gold. |
-| ❌ | 🔴 | ❌ | [Race - Green Dragon](modules/racedragon.md) | Lets players be a young Green Dragon after a few dragon kills: a fire-breath minion and a defense bonus, living in the Human village. |
-| ❌ | 🟡 | ❌ | [Race - Half-Elf](modules/racehalfelf.md) | A Half-Elf race living in the Elf village: one extra forest fight per day and a defense buff, but less gold. |
-| ❌ | 🟡 | ❌ | [Race - Halfling](modules/racehalf.md) | A simple Halfling race with +20% creature gold and its own western village, "Overthere". |
-| ❌ | 🔴 | ❌ | [Race - Halfling](modules/racehalfling.md) | A sneaky Halfling race meant to live in the Gnome village: +30% creature gold, a defense buff, thief specialty, and fewer PvP fights. |
-| ❌ | 🔴 | ❌ | [Race - Harpy](modules/raceharpy.md) | A female-only, fully configurable "levelling" race from Thanatos's RacePack (siblings: `raceminotaur`, `raceorc`). |
+| ❌ | ⚪ | ➖ | [Race - Equine](modules/racehorse.md) | A horse-folk race whose only bonus is 20 extra travel points per day, plus its own grassland village (Breyar by default) with a re-themed stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Faerie](modules/racefaer.md) | A female-only race living in the Elf village, with a defense bonus that grows with the player's charm (capped). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Felyne](modules/racecat.md) | A cat-people player race that lives in the human city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Ferengi](modules/raceferengi.md) | A Star Trek joke race that is a near-copy of the core Human race: one extra forest fight a day and its own village, Ferenginar, with Bertold's Bestiary as the stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Fiend](modules/racefiend.md) | A fire-and-brimstone race with a small defense bonus and its own village, Pythirian. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Formorian Monk](modules/raceformorianmonk.md) | A monk race living in the Troll village, built from the core Felyne code. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Gargoyle](modules/racegargoyle.md) | A slow, tough cave race living in the Dwarf village: roughly double defense and an extra PvP fight a day, but a quarter of the day's forest fights lost. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Geek](modules/racegeek.md) | A joke computer-geek race with a defense bonus and its own village, "Program Files". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Gefallener Engel (Fallen Angel)](modules/racefallenangel.md) | A German high-level donator race, "Fallen Angel", living in the Vampire village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Ghoul](modules/raceghoul.md) | An undead race living in the Vampire village that gets extra hitpoints each day based on its favor with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Giant](modules/racegiant.md) | A player race of Giants with extra hit points and attack that grows with level, plus their own village (Elbaf by default) when `cities` is active. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Gnome (city)](modules/racegnome.md) | A gem-obsessed Gnome race with its own village (Elysombra by default). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - God](modules/racegod.md) | A male-only, high-DK "God" race with a flat +30% attack buff. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Goddess](modules/racegoddess.md) | Intended as the female-only counterpart of `racegod` (+30% attack, high DK requirement). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Goth](modules/racegoth.md) | A Goth race (based on the Vampire race) whose attack bonus grows with the player's favor with Ramius, plus its own village, "Music City". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Greedy Barbarian](modules/racegreedy_barbarian.md) | A Barbarian variant that earns extra forest experience and has its own sky city (Hrothgar by default) with a "Misty Cloud" ale bar. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Greedy Dwarf](modules/racegreedydwarf.md) | A Dwarf variant whose attack bonus is meant to grow with the gold on hand, and which earns extra creature gold. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Green Dragon](modules/racedragon.md) | Lets players be a young Green Dragon after a few dragon kills: a fire-breath minion and a defense bonus, living in the Human village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Half-Elf](modules/racehalfelf.md) | A Half-Elf race living in the Elf village: one extra forest fight per day and a defense buff, but less gold. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Halfling](modules/racehalf.md) | A simple Halfling race with +20% creature gold and its own western village, "Overthere". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Halfling](modules/racehalfling.md) | A sneaky Halfling race meant to live in the Gnome village: +30% creature gold, a defense buff, thief specialty, and fewer PvP fights. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Harpy](modules/raceharpy.md) | A female-only, fully configurable "levelling" race from Thanatos's RacePack (siblings: `raceminotaur`, `raceorc`). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | ✅ | [Race - Human](modules/racehuman.md) | The core Human player race. |
-| ❌ | 🟡 | ❌ | [Race - Imp](modules/raceimp.md) | A male-only Imp race living in the Elf village, with an attack buff based on the player's charm. |
-| ❌ | 🔴 | ❌ | [Race - Joker](modules/racejoker.md) | A chaotic "Improbable Island" race whose stats are re-rolled at random every day, with its own village (AceHigh) and four once-per-use combat powers. |
-| ❌ | 🔴 | ❌ | [Race - Kittymorph](modules/racekittymorph.md) | An "Improbable Island" cat-person race: more attack and charm, less defense, extra travel, bonus favor in the graveyard and a "Nude Fighting" combat power, with its own village (Kittania). |
-| ❌ | 🟡 | ❌ | [Race - klingon](modules/raceklingon.md) | A Star Trek-themed copy of the core Human race: one extra forest fight per day, plus a "space city" village (Quo'nos) with its own stable. |
-| ❌ | 🔴 | ❌ | [Race - Kronos](modules/racekronos.md) | A defensive race (modelled on the core Troll/Dwarf pattern) from a war-ruined brimstone city, Athanasius. |
-| ❌ | 🔴 | ❌ | [Race - Lich](modules/racelich.md) | An evil undead race that lives in the Vampire city. |
-| ❌ | 🟡 | ❌ | [Race - Lizardman](modules/racelzrd.md) | A Lizardman race with a flat attack bonus and its own desert city, Xargathus. |
-| ❌ | 🔴 | ❌ | [Race - Lupine](modules/racelupe.md) | A wolf-folk race with a tribal encampment village (Thundarulf), a short daily ancestral-spirits combat buff, and an optional "spirit ride" that teleports the player home at the cost of all HP and turns. |
-| ❌ | 🔴 | ❌ | [Race - Lycan](modules/racelycan.md) | A half-vampire, half-werewolf race for veteran players (50 DKs by default) living in the Vampire village. |
-| ❌ | 🔴 | ❌ | [Race - Mermaid](modules/racemermaid.md) | An undersea Mermaid race (a reskin of the core Human race) with its own city, Atlantis, and a Sea Witch stable. |
-| ❌ | 🔴 | ❌ | [Race - Midget](modules/racemidget.md) | A crude-humour "Improbable Island" race: strong attack and defense buffs and a once-a-day "Midget Rage", offset by fewer travels, lower charm and lost graveyard favor. |
-| ❌ | 🔴 | ❌ | [Race - Minotaur](modules/raceminotaur.md) | A male-only, fully configurable "levelling" race from Thanatos's RacePack (same code as `raceharpy` and `raceorc`). |
-| ❌ | 🟡 | ❌ | [Race - Monkie](modules/racemonkie.md) | A joke re-text of `raceimp`: a male-only monkey race living in the Elf village, with an attack buff based on charm. |
-| ❌ | 🔴 | ❌ | [Race - Mutant](modules/racemutant.md) | An "Improbable Island" mutant race: +20% attack and defense and a life-draining "Noodly Appendage" power, at the cost of charm and graveyard favor. |
-| ❌ | 🟡 | ❌ | [Race - Ninja](modules/raceninja.md) | A "Shadow Warrior" Ninja race with a level-scaling defense buff and its own valley village, "Shadow Realm". |
-| ❌ | 🔴 | ❌ | [Race - Orc](modules/raceorc.md) | A configurable "levelling" Orc race from Thanatos's RacePack (same code as `raceharpy` and `raceminotaur`, without the gold bonus). |
-| ❌ | 🟢 | ❌ | [Race - Ork](modules/raceork.md) | A German-language Ork race that lives in the Troll village. |
-| ❌ | 🔴 | ❌ | [Race - Paladin](modules/racepaladin.md) | An alignment-based Paladin race with its own village, LightHaven: the better the player's alignment, the more daily hit points and forest fights. |
-| ❌ | 🔴 | ❌ | [Race - Penguin based on Race - Storm Giant by Chris Vorndran](modules/racepenguin.md) | A cute Penguin race living in the `icetown` village, plus a premium "Emperor Penguin" variant bought in the Hunter's Lodge for donation points. |
-| ❌ | 🔴 | ❌ | [Race - Pirate](modules/racepirate.md) | A Pirate race (a reskin of the core Troll race) with a level-scaling attack bonus and its own port village, Port Royal. |
-| ❌ | 🔴 | ❌ | [Race - Raver](modules/raceraver.md) | A copy of `racelycan` re-themed as party-going Ravers living in the Goth village. |
-| ❌ | 🔴 | ❌ | [Race - Robot](modules/racerobot.md) | An "Improbable Island" Robot race: more attack, much less defense, per-round self-repair, switchable over/underclock modes and a daily OverDrive, but no access to the healer. |
-| ❌ | 🟡 | ❌ | [Race - Samurai](modules/racesamu.md) | A Samurai race living in the Human village, with a defense buff, frequent gem finds that also raise attack permanently, and almost no mine deaths. |
-| ❌ | 🟡 | ❌ | [Race - Sandeman](modules/racesandeman.md) | A nomadic warrior race living in the Human village (based on the core Felyne race): attack and defense bonuses, occasional gems, less gold. |
-| ❌ | 🟡 | ❌ | [Race - Saurian](modules/racesaurian.md) | A lizard-folk player race that lives in the troll city. |
-| ❌ | 🔴 | ❌ | [Race - Searinoa](modules/racesearinoa.md) | A water-wielding swamp race bought with donation points in the Hunter's Lodge. |
-| ❌ | 🔴 | ❌ | [Race - Selkie](modules/raceselkie.md) | A rare water-fey race that only unlocks for experienced Elf or Human players skilled in Mystical Powers. |
-| ❌ | 🟡 | ❌ | [Race - Slug](modules/raceslug.md) | A joke player race that lives in the human city. |
-| ❌ | 🟡 | ❌ | [Race - Smurf](modules/race_smurf.md) | A joke race for players with enough dragon kills. |
-| ❌ | 🔴 | ❌ | [Race - Storm Giant](modules/racestorm.md) | A premium player race bought with donator points in the Hunter's Lodge. |
-| ❌ | 🔴 | ❌ | [Race - Titan (city)](modules/racetitan.md) | A half-god player race with its own city, Promethopolis, whose daily bonuses depend on the player's alignment (from the `alignment` module). |
-| ❌ | 🟡 | ❌ | [Race - Toki](modules/racebunny.md) | A rabbit-folk race ("Toki") with a defense bonus and its own hill village, Under Hill. |
+| ❌ | ⚪ | ➖ | [Race - Imp](modules/raceimp.md) | A male-only Imp race living in the Elf village, with an attack buff based on the player's charm. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Joker](modules/racejoker.md) | A chaotic "Improbable Island" race whose stats are re-rolled at random every day, with its own village (AceHigh) and four once-per-use combat powers. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Kittymorph](modules/racekittymorph.md) | An "Improbable Island" cat-person race: more attack and charm, less defense, extra travel, bonus favor in the graveyard and a "Nude Fighting" combat power, with its own village (Kittania). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - klingon](modules/raceklingon.md) | A Star Trek-themed copy of the core Human race: one extra forest fight per day, plus a "space city" village (Quo'nos) with its own stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Kronos](modules/racekronos.md) | A defensive race (modelled on the core Troll/Dwarf pattern) from a war-ruined brimstone city, Athanasius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Lich](modules/racelich.md) | An evil undead race that lives in the Vampire city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Lizardman](modules/racelzrd.md) | A Lizardman race with a flat attack bonus and its own desert city, Xargathus. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Lupine](modules/racelupe.md) | A wolf-folk race with a tribal encampment village (Thundarulf), a short daily ancestral-spirits combat buff, and an optional "spirit ride" that teleports the player home at the cost of all HP and turns. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Lycan](modules/racelycan.md) | A half-vampire, half-werewolf race for veteran players (50 DKs by default) living in the Vampire village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Mermaid](modules/racemermaid.md) | An undersea Mermaid race (a reskin of the core Human race) with its own city, Atlantis, and a Sea Witch stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Midget](modules/racemidget.md) | A crude-humour "Improbable Island" race: strong attack and defense buffs and a once-a-day "Midget Rage", offset by fewer travels, lower charm and lost graveyard favor. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Minotaur](modules/raceminotaur.md) | A male-only, fully configurable "levelling" race from Thanatos's RacePack (same code as `raceharpy` and `raceorc`). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Monkie](modules/racemonkie.md) | A joke re-text of `raceimp`: a male-only monkey race living in the Elf village, with an attack buff based on charm. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Mutant](modules/racemutant.md) | An "Improbable Island" mutant race: +20% attack and defense and a life-draining "Noodly Appendage" power, at the cost of charm and graveyard favor. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Ninja](modules/raceninja.md) | A "Shadow Warrior" Ninja race with a level-scaling defense buff and its own valley village, "Shadow Realm". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Orc](modules/raceorc.md) | A configurable "levelling" Orc race from Thanatos's RacePack (same code as `raceharpy` and `raceminotaur`, without the gold bonus). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Ork](modules/raceork.md) | A German-language Ork race that lives in the Troll village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Paladin](modules/racepaladin.md) | An alignment-based Paladin race with its own village, LightHaven: the better the player's alignment, the more daily hit points and forest fights. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Penguin based on Race - Storm Giant by Chris Vorndran](modules/racepenguin.md) | A cute Penguin race living in the `icetown` village, plus a premium "Emperor Penguin" variant bought in the Hunter's Lodge for donation points. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Pirate](modules/racepirate.md) | A Pirate race (a reskin of the core Troll race) with a level-scaling attack bonus and its own port village, Port Royal. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Raver](modules/raceraver.md) | A copy of `racelycan` re-themed as party-going Ravers living in the Goth village. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Robot](modules/racerobot.md) | An "Improbable Island" Robot race: more attack, much less defense, per-round self-repair, switchable over/underclock modes and a daily OverDrive, but no access to the healer. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Samurai](modules/racesamu.md) | A Samurai race living in the Human village, with a defense buff, frequent gem finds that also raise attack permanently, and almost no mine deaths. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Sandeman](modules/racesandeman.md) | A nomadic warrior race living in the Human village (based on the core Felyne race): attack and defense bonuses, occasional gems, less gold. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Saurian](modules/racesaurian.md) | A lizard-folk player race that lives in the troll city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Searinoa](modules/racesearinoa.md) | A water-wielding swamp race bought with donation points in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Selkie](modules/raceselkie.md) | A rare water-fey race that only unlocks for experienced Elf or Human players skilled in Mystical Powers. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Slug](modules/raceslug.md) | A joke player race that lives in the human city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Smurf](modules/race_smurf.md) | A joke race for players with enough dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Storm Giant](modules/racestorm.md) | A premium player race bought with donator points in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Titan (city)](modules/racetitan.md) | A half-god player race with its own city, Promethopolis, whose daily bonuses depend on the player's alignment (from the `alignment` module). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Toki](modules/racebunny.md) | A rabbit-folk race ("Toki") with a defense bonus and its own hill village, Under Hill. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | ✅ | [Race - Troll](modules/racetroll.md) | The core Troll player race. |
-| ❌ | 🟡 | ❌ | [Race - Urgal](modules/raceurgal.md) | A player race based on the Urgals of the Inheritance books, with its own fire-and-brimstone village (Orthiad). |
-| ❌ | 🔴 | ❌ | [Race - Vampire](modules/racevamp.md) | A Vampire race whose attack bonus grows with the player's favour with Ramius. |
-| ❌ | 🔴 | ❌ | [Race - Vampire](modules/racevampire.md) | A fully configurable Vampire race with a race-level system: every `cre_req` wins raises the player's Vampire level, which increases the race bonuses. |
-| ❌ | 🔴 | ❌ | [Race - Viking](modules/racevik.md) | A Viking race that is free inside a dragon-kill window (default 28–47 DKs) and can otherwise be bought in the Hunter's Lodge for a limited number of dragon kills. |
-| ❌ | 🟡 | ❌ | [Race - Vulcan](modules/racevulcan.md) | A copy of the core Human race module renamed to "Vulcan", with its own village (default "Vulcan") and stable. |
-| ❌ | 🟡 | ❌ | [Race - Water Elf](modules/racewaterelf.md) | An elf sub-race living in the elf city with a strong defence bonus and a small gem bonus, at the cost of less gold and slightly more damage taken. |
-| ❌ | 🔴 | ❌ | [Race - Werewolf](modules/racewerewolf.md) | A temporary race: Humans who have been infected (by the `rabidwerewolf` forest event) may turn into Werewolves on a full-moon new day. |
-| ❌ | 🟡 | ❌ | [Race - Whitelighter](modules/racewhitelighter.md) | A "guardian angel" race (from the TV show Charmed) living in the human city. |
-| ❌ | 🔴 | ❌ | [Race - Zombie](modules/racezombie.md) | A comic Zombie race from Improbable Island, with its own village (New Pittsburgh). |
-| ❌ | 🔴 | ❌ | [Race Creator](modules/race_creator.md) | A database-driven replacement for individual race modules: staff create, edit, activate and delete races in the Grotto, including per-race newday buffs and optional raw PHP hook code. |
-| ❌ | 🔴 | ❌ | [Race Customise Text](modules/race_customisetext.md) | An add-on for race_creator that lets staff replace the village, stables, armour shop, weapon shop and mercenary camp text for each created race. |
-| ❌ | 🔴 | ❌ | [Race Mine Death Chance](modules/race_minedeathchance.md) | Adds a "Mine Death Chance" tab to the race_creator editor. |
-| ❌ | 🔴 | ❌ | [Race Prerequisites](modules/race_prerequisites.md) | A race_creator add-on that limits which created races a player can pick, based on dragon kills, alignment, charm, gender or available donation points. |
-| ❌ | 🔴 | ❌ | [Race Weapon/Armour Names](modules/race_weaponarmour.md) | A race_creator add-on that renames the 15 weapon and 15 armour levels and can make them cheaper for each created race, but only in that race's home village. |
-| ❌ | 🔴 | ❌ | [Rasse - Echse](modules/racesaur.md) | An old (0.9.8-era) German-language lizard-folk race ("Echse", from LoGD ext GER) with its own underground cave city, Zachazzas, and a "Zoo" stable. |
-| ❌ | 🟡 | ❌ | [Rasse - Echse (Race - Lizard)](modules/raceechse.md) | A German lizard-folk race ("Echse") that lives in the Human village and sometimes regenerates after forest fights by shedding its skin. |
-| ❌ | 🔴 | ❌ | [Rasse - Vampir](modules/racevampir.md) | A German-language Vampire race from the "Fertigkeiten" (skills) package. |
-| ❌ | 🔴 | ❌ | [Rasse - Vanthira](modules/racevanthira.md) | A German-language race of "wanderers between worlds" from the Fertigkeiten package. |
+| ❌ | ⚪ | ➖ | [Race - Urgal](modules/raceurgal.md) | A player race based on the Urgals of the Inheritance books, with its own fire-and-brimstone village (Orthiad). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Vampire](modules/racevamp.md) | A Vampire race whose attack bonus grows with the player's favour with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Vampire](modules/racevampire.md) | A fully configurable Vampire race with a race-level system: every `cre_req` wins raises the player's Vampire level, which increases the race bonuses. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Viking](modules/racevik.md) | A Viking race that is free inside a dragon-kill window (default 28–47 DKs) and can otherwise be bought in the Hunter's Lodge for a limited number of dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Vulcan](modules/racevulcan.md) | A copy of the core Human race module renamed to "Vulcan", with its own village (default "Vulcan") and stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Water Elf](modules/racewaterelf.md) | An elf sub-race living in the elf city with a strong defence bonus and a small gem bonus, at the cost of less gold and slightly more damage taken. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Werewolf](modules/racewerewolf.md) | A temporary race: Humans who have been infected (by the `rabidwerewolf` forest event) may turn into Werewolves on a full-moon new day. **Incompatible:** Turns infected Humans into a Werewolf race; new day refuses that race. |
+| ❌ | ⚪ | ➖ | [Race - Whitelighter](modules/racewhitelighter.md) | A "guardian angel" race (from the TV show Charmed) living in the human city. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Zombie](modules/racezombie.md) | A comic Zombie race from Improbable Island, with its own village (New Pittsburgh). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race Creator](modules/race_creator.md) | A database-driven replacement for individual race modules: staff create, edit, activate and delete races in the Grotto, including per-race newday buffs and optional raw PHP hook code. **Incompatible:** Creates new races from the Grotto; players of them cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race Customise Text](modules/race_customisetext.md) | An add-on for race_creator that lets staff replace the village, stables, armour shop, weapon shop and mercenary camp text for each created race. **Incompatible:** Add-on that only works for race_creator races, which cannot be used. |
+| ❌ | ⚪ | ➖ | [Race Mine Death Chance](modules/race_minedeathchance.md) | Adds a "Mine Death Chance" tab to the race_creator editor. **Incompatible:** Add-on that only works for race_creator races, which cannot be used. |
+| ❌ | ⚪ | ➖ | [Race Prerequisites](modules/race_prerequisites.md) | A race_creator add-on that limits which created races a player can pick, based on dragon kills, alignment, charm, gender or available donation points. **Incompatible:** Add-on that only works for race_creator races, which cannot be used. |
+| ❌ | ⚪ | ➖ | [Race Weapon/Armour Names](modules/race_weaponarmour.md) | A race_creator add-on that renames the 15 weapon and 15 armour levels and can make them cheaper for each created race, but only in that race's home village. **Incompatible:** Add-on that only works for race_creator races, which cannot be used. |
+| ❌ | ⚪ | ➖ | [Rasse - Echse](modules/racesaur.md) | An old (0.9.8-era) German-language lizard-folk race ("Echse", from LoGD ext GER) with its own underground cave city, Zachazzas, and a "Zoo" stable. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Rasse - Echse (Race - Lizard)](modules/raceechse.md) | A German lizard-folk race ("Echse") that lives in the Human village and sometimes regenerates after forest fights by shedding its skin. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Rasse - Vampir](modules/racevampir.md) | A German-language Vampire race from the "Fertigkeiten" (skills) package. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Rasse - Vanthira](modules/racevanthira.md) | A German-language race of "wanderers between worlds" from the Fertigkeiten package. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 
 ## Racial Buff
 
@@ -1573,8 +1573,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Rasse - Lilty](modules/racelilty.md) | A German-language race of lance-wielding Lilty (from Final Fantasy Crystal Chronicles) with their own capital, Altamira. |
-| ❌ | 🔴 | ❌ | [Rasse - Morph](modules/racemorph.md) | A German-language race of hardy "Morphs" from a miserable slum town, Jahkt Sadal, with extra max HP and a short regeneration buff. |
+| ❌ | ⚪ | ➖ | [Rasse - Lilty](modules/racelilty.md) | A German-language race of lance-wielding Lilty (from Final Fantasy Crystal Chronicles) with their own capital, Altamira. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Rasse - Morph](modules/racemorph.md) | A German-language race of hardy "Morphs" from a miserable slum town, Jahkt Sadal, with extra max HP and a short regeneration buff. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 
 ## Rewards
 
@@ -1598,9 +1598,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Forest Labyrinth](modules/forest_labyrinth.md) | A forest event meant as a balancing tool: players whose max hitpoints exceed a limit based on dragon kills and level can get lost in a labyrinth and permanently lose some of the excess max HP. |
 | ❌ | 🔴 | ❌ | [Multi Slots](modules/slots.md) | Seven gold slot machines (Dragon, Gem, Death, Fruit, Color, LOTGD, Number) for the PQ Casino, each with its own cost, progressive jackpot and mini-jackpot. |
 | ❌ | 🟢 | ✅ | [Mushroom Strength](modules/mushstrength.md) | The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. |
-| ❌ | 🔴 | ❌ | [Race - Arachnus](modules/racearachnus.md) | A high-level spider-folk race with strong attack and defense bonuses and two extra PvP fights a day, paid for with half the player's charm and reduced forest gold. |
-| ❌ | 🔴 | ❌ | [Race - Archdemon](modules/racearchdemon_city.md) | A high-level "evil" race with its own village (Vicus Nefastus). |
-| ❌ | 🟡 | ❌ | [Race - Greedy Samurai](modules/racegreedy_samurai.md) | A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. |
+| ❌ | ⚪ | ➖ | [Race - Arachnus](modules/racearachnus.md) | A high-level spider-folk race with strong attack and defense bonuses and two extra PvP fights a day, paid for with half the player's charm and reduced forest gold. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Archdemon](modules/racearchdemon_city.md) | A high-level "evil" race with its own village (Vicus Nefastus). **Incompatible:** Adds a new race with its own village; new day refuses that race. |
+| ❌ | ⚪ | ➖ | [Race - Greedy Samurai](modules/racegreedy_samurai.md) | A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | 🔴 | ❌ | [Super Dragon Slots](modules/superslots.md) | A 3x3 slot machine for the PQ Casino with eight paylines, a progressive jackpot, a progressive mini-jackpot and gem prizes. |
 | ❌ | ⚪ | ➖ | [Time Warp](modules/timewarp.md) | A forest event with a swirling time warp in a puddle; jumping in gives the player an extra new day, limited to a set number of uses per day. **Incompatible:** Resurrection allows one new day per game day; its extra new day works only by getting around that safeguard. |
 | ❌ | 🔴 | ❌ | [Turn Tavern](modules/turntavern.md) | A village tavern that sells extra forest turns for gold, with a daily limit. |
@@ -1634,7 +1634,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Forest Special Race](modules/racefs.md) | A forest event ("a strange light") that can temporarily transform the player into a special race (default "Ice Lizard") for a number of days, with its own combat skill and aura buffs. |
+| ❌ | ⚪ | ➖ | [Forest Special Race](modules/racefs.md) | A forest event ("a strange light") that can temporarily transform the player into a special race (default "Ice Lizard") for a number of days, with its own combat skill and aura buffs. **Incompatible:** Turns the player into a temporary race (Ice Lizard); new day refuses that race. |
 
 ## Signet Series
 
@@ -1651,86 +1651,86 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Black Knight](modules/blackknight.md) | A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. |
-| ❌ | 🟡 | ❌ | [Gunsmanship](modules/gunsmanship.md) | A gun-themed player specialty (code `GS`) with four combat skills. |
+| ❌ | ⚪ | ➖ | [Black Knight](modules/blackknight.md) | A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. **Incompatible:** Adds a new specialty (BK); a player who picks it can no longer get a new day. |
+| ❌ | ⚪ | ➖ | [Gunsmanship](modules/gunsmanship.md) | A gun-themed player specialty (code `GS`) with four combat skills. **Incompatible:** Adds a new specialty (GS); any player who picks it can no longer get a new day. |
 | ❌ | 🟢 | ✅ | [Mana Core](modules/mana.md) | A base "mana" resource for other skill/spell modules to use. |
 | ❌ | 🔴 | ❌ | [Skill Editor](modules/skilleditor.md) | A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies). |
-| ❌ | 🔴 | ❌ | [Specialty - Alchemist](modules/specialtyalchemist.md) | An alchemy specialty (code `XX`) with four combat skills. |
-| ❌ | 🔴 | ❌ | [Specialty - Arcane Runes](modules/specialtyarcanerunes.md) | A rune-magic specialty (code `AR`) with four combat skills. |
-| ❌ | 🟡 | ❌ | [Specialty - Arcanist Skills](modules/specialtyarcanistskills.md) | A spellcaster specialty (code `AS`) with four combat skills, including dragon-form transformations, plus a book in Lonny's Castle library that raises the skill. |
-| ❌ | 🟡 | ❌ | [Specialty - Archer](modules/specialtyarcher.md) | A bow-themed specialty (code `AR`) with five combat skills costing 1–5 use points. |
-| ❌ | 🟡 | ❌ | [Specialty - Barbarian](modules/specialtybarbarian.md) | A D&D-style Barbarian specialty (code `BB`) with fairly modest combat buffs, offset by +1 max hit point every time the player beats a master. |
-| ❌ | 🔴 | ❌ | [Specialty - Bard](modules/specialtybard.md) | A charm-based Bard specialty (code `BA`) whose buff duration and daily uses grow with the player's charm. |
-| ❌ | 🔴 | ❌ | [Specialty - Beast Calling](modules/specialtybeastcall.md) | A nature specialty (code `BC`) that summons animals in combat. |
-| ❌ | 🔴 | ❌ | [Specialty - Black Knight](modules/specialtyblackknight.md) | An evil-knight specialty (code `BK`) restricted to players with low alignment and 25+ dragon kills. |
-| ❌ | 🟡 | ❌ | [Specialty - Blood Magus](modules/specialtybloodmagus.md) | A blood-magic specialty (code `BM`), loosely based on the D&D prestige class, whose stronger skills scale with the player's current hit points. |
-| ❌ | 🟡 | ❌ | [Specialty - CanadiaNinja](modules/specialtycanadianinja.md) | A joke specialty (code `CN`) built around Tim Hortons coffee shop gags: timbit companions, stale coffee and an attack beaver. |
-| ❌ | 🔴 | ❌ | [Specialty - Care of Magical Creatures](modules/specialtymagicalcreatures.md) | A Harry Potter themed specialty (code `MC`) that summons magical creatures in combat. |
-| ❌ | 🟡 | ❌ | [Specialty - Castellan](modules/castellan.md) | A high-level specialty ("Summon Mythical Creatures") available only after `mindk` dragon kills (default 100). |
-| ❌ | 🟡 | ❌ | [Specialty - Chaos Master](modules/specialty_chm.md) | A player specialty (chosen at new day) with four combat skills themed on soul/elemental power. |
-| ❌ | 🔴 | ❌ | [Specialty - Charms](modules/specialtycharms.md) | A Harry Potter themed specialty (code `CH`) with four charm spells. |
-| ❌ | 🟡 | ❌ | [Specialty - Chicken Mage](modules/specialtychickenmage.md) | A joke specialty whose powers summon attacking chickens. |
-| ❌ | 🟡 | ❌ | [Specialty - Chronomancy](modules/specialtychronomancer.md) | A time-magic specialty (code `CH`) based on Enderandrew's Druid module, with four combat skills and a Lonny's Castle library book. |
-| ❌ | 🔴 | ❌ | [Specialty - Cleric](modules/specialtycleric.md) | A healing-focused D&D Cleric specialty (code `CL`). |
-| ❌ | 🟡 | ❌ | [Specialty - Combat Tactics](modules/specialtycombattactics.md) | A modern-military specialty (code `CT`) built on the core Dark Arts template: backup troops, a knife ambush, disarm and a flashbang. |
-| ❌ | 🔴 | ❌ | [Specialty - Daemonic Powers](modules/specialtydaemon.md) | A demonic specialty (code `DP`) that summons daemons and lowers the player's alignment when chosen and every day after. |
+| ❌ | ⚪ | ➖ | [Specialty - Alchemist](modules/specialtyalchemist.md) | An alchemy specialty (code `XX`) with four combat skills. **Incompatible:** Adds a new specialty (code XX); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Arcane Runes](modules/specialtyarcanerunes.md) | A rune-magic specialty (code `AR`) with four combat skills. **Incompatible:** Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Arcanist Skills](modules/specialtyarcanistskills.md) | A spellcaster specialty (code `AS`) with four combat skills, including dragon-form transformations, plus a book in Lonny's Castle library that raises the skill. **Incompatible:** Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Archer](modules/specialtyarcher.md) | A bow-themed specialty (code `AR`) with five combat skills costing 1–5 use points. **Incompatible:** Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Barbarian](modules/specialtybarbarian.md) | A D&D-style Barbarian specialty (code `BB`) with fairly modest combat buffs, offset by +1 max hit point every time the player beats a master. **Incompatible:** Adds a new specialty (code BB); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Bard](modules/specialtybard.md) | A charm-based Bard specialty (code `BA`) whose buff duration and daily uses grow with the player's charm. **Incompatible:** Adds a new specialty (code BA); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Beast Calling](modules/specialtybeastcall.md) | A nature specialty (code `BC`) that summons animals in combat. **Incompatible:** Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Black Knight](modules/specialtyblackknight.md) | An evil-knight specialty (code `BK`) restricted to players with low alignment and 25+ dragon kills. **Incompatible:** Adds a new specialty (code BK); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Blood Magus](modules/specialtybloodmagus.md) | A blood-magic specialty (code `BM`), loosely based on the D&D prestige class, whose stronger skills scale with the player's current hit points. **Incompatible:** Adds a new specialty (code BM); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - CanadiaNinja](modules/specialtycanadianinja.md) | A joke specialty (code `CN`) built around Tim Hortons coffee shop gags: timbit companions, stale coffee and an attack beaver. **Incompatible:** Adds a new specialty (code CN); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Care of Magical Creatures](modules/specialtymagicalcreatures.md) | A Harry Potter themed specialty (code `MC`) that summons magical creatures in combat. **Incompatible:** Adds a new specialty (code CM); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Castellan](modules/castellan.md) | A high-level specialty ("Summon Mythical Creatures") available only after `mindk` dragon kills (default 100). **Incompatible:** Adds a new specialty ("CA", Summon Mythical Creatures); new day refuses any specialty but DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - Chaos Master](modules/specialty_chm.md) | A player specialty (chosen at new day) with four combat skills themed on soul/elemental power. **Incompatible:** Adds a new specialty (code 7); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Charms](modules/specialtycharms.md) | A Harry Potter themed specialty (code `CH`) with four charm spells. **Incompatible:** Adds a new specialty; core offers and runs only the three bundled specialty modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Chicken Mage](modules/specialtychickenmage.md) | A joke specialty whose powers summon attacking chickens. **Incompatible:** Adds a new specialty (code CM); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Chronomancy](modules/specialtychronomancer.md) | A time-magic specialty (code `CH`) based on Enderandrew's Druid module, with four combat skills and a Lonny's Castle library book. **Incompatible:** Adds a new specialty (code CH); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Cleric](modules/specialtycleric.md) | A healing-focused D&D Cleric specialty (code `CL`). **Incompatible:** Adds a new specialty (code CL); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Combat Tactics](modules/specialtycombattactics.md) | A modern-military specialty (code `CT`) built on the core Dark Arts template: backup troops, a knife ambush, disarm and a flashbang. **Incompatible:** Adds a new specialty (code CT); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Daemonic Powers](modules/specialtydaemon.md) | A demonic specialty (code `DP`) that summons daemons and lowers the player's alignment when chosen and every day after. **Incompatible:** Adds a new specialty (code DP); core accepts only DA/MP/TS from the bundled modules. |
 | ✅ | — | ✅ | [Specialty - Dark Arts](modules/specialtydarkarts.md) | One of the three core specialties (code `DA`): necromantic powers including a skeleton companion, a voodoo strike, a damage-halving curse and a total disable. |
-| ❌ | 🔴 | ❌ | [Specialty - Diebeskünste (Thieving Skills, Fertigkeiten version)](modules/specialtythiefskillsfw.md) | A German replacement for the core Thieving Skills specialty, part of the "Fertigkeiten" skill system. |
-| ❌ | 🔴 | ❌ | [Specialty - Draconic Magic](modules/specialtydraconicmagic.md) | A mana-based specialty (code `DM`) for Thanatos's Mana Core. |
-| ❌ | 🟡 | ❌ | [Specialty - Dragoon Specialty](modules/specialtydragoon.md) | A warrior specialty (code `dgr`) themed on fighting the Green Dragon, with mild heal/defence/attack buffs and one strong 10-round fury. |
-| ❌ | 🔴 | ❌ | [Specialty - Druide](modules/specialtydruid.md) | A German-language Druid specialty (code `DR`) from the "Fertigkeiten" (skills) system. |
-| ❌ | 🔴 | ❌ | [Specialty - Elementalist Skills](modules/specialtyelementalistskills.md) | An elemental-summoning specialty (code `EL`). |
-| ❌ | 🟡 | ❌ | [Specialty - Fighter](modules/specialtyfighter.md) | A D&D-style Fighter specialty (code `FI`) with straightforward attack/defence feats and a Lonny's Castle library book. |
-| ❌ | 🔴 | ❌ | [Specialty - Forbidden Arts](modules/specialtyforbiddenarts.md) | A mana-based specialty (code `FA`) for Thanatos's Mana Core. |
-| ❌ | 🟡 | ❌ | [Specialty - Fruit Thrower](modules/specialtyfruit.md) | A joke specialty (code `FT`) where the player throws apples, drops banana peels and eats fruit. |
-| ❌ | 🔴 | ❌ | [Specialty - Geek](modules/specialtygeek.md) | A joke computer-geek specialty (code `GK`) made by re-texting Lexington's White Knight. |
-| ❌ | 🟡 | ❌ | [Specialty - Geomancy](modules/specialtygeomancy.md) | An earth-magic specialty (code `GE`) based on the core Mystical Powers module. |
-| ❌ | 🟡 | ❌ | [Specialty - Gladiator](modules/specialtygladiator.md) | An arena-fighter specialty (code `GL`) based on the core Mystical Powers module. |
-| ❌ | 🟡 | ❌ | [Specialty - Goth Rocker](modules/specialtygothrocker.md) | A rock-music specialty (code `GR`) built from the Lunarian Powers template. |
-| ❌ | 🟡 | ❌ | [Specialty - Green Dragon Magics](modules/specialtygreendragon.md) | A fire-breathing specialty (code `GD`) meant to accompany the Green Dragon race, based on the Chicken Mage specialty. |
-| ❌ | 🟡 | ❌ | [Specialty - Grey Knight](modules/specialtygreyknight.md) | A neutral-knight specialty (code `GK`) restricted to players with middling alignment, part of a set with the White and Black Knights. |
-| ❌ | 🟡 | ❌ | [Specialty - Hand Techniques](modules/specialtyhand.md) | An assassin-style martial specialty (code `HT`) with enemy-weakening skills. |
-| ❌ | 🟡 | ❌ | [Specialty - Jedi](modules/specialtyjedi.md) | A Star Wars "light side of the Force" specialty (code `FJ`) whose skills scale with the player's level. |
-| ❌ | 🟡 | ❌ | [Specialty - Juggling Act](modules/specialtyjuggle.md) | A juggler specialty (code `JA`), based on Hand Techniques, whose skills spend the player's gold and, at the top level, throw away the player's weapon and armour for good. |
-| ❌ | 🟡 | ❌ | [Specialty - Laziness](modules/specialty_laziness.md) | A joke player specialty about doing nothing, with four combat skills (Wait, Con, Daydream, Make Excuses). |
-| ❌ | 🟡 | ❌ | [Specialty - Lunarian Powers](modules/specialtylunarianpowers.md) | A moon-magic specialty (code `LP`) built with Lonny's Module Builder template. |
-| ❌ | 🔴 | ❌ | [Specialty - Magician](modules/specialtymagician.md) | A stage-magician specialty (code `MA`) with rabbit-themed skills. |
-| ❌ | 🟡 | ❌ | [Specialty - Merchant Skills](modules/specialtymerchantskills.md) | A wealthy-merchant specialty (code `ME`) whose skills are themed on money (flashing wealth, bribes, hired help). |
-| ❌ | 🔴 | ❌ | [Specialty - Monk Skills](modules/specialtymonkskills.md) | An unarmed Monk specialty (code `MN`). |
-| ❌ | 🔴 | ❌ | [Specialty - Mystical Powers](modules/specialtymysticalpowers.md) | A mana-based specialty (code `MP`) for Thanatos's Mana Core. |
+| ❌ | ⚪ | ➖ | [Specialty - Diebeskünste (Thieving Skills, Fertigkeiten version)](modules/specialtythiefskillsfw.md) | A German replacement for the core Thieving Skills specialty, part of the "Fertigkeiten" skill system. **Incompatible:** Replacement TS specialty; core binds TS to the bundled specialtythiefskills module and its fixed skills. |
+| ❌ | ⚪ | ➖ | [Specialty - Draconic Magic](modules/specialtydraconicmagic.md) | A mana-based specialty (code `DM`) for Thanatos's Mana Core. **Incompatible:** Adds a new specialty (code DM); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Dragoon Specialty](modules/specialtydragoon.md) | A warrior specialty (code `dgr`) themed on fighting the Green Dragon, with mild heal/defence/attack buffs and one strong 10-round fury. **Incompatible:** Adds a new specialty (code dgr); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Druide](modules/specialtydruid.md) | A German-language Druid specialty (code `DR`) from the "Fertigkeiten" (skills) system. **Incompatible:** Adds a new specialty (code DR); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Elementalist Skills](modules/specialtyelementalistskills.md) | An elemental-summoning specialty (code `EL`). **Incompatible:** Adds a new specialty (code EL); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Fighter](modules/specialtyfighter.md) | A D&D-style Fighter specialty (code `FI`) with straightforward attack/defence feats and a Lonny's Castle library book. **Incompatible:** Adds a new specialty (code FI); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Forbidden Arts](modules/specialtyforbiddenarts.md) | A mana-based specialty (code `FA`) for Thanatos's Mana Core. **Incompatible:** Adds a new specialty (code FA); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Fruit Thrower](modules/specialtyfruit.md) | A joke specialty (code `FT`) where the player throws apples, drops banana peels and eats fruit. **Incompatible:** Adds a new specialty (code FT); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Geek](modules/specialtygeek.md) | A joke computer-geek specialty (code `GK`) made by re-texting Lexington's White Knight. **Incompatible:** Adds a new specialty (code GK); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Geomancy](modules/specialtygeomancy.md) | An earth-magic specialty (code `GE`) based on the core Mystical Powers module. **Incompatible:** Adds a new specialty (code GE); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Gladiator](modules/specialtygladiator.md) | An arena-fighter specialty (code `GL`) based on the core Mystical Powers module. **Incompatible:** Adds a new specialty (code GL); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Goth Rocker](modules/specialtygothrocker.md) | A rock-music specialty (code `GR`) built from the Lunarian Powers template. **Incompatible:** Adds a new specialty (code GR); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Green Dragon Magics](modules/specialtygreendragon.md) | A fire-breathing specialty (code `GD`) meant to accompany the Green Dragon race, based on the Chicken Mage specialty. **Incompatible:** Adds a new specialty (code GD); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Grey Knight](modules/specialtygreyknight.md) | A neutral-knight specialty (code `GK`) restricted to players with middling alignment, part of a set with the White and Black Knights. **Incompatible:** Adds a new specialty (code GK); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Hand Techniques](modules/specialtyhand.md) | An assassin-style martial specialty (code `HT`) with enemy-weakening skills. **Incompatible:** Adds a new specialty (code HT); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Jedi](modules/specialtyjedi.md) | A Star Wars "light side of the Force" specialty (code `FJ`) whose skills scale with the player's level. **Incompatible:** Adds a new specialty (code FJ); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Juggling Act](modules/specialtyjuggle.md) | A juggler specialty (code `JA`), based on Hand Techniques, whose skills spend the player's gold and, at the top level, throw away the player's weapon and armour for good. **Incompatible:** Adds a new specialty (code JA); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Laziness](modules/specialty_laziness.md) | A joke player specialty about doing nothing, with four combat skills (Wait, Con, Daydream, Make Excuses). **Incompatible:** Adds a new specialty (code lazy); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Lunarian Powers](modules/specialtylunarianpowers.md) | A moon-magic specialty (code `LP`) built with Lonny's Module Builder template. **Incompatible:** Adds a new specialty (code LP); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Magician](modules/specialtymagician.md) | A stage-magician specialty (code `MA`) with rabbit-themed skills. **Incompatible:** Adds a new specialty; core offers and runs only the three bundled specialty modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Merchant Skills](modules/specialtymerchantskills.md) | A wealthy-merchant specialty (code `ME`) whose skills are themed on money (flashing wealth, bribes, hired help). **Incompatible:** Adds a new specialty (code ME); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Monk Skills](modules/specialtymonkskills.md) | An unarmed Monk specialty (code `MN`). **Incompatible:** Adds a new specialty (code MN); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Mystical Powers](modules/specialtymysticalpowers.md) | A mana-based specialty (code `MP`) for Thanatos's Mana Core. **Incompatible:** Adds a new specialty; core offers and runs only the three bundled specialty modules. |
 | ✅ | — | ✅ | [Specialty - Mystical Powers](modules/specialtymysticpower.md) | One of the three core specialties (code `MP`): elemental magic with regeneration, area damage, life steal and a damage-reflecting aura. |
-| ❌ | 🟡 | ❌ | [Specialty - Nekomancer](modules/specialtynekomancer.md) | A cat-summoning specialty (code `NM`) with five skills, a "Class Proficiency" level that grows over time, and extra perks for Felyne-race players. |
-| ❌ | 🟡 | ❌ | [Specialty - Ninja](modules/specialtyninja.md) | A basic stealth/assassin specialty (code `NI`) with four combat skills, available to everyone with no restrictions. |
-| ❌ | 🔴 | ❌ | [Specialty - Paladin](modules/specialtypaladin.md) | A holy-warrior specialty (code `PL`, "Paladin Gifts") whose daily uses depend on good alignment. |
-| ❌ | 🟡 | ❌ | [Specialty - Profit Skills](modules/specialtyprofitskills.md) | A gold-and-greed themed specialty (code `PS`) built as a reskin of the core Dark Arts module. |
-| ❌ | 🟡 | ❌ | [Specialty - Psionic Skills](modules/specialtypsionicskills.md) | A mind-power specialty (code `PS`) with four combat skills, optionally gated by dragon kills and donation points. |
-| ❌ | 🟡 | ❌ | [Specialty - Psychic Powers](modules/specialtypsychic.md) | A psychic specialty (code `PE`) with anticipation, damage, healing and a blast skill. |
-| ❌ | 🔴 | ❌ | [Specialty - Quidditch Skills](modules/specialtyquidditch.md) | A Harry Potter themed specialty (code `QS`) for a Voldemort-flavoured server, adapted from a Tactics specialty. |
-| ❌ | 🔴 | ❌ | [Specialty - Ranger](modules/specialtyranger.md) | A nature specialty (code `RS`, "Ranger Senses") with animal and plant skills. |
-| ❌ | 🔴 | ❌ | [Specialty - Rhetoric](modules/specialtyrhetoric.md) | A comic "power of words" specialty (code `RH`, "Rhetoric Skills"). |
-| ❌ | 🟡 | ❌ | [Specialty - Rogue](modules/specialtyrogue.md) | A D&D-style Rogue specialty (code `RO`, "Rogue Feats") with four combat skills, unlocked by dragon kills. |
-| ❌ | 🔴 | ❌ | [Specialty - Seductive Skills](modules/specialtyseductiveskills.md) | A charm/seduction specialty (code `SE`). |
-| ❌ | 🟡 | ❌ | [Specialty - Sith](modules/specialtysith.md) | A Star Wars "dark side of the Force" specialty (code `FS`) with four Force powers. |
-| ❌ | 🔴 | ❌ | [Specialty - Stratomancer](modules/specialtystratomancer.md) | A weather-magic specialty (code `ST`, "Weather Control") with four combat skills, plus a button in the village (and Shades) that lets the player spend a use point to change the `weather` module's current weather. |
-| ❌ | 🟡 | ❌ | [Specialty - Summoner](modules/specialtysummoner.md) | A summoning specialty (code `SU`) whose four skills call minions that scale with the player's level. |
-| ❌ | 🟡 | ❌ | [Specialty - Swordsman](modules/specialtyswordsman.md) | A plain fighter specialty (code `SW`) with four melee skills, available to everyone. |
-| ❌ | 🟡 | ❌ | [Specialty - Tactics](modules/specialtytacticsskills.md) | A strategy specialty (code `TA`, "Tactics Skills") with four combat skills, unlocked by dragon kills. |
-| ❌ | 🔴 | ❌ | [Specialty - Telekinesis](modules/specialtytelekinesis.md) | A mind-over-matter specialty (code `TK`) built from the core Dark Arts module, available to everyone. |
+| ❌ | ⚪ | ➖ | [Specialty - Nekomancer](modules/specialtynekomancer.md) | A cat-summoning specialty (code `NM`) with five skills, a "Class Proficiency" level that grows over time, and extra perks for Felyne-race players. **Incompatible:** Adds a new specialty (code NM); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Ninja](modules/specialtyninja.md) | A basic stealth/assassin specialty (code `NI`) with four combat skills, available to everyone with no restrictions. **Incompatible:** Adds a new specialty (code NI); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Paladin](modules/specialtypaladin.md) | A holy-warrior specialty (code `PL`, "Paladin Gifts") whose daily uses depend on good alignment. **Incompatible:** Adds a new specialty (code PL); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Profit Skills](modules/specialtyprofitskills.md) | A gold-and-greed themed specialty (code `PS`) built as a reskin of the core Dark Arts module. **Incompatible:** Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Psionic Skills](modules/specialtypsionicskills.md) | A mind-power specialty (code `PS`) with four combat skills, optionally gated by dragon kills and donation points. **Incompatible:** Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Psychic Powers](modules/specialtypsychic.md) | A psychic specialty (code `PE`) with anticipation, damage, healing and a blast skill. **Incompatible:** Adds a new specialty (code PE); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Quidditch Skills](modules/specialtyquidditch.md) | A Harry Potter themed specialty (code `QS`) for a Voldemort-flavoured server, adapted from a Tactics specialty. **Incompatible:** Adds a new specialty (code QS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Ranger](modules/specialtyranger.md) | A nature specialty (code `RS`, "Ranger Senses") with animal and plant skills. **Incompatible:** Adds a new specialty (code RS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Rhetoric](modules/specialtyrhetoric.md) | A comic "power of words" specialty (code `RH`, "Rhetoric Skills"). **Incompatible:** Adds a new specialty (code RH); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Rogue](modules/specialtyrogue.md) | A D&D-style Rogue specialty (code `RO`, "Rogue Feats") with four combat skills, unlocked by dragon kills. **Incompatible:** Adds a new specialty (code RO); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Seductive Skills](modules/specialtyseductiveskills.md) | A charm/seduction specialty (code `SE`). **Incompatible:** Adds a new specialty (code SE); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Sith](modules/specialtysith.md) | A Star Wars "dark side of the Force" specialty (code `FS`) with four Force powers. **Incompatible:** Adds a new specialty (code FS); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Stratomancer](modules/specialtystratomancer.md) | A weather-magic specialty (code `ST`, "Weather Control") with four combat skills, plus a button in the village (and Shades) that lets the player spend a use point to change the `weather` module's current weather. **Incompatible:** Adds a new specialty (code ST); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Summoner](modules/specialtysummoner.md) | A summoning specialty (code `SU`) whose four skills call minions that scale with the player's level. **Incompatible:** Adds a new specialty (code SU); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Swordsman](modules/specialtyswordsman.md) | A plain fighter specialty (code `SW`) with four melee skills, available to everyone. **Incompatible:** Adds a new specialty (code SW); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Tactics](modules/specialtytacticsskills.md) | A strategy specialty (code `TA`, "Tactics Skills") with four combat skills, unlocked by dragon kills. **Incompatible:** Adds a new specialty (code TA); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Telekinesis](modules/specialtytelekinesis.md) | A mind-over-matter specialty (code `TK`) built from the core Dark Arts module, available to everyone. **Incompatible:** Adds a new specialty (code TK); core accepts only DA/MP/TS. |
 | ✅ | — | ✅ | [Specialty - Thieving Skills](modules/specialtythiefskills.md) | One of the three core specialties (code `TS`): rogue tricks that weaken the enemy or multiply the player's attack and defense. |
-| ❌ | 🟡 | ❌ | [Specialty - Unholy Powers](modules/specialtydemon.md) | A dark-magic specialty (code `UP`) whose powers come from the death overlord (Ramius). |
-| ❌ | 🔴 | ❌ | [Specialty - Vengeance](modules/specialtyvengeance.md) | A forest-magic revenge specialty (code `VN`) for a survivor of a dragon attack, with four skills. |
-| ❌ | 🟡 | ❌ | [Specialty - Waffenmeister (Weapon Master)](modules/specialtywaffenmeister.md) | A German weapon-master specialty (code `WM`) from the "Fertigkeiten" package, meant to replace the core Thieving Skills as the basic fighter specialty (since the Fertigkeiten thief now needs Sneaking skill). |
-| ❌ | 🔴 | ❌ | [Specialty - Waldläufer (Ranger, Fertigkeiten version)](modules/specialtywaldlaeufer.md) | A German forest-ranger specialty (code `WA`) from the "Fertigkeiten" package. |
-| ❌ | 🔴 | ❌ | [Specialty - Warrior Skills](modules/specialtywarriorskills.md) | A joke "warrior" specialty (code `WS`) built from the core Dark Arts module. |
-| ❌ | 🔴 | ❌ | [Specialty - White Knight](modules/specialtywhiteknight.md) | A holy-knight specialty (code `WK`) for good-aligned players, with healing and strong buff skills. |
-| ❌ | 🟡 | ❌ | [Specialty - Whitelighter Skills](modules/specialty_whitelighterskills.md) | A specialty (code `WS`) themed on the Whitelighters from the TV show Charmed, with four combat skills. |
+| ❌ | ⚪ | ➖ | [Specialty - Unholy Powers](modules/specialtydemon.md) | A dark-magic specialty (code `UP`) whose powers come from the death overlord (Ramius). **Incompatible:** Adds a new specialty (code UP); core accepts only DA/MP/TS from the bundled modules. |
+| ❌ | ⚪ | ➖ | [Specialty - Vengeance](modules/specialtyvengeance.md) | A forest-magic revenge specialty (code `VN`) for a survivor of a dragon attack, with four skills. **Incompatible:** Adds a new specialty (code VN); core accepts only DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - Waffenmeister (Weapon Master)](modules/specialtywaffenmeister.md) | A German weapon-master specialty (code `WM`) from the "Fertigkeiten" package, meant to replace the core Thieving Skills as the basic fighter specialty (since the Fertigkeiten thief now needs Sneaking skill). **Incompatible:** Adds a new specialty (code WM); core accepts only DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - Waldläufer (Ranger, Fertigkeiten version)](modules/specialtywaldlaeufer.md) | A German forest-ranger specialty (code `WA`) from the "Fertigkeiten" package. **Incompatible:** Adds a new specialty (code WA); core accepts only DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - Warrior Skills](modules/specialtywarriorskills.md) | A joke "warrior" specialty (code `WS`) built from the core Dark Arts module. **Incompatible:** Adds a new specialty (code WS); core accepts only DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - White Knight](modules/specialtywhiteknight.md) | A holy-knight specialty (code `WK`) for good-aligned players, with healing and strong buff skills. **Incompatible:** Adds a new specialty (code WK); core accepts only DA/MP/TS. |
+| ❌ | ⚪ | ➖ | [Specialty - Whitelighter Skills](modules/specialty_whitelighterskills.md) | A specialty (code `WS`) themed on the Whitelighters from the TV show Charmed, with four combat skills. **Incompatible:** Adds a new specialty (code WS); core accepts only DA/MP/TS from the bundled modules. |
 
 ## Spezialrassen
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Race - gefallener Engel](modules/racegefallenerengel.md) | A German "fallen angel" race with its own village, Glorfindal (a copy of the Elf village text). |
-| ❌ | 🔴 | ❌ | [Race - Schwertjaeger](modules/raceschwertjaeger.md) | A German-language player race ("sword hunters") with its own village, Khorinis. |
+| ❌ | ⚪ | ➖ | [Race - gefallener Engel](modules/racegefallenerengel.md) | A German "fallen angel" race with its own village, Glorfindal (a copy of the Elf village text). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
+| ❌ | ⚪ | ➖ | [Race - Schwertjaeger](modules/raceschwertjaeger.md) | A German-language player race ("sword hunters") with its own village, Khorinis. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 
 ## Stadttor
 
@@ -1860,9 +1860,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Add Gems module](modules/addgems.md) | A one-off giveaway: every player gets 2 gems once, on their next new day. |
 | ❌ | 🔴 | ❌ | [Additional Tattoos](modules/additionaltattoos.md) | Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. |
 | ❌ | 🔴 | ❌ | [Advance Village Statue](modules/astatue.md) | An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. |
-| ❌ | 🔴 | ❌ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. |
+| ❌ | ⚪ | ➖ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. **Incompatible:** Levels players past 15 by replacing a core file; Resurrection's experience table and training stop at level 15. |
 | ❌ | 🟡 | ❌ | [Aelia's Gem Shop](modules/aelia.md) | A village shop that sells donation (lodge) points for gems, with a cap on points per dragon kill. |
-| ❌ | 🟡 | ❌ | [Allow Newday Purchasing](modules/newday.md) | A "Newday machine" in the village market that sells an immediate new day for gold. |
+| ❌ | ⚪ | ➖ | [Allow Newday Purchasing](modules/newday.md) | A "Newday machine" in the village market that sells an immediate new day for gold. **Incompatible:** Sells an immediate extra new day; core allows one new day per game day. |
 | ❌ | 🔴 | ❌ | [Aloysius' Market](modules/aloysius.md) | A village trader who takes forest fights in exchange for a chance at one extra PvP fight. |
 | ❌ | 🔴 | ❌ | [Amleine's Music Shop](modules/musicshop.md) | A long-term village shop where players study one of 15 music disciplines per dragon kill. |
 | ❌ | 🔴 | ❌ | [Angul's Alchemy](modules/alchemy.md) | A village shop where players pay gold and gems for a random elixir: combat buffs, charm, extra forest fights or experience. |
@@ -1993,7 +1993,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
 | ❌ | 🔴 | ❌ | [The Starry Sky](modules/starrysky.md) | An unfinished village add-on (the readme marks it UNSTABLE): a "Starshrine" that lifts the player into a 20x20 starry sky grid with an alignment-based title while inside. |
 | ❌ | 🟡 | ❌ | [The Strategy Hut](modules/strategyhut.md) | A newbie help shop: for a few gold, Atrus gives a random gameplay tip. |
-| ❌ | 🔴 | ❌ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. |
+| ❌ | ⚪ | ➖ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. **Incompatible:** Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. |
 | ❌ | 🟡 | ❌ | [The Tucker Prince](modules/tucker.md) | A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff. |
 | ❌ | 🔴 | ❌ | [Throw Produce](modules/throwstuff.md) | Adds a produce peddler next to the core Village Stocks: players pay gems to throw rotten vegetables at whoever is in the stocks, which costs the victim a point of charm. |
 | ❌ | 🔴 | ❌ | [Toad Temple](modules/toadtemple.md) | A Naruto-themed temple in one village where players can buy a strong combat buff with gold or gems, trade forest fights for an even stronger "Sage Mode" buff, chat, and get a random fortune. |

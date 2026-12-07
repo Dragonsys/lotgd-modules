@@ -7,6 +7,9 @@
 ## Summary
 A plain fighter specialty (code `SW`) with four melee skills, available to everyone.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code SW); core accepts only DA/MP/TS from the bundled modules. Details: (S): code SW is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** always offered at new day.
 - **Fight skills:**

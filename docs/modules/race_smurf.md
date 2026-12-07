@@ -7,6 +7,9 @@
 ## Summary
 A joke race for players with enough dragon kills. Smurfs get extra bank interest each day and sometimes gain a Smurf companion in battle.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:**
   - Offered at race selection when the player has at least `mindk` dragon kills and their DK count is a multiple of `multi`. It is also always offered at exactly `mindk`.

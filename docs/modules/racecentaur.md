@@ -7,6 +7,9 @@
 ## Summary
 A horse-folk race that lives in the Human village and gets extra travel between cities each day. Otherwise it has only a small PvP defense bonus.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Install:** refuses unless `racehuman` is installed.
 - **Race choice:** offered when the player has **more than** `mindk` dragon kills (default 0, so at least 1 DK is needed). With `cities`, home city and location become the Human village (capital if `racehuman` is inactive).

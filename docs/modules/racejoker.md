@@ -7,6 +7,9 @@
 ## Summary
 A chaotic "Improbable Island" race whose stats are re-rolled at random every day, with its own village (AceHigh) and four once-per-use combat powers. Fun but swingy; several parts of the random-regeneration logic do not work as written.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 7). Sets the `cities` home city; brand-new characters are moved there.
 - **New day:** resets the player's power uses to `uses` (default 2); forest fights change by a random -4 to +5; a permanent buff gives a random attack and defense multiplier, each 0.1 to 2.0; a random -9 to +10 travel adjustment is stored for the day.

@@ -7,6 +7,9 @@
 ## Summary
 An elf sub-race living in the elf city with a strong defence bonus and a small gem bonus, at the cost of less gold and slightly more damage taken. Built from the same Module Builder template as `raceslug`, including its broken race-choice text.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 0). Home city is the elf village; new characters start there.
 - **Combat buff "Water Shield"** (every new day, permanent, PvP and training): defence +≈4+floor(level/5); enemies deal ×1.05 damage.

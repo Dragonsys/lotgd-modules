@@ -7,6 +7,9 @@
 ## Summary
 An add-on for race_creator that lets staff replace the village, stables, armour shop, weapon shop and mercenary camp text for each created race. The custom text appears only while a player of that race is in the race's home village.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Add-on that only works for race_creator races, which cannot be used. Details: Requires race_creator, whose created races fail lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll; the add-on has no purpose without them. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - It adds a large block of per-race fields to the race editor in race_creator, using race object prefs. Long fields use race_creator's `racetextarea` form type, which keeps `` `n `` as typed.
 - On `villagetext`, `stabletext`, `armortext`, `weaponstext` and `mercenarycamptext`, it looks up the player's race (the `raceid` pref of race_creator). If text is not disabled for that race and the player is in the race's `racevillage`, every non-empty field whose name starts with the place prefix (`vill`, `stab`, `arm`, `weap`, `merc`) replaces the matching key in the hook args. It also sets the translation schema to `module-race_customisetext_<raceid>`.

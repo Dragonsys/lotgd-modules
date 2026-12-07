@@ -7,6 +7,9 @@
 ## Summary
 A Lizardman race with a flat attack bonus and its own desert city, Xargathus.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 0). Sets the `cities` home city and moves the player there.
 - **New day:** permanent "Reptilian Strength" buff, attack modifier `1 + 4 / attack` (i.e. +4 effective attack points; PvP and training).

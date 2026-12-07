@@ -7,6 +7,9 @@
 ## Summary
 German festival stall for the Vanthira race: a "missionary" converts players of other races into Vanthira by killing them, and frees "slaves of Ramius" for gems. Text is German only.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Converts players to the Vanthira race, which stops their new day; also requires the racevanthira race module. Details: `pdvmissionar/pdvmissionar_bekehrt.php:21` sets `race="Vanthira"`; `requires` racevanthira (`pdvmissionar.php:54`). Core `lib/newday_daily.php:96-97` throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - Appears on the Platz der Voelker during a festival when the daily roll against `chance` (default 75%) succeeds, or when `appear` is forced on.
 - **Slaves of Ramius** (players whose title is "Ramius' Sklave/Sklavin", set by the Vanthira race module): offered freedom for 10 gems (the link appears at 7 gems or more). Freedom clears the title and posts news.

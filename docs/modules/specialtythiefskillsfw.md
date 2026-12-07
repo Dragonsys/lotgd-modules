@@ -7,6 +7,9 @@
 ## Summary
 A German replacement for the core Thieving Skills specialty, part of the "Fertigkeiten" skill system. It uses the same code `TS` but is only available to players with enough Sneaking (Schleichen) skill who are not of good alignment. All text is in German.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Replacement TS specialty; core binds TS to the bundled specialtythiefskills module and its fixed skills. Details: Uses code TS but under another module name: lib/specialty_onboarding.php:13-21 resolves TS only from the module `specialtythiefskills`; lib/specialty_combat.php:61 hard-codes TS skills (Insult/Poison/Hidden/Backstab); src/Game/SpecialtyBuffState.php:115-171 fixes TS buffs to schema module-specialtythiefskills; lib/module_manager.php:210 maps specialty:TS to the bundled module. The replacement's own skills/gating cannot take effect. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Choosing:** offered at new day only if the player's `schleichen` skill (from fertigkeiten) is at least `minschleichen` and, with alignment active, their alignment is not above the alignment module's `goodalign` threshold. The same conditions control whether the name is registered in `specialtynames` (so the specialty also only appears in e.g. Cedrik's specialty change when eligible).
 - **Fight skills** (hidden while the player's alignment is good):

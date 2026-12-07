@@ -7,6 +7,9 @@
 ## Summary
 A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. The default values are very strong (double attack, +100 HP a day); review the settings before enabling.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered when the player's `race_on` pref is on (default yes) and they have at least `dk_req` dragon kills (default 0). Home city is the `startloc` village (defaults to the capital); new characters (age 0) are moved there.
 - **New day:** gains `hpup` hitpoints (100), `turnsup` forest fights (0), `pvpup` PvP fights (0), and a permanent buff (`buffname`, PvP and training) with attack ×`atkmod` (2), defense ×`defmod` (1.2), enemy damage ×`badguydmgmod` (0.8), plus `lifetap` and `dmgshield` (0).

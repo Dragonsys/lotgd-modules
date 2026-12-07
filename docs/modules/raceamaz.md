@@ -7,6 +7,9 @@
 ## Summary
 A female-only player race unlocked after a number of dragon kills. Amazons earn extra experience from forest fights but get less gold. It has no village of its own.
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+
 ## What it does
 - **Race choice:** offered only to female characters with at least `mindk` dragon kills (default 5).
 - **Home city:** the Barbarian village (`racebarb` setting `villagename`) if `racebarb` is active, otherwise the capital. With `cities`, choosing the race sets the home city and moves the player there; the home city is re-checked on each forest encounter.
