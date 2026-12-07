@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hiddenplayers_getmoduleinfo(){
     $info = array(
         "name"=>"Hidden Players",
-        "author"=>"Sixf00t4 - edit from XChrisX's onlinelist, Converted by Eric Baugh",
+        "author"=>"Sixf00t4 - edit from XChrisX's onlinelist<br>Converted by Eric Baugh",
         "version"=>"2.0",
         "category"=>"Administrative",
         "download"=>"",

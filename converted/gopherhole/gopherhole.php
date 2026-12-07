@@ -5,7 +5,7 @@ function gopherhole_getmoduleinfo(){
 	$info = array(
 	"name"=>"Gopher Hole",
 	"version"=>"2.0",
-	"author"=>"`6Harry Balzitch`0, Converted by Eric Baugh",
+	"author"=>"`6Harry Balzitch`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
 	"download"=>"",
 	"settings"=>array(

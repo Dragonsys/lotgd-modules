@@ -13,7 +13,7 @@ function configstartingeq_getmoduleinfo(){
 	$info = array(
 		"name"=>"Configure Starting Equipment",
 		"version"=>"2.0",
-		"author"=>"Torne, Converted by Eric Baugh",
+		"author"=>"Torne<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"description"=>"Allow the starting equipment to be changed from the usual Fists and T-Shirt",

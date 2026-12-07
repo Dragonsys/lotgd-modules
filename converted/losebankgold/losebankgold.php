@@ -16,7 +16,7 @@ function losebankgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Bank Gold",
 		"version"=>"4.0",
-		"author"=>"DaveS, Converted by Eric Baugh",
+		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

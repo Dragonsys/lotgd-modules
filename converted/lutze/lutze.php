@@ -7,7 +7,7 @@ function LuTze_getmoduleinfo(){
   $info = array(
 		"name"=>"Lu-Tze, History Monk",
 		"version"=>"2.0",
-		"author"=>"`@Kai Borschinsky`0, Converted by Eric Baugh",
+		"author"=>"`@Kai Borschinsky`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"settings"=>array(
       "LuTze settings, title",

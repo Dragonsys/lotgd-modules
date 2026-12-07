@@ -4,7 +4,7 @@ function keepgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Money",
 		"version"=>"2.0",
-		"author"=>"Christian Rutsch, Converted by Eric Baugh",
+		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
 		"category"=>"Dragonkill",
 		"settings"=>array(
 			"howmuch"=>"How much percent of gold should be kept after dk?,int|50",

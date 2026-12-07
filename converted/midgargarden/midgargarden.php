@@ -17,7 +17,7 @@ function midgargarden_getmoduleinfo(){
     $info = array(
         "name"=>"Garden of Honor",
         "version"=>"2.0",
-        "author"=>"Gilwen, Converted by Eric Baugh",
+        "author"=>"Gilwen<br>Converted by Eric Baugh",
         "category"=>"Village",
         "download"=>"",
         "settings"=>array(

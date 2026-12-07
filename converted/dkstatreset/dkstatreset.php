@@ -11,7 +11,7 @@ function dkstatreset_getmoduleinfo()
 			"name"=>"DK Stats Reset",
 			"description"=>"Stop certain stats from being reset after a DK.",
 			"version"=>"1.0.0",
-			"author"=>"`@MarcTheSlayer`0, Converted by Eric Baugh",
+			"author"=>"`@MarcTheSlayer`0<br>Converted by Eric Baugh",
 			"category"=>"Administrative",
 			"download"=>"",
 			"settings"=>array(

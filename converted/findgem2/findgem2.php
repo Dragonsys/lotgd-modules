@@ -6,7 +6,7 @@ function findgem2_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Gems II",
 		"version"=>"3.0",
-		"author"=>"`2Robert, `7updated version of Eric Stevens Findgem`0, Converted by Eric Baugh",
+		"author"=>"`2Robert, `7updated version of Eric Stevens Findgem`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function turns_getmoduleinfo(){
 	$info = array(
 		"name"=>"Carry over turns",
-		"author"=>"`%kickme`0, Converted by Eric Baugh",
+		"author"=>"`%kickme`0<br>Converted by Eric Baugh",
 		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/kickme/",
 		"settings"=>array(

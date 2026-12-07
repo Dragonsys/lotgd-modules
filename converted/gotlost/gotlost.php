@@ -5,7 +5,7 @@ function gotlost_getmoduleinfo(){
         $info = array(
                 "name"=>"Getting Lost",
                 "version"=>"2.0",
-                "author"=>"Kevin Hatfield - Arune, Converted by Eric Baugh",
+                "author"=>"Kevin Hatfield - Arune<br>Converted by Eric Baugh",
                 "category"=>"Forest Specials",
 				"vertxtloc"=>"http://www.dragonprime.net/users/khatfield/",
 				"download"=>"",

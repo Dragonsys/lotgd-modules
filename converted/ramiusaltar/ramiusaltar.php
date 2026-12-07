@@ -5,7 +5,7 @@ function ramiusaltar_getmoduleinfo(){
     $info = array(
         "name"=>"Altar of Ramius",
         "version"=>"2.0",
-        "author"=>"Enhas, Converted by Eric Baugh",
+        "author"=>"Enhas<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
         "download"=>"",
         "settings"=>array(

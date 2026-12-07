@@ -4,7 +4,7 @@ function annoyingkid_getmoduleinfo(){
 	$info = array(
 		"name"=>"Annoying Kid",
 		"version"=>"2.0",
-		"author"=>"Eric, edited by Zach, SUPER IDIOT!, Converted by Eric Baugh",
+		"author"=>"Eric, edited by Zach, SUPER IDIOT!<br>Converted by Eric Baugh",
 		"dedication"=>"Sichae, Talisman, Elessa, Kickme, Daves, ETC.",
 		"category"=>"Forest Specials",
 		"download"=>"",

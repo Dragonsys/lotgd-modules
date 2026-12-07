@@ -4,7 +4,7 @@ function death_getmoduleinfo(){
 	$info = array(
 		"name"=>"Death",
 		"version"=>"2.0",
-		"author"=>"Night, Converted by Eric Baugh",
+		"author"=>"Night<br>Converted by Eric Baugh",
 		"category"=>"Event",
 		"download"=>"",
 	);

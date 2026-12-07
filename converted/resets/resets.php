@@ -24,7 +24,7 @@ function resets_getmoduleinfo(){
 	$info = array(
 		"name"=>"DK Resets: Align/Gems",
 		"category"=>"Administrative",
-		"author"=>"DaveS, Converted by Eric Baugh",
+		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"version"=>"4.0",
 		"settings"=>array(
 			"DK Resets: Align/Gems - Settings,title",

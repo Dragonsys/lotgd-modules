@@ -5,7 +5,7 @@ function gravegem_getmoduleinfo(){
 	$info = array(
 		"name"=>"Grave Gem",
 		"version"=>"2.0",
-		"author"=>"`^Harry Balzitch`0, Converted by Eric Baugh",
+		"author"=>"`^Harry Balzitch`0<br>Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
 		"download"=>"",
 	);

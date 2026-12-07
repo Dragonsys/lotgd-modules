@@ -29,7 +29,7 @@ function showcharm_getmoduleinfo(){
 	$info = array(
 		"name"=>"Charm Display",
 		"version"=>"2.0",
-		"author"=>"Joshua Ecklund, Converted by Eric Baugh",
+		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
                 "download"=>"",
 		"category"=>"Stat Display"
 	);

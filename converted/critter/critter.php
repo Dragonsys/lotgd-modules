@@ -15,7 +15,7 @@ function critter_getmoduleinfo(){
 	$info = array(
 		"name"=>"Critter",
 		"version"=>"1.0",
-		"author"=>"Rowne-Wuff Mastaile, Converted by Eric Baugh",
+		"author"=>"Rowne-Wuff Mastaile<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 	        "settings"=>array(
                         "Critter Encounter Module Settings,title",

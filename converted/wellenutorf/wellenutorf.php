@@ -9,7 +9,7 @@ function wellenutorf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Well of Enutorf",
 		"version"=>"2.0",
-		"author"=>"Enhas, Converted by Eric Baugh",
+		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
             "download"=>"",
             "settings"=>array(

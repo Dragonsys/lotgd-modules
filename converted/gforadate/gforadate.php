@@ -8,7 +8,7 @@ function gforadate_getmoduleinfo(){
 	$d = date("Y-m-d");
 	$info = array(
 		"name"=>"Gift for a Date",
-		"author"=>"`@CortalUX`0, Converted by Eric Baugh",
+		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function restorespecialty_getmoduleinfo(){
    $info = array(
       "name"=>"Restore Specialty",
-      "author"=>"Chris Vorndran, Converted by Eric Baugh",
+      "author"=>"Chris Vorndran<br>Converted by Eric Baugh",
       "category"=>"General",
       "version"=>"2.0",
 	  "download"=>"",

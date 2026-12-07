@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dayrandomizer_getmoduleinfo(){
 	$info = array(
 		"name"=>"Day Randomizer",
-		"author"=>"DaveS, Converted by Eric Baugh",
+		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Administrative",
 		"settings"=>array(

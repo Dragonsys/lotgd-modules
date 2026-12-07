@@ -9,7 +9,7 @@ function bcave_getmoduleinfo(){
 	$info = array(
 	"name"=>"Brimstone Cave",
 	"version"=>"2.0",
-	"author"=>"`2Robert`7/`4Talisman`0, Converted by Eric Baugh",
+	"author"=>"`2Robert`7/`4Talisman`0<br>Converted by Eric Baugh",
 	"category"=>"Graveyard",
 	"download"=>"",
 		"settings"=>array(

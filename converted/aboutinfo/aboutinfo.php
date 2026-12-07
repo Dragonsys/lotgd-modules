@@ -4,7 +4,7 @@ require_once("lib/nltoappon.php");
 function aboutinfo_getmoduleinfo(){
 	$info = array(
 		"name"=>"About Page Server Info",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

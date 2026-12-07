@@ -7,7 +7,7 @@ function pitofdoom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Pit Of Doom?",
 		"version"=>"2.0.0",
-		"author"=>"Peter Corcoran - Spell Check by Lee Thomas, Converted by Eric Baugh",
+		"author"=>"Peter Corcoran - Spell Check by Lee Thomas<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 	);

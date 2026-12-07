@@ -17,7 +17,7 @@ function generalstore_getmoduleinfo(){
     $info = array(
         "name"=>"General Store",
         "version"=>"2.0",
-        "author"=>"Billie Kennedy, Converted by Eric Baugh",
+        "author"=>"Billie Kennedy<br>Converted by Eric Baugh",
         "category"=>"Bkobjects",
         "download"=>"",
         "vertxtloc"=>"http://dragonprime.net/users/Dannic/",

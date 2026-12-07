@@ -6,7 +6,7 @@ This script save the amount of turns that the user has when they die and sets th
 function dieabuse_getmoduleinfo(){
 	$info = array(
 		"name"=>"Resurrection Abuse Protection",
-		"author"=>"Michael Tartre, Converted by Eric Baugh",
+		"author"=>"Michael Tartre<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

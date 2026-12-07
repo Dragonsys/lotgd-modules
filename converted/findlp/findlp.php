@@ -4,7 +4,7 @@ function findlp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Lodge Points",
 		"version"=>"2.0",
-		"author"=>"umk, based on Find Gold by Eric Stevens, Converted by Eric Baugh",
+		"author"=>"umk, based on Find Gold by Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

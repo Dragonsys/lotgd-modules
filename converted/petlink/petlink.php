@@ -18,7 +18,7 @@ function petlink_getmoduleinfo(){
 	$info = array(
 		"name"=>"Petition Link",
 		"version"=>"2.0",
-		"author"=>"CortalUX, Converted by Eric Baugh",
+		"author"=>"CortalUX<br>Converted by Eric Baugh",
 		"override_forced_nav"=>true,
 		"category"=>"Administrative",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",

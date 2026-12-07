@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function kick_getmoduleinfo(){
 	$info = array(
 		"name"=>"Kick Player",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"version"=>"2.0",
 		"download"=>"",

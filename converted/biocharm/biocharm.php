@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function biocharm_getmoduleinfo() {
 	$info = array (
 		"name" => "Display charm in Bio",
-		"author" => "moi, Converted by Eric Baugh",
+		"author" => "moi<br>Converted by Eric Baugh",
 		"version" => "2.0",
 		"category" => "Moi",
 	);

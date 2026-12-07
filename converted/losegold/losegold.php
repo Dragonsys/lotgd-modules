@@ -5,7 +5,7 @@ function losegold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Gold",
 		"version"=>"2.0",
-		"author"=>"Kevin Hatfield - Arune, Converted by Eric Baugh",
+		"author"=>"Kevin Hatfield - Arune<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 );

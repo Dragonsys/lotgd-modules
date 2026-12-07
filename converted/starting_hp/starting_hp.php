@@ -6,7 +6,7 @@ function starting_hp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Starting HP",
 		"version"=>"2.0",
-		"author"=>"Gary Hartzell, Special Thanks to Dave S and Shadow Raven, Converted by Eric Baugh",
+		"author"=>"Gary Hartzell, Special Thanks to Dave S and Shadow Raven<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 "download"=>"",
 "settings"=>array(

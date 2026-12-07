@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function timeindex_getmoduleinfo(){
 	$info = array(
 		"name"=>"Date Display on Index",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"version"=>"1.0",
 		"category"=>"General",
 		"download"=>"",

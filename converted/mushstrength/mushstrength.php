@@ -6,7 +6,7 @@ function mushstrength_getmoduleinfo()
 	$info = array(
 		"name"=>"Mushroom Strength",
 		"version"=>"2.0",
-		"author"=>"RPGSL, Converted by Eric Baugh",
+		"author"=>"RPGSL<br>Converted by Eric Baugh",
 		"category"=>"RPGSL",
 		"download"=>"",
 	);

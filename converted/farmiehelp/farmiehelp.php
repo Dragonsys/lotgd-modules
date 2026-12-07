@@ -7,7 +7,7 @@ function farmiehelp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Farmie Help",
 		"version"=>"2.0",
-		"author"=>"Enhas, Converted by Eric Baugh",
+		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

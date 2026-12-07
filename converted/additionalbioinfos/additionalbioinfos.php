@@ -9,7 +9,7 @@ function additionalbioinfos_getmoduleinfo(){
 	    "name"=>"Additional Bioinfos",
 		"description"=>"This module offers more text to add to your bioinfos... in an extra box of course",
 		"version"=>"2.0",
-		"author"=>"`2Oliver Brendel`0, Converted by Eric Baugh",
+		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"settings"=>array(

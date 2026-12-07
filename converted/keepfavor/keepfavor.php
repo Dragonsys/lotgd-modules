@@ -4,7 +4,7 @@ function keepfavor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Favor",
 		"version"=>"2.0",
-		"author"=>"Jigain To'lerean, Converted by Eric Baugh",
+		"author"=>"Jigain To'lerean<br>Converted by Eric Baugh",
 		"category"=>"Dragonkill",
 		"download"=>"",
 	);

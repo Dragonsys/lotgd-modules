@@ -30,7 +30,7 @@ function weatherplus_getmoduleinfo(){
         $info = array(
                 "name"=>"Weather Plus",
                 "version"=>"2.0",
-                "author"=>"Lightbringer, Converted by Eric Baugh",
+                "author"=>"Lightbringer<br>Converted by Eric Baugh",
                 "category"=>"Forest Specials",
         "credits"=>"Based on Stonehenge by Colin Harvie; updates by JT Traub",
         "download"=>"",

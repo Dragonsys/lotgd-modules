@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gardensroster_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gardens Roster",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Gardens",
 		"version"=>"2.0",
 		"download"=>"",

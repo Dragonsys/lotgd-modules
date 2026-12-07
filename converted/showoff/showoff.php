@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function showoff_getmoduleinfo(){
 		$info = array(
 			"name"=>"Showing Off",
-			"author"=>"Steve McCorry, Converted by Eric Baugh",
+			"author"=>"Steve McCorry<br>Converted by Eric Baugh",
 			"version"=>"1.0",
 			"category"=>"Forest Specials",
 			"download"=>"",

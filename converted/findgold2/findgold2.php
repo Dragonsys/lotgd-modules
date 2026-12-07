@@ -6,7 +6,7 @@ function findgold2_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Gold II",
 		"version"=>"3.0",
-		"author"=>"`2Robert, `7updated version of Eric Stevens Findgold`0, Converted by Eric Baugh",
+		"author"=>"`2Robert, `7updated version of Eric Stevens Findgold`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

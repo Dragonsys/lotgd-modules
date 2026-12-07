@@ -6,7 +6,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lightningrod_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lightning Rod",
-		"author" => "Lightbringer, tweaked by`!Enderandrew`0, Converted by Eric Baugh",
+		"author" => "Lightbringer, tweaked by`!Enderandrew`0<br>Converted by Eric Baugh",
 		"version" => "2.0",
 		"download" => "",
 		"category"=>"Forest Specials",

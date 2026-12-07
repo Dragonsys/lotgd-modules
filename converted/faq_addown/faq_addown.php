@@ -10,7 +10,7 @@ function faq_addown_getmoduleinfo()
 		"name"=>"FAQ - Add Your Own",
 		"description"=>"Add your own questions and answers without having to edit any files.",
 		"version"=>"1.0.0", 
-		"author"=>"`@MarcTheSlayer`2, written for Sara`0, Converted by Eric Baugh",
+		"author"=>"`@MarcTheSlayer`2, written for Sara`0<br>Converted by Eric Baugh",
 		"category"=>"FAQ",
 		"download"=>"",
 		"allowanonymous"=>TRUE,

@@ -25,7 +25,7 @@ function grotto_logout_getmoduleinfo()
 		"name"=>"Grotto Logout",
 		"description"=>"A logout link in the grotto.",
 		"version"=>"1.0.0",
-		"author"=>"`@MarcTheSlayer`0, Converted by Eric Baugh",
+		"author"=>"`@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

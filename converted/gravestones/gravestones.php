@@ -7,7 +7,7 @@ function gravestones_getmoduleinfo(){
         $info = array(
         "name"=>"GraveStones",
         "version"=>"2.0",
-        "author"=>"`)ShadowRaven`0, Converted by Eric Baugh",
+        "author"=>"`)ShadowRaven`0<br>Converted by Eric Baugh",
         "category"=>"Shades",
         "download"=>"",
 

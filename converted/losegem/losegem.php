@@ -5,7 +5,7 @@ function losegem_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Gems",
 		"version"=>"2.0",
-		"author"=>"Kevin Hatfield - Arune, modified by DaveS, Converted by Eric Baugh",
+		"author"=>"Kevin Hatfield - Arune, modified by DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

@@ -8,7 +8,7 @@ function waterfall_getmoduleinfo(){
 		"name"=>"Waterfall",
 		"version"=>"2.0",
 		"download"=>"",
-		"author"=>"Kevin Kilgore with help from Jake Taft, Converted by Eric Baugh",
+		"author"=>"Kevin Kilgore with help from Jake Taft<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"settings"=>array(
 			"Waterfall Forest Event Settings,title",

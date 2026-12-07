@@ -18,7 +18,7 @@ function commentblock_getmoduleinfo(){
 	$info = array(
 		"name"=>"commentblock Module",
 		"version"=>"2.0",
-		"author"=>"Shannon Brown, Converted by Eric Baugh",
+		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

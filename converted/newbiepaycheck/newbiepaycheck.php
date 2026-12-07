@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newbiepaycheck_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Paycheck",
-		"author"=>"Maynard Price, Converted by Eric Baugh",
+		"author"=>"Maynard Price<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"download"=>"",
 		"category"=>"Newday",

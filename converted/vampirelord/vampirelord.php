@@ -5,7 +5,7 @@ function vampirelord_getmoduleinfo(){
 
 return (array(
 	"name"=>"Vampire Lord",
-	"author"=>"genmac, Converted by Eric Baugh",
+	"author"=>"genmac<br>Converted by Eric Baugh",
 	"version"=>"2.0",
 	"category"=>"Forest Specials",
 	"download"=>""

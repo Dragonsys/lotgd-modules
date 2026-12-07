@@ -10,7 +10,7 @@ function mountsummon_getmoduleinfo()
 		(
 		"name"=>"Mount Summoning",
 		"version"=>"2.0",
-		"author"=>"`2Oliver Brendel`0, Converted by Eric Baugh",
+		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"description"=>"This module grants the user the power to switch his mount buff on/off at the healer",
 		"category"=>"Forest",
 		"download"=>"",

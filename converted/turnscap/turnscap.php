@@ -4,7 +4,7 @@ function turnscap_getmoduleinfo(){
 
 	$info = array(
 		"name"=>"Turn cap for dragonkillers",
-		"author"=>"Sixf00t4, Converted by Eric Baugh",
+		"author"=>"Sixf00t4<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"General",
 		"download"=>"",

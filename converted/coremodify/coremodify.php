@@ -5,7 +5,7 @@ function coremodify_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Modification",
 		"version"=>"4.0",
-		"author"=>"DaveS, Converted by Eric Baugh",
+		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

@@ -4,7 +4,7 @@ require_once("lib/forest.php");
 function bubble_getmoduleinfo(){
 	$info = array(
 	"name"=>"Bubble",
-	"author"=>"`b`&Ka`6laza`&ar`b`0, Converted by Eric Baugh",
+	"author"=>"`b`&Ka`6laza`&ar`b`0<br>Converted by Eric Baugh",
 	"version"=>"2.0",
 	"category"=>"Forest Specials",
 	"description"=>"Bubbles of Evil from WoT",

@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function nationflag_getmoduleinfo(){
 	$info = array(
 		"name"=>"National Flags",
-		"author"=>"Chris Vorndran, `6Idea: `2Robert`0, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran, `6Idea: `2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"version"=>"2.0",
 		"download"=>"",

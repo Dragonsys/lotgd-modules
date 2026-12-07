@@ -6,7 +6,7 @@ function newdaylog_getmoduleinfo(){
     $info = array(
         "name"=>"Newday Log (put certain stuff into the debuglog on a player newday to track stuff down)",
         "version"=>"2.0",
-        "author"=>"Oliver Brendel, Converted by Eric Baugh",
+        "author"=>"Oliver Brendel<br>Converted by Eric Baugh",
         "category"=>"Administrative",
         "download"=>"",
       

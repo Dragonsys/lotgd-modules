@@ -9,7 +9,7 @@ function frogpond_getmoduleinfo(){
 	$info = array(
 	"name"=>"Frog Pond",
 	"version"=>"2.0",
-	"author"=>"`2Robert`0, Converted by Eric Baugh",
+	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"",
 	);

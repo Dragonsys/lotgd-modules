@@ -5,7 +5,7 @@ function dkdonationreward_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donation points for DKs",
 		"version"=>"2.0",
-		"author"=>"Qwyxzl, Converted by Eric Baugh",
+		"author"=>"Qwyxzl<br>Converted by Eric Baugh",
 		"category"=>"Rewards",
 		"download"=>"",
 		"settings"=>array(

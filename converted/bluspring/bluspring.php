@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bluspring_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bluspring's Encounter",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Forest Specials",
 		"download"=>"",

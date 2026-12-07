@@ -7,7 +7,7 @@ function earscoop_getmoduleinfo(){
 	$info = array(
 	"name"=>"Ear Scoop",
 	"version"=>"2.0",
-	"author"=>"`6Harry B and Kenny Chu`0, Converted by Eric Baugh",
+	"author"=>"`6Harry B and Kenny Chu`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
 	"download"=>"",
 	);

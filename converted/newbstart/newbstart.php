@@ -8,7 +8,7 @@ function newbstart_getmoduleinfo(){
 
 	$info = array(
 		"name"=>"Newbie Start",
-		"author"=>"Middleclaw, Converted by Eric Baugh",
+		"author"=>"Middleclaw<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Administrative",
 		"download"=>"",

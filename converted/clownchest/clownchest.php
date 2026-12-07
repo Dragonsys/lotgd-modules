@@ -12,7 +12,7 @@ Thought I should just point it out, in case anyone recognizes it.
 function clownchest_getmoduleinfo(){
 	$info = array(
 		"name"=>"Magic Clown Chest",
-		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Forest Specials",
 		"download"=>"",

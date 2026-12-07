@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function specialtyinclusion_getmoduleinfo(){
 	$info = array(
 		"name"=>"Specialtyinclusion for v1.11",
-		"author"=>"Christian Rutsch, Converted by Eric Baugh",
+		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
 		"description"=>"Includes usage and skill points in the main user editor view.",
 		"version"=>"2.0",
 		"category"=>"Administrative",

@@ -10,7 +10,7 @@ function topiary_getmoduleinfo(){
 	$info = array(
 	"name"=>"Topiary",
 	"version"=>"2.0",
-	"author"=>"`2Robert`0, Converted by Eric Baugh",
+	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"",
 	"description"=>"Something to see while in the Gardens",

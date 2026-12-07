@@ -5,7 +5,7 @@ function homenavs_getmoduleinfo(){
 	$info = array(
 		"name"=>"Home Navs",
 		"version"=>"2.0",
-		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
+		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",

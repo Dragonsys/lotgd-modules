@@ -4,7 +4,7 @@ function gardensounds_getmoduleinfo(){
 	$info = array(
 		"name"=>"Garden Sounds",
 		"version"=>"2.0",
-		"author"=>"WebPixie, Converted by Eric Baugh",
+		"author"=>"WebPixie<br>Converted by Eric Baugh",
 		"category"=>"Garden",
 		"download"=>"",
 		"settings"=>array(

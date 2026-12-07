@@ -7,7 +7,7 @@ function listspam_blocker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Spam blocker - list.php",
 		"version"=>"2.0",
-		"author"=>"Eric Stevens, Converted by Eric Baugh",
+		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 	);

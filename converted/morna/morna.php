@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function morna_getmoduleinfo(){
 	$info = array(
 		"name"=>"Morna, a Sandeman W'woman",
-		"author"=>"Coding by Silverfox, text & Sandeman race by Ann Wilson, Converted by Eric Baugh",
+		"author"=>"Coding by Silverfox, text & Sandeman race by Ann Wilson<br>Converted by Eric Baugh",
 		"version"=>"2.0",
 		"category"=>"Forest Specials",
 		"download"=>"",

@@ -7,7 +7,7 @@ require_once("lib/commentary.php");
 function streets_getmoduleinfo(){
 		$info = array(
 				"name"=>"Streets",
-				"author"=>"Radioactivebloke, Converted by Eric Baugh",
+				"author"=>"Radioactivebloke<br>Converted by Eric Baugh",
 				"version"=>"2.0",
 				"category"=>"Village",
 				"download"=>"",

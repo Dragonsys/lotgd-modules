@@ -13,7 +13,7 @@ function chains_getmoduleinfo(){
 	$info = array (
 		"name"=>"Chains from the Shades",
 		"version"=>"2.0",
-		"author"=>"Gary Hartzell, Converted by Eric Baugh",
+		"author"=>"Gary Hartzell<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"settings"=>array(

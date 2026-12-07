@@ -8,7 +8,7 @@ function bigredbutton_getmoduleinfo(){
 	$info = array(
 		"name"=>"Big Red Button",
 		"version"=>"1.0",
-		"author"=>"dying, Converted by Eric Baugh",
+		"author"=>"dying<br>Converted by Eric Baugh",
 		"category"=>"Joke",
 		"download"=>""
 	);

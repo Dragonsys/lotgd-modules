@@ -13,7 +13,7 @@ function holyman_getmoduleinfo(){
     $info = array(
         "name"=>"Holy Man",
         "version"=>"2.0",
-        "author"=>"Shannon Brown, Converted by Eric Baugh",
+        "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
         "download"=>"",
         "settings"=>array(

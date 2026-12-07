@@ -6,7 +6,7 @@ function dragonkills_getmoduleinfo()
 	$info = array(
 		"name"=>"DragonKill Display",
 		"version"=>"1.0",
-		"author"=>"Michael Tartre`2, modified by `@MarcTheSlayer`0, Converted by Eric Baugh",
+		"author"=>"Michael Tartre`2, modified by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>"",
 		"prefs"=>array(

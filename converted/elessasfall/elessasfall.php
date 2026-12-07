@@ -8,7 +8,7 @@ function elessasfall_getmoduleinfo()
 {
  $info = array(
   "name"=>"Elessas Waterfall",
-  "author"=>"`@Elessa, technical assistant: `4Oliver Brendel`0, Converted by Eric Baugh",
+  "author"=>"`@Elessa, technical assistant: `4Oliver Brendel`0<br>Converted by Eric Baugh",
   "version"=>"2.0",
   "category"=>"Forest Specials",
   "download"=>"",

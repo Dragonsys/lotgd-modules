@@ -8,7 +8,7 @@ function rspgnome_getmoduleinfo(){
 	$info = array(
 		"name"=>"The RSP gnome",
 		"version"=>"1.0",
-		"author"=>"Markus Wienhoefer, Converted by Eric Baugh",
+		"author"=>"Markus Wienhoefer<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"prefs"=>array(

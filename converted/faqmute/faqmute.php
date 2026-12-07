@@ -8,7 +8,7 @@ function faqmute_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Mute",
 		"version"=>"2.0",
-		"author"=>"Booger, Converted by Eric Baugh",
+		"author"=>"Booger<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"prefs"=>array(
