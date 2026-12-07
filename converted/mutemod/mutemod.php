@@ -40,7 +40,7 @@ function mutemod_button($op, $label, $id, $ret){
 	global $session;
 	$url = "runmodule.php?module=mutemod&op=".$op."&id=".(int)$id."&ret=".rawurlencode($ret);
 	$context = (string)$session['user']['acctid'].":".(int)$id.":".$op;
-	rawoutput(resurrection_content_form($url, "mutemod", $context, resurrection_presentation('inline-form'))
+	rawoutput(resurrection_content_form($url, "mutemod-".$op, $context, resurrection_presentation('inline-form'))
 		."<button class='button'>".htmlspecialchars(translate_inline($label), ENT_QUOTES, 'UTF-8')."</button></form> ");
 }
 
@@ -153,7 +153,7 @@ function mutemod_run(){
 		resurrection_refuse_page(405, "Use the buttons in the player's bio. Nothing was changed.", "Mute Moderation",
 			"Use the buttons in the player's bio. Nothing was changed.", ["Return to the bio", $bio]);
 	}
-	resurrection_consume_action("mutemod", (string)$session['user']['acctid'].":".$id.":".$op);
+	resurrection_consume_action("mutemod-".$op, (string)$session['user']['acctid'].":".$id.":".$op);
 	page_header("Mute Moderation");
 	mutemod_domute($id, $op);
 	addnav("Return");
