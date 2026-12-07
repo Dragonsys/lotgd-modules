@@ -34,8 +34,10 @@ Admins can change the date in the module's settings; the month and weekday names
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - `curMonth`, `curDay` and `curYear` had an empty default, which does not fit their `range`/`int` types; they now
-  default to 1. Because `get_module_setting()` returns that default, the install now checks the stored settings
-  directly, so a first install still picks a random date and a reinstall keeps the current one.
+  default to 1. The game stores those defaults before the module's install runs, so the install checks whether the
+  stored month name is empty (it has no default): a first install picks a random date and a reinstall keeps the current
+  one. (Checking `curMonth` instead, as the conversion first did, never fired, and the village showed "today is , 1 in
+  the year 1" until the first daily maintenance.)
 - The daily advance casts the stored day, month, year and weekday (and the limits) to integers: `++` on an empty
   string is deprecated in PHP 8.3 and comparisons on text are unreliable.
 - A village that supplies its own `calendar` text without a `schemas` entry no longer causes an undefined-key error.
