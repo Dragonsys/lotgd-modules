@@ -975,7 +975,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ❌ | [Soul Doodads](modules/souldoodad.md) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
 | ❌ | 🔴 | ❌ | [The Dark Den](modules/darkden.md) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. |
-| ❌ | 🟢 | 📋 | [The Graveyard Clock](modules/graveclock.md) | Meant to show dead players, in the graveyard description, how long until the next game day. |
+| ❌ | 🟢 | 🚧 | [The Graveyard Clock](modules/graveclock.md) | Meant to show dead players, in the graveyard description, how long until the next game day. |
 | ❌ | 🔴 | ❌ | [Tunnel](modules/tunnel.md) | Gives dead players another way out of the Shades: pay torments to climb Hades' tunnel, with a random outcome that may resurrect them, send them back, cost them favor, or make them fight a monster for their freedom. |
 
 ## Graveyard Specials
