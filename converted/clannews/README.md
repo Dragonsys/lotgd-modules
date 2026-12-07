@@ -1,0 +1,41 @@
+# Clan News
+
+`clannews.php` · **Category:** Clan · **Version:** 0.1 · **Author:** dying
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+In the clan hall, lists the most recent news entries (up to `maxevents`, 5 by default) about any current member of the
+player's clan, under "Recent News for <clan>", translated the same way as the daily news page.
+
+## Installing on Resurrection
+1. Copy `clannews.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'clannews'` to `resurrection_bundled_modules()` and
+   `'clannews' => '0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| maxevents | Maximum number of news events to display | range 0-25 | 5 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- The news query now binds the clan id and the limit as parameters (`?`) instead of concatenating them into the SQL;
+  the limit is cast to a non-negative integer.
+- Each news line's stored arguments are read with `\Resurrection\Security\NewsArguments::read()`, as Resurrection's
+  `news.php` does, instead of a bare `unserialize()`. A line whose arguments fail the game's checks is skipped, as the
+  news page skips it for players.
+- **Bug fix (doc Notes):** the loop stored each news item's arguments in the hook's `$args`, so the hook returned that
+  array instead of its own arguments. They now go in `$newsargs`; the hook returns its `$args` unchanged.
+- `$claninfo['clanname']` is read with `?? ''`.
+
+## Limits on Resurrection
+None known. The list keeps its original markup (`<ul type='square'>` and a small spacer table); neither is inline
+style.
+
+## Original
+The unconverted module and its documentation: [`modules/clannews.php`](../../modules/clannews.php),
+[`docs/modules/clannews.md`](../../docs/modules/clannews.md).
