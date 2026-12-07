@@ -440,7 +440,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Dragon PowerUp](modules/dragonup.md) | Replaces the Green Dragon with one of five named variants that have altered stats. |
+| ❌ | 🟢 | 🚧 | [Dragon PowerUp](modules/dragonup.md) | Replaces the Green Dragon with one of five named variants that have altered stats. |
 
 ## Dragon Expansion
 
