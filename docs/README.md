@@ -772,7 +772,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
 | ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
-| ❌ | 🟢 | 📋 | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
+| ❌ | 🟢 | 🚧 | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ❌ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. |
 | ❌ | 🟡 | ❌ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
