@@ -1,0 +1,38 @@
+# Stumble
+
+`stumble.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Jake Taft (Zanzaras)
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A one-page forest event with no choices: the player trips while stalking an evil-looking bunny, hits their head on a
+rock and loses a share of their maximum hitpoints. If that kills them they lose all their gold and remaining turns and
+a news line is posted; otherwise they find some gems in the grass (or, with the reward set to 0, just a laughing bunny).
+
+## Installing on Resurrection
+1. Copy `stumble.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'stumble'` to `resurrection_bundled_modules()` and
+   `'stumble' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| stumblereward | int | Number of gems a player can find | 1 |
+| stumbledamage | int | Percentage of max hitpoints lost on falling | 25 |
+
+No player preferences.
+
+## Changes from the original
+- Replaced the short open tag `<?` with `<?php` and added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- The two settings are read as integers, and the damage is rounded to an integer (it was a float, which would turn
+  the player's hitpoints into a float).
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/stumble.php`](../../modules/stumble.php),
+[`docs/modules/stumble.md`](../../docs/modules/stumble.md).
