@@ -1,0 +1,50 @@
+# Additional Bioinfos
+
+`additionalbioinfos.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Players can add extra details to their bio from their Preferences page: age, height, eye and hair colour (when the
+admin allows physical stats) and an extra block of text (when the admin allows it). They show in the bio once the
+player turns the display on. The Preferences page shows the character limit, and text over it is cut to the limit.
+
+## Installing on Resurrection
+1. Copy `additionalbioinfos.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'additionalbioinfos'` to `resurrection_bundled_modules()` and
+   `'additionalbioinfos' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| charlimit | Max characters of extra text | 400 |
+| physicalstats | Allow physical stats | Yes |
+| additional | Allow additional text | Yes |
+
+| Preference | Description | Default |
+|---|---|---|
+| user_showbioinfo | Show this info in the bio | 0 |
+| user_additionalbioinfo | Additional bio text (textarea) | (empty) |
+| user_age | Age, 0–120 (0 = not set) | 0 |
+| user_height | Height in cm, 80–215 (80 = not set) | 120 |
+| user_eyecolour | Eye colour (colour codes allowed) | (empty) |
+| user_haircolour | Hair colour (colour codes allowed) | (empty) |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The extra text is read as a string before `str_replace()`/`strlen()` (a player without it gave `null`, a PHP 8
+  deprecation), and `charlimit` is cast to an integer before the arithmetic.
+- The Preferences footer now writes the preference only when it cuts the text; before it wrote it on every view of
+  Preferences, with the same value. The result is the same.
+
+## Limits on Resurrection
+- A textarea preference holds at most 4096 bytes on Resurrection, so a `charlimit` above that has no effect (the
+  settings note says up to 65000).
+- The default height of 120 is above the "not set" value of 80, so a player who turns the display on shows
+  "Height: 120 cm" until they change it (as in 1.1.2).
+
+## Original
+The unconverted module and its documentation: [`modules/additionalbioinfos.php`](../../modules/additionalbioinfos.php),
+[`docs/modules/additionalbioinfos.md`](../../docs/modules/additionalbioinfos.md).
