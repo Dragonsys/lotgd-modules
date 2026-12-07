@@ -642,7 +642,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Duel of Honor](modules/duelofhonor.md) | A forest event where an offended young nobleman challenges the player to a duel. |
 | ❌ | 🟡 | ❌ | [Dwarf Pak](modules/dwarfpak.md) | Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. |
 | ❌ | 🔴 | ❌ | [Dwarven Fight](modules/dwarvenfight.md) | A forest event around a dwarven patrol. |
-| ❌ | 🟢 | 📋 | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
+| ❌ | 🟢 | 🚧 | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
 | ❌ | 🟢 | 📋 | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | 📋 | [Ent Grove](modules/entwoods.md) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
 | ❌ | 🟡 | ❌ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. |
