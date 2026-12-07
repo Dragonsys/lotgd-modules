@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function batteredshrine_getmoduleinfo(){
 	$info = array(
 		"name"=>"Battered Shrine",
-		"version"=>"1.1",
-		"author"=>"`2Robert",
+		"version"=>"2.0",
+		"author"=>"`2Robert`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+		"download"=>"",
 		"settings"=>array(
 			"Battered Shrine - Settings,title",
 			"gemcost"=>"Cost in gems to get a Squire?,range,1,25,1|1",

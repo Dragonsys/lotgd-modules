@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function sucreate_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser: Create a Character from the Grotto",
-		"version"=>"1.0",
-		"author"=>"Catscradler",
+		"version"=>"2.0",
+		"author"=>"Catscradler, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net",
+		"download"=>"",
 	);
 	return $info;
 }

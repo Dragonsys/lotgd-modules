@@ -4,10 +4,10 @@ require_once("lib/nltoappon.php");
 function aboutinfo_getmoduleinfo(){
 	$info = array(
 		"name"=>"About Page Server Info",
-		"author"=>"Chris Vorndran",
-		"version"=>"1.01",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=72",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"allow_anonymous"=>1,
 		"settings"=>array(

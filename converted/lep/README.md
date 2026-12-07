@@ -1,6 +1,6 @@
 # Leprechaun
 
-`lep.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** Robert, Converted by: Arune
+`lep.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, Converted by: Arune
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ default), and is written to the debug log. There are no choices and no daily lim
 ## Installing on Resurrection
 1. Copy `lep.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'lep'` to `resurrection_bundled_modules()` and
-   `'lep' => '1.3'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'lep' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ default), and is written to the debug log. There are no choices and no daily lim
 | maxgold | Maximum gold to steal, per player level | range 5-200 (step 5) | 25 |
 
 ## Changes from the original
+- Version raised from 1.3 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Removed the `<br>` from the author text (author text is shown escaped); it now reads "Robert, Converted by: Arune".

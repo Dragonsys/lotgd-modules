@@ -1,6 +1,6 @@
 # Find Gems II
 
-`findgem2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens Findgem
+`findgem2.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** Robert, updated version of Eric Stevens Findgem
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ texts (a pouch under a shrub, a sparkling stone, a wizard's stick, a corpse and 
 ## Installing on Resurrection
 1. Copy `findgem2.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findgem2'` to `resurrection_bundled_modules()` and
-   `'findgem2' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'findgem2' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it. It is meant to be used instead of the
    bundled `findgem` module; deactivate that one, or gem finds double.
@@ -20,6 +20,7 @@ texts (a pouch under a shrub, a sparkling stone, a wizard's stick, a corpse and 
 None.
 
 ## Changes from the original
+- Version raised from 2.0 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Robert, updated version of ...".
 

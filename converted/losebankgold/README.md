@@ -1,6 +1,6 @@
 # Lose Bank Gold
 
-`losebankgold.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
+`losebankgold.php` · **Category:** Forest Specials · **Version:** 4.0 · **Author:** DaveS
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Ye Olde Mail from "Bank Management" or directly in the event text, and the loss 
 ## Installing on Resurrection
 1. Copy `losebankgold.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'losebankgold'` to `resurrection_bundled_modules()` and
-   `'losebankgold' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'losebankgold' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ Ye Olde Mail from "Bank Management" or directly in the event text, and the loss 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 3.0 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - The settings are read as integers (`get_module_setting()` returns strings; an empty one would be a TypeError in
   PHP 8 arithmetic), and the gold lost is cast to an integer (`round()` and `e_rand()` return floats).

@@ -14,8 +14,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function critter_getmoduleinfo(){
 	$info = array(
 		"name"=>"Critter",
-		"version"=>"0.3",
-		"author"=>"Rowne-Wuff Mastaile",
+		"version"=>"1.0",
+		"author"=>"Rowne-Wuff Mastaile, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 	        "settings"=>array(
                         "Critter Encounter Module Settings,title",

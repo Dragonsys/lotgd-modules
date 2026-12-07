@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function thunderstorm_getmoduleinfo(){
 	$info = array(
 	"name"=>"Thunder Storm",
-	"version"=>"1.1",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=568",
+	"download"=>"",
 	"settings"=>array(
 		"Thunder Storm Settings,title",
 		"minloss"=>"Minimum turns to lose if catch a cold,range,1,10,1|1",

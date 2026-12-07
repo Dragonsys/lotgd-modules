@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function specialtyinclusion_getmoduleinfo(){
 	$info = array(
 		"name"=>"Specialtyinclusion for v1.11",
-		"author"=>"Christian Rutsch",
+		"author"=>"Christian Rutsch, Converted by Eric Baugh",
 		"description"=>"Includes usage and skill points in the main user editor view.",
-		"version"=>"1.0",
+		"version"=>"2.0",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1260",
+		"download"=>"",
 	);
 	return $info;
 }

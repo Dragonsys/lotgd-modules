@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hitcount_getmoduleinfo(){
 	$info = array(
 		"name"=>"Hit Counter",
-		"author"=>"Chris Vorndran",
-		"version"=>"0.4",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"1.0",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=75",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will display a small hitcounter on the Index Page.",
 		"settings"=>array(

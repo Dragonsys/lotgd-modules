@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lockdown_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lockdown",
-		"author"=>"Chris Vorndran",
-		"version"=>"0.16",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"1.0",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=57",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Places a user in the Graveyard, if they try to access the village, a person's bio or the Grotto. Made to have fun with Brendan.",
 		"prefs"=>array(

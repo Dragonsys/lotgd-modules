@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gravegold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Grave Gold",
-		"version"=>"1.0",
-		"author"=>"`^Harry Balzitch",
+		"version"=>"2.0",
+		"author"=>"`^Harry Balzitch`0, Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
-		"download"=>"http://dragonprime.net/users/Harry%20B/gravegold.zip",
+		"download"=>"",
 	);
 	return $info;
 }

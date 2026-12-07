@@ -1,6 +1,6 @@
 # Farmie Help
 
-`farmiehelp.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Enhas
+`farmiehelp.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Enhas
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ by a set percentage (10% each by default). It works in training fights, and in P
 ## Installing on Resurrection
 1. Copy `farmiehelp.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'farmiehelp'` to `resurrection_bundled_modules()` and
-   `'farmiehelp' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'farmiehelp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ by a set percentage (10% each by default). It works in training fights, and in P
 | pvpapply | Will players also get the help in PvP fights (bool) | 0 |
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - Cast the settings to integers before comparing and dividing, and pass `allowinpvp` as 0 or 1, which Resurrection's
   buff check accepts.

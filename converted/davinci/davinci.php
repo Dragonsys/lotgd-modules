@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function davinci_getmoduleinfo(){
 	$info = array(
 		"name"=>"DaVinci the Painter",
-		"version"=>"1.02",
-		"author"=>"Enhas",
+		"version"=>"2.0",
+		"author"=>"Enhas, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-            "download"=>"http://dragonprime.net/users/Enhas/davinci.txt",
+            "download"=>"",
             "settings"=>array(
 		"DaVinci the Painter Settings,title",
             "maxgold"=>"Maximum amount of gold DaVinci can pay,int|2000",

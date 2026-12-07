@@ -10,10 +10,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oldbridge_getmoduleinfo(){
 	$info = array(
 	"name"=>"Old Bridge",
-	"version"=>"1.1",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/robert/oldbridge_098.zip",
+	"download"=>"",
 	);
 	return $info;
 }

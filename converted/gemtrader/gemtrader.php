@@ -6,10 +6,10 @@ require_once("lib/http.php");
 function gemtrader_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Gem Trader",
-		"version"=>"1.1",
-		"author"=>"Gary Hartzell",
+		"version"=>"2.0",
+		"author"=>"Gary Hartzell, Converted by Eric Baugh",
 		"category"=>"Village Specials",
-"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1015",
+"download"=>"",
 "settings"=>array(
 	"gt_name"=>"What is the gem trader's name?,text|Don",
 	"max_times"=>"How many times maximum will the gem trader visit?,range,1,5",

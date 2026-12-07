@@ -1,6 +1,6 @@
 # Mushroom Strength
 
-`mushstrength.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+`mushstrength.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ The attack change lasts until the next dragon kill. It is the original of the la
 ## Installing on Resurrection
 1. Copy `mushstrength.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'mushstrength'` to `resurrection_bundled_modules()` and
-   `'mushstrength' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'mushstrength' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ The attack change lasts until the next dragon kill. It is the original of the la
 None.
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The bad bite lowers attack only while it is above 0, because `attack` is an unsigned column on strict MariaDB (a
   negative value would stop the page). 1.1.2 on non-strict MySQL stored 0 in that case anyway.

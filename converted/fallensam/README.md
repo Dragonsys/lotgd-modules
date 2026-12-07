@@ -1,6 +1,6 @@
 # Fallen Samurai
 
-`fallensam.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`fallensam.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ between level × `mingold` and level × `maxgold` gold (10 to 100 per level with
 ## Installing on Resurrection
 1. Copy `fallensam.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'fallensam'` to `resurrection_bundled_modules()` and
-   `'fallensam' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'fallensam' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ between level × `mingold` and level × `maxgold` gold (10 to 100 per level with
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; line endings normalised to LF.
 - The settings are read as integers, and the gold found is cast to an integer (`e_rand()` can return a float).
 - The slider ranges were 100–200 and 500–1000, which the defaults (10 and 100) lie outside. Resurrection refuses a

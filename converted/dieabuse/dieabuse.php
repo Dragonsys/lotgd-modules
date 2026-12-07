@@ -6,10 +6,10 @@ This script save the amount of turns that the user has when they die and sets th
 function dieabuse_getmoduleinfo(){
 	$info = array(
 		"name"=>"Resurrection Abuse Protection",
-		"author"=>"Michael Tartre",
-		"version"=>"1.0",
+		"author"=>"Michael Tartre, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/users/SpiritOfFire/dieabuse.zip",
+		"download"=>"",
 		"settings"=>array(
 			"Resurrection Abuse Settings, title",
 			"penalty"=>"What is the penalty in Forest Fights for a resurrection,int|6"

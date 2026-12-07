@@ -1,6 +1,6 @@
 # Random Forest Healer
 
-`forestheal.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Joshua Ecklund
+`forestheal.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Joshua Ecklund
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ maximum; a player already at full health loses a forest fight instead.
 ## Installing on Resurrection
 1. Copy `forestheal.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'forestheal'` to `resurrection_bundled_modules()` and
-   `'forestheal' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'forestheal' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ maximum; a player already at full health loses a forest fight instead.
 | percenthurt | Chance to get hurt (0–100) | 10 |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The `percenthurt` setting is read as an integer before it is compared.
 - The forest fight lost at full health is taken only if the player has one. Turns are an unsigned column: 1.1.2 on a

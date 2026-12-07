@@ -10,9 +10,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function travelers_getmoduleinfo(){
 	$info = array(
 	"name"=>"Travelers",
-	"version"=>"1.2",
-	"author"=>"`2Robert `7- Converted by: Arune",
-	"download"=>"http://dragonprime.net/users/robert/travelers098.zip",
+	"version"=>"2.0",
+	"author"=>"`2Robert `7- Converted by: Arune`0, Converted by Eric Baugh",
+	"download"=>"",
 	"category"=>"Forest Specials",
 	);
 	return $info;

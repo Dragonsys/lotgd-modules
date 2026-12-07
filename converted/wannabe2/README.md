@@ -1,6 +1,6 @@
 # Wannabe Knight II
 
-`wannabe2.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`wannabe2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ No combat screen is involved; every outcome is told in text.
 ## Installing on Resurrection
 1. Copy `wannabe2.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'wannabe2'` to `resurrection_bundled_modules()` and
-   `'wannabe2' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'wannabe2' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ No combat screen is involved; every outcome is told in text.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix:** the chase took the turn with `$session[user][turns]--` (bare-word keys, a fatal error in PHP 8, so

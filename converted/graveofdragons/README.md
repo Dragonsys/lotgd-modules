@@ -1,6 +1,6 @@
 # Grave of Dragons
 
-`graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Nightwind
+`graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Nightwind
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ two gems from a skull's eye sockets, or nothing.
 ## Installing on Resurrection
 1. Copy `graveofdragons.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'graveofdragons'` to `resurrection_bundled_modules()` and
-   `'graveofdragons' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'graveofdragons' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ two gems from a skull's eye sockets, or nothing.
 | lethality | Percent of soul points the beast takes (the altar's favour is this + 10) | range 10-100, step 10 | 50 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast every setting to an integer before `e_rand()` or arithmetic (an empty string is a TypeError in PHP 8), and the

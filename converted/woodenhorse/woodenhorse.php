@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function woodenhorse_getmoduleinfo(){
 	$info = array(
 	"name"=>"Wooden Horse",
-	"version"=>"1.0",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Gardens",
-	"download"=>"http://dragonprime.net/users/robert/woodenhorse098.zip",
+	"download"=>"",
 	);
 	return $info;
 }

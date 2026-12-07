@@ -1,6 +1,6 @@
 # Violet Pond
 
-`violetpond.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`violetpond.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ dipping in a pond, is caught peeking from behind a tree, and loses 1 charm. The 
 ## Installing on Resurrection
 1. Copy `violetpond.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'violetpond'` to `resurrection_bundled_modules()` and
-   `'violetpond' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'violetpond' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ dipping in a pond, is caught peeking from behind a tree, and loses 1 charm. The 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix:** `$session[user][sex]` and `$session[user][charm]` used bare words as array keys, which is a fatal

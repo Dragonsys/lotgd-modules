@@ -1,6 +1,6 @@
 # Moons
 
-`moons.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
+`moons.php` · **Category:** General · **Version:** 2.0 · **Author:** JT Traub
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ hook it fires, or read its settings.
 ## Installing on Resurrection
 1. Copy `moons.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'moons'` to `resurrection_bundled_modules()` and
-   `'moons' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'moons' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -34,6 +34,7 @@ hook it fires, or read its settings.
 | moon3place | Place in cycle (1–60) | random on install |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The three `moonNplace` settings had an empty default, which does not fit their `range` type; the default is now 1.
   So that install still places each moon at a random point in its cycle, it now checks whether a place is stored

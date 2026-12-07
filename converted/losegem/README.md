@@ -1,6 +1,6 @@
 # Lose Gems
 
-`losegem.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Hatfield - Arune, modified by DaveS
+`losegem.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kevin Hatfield - Arune, modified by DaveS
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ has). The text says whether nothing, one gem, several or all of them were lost, 
 ## Installing on Resurrection
 1. Copy `losegem.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'losegem'` to `resurrection_bundled_modules()` and
-   `'losegem' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'losegem' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ has). The text says whether nothing, one gem, several or all of them were lost, 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - The settings are read as integers, and the percentage loss is cast to an integer (`round()` returns a float).
 - The gem count is kept at 0 or more when the loss is taken (`gems` is unsigned on strict MariaDB). The loss could not

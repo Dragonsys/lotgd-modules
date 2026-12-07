@@ -1,6 +1,6 @@
 # Acid Dragon
 
-`aciddragon.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+`aciddragon.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ dragon kills have a limit of 0.
 ## Installing on Resurrection
 1. Copy `aciddragon.php` and the `aciddragon/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'aciddragon'` to `resurrection_bundled_modules()` and
-   `'aciddragon' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'aciddragon' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ dragon kills have a limit of 0.
 | acidchance | Percent chance the dragon spits acid when the player is over the limit (int) | 25 |
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Cast the three settings to integers where they are used in arithmetic and comparisons (a blank setting would be a
   TypeError in PHP 8), and the charm loss to an integer (it came from `ceil()`, a float).

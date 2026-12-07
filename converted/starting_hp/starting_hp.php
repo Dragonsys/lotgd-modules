@@ -5,10 +5,10 @@ require_once("lib/http.php");
 function starting_hp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Starting HP",
-		"version"=>"1.0",
-		"author"=>"Gary Hartzell, Special Thanks to Dave S and Shadow Raven",
+		"version"=>"2.0",
+		"author"=>"Gary Hartzell, Special Thanks to Dave S and Shadow Raven, Converted by Eric Baugh",
 		"category"=>"Administrative",
-"download"=>"http://www.legendarydragons.com/files/starting_hp1.0.zip",
+"download"=>"",
 "settings"=>array(
 	"perdk"=>"What is the max amount of HP a player can start with (per dk)?,int|-1",
 	"set to -1 for no limit,note",

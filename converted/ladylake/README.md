@@ -1,6 +1,6 @@
 # LadyLake
 
-`ladylake.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Excalibur & Strider of OGSI / Legendgard
+`ladylake.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Excalibur & Strider of OGSI / Legendgard
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ faeries. Leaving costs a forest fight.
 ## Installing on Resurrection
 1. Copy `ladylake.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'ladylake'` to `resurrection_bundled_modules()` and
-   `'ladylake' => '1.03'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'ladylake' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ faeries. Leaving costs a forest fight.
 None.
 
 ## Changes from the original
+- Version raised from 1.03 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the `<br>` from the author text (author text is shown escaped).
 - The forest fight a coin toss costs (with or without gold) never takes turns below 0: `turns` is unsigned and strict

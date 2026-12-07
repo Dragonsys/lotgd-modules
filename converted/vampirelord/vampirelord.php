@@ -5,10 +5,10 @@ function vampirelord_getmoduleinfo(){
 
 return (array(
 	"name"=>"Vampire Lord",
-	"author"=>"genmac",
-	"version"=>"1.0",
+	"author"=>"genmac, Converted by Eric Baugh",
+	"version"=>"2.0",
 	"category"=>"Forest Specials",
-	"download"=>"http://dualtranslations.org/files/vampirelord.zip"
+	"download"=>""
 	));
 
 }

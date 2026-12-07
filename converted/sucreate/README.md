@@ -1,6 +1,6 @@
 # Superuser: Create a Character from the Grotto
 
-`sucreate.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
+`sucreate.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Catscradler
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ meant for invite-only games, together with `nocreate` from the same archive.
 ## Installing on Resurrection
 1. Copy `sucreate.php` and the `sucreate/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'sucreate'` to `resurrection_bundled_modules()` and
-   `'sucreate' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'sucreate' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ meant for invite-only games, together with `nocreate` from the same archive.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - `$session['loggedin']` is read with `empty()` so a missing key cannot raise a warning.

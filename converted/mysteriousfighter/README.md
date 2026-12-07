@@ -1,6 +1,6 @@
 # mysteriousfighter
 
-`mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 0.85 · **Author:** ThriceBornPhoenix
+`mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ThriceBornPhoenix
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ runs past and nothing happens.
 ## Installing on Resurrection
 1. Copy `mysteriousfighter.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'mysteriousfighter'` to `resurrection_bundled_modules()` and
-   `'mysteriousfighter' => '0.85'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'mysteriousfighter' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ runs past and nothing happens.
 None.
 
 ## Changes from the original
+- Version raised from 0.85 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The experience bonus (x1.04) and the halved hitpoints are rounded to integers (they were floats; 1.1.2's MySQL
   rounded them when saving, which is what the rounding now does).

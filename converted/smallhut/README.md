@@ -1,6 +1,6 @@
 # Small Hut
 
-`smallhut.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`smallhut.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ heals `minhp`, a random `minhp`-`maxhp`, all hitpoints, or nothing. A player at 
 ## Installing on Resurrection
 1. Copy `smallhut.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'smallhut'` to `resurrection_bundled_modules()` and
-   `'smallhut' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'smallhut' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ heals `minhp`, a random `minhp`-`maxhp`, all hitpoints, or nothing. A player at 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - `minhp` and `maxhp` are read as integers, and the random gain is cast to an integer (`e_rand()` returns a float when
   both ends are equal).

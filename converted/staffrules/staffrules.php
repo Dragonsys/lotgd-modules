@@ -6,11 +6,11 @@ function staffrules_getmoduleinfo(){
 	$info = array(
 
 		"name"=>"Staff Rules",
-                "author"=>"Christopher King",
-                "version"=>"1.1",
+                "author"=>"Christopher King, Converted by Eric Baugh",
+                "version"=>"2.0",
                 "category"=>"Rule Modules",
-                                "download"=>"http://dragonprime.net/users/Freeze/staffrules.zip",
-                "download"=>"Nope",
+                                "download"=>"",
+                "download"=>"",
                 "settings"=>array(
                          "Rules,title",
                          "Rule"=>"Add Rule 1,textarea|",

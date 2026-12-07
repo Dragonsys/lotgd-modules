@@ -1,6 +1,6 @@
 # Samurai
 
-`samurai.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`samurai.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ experience). At level 15 or higher the player trains the Samurai instead and is 
 ## Installing on Resurrection
 1. Copy `samurai.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'samurai'` to `resurrection_bundled_modules()` and
-   `'samurai' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'samurai' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ experience). At level 15 or higher the player trains the Samurai instead and is 
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 
 ## Limits on Resurrection

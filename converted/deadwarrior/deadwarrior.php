@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function deadwarrior_getmoduleinfo(){
 	$info = array(
 	"name"=>"Dead Warrior",
-	"version"=>"1.0",
-	"author"=>"`6Harry Balzitch",
+	"version"=>"2.0",
+	"author"=>"`6Harry Balzitch`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/Harry%20B/deadwarrior.zip",
+	"download"=>"",
 	"settings"=>array(
 	"Dead Warrior Settings,title",
 	"mingold"=>"Minimum gold to find,range,10,50,5|10",

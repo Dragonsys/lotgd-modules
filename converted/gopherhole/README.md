@@ -1,6 +1,6 @@
 # Gopher Hole
 
-`gopherhole.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`gopherhole.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry Balzitch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ the debug log.
 ## Installing on Resurrection
 1. Copy `gopherhole.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gopherhole'` to `resurrection_bundled_modules()` and
-   `'gopherhole' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gopherhole' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ the debug log.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The settings are read as integers and the gold found is cast to an integer (`get_module_setting()` returns a string;
   `e_rand()` can return a float).

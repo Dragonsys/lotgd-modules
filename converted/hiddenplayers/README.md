@@ -1,6 +1,6 @@
 # Hidden Players
 
-`hiddenplayers.php` · **Category:** Administrative · **Version:** 20050509 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
+`hiddenplayers.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ whose `hidden` preference is set. Admins mark accounts as hidden in the Accounts
 ## Installing on Resurrection
 1. Copy `hiddenplayers.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'hiddenplayers'` to `resurrection_bundled_modules()` and
-   `'hiddenplayers' => '20050509'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'hiddenplayers' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ None.
 | hidden | Is user hidden? (bool) | 0 |
 
 ## Changes from the original
+- Version raised from 20050509 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php`, added the entry guard and removed the closing `?>`.
 - Removed `define("ALLOW_ANONYMOUS", true)` from the hook: it did nothing useful, and on a page that already defines
   the constant (the home page does) it raised a warning, which is fatal on Resurrection.

@@ -1,6 +1,6 @@
 # Geisha Girls
 
-`geisha.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`geisha.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ amount between level x `mingold` and level x `maxgold`. There is no downside.
 ## Installing on Resurrection
 1. Copy `geisha.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'geisha'` to `resurrection_bundled_modules()` and
-   `'geisha' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'geisha' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ amount between level x `mingold` and level x `maxgold`. There is no downside.
 | maxgold | Maximum gold, multiplied by level (100–1000; was 800–1000) | 100 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The settings are read as integers, and the gold found is cast to an integer (`e_rand()` returns a float when the
   minimum and maximum are equal, which they are with the default settings).

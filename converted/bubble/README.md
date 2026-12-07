@@ -1,6 +1,6 @@
 # Bubble
 
-`bubble.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kalazaar
+`bubble.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kalazaar
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ returns the player to the forest.
 ## Installing on Resurrection
 1. Copy `bubble.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'bubble'` to `resurrection_bundled_modules()` and
-   `'bubble' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'bubble' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ returns the player to the forest.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Renamed the module info key `ver` to `version` (Resurrection needs a version).

@@ -1,6 +1,6 @@
 # Chains from the Shades
 
-`chains.php` · **Category:** General · **Version:** 1.0 · **Author:** Gary Hartzell
+`chains.php` · **Category:** General · **Version:** 2.0 · **Author:** Gary Hartzell
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their atta
 ## Installing on Resurrection
 1. Copy `chains.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'chains'` to `resurrection_bundled_modules()` and
-   `'chains' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'chains' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their atta
 | roundsinchains | Rounds the chains last | (none; set it after installing) |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - `chance` and `roundsinchains` are cast to integers.
 - **Behaviour fix:** Resurrection refuses a buff whose rounds are not -1 or 1 to 100000, and the new day page would

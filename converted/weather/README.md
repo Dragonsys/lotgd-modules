@@ -1,6 +1,6 @@
 # Weather
 
-`weather.php` · **Category:** General · **Version:** 2.5 · **Author:** Talisman
+`weather.php` · **Category:** General · **Version:** 3.0 · **Author:** Talisman
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ weather instead. The Shades show the Shades condition.
 ## Installing on Resurrection
 1. Copy `weather.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'weather'` to `resurrection_bundled_modules()` and
-   `'weather' => '2.5'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'weather' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -39,6 +39,7 @@ weather instead. The Shades show the Shades condition.
 | gotfight | Received extra torment today (stores the counter value seen) | int | 0 |
 
 ## Changes from the original
+- Version raised from 2.5 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - `microloc` was a `location` setting, which Resurrection refuses (the module could not be configured); it is now a

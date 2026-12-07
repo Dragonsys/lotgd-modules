@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function losegold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Gold",
-		"version"=>"1.0",
-		"author"=>"Kevin Hatfield - Arune",
+		"version"=>"2.0",
+		"author"=>"Kevin Hatfield - Arune, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/khatfield/losegold98.zip",
+		"download"=>"",
 );
 	return $info;
 }

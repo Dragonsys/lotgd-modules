@@ -1,6 +1,6 @@
 # Random Events
 
-`rvent.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`rvent.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ neutral.
 ## Installing on Resurrection
 1. Copy `rvent.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'rvent'` to `resurrection_bundled_modules()` and
-   `'rvent' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'rvent' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ neutral.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - `$alignment`, `$good` and `$evil` were undefined when the alignment module is not active (an undefined variable is
   fatal on Resurrection). They now start at 0, which keeps every player neutral, as the original's comparisons of

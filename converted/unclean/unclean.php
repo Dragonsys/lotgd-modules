@@ -15,9 +15,9 @@ function unclean_getmoduleinfo()
 	$info = array(
 		"name"=>"Unclean Commentary Tracker",
 		"category"=>"Administrative",
-		"author"=>"dying",
-		"version"=> "0.23",
-		"download"=>"core_module",
+		"author"=>"dying, Converted by Eric Baugh",
+		"version"=> "1.0",
+		"download"=>"",
 		"settings"=> array(
 			"Unclean Commentary Settings, title",
 			"hidenav"=>"Hide nav to clear most recent comment,bool|0",

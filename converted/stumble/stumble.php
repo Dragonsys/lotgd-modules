@@ -35,10 +35,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function stumble_getmoduleinfo()
          {$info = array(
                   "name"=>"Stumble",
-                  "author"=>"Jake Taft (Zanzaras)",
-                  "version"=>"1.4",
+                  "author"=>"Jake Taft (Zanzaras), Converted by Eric Baugh",
+                  "version"=>"2.0",
                   "category"=>"Forest Specials",
-                  "download"=>"http://www.dragonprime.net/users/Zanzaras/Stumble%20Module.zip",
+                  "download"=>"",
                   "description"=>"The players trip and, if they survive, find a gem(s).",
                   "vertxtloc"=>"http://www.dragonprime.net/users/Zanzaras/",
                   "settings"=>array("Stumble - Settings,title",

@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function death_getmoduleinfo(){
 	$info = array(
 		"name"=>"Death",
-		"version"=>"1.0",
-		"author"=>"Night",
+		"version"=>"2.0",
+		"author"=>"Night, Converted by Eric Baugh",
 		"category"=>"Event",
 		"download"=>"",
 	);

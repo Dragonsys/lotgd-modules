@@ -1,6 +1,6 @@
 # Lu-Tze, History Monk
 
-`lutze.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kai Borschinsky
+`lutze.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kai Borschinsky
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Rules. Every take or give is announced in the daily news as "an urgent time adju
 ## Installing on Resurrection
 1. Copy `lutze.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'lutze'` to `resurrection_bundled_modules()` and
-   `'lutze' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'lutze' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ Rules. Every take or give is announced in the daily news as "an urgent time adju
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - The two pool settings are read as integers (`get_module_setting()` returns strings), and every amount rolled with
   `e_rand()` (turns and experience taken or given) is cast to an integer, since `e_rand()` returns a float when its

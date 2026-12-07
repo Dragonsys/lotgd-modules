@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function buttercup_getmoduleinfo(){
 	$info = array(
 	"name"=>"Butter Cup",
-	"version"=>"1.2",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+	"download"=>"",
 	);
 	return $info;
 }

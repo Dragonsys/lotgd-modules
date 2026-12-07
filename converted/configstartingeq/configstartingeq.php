@@ -12,10 +12,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function configstartingeq_getmoduleinfo(){
 	$info = array(
 		"name"=>"Configure Starting Equipment",
-		"version"=>"1.0",
-		"author"=>"Torne",
+		"version"=>"2.0",
+		"author"=>"Torne, Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/users/Torne/configstartingeq.zip",
+		"download"=>"",
 		"description"=>"Allow the starting equipment to be changed from the usual Fists and T-Shirt",
 		"settings"=>array(
 			"Starting Equipment Settings,title",

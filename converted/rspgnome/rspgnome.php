@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rspgnome_getmoduleinfo(){
 	$info = array(
 		"name"=>"The RSP gnome",
-		"version"=>"0.9",
-		"author"=>"Markus Wienhoefer",
+		"version"=>"1.0",
+		"author"=>"Markus Wienhoefer, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"core_module",
+		"download"=>"",
 		"prefs"=>array(
 			"playerpoints"=>"Player points at start of game,int|0",
 			"gnomepoints"=>"Gnome points at start of game,int|0",

@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function finddp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Donation Points",
-		"version"=>"1.0",
-		"author"=>"Daniel Kalchev",
+		"version"=>"2.0",
+		"author"=>"Daniel Kalchev, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
                 "settings"=>array(

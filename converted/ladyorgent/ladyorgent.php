@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function ladyorgent_getmoduleinfo(){
     $info = array(
         "name"=>"Lady or Gentleman",
-        "version"=>"1.0",
-        "author"=>"Qwyxzl",
+        "version"=>"2.0",
+        "author"=>"Qwyxzl, Converted by Eric Baugh",
         "category"=>"Village Specials",
-        "download"=>"http://www.geocities.com/qwyxzl/ladyorgent.zip",
+        "download"=>"",
         "settings"=>array(
         	"Lady or Gentleman - Settings,title",
         	"dkmin"=>"At what dk does the chance for lady or gent to drop item appear?,int|0",

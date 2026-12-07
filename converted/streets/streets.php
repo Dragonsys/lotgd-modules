@@ -7,8 +7,8 @@ require_once("lib/commentary.php");
 function streets_getmoduleinfo(){
 		$info = array(
 				"name"=>"Streets",
-				"author"=>"Radioactivebloke",
-				"version"=>"1.0",
+				"author"=>"Radioactivebloke, Converted by Eric Baugh",
+				"version"=>"2.0",
 				"category"=>"Village",
 				"download"=>"",
 				"description"=>"A street add-on to reduce the crowding in the village.",

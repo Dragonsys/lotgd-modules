@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function wellenutorf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Well of Enutorf",
-		"version"=>"1.31",
-		"author"=>"Enhas",
+		"version"=>"2.0",
+		"author"=>"Enhas, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-            "download"=>"http://dragonprime.net/users/Enhas/wellenutorf.txt",
+            "download"=>"",
             "settings"=>array(
 		"Well of Enutorf Settings,title",
             "buff1"=>"Does the Happiness Vibes buff survive newday,bool|0",

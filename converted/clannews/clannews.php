@@ -8,9 +8,9 @@ function clannews_getmoduleinfo()
 	$info = array(
 		"name"=>"Clan News",
 		"category"=>"Clan",
-		"author"=>"dying",
-		"version"=> "0.1",
-		"download"=>"core_module",
+		"author"=>"dying, Converted by Eric Baugh",
+		"version"=> "1.0",
+		"download"=>"",
 		"settings"=> array(
 			"Clan News Settings, title",
 			"maxevents"=>"Maximum number of news events to display,range,0,25,1|5"

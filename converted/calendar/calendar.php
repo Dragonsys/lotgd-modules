@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function calendar_getmoduleinfo(){
 	$info = array(
 		"name"=>"Calendar",
-		"author"=>"JT Traub",
-		"version"=>"1.0",
+		"author"=>"JT Traub, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"General",
-		"download"=>"core_module",
+		"download"=>"",
 		"settings"=>array(
 			"Calendar Settings,title",
 			"monthsperyear"=>"How many months per year,range,1,15,1|13",

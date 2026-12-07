@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bluspring_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bluspring's Encounter",
-		"author"=>"Chris Vorndran",
-		"version"=>"1.0",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=84",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows a player to best Bluspring and win the chance to challenge their master again.",
 		"settings"=>array(

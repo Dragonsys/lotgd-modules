@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addimages_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add Images",
-		"version"=>"1.13",
-		"author"=>"`#Lonny Luberts",
+		"version"=>"2.0",
+		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"http://www.pqcomp.com/modules/mydownloads/visit.php?cid=3&lid=29",
+		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"settings"=>array(
 			"Add Images Module Settings,title",

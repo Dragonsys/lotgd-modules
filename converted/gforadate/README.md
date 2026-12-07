@@ -1,6 +1,6 @@
 # Gift for a Date
 
-`gforadate.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`gforadate.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ gift once on 10 May each year (the author's birthday); that is built into the co
 ## Installing on Resurrection
 1. Copy `gforadate.php` and the `gforadate/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gforadate'` to `resurrection_bundled_modules()` and
-   `'gforadate' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gforadate' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ gift once on 10 May each year (the author's birthday); that is built into the co
 | reward | Got the gem reward | No |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The `date` setting used the `dayrange` type (a date picker), which Resurrection refuses, so the module could not be
   configured. It is now a text setting of up to 19 characters; type the date as `YYYY-MM-DD HH:MM:SS`

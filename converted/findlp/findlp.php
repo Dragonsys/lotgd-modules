@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findlp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Lodge Points",
-		"version"=>"1.0",
-		"author"=>"umk, based on Find Gold by Eric Stevens",
+		"version"=>"2.0",
+		"author"=>"umk, based on Find Gold by Eric Stevens, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/umk/findlp.zip",
+		"download"=>"",
 		"settings"=>array(
 			"Find Lodge Points Event Settings,title",
 			"minlpoints"=>"Minimum lodge points to find,range,0,100,1|10",

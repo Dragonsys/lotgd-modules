@@ -1,6 +1,6 @@
 # Specialtyinclusion for v1.11
 
-`specialtyinclusion.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
+`specialtyinclusion.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Christian Rutsch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ values are shown read-only (see below).
 ## Installing on Resurrection
 1. Copy `specialtyinclusion.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'specialtyinclusion'` to `resurrection_bundled_modules()` and
-   `'specialtyinclusion' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'specialtyinclusion' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ values are shown read-only (see below).
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - **Behaviour change:** the specialty fields are now `viewonly` and the code that saved posted `specialty-<module>-<pref>`

@@ -1,6 +1,6 @@
 # Dragon PowerUp
 
-`dragonup.php` · **Category:** Dragon · **Version:** 1.1 · **Author:** Kevin Hatfield changes by Oliver Brendel
+`dragonup.php` · **Category:** Dragon · **Version:** 2.0 · **Author:** Kevin Hatfield changes by Oliver Brendel
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ told "It's not the Green Dragon... it is the X", and the choice is written to th
 ## Installing on Resurrection
 1. Copy `dragonup.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'dragonup'` to `resurrection_bundled_modules()` and
-   `'dragonup' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'dragonup' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -31,6 +31,7 @@ told "It's not the Green Dragon... it is the X", and the choice is written to th
 | dragonfivew | Dragon #5 weapon (labelled "Name") | text | Diseased Breath |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Removed the HTML link from the author text (author text is shown escaped).

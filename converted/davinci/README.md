@@ -1,6 +1,6 @@
 # DaVinci the Painter
 
-`davinci.php` · **Category:** Forest Specials · **Version:** 1.02 · **Author:** Enhas
+`davinci.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Enhas
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ Refusing does nothing.
 ## Installing on Resurrection
 1. Copy `davinci.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'davinci'` to `resurrection_bundled_modules()` and
-   `'davinci' => '1.02'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'davinci' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ Refusing does nothing.
 | maxfflost | Maximum forest fights the player can lose | range 1-3 | 2 |
 
 ## Changes from the original
+- Version raised from 1.02 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast both settings to integers (settings are strings).

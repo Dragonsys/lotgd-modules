@@ -5,10 +5,10 @@ function dragonkills_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"DragonKill Display",
-		"version"=>"0.3",
-		"author"=>"Michael Tartre`2, modified by `@MarcTheSlayer",
+		"version"=>"1.0",
+		"author"=>"Michael Tartre`2, modified by `@MarcTheSlayer`0, Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;catd=19",
+		"download"=>"",
 		"prefs"=>array(
 			"Show DragonKills,title",
 			"user_showdks"=>"Do you wish for DKs to be shown,bool|0",

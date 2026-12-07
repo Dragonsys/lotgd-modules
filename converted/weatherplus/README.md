@@ -1,6 +1,6 @@
 # Weather Plus
 
-`weatherplus.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer
+`weatherplus.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Lightbringer
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ turns lost to a time stasis. Leaving it alone does nothing.
 ## Installing on Resurrection
 1. Copy `weatherplus.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'weatherplus'` to `resurrection_bundled_modules()` and
-   `'weatherplus' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'weatherplus' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ turns lost to a time stasis. Leaving it alone does nothing.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - Removed the `<br>` from the `credits` text (module info is shown escaped); it now reads "Based on Stonehenge by

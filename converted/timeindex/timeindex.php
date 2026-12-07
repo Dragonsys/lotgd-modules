@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function timeindex_getmoduleinfo(){
 	$info = array(
 		"name"=>"Date Display on Index",
-		"author"=>"Chris Vorndran",
-		"version"=>"0.11",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"1.0",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=81",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module displays the current date on the Index Page. Selectable Color.",
 		"settings"=>array(

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dkdonationreward_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donation points for DKs",
-		"version"=>"1.0",
-		"author"=>"Qwyxzl",
+		"version"=>"2.0",
+		"author"=>"Qwyxzl, Converted by Eric Baugh",
 		"category"=>"Rewards",
-		"download"=>"http://www.geocities.com/qwyxzl/dkdonationreward.zip",
+		"download"=>"",
 		"settings"=>array(
 			"Donation points for DKs - Settings,title",
 			"note"=>"This module simply divides a player's DKs by the number below and if there is no remainder it applies the reward.,note",

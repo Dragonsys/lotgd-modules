@@ -1,6 +1,6 @@
 # Date Display on Index
 
-`timeindex.php` · **Category:** General · **Version:** 0.11 · **Author:** Chris Vorndran
+`timeindex.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ Shows the current real-world date ("Today is: Monday the 1st of January, 2007") 
 ## Installing on Resurrection
 1. Copy `timeindex.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'timeindex'` to `resurrection_bundled_modules()` and
-   `'timeindex' => '0.11'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'timeindex' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ Shows the current real-world date ("Today is: Monday the 1st of January, 2007") 
 | color | Colour code of the text | 3 (Dark Cyan) |
 
 ## Changes from the original
+- Version raised from 0.11 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The colour setting is read as a string.
 - **Display fix:** the date format was written in a double-quoted string, where `\e` is the escape control character,

@@ -1,6 +1,6 @@
 # Annoying Kid
 
-`annoyingkid.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eric, edited by Zach, SUPER IDIOT!
+`annoyingkid.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Eric, edited by Zach, SUPER IDIOT!
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ turn, if they have any.
 ## Installing on Resurrection
 1. Copy `annoyingkid.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'annoyingkid'` to `resurrection_bundled_modules()` and
-   `'annoyingkid' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'annoyingkid' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ turn, if they have any.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - Cast `gemsgain` to an integer before comparing it with the roll.
 - The turn loss was already guarded (`turns > 0`), so `turns` never goes below 0.

@@ -1,6 +1,6 @@
 # Staff Rules
 
-`staffrules.php` · **Category:** Rule Modules · **Version:** 1.1 · **Author:** Christopher King
+`staffrules.php` · **Category:** Rule Modules · **Version:** 2.0 · **Author:** Christopher King
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ to refresh. It fires its own `staffrules` hook on the page.
 ## Installing on Resurrection
 1. Copy `staffrules.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'staffrules'` to `resurrection_bundled_modules()` and
-   `'staffrules' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'staffrules' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ to refresh. It fires its own `staffrules` hook on the page.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - `$op` was never set, so `if ($op=="")` read an undefined variable (fatal on Resurrection). It is now set to `""`,
   so the page always shows, as before.

@@ -1,6 +1,6 @@
 # Block Core Programs
 
-`coreblocker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS, idea by Daddlertl and Nightborn
+`coreblocker.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS, idea by Daddlertl and Nightborn
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ are not affected.
 ## Installing on Resurrection
 1. Copy `coreblocker.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'coreblocker'` to `resurrection_bundled_modules()` and
-   `'coreblocker' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'coreblocker' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -37,6 +37,7 @@ are not affected.
 All are `bool`.
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 
 ## Limits on Resurrection

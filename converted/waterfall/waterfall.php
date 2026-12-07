@@ -6,9 +6,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function waterfall_getmoduleinfo(){
 	$info = array(
 		"name"=>"Waterfall",
-		"version"=>"1.1",
-		"download"=>"core_module",
-		"author"=>"Kevin Kilgore with help from Jake Taft",
+		"version"=>"2.0",
+		"download"=>"",
+		"author"=>"Kevin Kilgore with help from Jake Taft, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"settings"=>array(
 			"Waterfall Forest Event Settings,title",

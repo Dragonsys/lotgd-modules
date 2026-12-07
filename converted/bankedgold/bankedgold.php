@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bankedgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Banked Gold Display",
-		"version"=>"1.3",
-		"author"=>"Kurt P., fixes by SexyCook",
+		"version"=>"2.0",
+		"author"=>"Kurt P., fixes by SexyCook, Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"http://dragonprime.net/users/Sivian/bankedgold.zip"
+		"download"=>""
 	);
 	return $info;
 }

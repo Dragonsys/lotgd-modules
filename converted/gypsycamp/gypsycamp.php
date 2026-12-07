@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gypsycamp_getmoduleinfo(){
 	$info = array(
 	"name"=>"Gypsy Camp",
-	"version"=>"1.4",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+	"download"=>"",
 	"settings"=>array(
 		"Gypsy Camp Settings,title",
 		"hpoints"=>"Min/Max hitpoint loss/gain.,range,1,25,1|2",

@@ -1,6 +1,6 @@
 # Hoodlems
 
-`hoodlems.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Fliquid
+`hoodlems.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Fliquid
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ by its author from the "Rabbit Hole" module; the text mentions unpaid drugs, whi
 ## Installing on Resurrection
 1. Copy `hoodlems.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'hoodlems'` to `resurrection_bundled_modules()` and
-   `'hoodlems' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'hoodlems' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ by its author from the "Rabbit Hole" module; the text mentions unpaid drugs, whi
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The `percentage` setting is read as an integer.
 

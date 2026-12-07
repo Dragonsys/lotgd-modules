@@ -1,6 +1,6 @@
 # Find Lodge Points
 
-`findlp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
+`findlp.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** umk, based on Find Gold by Eric Stevens
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ it is torn in half and nothing happens.
 ## Installing on Resurrection
 1. Copy `findlp.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findlp'` to `resurrection_bundled_modules()` and
-   `'findlp' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'findlp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ it is torn in half and nothing happens.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - The settings are read as integers (an empty value made `e_rand()` throw on PHP 8), and the points found are cast
   to an integer.

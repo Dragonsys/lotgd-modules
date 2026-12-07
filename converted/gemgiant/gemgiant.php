@@ -34,11 +34,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 
 function gemgiant_getmoduleinfo()
          {$info = array("name"=>"Gem Giant",
-                        "author"=>"Jake Taft (Zanzaras)",
-                        "version"=>"1.11",
+                        "author"=>"Jake Taft (Zanzaras), Converted by Eric Baugh",
+                        "version"=>"2.0",
                         "category"=>"Forest Specials",
                         "description"=>"The players encounter a giant in the forest that robs them of gems and gold.",
-                        "download"=>"http://dragonprime.net/users/Zanzaras/GemGiant%20Module.zip",
+                        "download"=>"",
                         "vertxtloc"=>"http://dragonprime.net/users/Zanzaras/",
                         "settings"=>array("Gem Giant Settings,title",
                                           "meangiant"=>"Does the Gem Giant attack other giants,bool|1",

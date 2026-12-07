@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function restorespecialty_getmoduleinfo(){
    $info = array(
       "name"=>"Restore Specialty",
-      "author"=>"Chris Vorndran",
+      "author"=>"Chris Vorndran, Converted by Eric Baugh",
       "category"=>"General",
-      "version"=>"1.0",
-	  "download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=80",
+      "version"=>"2.0",
+	  "download"=>"",
 	  "vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 	  "description"=>"In case a database gets corrupted, this module will reset specialty points for a user, based on their level.",
       "prefs"=>array(

@@ -1,6 +1,6 @@
 # The Strange Rock
 
-`rock.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Lurch
+`rock.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Lurch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ with a news line; otherwise the player leaves it or nothing more happens.
 ## Installing on Resurrection
 1. Copy `rock.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'rock'` to `resurrection_bundled_modules()` and
-   `'rock' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'rock' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ with a news line; otherwise the player leaves it or nothing more happens.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The charm point is taken only if the player has one. Charm is an unsigned column: strict MariaDB refuses a negative
   value and the page dies (1.1.2 on non-strict MySQL stored 0).

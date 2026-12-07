@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function talktoram_getmoduleinfo(){
 	$info = array(
 	"name"=>"Talk Ramius",
-	"version"=>"1.0",
-	"author"=>"`^Harry Balzitch",
+	"version"=>"2.0",
+	"author"=>"`^Harry Balzitch`0, Converted by Eric Baugh",
 	"category"=>"Graveyard Specials",
-	"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=599",
+	"download"=>"",
 	);
 	return $info;
 }

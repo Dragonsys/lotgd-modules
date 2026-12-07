@@ -1,6 +1,6 @@
 # 12 year olds beat up players
 
-`kids.php` · **Category:** Forest Specials · **Version:** 20070420 · **Author:** Sixf00t4, Converted by Lurch
+`kids.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Sixf00t4, Converted by Lurch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ the Shades, gold kept, no news line).
 ## Installing on Resurrection
 1. Copy `kids.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'kids'` to `resurrection_bundled_modules()` and
-   `'kids' => '20070420'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'kids' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ the Shades, gold kept, no news line).
 No player preferences.
 
 ## Changes from the original
+- Version raised from 20070420 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Sixf00t4, Converted by Lurch".
 - The settings are read as integers and the hitpoint losses are cast to integers (`e_rand()` can return a float).

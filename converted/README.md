@@ -19,9 +19,20 @@ Resurrection's rules for modules are in its `docs/MODULE-AUTHOR-GUIDE.md`. In sh
 - binds every value in its SQL as a parameter;
 - uses only setting types, hooks and event chances that Resurrection supports.
 
+Every converted module also gets these changes to its module info:
+
+- its major version goes up by one and the rest resets to 0 (1.1 becomes 2.0, 0.0.5 becomes 1.0.0). A version that
+  was a date, such as 20070420, becomes 2.0;
+- its download link is left blank, because the original's link points to the unconverted module;
+- "Converted by Eric Baugh" is added to its author.
+
+The version in a module's file must match the one added to `resurrection_bundled_module_versions()`. Each module's
+README gives the right one.
+
 ## Installing one
 
-1. Copy the module's `.php` file (and its folder of the same name, if it has one) into the game's `modules/` folder.
+1. Copy the module's files into the game's folders as its README says: the `.php` file (and its folder of the same
+   name, if it has one) into `modules/`, and any `images/` folder into the game's `images/`.
 2. Resurrection only installs modules on its bundled list. Add the module's name to `resurrection_bundled_modules()` and
    its name and version to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`. A
    Resurrection update replaces that file, so add them again after each update.

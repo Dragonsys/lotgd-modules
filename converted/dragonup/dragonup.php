@@ -11,11 +11,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dragonup_getmoduleinfo(){
         $info = array(
                 "name"=>"Dragon PowerUp",
-               "author"=>"Kevin Hatfield changes by Oliver Brendel",
-                "version"=>"1.1",
+               "author"=>"Kevin Hatfield changes by Oliver Brendel, Converted by Eric Baugh",
+                "version"=>"2.0",
                 "category"=>"Dragon",
 				"vertxtloc"=>"http://www.dragonprime.net/users/khatfield/",
-				"download"=>"http://dragonprime.net/users/khatfield/dragonup.zip",
+				"download"=>"",
 				"description"=>"Allows the ability to randomize dragon encounters.",
                 "settings"=>array(
                 "Dragon Buff Module Settings,title",

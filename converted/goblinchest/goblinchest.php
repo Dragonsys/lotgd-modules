@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function goblinchest_getmoduleinfo(){
 	$info = array(
 		"name"=>"Goblin Chest",
-		"version"=>"1.0",
-		"author"=>"`2Robert",
+		"version"=>"2.0",
+		"author"=>"`2Robert`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+		"download"=>"",
 		"settings"=>array(
 			"Goblin Chest - Settings,title",
 			"gems"=>"How many gems to find in the chest?,range,1,10,1|1",

@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function farmiehelp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Farmie Help",
-		"version"=>"1.01",
-		"author"=>"Enhas",
+		"version"=>"2.0",
+		"author"=>"Enhas, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net/users/Enhas/farmiehelp.txt",
+		"download"=>"",
 		"settings"=>array(
 			"Farmie Help Settings,title",
 			"dklimit"=>"DK limit for receiving help,range,0,4,1|0",

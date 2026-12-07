@@ -1,6 +1,6 @@
 # Soul Gems
 
-`soulgem.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** JT Traub
+`soulgem.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** JT Traub
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ and 1 to 5 favor with the death overlord. There are no choices and the event is 
 ## Installing on Resurrection
 1. Copy `soulgem.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'soulgem'` to `resurrection_bundled_modules()` and
-   `'soulgem' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'soulgem' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ and 1 to 5 favor with the death overlord. There are no choices and the event is 
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 

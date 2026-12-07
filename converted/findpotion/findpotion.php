@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findpotion_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Potion",
-		"version"=>"1.1",
-		"author"=>"Peter Corcoran",
+		"version"=>"2.0",
+		"author"=>"Peter Corcoran, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/R4000/findpotion.txt",
+		"download"=>"",
 	);
 	return $info;
 }

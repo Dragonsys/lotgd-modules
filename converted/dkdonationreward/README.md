@@ -1,6 +1,6 @@
 # Donation points for DKs
 
-`dkdonationreward.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
+`dkdonationreward.php` · **Category:** Rewards · **Version:** 2.0 · **Author:** Qwyxzl
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ multiple of `dks` (default every 10th kill), `numpoints` (default 100) is added 
 ## Installing on Resurrection
 1. Copy `dkdonationreward.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'dkdonationreward'` to `resurrection_bundled_modules()`
-   and `'dkdonationreward' => '1.0'` to `resurrection_bundled_module_versions()` in
+   and `'dkdonationreward' => '2.0'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php`. A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ multiple of `dks` (default every 10th kill), `numpoints` (default 100) is added 
 | message | Message shown when the reward is given (text) | (empty) |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The `dks` setting's label had a comma in it ("... between rewards, minmum of 1."), so the setting's type was read as
   "minmum of 1." and Resurrection would refuse the whole settings form. The label is now "Number of Dragon Kills between

@@ -1,6 +1,6 @@
 # Hit Counter
 
-`hitcount.php` · **Category:** General · **Version:** 0.4 · **Author:** Chris Vorndran
+`hitcount.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ every view. It can show above the login form or at the foot of the page.
 ## Installing on Resurrection
 1. Copy `hitcount.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'hitcount'` to `resurrection_bundled_modules()` and
-   `'hitcount' => '0.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'hitcount' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ every view. It can show above the login form or at the foot of the page.
 | hook | Where to show it: 1 Above Login (near statue), 2 Below Display Selector (page foot) | 2 |
 
 ## Changes from the original
+- Version raised from 0.4 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The count is read as an integer before `number_format()` (a `''` or `null` value is a TypeError on PHP 8).
 

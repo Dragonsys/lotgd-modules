@@ -1,6 +1,6 @@
 # Lightning Rod
 
-`lightningrod.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer, tweaked by Enderandrew
+`lightningrod.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Lightbringer, tweaked by Enderandrew
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ above 95% health, otherwise they die; in Very High spirits they find level × 25
 ## Installing on Resurrection
 1. Copy `lightningrod.php` and the `lightningrod/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'lightningrod'` to `resurrection_bundled_modules()` and
-   `'lightningrod' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'lightningrod' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ above 95% health, otherwise they die; in Very High spirits they find level × 25
 None. No player preferences.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Lightbringer, tweaked by Enderandrew".
 - The red colour code before "Very Low", "Low", "High" and "Very High" was written `` `$Very `` inside double-quoted

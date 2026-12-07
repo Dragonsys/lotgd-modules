@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coremove_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Program Nav Mover",
-		"version"=>"1.0",
-		"author"=>"DaveS, idea by bodinxx",
+		"version"=>"2.0",
+		"author"=>"DaveS, idea by bodinxx, Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

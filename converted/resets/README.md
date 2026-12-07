@@ -1,6 +1,6 @@
 # DK Resets: Align/Gems
 
-`resets.php` · **Category:** Administrative · **Version:** 3.1 · **Author:** DaveS
+`resets.php` · **Category:** Administrative · **Version:** 4.0 · **Author:** DaveS
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ or pull it a percentage of the way back toward neutral (45).
 ## Installing on Resurrection
 1. Copy `resets.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'resets'` to `resurrection_bundled_modules()` and
-   `'resets' => '3.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'resets' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ or pull it a percentage of the way back toward neutral (45).
 | percentgems | Percent of gems kept after a dragon kill | range 0-100 | 50 |
 
 ## Changes from the original
+- Version raised from 3.1 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast the settings, the alignment preference and the player's gems to integers before arithmetic (a `''` setting is a

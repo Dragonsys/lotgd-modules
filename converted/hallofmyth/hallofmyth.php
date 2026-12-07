@@ -17,8 +17,8 @@ require_once("lib/http.php");
 function hallofmyth_getmoduleinfo(){
 	$info = array(
 		"name"=>"Hall of Myths",
-		"author"=>"Zachery Delafosse",
-		"version"=>"1.0",
+		"author"=>"Zachery Delafosse, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest Specials",
 	);
 	return $info;

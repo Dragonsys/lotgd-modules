@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function nocreate_getmoduleinfo(){
 	$info = array(
 		"name"=>"No New Account Creation",
-		"version"=>"1.0",
-		"author"=>"Catscradler",
+		"version"=>"2.0",
+		"author"=>"Catscradler, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net",
+		"download"=>"",
 	);
 	return $info;
 }

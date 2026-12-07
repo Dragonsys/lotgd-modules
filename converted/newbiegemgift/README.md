@@ -1,6 +1,6 @@
 # Newbie gem gift
 
-`newbiegemgift.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
+`newbiegemgift.php` · **Category:** Rewards · **Version:** 2.0 · **Author:** Qwyxzl
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ once per account, and by default only for players with no dragon kills.
 ## Installing on Resurrection
 1. Copy `newbiegemgift.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'newbiegemgift'` to `resurrection_bundled_modules()`
-   and `'newbiegemgift' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   and `'newbiegemgift' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -34,6 +34,7 @@ Player preferences:
 | numdays | Number of days that have passed (int) | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The install sets the installing account's `isold` pref only when an account is signed in, and names the module
   explicitly. Resurrection's upgrade command runs `_install()` again with no player, where the original's

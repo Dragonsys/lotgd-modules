@@ -1,6 +1,6 @@
 # Unclean Commentary Tracker
 
-`unclean.php` · **Category:** Administrative · **Version:** 0.23 · **Author:** dying
+`unclean.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** dying
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ player's count and last filtered text on their bio.
 ## Installing on Resurrection
 1. Copy `unclean.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'unclean'` to `resurrection_bundled_modules()` and
-   `'unclean' => '0.23'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'unclean' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -31,6 +31,7 @@ player's count and last filtered text on their bio.
 | usercomment | Last unclean comment | textarea | (empty) |
 
 ## Changes from the original
+- Version raised from 0.23 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - **Clearing the newest entry is now a POST.** The original used a GET nav link, `badword.php?unclean_op=clearfirst`,

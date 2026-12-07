@@ -1,6 +1,6 @@
 # The Cell
 
-`thecell.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
+`thecell.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -15,7 +15,7 @@ popup instead. The player's location is saved and blanked while in the room and 
 1. Copy `thecell.php` into the game's `modules/` folder, and `lib/thecell.php` into `modules/lib/` (the original keeps
    its page code there; the layout is kept).
 2. Resurrection only installs modules on its bundled list. Add `'thecell'` to `resurrection_bundled_modules()` and
-   `'thecell' => '2.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'thecell' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 4. Give each moderator access by setting their "Admin/Moderator Cell Access" preference in Accounts.
@@ -31,6 +31,7 @@ None.
 | thecell | Admin/Moderator Cell Access | bool | No |
 
 ## Changes from the original
+- Version raised from 2.1 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard to both PHP files and removed their closing `?>`.
 - **Every change is a POST.** 1.1.2 changed the cell on GET: loading the page entered the room, and "Let Out", the
   search result names, "Return to the Village" and "Return to the Grotto" were links. They are now buttons in forms

@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mountdkdisplay_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mount DK and ID Display for Mount Editor",
-		"version"=>"1.0",
-		"author"=>"Iori and Kickme",
+		"version"=>"2.0",
+		"author"=>"Iori and Kickme, Converted by Eric Baugh",
 		"category"=>"Mounts",
-		"download"=>"here",
+		"download"=>"",
 		"settings"=>array(
 			"Mount DK and ID Displayer for the Mount Editor - Settings,title",
 			"booldk"=>"Display Mount DK requirement?,bool|1",

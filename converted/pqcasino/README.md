@@ -1,6 +1,6 @@
 # Casino
 
-`pqcasino.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
+`pqcasino.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -16,7 +16,7 @@ lobby page so other casino game modules can add links there.
 2. Copy the 53 card images from `pqcasino/images/` into the game's own `images/` folder (the page shows
    `images/<card>of<suit>.gif`).
 3. Resurrection only installs modules on its bundled list. Add `'pqcasino'` to `resurrection_bundled_modules()` and
-   `'pqcasino' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pqcasino' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ lobby page so other casino game modules can add links there.
 | bet4 | Hi-Low bet amount 4 | int | 100 |
 
 ## Changes from the original
+- Version raised from 2.0 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard to both PHP files and removed their closing `?>`.
 - `casinoloc` was a `location` setting, a type Resurrection refuses (the module could not be configured); it is now a
   `string` holding the village name, with the same default.

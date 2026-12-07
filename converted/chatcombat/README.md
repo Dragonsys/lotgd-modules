@@ -1,6 +1,6 @@
 # Chat Combat
 
-`chatcombat.php` · **Category:** Village · **Version:** 1.0 · **Author:** Maynard Price, modeled after Fighting Zone Chatroom by Oliver Brendel
+`chatcombat.php` · **Category:** Village · **Version:** 2.0 · **Author:** Maynard Price, modeled after Fighting Zone Chatroom by Oliver Brendel
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ the Main Arena, the Space Arena and the Alternate Dimension. Each has a short de
 ## Installing on Resurrection
 1. Copy `chatcombat.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'chatcombat'` to `resurrection_bundled_modules()` and
-   `'chatcombat' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'chatcombat' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ the Main Arena, the Space Arena and the Alternate Dimension. Each has a short de
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - An unknown or missing `op` now shows the Main Arena; before, it printed no page at all (no `page_header()` or
   `page_footer()`). Normal links always carry a valid `op`, so this only changes what a hand-typed address shows.

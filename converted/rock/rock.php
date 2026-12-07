@@ -10,10 +10,10 @@ require_once("lib/villagenav.php");
 function rock_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Strange Rock",
-		"version"=>"1.0",
-		"author"=>"Lurch",
+		"version"=>"2.0",
+		"author"=>"Lurch, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-    	"download"=>"http://dragonprime.net/users/Lurch/rock.zip",
+    	"download"=>"",
 	);
 	return $info;
 }

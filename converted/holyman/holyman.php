@@ -12,10 +12,10 @@ require_once("lib/http.php");
 function holyman_getmoduleinfo(){
     $info = array(
         "name"=>"Holy Man",
-        "version"=>"1.1",
-        "author"=>"Shannon Brown",
+        "version"=>"2.0",
+        "author"=>"Shannon Brown, Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
-        "download"=>"http://gemdust.com/module_download",
+        "download"=>"",
         "settings"=>array(
             "Holy Man - Settings,title",
 			"favourloss"=>"Amount of favour to lose,range,1,30,1|20"

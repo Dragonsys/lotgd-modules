@@ -1,6 +1,6 @@
 # Lady or Gentleman
 
-`ladyorgent.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Qwyxzl
+`ladyorgent.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Qwyxzl
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ kills to 0% at `dkmax`. A gem blocks further drops until the next new day.
 ## Installing on Resurrection
 1. Copy `ladyorgent.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'ladyorgent'` to `resurrection_bundled_modules()` and
-   `'ladyorgent' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'ladyorgent' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -33,6 +33,7 @@ kills to 0% at `dkmax`. A gem blocks further drops until the next new day.
 | gotreward | Has player received a gem today? (bool) | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - `$rewardmessage` was appended to (`.=`) before it existed, an undefined-variable warning that is fatal on
   Resurrection on every run of the event; it is now initialised to `""` first.

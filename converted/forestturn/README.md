@@ -1,6 +1,6 @@
 # Forest Turn win/lose
 
-`forestturn.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** JT Traub, based on code from 4winz
+`forestturn.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** JT Traub, based on code from 4winz
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ forest fight; otherwise a sleepy flower scent makes them nap and lose one (if th
 ## Installing on Resurrection
 1. Copy `forestturn.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'forestturn'` to `resurrection_bundled_modules()` and
-   `'forestturn' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'forestturn' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ forest fight; otherwise a sleepy flower scent makes them nap and lose one (if th
 | percentgain | Chance to gain a turn, otherwise lose one (0–100) | 55 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The author text had an HTML line break (`<br>`), which would show escaped; it is now "JT Traub, based on code from
   4winz".

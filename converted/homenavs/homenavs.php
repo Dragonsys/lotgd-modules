@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function homenavs_getmoduleinfo(){
 	$info = array(
 		"name"=>"Home Navs",
-		"version"=>"1.12",
-		"author"=>"`#Lonny Luberts",
+		"version"=>"2.0",
+		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"http://www.pqcomp.com/modules/mydownloads/visit.php?cid=3&lid=46",
+		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"settings"=>array(
 			"Home Navs Module Settings,title",

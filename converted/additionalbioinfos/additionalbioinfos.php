@@ -8,10 +8,10 @@ function additionalbioinfos_getmoduleinfo(){
 	$info = array(
 	    "name"=>"Additional Bioinfos",
 		"description"=>"This module offers more text to add to your bioinfos... in an extra box of course",
-		"version"=>"1.0",
-		"author"=>"`2Oliver Brendel",
+		"version"=>"2.0",
+		"author"=>"`2Oliver Brendel`0, Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/dls/additionalbioinfos0.zip",
+		"download"=>"",
 		"settings"=>array(
 		"Additional Bioinformations - Settings,title",
 		"Note: This restrictions can be up to 65000 Chars,note",

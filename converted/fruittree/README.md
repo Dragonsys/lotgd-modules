@@ -1,6 +1,6 @@
 # Fruit Tree
 
-`fruittree.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`fruittree.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ wounded, they gain about 10% of their current hitpoints.
 ## Installing on Resurrection
 1. Copy `fruittree.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'fruittree'` to `resurrection_bundled_modules()` and
-   `'fruittree' => '1.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'fruittree' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ wounded, they gain about 10% of their current hitpoints.
 None.
 
 ## Changes from the original
+- Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The hitpoint gain is rounded to a whole number (`(int)round(...)`); the original added a fraction, which 1.1.2's
   integer column rounded on save anyway, and which can raise fatal "implicit conversion from float" deprecations on

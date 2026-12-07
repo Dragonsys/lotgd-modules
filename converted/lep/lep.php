@@ -10,10 +10,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lep_getmoduleinfo(){
 	$info = array(
 		"name"=>"Leprechaun",
-		"version"=>"1.3",
-		"author"=>"`2Robert, `7Converted by: Arune",
+		"version"=>"2.0",
+		"author"=>"`2Robert, `7Converted by: Arune`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+		"download"=>"",
 		"settings"=>array(
 			"Leprechaun - Settings,title",
 			"mingold"=>"Minimum gold to steal? (per player level),range,1,100,1|10",

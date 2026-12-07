@@ -1,6 +1,6 @@
 # New Day Info in Stats
 
-`newdaystats.php` · **Category:** Stat Display · **Version:** 0.01 · **Author:** Derek0
+`newdaystats.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Derek0
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ day, formatted like "5h, 12m, 03s (real time)".
 ## Installing on Resurrection
 1. Copy `newdaystats.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'newdaystats'` to `resurrection_bundled_modules()` and
-   `'newdaystats' => '0.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'newdaystats' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ day, formatted like "5h, 12m, 03s (real time)".
 None.
 
 ## Changes from the original
+- Version raised from 0.01 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 
 ## Limits on Resurrection

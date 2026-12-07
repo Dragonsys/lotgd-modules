@@ -1,6 +1,6 @@
 # Gem Giant
 
-`gemgiant.php` · **Category:** Forest Specials · **Version:** 1.11 · **Author:** Jake Taft (Zanzaras)
+`gemgiant.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jake Taft (Zanzaras)
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ friend (`meangiant` off), losing only turns.
 ## Installing on Resurrection
 1. Copy `gemgiant.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gemgiant'` to `resurrection_bundled_modules()` and
-   `'gemgiant' => '1.11'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gemgiant' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ friend (`meangiant` off), losing only turns.
 | turnslost | Turns non-giants lose gathering their equipment; also the turns a giant loses chatting | 1 |
 
 ## Changes from the original
+- Version raised from 1.11 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - The file began with the short open tag `<?`; it is now `<?php`. Added the entry guard; dropped the closing `?>`.
 - The settings are read as integers, and the gold and gems lost are cast to integers (`round()` returns a float).
 - In the friendly-giant branch the turns lost are no longer taken below 0. Turns are an unsigned column: 1.1.2 on a

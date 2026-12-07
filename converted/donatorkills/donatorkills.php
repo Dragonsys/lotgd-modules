@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function donatorkills_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donator Kills",
-		"author"=>"Maynard Price",
-		"version"=>"1.0",
+		"author"=>"Maynard Price, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest",
 		"download"=>"",
 		"description"=>"Adds donator points when you kill a monster",

@@ -12,10 +12,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function graveofdragons_getmoduleinfo(){
     $info = array(
         "name"=>"Grave of Dragons",
-        "version"=>"1.0",
-        "author"=>"Nightwind",
+        "version"=>"2.0",
+        "author"=>"Nightwind, Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
-        "download"=>"core_module",
+        "download"=>"",
 		"settings"=>array(
 			"Grave of Dragons Settings,title",
 			"mingold"=>"Minimum amount of gold to find while searching,range,10,100,5|50",

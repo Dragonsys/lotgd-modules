@@ -1,6 +1,6 @@
 # Find Vial
 
-`findvial.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Ozental Gimwald
+`findvial.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Ozental Gimwald
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ gem, experience); examining it depends on the player's race (Dwarf, Elf, Human o
 ## Installing on Resurrection
 1. Copy `findvial.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findvial'` to `resurrection_bundled_modules()` and
-   `'findvial' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'findvial' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ gem, experience); examining it depends on the player's race (Dwarf, Elf, Human o
 None.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`; line endings normalised to LF.
 - The hitpoints lost or gained by quaffing are cast to integers (`round()` returns a float).
 - **Behaviour change (bug fix):** the "kick it away, find a gem" outcome did not clear the event, so the player was

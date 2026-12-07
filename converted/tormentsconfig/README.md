@@ -1,6 +1,6 @@
 # Configure Torments
 
-`tormentsconfig.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Iori
+`tormentsconfig.php` · **Category:** Graveyard · **Version:** 2.0 · **Author:** Iori
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ it adds `torments` - 10 to the player's grave fights. With the default of 10 not
 ## Installing on Resurrection
 1. Copy `tormentsconfig.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'tormentsconfig'` to `resurrection_bundled_modules()` and
-   `'tormentsconfig' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'tormentsconfig' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ it adds `torments` - 10 to the player's grave fights. With the default of 10 not
 | maxdk | DK at which the effect stops (0 = no maximum) | int | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast the three settings to integers before comparing and subtracting (settings are strings).

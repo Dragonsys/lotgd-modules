@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function kick_getmoduleinfo(){
 	$info = array(
 		"name"=>"Kick Player",
-		"author"=>"Chris Vorndran",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"version"=>"1.0",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=56",
+		"version"=>"2.0",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Adds a nav to a player's bio, so that they may be logged off from the game, and optionally have their account locked.",
 		"settings"=>array(

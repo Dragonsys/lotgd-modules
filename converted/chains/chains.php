@@ -12,8 +12,8 @@ by Gary M. Hartzell
 function chains_getmoduleinfo(){
 	$info = array (
 		"name"=>"Chains from the Shades",
-		"version"=>"1.0",
-		"author"=>"Gary Hartzell",
+		"version"=>"2.0",
+		"author"=>"Gary Hartzell, Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"",
 		"settings"=>array(
