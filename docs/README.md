@@ -143,9 +143,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Newbie Start](modules/newbstart.md) | A one-time starting bonus of gems, gold and favor given at a player's first new day. |
 | ❌ | 🟢 | 🚧 | [Newday Log](modules/newdaylog.md) | Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs. |
 | ❌ | 🔴 | ❌ | [Newday Sql](modules/newday_sql.md) | Lets admins enter raw SQL and raw PHP in the module settings to be run at each game day (once) and/or at every player's new day. |
-| ❌ | 🟢 | 📋 | [NewDAY! Module](modules/newdayfun.md) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. |
+| ❌ | 🟢 | ➖ | [NewDAY! Module](modules/newdayfun.md) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. |
 | ❌ | 🟢 | 🚧 | [No New Account Creation](modules/nocreate.md) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
-| ❌ | 🟢 | 📋 | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. |
+| ❌ | 🟢 | ➖ | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. |
 | ❌ | 🔴 | ❌ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. |
 | ❌ | 🟡 | ❌ | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
 | ❌ | 🟢 | 🚧 | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
@@ -156,7 +156,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Popular Player Themes](modules/popular_theme.md) | A small superuser report listing every installed template (theme) and which players use it. |
 | ❌ | 🔴 | ❌ | [Popup Banners](modules/popupbanners.md) | Adds an admin-supplied block of HTML/JavaScript (intended for a pop-under ad network) to the page header ad area on every page. |
 | ❌ | 🔴 | ❌ | [PQ LotGD Utils](modules/lotgdutil.md) | A bundle of admin utilities (MySQL process killer, admin notices, log cleanup, code search, nav fixer, module version checker, letter opener, developer test area, character reset). |
-| ❌ | 🟢 | 📋 | [Prorated Donator Points](modules/prorate_donations.md) | Adjusts how many donator points a donation earns based on its size, to encourage fewer, larger donations (small ones earn less, large ones earn a bonus). |
+| ❌ | 🟢 | ➖ | [Prorated Donator Points](modules/prorate_donations.md) | Adjusts how many donator points a donation earns based on its size, to encourage fewer, larger donations (small ones earn less, large ones earn a bonus). |
 | ❌ | 🔴 | ❌ | [Proxy Blocker](modules/proxyblock.md) | Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. |
 | ❌ | 🔴 | ❌ | [Race Editor](modules/race.md) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. |
 | ❌ | 🔴 | ❌ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. |
@@ -565,8 +565,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
 | ❌ | 🟢 | 🚧 | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
 | ❌ | 🔴 | ❌ | [Door Arena](modules/doorarena.md) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
-| ❌ | 🟢 | 📋 | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. |
-| ❌ | 🟢 | 📋 | [Dragon Any Level](modules/dragonanylevel.md) | Lets players seek out the Green Dragon before level 15. |
+| ❌ | 🟢 | ➖ | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. |
+| ❌ | 🟢 | ➖ | [Dragon Any Level](modules/dragonanylevel.md) | Lets players seek out the Green Dragon before level 15. |
 | ❌ | 🔴 | ❌ | [Dragon Place](modules/dragonplace.md) | Makes the Green Dragon live in a different forest each day (per player), so level 15 players have to find the right village's forest. |
 | ❌ | 🔴 | ❌ | [Flawless Fight Cap](modules/flawlesscap.md) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
 | ❌ | 🟡 | ❌ | [Forest Banking Vulture](modules/forestbankvulture.md) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
@@ -880,7 +880,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Collapsible Content Sections](modules/collapse.md) | Lets players fold away blocks of page text and nav sections with a small [-]/[+] handle, remembering their choice. |
 | ❌ | 🟢 | 🚧 | [Configure Starting Equipment](modules/configstartingeq.md) | Lets the admin change the names of the starting weapon and armor from the usual "Fists" and "T-Shirt". |
 | ❌ | 🟡 | ❌ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
-| ❌ | 🟢 | 📋 | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (e.g. |
+| ❌ | 🟢 | ➖ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (e.g. |
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
 | ❌ | 🟢 | 🚧 | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
 | ❌ | 🟡 | ❌ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
@@ -898,7 +898,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten](modules/fertigkeiten.md) | Base module of the German "Fertigkeiten" (skills) system. |
 | ❌ | 🟡 | ❌ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. |
-| ❌ | 🟢 | 📋 | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. |
+| ❌ | 🟢 | ➖ | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. |
 | ❌ | 🟢 | 🚧 | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
 | ❌ | 🟡 | ❌ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
@@ -939,7 +939,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Resurrection Abuse Protection](modules/dieabuse.md) | Stops players from using a resurrection to get a full set of forest fights back: after a resurrection the player only gets the forest fights they had left when they died, minus a penalty. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
 | ❌ | 🔴 | ❌ | [Rucksack und Equipment (german)](modules/rsequip.md) | German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. |
-| ❌ | 🟢 | 📋 | [Save turns](modules/sturns.md) | Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. |
+| ❌ | 🟢 | ➖ | [Save turns](modules/sturns.md) | Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. |
 | ❌ | 🔴 | ❌ | [Show Modules link on Home page](modules/modules.md) | Adds a "Module Info" link to the login page that lists the server's installed modules. |
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
 | ❌ | 🟢 | 🚧 | [SysAdmin's Birth Day Gifts module](modules/adminsbday.md) | On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold. |
@@ -1055,7 +1055,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ✅ | — | ✅ | [Cedrik's Potion Shop](modules/cedrikspotions.md) | Modular version of the classic "give Cedrik gems for a potion" bartender option in the inn. |
 | ❌ | 🔴 | ❌ | [Christmas Stocking](modules/stocking.md) | A seasonal inn fireplace with its own chat area. |
 | ✅ | — | ✅ | [Dag Durnick Bounties](modules/dag.md) | Core bounty system. |
-| ❌ | 🟢 | 📋 | [Drink DK Requirement](modules/drinksreq.md) | Lets the admin restrict individual Exotic Drinks to a range of dragon kills. |
+| ❌ | 🟢 | ➖ | [Drink DK Requirement](modules/drinksreq.md) | Lets the admin restrict individual Exotic Drinks to a range of dragon kills. |
 | ✅ | — | ✅ | [Exotic Drinks](modules/drinks.md) | Core drinks and drunkenness system for the inn bar. |
 | ❌ | 🔴 | ❌ | [Flirt with Others](modules/flirt.md) | Player-to-player flirting at the Inn: send one flirt a day to an unmarried player of the opposite sex, who can accept or ignore it for an experience gain or loss. |
 | ❌ | 🔴 | ❌ | [Free Ale](modules/freeale.md) | Players can pay for a round of ale at the Inn bar; the paid ales are then free for other players (one free ale per player per day). |
@@ -1468,7 +1468,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Race - canadian](modules/racecanadian.md) | A joke race (Canadians "jazzed on Timmy's") that copies the core Human race: extra forest fights each day, plus a village (Ottawa) with its own rebranded stable, "Petland". |
 | ❌ | 🔴 | ❌ | [Race - Celestial](modules/racecelestial.md) | A cloud-dwelling race with a small combat buff and its own village, Tyranith. |
 | ❌ | 🔴 | ❌ | [Race - Centaur](modules/racecentaur.md) | A horse-folk race that lives in the Human village and gets extra travel between cities each day. |
-| ❌ | 🟢 | 📋 | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
+| ❌ | 🟢 | ❌ | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
 | ❌ | 🔴 | ❌ | [Race - Cyclops](modules/racecyclops.md) | A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. |
 | ❌ | 🟡 | ❌ | [Race - Dark Elf](modules/racedarkelf.md) | A Dark Elf race with a very small defense bonus and its own gloomy village, Kemsley. |
 | ❌ | 🟡 | ❌ | [Race - Dark Felyne](modules/racedarkfelyne.md) | A dark variant of the core Felyne (cat) race with a defense bonus. |
