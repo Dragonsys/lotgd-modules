@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function stonehenge_getmoduleinfo(){
 	$info = array(
 		"name"=>"Stonehenge",
-		"version"=>"1.1",
-		"author"=>"Colin Harvie, updates by JT Traub",
+		"version"=>"2.0",
+		"author"=>"Colin Harvie, updates by JT Traub, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"core_module",
+		"download"=>"",
 		"settings"=>array(
 			"Stonehenge Forest Event Settings,title",
 			"maxhp"=>"How many hitpoints can Stonehenge give?,range,1,5,1|3",

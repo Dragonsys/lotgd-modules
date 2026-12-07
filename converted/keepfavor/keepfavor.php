@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function keepfavor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Favor",
-		"version"=>"1.1",
-		"author"=>"Jigain To'lerean",
+		"version"=>"2.0",
+		"author"=>"Jigain To'lerean, Converted by Eric Baugh",
 		"category"=>"Dragonkill",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1061",
+		"download"=>"",
 	);
 	return $info;
 }

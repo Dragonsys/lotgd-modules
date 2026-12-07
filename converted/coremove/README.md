@@ -1,6 +1,6 @@
 # Core Program Nav Mover
 
-`coremove.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS, idea by bodinxx
+`coremove.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS, idea by bodinxx
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ under the chosen heading as `<file>.php?1`, so the block does not catch the new 
 ## Installing on Resurrection
 1. Copy `coremove.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'coremove'` to `resurrection_bundled_modules()` and
-   `'coremove' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'coremove' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -38,6 +38,7 @@ Each location has an on/off setting (`bool`, default 0) and a destination (`enum
 | stables / move13 | Move Stables nav? / to | 0 / 1 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - `move1`, `move2` and `move3` defaulted to 1 (City Gates), a value their lists did not offer, so the default did not fit
   its type. Added "1, City Gates" to those three lists. The default destination is unchanged (City Gates); admins can

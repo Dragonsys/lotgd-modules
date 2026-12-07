@@ -13,10 +13,10 @@ A module to give staff a wage of donator points.
 function pointswage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Points Wage",
-		"version"=>"1.0",
-		"author"=>"Red Yates",
+		"version"=>"2.0",
+		"author"=>"Red Yates, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"core_module",
+		"download"=>"",
 		"settings"=>array(
 			"Points Wage Settings,title",
 			"period"=>"How many game days between each payday,int|28",

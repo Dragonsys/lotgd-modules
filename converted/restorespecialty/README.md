@@ -1,6 +1,6 @@
 # Restore Specialty
 
-`restorespecialty.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
+`restorespecialty.php` · **Category:** General · **Version:** 2.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ becomes the level divided by 3, rounded up. Each player is processed once.
 ## Installing on Resurrection
 1. Copy `restorespecialty.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'restorespecialty'` to `resurrection_bundled_modules()`
-   and `'restorespecialty' => '1.0'` to `resurrection_bundled_module_versions()` in
+   and `'restorespecialty' => '2.0'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php`. A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ becomes the level divided by 3, rounded up. Each player is processed once.
 | hasuser | This player's specialty has been fixed up | No |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The specialty lookup uses `?? ''`, so a player whose specialty no module claims raises no undefined-key warning.
 - **Behaviour change:** for such a player the original wrote the `skill` and `uses` preferences under an empty module

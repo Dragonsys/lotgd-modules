@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gardenbench_getmoduleinfo(){
 	$info = array(
 	"name"=>"Garden Bench",
-	"version"=>"1.1",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Gardens",
-	"download"=>"http://dragonprime.net/users/robert/gardenbench098.zip",
+	"download"=>"",
 	);
 	return $info;
 }

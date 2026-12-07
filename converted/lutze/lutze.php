@@ -6,8 +6,8 @@ Inspired by Lu-Tze, the history monk in Terry Prattchet's Discworld novels
 function LuTze_getmoduleinfo(){
   $info = array(
 		"name"=>"Lu-Tze, History Monk",
-		"version"=>"1.0",
-		"author"=>"`@Kai Borschinsky",
+		"version"=>"2.0",
+		"author"=>"`@Kai Borschinsky`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"settings"=>array(
       "LuTze settings, title",

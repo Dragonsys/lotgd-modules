@@ -7,9 +7,9 @@ Written by Robert of MaddRio dot com
 function violetpond_getmoduleinfo(){
         $info = array(
         "name"=>"Violet Pond",
-        "version"=>"1.0",
-        "author"=>"`2Robert",
-        "download"=>"http://dragonprime.net/users/Robert/violetpond098.zip",
+        "version"=>"2.0",
+        "author"=>"`2Robert`0, Converted by Eric Baugh",
+        "download"=>"",
         "category"=>"Forest Specials",
         "settings"=>array(
 		"Violet Pond Settings,title",

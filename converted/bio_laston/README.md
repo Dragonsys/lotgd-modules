@@ -1,6 +1,6 @@
 # Bio: Last On
 
-`bio_laston.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, Idea: Robert
+`bio_laston.php` · **Category:** General · **Version:** 2.0 · **Author:** Chris Vorndran, Idea: Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ Yesterday, N days) from the core `relativedate()`.
 ## Installing on Resurrection
 1. Copy `bio_laston.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'bio_laston'` to `resurrection_bundled_modules()` and
-   `'bio_laston' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'bio_laston' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ Yesterday, N days) from the core `relativedate()`.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>` (and the stray tab after it).
 - Removed the `<br>` from the author text (it is shown escaped); now "Chris Vorndran, `6Idea: `2Robert".
 - Reads `laston` from the hook's own arguments (the bio's character, which the `biostat` hook passes), falling

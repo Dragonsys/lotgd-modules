@@ -4,8 +4,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coremodify_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Modification",
-		"version"=>"3.0",
-		"author"=>"DaveS",
+		"version"=>"4.0",
+		"author"=>"DaveS, Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

@@ -1,6 +1,6 @@
 # Pit Of Doom?
 
-`pitofdoom.php` · **Category:** Forest Specials · **Version:** 1.2.1 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
+`pitofdoom.php` · **Category:** Forest Specials · **Version:** 2.0.0 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ potion, two forest turns or a Hunter's Lodge card worth 50 donation points.
 ## Installing on Resurrection
 1. Copy `pitofdoom.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'pitofdoom'` to `resurrection_bundled_modules()` and
-   `'pitofdoom' => '1.2.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pitofdoom' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ potion, two forest turns or a Hunter's Lodge card worth 50 donation points.
 None.
 
 ## Changes from the original
+- Version raised from 1.2.1 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The loot roll picks `e_rand(1, count)` from a list that starts at 0, so its highest roll read a key that does not
   exist: a notice in 1.1.2, a fatal error on Resurrection. That missing entry now reads as an empty find, which is

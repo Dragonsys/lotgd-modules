@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function foundsnake_getmoduleinfo(){
 	$info = array(
 	"name"=>"Found Snake",
-	"version"=>"1.2",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/Robert/foundsnake098.zip",
+	"download"=>"",
 	);
 	return $info;
 }

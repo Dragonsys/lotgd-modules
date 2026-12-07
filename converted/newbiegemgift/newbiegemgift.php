@@ -6,10 +6,10 @@ function newbiegemgift_getmoduleinfo(){
 	$defaultmessage = $defaultmessage." we are pleased to present you with two gems.`n`^Thank you!";
 	$info = array(
 		"name"=>"Newbie gem gift",
-		"version"=>"1.0",
-		"author"=>"Qwyxzl",
+		"version"=>"2.0",
+		"author"=>"Qwyxzl, Converted by Eric Baugh",
 		"category"=>"Rewards",
-		"download"=>"http://www.geocities.com/qwyxzl/newbiegemgift.zip",
+		"download"=>"",
 		"settings"=>array(
 			"Newbie gem gift - Settings,title",
 			"givetoold"=>"Give to the players already on the server?,bool|1",

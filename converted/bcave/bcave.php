@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bcave_getmoduleinfo(){
 	$info = array(
 	"name"=>"Brimstone Cave",
-	"version"=>"1.1",
-	"author"=>"`2Robert`7/`4Talisman",
+	"version"=>"2.0",
+	"author"=>"`2Robert`7/`4Talisman`0, Converted by Eric Baugh",
 	"category"=>"Graveyard",
-	"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+	"download"=>"",
 		"settings"=>array(
 			"Brimstone Cave - Settings,title",
 			"who1"=>"first - 'who' wrote their name on the wall?,|Sir Robert of Camelot",

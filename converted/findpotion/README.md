@@ -1,6 +1,6 @@
 # Find Potion
 
-`findpotion.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Peter Corcoran
+`findpotion.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Peter Corcoran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ current hitpoints.
 ## Installing on Resurrection
 1. Copy `findpotion.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findpotion'` to `resurrection_bundled_modules()` and
-   `'findpotion' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'findpotion' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ current hitpoints.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - The hitpoint loss is cast to an integer (`round()` returns a float).
 

@@ -1,6 +1,6 @@
 # Old Bridge
 
-`oldbridge.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`oldbridge.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ always saved but loses 2 forest turns.
 ## Installing on Resurrection
 1. Copy `oldbridge.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'oldbridge'` to `resurrection_bundled_modules()` and
-   `'oldbridge' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'oldbridge' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ always saved but loses 2 forest turns.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The experience changes are cast to integers (`round()` returns a float).
 - "Go another way" takes its forest turn only if the player has one. Turns are an unsigned column: strict MariaDB

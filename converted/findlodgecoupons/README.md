@@ -1,6 +1,6 @@
 # Find Lodge Coupons
 
-`findlodgecoupons.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
+`findlodgecoupons.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** umk, based on Find Gold by Eric Stevens
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ total, like the finddp module.
 ## Installing on Resurrection
 1. Copy `findlodgecoupons.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findlodgecoupons'` to `resurrection_bundled_modules()`
-   and `'findlodgecoupons' => '1.0'` to `resurrection_bundled_module_versions()` in
+   and `'findlodgecoupons' => '2.0'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php`. A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ total, like the finddp module.
 | maxlcoupons | Maximum lodge points to find (range 20–150) | 50 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The two settings are cast to integers before `e_rand()` (an empty setting would be a TypeError in `round()` on
   PHP 8), and the result is cast to an integer (`e_rand()` returns a float when min equals max), so the `donation`

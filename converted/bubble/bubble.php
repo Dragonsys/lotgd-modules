@@ -4,11 +4,11 @@ require_once("lib/forest.php");
 function bubble_getmoduleinfo(){
 	$info = array(
 	"name"=>"Bubble",
-	"author"=>"`b`&Ka`6laza`&ar`b",
-	"version"=>"1.0",
+	"author"=>"`b`&Ka`6laza`&ar`b`0, Converted by Eric Baugh",
+	"version"=>"2.0",
 	"category"=>"Forest Specials",
 	"description"=>"Bubbles of Evil from WoT",
-	"download"=>"http://dragonprime.net/index.php?module=Downloads;catd=16",
+	"download"=>"",
 	);
 	return $info;
 }

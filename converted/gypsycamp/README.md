@@ -1,6 +1,6 @@
 # Gypsy Camp
 
-`gypsycamp.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
+`gypsycamp.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ fights, charm, gold or a 20-round attack/defense buff. Leaving without choosing 
 ## Installing on Resurrection
 1. Copy `gypsycamp.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gypsycamp'` to `resurrection_bundled_modules()` and
-   `'gypsycamp' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gypsycamp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ fights, charm, gold or a 20-round attack/defense buff. Leaving without choosing 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The `hpoints` and `cpoints` settings are read as integers.
 - Losing a forest fight (Bread, and Return to Forest) and losing charm (the Gypsy Dancer) never go below 0: `turns`

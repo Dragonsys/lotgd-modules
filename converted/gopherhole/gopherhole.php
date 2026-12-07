@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gopherhole_getmoduleinfo(){
 	$info = array(
 	"name"=>"Gopher Hole",
-	"version"=>"1.0",
-	"author"=>"`6Harry Balzitch",
+	"version"=>"2.0",
+	"author"=>"`6Harry Balzitch`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/Harry%20B/gopherhole.zip",
+	"download"=>"",
 	"settings"=>array(
 	"Gopher Hole Settings,title",
 	"mingold"=>"Minimum gold to find (multiplied by level),range,100,300,1|100",

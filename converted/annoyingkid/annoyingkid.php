@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function annoyingkid_getmoduleinfo(){
 	$info = array(
 		"name"=>"Annoying Kid",
-		"version"=>"1.0",
-		"author"=>"Eric, edited by Zach, SUPER IDIOT!",
+		"version"=>"2.0",
+		"author"=>"Eric, edited by Zach, SUPER IDIOT!, Converted by Eric Baugh",
 		"dedication"=>"Sichae, Talisman, Elessa, Kickme, Daves, ETC.",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1237",
+		"download"=>"",
 	    "settings"=>array(
 			"Annoying Kid Finds Event Settings,title",
 			"gemsgain"=>"Chance to gain a gem (otherwise lose a turn),range,0,100,1|45"

@@ -1,6 +1,6 @@
 # Configure Starting Equipment
 
-`configstartingeq.php` · **Category:** General · **Version:** 1.0 · **Author:** Torne
+`configstartingeq.php` · **Category:** General · **Version:** 2.0 · **Author:** Torne
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ the core sets them. Released under CC BY-NC-SA 2.5.
 ## Installing on Resurrection
 1. Copy `configstartingeq.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'configstartingeq'` to `resurrection_bundled_modules()` and
-   `'configstartingeq' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'configstartingeq' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ the core sets them. Released under CC BY-NC-SA 2.5.
 | startingarmor | Armor to start a new character with (up to 50 characters) | T-Shirt |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - The new-character update binds the names and the account id as parameters (they were pasted into the SQL with
   `addslashes()`).

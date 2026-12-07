@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addpayment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Additional Payment Methods",
-		"version"=>"1.0",
-		"author"=>"`!`bRolland`b`0",
+		"version"=>"2.0",
+		"author"=>"`!`bRolland`b`0, Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1318",
+		"download"=>"",
 		"settings"=>array(
 			"Addition Payment Methods,title",
 			"name"=>"Name:,text|",

@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pvpimmunity_getmoduleinfo(){
 	$info = array(
 		"name"=>"PVP Immunity",
-		"version"=>"1.0",
-		"author"=>"JT Traub",
+		"version"=>"2.0",
+		"author"=>"JT Traub, Converted by Eric Baugh",
 		"category"=>"PVP",
-		"download"=>"core_module",
+		"download"=>"",
 		"prefs"=>array(
 			"PVP Immunity User Preferences,title",
 			"locked"=>"Is this player blocked from changing their immunity status?,bool|1",

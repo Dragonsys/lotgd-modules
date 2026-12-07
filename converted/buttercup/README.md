@@ -1,6 +1,6 @@
 # Butter Cup
 
-`buttercup.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`buttercup.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ hitpoints wakes refreshed with 5 more hitpoints; a player at full health loses o
 ## Installing on Resurrection
 1. Copy `buttercup.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'buttercup'` to `resurrection_bundled_modules()` and
-   `'buttercup' => '1.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'buttercup' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ hitpoints wakes refreshed with 5 more hitpoints; a player at full health loses o
 None.
 
 ## Changes from the original
+- Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The forest fight is taken only if the player has one left. Turns are an unsigned column: 1.1.2 on a non-strict MySQL
   stored the original's -1 as 0, but Resurrection's strict MariaDB refuses a negative value and the page dies. A player

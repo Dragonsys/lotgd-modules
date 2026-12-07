@@ -1,6 +1,6 @@
 # Vampire Lord
 
-`vampirelord.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** genmac
+`vampirelord.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** genmac
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Afterwards the path only "seems sickeningly familiar".
 ## Installing on Resurrection
 1. Copy `vampirelord.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'vampirelord'` to `resurrection_bundled_modules()` and
-   `'vampirelord' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'vampirelord' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ Afterwards the path only "seems sickeningly familiar".
 None. The module keeps an undeclared preference, `visited` ("yes" after the first visit), which is never reset.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix:** `vampirelord_install()` was declared twice, so PHP refused to load the file at all. The second one is

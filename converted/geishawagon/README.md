@@ -1,6 +1,6 @@
 # Geisha Wagon
 
-`geishawagon.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`geishawagon.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ fights and 10 hitpoints, 5 gems, +5 maximum hitpoints, or three specialty increm
 ## Installing on Resurrection
 1. Copy `geishawagon.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'geishawagon'` to `resurrection_bundled_modules()` and
-   `'geishawagon' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'geishawagon' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ fights and 10 hitpoints, 5 gems, +5 maximum hitpoints, or three specialty increm
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Nothing else needed changing: the gem is taken only when the player has one, and every other change adds.
 

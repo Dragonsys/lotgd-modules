@@ -1,6 +1,6 @@
 # Drunk Display
 
-`drunkdisp.php` · **Category:** Stat Display · **Version:** 1.2 · **Author:** Hex
+`drunkdisp.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Hex
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ of -1 shows the `sober` text. Installing refuses if the drinks module is not ins
 ## Installing on Resurrection
 1. Copy `drunkdisp.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'drunkdisp'` to `resurrection_bundled_modules()` and
-   `'drunkdisp' => '1.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'drunkdisp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -33,6 +33,7 @@ of -1 shows the `sober` text. Installing refuses if the drinks module is not ins
 | drunk10 | 95-104 | nearly dead |
 
 ## Changes from the original
+- Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - Read the drinks preference once, cast to an integer, and cast the rounded step to an integer (it was a float used
   to build a setting name).

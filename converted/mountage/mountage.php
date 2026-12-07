@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mountage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mount Age",
-		"version"=>"1.06",
-		"author"=>"Enhas",
+		"version"=>"2.0",
+		"author"=>"Enhas, Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"http://dragonprime.net/users/Enhas/mountage.txt",
+		"download"=>"",
 		"settings"=>array(
 			"Mount Age Settings,title",
 			"ageweak"=>"After how many game days can mounts weaken,int|75",

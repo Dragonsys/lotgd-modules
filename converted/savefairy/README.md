@@ -1,6 +1,6 @@
 # Save Fairy
 
-`savefairy.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert, converted by Arune
+`savefairy.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, converted by Arune
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ the player with pixie dust, giving 1 charm. Text only, no choices.
 ## Installing on Resurrection
 1. Copy `savefairy.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'savefairy'` to `resurrection_bundled_modules()` and
-   `'savefairy' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'savefairy' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ the player with pixie dust, giving 1 charm. Text only, no choices.
 None.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Robert, converted by Arune".
 

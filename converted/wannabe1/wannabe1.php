@@ -8,10 +8,10 @@ Written by Robert of MaddRio dot com
 function wannabe1_getmoduleinfo(){
 	$info = array(
 	"name"=>"Wannabe Knight 1",
-	"version"=>"1.1",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/robert/wannabe1_098.zip",
+	"download"=>"",
 	);
 	return $info;
 }

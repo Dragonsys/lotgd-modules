@@ -1,6 +1,6 @@
 # Well of Enutorf
 
-`wellenutorf.php` · **Category:** Forest Specials · **Version:** 1.31 · **Author:** Enhas
+`wellenutorf.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Enhas
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ hitpoints or even dying, through turns, gold, experience and attack/defense buff
 ## Installing on Resurrection
 1. Copy `wellenutorf.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'wellenutorf'` to `resurrection_bundled_modules()` and
-   `'wellenutorf' => '1.31'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'wellenutorf' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -31,6 +31,7 @@ No player preferences of its own (it reads and clears the Salesman module's `has
 active).
 
 ## Changes from the original
+- Version raised from 1.31 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - `$chancefortune` is set to 0 at the start; on the first page, on "Leave" and when the player lacks the gems it was

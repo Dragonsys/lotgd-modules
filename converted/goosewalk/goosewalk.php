@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function goosewalk_getmoduleinfo(){
 	$info = array(
 	"name"=>"Goose Walk",
-	"version"=>"1.0",
-	"author"=>"`6Harry Balzitch",
+	"version"=>"2.0",
+	"author"=>"`6Harry Balzitch`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/Harry%20B/goosewalk.zip",
+	"download"=>"",
 	"settings"=>array(
 	"Goose Walk Settings,title",
 	"mingold"=>"Minimum gold to find (multiplied by level),range,10,100,1|10",

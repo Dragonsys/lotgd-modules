@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function deadcat_getmoduleinfo(){
 	$info = array(
 	"name"=>"Dead Cat",
-	"version"=>"1.4",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Graveyard Specials",
-	"download"=>"http://dragonprime.net/index.php?topic=2215.0",
+	"download"=>"",
 		"settings"=>array(
 		"Dead Cat - Event Settings,title",
 		"name"=>"Who grants the favor?,|Ramius",

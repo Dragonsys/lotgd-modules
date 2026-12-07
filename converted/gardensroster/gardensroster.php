@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gardensroster_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gardens Roster",
-		"author"=>"Chris Vorndran",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
 		"category"=>"Gardens",
-		"version"=>"1.0",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=74",
+		"version"=>"2.0",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"prefs"=>array(
 			"ingardens"=>"Is this user in the Gardens?,bool|0",

@@ -6,9 +6,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lightningrod_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lightning Rod",
-		"author" => "Lightbringer, tweaked by`!Enderandrew",
-		"version" => "1.1",
-		"download" => "http://dragonprime.net/users/enderwiggin/lightningrod.zip",
+		"author" => "Lightbringer, tweaked by`!Enderandrew`0, Converted by Eric Baugh",
+		"version" => "2.0",
+		"download" => "",
 		"category"=>"Forest Specials",
 		"vertxtloc"=>"http://dragonprime.net/users/enderwiggin/",
    	);

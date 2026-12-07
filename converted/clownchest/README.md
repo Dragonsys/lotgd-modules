@@ -1,6 +1,6 @@
 # Magic Clown Chest
 
-`clownchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`clownchest.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Ramius) or springs the guessed trap: a poison cloud, an explosion that leaves 1 
 ## Installing on Resurrection
 1. Copy `clownchest.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'clownchest'` to `resurrection_bundled_modules()` and
-   `'clownchest' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'clownchest' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ Ramius) or springs the guessed trap: a poison cloud, an explosion that leaves 1 
 No preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The two settings are cast to integers before they are compared.
 - The " +" added to the weapon or armor name is cut to the column's 50 characters (`mb_substr`). 1.1.2 on a non-strict

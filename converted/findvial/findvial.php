@@ -23,10 +23,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findvial_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Vial",
-		"version"=>"1.4",
-		"author"=>"Ozental Gimwald",
+		"version"=>"2.0",
+		"author"=>"Ozental Gimwald, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=729",
+		"download"=>"",
 	);
 	return $info;
 }

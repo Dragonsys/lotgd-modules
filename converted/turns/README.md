@@ -1,6 +1,6 @@
 # Carry over turns
 
-`turns.php` · **Category:** General · **Version:** 1.3.0 · **Author:** kickme
+`turns.php` · **Category:** General · **Version:** 2.0.0 · **Author:** kickme
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ total after carry-over.
 ## Installing on Resurrection
 1. Copy `turns.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'turns'` to `resurrection_bundled_modules()` and
-   `'turns' => '1.3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'turns' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ total after carry-over.
 | turns | Turns saved for carry-over (should be zero between days) | 0 |
 
 ## Changes from the original
+- Version raised from 1.3.0 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The `amount` setting, the game's turns setting, the saved turns and the player's turns are read as integers before
   arithmetic and comparisons (`''` in arithmetic is a TypeError on PHP 8).

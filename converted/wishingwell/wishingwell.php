@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function wishingwell_getmoduleinfo(){
 	$info = array(
 		"name"=>"Wishingwell",
-		"version"=>"1.4",
-		"author"=>"`@DaFish, `7updated by `2Robert",
+		"version"=>"2.0",
+		"author"=>"`@DaFish, `7updated by `2Robert`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=412",
+		"download"=>"",
 	);
 	return $info;
 }

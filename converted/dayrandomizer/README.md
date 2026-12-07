@@ -1,6 +1,6 @@
 # Day Randomizer
 
-`dayrandomizer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS
+`dayrandomizer.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ length differs from the usual one.
 ## Installing on Resurrection
 1. Copy `dayrandomizer.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'dayrandomizer'` to `resurrection_bundled_modules()` and
-   `'dayrandomizer' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'dayrandomizer' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ length differs from the usual one.
 With the defaults (both ends 4) nothing ever changes; set `shortday` and `longday` to different values.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - **Behaviour change:** the three day settings now run 1 to 6 instead of 1 to 12, and every value the module writes is
   held to 1–6. Resurrection's Game Settings page throws "Invalid game-day configuration." for any `daysperday` outside

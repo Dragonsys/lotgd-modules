@@ -5,10 +5,10 @@ function mushstrength_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"Mushroom Strength",
-		"version"=>"1.01",
-		"author"=>"RPGSL",
+		"version"=>"2.0",
+		"author"=>"RPGSL, Converted by Eric Baugh",
 		"category"=>"RPGSL",
-		"download"=>"http://www.rpdragon.com/lotgd/mushstrength.zip",
+		"download"=>"",
 	);
 	return $info;
 }

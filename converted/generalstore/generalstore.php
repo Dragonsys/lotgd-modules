@@ -16,10 +16,10 @@ require_once("lib/http.php");
 function generalstore_getmoduleinfo(){
     $info = array(
         "name"=>"General Store",
-        "version"=>"1.1",
-        "author"=>"Billie Kennedy",
+        "version"=>"2.0",
+        "author"=>"Billie Kennedy, Converted by Eric Baugh",
         "category"=>"Bkobjects",
-        "download"=>"http://dragonprime.net/users/Dannic/generalstore.zip",
+        "download"=>"",
         "vertxtloc"=>"http://dragonprime.net/users/Dannic/",
         "settings"=>array(
             "General Store - Settings,title",

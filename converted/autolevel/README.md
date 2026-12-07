@@ -1,6 +1,6 @@
 # Auto Level Up
 
-`autolevel.php` · **Category:** Forest · **Version:** 1.0.2 · **Author:** Thanatos, modified by MarcTheSlayer
+`autolevel.php` · **Category:** Forest · **Version:** 2.0.0 · **Author:** Thanatos, modified by MarcTheSlayer
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ reaches the next level, they gain a level (+1 level, +10 max HP and a full heal,
 ## Installing on Resurrection
 1. Copy `autolevel.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'autolevel'` to `resurrection_bundled_modules()` and
-   `'autolevel' => '1.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'autolevel' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ reaches the next level, they gain a level (+1 level, +10 max HP and a full heal,
 | user_autotrain | Level up automatically? | bool | No |
 
 ## Changes from the original
+- Version raised from 1.0.2 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - The referral reward `UPDATE` now binds the award and the referrer's id as parameters instead of writing them into

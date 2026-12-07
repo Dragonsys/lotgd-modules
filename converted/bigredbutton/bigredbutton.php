@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bigredbutton_getmoduleinfo(){
 	$info = array(
 		"name"=>"Big Red Button",
-		"version"=>"0.1",
-		"author"=>"dying",
+		"version"=>"1.0",
+		"author"=>"dying, Converted by Eric Baugh",
 		"category"=>"Joke",
-		"download"=>"http://www.dragonprime.net/users/dying"
+		"download"=>""
 	);
 	return $info;
 }

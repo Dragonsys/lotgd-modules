@@ -10,10 +10,10 @@ require_once("lib/villagenav.php");
 function addgems_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add Gems module",
-		"version"=>"1.0",
-		"author"=>"Shannon Brown",
+		"version"=>"2.0",
+		"author"=>"Shannon Brown, Converted by Eric Baugh",
 		"category"=>"Village",
-		"download"=>"core_module",
+		"download"=>"",
 		"prefs"=>array(
 			"Add Gems User Preferences,title",
 			"gotgems"=>"Has the player received their gems yet?,bool|0",

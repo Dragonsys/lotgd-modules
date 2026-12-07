@@ -8,10 +8,10 @@ function gforadate_getmoduleinfo(){
 	$d = date("Y-m-d");
 	$info = array(
 		"name"=>"Gift for a Date",
-		"author"=>"`@CortalUX",
-		"version"=>"1.0",
+		"author"=>"`@CortalUX`0, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"General",
-		"download"=>"http://www.dragonprime.net/users/CortalUX/gforadate.zip",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"settings"=>array(
 			"Gift for a Date - General Settings,title",

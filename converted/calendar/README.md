@@ -1,6 +1,6 @@
 # Calendar
 
-`calendar.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
+`calendar.php` · **Category:** General · **Version:** 2.0 · **Author:** JT Traub
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Admins can change the date in the module's settings; the month and weekday names
 ## Installing on Resurrection
 1. Copy `calendar.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'calendar'` to `resurrection_bundled_modules()` and
-   `'calendar' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'calendar' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -31,6 +31,7 @@ Admins can change the date in the module's settings; the month and weekday names
 | curYear | Current year | random on install |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - `curMonth`, `curDay` and `curYear` had an empty default, which does not fit their `range`/`int` types; they now
   default to 1. Because `get_module_setting()` returns that default, the install now checks the stored settings

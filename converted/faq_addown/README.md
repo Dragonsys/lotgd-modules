@@ -1,6 +1,6 @@
 # FAQ - Add Your Own
 
-`faq_addown.php` · **Category:** FAQ · **Version:** 0.0.2 · **Author:** MarcTheSlayer, written for Sara
+`faq_addown.php` · **Category:** FAQ · **Version:** 1.0.0 · **Author:** MarcTheSlayer, written for Sara
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ Both pages can be viewed without logging in.
 ## Installing on Resurrection
 1. Copy `faq_addown.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'faq_addown'` to `resurrection_bundled_modules()` and
-   `'faq_addown' => '0.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'faq_addown' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ Both pages can be viewed without logging in.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 0.0.2 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - `qanda` and `randg` were type `textarearesizeable,35`, which Resurrection refuses (the module could not be

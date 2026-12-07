@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function thecell_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Cell",
-		"version"=>"2.1",
-		"author"=>"`#Lonny Luberts",
+		"version"=>"3.0",
+		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"http://www.pqcomp.com/modules/mydownloads/visit.php?cid=3&lid=20",
+		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"prefs"=>array(
 			"The Cell Module User Preferences,title",

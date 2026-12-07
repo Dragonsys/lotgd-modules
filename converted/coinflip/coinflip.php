@@ -6,8 +6,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coinflip_getmoduleinfo(){
 	$info = array(
 		"name"=>"Coin Flip",
-		"version"=>"1.0",
-		"author"=>"Jeffrey Riddle",
+		"version"=>"2.0",
+		"author"=>"Jeffrey Riddle, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

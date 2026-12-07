@@ -1,6 +1,6 @@
 # Turn cap for dragonkillers
 
-`turnscap.php` · **Category:** General · **Version:** 20070207 · **Author:** Sixf00t4
+`turnscap.php` · **Category:** General · **Version:** 2.0 · **Author:** Sixf00t4
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ capped.
 ## Installing on Resurrection
 1. Copy `turnscap.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'turnscap'` to `resurrection_bundled_modules()` and
-   `'turnscap' => '20070207'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'turnscap' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ capped.
 | who | Who is imposing the cap? | text | The Gods |
 
 ## Changes from the original
+- Version raised from 20070207 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php` and added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast the `cap` setting to an integer before comparing and storing it (settings are strings).

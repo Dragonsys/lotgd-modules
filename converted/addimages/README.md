@@ -1,6 +1,6 @@
 # Add Images
 
-`addimages.php` · **Category:** PQcomp · **Version:** 1.13 · **Author:** Lonny Luberts
+`addimages.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -16,7 +16,7 @@ preferences. No images are included: you supply your own.
    `graveyard`, `gypsy`, `inn-desc`, `lodge`, `newday`, `rock` and `stables-desc`, each with a `...drunk.gif`
    variant (for example `gardens.gif` and `gardensdrunk.gif`).
 3. Resurrection only installs modules on its bundled list. Add `'addimages'` to `resurrection_bundled_modules()` and
-   `'addimages' => '1.13'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'addimages' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page, install the module, then activate it, and turn on the places you have images for.
 
@@ -31,6 +31,7 @@ preferences. No images are included: you supply your own.
 | user_addimages | Display Location Images? | bool | Yes |
 
 ## Changes from the original
+- Version raised from 1.13 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix that changes what the module does:** the on/off check used the hook name as the setting name, so the

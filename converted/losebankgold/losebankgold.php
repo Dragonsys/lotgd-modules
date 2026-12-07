@@ -15,8 +15,8 @@ their bank gold through an event in the forest.
 function losebankgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Bank Gold",
-		"version"=>"3.0",
-		"author"=>"DaveS",
+		"version"=>"4.0",
+		"author"=>"DaveS, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"",
 		"settings"=>array(

@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function aboutyou_getmoduleinfo(){
 	$info = array(
 		"name"=>"About Your Site",
-		"version"=>"1.02",
-		"author"=>"DaveS",
+		"version"=>"2.0",
+		"author"=>"DaveS, Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
 		"download"=>"",

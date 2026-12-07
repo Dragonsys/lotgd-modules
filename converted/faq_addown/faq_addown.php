@@ -9,10 +9,10 @@ function faq_addown_getmoduleinfo()
 	$info = array(
 		"name"=>"FAQ - Add Your Own",
 		"description"=>"Add your own questions and answers without having to edit any files.",
-		"version"=>"0.0.2", 
-		"author"=>"`@MarcTheSlayer`2, written for Sara",
+		"version"=>"1.0.0", 
+		"author"=>"`@MarcTheSlayer`2, written for Sara`0, Converted by Eric Baugh",
 		"category"=>"FAQ",
-		"download"=>"http://dragonprime.net/index.php?topic=9940.0",
+		"download"=>"",
 		"allowanonymous"=>TRUE,
 		"override_forced_nav"=>TRUE,
 		"settings"=>array(

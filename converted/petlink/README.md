@@ -1,6 +1,6 @@
 # Petition Link
 
-`petlink.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** CortalUX
+`petlink.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** CortalUX
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ only offered to accounts with petition rights.
 ## Installing on Resurrection
 1. Copy `petlink.php` and the `petlink/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'petlink'` to `resurrection_bundled_modules()` and
-   `'petlink' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'petlink' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ None.
 | check_link | Show petition link? | bool | 1 |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the colour code from the author (`` `@CortalUX ``): Resurrection shows the author as plain escaped text.
 - The script name is read as a string and `strrpos()` returning `false` is handled, so `substr()` never gets `null`

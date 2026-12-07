@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pitofdoom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Pit Of Doom?",
-		"version"=>"1.2.1",
-		"author"=>"Peter Corcoran - Spell Check by Lee Thomas",
+		"version"=>"2.0.0",
+		"author"=>"Peter Corcoran - Spell Check by Lee Thomas, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/R4000/pitofdoom-sc.txt",
+		"download"=>"",
 	);
 	return $info;
 }

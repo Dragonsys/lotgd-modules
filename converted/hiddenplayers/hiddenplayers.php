@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hiddenplayers_getmoduleinfo(){
     $info = array(
         "name"=>"Hidden Players",
-        "author"=>"Sixf00t4 - edit from XChrisX's onlinelist",
-        "version"=>"20050509",
+        "author"=>"Sixf00t4 - edit from XChrisX's onlinelist, Converted by Eric Baugh",
+        "version"=>"2.0",
         "category"=>"Administrative",
-        "download"=>"http://dragonprime.net/users/sixf00t4/hiddenplayers.zip",
+        "download"=>"",
         "vertxtloc"=>"http://dragonprime.net/users/sixf00t4/",
         "allowanonymous" => 1,
         "prefs"=>array(

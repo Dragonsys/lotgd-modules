@@ -3,9 +3,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function tormentsconfig_getmoduleinfo(){
 	$info = array(
 		"name"=>"Configure Torments",
-		"author" => "Iori",
-		"version" => "1.0",
-		"download" => "here",
+		"author" => "Iori, Converted by Eric Baugh",
+		"version" => "2.0",
+		"download" => "",
 		"category"=>"Graveyard",
 		"settings" => array(
 			"Configure Torments Options,title",

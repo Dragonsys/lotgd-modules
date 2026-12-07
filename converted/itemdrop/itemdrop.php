@@ -19,10 +19,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function itemdrop_getmoduleinfo(){
 	$info = array(
 		"name"=>"Item Drop Module",
-		"author"=>"Turock",
-		"version"=>"1.0",
+		"author"=>"Turock, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest",
-        "download"=>"http://dragonprime.net/users/Turock/itemdrop.zip",
+        "download"=>"",
 		"settings"=>array(
             "Item Drop Module Settings,title",
             "armorchance"=>"Chance for armor to be found in forest?,int|1000",

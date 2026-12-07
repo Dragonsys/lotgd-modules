@@ -1,6 +1,6 @@
 # Secret Laboratory
 
-`secretlab.php` · **Category:** PQcomp · **Version:** 2.21 · **Author:** Lonny Luberts
+`secretlab.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -16,7 +16,7 @@ jar strengths are shared module settings re-rolled on each visit.
    `modules/lib/` (the original keeps its page code there; the layout is kept).
 2. Copy the 21 images from `secretlab/images/` into the game's own `images/` folder.
 3. Resurrection only installs modules on its bundled list. Add `'secretlab'` to `resurrection_bundled_modules()` and
-   `'secretlab' => '2.21'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'secretlab' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ None declared. Undeclared settings `jar1`-`jar6` hold the current jar strengths 
 preferences `oldjar`, `mix` and `strength` hold each player's picture, bottle count and running strength.
 
 ## Changes from the original
+- Version raised from 2.21 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard to all three PHP files and removed their closing `?>`.
 - **Adding a chemical is a POST.** 1.1.2 made each bottle a GET link (picture and nav) that changed the player's mix,
   stats and the shared jars. Each bottle is now an image button in a form with the game's one-use action token, bound

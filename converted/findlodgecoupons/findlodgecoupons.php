@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findlodgecoupons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Lodge Coupons",
-		"version"=>"1.0",
-		"author"=>"umk, based on Find Gold by Eric Stevens",
+		"version"=>"2.0",
+		"author"=>"umk, based on Find Gold by Eric Stevens, Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"http://dragonprime.net/users/umk/findlodgecoupons.zip",
+		"download"=>"",
 		"settings"=>array(
 			"Find Lodge Coupons Event Settings,title",
 			"minlcoupons"=>"Minimum lodge points to find,range,0,100,1|10",

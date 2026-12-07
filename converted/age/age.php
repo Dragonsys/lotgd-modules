@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function age_getmoduleinfo(){
 	$info = array(
 		"name"=>"Age",
-		"author"=>"Lurch",
-		"version"=>"1.0b",
+		"author"=>"Lurch, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Stat Display",
-		"download"=>"http://dragonprime.net/users/Lurch/age.zip",
+		"download"=>"",
 		"prefs"=>array(
 			"Age Display Preferences,title",
 			"user_showspec"=>"Do you wish for Age to be displayed,bool|1",

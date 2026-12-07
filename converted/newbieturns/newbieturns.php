@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newbieturns_getmoduleinfo(){
     $info = array(
         "name"=>"Newbie Turns",
-        "version"=>"1.0",
-        "author"=>"Shannon Brown",
+        "version"=>"2.0",
+        "author"=>"Shannon Brown, Converted by Eric Baugh",
         "category"=>"General",
-		"download"=>"http://gemdust.com/module_download",
+		"download"=>"",
         "settings"=>array(
             "Newbie Turns - Settings,title",
 			"extraturns"=>"How many extra turns per day?,int|20",

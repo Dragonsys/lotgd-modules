@@ -8,10 +8,10 @@ function elessasfall_getmoduleinfo()
 {
  $info = array(
   "name"=>"Elessas Waterfall",
-  "author"=>"`@Elessa, technical assistant: `4Oliver Brendel",
-  "version"=>"1.0",
+  "author"=>"`@Elessa, technical assistant: `4Oliver Brendel`0, Converted by Eric Baugh",
+  "version"=>"2.0",
   "category"=>"Forest Specials",
-  "download"=>"http://dragonprime.net/dls/elessasfall.zip",
+  "download"=>"",
   "settings"=>array(
    "Elessas Fall - Preferences, title",
    "This module is gender-sensitive,note",

@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function adminsbday_getmoduleinfo(){
 	$info = array(
 		"name"=>"SysAdmin's Birth Day Gifts module",
-		"version"=>"1.0",
-		"author"=>"Daniel Kalchev",
+		"version"=>"2.0",
+		"author"=>"Daniel Kalchev, Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"http://lotgd.digsys.bg/adminsbday.zip",
+		"download"=>"",
                 "settings"=>array(
                         "SysAdmin's Birth Day Add Gifts Settings,title",
 			"date"=>"When is the holiday? (mm-dd),|12-14",

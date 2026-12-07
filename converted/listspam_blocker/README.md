@@ -1,6 +1,6 @@
 # Spam blocker - list.php
 
-`listspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`listspam_blocker.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Eric Stevens
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ are never blocked. About one hit in 50 clears out subnets first seen more than a
 ## Installing on Resurrection
 1. Copy `listspam_blocker.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'listspam_blocker'` to `resurrection_bundled_modules()` and
-   `'listspam_blocker' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'listspam_blocker' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ None declared. The module keeps its counters in an undeclared module setting, `l
 subnet => add time and access count).
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - `$_GET['c']` is read with `?? ''` (it is often missing; an undefined key is fatal on Resurrection).
 - The subnet is built with `?? ''` for the second and third parts, so an IPv6 address (no dots) no longer reads

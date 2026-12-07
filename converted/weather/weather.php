@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function weather_getmoduleinfo(){
 	$info = array(
 		"name"=>"Weather",
-		"author"=>"`4Talisman",
-		"version"=>"2.5",
+		"author"=>"`4Talisman`0, Converted by Eric Baugh",
+		"version"=>"3.0",
 		"category"=>"General",
-		"download"=>"core_module",
+		"download"=>"",
 		"settings"=>array(
 			"Normal Weather Settings,title",
 			"wxreport"=>"Village weather message|`n`&Today's weather is expected to be `^%s`&.`n",

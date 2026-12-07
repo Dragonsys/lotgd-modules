@@ -1,6 +1,6 @@
 # Newbie Turns
 
-`newbieturns.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
+`newbieturns.php` · **Category:** General · **Version:** 2.0 · **Author:** Shannon Brown
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ defaults the player gets 20 extra the first day, then 2 fewer each day until the
 ## Installing on Resurrection
 1. Copy `newbieturns.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'newbieturns'` to `resurrection_bundled_modules()` and
-   `'newbieturns' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'newbieturns' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ defaults the player gets 20 extra the first day, then 2 fewer each day until the
 | yesterday | Turns to grant at the next new day | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Settings, the preference and the player's age are read as integers (`''` in arithmetic is a TypeError on PHP 8).
 - The next day's grant is rounded to a whole number (an odd `extraturns` gave fractions such as 17.5, which made the

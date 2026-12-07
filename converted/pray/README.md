@@ -1,6 +1,6 @@
 # Praying to Ramius
 
-`pray.php` · **Category:** Graveyard Specials · **Version:** 0.1 · **Author:** Steve McCorry, Cleaned by: Chris Vorndran
+`pray.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Steve McCorry, Cleaned by: Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ Choosing to move on does nothing.
 ## Installing on Resurrection
 1. Copy `pray.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'pray'` to `resurrection_bundled_modules()` and
-   `'pray' => '0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pray' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -22,6 +22,7 @@ Choosing to move on does nothing.
 | favor | Favor gained or lost by praying to Ramius | int | 10 |
 
 ## Changes from the original
+- Version raised from 0.1 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Removed the `<br>` from the author text (author text is shown escaped).

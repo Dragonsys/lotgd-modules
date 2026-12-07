@@ -1,6 +1,6 @@
 # PVP Immunity
 
-`pvpimmunity.php` · **Category:** PVP · **Version:** 1.0 · **Author:** JT Traub
+`pvpimmunity.php` · **Category:** PVP · **Version:** 2.0 · **Author:** JT Traub
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ attack that it locks them in.
 ## Installing on Resurrection
 1. Copy `pvpimmunity.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'pvpimmunity'` to `resurrection_bundled_modules()` and
-   `'pvpimmunity' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pvpimmunity' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ Player preferences:
 | check_willing | Willing to engage in PvP? (bool, the player sets it in Preferences) | 1 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Nothing else needed changing.
 

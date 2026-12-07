@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function faqmute_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Mute",
-		"version"=>"1.1",
-		"author"=>"Booger",
+		"version"=>"2.0",
+		"author"=>"Booger, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"core_module",
+		"download"=>"",
 		"prefs"=>array(
 			"Newbie Mute User Prefs, title",
 			"seenfaq"=>"Has the player seen the FAQ,bool|0",

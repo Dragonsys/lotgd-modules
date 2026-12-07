@@ -1,6 +1,6 @@
 # Mana Core
 
-`mana.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos
+`mana.php` · **Category:** Specialties · **Version:** 2.0 · **Author:** Thanatos
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ fill; this module never reads it or spends mana.
 ## Installing on Resurrection
 1. Copy `mana.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'mana'` to `resurrection_bundled_modules()` and
-   `'mana' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'mana' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ fill; this module never reads it or spends mana.
 | lvlgain | Increments gained toward the next mana point | 0 |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - **Behaviour change:** the `skills` table was created with `TYPE=MyISAM`, which current MySQL and MariaDB reject. On
   1.1.x that failed silently and no table was made; on Resurrection a failed query throws, so installing would fail.

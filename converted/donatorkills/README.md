@@ -1,6 +1,6 @@
 # Donator Kills
 
-`donatorkills.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Maynard Price
+`donatorkills.php` · **Category:** Forest · **Version:** 2.0 · **Author:** Maynard Price
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ are added to the player's donation total and the player is told the new total.
 ## Installing on Resurrection
 1. Copy `donatorkills.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'donatorkills'` to `resurrection_bundled_modules()` and
-   `'donatorkills' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'donatorkills' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ are added to the player's donation total and the player is told the new total.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast `pointsperkill` to an integer (a `''` setting is a TypeError in PHP 8 arithmetic).

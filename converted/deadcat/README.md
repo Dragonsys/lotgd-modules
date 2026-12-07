@@ -1,6 +1,6 @@
 # Dead Cat
 
-`deadcat.php` · **Category:** Graveyard Specials · **Version:** 1.4 · **Author:** Robert
+`deadcat.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ Two times in five it was a cat, and Ramius is pleased: +1 torment (grave fight) 
 ## Installing on Resurrection
 1. Copy `deadcat.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'deadcat'` to `resurrection_bundled_modules()` and
-   `'deadcat' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'deadcat' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ Two times in five it was a cat, and Ramius is pleased: +1 torment (grave fight) 
 | maxfav | Maximum favour | range 2-50 | 8 |
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast the favour settings to integers before `e_rand()` (an empty string there is a TypeError in PHP 8), and the

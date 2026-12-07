@@ -1,6 +1,6 @@
 # Small Girl
 
-`smallgirl.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
+`smallgirl.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ nothing. Leaving her gets the player hit by a rock: -1 charm and hitpoints cut t
 ## Installing on Resurrection
 1. Copy `smallgirl.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'smallgirl'` to `resurrection_bundled_modules()` and
-   `'smallgirl' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'smallgirl' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ nothing. Leaving her gets the player hit by a rock: -1 charm and hitpoints cut t
 None.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; removed the closing `?>`.
 - Walking her no longer takes turns below 0, and the rock no longer takes charm below 0 (both columns are unsigned on
   strict MariaDB, so a negative value stops the page). A player with no turns left still can walk her, as before;

@@ -1,6 +1,6 @@
 # Top Donators
 
-`topdonators.php` · **Category:** PQcomp · **Version:** 1.02 · **Author:** Lonny Luberts
+`topdonators.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ to ten players with donation points, highest first, with links back to the Hall 
 ## Installing on Resurrection
 1. Copy `topdonators.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'topdonators'` to `resurrection_bundled_modules()` and
-   `'topdonators' => '1.02'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'topdonators' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ to ten players with donation points, highest first, with links back to the Hall 
 None.
 
 ## Changes from the original
+- Version raised from 1.02 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed `require_once("common.php");` from the run function (the game has already loaded it).
 - With fewer than ten donators the loop read `$row['name']` from `false` (a PHP 8 warning, fatal on Resurrection);

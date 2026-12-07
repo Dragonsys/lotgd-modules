@@ -17,9 +17,9 @@ function autolevel_getmoduleinfo()
 	$info = array(
 		"name"=>"Auto Level Up",
 		"description"=>"Allow players to auto level up in the forest instead of fighting a Master.",
-		"version"=>"1.0.2",
-		"author"=>"`4Thanatos`2, modified by `@MarcTheSlayer",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=1447",
+		"version"=>"2.0.0",
+		"author"=>"`4Thanatos`2, modified by `@MarcTheSlayer`0, Converted by Eric Baugh",
+		"download"=>"",
 		"category"=>"Forest",
 		"settings"=>array(
 			"levellimit"=>"Maximum level that can be gained:,int|15",

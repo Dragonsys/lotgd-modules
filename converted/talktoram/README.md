@@ -1,6 +1,6 @@
 # Talk Ramius
 
-`talktoram.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`talktoram.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Harry Balzitch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ A graveyard event: the dead player sits on a bench with Ramius, chats about poli
 ## Installing on Resurrection
 1. Copy `talktoram.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'talktoram'` to `resurrection_bundled_modules()` and
-   `'talktoram' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'talktoram' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ A graveyard event: the dead player sits on a bench with Ramius, chats about poli
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 

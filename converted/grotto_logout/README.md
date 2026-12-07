@@ -1,6 +1,6 @@
 # Grotto Logout
 
-`grotto_logout.php` · **Category:** Administrative · **Version:** 0.0.5 · **Author:** MarcTheSlayer
+`grotto_logout.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ get the link; other accounts need the `allow` preference. If an account loses ac
 ## Installing on Resurrection
 1. Copy `grotto_logout.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'grotto_logout'` to `resurrection_bundled_modules()` and
-   `'grotto_logout' => '0.0.5'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'grotto_logout' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ get the link; other accounts need the `allow` preference. If an account loses ac
 | lastloc | Location before logging out (text) | (empty) |
 
 ## Changes from the original
+- Version raised from 0.0.5 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - **Behaviour change (how the logout happens):** Resurrection logs out only by a POST from its own logout form; a GET of
   `login.php?op=logout&grotto=1` shows that form, whose address drops `grotto=1`, so the original link never reached

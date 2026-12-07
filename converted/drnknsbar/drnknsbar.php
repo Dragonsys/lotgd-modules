@@ -10,10 +10,10 @@ function drnknsbar_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"Drunkness Bar",
-		"version"=>"1.1",
-		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer",
+		"version"=>"2.0",
+		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer`0, Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=423",
+		"download"=>"",
 		"requires"=>array(
 			"drinks"=>"1.1|John J. Collins`nHeavily modified by JT Traub, core_module"
 		)

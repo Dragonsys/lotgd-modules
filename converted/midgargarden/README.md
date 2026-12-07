@@ -1,6 +1,6 @@
 # Garden of Honor
 
-`midgargarden.php` · **Category:** Village · **Version:** 1.0 · **Author:** Gilwen
+`midgargarden.php` · **Category:** Village · **Version:** 2.0 · **Author:** Gilwen
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ source.
 ## Installing on Resurrection
 1. Copy `midgargarden.php` and the `midgargarden/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'midgargarden'` to `resurrection_bundled_modules()` and
-   `'midgargarden' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'midgargarden' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ source.
 | midgargardenloc | Where do the gardens appear? (village name) | the game's village name |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Translated the German settings title and label to English ("Midgar Gardens - Settings", "Where do the gardens
   appear? (village name)"); the originals also had mis-encoded umlauts.

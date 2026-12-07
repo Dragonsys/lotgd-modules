@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function nationflag_getmoduleinfo(){
 	$info = array(
 		"name"=>"National Flags",
-		"author"=>"Chris Vorndran, `6Idea: `2Robert`0",
+		"author"=>"Chris Vorndran, `6Idea: `2Robert`0, Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"version"=>"1.0",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=68",
+		"version"=>"2.0",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"National Flags - Settings,title",

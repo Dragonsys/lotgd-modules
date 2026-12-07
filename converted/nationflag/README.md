@@ -1,6 +1,6 @@
 # National Flags
 
-`nationflag.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Chris Vorndran, Idea: Robert
+`nationflag.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Chris Vorndran, Idea: Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Coun
 1. Copy `nationflag.php` into the game's `modules/` folder, and the `images/nationflag/` folder into the game's
    `images/` folder (so the flags end up in `images/nationflag/`).
 2. Resurrection only installs modules on its bundled list. Add `'nationflag'` to `resurrection_bundled_modules()` and
-   `'nationflag' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'nationflag' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Coun
 | user_nationality | What is your nationality? (one choice per flag file) | None |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Removed the `<br>` from the author text (author text is shown escaped).
 - The flags moved from `modules/nationflag/` to the game's `images/nationflag/`. Resurrection's sample server rules

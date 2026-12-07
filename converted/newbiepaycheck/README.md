@@ -1,6 +1,6 @@
 # Newbie Paycheck
 
-`newbiepaycheck.php` · **Category:** Newday · **Version:** 1.0 · **Author:** Maynard Price
+`newbiepaycheck.php` · **Category:** Newday · **Version:** 2.0 · **Author:** Maynard Price
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ days); a player with fewer turns is told there is no paycheck after a resurrecti
 ## Installing on Resurrection
 1. Copy `newbiepaycheck.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'newbiepaycheck'` to `resurrection_bundled_modules()`
-   and `'newbiepaycheck' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   and `'newbiepaycheck' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ days); a player with fewer turns is told there is no paycheck after a resurrecti
 | dk | Only players at or below this many DKs get the paycheck | int | 4 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - The settings are cast to integers before they are compared or multiplied (a blank setting is a fatal PHP 8 warning).

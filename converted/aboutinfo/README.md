@@ -1,6 +1,6 @@
 # About Page Server Info
 
-`aboutinfo.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
+`aboutinfo.php` · **Category:** General · **Version:** 2.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ Lets the admin add free text (colour codes and HTML) to the game's About page wi
 ## Installing on Resurrection
 1. Copy `aboutinfo.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'aboutinfo'` to `resurrection_bundled_modules()` and
-   `'aboutinfo' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'aboutinfo' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ Lets the admin add free text (colour codes and HTML) to the game's About page wi
 | info | Server info text shown on the About page (textarea) | (empty) |
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Added a settings note that images must be on this server and that style attributes and scripts are blocked (the
   Content Security Policy). Nothing else changed.

@@ -1,6 +1,6 @@
 # Site Rules
 
-`siterules.php` · **Category:** Rule Modules · **Version:** 1.4 · **Author:** Christopher King
+`siterules.php` · **Category:** Rule Modules · **Version:** 2.0 · **Author:** Christopher King
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ settings (colour codes allowed), then a link back to the village. It also fires 
 ## Installing on Resurrection
 1. Copy `siterules.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'siterules'` to `resurrection_bundled_modules()` and
-   `'siterules' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'siterules' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ settings (colour codes allowed), then a link back to the village. It also fires 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - `$op` was never set, so `if ($op=="")` read an undefined variable (a warning, fatal on Resurrection). It is now set to
   `""`, so the page always shows, as it did in 1.1.x.

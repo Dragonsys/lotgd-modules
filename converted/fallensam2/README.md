@@ -1,6 +1,6 @@
 # Fallen Samurai II
 
-`fallensam2.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`fallensam2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ to level × `maxgold` gold from his pouch, and reads his journal for +2 attack, 
 ## Installing on Resurrection
 1. Copy `fallensam2.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'fallensam2'` to `resurrection_bundled_modules()` and
-   `'fallensam2' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'fallensam2' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ to level × `maxgold` gold from his pouch, and reads his journal for +2 attack, 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; line endings normalised to LF.
 - The settings are read as integers, and the gold found is cast to an integer (`e_rand()` can return a float).
 - The slider ranges were 200–300 and 800–1500, which the defaults (10 and 100) lie outside. Resurrection refuses a

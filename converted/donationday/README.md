@@ -1,6 +1,6 @@
 # Donation Day
 
-`donationday.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
+`donationday.php` · **Category:** General · **Version:** 2.0 · **Author:** Oliver Brendel
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ Each new day the player gets a few points (default 1), and each dragon kill give
 ## Installing on Resurrection
 1. Copy `donationday.php` and the `donationday/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'donationday'` to `resurrection_bundled_modules()` and
-   `'donationday' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'donationday' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 4. Optional: `donationday/donationday.sql` adds a German translation of the dragon-kill message. Run it by hand in the
@@ -24,6 +24,7 @@ Each new day the player gets a few points (default 1), and each dragon kill give
 | donationnewday | Amount of donation points each new day | 1 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Both settings are read as integers before they are added (`''` in arithmetic is a TypeError on PHP 8).
 - The new `donation` total is kept at 0 or more, since the column is unsigned and strict MariaDB would refuse a

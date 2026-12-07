@@ -1,6 +1,6 @@
 # Newbie Mute
 
-`faqmute.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Booger
+`faqmute.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Booger
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ have seen the FAQ, which resets the flag so they must read it again.
 ## Installing on Resurrection
 1. Copy `faqmute.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'faqmute'` to `resurrection_bundled_modules()` and
-   `'faqmute' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'faqmute' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ None.
 | seenfaq | Has the player seen the FAQ (bool) | 0 |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - **Behaviour change (staff reset):** the reset used to happen on a GET of `bio.php?op=faqmute`, with no permission
   check of its own. "FAQmute player" now opens the module's own page (`runmodule.php?module=faqmute&op=faqmute`),

@@ -1,6 +1,6 @@
 # Keep Money
 
-`keepgold.php` · **Category:** Dragonkill · **Version:** 1.0 · **Author:** Christian Rutsch
+`keepgold.php` · **Category:** Dragonkill · **Version:** 2.0 · **Author:** Christian Rutsch
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ clears them. Both options are off by default, so nothing is kept until an admin 
 ## Installing on Resurrection
 1. Copy `keepgold.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'keepgold'` to `resurrection_bundled_modules()` and
-   `'keepgold' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'keepgold' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ clears them. Both options are off by default, so nothing is kept until an admin 
 | bank | Saved bank gold (wiped right after the dragon kill) | hidden | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php` (doc Notes: with `short_open_tag` off the module did not load).
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.

@@ -1,6 +1,6 @@
 # Find Donation Points
 
-`finddp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Daniel Kalchev
+`finddp.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Daniel Kalchev
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ effect on the Hunter's Lodge economy before enabling it.
 ## Installing on Resurrection
 1. Copy `finddp.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'finddp'` to `resurrection_bundled_modules()` and
-   `'finddp' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'finddp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ effect on the Hunter's Lodge economy before enabling it.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - `maxpoints` is read as an integer (an empty value made `e_rand()` throw on PHP 8), and the points found are cast to
   an integer.

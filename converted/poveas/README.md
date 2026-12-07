@@ -1,6 +1,6 @@
 # Poveas's Pheasant Hunt
 
-`poveas.php` · **Category:** Forest · **Version:** 3.0 · **Author:** Reznarth, Updates by Lonny Luberts
+`poveas.php` · **Category:** Forest · **Version:** 4.0 · **Author:** Reznarth, Updates by Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ away. A new day resets the hunting turns; a dragon kill takes away the dog, bow,
 1. Copy `poveas.php` into the game's `modules/` folder, and `lib/poveas.php` into `modules/lib/` (the original keeps
    its page code in `modules/lib/poveas.php`, not in a `poveas/` folder; the layout is kept).
 2. Resurrection only installs modules on its bundled list. Add `'poveas'` to `resurrection_bundled_modules()` and
-   `'poveas' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'poveas' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -36,6 +36,7 @@ away. A new day resets the hunting turns; a dragon kill takes away the dog, bow,
 | feedbone | Dog needs a bone | bool | 0 |
 
 ## Changes from the original
+- Version raised from 3.0 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard to both files; dropped the closing `?>` at the end of both.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Reznarth, `3Updates by Lonny Luberts".
 - **Buying and hunting are now POST.** Buying the dog, the bow, a bone and hunting were GET nav links; buying arrows

@@ -1,6 +1,6 @@
 # Drunkness Bar
 
-`drnknsbar.php` · **Category:** Stat Display · **Version:** 1.1 · **Author:** Death Dragon, bug fixed by MarcTheSlayer
+`drnknsbar.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Death Dragon, bug fixed by MarcTheSlayer
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ version 1.1) installed and active.
 ## Installing on Resurrection
 1. Copy `drnknsbar.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'drnknsbar'` to `resurrection_bundled_modules()` and
-   `'drnknsbar' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'drnknsbar' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ version 1.1) installed and active.
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - Cast the drinks module's `drunkeness` preference to an integer, so a missing or odd value always matches a step and
   never reads an undefined array key (fatal on Resurrection).

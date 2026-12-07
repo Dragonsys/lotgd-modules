@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function showoff_getmoduleinfo(){
 		$info = array(
 			"name"=>"Showing Off",
-			"author"=>"Steve McCorry",
-			"version"=>"0.1",
+			"author"=>"Steve McCorry, Converted by Eric Baugh",
+			"version"=>"1.0",
 			"category"=>"Forest Specials",
-			"download"=>"http://dragonprime.net/users/Selekta/showoff.zip",
+			"download"=>"",
 			"settings"=>array(
 			"Showing Off Settings,title",
 				"charm"=>"How much charm does a player get for showing off?,int|5",

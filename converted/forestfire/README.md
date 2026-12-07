@@ -1,6 +1,6 @@
 # Forest Fire
 
-`forestfire.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`forestfire.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ one left. There are no choices.
 ## Installing on Resurrection
 1. Copy `forestfire.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'forestfire'` to `resurrection_bundled_modules()` and
-   `'forestfire' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'forestfire' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ one left. There are no choices.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The large "F I R E !" heading was wrapped in `<font size='+3'>`, which the Content Security Policy rules out. It now
   uses `resurrection_presentation('larger')` / `resurrection_presentation('larger-end')` (the `.rz-larger` class).

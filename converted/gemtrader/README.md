@@ -1,6 +1,6 @@
 # The Gem Trader
 
-`gemtrader.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Gary Hartzell
+`gemtrader.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Gary Hartzell
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ Readme: `gemtrader/gemtrader.txt`.
 ## Installing on Resurrection
 1. Copy `gemtrader.php` and the `gemtrader/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gemtrader'` to `resurrection_bundled_modules()` and
-   `'gemtrader' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gemtrader' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, **save its settings** (see Limits), then activate it.
 
@@ -33,6 +33,7 @@ Readme: `gemtrader/gemtrader.txt`.
 | times_visited | How many times the player has been visited by the trader today (int) | (none) |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Settings and the visit-count pref are cast to integers before comparisons, arithmetic and `e_rand()` (an empty value
   is a TypeError in PHP 8); the offer is stored as an integer.

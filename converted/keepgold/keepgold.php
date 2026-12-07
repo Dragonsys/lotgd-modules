@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function keepgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Money",
-		"version"=>"1.0",
-		"author"=>"Christian Rutsch",
+		"version"=>"2.0",
+		"author"=>"Christian Rutsch, Converted by Eric Baugh",
 		"category"=>"Dragonkill",
 		"settings"=>array(
 			"howmuch"=>"How much percent of gold should be kept after dk?,int|50",

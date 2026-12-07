@@ -1,6 +1,6 @@
 # Home Navs
 
-`homenavs.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
+`homenavs.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ in a new window.
 ## Installing on Resurrection
 1. Copy `homenavs.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'homenavs'` to `resurrection_bundled_modules()` and
-   `'homenavs' => '1.12'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'homenavs' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it, and fill in the slots in its settings.
 
@@ -24,6 +24,7 @@ in a new window.
 | nav1link ... nav10link | Link address for slot N | text | empty |
 
 ## Changes from the original
+- Version raised from 1.12 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix that changes what the module does:** the loop ran over slots 0 to 9, so slot 10 never showed (and slot 0

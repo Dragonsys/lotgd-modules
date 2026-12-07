@@ -1,6 +1,6 @@
 # Clan News
 
-`clannews.php` · **Category:** Clan · **Version:** 0.1 · **Author:** dying
+`clannews.php` · **Category:** Clan · **Version:** 1.0 · **Author:** dying
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ player's clan, under "Recent News for <clan>", translated the same way as the da
 ## Installing on Resurrection
 1. Copy `clannews.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'clannews'` to `resurrection_bundled_modules()` and
-   `'clannews' => '0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'clannews' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ player's clan, under "Recent News for <clan>", translated the same way as the da
 | maxevents | Maximum number of news events to display | range 0-25 | 5 |
 
 ## Changes from the original
+- Version raised from 0.1 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - The news query now binds the clan id and the limit as parameters (`?`) instead of concatenating them into the SQL;

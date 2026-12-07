@@ -6,10 +6,10 @@ function aciddragon_getmoduleinfo()
 	$info = array
 	(
 		"name"		=> "Acid Dragon",
-		"version"	=> "1.01",
-		"author"	=> "RPGSL",
+		"version"	=> "2.0",
+		"author"	=> "RPGSL, Converted by Eric Baugh",
 		"category"	=> "RPGSL",
-		"download"	=> "http://www.rpdragon.com/lotgd/aciddragon.zip",
+		"download"	=> "",
 		"vertxtloc" => "http://www.rpdragon.com/",
 		"description"=>"The Acid Dragon will attack only those characters with too much charm. You set the limit in the Module Manager.",
 		"settings"	=> array

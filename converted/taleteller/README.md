@@ -1,6 +1,6 @@
 # Tale Teller
 
-`taleteller.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Robert
+`taleteller.php` · **Category:** Gardens · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ summaries at random, with a link back to the Gardens. No game effects. Some tale
 ## Installing on Resurrection
 1. Copy `taleteller.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'taleteller'` to `resurrection_bundled_modules()` and
-   `'taleteller' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'taleteller' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ summaries at random, with a link back to the Gardens. No game effects. Some tale
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 
 ## Limits on Resurrection

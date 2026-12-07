@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function topdonators_getmoduleinfo(){
 	$info = array(
 		"name"=>"Top Donators",
-		"version"=>"1.02",
-		"author"=>"`#Lonny Luberts",
+		"version"=>"2.0",
+		"author"=>"`#Lonny Luberts`0, Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"http://www.pqcomp.com/modules/mydownloads/visit.php?cid=3&lid=84",
+		"download"=>"",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 	);
 	return $info;

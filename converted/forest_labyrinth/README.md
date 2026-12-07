@@ -1,6 +1,6 @@
 # Forest Labyrinth
 
-`forest_labyrinth.php` · **Category:** RPGSL · **Version:** 1.02 · **Author:** RPGSL and Joker
+`forest_labyrinth.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL and Joker
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ hitpoints, with a news line and a debug log entry. Otherwise they find the way o
 ## Installing on Resurrection
 1. Copy `forest_labyrinth.php` and the `forest_labyrinth/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'forest_labyrinth'` to `resurrection_bundled_modules()`
-   and `'forest_labyrinth' => '1.02'` to `resurrection_bundled_module_versions()` in
+   and `'forest_labyrinth' => '2.0'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php`. A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ hitpoints, with a news line and a debug log entry. Otherwise they find the way o
 | dkzero | Allow characters with 0 dragon kills to lose max hitpoints (bool) | 0 |
 
 ## Changes from the original
+- Version raised from 1.02 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Converted the file from Windows-1252 to UTF-8 (an en dash and a curly apostrophe in the story text were not valid
   UTF-8 and would have printed as nothing or garbage).

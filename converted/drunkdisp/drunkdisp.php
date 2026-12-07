@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function drunkdisp_getmoduleinfo(){
   	$info = array(
     		"name"=>"Drunk Display",
-    		"version"=>"1.2",
-    		"author"=>"`!Hex",
+    		"version"=>"2.0",
+    		"author"=>"`!Hex`0, Converted by Eric Baugh",
     		"category"=>"Stat Display",
-    		"download"=>"http://dragonprime.net/users/Hex/drunkdisp.zip",
+    		"download"=>"",
     		"settings"=>array(
     			"Drunk List Values,title",
     			"sober"=>"Sober,text|Stone Cold Sober",

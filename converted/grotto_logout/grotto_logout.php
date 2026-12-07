@@ -24,10 +24,10 @@ function grotto_logout_getmoduleinfo()
 	$info = array(
 		"name"=>"Grotto Logout",
 		"description"=>"A logout link in the grotto.",
-		"version"=>"0.0.5",
-		"author"=>"`@MarcTheSlayer",
+		"version"=>"1.0.0",
+		"author"=>"`@MarcTheSlayer`0, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net/index.php?topic=10170.0",
+		"download"=>"",
 		"settings"=>array(
 			"Settings,title",
 			"logoutloc"=>"Location players log out to:,string,25|The Grotto",

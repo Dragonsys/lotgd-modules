@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bobcat_getmoduleinfo(){
 	$info = array(
 		"name"=>"bobcat",
-		"version"=>"1.1",
-		"author"=>"Gator, based on tutorial by Shannon Brown",
+		"version"=>"2.0",
+		"author"=>"Gator, based on tutorial by Shannon Brown, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/pmccord/bobcat.zip",
+		"download"=>"",
 	);
 	return $info;
 }

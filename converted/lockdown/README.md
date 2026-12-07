@@ -1,6 +1,6 @@
 # Lockdown
 
-`lockdown.php` · **Category:** Administrative · **Version:** 0.16 · **Author:** Chris Vorndran
+`lockdown.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ open a staff page or reach the end of a bio. `templock` is cleared at the player
 ## Installing on Resurrection
 1. Copy `lockdown.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'lockdown'` to `resurrection_bundled_modules()` and
-   `'lockdown' => '0.16'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'lockdown' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ None.
 | count | This user has been locked down this many times | int | 0 |
 
 ## Changes from the original
+- Version raised from 0.16 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Cast the `count` preference to an integer before incrementing it (incrementing `''` is deprecated in PHP 8.3+).
 - **Behaviour change (bug fix):** `$sesssion['user']['alive'] = false` was a typo, so the player was never set dead;

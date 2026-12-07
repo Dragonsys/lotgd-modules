@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function easteregg_getmoduleinfo(){
 	$info = array(
 		"name"=>"Easter Egg",
-		"version"=>"1.0",
-		"author"=>"`2Robert",
+		"version"=>"2.0",
+		"author"=>"`2Robert`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials - Holiday",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=738",
+		"download"=>"",
 		"description"=>"Designed to be active on Easter Sunday",
 		"settings"=>array(
 			"Easter Egg - Settings,title",

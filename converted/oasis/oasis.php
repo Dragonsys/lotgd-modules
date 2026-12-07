@@ -13,8 +13,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oasis_getmoduleinfo(){
 	$info = array(
 		"name"=>"oasis",
-		"version"=>"1.0",
-		"author"=>"Zachery Delafosse",
+		"version"=>"2.0",
+		"author"=>"Zachery Delafosse, Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
 	);
 	return $info;

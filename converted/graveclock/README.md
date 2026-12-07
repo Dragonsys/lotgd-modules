@@ -1,6 +1,6 @@
 # The Graveyard Clock
 
-`graveclock.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
+`graveclock.php` · **Category:** Graveyard · **Version:** 2.0 · **Author:** CortalUX
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ text (for example "A sinister demon hangs upon the door, chanting that the new d
 ## Installing on Resurrection
 1. Copy `graveclock.php` and the `graveclock/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'graveclock'` to `resurrection_bundled_modules()` and
-   `'graveclock' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'graveclock' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ text (for example "A sinister demon hangs upon the door, chanting that the new d
 | user_showTime | See the time till the next new day in the Graveyard | bool | Yes |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - **Behaviour change (bug fix):** the hook read the preference `showTime`, but the module declares `user_showTime`,

@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function listspam_blocker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Spam blocker - list.php",
-		"version"=>"1.0",
-		"author"=>"Eric Stevens",
+		"version"=>"2.0",
+		"author"=>"Eric Stevens, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"core_module",
+		"download"=>"",
 	);
 	return $info;
 }

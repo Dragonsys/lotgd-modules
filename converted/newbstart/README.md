@@ -1,6 +1,6 @@
 # Newbie Start
 
-`newbstart.php` · **Category:** Administrative · **Version:** Build 1.00 · **Author:** Middleclaw
+`newbstart.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Middleclaw
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ get it at their next new day, because the preference starts at 0.
 ## Installing on Resurrection
 1. Copy `newbstart.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'newbstart'` to `resurrection_bundled_modules()` and
-   `'newbstart' => 'Build 1.00'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'newbstart' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ get it at their next new day, because the preference starts at 0.
 | bonus | Has the user received a bonus? | int | 0 |
 
 ## Changes from the original
+- Version raised from Build 1.00 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the colour code from the author (`` `1Middleclaw ``): Resurrection shows the author as plain escaped text.
 - Cast the three settings and the `bonus` preference to integers before they are used in arithmetic (module settings

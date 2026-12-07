@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function sulink_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser Link",
-		"author"=>"Chris Vorndran",
-		"version"=>"0.11",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"1.0",
 		"category"=>"Administrative",
-		"download"=>"http://dragonprime.net/users/Sichae/sulink.zip",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Places a link to the Grotto at the bottom of MOST of the nav areas.",
 		);

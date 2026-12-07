@@ -1,6 +1,6 @@
 # Find Gold III
 
-`findgold3.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert, based on Eric Stevens Findgold
+`findgold3.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, based on Eric Stevens Findgold
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ boy, scaring off a bandit, teaching a farm boy and so on). Logged in the debug l
 ## Installing on Resurrection
 1. Copy `findgold3.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'findgold3'` to `resurrection_bundled_modules()` and
-   `'findgold3' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'findgold3' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ boy, scaring off a bandit, teaching a farm boy and so on). Logged in the debug l
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the `<br>` from the author text (author text is shown escaped); it reads "Robert, based on ...".
 - The settings are read as integers, and the gold found is cast to an integer (`e_rand()` can return a float).

@@ -1,6 +1,6 @@
 # Wishingwell
 
-`wishingwell.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** DaFish, updated by Robert
+`wishingwell.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** DaFish, updated by Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ gold and 1–3 gems half the time. Each wish has some "nothing happens" results.
 ## Installing on Resurrection
 1. Copy `wishingwell.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'wishingwell'` to `resurrection_bundled_modules()` and
-   `'wishingwell' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'wishingwell' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -21,6 +21,7 @@ gold and 1–3 gems half the time. Each wish has some "nothing happens" results.
 None.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - Removed the HTML `<br>` from the author text (shown escaped on Resurrection); it now reads "DaFish, updated by

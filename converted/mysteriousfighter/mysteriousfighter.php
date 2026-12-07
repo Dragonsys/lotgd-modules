@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mysteriousfighter_getmoduleinfo() {
 	$info = array(
 		"name"=>"mysteriousfighter",
-		"version"=>"0.85",
-		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix",
+		"version"=>"1.0",
+		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://www.freewebs.com/brokenpremise/mysteriousfighter.zip",
+		"download"=>"",
 		"description"=>"For fans of 8-bit Theatre, this forest event should be good for some laughs."
 	);
 	return $info;

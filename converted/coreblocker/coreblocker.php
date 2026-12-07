@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coreblocker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Block Core Programs",
-		"version"=>"1.01",
-		"author"=>"DaveS, idea by Daddlertl and Nightborn",
+		"version"=>"2.0",
+		"author"=>"DaveS, idea by Daddlertl and Nightborn, Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"",
 		"settings"=>array(

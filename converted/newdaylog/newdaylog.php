@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newdaylog_getmoduleinfo(){
     $info = array(
         "name"=>"Newday Log (put certain stuff into the debuglog on a player newday to track stuff down)",
-        "version"=>"1.0",
-        "author"=>"Oliver Brendel",
+        "version"=>"2.0",
+        "author"=>"Oliver Brendel, Converted by Eric Baugh",
         "category"=>"Administrative",
-        "download"=>"http://lotgd-downloads.com",
+        "download"=>"",
       
     );
     return $info;

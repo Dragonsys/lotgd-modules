@@ -1,6 +1,6 @@
 # Ear Scoop
 
-`earscoop.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`earscoop.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ without enough gems escorts her home instead and loses a forest fight. Giving he
 ## Installing on Resurrection
 1. Copy `earscoop.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'earscoop'` to `resurrection_bundled_modules()` and
-   `'earscoop' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'earscoop' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ without enough gems escorts her home instead and loses a forest fight. Giving he
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - The forest fight lost escorting the woman home and the charm point lost by giving nothing keep `turns` and `charm` at 0 or more (`max(0, ...)`): both are unsigned and strict MariaDB refuses a negative value (1.1.2 on non-strict MySQL stored 0 too).

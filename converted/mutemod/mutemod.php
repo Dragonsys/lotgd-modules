@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mutemod_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mute Moderation",
-		"version"=>"1.1",
-		"author"=>"Sneakabout",
+		"version"=>"2.0",
+		"author"=>"Sneakabout, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"core_module",
+		"download"=>"",
 		"prefs"=>array(
 			"Mute Moderation User Preferences,title",
             "muted"=>"Is this person muted?,bool|0",

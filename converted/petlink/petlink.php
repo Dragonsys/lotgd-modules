@@ -17,12 +17,12 @@ require_once("lib/villagenav.php");
 function petlink_getmoduleinfo(){
 	$info = array(
 		"name"=>"Petition Link",
-		"version"=>"1.1",
-		"author"=>"CortalUX",
+		"version"=>"2.0",
+		"author"=>"CortalUX, Converted by Eric Baugh",
 		"override_forced_nav"=>true,
 		"category"=>"Administrative",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"http://dragonprime.net/users/CortalUX/petlink.zip",
+		"download"=>"",
 		"prefs"=>array(
 			"Petition Link - Preferences,title",
 			"check_link"=>"Show petition link?,bool|1",

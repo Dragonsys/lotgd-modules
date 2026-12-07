@@ -6,10 +6,10 @@ function siterules_getmoduleinfo(){
 	$info = array(
 
 		"name"=>"Site Rules",
-                "author"=>"Christopher King",
-                "version"=>"1.4",
+                "author"=>"Christopher King, Converted by Eric Baugh",
+                "version"=>"2.0",
                 "category"=>"Rule Modules",
-                "download"=>"http://dragonprime.net/users/Freeze/siterules.zip",
+                "download"=>"",
                 "settings"=>array(
                          "Rules,title",
                          "Rule"=>"Add Rule 1,textarea|",

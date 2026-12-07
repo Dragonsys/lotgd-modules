@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dieingwarrior_getmoduleinfo(){
 	$info = array(
 	"name"=>"Dieing Warrior",
-	"version"=>"1.2",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Graveyard Specials",
-	"download"=>"http://dragonprime.net/users/robert/dieingwarrior_v1x.zip",
+	"download"=>"",
 	"settings"=>array(
 		"Dieing Warrior - Settings,title",
 		"lordname"=>"Name of the underworld Lord?,|Ramius",

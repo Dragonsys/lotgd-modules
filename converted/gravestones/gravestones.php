@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gravestones_getmoduleinfo(){
         $info = array(
         "name"=>"GraveStones",
-        "version"=>"1.0",
-        "author"=>"`)ShadowRaven",
+        "version"=>"2.0",
+        "author"=>"`)ShadowRaven`0, Converted by Eric Baugh",
         "category"=>"Shades",
-        "download"=>"http://",
+        "download"=>"",
 
 );
 return $info;

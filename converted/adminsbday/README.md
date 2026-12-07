@@ -1,6 +1,6 @@
 # SysAdmin's Birth Day Gifts module
 
-`adminsbday.php` · **Category:** General · **Version:** 1.0 · **Author:** Daniel Kalchev
+`adminsbday.php` · **Category:** General · **Version:** 2.0 · **Author:** Daniel Kalchev
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ had the gift.
 ## Installing on Resurrection
 1. Copy `adminsbday.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'adminsbday'` to `resurrection_bundled_modules()` and
-   `'adminsbday' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'adminsbday' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ had the gift.
 Player preference: `gotgift`, whether the player has received the gifts (default 0).
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The three amounts are cast to integers (an empty setting in arithmetic is a TypeError in PHP 8).
 - Donation, gems and gold are kept at 0 or more after the gift. They are unsigned columns, and a negative amount set by

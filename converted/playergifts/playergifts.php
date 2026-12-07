@@ -7,10 +7,10 @@ require_once("lib/villagenav.php");
 function playergifts_getmoduleinfo(){
 	$info = array(
 		"name"=>"Player Gifting Module",
-		"version"=>"1.0",
-		"author"=>"`4Talisman`n`@based on Shannon Brown's addgems ",
+		"version"=>"2.0",
+		"author"=>"`4Talisman`n`@based on Shannon Brown's addgems`0, Converted by Eric Baugh",
 		"category"=>"Donator Rewards",
-		"download"=>"http://dragonprime.net/users/Talisman/playergifts.zip",
+		"download"=>"",
 		"settings"=>array(
 			"gems"=>"How many gems to give?,int|2",
 			"gold"=>"How much gold to give?,int|0",

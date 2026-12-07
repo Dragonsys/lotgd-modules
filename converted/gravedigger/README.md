@@ -1,6 +1,6 @@
 # Grave Digger
 
-`gravedigger.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`gravedigger.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ defense × 0.9). Otherwise the player steps out of the way and nothing happens.
 ## Installing on Resurrection
 1. Copy `gravedigger.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gravedigger'` to `resurrection_bundled_modules()` and
-   `'gravedigger' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gravedigger' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ defense × 0.9). Otherwise the player steps out of the way and nothing happens.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - The `chance` setting is read as an integer.
 - `if ($randx==1 or 4)` is left as it was: it is always true, but the later checks for 2 and 3 override it, so the

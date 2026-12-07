@@ -1,6 +1,6 @@
 # Stumble
 
-`stumble.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Jake Taft (Zanzaras)
+`stumble.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jake Taft (Zanzaras)
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ a news line is posted; otherwise they find some gems in the grass (or, with the 
 ## Installing on Resurrection
 1. Copy `stumble.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'stumble'` to `resurrection_bundled_modules()` and
-   `'stumble' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'stumble' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -25,6 +25,7 @@ a news line is posted; otherwise they find some gems in the grass (or, with the 
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php` and added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - The two settings are read as integers, and the damage is rounded to an integer (it was a float, which would turn

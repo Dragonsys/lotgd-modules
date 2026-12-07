@@ -1,6 +1,6 @@
 # Realm Flavor
 
-`realmflavor.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`realmflavor.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ of warriors, an evil woman, a creature, friendly creatures, a spellcaster) are s
 ## Installing on Resurrection
 1. Copy `realmflavor.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'realmflavor'` to `resurrection_bundled_modules()` and
-   `'realmflavor' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'realmflavor' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -28,6 +28,7 @@ of warriors, an evil woman, a creature, friendly creatures, a spellcaster) are s
 | `spellcaster` | text | `` `3Druid `` | A spellcaster |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Nothing else needed changing.
 

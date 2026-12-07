@@ -1,6 +1,6 @@
 # Keep Favor
 
-`keepfavor.php` · **Category:** Dragonkill · **Version:** 1.1 · **Author:** Jigain To'lerean
+`keepfavor.php` · **Category:** Dragonkill · **Version:** 2.0 · **Author:** Jigain To'lerean
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ to the fields kept, so favor carries over the dragon kill. It has no player-visi
 ## Installing on Resurrection
 1. Copy `keepfavor.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'keepfavor'` to `resurrection_bundled_modules()` and
-   `'keepfavor' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'keepfavor' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ to the fields kept, so favor carries over the dragon kill. It has no player-visi
 None.
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php` (doc Notes: with `short_open_tag` off the module did not load).
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.

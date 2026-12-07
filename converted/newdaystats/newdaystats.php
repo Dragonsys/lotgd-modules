@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newdaystats_getmoduleinfo(){
 	$info = array(
 		"name"=>"New Day Info in Stats",
-		"version"=>"0.01",
-		"author"=>"Derek0",
+		"version"=>"1.0",
+		"author"=>"Derek0, Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"http://dragonprime.net/users/Derek/newdaystats.txt",
+		"download"=>"",
 	);
 	return $info;
 }

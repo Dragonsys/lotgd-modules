@@ -1,6 +1,6 @@
 # Gardens Roster
 
-`gardensroster.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Chris Vorndran
+`gardensroster.php` · **Category:** Gardens · **Version:** 2.0 · **Author:** Chris Vorndran
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ Only players marked, signed in and active within the login timeout are listed; n
 ## Installing on Resurrection
 1. Copy `gardensroster.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'gardensroster'` to `resurrection_bundled_modules()` and
-   `'gardensroster' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'gardensroster' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ No module settings.
 | ingardens | bool | Is this user in the Gardens? | 0 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - The roster query now binds its values (module name, preference name, value and the cut-off time) as `?` parameters

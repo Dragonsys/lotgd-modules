@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mana_getmoduleinfo(){
 	$info = array(
 		"name" => "Mana Core",
-		"author" => "`4Thanatos",
-		"version" => "1.1",
+		"author" => "`4Thanatos`0, Converted by Eric Baugh",
+		"version" => "2.0",
 		"category" => "Specialties",
 		"settings"=>array(
       "reqlevels"=>"User must Gain X levels to get an extra mana point?,int|10",

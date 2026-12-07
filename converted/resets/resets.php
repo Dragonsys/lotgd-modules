@@ -24,8 +24,8 @@ function resets_getmoduleinfo(){
 	$info = array(
 		"name"=>"DK Resets: Align/Gems",
 		"category"=>"Administrative",
-		"author"=>"DaveS",
-		"version"=>"3.1",
+		"author"=>"DaveS, Converted by Eric Baugh",
+		"version"=>"4.0",
 		"settings"=>array(
 			"DK Resets: Align/Gems - Settings,title",
 			"resetalignment"=>"Reset Alignment or Adjust Alignment with DK?,enum,0,Neither,1,Reset,2,Adjust|0",

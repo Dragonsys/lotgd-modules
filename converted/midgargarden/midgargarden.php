@@ -16,10 +16,10 @@ require_once("lib/commentary.php");
 function midgargarden_getmoduleinfo(){
     $info = array(
         "name"=>"Garden of Honor",
-        "version"=>"1.0",
-        "author"=>"Gilwen",
+        "version"=>"2.0",
+        "author"=>"Gilwen, Converted by Eric Baugh",
         "category"=>"Village",
-        "download"=>"core_module",
+        "download"=>"",
         "settings"=>array(
             "Midgar Gardens - Settings,title",
 			"midgargardenloc"=>"Where do the gardens appear? (village name),text|".getsetting("villagename", LOCATION_FIELDS)

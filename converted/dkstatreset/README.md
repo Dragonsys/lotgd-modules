@@ -1,6 +1,6 @@
 # DK Stats Reset
 
-`dkstatreset.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`dkstatreset.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ keeping the mount or charm. Each field set to "No" (do not reset) is preserved t
 ## Installing on Resurrection
 1. Copy `dkstatreset.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'dkstatreset'` to `resurrection_bundled_modules()` and
-   `'dkstatreset' => '0.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'dkstatreset' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -41,6 +41,7 @@ All are `bool`; 1 = reset at a dragon kill, 0 = keep.
 | resurrections | Reset resurrections? | 1 |
 
 ## Changes from the original
+- Version raised from 0.0.2 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 
 ## Limits on Resurrection

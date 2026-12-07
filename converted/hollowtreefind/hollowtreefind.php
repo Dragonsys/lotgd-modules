@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hollowtreefind_getmoduleinfo() {
 	$info = array (
 		"name"=>"Hollow Tree Finds",
-		"version"=>"1.0",
-		"author"=>"Jeffrey Riddle, fixes by `%Tela`0",
+		"version"=>"2.0",
+		"author"=>"Jeffrey Riddle, fixes by `%Tela`0, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=156",
+		"download"=>"",
 		"settings"=>array (
 			"Hollow Tree Finds Event Settings,title",
 			"gemsgain"=>"Chance to gain a gem (otherwise lose turn or gain gold),range,0,100,1|25",

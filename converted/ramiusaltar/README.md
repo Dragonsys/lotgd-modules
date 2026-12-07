@@ -1,6 +1,6 @@
 # Altar of Ramius
 
-`ramiusaltar.php` · **Category:** Graveyard Specials · **Version:** 1.01 · **Author:** Enhas
+`ramiusaltar.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Enhas
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ the player's specialty is Dark Arts, the gain is doubled.
 ## Installing on Resurrection
 1. Copy `ramiusaltar.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'ramiusaltar'` to `resurrection_bundled_modules()` and
-   `'ramiusaltar' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'ramiusaltar' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -24,6 +24,7 @@ the player's specialty is Dark Arts, the gain is doubled.
 | favorda | Ramius favours Dark Arts players more (double gain) | bool | Yes |
 
 ## Changes from the original
+- Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Cast the favour settings to integers before `e_rand()` (an empty string there is a TypeError in PHP 8), and the

@@ -29,11 +29,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function weatherplus_getmoduleinfo(){
         $info = array(
                 "name"=>"Weather Plus",
-                "version"=>"1.1",
-                "author"=>"Lightbringer",
+                "version"=>"2.0",
+                "author"=>"Lightbringer, Converted by Eric Baugh",
                 "category"=>"Forest Specials",
         "credits"=>"Based on Stonehenge by Colin Harvie; updates by JT Traub",
-        "download"=>"http://dragonprime.net/users/Lightbringer.zip",
+        "download"=>"",
         );
         return $info;
 }

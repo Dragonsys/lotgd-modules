@@ -1,6 +1,6 @@
 # oasis
 
-`oasis.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
+`oasis.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Zachery Delafosse
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ gems angers her, and the player's soul points and grave fights drop to 0. Asking
 ## Installing on Resurrection
 1. Copy `oasis.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'oasis'` to `resurrection_bundled_modules()` and
-   `'oasis' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'oasis' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ gems angers her, and the player's soul points and grave fights drop to 0. Asking
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` and the blank lines after it at the end of the file (they were sent as output).
 

@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function turns_getmoduleinfo(){
 	$info = array(
 		"name"=>"Carry over turns",
-		"author"=>"`%kickme`0",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=161",
+		"author"=>"`%kickme`0, Converted by Eric Baugh",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/kickme/",
 		"settings"=>array(
 			"Carry over turns - settings,title",
@@ -15,7 +15,7 @@ function turns_getmoduleinfo(){
 			"turns"=>"Should be zero,int|0"
 			),
 		"category"=>"General",
-		"version"=>"1.3.0"
+		"version"=>"2.0.0"
 		);
 	return $info;
 }

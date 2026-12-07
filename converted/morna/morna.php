@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function morna_getmoduleinfo(){
 	$info = array(
 		"name"=>"Morna, a Sandeman W'woman",
-		"author"=>"Coding by Silverfox, text & Sandeman race by Ann Wilson",
-		"version"=>"1.0",
+		"author"=>"Coding by Silverfox, text & Sandeman race by Ann Wilson, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/users/ladymari/morna.zip",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/ladymari/",
 		"prefs"=>array(
 			)

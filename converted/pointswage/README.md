@@ -1,6 +1,6 @@
 # Points Wage
 
-`pointswage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Red Yates
+`pointswage.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Red Yates
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -14,7 +14,7 @@ preferences for this module.
 ## Installing on Resurrection
 1. Copy `pointswage.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'pointswage'` to `resurrection_bundled_modules()` and
-   `'pointswage' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pointswage' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ preferences for this module.
 | reason | Reason For Wage | string (no type given; Resurrection reads it as a string) | wages |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and dropped the closing `?>`.
 - Removed the colour code from the author (`` `$Red Yates ``): Resurrection shows the author as plain escaped text.
 - The `SELECT` and the `UPDATE` now bind their values (`?` placeholders) instead of pasting the account id and wage

@@ -1,6 +1,6 @@
 # Found Snake
 
-`foundsnake.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`foundsnake.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ depending on the kind of snake.
 ## Installing on Resurrection
 1. Copy `foundsnake.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'foundsnake'` to `resurrection_bundled_modules()` and
-   `'foundsnake' => '1.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'foundsnake' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ depending on the kind of snake.
 None.
 
 ## Changes from the original
+- Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The hitpoints after a bite are rounded to a whole number (`(int)round(...)`). The original left a fraction in the
   player's hitpoints, which the integer column rounded on save in 1.1.2 anyway; on PHP 8 a fractional hitpoint value

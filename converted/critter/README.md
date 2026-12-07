@@ -1,6 +1,6 @@
 # Critter
 
-`critter.php` · **Category:** Forest Specials · **Version:** 0.3 · **Author:** Rowne-Wuff Mastaile
+`critter.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Rowne-Wuff Mastaile
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ and wake with extra hit points and some gems.
 ## Installing on Resurrection
 1. Copy `critter.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'critter'` to `resurrection_bundled_modules()` and
-   `'critter' => '0.3'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'critter' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ and wake with extra hit points and some gems.
 | critteresc | Player has a 1 in N chance of escaping | int | 10 |
 
 ## Changes from the original
+- Version raised from 0.3 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Replaced the short open tag `<?` with `<?php` and added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - `critterexp`, `critterhit` and `crittergem` were declared `int` with fractional defaults, which do not fit the type

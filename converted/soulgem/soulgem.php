@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function soulgem_getmoduleinfo(){
 	$info = array(
 		"name"=>"Soul Gems",
-		"version"=>"1.0",
-		"author"=>"JT Traub",
+		"version"=>"2.0",
+		"author"=>"JT Traub, Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
-		"download"=>"core_module",
+		"download"=>"",
 	);
 	return $info;
 }

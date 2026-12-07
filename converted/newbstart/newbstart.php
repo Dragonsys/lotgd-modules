@@ -8,8 +8,8 @@ function newbstart_getmoduleinfo(){
 
 	$info = array(
 		"name"=>"Newbie Start",
-		"author"=>"Middleclaw",
-		"version"=>"Build 1.00",
+		"author"=>"Middleclaw, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Administrative",
 		"download"=>"",
 		"description"=>"Gives a bonus to new players.",

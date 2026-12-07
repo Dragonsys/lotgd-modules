@@ -1,6 +1,6 @@
 # Additional Payment Methods
 
-`addpayment.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Rolland
+`addpayment.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Rolland
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ The admin then credits the points by hand.
 ## Installing on Resurrection
 1. Copy `addpayment.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'addpayment'` to `resurrection_bundled_modules()` and
-   `'addpayment' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'addpayment' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -27,6 +27,7 @@ The admin then credits the points by hand.
 | country | Country | (empty) |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard and removed the closing `?>`.
 - Nothing else needed changing: the page only shows text and changes nothing.
 

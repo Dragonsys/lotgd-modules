@@ -1,6 +1,6 @@
 # Starting HP
 
-`starting_hp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Gary Hartzell, Special Thanks to Dave S and Shadow Raven
+`starting_hp.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Gary Hartzell, Special Thanks to Dave S and Shadow Raven
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ max HP from the result and fully heals the player.
 ## Installing on Resurrection
 1. Copy `starting_hp.php` and the `starting_hp/` folder into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'starting_hp'` to `resurrection_bundled_modules()` and
-   `'starting_hp' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'starting_hp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -23,6 +23,7 @@ max HP from the result and fully heals the player.
 | overall | Max HP a player can start with regardless of dragon kills (-1 = no limit) | int | -1 |
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - Removed the `<br>` from the author text (author text is shown escaped).

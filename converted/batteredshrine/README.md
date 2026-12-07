@@ -1,6 +1,6 @@
 # Battered Shrine
 
-`batteredshrine.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`batteredshrine.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ having the gems, changes nothing. The module counts how many times each player d
 ## Installing on Resurrection
 1. Copy `batteredshrine.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'batteredshrine'` to `resurrection_bundled_modules()` and
-   `'batteredshrine' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'batteredshrine' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -26,6 +26,7 @@ having the gems, changes nothing. The module counts how many times each player d
 | totalgems | Total times the player gave gems | 0 |
 
 ## Changes from the original
+- Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The gem cost setting is cast to an integer before it is compared and subtracted.
 - Removed the empty global functions `richard_run()`, `henry_run()` and `patrick_run()`: nothing calls them, and they

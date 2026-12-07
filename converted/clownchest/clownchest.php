@@ -12,10 +12,10 @@ Thought I should just point it out, in case anyone recognizes it.
 function clownchest_getmoduleinfo(){
 	$info = array(
 		"name"=>"Magic Clown Chest",
-		"author"=>"Chris Vorndran",
-		"version"=>"1.0",
+		"author"=>"Chris Vorndran, Converted by Eric Baugh",
+		"version"=>"2.0",
 		"category"=>"Forest Specials",
-		"download"=>"http://dragonprime.net/index.php?module=Downloads;sa=dlview;id=86",
+		"download"=>"",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"Magic Clown Chest Settings,title",

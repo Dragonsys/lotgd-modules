@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forestturn_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Turn win/lose",
-		"version"=>"1.0",
-		"author"=>"JT Traub, based on code from 4winz",
+		"version"=>"2.0",
+		"author"=>"JT Traub, based on code from 4winz, Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"core_module",
+		"download"=>"",
 		"settings"=>array(
 			"Forest Turn Event Settings,title",
 			"percentgain"=>"Chance to gain a turn (otherwise lose),range,0,100,1|55"

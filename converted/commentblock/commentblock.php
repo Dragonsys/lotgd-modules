@@ -17,10 +17,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function commentblock_getmoduleinfo(){
 	$info = array(
 		"name"=>"commentblock Module",
-		"version"=>"1.1",
-		"author"=>"Shannon Brown",
+		"version"=>"2.0",
+		"author"=>"Shannon Brown, Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"http://gemdust.com/module_download/",
+		"download"=>"",
 		"settings"=>array(
 			"Comment Block Settings,title",
 			"clanblock"=>"Block Clans Nav?,bool|1"

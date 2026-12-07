@@ -1,6 +1,6 @@
 # Brambles
 
-`brambles.php` · **Category:** Forest Specials · **Version:** 0.5 · **Author:** LoneStrider of Legendgard
+`brambles.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** LoneStrider of Legendgard
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -11,7 +11,7 @@ loses half their current hitpoints (rounded) and a tenth of their remaining fore
 ## Installing on Resurrection
 1. Copy `brambles.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'brambles'` to `resurrection_bundled_modules()` and
-   `'brambles' => '0.5'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'brambles' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -19,6 +19,7 @@ loses half their current hitpoints (rounded) and a tenth of their remaining fore
 None.
 
 ## Changes from the original
+- Version raised from 0.5 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - The hitpoint and turn losses are whole numbers (`(int)round(...)`, PHP 8 float-to-int deprecation); the amounts are
   unchanged.

@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rabbithole_getmoduleinfo(){
 	$info = array(
 	"name"=>"Rabbit Hole",
-	"version"=>"1.0",
-	"author"=>"`2Robert",
+	"version"=>"2.0",
+	"author"=>"`2Robert`0, Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"http://dragonprime.net/users/robert/rabbithole098.zip",
+	"download"=>"",
 	"settings"=>array(
 	"Rabbit Hole Settings,title",
 	"percentage"=>"Chance player gains or loses 1 turn,range,10,100,2|50"

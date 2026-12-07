@@ -1,6 +1,6 @@
 # Pool of Water
 
-`pool.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`pool.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -12,7 +12,7 @@ drinking does nothing.
 ## Installing on Resurrection
 1. Copy `pool.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'pool'` to `resurrection_bundled_modules()` and
-   `'pool' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'pool' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -20,6 +20,7 @@ drinking does nothing.
 None.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.
 - Nothing else needed changing.
 

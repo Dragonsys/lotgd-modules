@@ -1,6 +1,6 @@
 # Sentry Duty
 
-`sentryduty.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Robert
+`sentryduty.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ reminds the player whether duty has been done, and a dragon kill clears it.
 ## Installing on Resurrection
 1. Copy `sentryduty.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'sentryduty'` to `resurrection_bundled_modules()` and
-   `'sentryduty' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'sentryduty' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -30,6 +30,7 @@ reminds the player whether duty has been done, and a dragon kill clears it.
 | totalduty | Total times the player did Sentry Duty | int | 0 |
 
 ## Changes from the original
+- Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - `$today++` read an undefined variable (fatal on Resurrection). `didduty` is now set to 1 (as before, in effect) and

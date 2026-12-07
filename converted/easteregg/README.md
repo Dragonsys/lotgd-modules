@@ -1,6 +1,6 @@
 # Easter Egg
 
-`easteregg.php` · **Category:** Forest Specials - Holiday · **Version:** 1.0 · **Author:** Robert
+`easteregg.php` · **Category:** Forest Specials - Holiday · **Version:** 2.0 · **Author:** Robert
 
 **Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
 
@@ -13,7 +13,7 @@ egg. The event can turn up all year; only the reward is limited to the window.
 ## Installing on Resurrection
 1. Copy `easteregg.php` into the game's `modules/` folder.
 2. Resurrection only installs modules on its bundled list. Add `'easteregg'` to `resurrection_bundled_modules()` and
-   `'easteregg' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   `'easteregg' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
    A Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page, install the module, then activate it.
 
@@ -29,6 +29,7 @@ egg. The event can turn up all year; only the reward is limited to the window.
 No player preferences.
 
 ## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - `daystart` was a `dayrange` setting and `daylasts` a `datelength` setting; Resurrection supports neither, and either
