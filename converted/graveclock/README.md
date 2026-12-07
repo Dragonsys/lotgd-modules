@@ -1,0 +1,44 @@
+# The Graveyard Clock
+
+`graveclock.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Shows dead players, in the graveyard description, how long it is until the next game day, using the `newDayStr`
+text (for example "A sinister demon hangs upon the door, chanting that the new day and freedom is in 5h, 12m, 03s
+(real time)"). Each player can turn it off with a preference.
+
+## Installing on Resurrection
+1. Copy `graveclock.php` and the `graveclock/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'graveclock'` to `resurrection_bundled_modules()` and
+   `'graveclock' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| newDay | Show the time till new day? | bool | Yes |
+| newDayStr | Text, with `%s` where the time goes | string | `` `@A sinister demon hangs upon the door, chanting that the new day and freedom is in `$%s `` |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| user_showTime | See the time till the next new day in the Graveyard | bool | Yes |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- **Behaviour change (bug fix):** the hook read the preference `showTime`, but the module declares `user_showTime`,
+  so the clock never showed and the module did nothing. It now reads `user_showTime`, so the clock shows in the
+  graveyard for every player who has not turned it off.
+- The `graveclock/` folder holds only the original `readme.txt`, copied unchanged.
+
+## Limits on Resurrection
+- As in the original, the `newDay` setting is never read; use the player preference to hide the clock.
+- The time is printed with `date()` on the next new day's timestamp counted from today's midnight, as the core's own
+  About page does, so it reads as hours, minutes and seconds left (the time to the next game day is always under a day).
+
+## Original
+The unconverted module and its documentation: [`modules/graveclock.php`](../../modules/graveclock.php),
+[`modules/graveclock/`](../../modules/graveclock/), [`docs/modules/graveclock.md`](../../docs/modules/graveclock.md).
