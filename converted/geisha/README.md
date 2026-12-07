@@ -1,0 +1,37 @@
+# Geisha Girls
+
+`geisha.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event with no choices: the player chases a bandit away from a Geisha girl and is rewarded with gold, a random
+amount between level x `mingold` and level x `maxgold`. There is no downside.
+
+## Installing on Resurrection
+1. Copy `geisha.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'geisha'` to `resurrection_bundled_modules()` and
+   `'geisha' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| mingold | Minimum gold, multiplied by level (100–500) | 100 |
+| maxgold | Maximum gold, multiplied by level (100–1000; was 800–1000) | 100 |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The settings are read as integers, and the gold found is cast to an integer (`e_rand()` returns a float when the
+  minimum and maximum are equal, which they are with the default settings).
+- The `maxgold` slider was 800–1000, which its own default (100) lies outside. Resurrection refuses a value outside
+  its range, so the settings could not be saved as they stood. The lower bound is lowered to the default (100); the
+  default and upper bound are unchanged, so the gold paid is as before (level x 100 until an admin changes it).
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/geisha.php`](../../modules/geisha.php),
+[`docs/modules/geisha.md`](../../docs/modules/geisha.md).
