@@ -2,7 +2,7 @@
 
 `ladylake.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Excalibur & Strider of OGSI / Legendgard
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event at a sacred lake. The player can gaze at their reflection, which tells them their charm and may raise

@@ -2,7 +2,7 @@
 
 `coinflip.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jeffrey Riddle
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event where a little dwarf offers the player a coin-flip bet for a fixed amount of gold (`goldbetamount`,

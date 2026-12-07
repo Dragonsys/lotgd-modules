@@ -2,7 +2,7 @@
 
 `faq_addown.php` · **Category:** FAQ · **Version:** 1.0.0 · **Author:** MarcTheSlayer, written for Sara
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without

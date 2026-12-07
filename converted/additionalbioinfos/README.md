@@ -2,7 +2,7 @@
 
 `additionalbioinfos.php` · **Category:** General · **Version:** 2.0 · **Author:** Oliver Brendel
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Players can add extra details to their bio from an options page linked from Preferences: age, height, eye and hair colour (when the

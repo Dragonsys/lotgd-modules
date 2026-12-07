@@ -2,7 +2,7 @@
 
 `lockdown.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A prank or punishment tool. Staff set the `lockdown` (permanent) or `templock` (until the next new day) preference on a

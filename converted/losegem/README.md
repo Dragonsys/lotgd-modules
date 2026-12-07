@@ -2,7 +2,7 @@
 
 `losegem.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Kevin Hatfield - Arune, modified by DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event with no choices: the player trips, falls down a cliff and loses some gems. Depending on a setting the

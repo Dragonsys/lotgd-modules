@@ -2,7 +2,7 @@
 
 `activity.php` · **Category:** General · **Version:** 2.0 · **Author:** Daniel Kalchev
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A core for other modules: it keeps an `activity` preference for each character (activity turns) and refills it to

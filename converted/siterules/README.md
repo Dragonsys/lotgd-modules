@@ -2,7 +2,7 @@
 
 `siterules.php` · **Category:** Rule Modules · **Version:** 2.0 · **Author:** Christopher King
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds **Other > Site Rules** to the village. The page ("The Law") shows, in order and skipping empty ones, the top blurb,

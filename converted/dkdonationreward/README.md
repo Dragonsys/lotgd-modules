@@ -2,7 +2,7 @@
 
 `dkdonationreward.php` · **Category:** Rewards · **Version:** 2.0 · **Author:** Qwyxzl
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Gives players free donation points every N dragon kills. When a player kills the dragon and their dragon-kill count is a

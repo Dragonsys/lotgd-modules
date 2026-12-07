@@ -2,7 +2,7 @@
 
 `forestheal.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Joshua Ecklund
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event: the player meets a healer. With the `percenthurt` chance (and more than 1 hitpoint) she is an evil

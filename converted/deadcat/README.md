@@ -2,7 +2,7 @@
 
 `deadcat.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A tiny graveyard event with no choices: the dead player sees something running at them and drops a tombstone on it.

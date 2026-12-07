@@ -2,7 +2,7 @@
 
 `nocreate.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Catscradler
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Closes new account registration while it is active: it hides the "Create a character" link on the home page and,

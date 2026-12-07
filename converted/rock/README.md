@@ -2,7 +2,7 @@
 
 `rock.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Lurch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A small forest event with no choices: the player trips over a strange rock. One time in four it is full of gold

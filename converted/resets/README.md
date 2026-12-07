@@ -2,7 +2,7 @@
 
 `resets.php` · **Category:** Administrative · **Version:** 4.0 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 On each dragon kill the player keeps only a share of their gems (`percentgems` percent, 50 by default, rounded) and is

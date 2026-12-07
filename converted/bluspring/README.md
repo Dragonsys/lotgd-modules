@@ -2,7 +2,7 @@
 
 `bluspring.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event for players who have already challenged their master today. Once a day Bluspring offers a small contest

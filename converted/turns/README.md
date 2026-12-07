@@ -2,7 +2,7 @@
 
 `turns.php` · **Category:** General · **Version:** 2.0.0 · **Author:** kickme
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Unused forest fights carry over to the next game day, up to a limit. Just before a new day the player's remaining

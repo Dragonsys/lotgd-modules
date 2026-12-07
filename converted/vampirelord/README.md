@@ -2,7 +2,7 @@
 
 `vampirelord.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** genmac
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event: the player finds a grim path and may follow it to a vampire lord's castle, once per character. There

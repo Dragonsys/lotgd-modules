@@ -2,7 +2,7 @@
 
 `weather.php` · **Category:** General · **Version:** 3.0 · **Author:** Talisman
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Flavor only. Once per game day it picks a random weather (one of 8), a random "unique climate" weather (one of 8) and

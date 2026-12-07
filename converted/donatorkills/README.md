@@ -2,7 +2,7 @@
 
 `donatorkills.php` · **Category:** Forest · **Version:** 2.0 · **Author:** Maynard Price
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Gives players donation points for every fight they win. After each battle victory, `pointsperkill` points (default 1)

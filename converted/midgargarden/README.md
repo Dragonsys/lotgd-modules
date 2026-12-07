@@ -2,7 +2,7 @@
 
 `midgargarden.php` · **Category:** Village · **Version:** 2.0 · **Author:** Gilwen
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A small decorative village location. A "Garden of Honor" link in the village's fight section leads through an

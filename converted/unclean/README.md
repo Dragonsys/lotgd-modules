@@ -2,7 +2,7 @@
 
 `unclean.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** dying
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A moderation aid that records text caught by the bad-word filter. Each time the filter trips (except on

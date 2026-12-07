@@ -2,7 +2,7 @@
 
 `age.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Lurch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds "Age" under Vital Info in the character stats: the core `age` field (days played since the last dragon kill) plus

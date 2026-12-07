@@ -2,7 +2,7 @@
 
 `faqmute.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Booger
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Stops new players (no dragon kills) from posting comments until they have opened the FAQ: their comment box is

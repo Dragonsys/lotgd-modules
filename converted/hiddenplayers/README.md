@@ -2,7 +2,7 @@
 
 `hiddenplayers.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Replaces the "Characters Online" list on the login (home) page so that chosen accounts, such as staff, are left out

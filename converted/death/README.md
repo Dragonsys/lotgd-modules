@@ -2,7 +2,7 @@
 
 `death.php` · **Category:** Event · **Version:** 2.0 · **Author:** Night
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A random event in the forest, the village and the gardens (chance 50 each). One of two gruesome texts is shown; either

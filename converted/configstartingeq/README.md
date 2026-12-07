@@ -2,7 +2,7 @@
 
 `configstartingeq.php` · **Category:** General · **Version:** 2.0 · **Author:** Torne
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Lets the admin change the names of the starting weapon and armor from the usual Fists and T-Shirt. New characters get

@@ -2,7 +2,7 @@
 
 `earscoop.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event based on a Chinese fairy tale: a poor old woman offers her silver ear scoop for 10 gems. A player with

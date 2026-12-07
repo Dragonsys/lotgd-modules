@@ -2,7 +2,7 @@
 
 `bobcat.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Gator, based on tutorial by Shannon Brown
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A one-line forest event: a bobcat stalks the player, who drops a gem in the dirt while running away. The loss is

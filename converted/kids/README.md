@@ -2,7 +2,7 @@
 
 `kids.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Sixf00t4, Converted by Lurch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event that punishes veteran players. Below `dks` dragon kills it is flavour text only. At or above, a gang of

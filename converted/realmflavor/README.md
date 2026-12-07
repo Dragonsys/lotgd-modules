@@ -2,7 +2,7 @@
 
 `realmflavor.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A text-only forest event (chance 10) that shows one of 20 short atmospheric scenes: noises, dragon tracks, a raiding

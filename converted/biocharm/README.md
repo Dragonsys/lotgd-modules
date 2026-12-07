@@ -2,7 +2,7 @@
 
 `biocharm.php` · **Category:** Moi · **Version:** 2.0 · **Author:** moi
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Charm: N" line to the stats on every character biography page.

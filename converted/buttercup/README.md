@@ -2,7 +2,7 @@
 
 `buttercup.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A tiny forest event with no choices: the player dozes off among honeysuckle and buttercups. A player below maximum

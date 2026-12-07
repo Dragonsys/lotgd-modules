@@ -2,7 +2,7 @@
 
 `sentryduty.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A village event where the Mayor drafts the player for guard duty once per dragon kill. If the player has at least 3

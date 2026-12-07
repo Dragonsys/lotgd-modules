@@ -2,7 +2,7 @@
 
 `drnknsbar.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Death Dragon, bug fixed by MarcTheSlayer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Drunkeness" line under Personal Info in the character stats, a word based on the bundled drinks module's

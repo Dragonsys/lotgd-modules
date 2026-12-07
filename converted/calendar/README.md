@@ -2,7 +2,7 @@
 
 `calendar.php` · **Category:** General · **Version:** 2.0 · **Author:** JT Traub
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Keeps an in-game calendar with its own month and weekday names. Each game day the date advances (months roll over

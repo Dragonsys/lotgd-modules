@@ -2,7 +2,7 @@
 
 `gemgiant.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jake Taft (Zanzaras)
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event with no choices: a giant turns the player upside down and shakes them, taking `gemslost`% of their gems,

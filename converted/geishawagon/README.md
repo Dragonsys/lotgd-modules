@@ -2,7 +2,7 @@
 
 `geishawagon.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event: a travelling wagon of Geisha offers its service for a gem. Paying gives one of four rewards (10 forest

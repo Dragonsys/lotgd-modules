@@ -2,7 +2,7 @@
 
 `fallensam2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Harry B and Kenny Chu
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A more generous variant of Fallen Samurai, with no choices: the player finds a dead samurai, takes level × `mingold`

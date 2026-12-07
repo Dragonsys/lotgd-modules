@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (31)
-- 🚧 **Converted - Not Tested** (204)
+- ✅ **Converted** (235)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1209)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (10)
@@ -47,11 +47,11 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
+| ❌ | 🟢 | ✅ | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
 | ❌ | 🟡 | ❌ | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |
 | ❌ | 🔴 | ❌ | [Additional Module Operations](modules/last_installed.md) | An admin helper for the module manager. |
-| ❌ | 🟢 | 🚧 | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
+| ❌ | 🟢 | ✅ | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
 | ❌ | 🔴 | ❌ | [Admin Functions from Bio](modules/adfuncbio.md) | Puts three admin actions on a player's bio page: give a new day, fix navs, and kill the player. |
 | ❌ | 🔴 | ❌ | [Admin Hammer](modules/adminhammer.md) | A punishment tool for staff. |
 | ❌ | 🔴 | ❌ | [Admin News Item Creator](modules/newnews.md) | A Grotto tool for staff to post a custom entry into the Daily News, dated today or any other date. |
@@ -73,7 +73,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Bio Alt](modules/bioalt.md) | Staff tool that adds "possible alts" lookups to character bios, matching other accounts by IP address or by unique (cookie) ID. |
 | ❌ | 🟡 | ❌ | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
 | ❌ | 🟡 | ❌ | [Bio Viewing](modules/bioviewing.md) | Shows extra character details (gold, bank, gems, experience, stats, hitpoints, turns, PvP fights, favor, last on) in player bios. |
-| ❌ | 🟢 | 🚧 | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
+| ❌ | 🟢 | ✅ | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ❌ | [Blocker](modules/blocker.md) | Blocks new account registrations whose email address matches a block list, optionally only warning the admin. |
 | ❌ | 🟡 | ❌ | [Bonus Interest](modules/interest.md) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
 | ❌ | 🔴 | ❌ | [Brendan Blocker](modules/bblock.md) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. |
@@ -84,20 +84,20 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Clan Commentary Overview](modules/clancommentaryoverview.md) | Moderation helper that shows the most recent chat from every clan hall on one page, so staff with clan-moderation rights do not have to open each clan separately. |
 | ❌ | 🔴 | ❌ | [Clan Editor](modules/claneditor.md) | Superuser grotto tool to list, create, edit and delete clans, manage their members, and edit clan module preferences (the clan equivalent of the mount/drink editors). |
 | ❌ | 🔴 | ❌ | [Code String Search](modules/codestring_search.md) | An admin tool that searches the PHP files of the modules folder (and optionally the core) for a text string and shows syntax-highlighted source with the matches marked. |
-| ❌ | 🟢 | 🚧 | [commentblock Module](modules/commentblock.md) | Cuts down moderation work on small servers (originally for tournament play) by hiding some social areas: the Curious Rock and clan halls in the village, the inn's conversation area, and the Grassy Field and Dark Horse Tavern chats. |
-| ❌ | 🟢 | 🚧 | [Core Modification](modules/coremodify.md) | Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes. |
+| ❌ | 🟢 | ✅ | [commentblock Module](modules/commentblock.md) | Cuts down moderation work on small servers (originally for tournament play) by hiding some social areas: the Curious Rock and clan halls in the village, the inn's conversation area, and the Grassy Field and Dark Horse Tavern chats. |
+| ❌ | 🟢 | ✅ | [Core Modification](modules/coremodify.md) | Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes. |
 | ❌ | 🔴 | ❌ | [Core Names: 2 Cities](modules/namemod.md) | Lets the admin rename the village links for core buildings (forest, mercenary camp, lodge, weapons, armor, bank, gypsy, gardens, rock, clan halls) in up to two chosen cities. |
-| ❌ | 🟢 | 🚧 | [Core Program Nav Mover](modules/coremove.md) | Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street). |
+| ❌ | 🟢 | ✅ | [Core Program Nav Mover](modules/coremove.md) | Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street). |
 | ❌ | 🔴 | ❌ | [Creation Addon](modules/creationaddon.md) | Adds checks to the character creation page: minimum-age, terms and privacy-policy checkboxes, an optional birthday, and a "bad names" word filter with its own admin editor. |
 | ❌ | 🔴 | ❌ | [Creature A.I. Script Tester](modules/aitest.md) | A grotto tool for staff to fight any creature (or up to 20 copies of it) to test creature A.I. |
-| ❌ | 🟢 | 🚧 | [Day Randomizer](modules/dayrandomizer.md) | Occasionally changes the server's game-days-per-real-day setting at random, so some real days have more or fewer game days than usual. |
+| ❌ | 🟢 | ✅ | [Day Randomizer](modules/dayrandomizer.md) | Occasionally changes the server's game-days-per-real-day setting at random, so some real days have more or fewer game days than usual. |
 | ❌ | 🔴 | ❌ | [Delete All Comments](modules/delallcomments.md) | Adds a "Delete All" link to the commentary moderation page that wipes every chat line in the game in one click. |
 | ❌ | 🔴 | ❌ | [Deputy Moderator](modules/deputymoderator.md) | Lets staff deputize ordinary players to delete comments in one specific commentary area, without giving them grotto access. |
 | ❌ | 🔴 | ❌ | [Developer Test Module](modules/devtest.md) | A testing page for developers that other modules can hook into, plus cheat tools for privileged testers to add or remove gold and gems. |
 | ❌ | 🟡 | ❌ | [Developers No Timeout Window](modules/devnotimeout.md) | Gives developers a small popup window that reloads itself shortly before the login timeout, so their session does not expire while they test. |
 | ❌ | 🔴 | ❌ | [Disable Commentary](modules/commdisable.md) | A one-switch "mute everyone" for the whole game: comment moderators can turn off posting in all commentary areas for non-staff players. |
-| ❌ | 🟢 | 🚧 | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
-| ❌ | 🟢 | 🚧 | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
+| ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
+| ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
 | ❌ | 🟡 | ❌ | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
 | ❌ | 🟡 | ❌ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. |
@@ -106,7 +106,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Elite Hindrance](modules/elitehindrance.md) | Difficulty scaling for veteran players: once a player passes a dragon-kill threshold, every enemy they fight gets a percentage boost to attack and defence that grows with further dragon kills. |
 | ❌ | 🟡 | ❌ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
 | ❌ | 🔴 | ❌ | [Faq Addon](modules/faqaddon.md) | A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. |
-| ❌ | 🟢 | 🚧 | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
+| ❌ | 🟢 | ✅ | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
 | ❌ | 🟡 | ❌ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. |
 | ❌ | 🔴 | ❌ | [Finding Commentary](modules/findcomm.md) | Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts. |
 | ❌ | 🔴 | ❌ | [First YOM](modules/firstyom.md) | Sends a welcome in-game mail (Ye Olde Mail) to every newly created character. |
@@ -118,41 +118,41 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Game Events](modules/gameevents.md) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🟡 | ❌ | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ❌ | [Grotto Links](modules/grotlink.md) | A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access. |
-| ❌ | 🟢 | 🚧 | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
+| ❌ | 🟢 | ✅ | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
 | ❌ | 🔴 | ❌ | [Grotto Warriors Online](modules/grotto_warriorsonline.md) | Adds Grotto links that open popups listing who is online and the newest registered players, with a short bio view, so staff do not have to leave the Grotto. |
-| ❌ | 🟢 | 🚧 | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
+| ❌ | 🟢 | ✅ | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
 | ❌ | 🟡 | ❌ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
 | ❌ | 🟡 | ❌ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
 | ❌ | 🟡 | ❌ | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
 | ❌ | 🔴 | ❌ | [Inventory Viewer for Admins](modules/inventoryviewer.md) | Shows a player's item inventory inside the Grotto user editor and lets the admin add or delete items. |
 | ❌ | 🟡 | ❌ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. |
 | ❌ | 🟢 | ❌ | [Itemdat Editor](modules/itemdat_editor.md) | A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. |
-| ❌ | 🟢 | 🚧 | [Kick Player](modules/kick.md) | Adds a "Kick Player" link to player bios for staff with user-editing rights, to log a disruptive player out (and optionally lock the account). |
+| ❌ | 🟢 | ✅ | [Kick Player](modules/kick.md) | Adds a "Kick Player" link to player bios for staff with user-editing rights, to log a disruptive player out (and optionally lock the account). |
 | ❌ | 🔴 | ❌ | [Letter opener](modules/letteropener.md) | A staff tool for reading players' private mail (Ye Olde Mail). |
 | ❌ | 🔴 | ❌ | [Link Exchange](modules/linkex.md) | A simple page listing up to ten partner websites (name, description, optional banner), linked from the login page, villages and/or the Shades. |
 | ❌ | 🔴 | ❌ | [Linkchecker for your installed modules](modules/linkchecker.md) | An admin tool that checks whether the "download" URL of every installed module still works, and lists the results in a table. |
-| ❌ | 🟢 | 🚧 | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
+| ❌ | 🟢 | ✅ | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
 | ❌ | 🔴 | ❌ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
 | ❌ | 🔴 | ❌ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🔴 | ❌ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |
 | ❌ | 🟡 | ❌ | [Most Donators Ranking](modules/mostdonators.md) | Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire. |
 | ❌ | 🔴 | ❌ | [Mundane Module Manager Links](modules/mngmods.md) | A tiny admin convenience module: adds a "Manage Modules" shortcut to the village, forest and shades for superusers who can manage modules. |
-| ❌ | 🟢 | 🚧 | [Mute Moderation](modules/mutemod.md) | Lets staff mute players from commentary, either permanently or for a number of game days, from the player's bio page. |
+| ❌ | 🟢 | ✅ | [Mute Moderation](modules/mutemod.md) | Lets staff mute players from commentary, either permanently or for a number of game days, from the player's bio page. |
 | ❌ | 🔴 | ❌ | [Name Change Alert](modules/changenamealert.md) | Companion to `changename`: locks out players who are still using a forced placeholder name (the changename "basename" plus a number) until they petition for a new name. |
 | ❌ | 🔴 | ❌ | [Name Change module](modules/changename.md) | Moderator tool for forcibly renaming players with inappropriate names to a numbered placeholder (e.g. |
-| ❌ | 🟢 | 🚧 | [Newbie Mute](modules/faqmute.md) | Stops new players (no dragon kills) from posting chat comments until they have opened the FAQ. |
-| ❌ | 🟢 | 🚧 | [Newbie Start](modules/newbstart.md) | A one-time starting bonus of gems, gold and favor given at a player's first new day. |
-| ❌ | 🟢 | 🚧 | [Newday Log](modules/newdaylog.md) | Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs. |
+| ❌ | 🟢 | ✅ | [Newbie Mute](modules/faqmute.md) | Stops new players (no dragon kills) from posting chat comments until they have opened the FAQ. |
+| ❌ | 🟢 | ✅ | [Newbie Start](modules/newbstart.md) | A one-time starting bonus of gems, gold and favor given at a player's first new day. |
+| ❌ | 🟢 | ✅ | [Newday Log](modules/newdaylog.md) | Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs. |
 | ❌ | 🔴 | ❌ | [Newday Sql](modules/newday_sql.md) | Lets admins enter raw SQL and raw PHP in the module settings to be run at each game day (once) and/or at every player's new day. |
 | ❌ | ⚪ | ➖ | [NewDAY! Module](modules/newdayfun.md) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. **Incompatible:** Resurrection allows one new day per game day, so the extra "New Day" link only reaches a refusal. |
-| ❌ | 🟢 | 🚧 | [No New Account Creation](modules/nocreate.md) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
+| ❌ | 🟢 | ✅ | [No New Account Creation](modules/nocreate.md) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
 | ❌ | ⚪ | ➖ | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. **Incompatible:** Resurrection always empties the template's PayPal area, so the ad has nowhere to show. |
 | ❌ | 🔴 | ❌ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. |
 | ❌ | 🟡 | ❌ | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
-| ❌ | 🟢 | 🚧 | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
+| ❌ | 🟢 | ✅ | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
 | ❌ | 🔴 | ❌ | [Player Buff Manager](modules/buffmanage.md) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ❌ | [Player Companion Manager](modules/companionmanage.md) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
-| ❌ | 🟢 | 🚧 | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
+| ❌ | 🟢 | ✅ | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
 | ❌ | 🔴 | ❌ | [Polling For Propositions](modules/polling.md) | A simple two- or three-option poll for staff, shown in the Superuser Grotto (e.g. |
 | ❌ | 🔴 | ❌ | [Popular Player Themes](modules/popular_theme.md) | A small superuser report listing every installed template (theme) and which players use it. |
 | ❌ | 🔴 | ❌ | [Popup Banners](modules/popupbanners.md) | Adds an admin-supplied block of HTML/JavaScript (intended for a pop-under ad network) to the page header ad area on every page. |
@@ -169,26 +169,26 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Serverbalance](modules/serverbalance.md) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. |
 | ❌ | 🔴 | ❌ | [Signature Server Stats Image](modules/sigsstats.md) | Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. |
 | ❌ | 🔴 | ❌ | [Site FaQs](modules/sitefaq.md) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. |
-| ❌ | 🟢 | 🚧 | [Spam blocker - list.php](modules/listspam_blocker.md) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
+| ❌ | 🟢 | ✅ | [Spam blocker - list.php](modules/listspam_blocker.md) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
 | ❌ | 🟡 | ❌ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
-| ❌ | 🟢 | 🚧 | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
+| ❌ | 🟢 | ✅ | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
 | ❌ | 🟡 | ❌ | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
 | ❌ | 🔴 | ❌ | [Staff MotD/To-Do List](modules/gmotd.md) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. |
 | ❌ | 🔴 | ❌ | [Staff Notes](modules/staffnote.md) | Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only. |
-| ❌ | 🟢 | 🚧 | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
+| ❌ | 🟢 | ✅ | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
 | ❌ | 🔴 | ❌ | [SU-Priv Module](modules/supriv.md) | Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day. |
 | ❌ | 🔴 | ❌ | [Superuser IP Access Control](modules/suipcontrol.md) | Restricts each superuser's admin powers to a list of IP addresses or subnets they set in their module prefs. |
-| ❌ | 🟢 | 🚧 | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
+| ❌ | 🟢 | ✅ | [Superuser Link](modules/sulink.md) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. |
 | ❌ | 🔴 | ❌ | [Superuser Messaging](modules/supermessage.md) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
-| ❌ | 🟢 | 🚧 | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
+| ❌ | 🟢 | ✅ | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
 | ❌ | 🔴 | ❌ | [The Scriptor](modules/scriptor.md) | An admin statistics page in the grotto showing counts of players by mount, sex, marriage, specialty, race, location, alive/dead, level, and totals of gold and gems. |
 | ❌ | 🔴 | ❌ | [The Watcher](modules/watcher.md) | An admin cheat-monitoring tool. |
 | ❌ | 🔴 | ❌ | [Title Change](modules/titlechange2.md) | A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. |
 | ❌ | 🟡 | ❌ | [Title Filter at Creation](modules/createfiltertitle.md) | Blocks new character names that start or end with a dragon-kill title (e.g. |
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. |
 | ❌ | 🔴 | ❌ | [Tourney Lock Module](modules/tourneylock.md) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
-| ❌ | 🟢 | 🚧 | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
+| ❌ | 🟢 | ✅ | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
 | ❌ | 🟡 | ❌ | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
 | ❌ | 🟢 | ❌ | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
 | ❌ | 🔴 | ❌ | [Varied Villages](modules/variedvillage.md) | Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. |
@@ -252,7 +252,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Backpack](modules/backpack.md) | A backpack sold in the General Store that gives a "Backpack" inventory page in the village. |
-| ❌ | 🟢 | 🚧 | [General Store](modules/generalstore.md) | An empty village shop framework. |
+| ❌ | 🟢 | ✅ | [General Store](modules/generalstore.md) | An empty village shop framework. |
 
 ## Boosts
 
@@ -328,7 +328,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Clan Forge](modules/clanforge.md) | Clan members can forge custom-named weapons and armour for gems, equip them or put them in a clan shop for other members to buy, and compete in forge-level Hall of Fame lists. |
 | ❌ | 🔴 | ❌ | [Clan Member Cap](modules/clanmembercap.md) | Puts a ceiling on how many players a clan can hold. |
 | ❌ | 🔴 | ❌ | [Clan Moderation](modules/clanmoderate.md) | Lets clan leaders (and officers, if Clan Options allows) delete comments from their own clan hall chat, using a copy of the core moderation screen. |
-| ❌ | 🟢 | 🚧 | [Clan News](modules/clannews.md) | Shows the latest news items about a clan's members in that clan's hall. |
+| ❌ | 🟢 | ✅ | [Clan News](modules/clannews.md) | Shows the latest news items about a clan's members in that clan's hall. |
 | ❌ | 🔴 | ❌ | [Clan Options](modules/clanoptions.md) | Gives clan leaders a small options page (minimum dragon kills, auto-accept of applicants, officer access) and a private "High Fountain" chat room for leaders and officers. |
 | ❌ | 🔴 | ❌ | [Clan PvP Contest](modules/clanpvpcontest.md) | Runs a recurring contest in which clans compete for the most PvP wins. |
 | ❌ | 🔴 | ❌ | [Clan PvP Tracking](modules/clanpvptrack.md) | Counts every player's lifetime PvP wins and shows clan rankings by total PvP wins in the Hall of Fame and in each clan hall. |
@@ -435,13 +435,13 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Player Gifting Module](modules/playergifts.md) | Gives every player a one-time gift of gems and/or gold with a message at their next new day, e.g. |
+| ❌ | 🟢 | ✅ | [Player Gifting Module](modules/playergifts.md) | Gives every player a one-time gift of gems and/or gold with a message at their next new day, e.g. |
 
 ## Dragon
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Dragon PowerUp](modules/dragonup.md) | Replaces the Green Dragon with one of five named variants that have altered stats. |
+| ❌ | 🟢 | ✅ | [Dragon PowerUp](modules/dragonup.md) | Replaces the Green Dragon with one of five named variants that have altered stats. |
 
 ## Dragon Expansion
 
@@ -466,8 +466,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Keep Favor](modules/keepfavor.md) | A tiny module that lets players keep their favor with Ramius (`deathpower`) through a dragon kill instead of having it reset. |
-| ❌ | 🟢 | 🚧 | [Keep Money](modules/keepgold.md) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. |
+| ❌ | 🟢 | ✅ | [Keep Favor](modules/keepfavor.md) | A tiny module that lets players keep their favor with Ramius (`deathpower`) through a dragon kill instead of having it reset. |
+| ❌ | 🟢 | ✅ | [Keep Money](modules/keepgold.md) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. |
 
 ## Dragonpoint Spending
 
@@ -530,7 +530,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Death](modules/death.md) | A random event that simply kills the player (drinking a strange vial, or a bucket of acid falling on them) with no choice and no way to avoid it. |
+| ❌ | 🟢 | ✅ | [Death](modules/death.md) | A random event that simply kills the player (drinking a strange vial, or a bucket of acid falling on them) with no choice and no way to avoid it. |
 
 ## Exclusive
 
@@ -542,7 +542,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [FAQ - Add Your Own](modules/faq_addown.md) | Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without editing any files. |
+| ❌ | 🟢 | ✅ | [FAQ - Add Your Own](modules/faq_addown.md) | Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without editing any files. |
 
 ## Fertigkeiten - Wald
 
@@ -558,13 +558,13 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
+| ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
 | ❌ | 🟡 | ❌ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ❌ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
-| ❌ | 🟢 | 🚧 | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
+| ❌ | 🟢 | ✅ | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
 | ❌ | 🔴 | ❌ | [Door Arena](modules/doorarena.md) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | ⚪ | ➖ | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. **Incompatible:** Resurrection runs no custom creature AI scripts, so a dragon script would break the dragon fight. |
 | ❌ | ⚪ | ➖ | [Dragon Any Level](modules/dragonanylevel.md) | Lets players seek out the Green Dragon before level 15. **Incompatible:** Resurrection refuses the dragon fight below level 15, so the early link only reaches a refusal. |
@@ -577,13 +577,13 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ✅ | — | ✅ | [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
 | ❌ | 🟡 | ❌ | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. |
 | ❌ | 🔴 | ❌ | [Isolde Banking](modules/isoldebanking.md) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
-| ❌ | 🟢 | 🚧 | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
+| ❌ | 🟢 | ✅ | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
 | ❌ | 🟡 | ❌ | [Keep Track of Monster Kills](modules/monsterkills.md) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
 | ❌ | 🟡 | ❌ | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
-| ❌ | 🟢 | 🚧 | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
+| ❌ | 🟢 | ✅ | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
 | ❌ | 🔴 | ❌ | [Ocean Quest](modules/oceanquest.md) | A large quest area reached from the forest: the Docks, with fishing, a pub, a trade store and ships. |
 | ❌ | 🔴 | ❌ | [Penguin Overlord](modules/penguin.md) | A once-per-dragon-kill forest boss: the player visits a penguin city and fights the radioactive Penguin Overlord, whose stats scale from the player's own. |
-| ❌ | 🟢 | 🚧 | [Poveas's Pheasant Hunt](modules/poveas.md) | A forest side activity: buy a hunting dog, a bow and arrows, then spend a few daily hunting turns for small random rewards (gold, experience, favor, stats, gems) or minor penalties. |
+| ❌ | 🟢 | ✅ | [Poveas's Pheasant Hunt](modules/poveas.md) | A forest side activity: buy a hunting dog, a bow and arrows, then spend a few daily hunting turns for small random rewards (gold, experience, favor, stats, gems) or minor penalties. |
 | ❌ | 🟡 | ❌ | [The Desert](modules/desert.md) | Turns the forest of one chosen city into a desert: new description, desert-only creatures, an experience bonus and no forest special events there. |
 | ❌ | 🔴 | ❌ | [Witch Hut](modules/witchhut.md) | German-language forest shop ("Das Hexenhaus") where a witch sells extra forest fights, a guaranteed forest special, a random potion, and gem-priced resets of once-per-day actions (master challenge, dragon search, flirting, outhouse, bard, lottery). |
 
@@ -598,38 +598,38 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
+| ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
 | ❌ | 🟡 | ❌ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
 | ❌ | 🟡 | ❌ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
-| ❌ | 🟢 | 🚧 | [Annoying Kid](modules/annoyingkid.md) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. |
+| ❌ | 🟢 | ✅ | [Annoying Kid](modules/annoyingkid.md) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. |
 | ❌ | 🔴 | ❌ | [Anti-Acronymist Movement](modules/antiacronym.md) | A humorous forest event: a mob of scholars is about to launch a chat-speak (or leet-speak) user into the sky on a giant firework. |
 | ❌ | 🔴 | ❌ | [Aris Stones](modules/stones.md) | A forest event at "Aris' Spring" where players can win one of 20 unique magic stones; each stone gives its owner a daily new-day effect (mostly good, one cursed). |
 | ❌ | 🔴 | ❌ | [Aris Stones HoF](modules/stones_hof.md) | A Hall of Fame page listing the 20 "Aris' Stones" and which player currently owns each one. |
 | ❌ | 🔴 | ❌ | [Aris' Stones](modules/aris_stones.md) | Twenty unique magic stones found at a forest/travel spring, each owned by one player at a time and giving a bonus every new day (one is cursed). |
-| ❌ | 🟢 | 🚧 | [Battered Shrine](modules/batteredshrine.md) | A forest event where a knight at a dragon-ravaged shrine asks for a gem; in return a squire archer accompanies the player for a number of combat rounds. |
-| ❌ | 🟢 | 🚧 | [Bee Hive](modules/beehive.md) | A one-page forest event: the player breaks open an old bee hive and either gains or loses 2 forest fights. |
+| ❌ | 🟢 | ✅ | [Battered Shrine](modules/batteredshrine.md) | A forest event where a knight at a dragon-ravaged shrine asks for a gem; in return a squire archer accompanies the player for a number of combat rounds. |
+| ❌ | 🟢 | ✅ | [Bee Hive](modules/beehive.md) | A one-page forest event: the player breaks open an old bee hive and either gains or loses 2 forest fights. |
 | ❌ | 🔴 | ❌ | [Bellerophontes' Turm](modules/bellerophontes.md) | A long German-language forest event: the player tries to reach the tower of the Greek hero Bellerophon and then chooses how to approach it. |
 | ❌ | 🔴 | ❌ | [Black Unicorn](modules/blunicorn.md) | A forest event where the player must fight a Black Unicorn and can try to capture it as a mount. |
 | ❌ | 🟢 | ✅ | [Bluff Fight](modules/blufffight.md) | A forest event where a man in a Green Dragon costume guards a cave of treasure. |
-| ❌ | 🟢 | 🚧 | [Bluspring's Encounter](modules/bluspring.md) | A forest event for players who already challenged their master today: beat Bluspring at a small contest and you may challenge your master again. |
-| ❌ | 🟢 | 🚧 | [bobcat](modules/bobcat.md) | A one-line event: a bobcat stalks the player, who drops a gem while running away. |
-| ❌ | 🟢 | 🚧 | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
+| ❌ | 🟢 | ✅ | [Bluspring's Encounter](modules/bluspring.md) | A forest event for players who already challenged their master today: beat Bluspring at a small contest and you may challenge your master again. |
+| ❌ | 🟢 | ✅ | [bobcat](modules/bobcat.md) | A one-line event: a bobcat stalks the player, who drops a gem while running away. |
+| ❌ | 🟢 | ✅ | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
 | ❌ | 🔴 | ❌ | [Bridge of Death](modules/bridge.md) | A Monty Python and the Holy Grail spoof: the bridgekeeper asks three questions. |
 | ❌ | 🟡 | ❌ | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
-| ❌ | 🟢 | 🚧 | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
-| ❌ | 🟢 | 🚧 | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
+| ❌ | 🟢 | ✅ | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
+| ❌ | 🟢 | ✅ | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
 | ❌ | 🔴 | ❌ | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
-| ❌ | 🟢 | 🚧 | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
+| ❌ | 🟢 | ✅ | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
 | ❌ | 🟢 | ❌ | [Cora im Wald (Cora in the Forest)](modules/cora.md) | A German-language joke forest event: the player finds Cora (a ranting woman, name configurable) stuck in a tree and can help her, taunt her, fight her or walk away. |
 | ✅ | — | ✅ | [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md) | A forest special and occasional village visitor: Crazy Audrey and her baskets of kittens (the animal is configurable). |
-| ❌ | 🟢 | 🚧 | [Critter](modules/critter.md) | A short forest event where a shifting, many-coloured "Wolf" either ignores the player, or knocks them out and trades experience for a hit-point boost and gems. |
-| ❌ | 🟢 | 🚧 | [Damsel In Distress](modules/distress.md) | Simple forest special. |
+| ❌ | 🟢 | ✅ | [Critter](modules/critter.md) | A short forest event where a shifting, many-coloured "Wolf" either ignores the player, or knocks them out and trades experience for a hit-point boost and gems. |
+| ❌ | 🟢 | ✅ | [Damsel In Distress](modules/distress.md) | Simple forest special. |
 | ✅ | — | ✅ | [Dark Horse Tavern](modules/darkhorse.md) | Core forest/travel special: a hidden tavern in the mist with a bartender who sells information on other players, a commentary area, and an old man who hosts gambling mini-games supplied by other modules. |
 | ❌ | 🔴 | ❌ | [Dark Sorceress](modules/darksorceress.md) | A forest event with a "helpless" young sorceress whose reaction depends on the player's choice and alignment. |
 | ❌ | 🔴 | ❌ | [Das kleine Wesen im Wald (The Little Creature in the Forest)](modules/kleineswesen.md) | A German-language forest event: the player finds a fingernail-sized creature that looks like a known character, the last player (or NPC) who was shrunk. |
-| ❌ | 🟢 | 🚧 | [DaVinci the Painter](modules/davinci.md) | A small forest event: a painter offers gold, based on the player's charm, in exchange for sitting for a portrait, which costs a few forest fights. |
-| ❌ | 🟢 | 🚧 | [Dead Warrior](modules/deadwarrior.md) | A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold. |
+| ❌ | 🟢 | ✅ | [DaVinci the Painter](modules/davinci.md) | A small forest event: a painter offers gold, based on the player's charm, in exchange for sitting for a portrait, which costs a few forest fights. |
+| ❌ | 🟢 | ✅ | [Dead Warrior](modules/deadwarrior.md) | A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold. |
 | ❌ | 🔴 | ❌ | [Deck of Many Things](modules/deckofmanythings.md) | A once-per-day forest event with an old gypsy who, for a price, lets the player draw one of 20 tarot-style cards (inspired by the D&D artifact and NetHack). |
 | ❌ | 🟡 | ❌ | [Deedee's Rich Ogre](modules/richogre.md) | A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. |
 | ❌ | 🔴 | ❌ | [Der Fremde (The Stranger)](modules/derfremde.md) | A German-language forest event in which a hooded stranger (Ramius in disguise) confronts the player. |
@@ -637,112 +637,112 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Doppleganger](modules/doppleganger.md) | A forest special that honours experienced players: a shapeshifter takes the name, weapon and armour of a random qualifying player and duels whoever meets it, shouting that player's staff-approved battle cries. |
 | ❌ | 🔴 | ❌ | [Dragon Queen](modules/dragonqueen.md) | A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. |
 | ❌ | 🔴 | ❌ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. |
-| ❌ | 🟢 | 🚧 | [Dragon Tracks](modules/dragontracks.md) | A one-screen flavour event: the player finds fresh dragon tracks in the forest and fails to follow them. |
+| ❌ | 🟢 | ✅ | [Dragon Tracks](modules/dragontracks.md) | A one-screen flavour event: the player finds fresh dragon tracks in the forest and fails to follow them. |
 | ❌ | 🟡 | ❌ | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
 | ❌ | 🟡 | ❌ | [Druid](modules/druid.md) | Forest special where an old druid offers a bowl of broth. |
 | ❌ | 🟡 | ❌ | [Duel of Honor](modules/duelofhonor.md) | A forest event where an offended young nobleman challenges the player to a duel. |
 | ❌ | 🟡 | ❌ | [Dwarf Pak](modules/dwarfpak.md) | Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. |
 | ❌ | 🔴 | ❌ | [Dwarven Fight](modules/dwarvenfight.md) | A forest event around a dwarven patrol. |
-| ❌ | 🟢 | 🚧 | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
-| ❌ | 🟢 | 🚧 | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
+| ❌ | 🟢 | ✅ | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
+| ❌ | 🟢 | ✅ | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | ✅ | [Ent Grove](modules/entwoods.md) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
 | ❌ | 🟡 | ❌ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. |
 | ❌ | 🟡 | ❌ | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
-| ❌ | 🟢 | 🚧 | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
-| ❌ | 🟢 | 🚧 | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
+| ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
+| ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
 | ❌ | 🟡 | ❌ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
 | ❌ | 🟢 | ❌ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. |
-| ❌ | 🟢 | 🚧 | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
+| ❌ | 🟢 | ✅ | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
-| ❌ | 🟢 | 🚧 | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
+| ❌ | 🟢 | ✅ | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
 | ✅ | — | ✅ | [Find Gold](modules/findgold.md) | Simple special event: the player finds some gold, scaled by level. |
-| ❌ | 🟢 | 🚧 | [Find Gold II](modules/findgold2.md) | Replacement for the core Find Gold forest event: the player finds level-scaled gold, with one of ten random flavour texts. |
-| ❌ | 🟢 | 🚧 | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |
-| ❌ | 🟢 | 🚧 | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
-| ❌ | 🟢 | 🚧 | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
+| ❌ | 🟢 | ✅ | [Find Gold II](modules/findgold2.md) | Replacement for the core Find Gold forest event: the player finds level-scaled gold, with one of ten random flavour texts. |
+| ❌ | 🟢 | ✅ | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |
+| ❌ | 🟢 | ✅ | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
+| ❌ | 🟢 | ✅ | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
 | ❌ | 🟡 | ❌ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. |
-| ❌ | 🟢 | 🚧 | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
+| ❌ | 🟢 | ✅ | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
 | ❌ | 🟡 | ❌ | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
 | ❌ | 🟡 | ❌ | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
 | ✅ | — | ✅ | [Foilwench](modules/foilwench.md) | Classic forest special: an old woman offers to teach the player's specialty in exchange for a gem. |
 | ✅ | — | ✅ | [Forest Fairy](modules/fairy.md) | Classic forest special: a fairy asks for a gem. |
-| ❌ | 🟢 | 🚧 | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
+| ❌ | 🟢 | ✅ | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
 | ❌ | 🟡 | ❌ | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
-| ❌ | 🟢 | 🚧 | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
+| ❌ | 🟢 | ✅ | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
 | ❌ | 🟡 | ❌ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
-| ❌ | 🟢 | 🚧 | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
-| ❌ | 🟢 | 🚧 | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
+| ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
+| ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
 | ❌ | 🟡 | ❌ | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
-| ❌ | 🟢 | 🚧 | [Fruit Tree](modules/fruittree.md) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
-| ❌ | 🟢 | 🚧 | [Geisha Girls](modules/geisha.md) | One-screen forest event: the player chases off a bandit and receives a gold reward. |
-| ❌ | 🟢 | 🚧 | [Geisha Wagon](modules/geishawagon.md) | A forest event with mildly adult-themed text: a wagon of Geisha offers "service" for a gem. |
-| ❌ | 🟢 | 🚧 | [Gem Giant](modules/gemgiant.md) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
+| ❌ | 🟢 | ✅ | [Fruit Tree](modules/fruittree.md) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
+| ❌ | 🟢 | ✅ | [Geisha Girls](modules/geisha.md) | One-screen forest event: the player chases off a bandit and receives a gold reward. |
+| ❌ | 🟢 | ✅ | [Geisha Wagon](modules/geishawagon.md) | A forest event with mildly adult-themed text: a wagon of Geisha offers "service" for a gem. |
+| ❌ | 🟢 | ✅ | [Gem Giant](modules/gemgiant.md) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
 | ❌ | 🔴 | ❌ | [Gem's Gnome](modules/gnomogemme.md) | A forest gambling event: a gnome with a bag of gems lets the player pay gems to guess dice rolls on dice with an increasing number of faces. |
 | ❌ | 🟡 | ❌ | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
 | ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
-| ❌ | 🟢 | 🚧 | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
+| ❌ | 🟢 | ✅ | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
 | ✅ | — | ✅ | [Glowing Stream](modules/glowingstream.md) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
-| ❌ | 🟢 | 🚧 | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
+| ❌ | 🟢 | ✅ | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
-| ❌ | 🟢 | 🚧 | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
-| ❌ | 🟢 | 🚧 | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
+| ❌ | 🟢 | ✅ | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
+| ❌ | 🟢 | ✅ | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
 | ❌ | 🟡 | ❌ | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
-| ❌ | 🟢 | 🚧 | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
-| ❌ | 🟢 | 🚧 | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |
-| ❌ | 🟢 | 🚧 | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
-| ❌ | 🟢 | 🚧 | [Hall of Myths](modules/hallofmyth.md) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
+| ❌ | 🟢 | ✅ | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
+| ❌ | 🟢 | ✅ | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |
+| ❌ | 🟢 | ✅ | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
+| ❌ | 🟢 | ✅ | [Hall of Myths](modules/hallofmyth.md) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
 | ❌ | 🟡 | ❌ | [Heads Hunter](modules/headhunters.md) | An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. |
-| ❌ | 🟢 | 🚧 | [Hollow Tree Finds](modules/hollowtreefind.md) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
-| ❌ | 🟢 | 🚧 | [Hoodlems](modules/hoodlems.md) | A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one. |
+| ❌ | 🟢 | ✅ | [Hollow Tree Finds](modules/hollowtreefind.md) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
+| ❌ | 🟢 | ✅ | [Hoodlems](modules/hoodlems.md) | A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one. |
 | ❌ | 🔴 | ❌ | [Jail Tease](modules/jailinator.md) | A joke forest event: a retired sheriff offers to jail any player for a day, but if the player names someone, the sheriff only reports the attempt in the news and the player loses alignment. |
 | ❌ | 🔴 | ❌ | [Jewelry Monster](modules/jewelmonster.md) | A forest special fight against a Gorgon-like monster that is weaker the more jewelry (from `jeweler`) the player wears. |
 | ❌ | 🔴 | ❌ | [Lady Erwin - The White Rat](modules/ladyerwin.md) | A forest event in which the player meets a white rat, "Lady Erwin", and can pet, feed, kick or walk away from her. |
-| ❌ | 🟢 | 🚧 | [LadyLake](modules/ladylake.md) | A forest event at a sacred lake: the player can gaze at their reflection, which tells them their charm and may raise or lower it, or toss in a gold coin for a small random reward or penalty. |
-| ❌ | 🟢 | 🚧 | [Leprechaun](modules/lep.md) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. |
-| ❌ | 🟢 | 🚧 | [Lightning Rod](modules/lightningrod.md) | A harsh forest event: lightning strikes the player's weapon. |
+| ❌ | 🟢 | ✅ | [LadyLake](modules/ladylake.md) | A forest event at a sacred lake: the player can gaze at their reflection, which tells them their charm and may raise or lower it, or toss in a gold coin for a small random reward or penalty. |
+| ❌ | 🟢 | ✅ | [Leprechaun](modules/lep.md) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. |
+| ❌ | 🟢 | ✅ | [Lightning Rod](modules/lightningrod.md) | A harsh forest event: lightning strikes the player's weapon. |
 | ❌ | 🔴 | ❌ | [Lonestrider's Band](modules/thieves.md) | A forest special where the elven thief Lonestrider and his gang demand a share of the player's gems. |
-| ❌ | 🟢 | 🚧 | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
-| ❌ | 🟢 | 🚧 | [Lose Gems](modules/losegem.md) | A forest special where the player falls off a cliff and loses some gems. |
-| ❌ | 🟢 | 🚧 | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
+| ❌ | 🟢 | ✅ | [Lose Bank Gold](modules/losebankgold.md) | A forest special where the player is knocked out and an impostor withdraws some of their bank gold. |
+| ❌ | 🟢 | ✅ | [Lose Gems](modules/losegem.md) | A forest special where the player falls off a cliff and loses some gems. |
+| ❌ | 🟢 | ✅ | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
 | ❌ | 🔴 | ❌ | [Lost Little Girl](modules/littlegirl.md) | Based on a LORD2 event: the player meets a lost girl in the forest and can escort her. |
 | ❌ | 🟡 | ❌ | [Lost Sorceress](modules/lostsorceress.md) | A forest special where the player meets a lost young sorceress and can help her, ignore her or rob her, each with random rewards or penalties and optional alignment changes. |
-| ❌ | 🟢 | 🚧 | [Lu-Tze, History Monk](modules/lutze.md) | A forest and travel random event based on Lu-Tze from Terry Pratchett's Discworld. |
+| ❌ | 🟢 | ✅ | [Lu-Tze, History Monk](modules/lutze.md) | A forest and travel random event based on Lu-Tze from Terry Pratchett's Discworld. |
 | ❌ | 🟢 | ✅ | [Mad Shepherd](modules/madshepherd.md) | A forest event where looking at a stray sheep provokes a fight with its shepherd. |
-| ❌ | 🟢 | 🚧 | [Magic Clown Chest](modules/clownchest.md) | A forest event with a charm-locked chest. |
-| ❌ | 🟢 | 🚧 | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
+| ❌ | 🟢 | ✅ | [Magic Clown Chest](modules/clownchest.md) | A forest event with a charm-locked chest. |
+| ❌ | 🟢 | ✅ | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
 | ❌ | 🟢 | ✅ | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
 | ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
 | ❌ | 🟢 | ❌ | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. |
-| ❌ | 🟢 | 🚧 | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
+| ❌ | 🟢 | ✅ | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
 | ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
-| ❌ | 🟢 | 🚧 | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
+| ❌ | 🟢 | ✅ | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
 | ❌ | 🟢 | ❌ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
-| ❌ | 🟢 | 🚧 | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
+| ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
 | ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
 | ❌ | 🟢 | ❌ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
-| ❌ | 🟢 | 🚧 | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
+| ❌ | 🟢 | ✅ | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
 | ❌ | 🟡 | ❌ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
-| ❌ | 🟢 | 🚧 | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
+| ❌ | 🟢 | ✅ | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
 | ❌ | 🟡 | ❌ | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
 | ❌ | 🔴 | ❌ | [Prancing Ninny](modules/ninny.md) | A forest event where the player meets a silly prancing man and can trip him (random reward or harm, one outcome is death) or let him be. |
 | ❌ | 🟡 | ❌ | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
 | ❌ | 🟡 | ❌ | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
-| ❌ | 🟢 | 🚧 | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
+| ❌ | 🟢 | ✅ | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
 | ❌ | 🟢 | ✅ | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
 | ❌ | 🟡 | ❌ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
 | ❌ | 🟡 | ❌ | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
 | ❌ | 🟡 | ❌ | [Random Encounter](modules/randomencounter.md) | A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. |
-| ❌ | 🟢 | 🚧 | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
-| ❌ | 🟢 | 🚧 | [Random Forest Healer](modules/forestheal.md) | A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away. |
-| ❌ | 🟢 | 🚧 | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
-| ❌ | 🟢 | 🚧 | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
+| ❌ | 🟢 | ✅ | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
+| ❌ | 🟢 | ✅ | [Random Forest Healer](modules/forestheal.md) | A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away. |
+| ❌ | 🟢 | ✅ | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
+| ❌ | 🟢 | ✅ | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
 | ❌ | 🔴 | ❌ | [Riddling Gnome](modules/riddles.md) | A forest event where a gnome asks a riddle from a database of 157 classic riddles. |
 | ❌ | 🔴 | ❌ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. |
 | ❌ | 🟡 | ❌ | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
@@ -751,54 +751,54 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Ruin World 1: Advanced Weapons Shop](modules/ruinworld1.md) | A forest special (also reachable from the Lost Ruins module) that drops the player into a modern gun shop. |
 | ❌ | 🔴 | ❌ | [Ruin World 2: Dinosaur World](modules/ruinworld2.md) | A large forest special (also a Lost Ruins location) set in a land of dinosaurs: a native village market, a cave with a dinosaur and eggs that hatch into dinosaur mounts, a pterodactyl hunt, and a plain with a shaman and magic flowers. |
 | ❌ | 🔴 | ❌ | [Ruin World 3: The Pyramid](modules/ruinworld3.md) | A low-risk, graphical maze forest special (also a Lost Ruins location): the player walks around a pyramid to find the entrance, then explores an inner chamber with an urn and an altar that grants a blessing for an offering. |
-| ❌ | 🟢 | 🚧 | [Samurai](modules/samurai.md) | A very generous forest event: below level 15 the player gains a full level for their remaining turns; at level 15 they get a large gold payment. |
-| ❌ | 🟢 | 🚧 | [Save Fairy](modules/savefairy.md) | A tiny forest event: the player frees a fairy from a spider web and gains 1 charm. |
+| ❌ | 🟢 | ✅ | [Samurai](modules/samurai.md) | A very generous forest event: below level 15 the player gains a full level for their remaining turns; at level 15 they get a large gold payment. |
+| ❌ | 🟢 | ✅ | [Save Fairy](modules/savefairy.md) | A tiny forest event: the player frees a fairy from a spider web and gains 1 charm. |
 | ❌ | 🔴 | ❌ | [Secret Cave](modules/jonescave.md) | A three-part forest adventure, a parody of the opening of an Indiana Jones film: hire two guides, reach a cave, fight spiders, swing over a pit and escape a boulder with an artifact. |
-| ❌ | 🟢 | 🚧 | [Showing Off](modules/showoff.md) | A small forest event where the player meets a crowd and may show off: usually they gain charm and gold, sometimes they get pelted with tomatoes and lose charm. |
+| ❌ | 🟢 | ✅ | [Showing Off](modules/showoff.md) | A small forest event where the player meets a crowd and may show off: usually they gain charm and gold, sometimes they get pelted with tomatoes and lose charm. |
 | ❌ | 🔴 | ❌ | [Sicilian Encounter (a PrincessBride Parody)](modules/sicilian.md) | A Princess Bride parody forest event: a Sicilian kidnapper challenges the player to a battle of wits over two glasses of wine, one poisoned. |
-| ❌ | 🟢 | 🚧 | [Small Girl](modules/smallgirl.md) | A small forest event: a lost girl asks to be walked back to the village. |
-| ❌ | 🟢 | 🚧 | [Small Hut](modules/smallhut.md) | A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. |
+| ❌ | 🟢 | ✅ | [Small Girl](modules/smallgirl.md) | A small forest event: a lost girl asks to be walked back to the village. |
+| ❌ | 🟢 | ✅ | [Small Hut](modules/smallhut.md) | A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. |
 | ❌ | 🟡 | ❌ | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
-| ❌ | 🟢 | 🚧 | [Solar Eclipse](modules/solar.md) | A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP. |
+| ❌ | 🟢 | ✅ | [Solar Eclipse](modules/solar.md) | A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP. |
 | ❌ | 🟡 | ❌ | [Spelling Bee](modules/spellingbee.md) | A humorous forest event where the player stumbles onto a stage and must spell three words correctly to win a spelling bee hosted by a snobbish bee, or can attack the bee instead. |
 | ❌ | 🟡 | ❌ | [Squash a Fairy](modules/squashfairy.md) | A small comic forest event: the player sits or steps on a fairy. |
 | ❌ | 🟡 | ❌ | [St. Patrick's Day Leprechaun](modules/stpatsday.md) | A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. |
 | ❌ | 🟡 | ❌ | [Staggering Warrior](modules/staggeringwarrior.md) | A forest event in which a struggling figure turns out to be a reanimated skeleton. |
-| ❌ | 🟢 | 🚧 | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
+| ❌ | 🟢 | ✅ | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
 | ❌ | 🟡 | ❌ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
 | ❌ | 🔴 | ❌ | [Strigoi Tower](modules/strigoitower.md) | A multi-visit forest quest (at least six visits, one per game day) through a vampire's tower: find a stake, fight an Obliviax, search the library and bedroom for keys and clues, clear the bats, and finally kill Strigoi the Vampire for gold, gems, experience and a bio title. |
-| ❌ | 🟢 | 🚧 | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
-| ❌ | 🟢 | 🚧 | [Sudden Storm](modules/suddenstorm.md) | A one-page forest event where a storm costs the player forest turns. |
+| ❌ | 🟢 | ✅ | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
+| ❌ | 🟢 | ✅ | [Sudden Storm](modules/suddenstorm.md) | A one-page forest event where a storm costs the player forest turns. |
 | ❌ | 🔴 | ❌ | [Tattoo Monster](modules/tatmonster.md) | A forest fight against a three-headed beast whose strength depends on how many tattoos the player has bought from Petra: more tattoos make it weaker. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
 | ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
-| ❌ | 🟢 | 🚧 | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
+| ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ❌ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. |
 | ❌ | 🟡 | ❌ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
 | ❌ | 🟡 | ❌ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ❌ | [The Punishers - Swift and Sharp](modules/punishers.md) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
-| ❌ | 🟢 | 🚧 | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
+| ❌ | 🟢 | ✅ | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
 | ❌ | 🔴 | ❌ | [The Squirrel Lady](modules/squirrellady.md) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
-| ❌ | 🟢 | 🚧 | [The Strange Rock](modules/rock.md) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
+| ❌ | 🟢 | ✅ | [The Strange Rock](modules/rock.md) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
 | ❌ | 🟡 | ❌ | [The Villain's Cave](modules/villain.md) | A forest and travel event where the player is knocked out and wakes up tied to a table in the cave of Balufac, a would-be world ruler who explains his evil plan. |
 | ❌ | 🟡 | ❌ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
-| ❌ | 🟢 | 🚧 | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
+| ❌ | 🟢 | ✅ | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
 | ❌ | 🟡 | ❌ | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
-| ❌ | 🟢 | 🚧 | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
+| ❌ | 🟢 | ✅ | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🟡 | ❌ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
-| ❌ | 🟢 | 🚧 | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
+| ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🟡 | ❌ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
-| ❌ | 🟢 | 🚧 | [Violet Pond](modules/violetpond.md) | A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm. |
-| ❌ | 🟢 | 🚧 | [Wannabe Knight 1](modules/wannabe1.md) | A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience. |
-| ❌ | 🟢 | 🚧 | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
-| ❌ | 🟢 | 🚧 | [Waterfall](modules/waterfall.md) | A forest special where a hidden trail leads to a waterfall. |
-| ❌ | 🟢 | 🚧 | [Weather Plus](modules/weatherplus.md) | A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. |
-| ❌ | 🟢 | 🚧 | [Well of Enutorf](modules/wellenutorf.md) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. |
+| ❌ | 🟢 | ✅ | [Violet Pond](modules/violetpond.md) | A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm. |
+| ❌ | 🟢 | ✅ | [Wannabe Knight 1](modules/wannabe1.md) | A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience. |
+| ❌ | 🟢 | ✅ | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
+| ❌ | 🟢 | ✅ | [Waterfall](modules/waterfall.md) | A forest special where a hidden trail leads to a waterfall. |
+| ❌ | 🟢 | ✅ | [Weather Plus](modules/weatherplus.md) | A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. |
+| ❌ | 🟢 | ✅ | [Well of Enutorf](modules/wellenutorf.md) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. |
 | ❌ | 🟡 | ❌ | [White Screen of Death](modules/whitesod.md) | A joke forest encounter: the "White Screen of Death" (a nod to blank-page server errors) attacks as a monster matched to the player's stats and may steal forest turns during the fight. |
-| ❌ | 🟢 | 🚧 | [Wishingwell](modules/wishingwell.md) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. |
+| ❌ | 🟢 | ✅ | [Wishingwell](modules/wishingwell.md) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. |
 | ❌ | 🔴 | ❌ | [Witches Garden](modules/witchgarden.md) | Forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. |
 | ❌ | 🟡 | ❌ | [Zork](modules/zork.md) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
 
@@ -806,7 +806,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Easter Egg](modules/easteregg.md) | A forest special where the player finds a painted egg. |
+| ❌ | 🟢 | ✅ | [Easter Egg](modules/easteregg.md) | A forest special where the player finds a painted egg. |
 
 ## Forums
 
@@ -829,35 +829,35 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Garden Sounds](modules/gardensounds.md) | Adds an occasional random atmosphere line (birds, wind, a squirrel, children playing, etc.) to the gardens page. |
+| ❌ | 🟢 | ✅ | [Garden Sounds](modules/gardensounds.md) | Adds an occasional random atmosphere line (birds, wind, a squirrel, children playing, etc.) to the gardens page. |
 
 ## Gardens
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Diancecht's Waterfall](modules/dianfall.md) | A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. |
-| ❌ | 🟢 | 🚧 | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
+| ❌ | 🟢 | ✅ | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
 | ❌ | 🟡 | ❌ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
-| ❌ | 🟢 | 🚧 | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
+| ❌ | 🟢 | ✅ | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
 | ❌ | 🟡 | ❌ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ❌ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
 | ❌ | 🔴 | ❌ | [Gardener](modules/gardener.md) | A once-per-day quiz that teaches the rules of the Gardens chat area: a gardener asks a true/false question about Gardens etiquette and rewards correct answers with gold or a gem. |
-| ❌ | 🟢 | 🚧 | [Gardens Roster](modules/gardensroster.md) | Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see..."). |
+| ❌ | 🟢 | ✅ | [Gardens Roster](modules/gardensroster.md) | Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see..."). |
 | ❌ | 🟢 | ❌ | [Gartenareale (Garden Areas)](modules/gardenareas.md) | German-language module that adds four extra roleplay chat areas to the gardens, each with a short description and its own commentary section. |
 | ❌ | 🔴 | ❌ | [Lily Pond](modules/lilypond.md) | A once-a-day spot in the gardens where a sober player can relax by a pond for a small random bonus. |
-| ❌ | 🟢 | 🚧 | [Tale Teller](modules/taleteller.md) | Flavour only: a storyteller in the Gardens who tells one of 14 darkly twisted fairy tale summaries at random. |
+| ❌ | 🟢 | ✅ | [Tale Teller](modules/taleteller.md) | Flavour only: a storyteller in the Gardens who tells one of 14 darkly twisted fairy tale summaries at random. |
 | ❌ | 🔴 | ❌ | [Temple of Shadow and Light](modules/temple.md) | A forest event where players help or harm people in distress to shift their alignment and earn points, and a temple in the Gardens where those points buy specialty uses, attack or defense. |
-| ❌ | 🟢 | 🚧 | [the Tablet](modules/tablet.md) | Flavour only: a memorial stone tablet in the Gardens dedicated to the heroes of a city who fell to the Green Dragon. |
-| ❌ | 🟢 | 🚧 | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
-| ❌ | 🟢 | 🚧 | [Wooden Horse](modules/woodenhorse.md) | A tiny flavour addition to the gardens: the player can sit on a children's wooden horse and gets one of three short humorous texts. |
+| ❌ | 🟢 | ✅ | [the Tablet](modules/tablet.md) | Flavour only: a memorial stone tablet in the Gardens dedicated to the heroes of a city who fell to the Green Dragon. |
+| ❌ | 🟢 | ✅ | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
+| ❌ | 🟢 | ✅ | [Wooden Horse](modules/woodenhorse.md) | A tiny flavour addition to the gardens: the player can sit on a children's wooden horse and gets one of three short humorous texts. |
 
 ## General
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [About Page Server Info](modules/aboutinfo.md) | Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`. |
-| ❌ | 🟢 | 🚧 | [Activity Core](modules/activity.md) | A small core module that keeps a per-player pool of "activity turns" for other modules to spend. |
-| ❌ | 🟢 | 🚧 | [Additional Bioinfos](modules/additionalbioinfos.md) | Lets players add extra free text and simple physical details (age, height, eye and hair colour) to their bio, set from their preferences page. |
+| ❌ | 🟢 | ✅ | [About Page Server Info](modules/aboutinfo.md) | Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`. |
+| ❌ | 🟢 | ✅ | [Activity Core](modules/activity.md) | A small core module that keeps a per-player pool of "activity turns" for other modules to spend. |
+| ❌ | 🟢 | ✅ | [Additional Bioinfos](modules/additionalbioinfos.md) | Lets players add extra free text and simple physical details (age, height, eye and hair colour) to their bio, set from their preferences page. |
 | ❌ | 🔴 | ❌ | [Advertising](modules/advertising.md) | Framework for showing banner ads on every page, with an approval queue for user-submitted banners and a Hunter's Lodge option for players to pay donator points to opt out of ads. |
 | ❌ | 🔴 | ❌ | [Advertising -- Amazon](modules/advertising_amazon.md) | Ad provider for the `advertising` module that supplies Amazon Associates banners tagged with your tracking ID. |
 | ❌ | 🔴 | ❌ | [Advertising -- Google](modules/advertising_google.md) | Ad provider for the `advertising` module that serves Google AdSense text/image ads, plus optional Google conversion tracking on the signup page. |
@@ -870,24 +870,24 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Avatars](modules/avatars.md) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
 | ❌ | 🔴 | ❌ | [Background Music](modules/background_music.md) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. |
 | ❌ | 🟡 | ❌ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
-| ❌ | 🟢 | 🚧 | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
+| ❌ | 🟢 | ✅ | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
 | ❌ | 🔴 | ❌ | [Bio: Personal Website](modules/perws.md) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
 | ❌ | 🟡 | ❌ | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
-| ❌ | 🟢 | 🚧 | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
-| ❌ | 🟢 | 🚧 | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
-| ❌ | 🟢 | 🚧 | [Chains from the Shades](modules/chains.md) | A penalty for being resurrected: a resurrected player may wake up wrapped in chains that weaken them in combat for a number of rounds. |
+| ❌ | 🟢 | ✅ | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
+| ❌ | 🟢 | ✅ | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
+| ❌ | 🟢 | ✅ | [Chains from the Shades](modules/chains.md) | A penalty for being resurrected: a resurrected player may wake up wrapped in chains that weaken them in combat for a number of rounds. |
 | ❌ | 🟡 | ❌ | [Change Player](modules/changeplayer.md) | A developer utility, with no player-facing content. |
 | ❌ | 🔴 | ❌ | [City Preferences Addon](modules/cityprefs.md) | A library/editor module that gives each city an id so other modules can store per-city settings (`prefs-city` object prefs). |
 | ❌ | 🔴 | ❌ | [Collapsible Content Sections](modules/collapse.md) | Lets players fold away blocks of page text and nav sections with a small [-]/[+] handle, remembering their choice. |
-| ❌ | 🟢 | 🚧 | [Configure Starting Equipment](modules/configstartingeq.md) | Lets the admin change the names of the starting weapon and armor from the usual "Fists" and "T-Shirt". |
+| ❌ | 🟢 | ✅ | [Configure Starting Equipment](modules/configstartingeq.md) | Lets the admin change the names of the starting weapon and armor from the usual "Fists" and "T-Shirt". |
 | ❌ | 🟡 | ❌ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
 | ❌ | ⚪ | ➖ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (such as a head or a battery) that the player can aim for in combat, each with its own hit points. **Incompatible:** Resurrection's combat refuses its extra enemy fields and its AI script, so the fight would stop. |
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
-| ❌ | 🟢 | 🚧 | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
+| ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
 | ❌ | 🟡 | ❌ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
 | ❌ | 🔴 | ❌ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
 | ❌ | 🟢 | ❌ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
-| ❌ | 🟢 | 🚧 | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
+| ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
 | ❌ | 🟡 | ❌ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
 | ❌ | 🟡 | ❌ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
 | ❌ | 🔴 | ❌ | [Easter Egg Hunt](modules/easteregghunt.md) | An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. |
@@ -900,11 +900,11 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Fertigkeiten](modules/fertigkeiten.md) | Base module of the German "Fertigkeiten" (skills) system. |
 | ❌ | 🟡 | ❌ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. |
 | ❌ | ⚪ | ➖ | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. **Incompatible:** Resurrection's new day refuses races and specialties outside the bundled ones, so its forced values would block every new day. |
-| ❌ | 🟢 | 🚧 | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
+| ❌ | 🟢 | ✅ | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
 | ❌ | 🟡 | ❌ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
 | ❌ | 🔴 | ❌ | [Hall of Fame: Clan Dragon Kills](modules/hofclandk.md) | Adds a Hall of Fame page ranking clans by the total dragon kills of their members. |
-| ❌ | 🟢 | 🚧 | [Hit Counter](modules/hitcount.md) | Shows a simple hit counter on the login (index) page and counts each view. |
+| ❌ | 🟢 | ✅ | [Hit Counter](modules/hitcount.md) | Shows a simple hit counter on the login (index) page and counts each view. |
 | ❌ | 🔴 | ❌ | [Improbable Travel Agents](modules/catapult.md) | A comic travel agency (from Improbable Island) that catapults the player to any other village for gold. |
 | ❌ | 🔴 | ❌ | [Information Center](modules/infocenter.md) | A small popup help/info system: an "Information Center" link in every page footer opens a contents page with up to ten admin-written text pages, optional FAQ/petition links and up to five extra external links. |
 | ❌ | 🔴 | ❌ | [Language Selector](modules/languageselect.md) | Adds a language dropdown to the home (login) page and to the character creation form, using the server's configured language list. |
@@ -918,32 +918,32 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Messenger Contacts](modules/messengercontacts.md) | Lets players enter AIM, Yahoo, MSN, ICQ and web page contacts in their preferences and shows them as icons or text in their bio. |
 | ❌ | 🔴 | ❌ | [MightyE Blogs Public Release](modules/mightyblogs.md) | A simple staff/news blog inside the game. |
 | ❌ | 🔴 | ❌ | [Moderate Roleplay](modules/mod_rp.md) | Tools for roleplay moderators: they can post "system" narration lines into any commentary area under a blank NPC account, and add a custom description text to each village. |
-| ❌ | 🟢 | 🚧 | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
+| ❌ | 🟢 | ✅ | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
 | ❌ | 🔴 | ❌ | [Most Populated Cities](modules/popcities.md) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. |
 | ❌ | 🔴 | ❌ | [Most Recent Accounts](modules/recentaccounts.md) | Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
-| ❌ | 🟢 | 🚧 | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
+| ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
 | ❌ | 🟡 | ❌ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
 | ❌ | 🔴 | ❌ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. |
 | ❌ | 🟡 | ❌ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
 | ❌ | 🔴 | ❌ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
 | ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. |
 | ❌ | 🔴 | ❌ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
-| ❌ | 🟢 | 🚧 | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
+| ❌ | 🟢 | ✅ | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🟡 | ❌ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
 | ❌ | 🟡 | ❌ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. |
 | ❌ | 🔴 | ❌ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
 | ❌ | 🔴 | ❌ | [Random Quotes](modules/quotes.md) | Shows a random quote in the page header or footer, with a quote editor and a way for staff to "quote" lines straight from commentary. |
 | ❌ | 🟡 | ❌ | [Registration Date](modules/regdate.md) | Records the date and time each new character is created and shows it on their bio page. |
-| ❌ | 🟢 | 🚧 | [Restore Specialty](modules/restorespecialty.md) | A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player. |
-| ❌ | 🟢 | 🚧 | [Resurrection Abuse Protection](modules/dieabuse.md) | Stops players from using a resurrection to get a full set of forest fights back: after a resurrection the player only gets the forest fights they had left when they died, minus a penalty. |
+| ❌ | 🟢 | ✅ | [Restore Specialty](modules/restorespecialty.md) | A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player. |
+| ❌ | 🟢 | ✅ | [Resurrection Abuse Protection](modules/dieabuse.md) | Stops players from using a resurrection to get a full set of forest fights back: after a resurrection the player only gets the forest fights they had left when they died, minus a penalty. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
 | ❌ | 🔴 | ❌ | [Rucksack und Equipment (german)](modules/rsequip.md) | German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. |
 | ❌ | ⚪ | ➖ | [Save turns](modules/sturns.md) | Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. **Incompatible:** Resurrection allows one new day per game day, so banked days can never be taken. |
 | ❌ | 🔴 | ❌ | [Show Modules link on Home page](modules/modules.md) | Adds a "Module Info" link to the login page that lists the server's installed modules. |
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
-| ❌ | 🟢 | 🚧 | [SysAdmin's Birth Day Gifts module](modules/adminsbday.md) | On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold. |
+| ❌ | 🟢 | ✅ | [SysAdmin's Birth Day Gifts module](modules/adminsbday.md) | On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold. |
 | ❌ | 🟢 | ❌ | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
 | ❌ | 🔴 | ❌ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
 | ❌ | 🟡 | ❌ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
@@ -954,9 +954,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Tournaments](modules/tournaments.md) | A simple notice board page: a "Tournaments" link in the village shows a fixed intro and an admin-written description of this week's tournament. |
 | ❌ | 🔴 | ❌ | [Town Donation](modules/towndonate.md) | Lets players donate spare gold to the town treasury from City Hall, with a Hall of Fame list of the most generous donors. |
 | ❌ | 🔴 | ❌ | [Town Finance System](modules/townfinance.md) | Adds a City Hall to the village with a town treasury fed by taxes. |
-| ❌ | 🟢 | 🚧 | [Turn cap for dragonkillers](modules/turnscap.md) | Caps the number of forest turns a player can have at the start of a new day. |
+| ❌ | 🟢 | ✅ | [Turn cap for dragonkillers](modules/turnscap.md) | Caps the number of forest turns a player can have at the start of a new day. |
 | ❌ | 🔴 | ❌ | [Tynan the Bodybuilder](modules/tynan.md) | A gym where players spend forest fights to shift stats between attack, defense and max hitpoints. |
-| ❌ | 🟢 | 🚧 | [Weather](modules/weather.md) | Picks a random weather description each game day and shows it in the villages, gardens, Shades and login page. |
+| ❌ | 🟢 | ✅ | [Weather](modules/weather.md) | Picks a random weather description each game day and shows it in the villages, gardens, Shades and login page. |
 | ❌ | 🔴 | ❌ | [WeatherFX](modules/weatherfx.md) | Cosmetic add-on to Talisman's weather module: shows animated rain, snow or falling soot on the village, gardens and shades pages when the current weather matches. |
 | ❌ | 🔴 | ❌ | [Who's There](modules/whosthere.md) | Rewrite of "Who's Here" that lists the other players currently at a chat section, shown above that section's commentary. |
 
@@ -964,9 +964,9 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Brimstone Cave](modules/bcave.md) | A flavour location in the Shades with nine pointless activities to pass the time while dead. |
+| ❌ | 🟢 | ✅ | [Brimstone Cave](modules/bcave.md) | A flavour location in the Shades with nine pointless activities to pass the time while dead. |
 | ❌ | 🟡 | ❌ | [Casper RPS](modules/casper.md) | A rock-paper-scissors game against a spirit, for dead players in the Shades. |
-| ❌ | 🟢 | 🚧 | [Configure Torments](modules/tormentsconfig.md) | Changes how many graveyard torments (grave fights) players get each new day, optionally only within a dragon-kill range. |
+| ❌ | 🟢 | ✅ | [Configure Torments](modules/tormentsconfig.md) | Changes how many graveyard torments (grave fights) players get each new day, optionally only within a dragon-kill range. |
 | ❌ | 🟡 | ❌ | [Consolation Prize](modules/consolation.md) | A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left. |
 | ❌ | 🔴 | ❌ | [Dead City](modules/dc.md) | Adds a "dead city" reachable from the Shades for players with enough dragon kills: rent a Poe guide with favour, visit a gypsy for a random boon or curse, chat in the Killing Fields, and drink at a tavern. |
 | ❌ | 🔴 | ❌ | [Gems Demon](modules/gemsdemon.md) | A shop in the Shades where dead players trade gems for favor with Ramius (`favor` per gem, default 15). |
@@ -976,27 +976,27 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ❌ | [Soul Doodads](modules/souldoodad.md) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
 | ❌ | 🔴 | ❌ | [The Dark Den](modules/darkden.md) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. |
-| ❌ | 🟢 | 🚧 | [The Graveyard Clock](modules/graveclock.md) | Meant to show dead players, in the graveyard description, how long until the next game day. |
+| ❌ | 🟢 | ✅ | [The Graveyard Clock](modules/graveclock.md) | Meant to show dead players, in the graveyard description, how long until the next game day. |
 | ❌ | 🔴 | ❌ | [Tunnel](modules/tunnel.md) | Gives dead players another way out of the Shades: pay torments to climb Hades' tunnel, with a random outcome that may resurrect them, send them back, cost them favor, or make them fight a monster for their freedom. |
 
 ## Graveyard Specials
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Altar of Ramius](modules/ramiusaltar.md) | A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. |
-| ❌ | 🟢 | 🚧 | [Dead Cat](modules/deadcat.md) | A tiny graveyard event: the dead player squashes something with a tombstone; if it was a cat, Ramius is pleased. |
-| ❌ | 🟢 | 🚧 | [Dieing Warrior](modules/dieingwarrior.md) | A small graveyard special: a dying warrior begs for water, and the outcome randomly costs or gains the player some favor with the underworld lord. |
-| ❌ | 🟢 | 🚧 | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
-| ❌ | 🟢 | 🚧 | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
-| ❌ | 🟢 | 🚧 | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
-| ❌ | 🟢 | 🚧 | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
+| ❌ | 🟢 | ✅ | [Altar of Ramius](modules/ramiusaltar.md) | A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. |
+| ❌ | 🟢 | ✅ | [Dead Cat](modules/deadcat.md) | A tiny graveyard event: the dead player squashes something with a tombstone; if it was a cat, Ramius is pleased. |
+| ❌ | 🟢 | ✅ | [Dieing Warrior](modules/dieingwarrior.md) | A small graveyard special: a dying warrior begs for water, and the outcome randomly costs or gains the player some favor with the underworld lord. |
+| ❌ | 🟢 | ✅ | [Grave Gem](modules/gravegem.md) | A graveyard special event where the dead player finds 6 gems. |
+| ❌ | 🟢 | ✅ | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
+| ❌ | 🟢 | ✅ | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
+| ❌ | 🟢 | ✅ | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
 | ❌ | 🟡 | ❌ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
-| ❌ | 🟢 | 🚧 | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
-| ❌ | 🟢 | 🚧 | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
+| ❌ | 🟢 | ✅ | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
+| ❌ | 🟢 | ✅ | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
 | ❌ | 🟡 | ❌ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
 | ❌ | 🟡 | ❌ | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
-| ❌ | 🟢 | 🚧 | [Soul Gems](modules/soulgem.md) | A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor. |
-| ❌ | 🟢 | 🚧 | [Talk Ramius](modules/talktoram.md) | A graveyard event where the dead player chats with Ramius and gains grave fights and favor. |
+| ❌ | 🟢 | ✅ | [Soul Gems](modules/soulgem.md) | A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor. |
+| ❌ | 🟢 | ✅ | [Talk Ramius](modules/talktoram.md) | A graveyard event where the dead player chats with Ramius and gains grave fights and favor. |
 
 ## Gypsy
 
@@ -1101,7 +1101,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Big Red Button](modules/bigredbutton.md) | A joke module that takes over every village and forest page with a single "SLAY DRAGON" button. |
+| ❌ | 🟢 | ✅ | [Big Red Button](modules/bigredbutton.md) | A joke module that takes over every village and forest page with a single "SLAY DRAGON" button. |
 
 ## Kampfspezialisierung
 
@@ -1280,7 +1280,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Display charm in Bio](modules/biocharm.md) | Meant to show a player's charm in their bio, but it shows the viewer's own charm instead. |
+| ❌ | 🟢 | ✅ | [Display charm in Bio](modules/biocharm.md) | Meant to show a player's charm in their bio, but it shows the viewer's own charm instead. |
 
 ## Mounts
 
@@ -1288,7 +1288,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [A Dragon Mount](modules/dragonmount.md) | Adds a "Barely Tamed Dragon" mount to the stables. |
 | ❌ | 🔴 | ❌ | [Aging Mounts](modules/dragonstable.md) | Installs a set of dragon mounts in ten age stages (egg, hatchling, baby, young, juvenile, adolescent, adult, mature, immortal, celestial) and ages the player's dragon after each dragon kill, eventually retiring it. |
-| ❌ | 🟢 | 🚧 | [Mount DK and ID Display for Mount Editor](modules/mountdkdisplay.md) | Adds a mount's dragon-kill requirement and database ID to the list of mount features. |
+| ❌ | 🟢 | ✅ | [Mount DK and ID Display for Mount Editor](modules/mountdkdisplay.md) | Adds a mount's dragon-kill requirement and database ID to the list of mount features. |
 | ❌ | 🔴 | ❌ | [Mount Prerequisites and Bestiary](modules/mountprereq.md) | Adds per-mount purchase requirements (alignment, favor, charm, donation points, race, gender, plus optional favor/point costs) and a "Bestiary" book in the stables describing each mount's stats and requirements. |
 | ❌ | 🟡 | ❌ | [Mount Rarity](modules/mountrarity.md) | Gives each mount a daily percentage chance of being in stock at the stables. |
 | ❌ | 🔴 | ❌ | [Mount Upgrade](modules/mountupgrade.md) | Lets a mount turn into another mount (or disappear) once the player has met configured requirements: dragon kills, levels, game days and forest fights while owning it. |
@@ -1309,7 +1309,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Newbie Paycheck](modules/newbiepaycheck.md) | Gives low-DK players a daily gold "paycheck" at each new day that shrinks as their character ages, to help new players get started. |
+| ❌ | 🟢 | ✅ | [Newbie Paycheck](modules/newbiepaycheck.md) | Gives low-DK players a daily gold "paycheck" at each new day that shrinks as their character ages, to help new players get started. |
 
 ## NPCs
 
@@ -1367,18 +1367,18 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Abandoned Castle Maze](modules/abandoncastle.md) | Meant to be a dangerous maze dungeon reached from the village or a forest event. |
-| ❌ | 🟢 | 🚧 | [Add Images](modules/addimages.md) | Shows a centred picture at the top of common locations (village, inn, forest, gardens, etc.), with a separate "drunk" picture when the player is drunk. |
+| ❌ | 🟢 | ✅ | [Add Images](modules/addimages.md) | Shows a centred picture at the top of common locations (village, inn, forest, gardens, etc.), with a separate "drunk" picture when the player is drunk. |
 | ❌ | 🔴 | ❌ | [Amulets](modules/amulets.md) | Twenty unique amulets, each held by at most one player at a time, handed out by a god in a forest or travel event. |
 | ❌ | 🔴 | ❌ | [bannerman2](modules/bannerman2.md) | Shows one randomly chosen block of raw HTML (an ad or banner code) at the bottom of every page, with a simple editor for the codes. |
 | ❌ | 🔴 | ❌ | [Battle Arena](modules/battlearena.md) | A village arena where players pay gold and a turn to fight a ladder of ten fixed gladiators, earning "battle points", gold and a spot on a ranking list. |
 | ❌ | 🔴 | ❌ | [Battle Potions](modules/battlepotions.md) | A village shop that sells up to 20 admin-defined potions, paid for in alternate currencies, which players can drink during forest fights for one-round attack, defence or healing effects. |
 | ❌ | 🔴 | ❌ | [BlackJack](modules/blackjack.md) | A blackjack table for the PQcomp casino. |
 | ❌ | 🟡 | ❌ | [Bladder](modules/bladder.md) | A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. |
-| ❌ | 🟢 | 🚧 | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
+| ❌ | 🟢 | ✅ | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. |
 | ❌ | 🔴 | ❌ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
 | ❌ | 🟡 | ❌ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
-| ❌ | 🟢 | 🚧 | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
+| ❌ | 🟢 | ✅ | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
 | ❌ | 🟡 | ❌ | [Huts](modules/huts.md) | Three villager huts (Abby, Blayze, Hopper by default) that players can search for loot when the owner is out, or chat with when the owner is home. |
 | ❌ | 🔴 | ❌ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
 | ❌ | 🔴 | ❌ | [Lonny's Castle](modules/lonnycastle.md) | A large explorable castle reached from one village. |
@@ -1387,10 +1387,10 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ❌ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. |
-| ❌ | 🟢 | 🚧 | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
+| ❌ | 🟢 | ✅ | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
-| ❌ | 🟢 | 🚧 | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
-| ❌ | 🟢 | 🚧 | [Top Donators](modules/topdonators.md) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
+| ❌ | 🟢 | ✅ | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
+| ❌ | 🟢 | ✅ | [Top Donators](modules/topdonators.md) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
 | ❌ | 🟡 | ❌ | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ❌ | [Uploadavatars](modules/uploadavatars.md) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. |
 | ❌ | 🔴 | ❌ | [Use Chow](modules/usechow.md) | Adds hunger and a small food pack. |
@@ -1419,7 +1419,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Horcrux](modules/horcrux.md) | Evil players who win enough PvP fights gain horcruxes, each of which automatically brings them back to life once when they die. |
 | ❌ | 🟡 | ❌ | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
 | ❌ | 🔴 | ❌ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
-| ❌ | 🟢 | 🚧 | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
+| ❌ | 🟢 | ✅ | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
 | ❌ | 🟡 | ❌ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
 
 ## Quest
@@ -1580,8 +1580,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Donation points for DKs](modules/dkdonationreward.md) | Gives players free donation points every N dragon kills, with an optional message on the dragon-kill screen. |
-| ❌ | 🟢 | 🚧 | [Newbie gem gift](modules/newbiegemgift.md) | Gives each new player a one-time gift of gems, with a thank-you message, after a set number of new days. |
+| ❌ | 🟢 | ✅ | [Donation points for DKs](modules/dkdonationreward.md) | Gives players free donation points every N dragon kills, with an optional message on the dragon-kill screen. |
+| ❌ | 🟢 | ✅ | [Newbie gem gift](modules/newbiegemgift.md) | Gives each new player a one-time gift of gems, with a thank-you message, after a set number of new days. |
 
 ## RPG
 
@@ -1593,11 +1593,11 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Acid Dragon](modules/aciddragon.md) | A forest event in which a dragon may spit acid at players who have more charm than their dragon kills allow, burning off part of the excess. |
+| ❌ | 🟢 | ✅ | [Acid Dragon](modules/aciddragon.md) | A forest event in which a dragon may spit acid at players who have more charm than their dragon kills allow, burning off part of the excess. |
 | ❌ | 🟡 | ❌ | [Confirm Race and Specialty](modules/confirmrs.md) | Gives players a limited "undo" after picking their race or specialty during a new day. |
-| ❌ | 🟢 | 🚧 | [Forest Labyrinth](modules/forest_labyrinth.md) | A forest event meant as a balancing tool: players whose max hitpoints exceed a limit based on dragon kills and level can get lost in a labyrinth and permanently lose some of the excess max HP. |
+| ❌ | 🟢 | ✅ | [Forest Labyrinth](modules/forest_labyrinth.md) | A forest event meant as a balancing tool: players whose max hitpoints exceed a limit based on dragon kills and level can get lost in a labyrinth and permanently lose some of the excess max HP. |
 | ❌ | 🔴 | ❌ | [Multi Slots](modules/slots.md) | Seven gold slot machines (Dragon, Gem, Death, Fruit, Color, LOTGD, Number) for the PQ Casino, each with its own cost, progressive jackpot and mini-jackpot. |
-| ❌ | 🟢 | 🚧 | [Mushroom Strength](modules/mushstrength.md) | The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. |
+| ❌ | 🟢 | ✅ | [Mushroom Strength](modules/mushstrength.md) | The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. |
 | ❌ | 🔴 | ❌ | [Race - Arachnus](modules/racearachnus.md) | A high-level spider-folk race with strong attack and defense bonuses and two extra PvP fights a day, paid for with half the player's charm and reduced forest gold. |
 | ❌ | 🔴 | ❌ | [Race - Archdemon](modules/racearchdemon_city.md) | A high-level "evil" race with its own village (Vicus Nefastus). |
 | ❌ | 🟡 | ❌ | [Race - Greedy Samurai](modules/racegreedy_samurai.md) | A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. |
@@ -1610,8 +1610,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Site Rules](modules/siterules.md) | A simple "The Law" page listing up to 10 rules and 15 notes typed into the module settings, linked from the village. |
-| ❌ | 🟢 | 🚧 | [Staff Rules](modules/staffrules.md) | A page in the superuser grotto listing up to ten staff rules and ten notes, entered by the admin in the module settings. |
+| ❌ | 🟢 | ✅ | [Site Rules](modules/siterules.md) | A simple "The Law" page listing up to 10 rules and 15 notes typed into the module settings, linked from the village. |
+| ❌ | 🟢 | ✅ | [Staff Rules](modules/staffrules.md) | A page in the superuser grotto listing up to ten staff rules and ten notes, entered by the admin in the module settings. |
 
 ## Serialised Editor
 
@@ -1624,7 +1624,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Alternative Resurrection](modules/alternativeresurrect.md) | Replaces the death overlord's normal resurrection with one that does not grant a new day. |
-| ❌ | 🟢 | 🚧 | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
+| ❌ | 🟢 | ✅ | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. |
 | ❌ | 🟡 | ❌ | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
 | ❌ | 🔴 | ❌ | [PvP in Shades](modules/pvpshades.md) | Lets dead players attack other dead, logged-out players in the Shades, fighting with soul points for favor. |
@@ -1653,7 +1653,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Black Knight](modules/blackknight.md) | A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. |
 | ❌ | 🟡 | ❌ | [Gunsmanship](modules/gunsmanship.md) | A gun-themed player specialty (code `GS`) with four combat skills. |
-| ❌ | 🟢 | 🚧 | [Mana Core](modules/mana.md) | A base "mana" resource for other skill/spell modules to use. |
+| ❌ | 🟢 | ✅ | [Mana Core](modules/mana.md) | A base "mana" resource for other skill/spell modules to use. |
 | ❌ | 🔴 | ❌ | [Skill Editor](modules/skilleditor.md) | A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies). |
 | ❌ | 🔴 | ❌ | [Specialty - Alchemist](modules/specialtyalchemist.md) | An alchemy specialty (code `XX`) with four combat skills. |
 | ❌ | 🔴 | ❌ | [Specialty - Arcane Runes](modules/specialtyarcanerunes.md) | A rune-magic specialty (code `AR`) with four combat skills. |
@@ -1748,23 +1748,23 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Age](modules/age.md) | Shows the character's age in the stat bar. |
+| ❌ | 🟢 | ✅ | [Age](modules/age.md) | Shows the character's age in the stat bar. |
 | ❌ | 🟡 | ❌ | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
-| ❌ | 🟢 | 🚧 | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
-| ❌ | 🟢 | 🚧 | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
+| ❌ | 🟢 | ✅ | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
+| ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟡 | ❌ | [Collectibles HoF](modules/collecthof.md) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
-| ❌ | 🟢 | 🚧 | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
-| ❌ | 🟢 | 🚧 | [Drunk Display](modules/drunkdisp.md) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
-| ❌ | 🟢 | 🚧 | [Drunkness Bar](modules/drnknsbar.md) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
+| ❌ | 🟢 | ✅ | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
+| ❌ | 🟢 | ✅ | [Drunk Display](modules/drunkdisp.md) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
+| ❌ | 🟢 | ✅ | [Drunkness Bar](modules/drnknsbar.md) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
 | ❌ | 🔴 | ❌ | [Dwelling Stats Display](modules/dwellingstats.md) | Adds a "Dwellings" block to the character stats showing how many finished dwellings the player owns, the gold and gems in their coffers and their guards. |
 | ❌ | 🟡 | ❌ | [Experience Bar](modules/expbar.md) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten-Anzeige (Skill Display)](modules/statsfert.md) | Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. |
 | ❌ | 🔴 | ❌ | [Gems Inbank](modules/gembank.md) | Tiny display add-on for Spider's bank module: shows the number of gems the player has stored in the bank next to their gems in the character stats. |
 | ❌ | 🟡 | ❌ | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. |
-| ❌ | 🟢 | 🚧 | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
+| ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
 | ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
-| ❌ | 🟢 | 🚧 | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
+| ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
 | ❌ | 🟡 | ❌ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ❌ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟡 | ❌ | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
@@ -1857,7 +1857,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Add Gems module](modules/addgems.md) | A one-off giveaway: every player gets 2 gems once, on their next new day. |
+| ❌ | 🟢 | ✅ | [Add Gems module](modules/addgems.md) | A one-off giveaway: every player gets 2 gems once, on their next new day. |
 | ❌ | 🔴 | ❌ | [Additional Tattoos](modules/additionaltattoos.md) | Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. |
 | ❌ | 🔴 | ❌ | [Advance Village Statue](modules/astatue.md) | An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. |
 | ❌ | 🔴 | ❌ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. |
@@ -1879,7 +1879,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Calle Trader](modules/calletrader.md) | Vernon's market stall: trades calle shells for gems (the currency used to reach the High City) and sells caravan tickets to the Ghost Town and Ice Town. |
 | ❌ | 🔴 | ❌ | [Cemetery Spook Module](modules/cemetery.md) | A cross-world chat gimmick: living players in one village get an "Old Cemetery" where they can whisper to the dead, and dead players in the Shades can "haunt" that village. |
 | ❌ | 🔴 | ❌ | [Charmed One's Shop](modules/charmshop.md) | A village shop (themed on the TV show Charmed) that gives either extra forest fights or an attack buff, a limited number of times per day. |
-| ❌ | 🟢 | 🚧 | [Chat Combat](modules/chatcombat.md) | Three role-play chat rooms for "typed" combat. |
+| ❌ | 🟢 | ✅ | [Chat Combat](modules/chatcombat.md) | Three role-play chat rooms for "typed" combat. |
 | ❌ | 🔴 | ❌ | [Christmas Ornament Contest](modules/ornament.md) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ❌ | [City Events](modules/cityevents.md) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
 | ❌ | 🟡 | ❌ | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
@@ -1910,7 +1910,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Far East Marvels](modules/marvels.md) | A village shop where an old merchant sells five items for gems, each giving a small random boost (attack, defence, turns, hitpoints or charm). |
 | ❌ | 🔴 | ❌ | [Fruit Orchard](modules/orchard.md) | A long-running seed quest: the orchard keeper Elendir tells the player where to find each of ten fruit seeds in turn; each planted seed grows into a tree that later lets the player eat fruit for extra hitpoints once a day. |
 | ❌ | 🟡 | ❌ | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
-| ❌ | 🟢 | 🚧 | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
+| ❌ | 🟢 | ✅ | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
 | ❌ | 🔴 | ❌ | [Garrison's Training Center](modules/garrisons.md) | A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. |
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
 | ❌ | 🔴 | ❌ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. |
@@ -1976,7 +1976,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Soup Kitchen](modules/soupkitchen.md) | A small flavour shop in the village ("senseless mod" per its own description): players can rob it once a day for a few gold at the cost of the same amount of charm, or donate gold to gain charm. |
 | ❌ | 🔴 | ❌ | [Statue Gallery](modules/statuegallery.md) | A village gallery where players with enough dragon kills can spend gems to commission a statue of themselves (or a pet or object) with a custom name and inscription, shown in a public gallery. |
 | ❌ | 🔴 | ❌ | [Street Pharmacist](modules/streetpham.md) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. |
-| ❌ | 🟢 | 🚧 | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
+| ❌ | 🟢 | ✅ | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
 | ❌ | 🔴 | ❌ | [Tactical Studio](modules/tactics.md) | An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios. |
 | ❌ | 🟡 | ❌ | [TalentWagon](modules/talentwagon.md) | A village job board where charming players perform as minstrel, actor, dancer or piper for gold; the job's charm requirement decides success or a humiliating failure. |
 | ❌ | 🔴 | ❌ | [Tattoo DK Rewards](modules/tatdk.md) | Gives players bonus charm, gems and/or gold after a dragon kill, scaled by how many tattoos they have from the Petra module. |
@@ -2033,21 +2033,21 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
 | ❌ | 🟡 | ❌ | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
 | ❌ | 🔴 | ❌ | [Drunk Stumble](modules/drunkstumble.md) | A village event where a drunk player stumbles around and may lose gold, gems, a forest fight or charm. |
-| ❌ | 🟢 | 🚧 | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
+| ❌ | 🟢 | ✅ | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
 | ❌ | 🟡 | ❌ | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
 | ❌ | 🔴 | ❌ | [Gem's Eternal Mysteries](modules/mysterygems.md) | A village gem shop (G.E.M.) where players buy cheap magic stones that give a random good, bad or terrible effect on hitpoints, gems, turns, experience, mount or favor. |
 | ❌ | 🟡 | ❌ | [Hepzibah the Spook](modules/hepzibah.md) | A Halloween village event: a creepy old woman hands the player a free pizza voucher for the Marquee. |
-| ❌ | 🟢 | 🚧 | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
+| ❌ | 🟢 | ✅ | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
 | ❌ | 🔴 | ❌ | [Needy Beggar](modules/beggar.md) | A village event with an old beggar who asks for a coin. |
 | ❌ | 🟡 | ❌ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
 | ❌ | 🟡 | ❌ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
 | ❌ | 🟡 | ❌ | [Random Bandit Attack](modules/randombandit.md) | A village event where a bandit attacks the player once a day. |
-| ❌ | 🟢 | 🚧 | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
+| ❌ | 🟢 | ✅ | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
 | ❌ | 🟡 | ❌ | [Spooky Gold](modules/spookygold.md) | A village special where the player spots a dark alley with a gem or gold coin lying in it. |
 | ❌ | 🟡 | ❌ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
 | ❌ | 🔴 | ❌ | [The Avatars](modules/theavatars.md) | A random event that can strike almost anywhere: the player is pulled into a fog and meets one of three Avatars (good, balance, evil). |
 | ❌ | 🔴 | ❌ | [The Barrel](modules/barrel.md) | A village event: two men leave a barrel behind the bank. |
-| ❌ | 🟢 | 🚧 | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
+| ❌ | 🟢 | ✅ | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
 | ❌ | 🟡 | ❌ | [The Little Old Lady](modules/littleoldlady.md) | A village event: a little old lady with groceries walks by and the player can help her, trip her or ignore her. |
 | ❌ | 🔴 | ❌ | [The Vampire](modules/ethvampire.md) | A random event in which a vampire bites the player once per dragon kill. |
 | ❌ | 🟡 | ❌ | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |

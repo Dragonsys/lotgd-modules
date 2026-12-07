@@ -2,7 +2,7 @@
 
 `generalstore.php` · **Category:** Bkobjects · **Version:** 2.0 · **Author:** Billie Kennedy
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 An empty village shop framework. It adds **The General Store** to the market street of the village named in

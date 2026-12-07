@@ -2,7 +2,7 @@
 
 `hoodlems.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Fliquid
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A tiny forest event with no choices. With `percentage`% chance hoodlems drop from the trees and beat the player up,

@@ -2,7 +2,7 @@
 
 `savefairy.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, converted by Arune
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A tiny forest event: the player hears a squeal, finds a fairy caught in a spider's web and frees her. She sprinkles

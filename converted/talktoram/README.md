@@ -2,7 +2,7 @@
 
 `talktoram.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Harry Balzitch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A graveyard event: the dead player sits on a bench with Ramius, chats about politics, sports and religion, and gains

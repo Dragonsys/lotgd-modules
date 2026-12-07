@@ -2,7 +2,7 @@
 
 `dayrandomizer.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Once each game day, with a chance the admin chooses (Never, 1 in 20, 1 in 10, 1 in 4, 1 in 2, Always), it sets the

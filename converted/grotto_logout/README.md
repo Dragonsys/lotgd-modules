@@ -2,7 +2,7 @@
 
 `grotto_logout.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a "Log Out" link for staff in the Grotto (on Resurrection, the staff pages' navigation), so they can log out

@@ -2,7 +2,7 @@
 
 `solar.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A small forest event: a solar eclipse darkens the sky. Watching it, with at least 3 turns left, gives +2 turns (1 in

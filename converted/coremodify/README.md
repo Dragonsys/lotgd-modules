@@ -2,7 +2,7 @@
 
 `coremodify.php` · **Category:** Administrative · **Version:** 4.0 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Adds a notice at the top of the About page's module list (`about.php?op=listmodules`) saying which core files the

@@ -2,7 +2,7 @@
 
 `smile.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert - Converted By: Arune
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A one-page forest event: the player steps aside for a lady on horseback (`who` of `where`), who smiles and seems to

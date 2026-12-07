@@ -2,7 +2,7 @@
 
 `wannabe1.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A one-screen forest event with no choices: a "Wannabe Knight" attacks with his battle axe, the player's armor

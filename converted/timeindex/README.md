@@ -2,7 +2,7 @@
 
 `timeindex.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Shows the current real-world date ("Today is: Monday the 1st of January, 2007") in large text on the game's front

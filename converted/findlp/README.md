@@ -2,7 +2,7 @@
 
 `findlp.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** umk, based on Find Gold by Eric Stevens
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A forest event with no choices: the player finds a coupon for the Hunter's Lodge. 80% of the time it is worth
