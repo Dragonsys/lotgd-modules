@@ -1,0 +1,44 @@
+# Petition Link
+
+`petlink.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** CortalUX
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Puts a "Petition Viewer" link under a "Superuser" nav heading on every page for staff with petition rights
+(`SU_EDIT_PETITIONS`), except the Grotto and the petition viewer itself, so they can reach petitions without going
+through the Grotto. Each staff member can turn the link off in Preferences ("Show petition link?"); that preference is
+only offered to accounts with petition rights.
+
+## Installing on Resurrection
+1. Copy `petlink.php` and the `petlink/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'petlink'` to `resurrection_bundled_modules()` and
+   `'petlink' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| check_link | Show petition link? | bool | 1 |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the colour code from the author (`` `@CortalUX ``): Resurrection shows the author as plain escaped text.
+- The script name is read as a string and `strrpos()` returning `false` is handled, so `substr()` never gets `null`
+  or `false`.
+- `superuser` is read with `?? 0` and cast to an integer, and the link is only considered for a signed-in account
+  (a signed-out visitor has no staff flags, so nothing it saw changes; this avoids reading a preference with no account).
+- `petlink/readme.txt` is copied unchanged.
+
+## Limits on Resurrection
+- On staff pages Resurrection shows the staff shell, whose side navigation already has Petitions; there the extra
+  "Superuser > Petition Viewer" link goes under "This page". Only the Grotto home (`superuser.php`) and the petition
+  viewer are skipped, as before.
+- `override_forced_nav` is kept in the module info (as in the original); the module has no page of its own, so it does nothing.
+
+## Original
+The unconverted module and its documentation: [`modules/petlink.php`](../../modules/petlink.php),
+[`modules/petlink/`](../../modules/petlink/), [`docs/modules/petlink.md`](../../docs/modules/petlink.md).

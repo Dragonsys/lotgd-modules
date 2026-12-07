@@ -148,7 +148,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. |
 | ❌ | 🔴 | ❌ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. |
 | ❌ | 🟡 | ❌ | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
-| ❌ | 🟢 | 📋 | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
+| ❌ | 🟢 | 🚧 | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
 | ❌ | 🔴 | ❌ | [Player Buff Manager](modules/buffmanage.md) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ❌ | [Player Companion Manager](modules/companionmanage.md) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
 | ❌ | 🟢 | 📋 | [Points Wage](modules/pointswage.md) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
