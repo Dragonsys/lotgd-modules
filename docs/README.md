@@ -707,7 +707,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Lost Little Girl](modules/littlegirl.md) | Based on a LORD2 event: the player meets a lost girl in the forest and can escort her. |
 | ❌ | 🟡 | ❌ | [Lost Sorceress](modules/lostsorceress.md) | A forest special where the player meets a lost young sorceress and can help her, ignore her or rob her, each with random rewards or penalties and optional alignment changes. |
 | ❌ | 🟢 | 🚧 | [Lu-Tze, History Monk](modules/lutze.md) | A forest and travel random event based on Lu-Tze from Terry Pratchett's Discworld. |
-| ❌ | 🟢 | 📋 | [Mad Shepherd](modules/madshepherd.md) | A forest event where looking at a stray sheep provokes a fight with its shepherd. |
+| ❌ | 🟢 | 🚧 | [Mad Shepherd](modules/madshepherd.md) | A forest event where looking at a stray sheep provokes a fight with its shepherd. |
 | ❌ | 🟢 | 🚧 | [Magic Clown Chest](modules/clownchest.md) | A forest event with a charm-locked chest. |
 | ❌ | 🟢 | 🚧 | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
 | ❌ | 🟢 | 📋 | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
