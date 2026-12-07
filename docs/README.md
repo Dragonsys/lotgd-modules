@@ -117,7 +117,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Game Events](modules/gameevents.md) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🟡 | ❌ | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ❌ | [Grotto Links](modules/grotlink.md) | A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access. |
-| ❌ | 🟢 | 📋 | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
+| ❌ | 🟢 | 🚧 | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
 | ❌ | 🔴 | ❌ | [Grotto Warriors Online](modules/grotto_warriorsonline.md) | Adds Grotto links that open popups listing who is online and the newest registered players, with a short bio view, so staff do not have to leave the Grotto. |
 | ❌ | 🟢 | 📋 | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
 | ❌ | 🟡 | ❌ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
