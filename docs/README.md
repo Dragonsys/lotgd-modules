@@ -1909,7 +1909,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Far East Marvels](modules/marvels.md) | A village shop where an old merchant sells five items for gems, each giving a small random boost (attack, defence, turns, hitpoints or charm). |
 | ❌ | 🔴 | ❌ | [Fruit Orchard](modules/orchard.md) | A long-running seed quest: the orchard keeper Elendir tells the player where to find each of ten fruit seeds in turn; each planted seed grows into a tree that later lets the player eat fruit for extra hitpoints once a day. |
 | ❌ | 🟡 | ❌ | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
-| ❌ | 🟢 | 📋 | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
+| ❌ | 🟢 | 🚧 | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
 | ❌ | 🔴 | ❌ | [Garrison's Training Center](modules/garrisons.md) | A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. |
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
 | ❌ | 🔴 | ❌ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. |
