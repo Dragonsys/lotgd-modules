@@ -1,0 +1,41 @@
+# Magic Clown Chest
+
+`clownchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event with a charm-locked chest. The player guesses the charm (Poison, Explosion or Decrepify) or leaves. A
+guess may release a clown instead, who offers a red box (a +1 weapon upgrade, or some gold) or a yellow box (a +1
+armor upgrade, or some gold). Otherwise the chest either gives a reward (charm, a gem, a full heal or favor with
+Ramius) or springs the guessed trap: a poison cloud, an explosion that leaves 1 hitpoint, or a weakening charm.
+
+## Installing on Resurrection
+1. Copy `clownchest.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'clownchest'` to `resurrection_bundled_modules()` and
+   `'clownchest' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| success | Rate of success (%) | 40 |
+| clown | Rate that the clown shows up (%) | 25 |
+
+No preferences.
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The two settings are cast to integers before they are compared.
+- The " +" added to the weapon or armor name is cut to the column's 50 characters (`mb_substr`). 1.1.2 on a non-strict
+  MySQL cut a too-long name silently; Resurrection's strict MariaDB refuses it and the page dies. Names shorter than
+  49 characters are unchanged.
+
+## Limits on Resurrection
+- The success roll is still `e_rand(1,100) < success`, so the real odds are one point lower than the setting (as in the
+  original).
+
+## Original
+The unconverted module and its documentation: [`modules/clownchest.php`](../../modules/clownchest.php),
+[`docs/modules/clownchest.md`](../../docs/modules/clownchest.md).
