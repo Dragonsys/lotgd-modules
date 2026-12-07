@@ -15,10 +15,13 @@ jar strengths are shared module settings re-rolled on each visit.
 1. Copy `secretlab.php` into the game's `modules/` folder, and `lib/secretlab.php` and `lib/secretlab_func.php` into
    `modules/lib/` (the original keeps its page code there; the layout is kept).
 2. Copy the 21 images from `secretlab/images/` into the game's own `images/` folder.
-3. Resurrection only installs modules on its bundled list. Add `'secretlab'` to `resurrection_bundled_modules()` and
-   `'secretlab' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page, install the module, then activate it.
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `secretlab` 3.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'secretlab'` to `resurrection_bundled_modules()` and
+   `'secretlab' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None declared. Undeclared settings `jar1`-`jar6` hold the current jar strengths (shared by all players); undeclared

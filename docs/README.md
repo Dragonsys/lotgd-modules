@@ -25,6 +25,8 @@ Security notes assume standard LotGD nav enforcement (`lib/forcednavigation.php`
 
 Resurrection's module manager installs only those 24. Any other module is refused as "Not a bundled module" (`resurrection_module_bundled()` in its `lib/module_manager.php`), and its `docs/MODULE-POLICY.md` says no more modules will be added to its releases. Using any other module from here on Resurrection means adding it to the bundled list in your server's own copy and porting it to the rules in its `docs/MODULE-AUTHOR-GUIDE.md`, one module at a time.
 
+[Dragonsys/lotgd-resurrection-enhanced](https://git.dragonroost.org/Dragonsys/lotgd-resurrection-enhanced), a modified Resurrection, also installs the modules marked ✅ in the Conversion column below: it ships a compatible module list made from this repository, with each tested module's version and a SHA-256 of each of its PHP files, and its Modules page installs a module only while its files are exactly the tested ones. See [converted/README.md](../converted/README.md#the-compatible-module-list).
+
 ## Porting effort
 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.

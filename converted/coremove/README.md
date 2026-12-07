@@ -12,10 +12,13 @@ under the chosen heading as `<file>.php?1`, so the block does not catch the new 
 
 ## Installing on Resurrection
 1. Copy `coremove.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'coremove'` to `resurrection_bundled_modules()` and
-   `'coremove' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `coremove` 2.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'coremove'` to `resurrection_bundled_modules()` and
+   `'coremove' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 Each location has an on/off setting (`bool`, default 0) and a destination (`enum`: 1 City Gates, 2 Blades Boulevard,

@@ -10,10 +10,13 @@ Lets the admin add free text (colour codes and HTML) to the game's About page wi
 
 ## Installing on Resurrection
 1. Copy `aboutinfo.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'aboutinfo'` to `resurrection_bundled_modules()` and
-   `'aboutinfo' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `aboutinfo` 2.0 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'aboutinfo'` to `resurrection_bundled_modules()` and
+   `'aboutinfo' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |

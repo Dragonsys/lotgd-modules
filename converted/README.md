@@ -36,14 +36,32 @@ Every converted module also gets these changes to its module info:
 - its download link is left blank, because the original's link points to the unconverted module;
 - "Converted by Eric Baugh" is added to its author.
 
-The version in a module's file must match the one added to `resurrection_bundled_module_versions()`. Each module's
-README gives the right one.
+The version in a module's file is the version a server checks: Dragonsys/lotgd-resurrection-enhanced's compatible
+module list records it, and on Resurrection itself it must match the one added to
+`resurrection_bundled_module_versions()`. Each module's README gives the right one.
+
+## The compatible module list
+
+[Dragonsys/lotgd-resurrection-enhanced](https://git.dragonroost.org/Dragonsys/lotgd-resurrection-enhanced), a modified
+Resurrection, ships a list of the modules here that are converted and tested (✅ in the Conversion column of
+[docs/README.md](../docs/README.md)): each one's tested version and the SHA-256 of every PHP file it ships. Its Modules
+page installs a module only while every one of those files is exactly the tested one (line ends aside), and it checks
+them before the module is loaded. Its `scripts/build-compatible-modules.py` makes the list from a clean checkout of
+this repository.
+
+So when a tested module's PHP changes here, or a module is newly marked tested, the list there must be made again from
+the new commit; until then a server on the enhanced version refuses the changed module, or does not offer the new one.
+A change to a README, an image or another file that is not PHP does not affect the list.
 
 ## Installing one
 
 1. Copy the module's files into the game's folders as its README says: the `.php` file (and its folder of the same
-   name, if it has one) into `modules/`, and any `images/` folder into the game's `images/`.
-2. Resurrection only installs modules on its bundled list. Add the module's name to `resurrection_bundled_modules()` and
-   its name and version to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`. A
-   Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+   name, if it has one) into `modules/`, any `lib/` files into `modules/lib/`, and any `images/` folder into the
+   game's `images/`. Leave the files exactly as they are.
+2. On Dragonsys/lotgd-resurrection-enhanced there is nothing else to add: a tested module whose files match is on its
+   compatible module list, and an edited file is listed under Not installed with the reason, and never loaded. On
+   Resurrection itself, which installs only its bundled modules, add the module's name to
+   `resurrection_bundled_modules()` and its name and version to `resurrection_bundled_module_versions()` in
+   `lib/installer/bundled_modules.php`. That skips the check, and a Resurrection update replaces that file, so add
+   them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
