@@ -1373,7 +1373,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Battle Potions](modules/battlepotions.md) | A village shop that sells up to 20 admin-defined potions, paid for in alternate currencies, which players can drink during forest fights for one-round attack, defence or healing effects. |
 | ❌ | 🔴 | ❌ | [BlackJack](modules/blackjack.md) | A blackjack table for the PQcomp casino. |
 | ❌ | 🟡 | ❌ | [Bladder](modules/bladder.md) | A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. |
-| ❌ | 🟢 | 📋 | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
+| ❌ | 🟢 | 🚧 | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. |
 | ❌ | 🔴 | ❌ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
 | ❌ | 🟡 | ❌ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
