@@ -11,7 +11,7 @@ function showoff_getmoduleinfo(){
 			"settings"=>array(
 			"Showing Off Settings,title",
 				"charm"=>"How much charm does a player get for showing off?,int|5",
-				"gold"=>"How much gold does the player get for showing off?<br>`imultiplied by level`i,int|100",
+				"gold"=>"How much gold does the player get for showing off? (multiplied by level),int|100",
 			),
 	);
 	return $info;

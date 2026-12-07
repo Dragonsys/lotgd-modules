@@ -31,6 +31,8 @@ No player preferences.
   PHP 8).
 - The tomato result no longer takes charm below 0 (`charm` is unsigned on strict MariaDB, so a negative value stops
   the page). In 1.1.2 on non-strict MySQL a negative charm was stored as 0 anyway.
+- The `gold` setting's label used `<br>` and the italic code `` `i ``, which Resurrection's settings page shows as text;
+  the label now reads "How much gold does the player get for showing off? (multiplied by level)".
 
 ## Limits on Resurrection
 None known.
