@@ -792,7 +792,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
 | ❌ | 🟢 | 🚧 | [Violet Pond](modules/violetpond.md) | A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm. |
 | ❌ | 🟢 | 🚧 | [Wannabe Knight 1](modules/wannabe1.md) | A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience. |
-| ❌ | 🟢 | 📋 | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
+| ❌ | 🟢 | 🚧 | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
 | ❌ | 🟢 | 📋 | [Waterfall](modules/waterfall.md) | A forest special where a hidden trail leads to a waterfall. |
 | ❌ | 🟢 | 📋 | [Weather Plus](modules/weatherplus.md) | A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. |
 | ❌ | 🟢 | 📋 | [Well of Enutorf](modules/wellenutorf.md) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. |
