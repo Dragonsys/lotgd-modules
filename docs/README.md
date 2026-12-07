@@ -2041,7 +2041,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
 | ❌ | 🟡 | ❌ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
 | ❌ | 🟡 | ❌ | [Random Bandit Attack](modules/randombandit.md) | A village event where a bandit attacks the player once a day. |
-| ❌ | 🟢 | 📋 | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
+| ❌ | 🟢 | 🚧 | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
 | ❌ | 🟡 | ❌ | [Spooky Gold](modules/spookygold.md) | A village special where the player spots a dark alley with a gem or gold coin lying in it. |
 | ❌ | 🟡 | ❌ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
 | ❌ | 🔴 | ❌ | [The Avatars](modules/theavatars.md) | A random event that can strike almost anywhere: the player is pulled into a fog and meets one of three Avatars (good, balance, evil). |
