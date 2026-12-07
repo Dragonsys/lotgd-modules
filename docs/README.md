@@ -619,7 +619,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
 | ❌ | 🟢 | 🚧 | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
 | ❌ | 🔴 | ❌ | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
-| ❌ | 🟢 | 📋 | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
+| ❌ | 🟢 | 🚧 | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
 | ❌ | 🟢 | ❌ | [Cora im Wald (Cora in the Forest)](modules/cora.md) | A German-language joke forest event: the player finds Cora (a ranting woman, name configurable) stuck in a tree and can help her, taunt her, fight her or walk away. |
 | ✅ | — | ✅ | [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md) | A forest special and occasional village visitor: Crazy Audrey and her baskets of kittens (the animal is configurable). |
 | ❌ | 🟢 | 📋 | [Critter](modules/critter.md) | A short forest event where a shifting, many-coloured "Wolf" either ignores the player, or knocks them out and trades experience for a hit-point boost and gems. |
