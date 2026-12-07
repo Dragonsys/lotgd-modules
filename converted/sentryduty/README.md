@@ -1,0 +1,51 @@
+# Sentry Duty
+
+`sentryduty.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A village event where the Mayor drafts the player for guard duty once per dragon kill. If the player has at least 3
+forest fights left and has not done duty since their last dragon kill, they must report to the Guard Tower, which costs
+`turns` forest fights (2 by default) and adds a news line; otherwise one of four flavour messages is shown. The new day
+reminds the player whether duty has been done, and a dragon kill clears it.
+
+## Installing on Resurrection
+1. Copy `sentryduty.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'sentryduty'` to `resurrection_bundled_modules()` and
+   `'sentryduty' => '1.4'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| turns | Turns lost doing duty | range 2-10 | 2 |
+| vnamef | Name of the woman the player waves hello to | string | Violet |
+| vnamem | Name of the man the player waves hello to | string | Seth |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| didduty | Did the player do Sentry Duty this dragon kill? | bool | 0 |
+| totalduty | Total times the player did Sentry Duty | int | 0 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- `$today++` read an undefined variable (fatal on Resurrection). `didduty` is now set to 1 (as before, in effect) and
+  `totalduty` now counts up by one each duty, as its description says (the original always stored 1).
+- `$evil`, `$good` and `$alignment` were undefined when the alignment module is not active (fatal on Resurrection);
+  they now start at 0, which gives the same neutral text the original printed. The alignment values are cast to integers.
+- Cast the `turns` setting to an integer before subtracting it.
+
+## Limits on Resurrection
+- Village events only fire when the game's `villagechance` setting is above 0 (it defaults to 0); this was also true in 1.1.2.
+- The alignment module is not part of Resurrection, so the good and evil text variants never show unless such a
+  module is added; the neutral text is always used.
+- Kept as in the original: the player needs only 3 turns to be drafted while `turns` can be set up to 10, so turns can
+  go negative; and the player cannot decline duty.
+- The choices stay GET links, as the bundled random events' do.
+
+## Original
+The unconverted module and its documentation: [`modules/sentryduty.php`](../../modules/sentryduty.php),
+[`docs/modules/sentryduty.md`](../../docs/modules/sentryduty.md).
