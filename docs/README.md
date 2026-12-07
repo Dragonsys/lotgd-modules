@@ -732,7 +732,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
 | ❌ | 🟡 | ❌ | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
-| ❌ | 🟢 | 📋 | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
+| ❌ | 🟢 | 🚧 | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
 | ❌ | 🟢 | 📋 | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
 | ❌ | 🟡 | ❌ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
