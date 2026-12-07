@@ -1100,7 +1100,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Big Red Button](modules/bigredbutton.md) | A joke module that takes over every village and forest page with a single "SLAY DRAGON" button. |
+| ❌ | 🟢 | 🚧 | [Big Red Button](modules/bigredbutton.md) | A joke module that takes over every village and forest page with a single "SLAY DRAGON" button. |
 
 ## Kampfspezialisierung
 
