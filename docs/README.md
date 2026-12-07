@@ -1418,7 +1418,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Horcrux](modules/horcrux.md) | Evil players who win enough PvP fights gain horcruxes, each of which automatically brings them back to life once when they die. |
 | ❌ | 🟡 | ❌ | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
 | ❌ | 🔴 | ❌ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
-| ❌ | 🟢 | 📋 | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
+| ❌ | 🟢 | 🚧 | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
 | ❌ | 🟡 | ❌ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
 
 ## Quest
