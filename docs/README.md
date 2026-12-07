@@ -434,7 +434,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Player Gifting Module](modules/playergifts.md) | Gives every player a one-time gift of gems and/or gold with a message at their next new day, e.g. |
+| ❌ | 🟢 | 🚧 | [Player Gifting Module](modules/playergifts.md) | Gives every player a one-time gift of gems and/or gold with a message at their next new day, e.g. |
 
 ## Dragon
 
