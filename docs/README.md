@@ -935,7 +935,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
 | ❌ | 🔴 | ❌ | [Random Quotes](modules/quotes.md) | Shows a random quote in the page header or footer, with a quote editor and a way for staff to "quote" lines straight from commentary. |
 | ❌ | 🟡 | ❌ | [Registration Date](modules/regdate.md) | Records the date and time each new character is created and shows it on their bio page. |
-| ❌ | 🟢 | 📋 | [Restore Specialty](modules/restorespecialty.md) | A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player. |
+| ❌ | 🟢 | 🚧 | [Restore Specialty](modules/restorespecialty.md) | A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player. |
 | ❌ | 🟢 | 🚧 | [Resurrection Abuse Protection](modules/dieabuse.md) | Stops players from using a resurrection to get a full set of forest fights back: after a resurrection the player only gets the forest fights they had left when they died, minus a penalty. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
 | ❌ | 🔴 | ❌ | [Rucksack und Equipment (german)](modules/rsequip.md) | German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. |
