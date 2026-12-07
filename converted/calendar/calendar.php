@@ -70,10 +70,11 @@ function calendar_install(){
 	module_addhook("village-desc");
 	module_addhook("changesetting");
 
-	// Only when no date is stored yet (the settings now have defaults, which get_module_setting() would return).
+	// Only when no date is stored yet. Resurrection stores the settings' defaults before this runs, so curMonth is already
+	// "1"; the month name has no default and is empty until a date is set.
 	global $module_settings;
 	load_module_settings("calendar");
-	if (empty($module_settings["calendar"]["curMonth"])) {
+	if (empty($module_settings["calendar"]["curMonthName"])) {
 		$month = e_rand(1, 13);
 		set_module_setting("curMonth", $month, "calendar");
 		set_module_setting("curMonthName", calendar_month($month),"calendar");
