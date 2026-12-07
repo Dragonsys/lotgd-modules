@@ -1856,7 +1856,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Add Gems module](modules/addgems.md) | A one-off giveaway: every player gets 2 gems once, on their next new day. |
+| ❌ | 🟢 | 🚧 | [Add Gems module](modules/addgems.md) | A one-off giveaway: every player gets 2 gems once, on their next new day. |
 | ❌ | 🔴 | ❌ | [Additional Tattoos](modules/additionaltattoos.md) | Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. |
 | ❌ | 🔴 | ❌ | [Advance Village Statue](modules/astatue.md) | An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. |
 | ❌ | 🔴 | ❌ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. |
