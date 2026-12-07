@@ -1,0 +1,54 @@
+# Lady or Gentleman
+
+`ladyorgent.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Qwyxzl
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A village event: a gentleman (seen by female players) or a lady (seen by male players) passes through the square, and
+may drop a green dragon ornament or earring. The player can leave it, or pick it up and then return it (news line,
+chance of +1 alignment, chance of a gem as a reward) or keep it (news line, chance of -1 alignment, chance the item
+holds a gem). The drop chance is a flat `chance`% when `dkmax` is 0, otherwise it falls from 100% at `dkmin` dragon
+kills to 0% at `dkmax`. A gem blocks further drops until the next new day.
+
+## Installing on Resurrection
+1. Copy `ladyorgent.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'ladyorgent'` to `resurrection_bundled_modules()` and
+   `'ladyorgent' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| dkmin | DK at which drops start (int) | 0 |
+| levelmin | Level (at exactly `dkmin` DKs) at which drops start (range 1–15) | 1 |
+| dkmax | DK at which drops stop, 0 for never (int) | 0 |
+| chance | Drop chance if `dkmax` = 0 (range 5–100) | 50 |
+| gemchance | Chance of a gem if the item drops (range 5–100) | 100 |
+| align | Chance of an alignment change, if the alignment module is active (range 5–100) | 50 |
+
+| Preference | Description | Default |
+|---|---|---|
+| gotreward | Has player received a gem today? (bool) | 0 |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- `$rewardmessage` was appended to (`.=`) before it existed, an undefined-variable warning that is fatal on
+  Resurrection on every run of the event; it is now initialised to `""` first.
+- Settings and the `gotreward` pref are cast to integers before comparisons (PHP 8: an empty value no longer compares
+  as 0).
+- `gotreward` is set to `0`/`1` instead of `false`/`true` (stored as `""`/`"1"` before; same meaning, and `0` fits the
+  bool type the Accounts editor checks).
+
+## Limits on Resurrection
+- The alignment change needs the `alignment` module, which Resurrection does not bundle; without it that part is
+  skipped (as the original does when it is not installed).
+- The `changesetting` hook is registered but not handled (as in the original); harmless, kept.
+- `does_item_drop()` keeps its unprefixed global name; another module defining the same function would clash (none in
+  this collection does).
+- With the defaults, keeping the item is as rewarding as returning it (doc Notes); unchanged.
+
+## Original
+The unconverted module and its documentation: [`modules/ladyorgent.php`](../../modules/ladyorgent.php),
+[`docs/modules/ladyorgent.md`](../../docs/modules/ladyorgent.md).
