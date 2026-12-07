@@ -43,6 +43,10 @@ No player preferences.
 - **Behaviour fix (text only):** `if ($losthp=1)` was an assignment, so "You lose one permanent hitpoint" was always
   printed in the worst Talk outcome, even when the weapon or armour was destroyed instead. It is now `==`, with
   `$losthp` initialised to 0, so the line shows only when a max hitpoint was actually lost.
+- The four charm and maiden buffs had `"minioncount"=>1` with no minion damage, which does nothing in a fight but makes
+  Resurrection's training and PvP refuse to start while the buff lasts ("Training unavailable"); it is removed. The
+  maiden's `regen` buff gets empty `effectmsg` and `effectnodmgmsg`, which those pages require (empty keeps the
+  original's silent healing).
 
 ## Limits on Resurrection
 - Race modifiers match the exact race names `Elf`, `Troll` and `Dwarf`, as in the original.

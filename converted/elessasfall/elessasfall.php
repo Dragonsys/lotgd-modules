@@ -141,7 +141,6 @@ function elessasfall_runevent($type,$link)
 		"wearoff"=>"Your ego defeats the charm.",
 		"atkmod"=>0.8,
 		"defmod"=>0.8,
-		"minioncount"=>1,
 		"roundmsg"=>"You feel the elven charm haunting you!",
 		"schema"=>"module-elessasfall",
 		));
@@ -211,7 +210,6 @@ function elessasfall_runevent($type,$link)
 			"wearoff"=>"Your ego defeats the charm.",
 			"atkmod"=>0.7,
 			"defmod"=>0.7,
-			"minioncount"=>1,
 			"roundmsg"=>"You feel the elven charm haunting you!",
 			"schema"=>"module-elessasfall",
 			));
@@ -279,8 +277,10 @@ function elessasfall_runevent($type,$link)
 			"rounds"=>40,
 			"wearoff"=>"The memories fade away...",
 			"regen"=>$session['user']['level'],
+			// Resurrection's training and PvP refuse a regen buff without both messages; empty keeps 1.1.2's silence.
+			"effectmsg"=>"",
+			"effectnodmgmsg"=>"",
 			// "defmod">=1.2 was a typo that never gave a defence bonus; dropped (see README)
-			"minioncount"=>1,
 			"roundmsg"=>"You remember the elven maiden!",
 			"schema"=>"module-elessasfall"
 			));			
@@ -301,7 +301,6 @@ function elessasfall_runevent($type,$link)
 			"wearoff"=>"Your ego defeats the charm.",
 			"atkmod"=>0.5,
 			"defmod"=>0.5,
-			"minioncount"=>1,
 			"roundmsg"=>"You feel the elven charm haunting you!",
 			"schema"=>"module-elessasfall",
 			));
