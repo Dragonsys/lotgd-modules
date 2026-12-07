@@ -1,0 +1,41 @@
+# Hall of Myths
+
+`hallofmyth.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event at a temple altar. The player may pray (more forest fights, 5–10% more experience, hitpoints set to
+twice the maximum, or rarely all forest fights lost), offer all their gold (taken, multiplied by 1.2, or turned into
+gems while keeping the gold), or sacrifice themselves (one in four get a randomly named 16–20 damage weapon and full
+hitpoints, with a news line; the rest are left with 1 hitpoint and no forest fights). Running away does nothing.
+
+## Installing on Resurrection
+1. Copy `hallofmyth.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'hallofmyth'` to `resurrection_bundled_modules()` and
+   `'hallofmyth' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The blessed gold (gold × 1.2), the gems from the gold offering and the experience from praying are cast to integers
+  after rounding (`round()` returns a float; a float stored in an integer field is a PHP 8 deprecation).
+- When the sacrifice swaps the weapon, the old weapon's damage is taken off attack with a floor of 0 (`attack` is
+  unsigned and strict MariaDB refuses a negative value). For any normal character attack already includes the weapon's
+  damage, so nothing changes in play.
+
+## Limits on Resurrection
+- The event calls `page_header("Hall of Myths")` itself, as in 1.1.2; the forest has already started its page, so this
+  only renames the page.
+- After the last choice the event adds no links, so the game clears the event and shows the forest below it, as 1.1.2
+  did.
+- The balance notes in the module's documentation (a 16–20 damage weapon on a 25% roll; the gold-to-gems result keeps
+  the gold) are kept as the author wrote them.
+
+## Original
+The unconverted module and its documentation: [`modules/hallofmyth.php`](../../modules/hallofmyth.php),
+[`docs/modules/hallofmyth.md`](../../docs/modules/hallofmyth.md).
