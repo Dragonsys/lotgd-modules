@@ -1,0 +1,42 @@
+# Lu-Tze, History Monk
+
+`lutze.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kai Borschinsky
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event based on Lu-Tze, the history monk from Terry Pratchett's Discworld. With no choice for the player, the
+monk either takes forest fights or experience from the player into a shared pool (players with many turns or much
+experience lose most often), or hands turns or experience from that pool to the player, or simply recites one of his
+Rules. Every take or give is announced in the daily news as "an urgent time adjustment".
+
+## Installing on Resurrection
+1. Copy `lutze.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'lutze'` to `resurrection_bundled_modules()` and
+   `'lutze' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| XPFonds | int | Experience points stored in the pool (running total the module keeps) | 0 |
+| FFFonds | int | Forest fights stored in the pool (running total the module keeps) | 0 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard; removed the closing `?>`.
+- The two pool settings are read as integers (`get_module_setting()` returns strings), and every amount rolled with
+  `e_rand()` (turns and experience taken or given) is cast to an integer, since `e_rand()` returns a float when its
+  limits come from `round()`.
+
+## Limits on Resurrection
+- The `travel` event (chance 20) never fires: it belongs to the Cities module, which Resurrection does not have. The
+  registration is kept because it is harmless; only the forest event runs.
+- The event calls `page_header("Lu-Tze")` itself, as in the original; it only changes the page's title.
+- The functions are named `LuTze_...`; PHP function names ignore case, so they still match the module name `lutze`.
+
+## Original
+The unconverted module and its documentation: [`modules/lutze.php`](../../modules/lutze.php),
+[`docs/modules/lutze.md`](../../docs/modules/lutze.md).
