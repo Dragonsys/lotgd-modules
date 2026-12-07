@@ -541,7 +541,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [FAQ - Add Your Own](modules/faq_addown.md) | Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without editing any files. |
+| ❌ | 🟢 | 🚧 | [FAQ - Add Your Own](modules/faq_addown.md) | Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without editing any files. |
 
 ## Fertigkeiten - Wald
 
