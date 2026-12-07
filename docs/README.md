@@ -692,7 +692,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
 | ❌ | 🟢 | 🚧 | [Hall of Myths](modules/hallofmyth.md) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
 | ❌ | 🟡 | ❌ | [Heads Hunter](modules/headhunters.md) | An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. |
-| ❌ | 🟢 | 📋 | [Hollow Tree Finds](modules/hollowtreefind.md) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
+| ❌ | 🟢 | 🚧 | [Hollow Tree Finds](modules/hollowtreefind.md) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
 | ❌ | 🟢 | 📋 | [Hoodlems](modules/hoodlems.md) | A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one. |
 | ❌ | 🔴 | ❌ | [Jail Tease](modules/jailinator.md) | A joke forest event: a retired sheriff offers to jail any player for a day, but if the player names someone, the sheriff only reports the attempt in the news and the player loses alignment. |
 | ❌ | 🔴 | ❌ | [Jewelry Monster](modules/jewelmonster.md) | A forest special fight against a Gorgon-like monster that is weaker the more jewelry (from `jeweler`) the player wears. |

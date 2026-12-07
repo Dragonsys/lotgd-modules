@@ -1,0 +1,43 @@
+# Hollow Tree Finds
+
+`hollowtreefind.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle, fixes by Tela
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A short forest event with no choices: the player reaches into a hollow tree. With `gemsgain`% chance they find
+`gemsget` gems; otherwise it is a coin toss between a snake bite (losing `turnlose` forest fights) and a handful of
+gold (level × `mingold` to level × `maxgold`).
+
+## Installing on Resurrection
+1. Copy `hollowtreefind.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'hollowtreefind'` to `resurrection_bundled_modules()` and
+   `'hollowtreefind' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| gemsgain | range 0–100 | Chance (%) to gain gems (otherwise lose turns or gain gold) | 25 |
+| gemsget | range 1–25 | Gems received | 3 |
+| turnlose | range 1–5 | Forest fights lost to the snake | 2 |
+| mingold | range 0–50 | Minimum gold to find (multiplied by level) | 10 |
+| maxgold | range 20–150 | Maximum gold to find (multiplied by level) | 50 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- The settings are read as integers and the gold found is cast to an integer.
+- **Bug fix (changes behaviour):** a player with fewer forest fights than `turnlose` was told "You have lost all of
+  your remaining turns", but `$session['user']['turns']==0;` was a comparison, not an assignment, and the full amount
+  was then subtracted anyway, so turns went negative (which strict MariaDB refuses, killing the page). It is now an
+  assignment and the loss is floored at 0, so the player loses exactly their remaining turns, as the message says.
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/hollowtreefind.php`](../../modules/hollowtreefind.php),
+[`docs/modules/hollowtreefind.md`](../../docs/modules/hollowtreefind.md).
