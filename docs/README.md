@@ -576,7 +576,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ✅ | — | ✅ | [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
 | ❌ | 🟡 | ❌ | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. |
 | ❌ | 🔴 | ❌ | [Isolde Banking](modules/isoldebanking.md) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
-| ❌ | 🟢 | 📋 | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
+| ❌ | 🟢 | 🚧 | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
 | ❌ | 🟡 | ❌ | [Keep Track of Monster Kills](modules/monsterkills.md) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
 | ❌ | 🟢 | 📋 | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
 | ❌ | 🟢 | 📋 | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
