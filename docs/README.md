@@ -632,7 +632,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Deck of Many Things](modules/deckofmanythings.md) | A once-per-day forest event with an old gypsy who, for a price, lets the player draw one of 20 tarot-style cards (inspired by the D&D artifact and NetHack). |
 | ❌ | 🟡 | ❌ | [Deedee's Rich Ogre](modules/richogre.md) | A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. |
 | ❌ | 🔴 | ❌ | [Der Fremde (The Stranger)](modules/derfremde.md) | A German-language forest event in which a hooded stranger (Ramius in disguise) confronts the player. |
-| ❌ | 🟢 | 📋 | [Doom and Gloom](modules/doomgloom.md) | A Ramius-themed forest special: on a grey road a ghostly carriage approaches, and the player can pray, wait, or run. |
+| ❌ | 🟢 | 🚧 | [Doom and Gloom](modules/doomgloom.md) | A Ramius-themed forest special: on a grey road a ghostly carriage approaches, and the player can pray, wait, or run. |
 | ❌ | 🔴 | ❌ | [Doppleganger](modules/doppleganger.md) | A forest special that honours experienced players: a shapeshifter takes the name, weapon and armour of a random qualifying player and duels whoever meets it, shouting that player's staff-approved battle cries. |
 | ❌ | 🔴 | ❌ | [Dragon Queen](modules/dragonqueen.md) | A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. |
 | ❌ | 🔴 | ❌ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. |
