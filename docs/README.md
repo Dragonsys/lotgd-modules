@@ -1752,7 +1752,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
 | ❌ | 🟢 | 📋 | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟡 | ❌ | [Collectibles HoF](modules/collecthof.md) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
-| ❌ | 🟢 | 📋 | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
+| ❌ | 🟢 | 🚧 | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
 | ❌ | 🟢 | 📋 | [Drunk Display](modules/drunkdisp.md) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
 | ❌ | 🟢 | 📋 | [Drunkness Bar](modules/drnknsbar.md) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
 | ❌ | 🔴 | ❌ | [Dwelling Stats Display](modules/dwellingstats.md) | Adds a "Dwellings" block to the character stats showing how many finished dwellings the player owns, the gold and gems in their coffers and their guards. |
