@@ -1596,7 +1596,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Confirm Race and Specialty](modules/confirmrs.md) | Gives players a limited "undo" after picking their race or specialty during a new day. |
 | ❌ | 🟢 | 🚧 | [Forest Labyrinth](modules/forest_labyrinth.md) | A forest event meant as a balancing tool: players whose max hitpoints exceed a limit based on dragon kills and level can get lost in a labyrinth and permanently lose some of the excess max HP. |
 | ❌ | 🔴 | ❌ | [Multi Slots](modules/slots.md) | Seven gold slot machines (Dragon, Gem, Death, Fruit, Color, LOTGD, Number) for the PQ Casino, each with its own cost, progressive jackpot and mini-jackpot. |
-| ❌ | 🟢 | 📋 | [Mushroom Strength](modules/mushstrength.md) | The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. |
+| ❌ | 🟢 | 🚧 | [Mushroom Strength](modules/mushstrength.md) | The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. |
 | ❌ | 🔴 | ❌ | [Race - Arachnus](modules/racearachnus.md) | A high-level spider-folk race with strong attack and defense bonuses and two extra PvP fights a day, paid for with half the player's charm and reduced forest gold. |
 | ❌ | 🔴 | ❌ | [Race - Archdemon](modules/racearchdemon_city.md) | A high-level "evil" race with its own village (Vicus Nefastus). |
 | ❌ | 🟡 | ❌ | [Race - Greedy Samurai](modules/racegreedy_samurai.md) | A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. |
