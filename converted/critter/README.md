@@ -33,6 +33,7 @@ and wake with extra hit points and some gems.
 - `critterexp`, `critterhit` and `crittergem` were declared `int` with fractional defaults, which do not fit the type
   (and would have been rounded to whole numbers on save). They are now `floatrange` settings with the same defaults.
 - Cast the settings to numbers (`(int)` / `(float)`) before arithmetic (settings are strings).
+- The Wolf's random colour was `` `1 ``-`` `9 ``; `` `8 `` and `` `9 `` are not colours and printed as text, so it is now `` `1 ``-`` `7 ``.
 - Cast the experience lost, hit points gained and gems found to integers after `round()` (PHP 8 float-to-int
   deprecation when stored).
 - The experience loss keeps experience at 0 or more (`max(0, ...)`): `experience` is unsigned and strict MariaDB refuses a negative value.
