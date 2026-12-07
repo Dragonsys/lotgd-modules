@@ -597,7 +597,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
+| ❌ | 🟢 | 🚧 | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
 | ❌ | 🟡 | ❌ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
 | ❌ | 🟡 | ❌ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |

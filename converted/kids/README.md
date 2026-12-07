@@ -1,0 +1,45 @@
+# 12 year olds beat up players
+
+`kids.php` · **Category:** Forest Specials · **Version:** 20070420 · **Author:** Sixf00t4, Converted by Lurch
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event that punishes veteran players. Below `dks` dragon kills it is flavour text only. At or above, a gang of
+12-year-olds with bats takes `minm`–`maxm` maximum hitpoints for good, unless that would take maximum hitpoints below
+10 × level; then, if `hit` is on, they take `minh`–`maxh` current hitpoints instead and can kill the player (sent to
+the Shades, gold kept, no news line).
+
+## Installing on Resurrection
+1. Copy `kids.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'kids'` to `resurrection_bundled_modules()` and
+   `'kids' => '20070420'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| dks | int | Dragon kills until players get beaten up | 6 |
+| minm | int | Fewest maximum hitpoints lost | 1 |
+| maxm | int | Most maximum hitpoints lost | 5 |
+| hit | bool | Take current hitpoints if the player does not have enough maximum hitpoints | 1 |
+| minh | int | Fewest hitpoints lost | 10 |
+| maxh | int | Most hitpoints lost | 25 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the `<br>` from the author text (author text is shown escaped); it reads "Sixf00t4, Converted by Lurch".
+- The settings are read as integers and the hitpoint losses are cast to integers (`e_rand()` can return a float).
+- The death branch loads `lib/villagenav.php` before calling `villagenav()`, so the Shades link never depends on
+  another file having loaded it.
+
+## Limits on Resurrection
+- As in the original, there is no daily limit and the event weight is 100, so veterans can lose maximum hitpoints
+  again and again. The loss can never take maximum hitpoints below 10 × level, so the unsigned column is never at risk.
+
+## Original
+The unconverted module and its documentation: [`modules/kids.php`](../../modules/kids.php),
+[`docs/modules/kids.md`](../../docs/modules/kids.md).
