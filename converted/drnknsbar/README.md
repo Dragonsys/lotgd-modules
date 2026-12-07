@@ -25,10 +25,15 @@ None.
 - Added the entry guard and removed the closing `?>`.
 - Cast the drinks module's `drunkeness` preference to an integer, so a missing or odd value always matches a step and
   never reads an undefined array key (fatal on Resurrection).
+- Removed the `requires` entry (drinks 1.1). On Resurrection 1.1.0 the dragon point page clears the game's list of
+  loaded modules wrongly (`$GLOBALS['injected_modules'] = []` in `lib/dragon_points.php`), and any module with a
+  `requires` entry loaded later on that page stops it with a fatal warning ("Dragon Point allocation was not
+  completed"), so no player could finish the new day after killing the dragon. This module is loaded there through
+  `charstats`. The drinks module is bundled with Resurrection; without it the bar simply reads "Sober".
 
 ## Limits on Resurrection
-None known. Resurrection's drinks module keeps the preference name `drunkeness`, still declares it as a range of 0 to
-100 (it caps a drink at 100) and is version 1.1, so the `requires` check passes.
+None known. Resurrection's drinks module keeps the preference name `drunkeness` and declares it as a range of 0 to
+100 (it caps a drink at 100).
 
 ## Original
 The unconverted module and its documentation: [`modules/drnknsbar.php`](../../modules/drnknsbar.php),
