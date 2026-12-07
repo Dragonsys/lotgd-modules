@@ -628,7 +628,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Dark Sorceress](modules/darksorceress.md) | A forest event with a "helpless" young sorceress whose reaction depends on the player's choice and alignment. |
 | ❌ | 🔴 | ❌ | [Das kleine Wesen im Wald (The Little Creature in the Forest)](modules/kleineswesen.md) | A German-language forest event: the player finds a fingernail-sized creature that looks like a known character, the last player (or NPC) who was shrunk. |
 | ❌ | 🟢 | 🚧 | [DaVinci the Painter](modules/davinci.md) | A small forest event: a painter offers gold, based on the player's charm, in exchange for sitting for a portrait, which costs a few forest fights. |
-| ❌ | 🟢 | 📋 | [Dead Warrior](modules/deadwarrior.md) | A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold. |
+| ❌ | 🟢 | 🚧 | [Dead Warrior](modules/deadwarrior.md) | A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold. |
 | ❌ | 🔴 | ❌ | [Deck of Many Things](modules/deckofmanythings.md) | A once-per-day forest event with an old gypsy who, for a price, lets the player draw one of 20 tarot-style cards (inspired by the D&D artifact and NetHack). |
 | ❌ | 🟡 | ❌ | [Deedee's Rich Ogre](modules/richogre.md) | A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. |
 | ❌ | 🔴 | ❌ | [Der Fremde (The Stranger)](modules/derfremde.md) | A German-language forest event in which a hooded stranger (Ramius in disguise) confronts the player. |
