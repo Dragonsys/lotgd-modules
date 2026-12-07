@@ -668,7 +668,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ✅ | — | ✅ | [Forest Fairy](modules/fairy.md) | Classic forest special: a fairy asks for a gem. |
 | ❌ | 🟢 | 🚧 | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
 | ❌ | 🟡 | ❌ | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
-| ❌ | 🟢 | 📋 | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
+| ❌ | 🟢 | 🚧 | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
 | ❌ | 🟡 | ❌ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | 🚧 | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | 🚧 | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
