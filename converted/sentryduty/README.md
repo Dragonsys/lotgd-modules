@@ -37,13 +37,15 @@ reminds the player whether duty has been done, and a dragon kill clears it.
 - `$evil`, `$good` and `$alignment` were undefined when the alignment module is not active (fatal on Resurrection);
   they now start at 0, which gives the same neutral text the original printed. The alignment values are cast to integers.
 - Cast the `turns` setting to an integer before subtracting it.
+- Turns now stop at 0. A player needs only 3 turns to be drafted while the cost can be set up to 10, and Resurrection's
+  strict database refuses a negative value for this unsigned column, so the page would have stopped (1.1.2 on
+  non-strict MySQL stored 0 as well).
 
 ## Limits on Resurrection
 - Village events only fire when the game's `villagechance` setting is above 0 (it defaults to 0); this was also true in 1.1.2.
 - The alignment module is not part of Resurrection, so the good and evil text variants never show unless such a
   module is added; the neutral text is always used.
-- Kept as in the original: the player needs only 3 turns to be drafted while `turns` can be set up to 10, so turns can
-  go negative; and the player cannot decline duty.
+- Kept as in the original: the player cannot decline duty.
 - The choices stay GET links, as the bundled random events' do.
 
 ## Original

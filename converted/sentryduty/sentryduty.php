@@ -136,7 +136,7 @@ function sentryduty_runevent($type){
 		output("`n`n`7`b Sentry Duty cost you %s TURNS! `b",$turns);
 		addnews("`0 %s `# is called upon for Sentry Duty `0",$session['user']['name']);
 		addnav("Leave the Tower",$from."op=no");
-		$session['user']['turns']-=$turns;
+		$session['user']['turns'] = max(0, $session['user']['turns'] - $turns);
 	}
 	if ($op == "no") {
 		villagenav();
