@@ -1,0 +1,38 @@
+# Bubble
+
+`bubble.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kalazaar
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. On a 1-13 roll the player
+escapes unharmed (4 in 13), loses 10% of their experience (6 in 13), has their remaining forest fights cut to 5 if they
+had 6 or more (1 in 13), or loses all their gold and 10% of their gems (2 in 13). Every outcome adds a news line and
+returns the player to the forest.
+
+## Installing on Resurrection
+1. Copy `bubble.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'bubble'` to `resurrection_bundled_modules()` and
+   `'bubble' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Renamed the module info key `ver` to `version` (Resurrection needs a version).
+- `$op==httpget('op')` was a comparison on an undefined variable (a fatal notice on Resurrection); now an assignment.
+  The event still runs on its first page as before.
+- The experience loss and the gem loss are rounded to whole numbers (`(int)round(...)`); the original left fractions
+  (an implicit float-to-int conversion when saved, and fractional experience shown to the player).
+
+## Limits on Resurrection
+- The rounding can differ by one from what the original stored for odd amounts (the original's fraction was
+  truncated or rounded by the database on save).
+
+## Original
+The unconverted module and its documentation: [`modules/bubble.php`](../../modules/bubble.php),
+[`docs/modules/bubble.md`](../../docs/modules/bubble.md).
