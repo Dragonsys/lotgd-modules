@@ -24,12 +24,16 @@ None.
 - Added the entry guard; dropped the closing `?>`.
 - The charm point is taken only if the player has one. Charm is an unsigned column: strict MariaDB refuses a negative
   value and the page dies (1.1.2 on non-strict MySQL stored 0).
+- Removed the event's extra `page_header()` call (no title): it renamed the forest page to the game's default title
+  while the event showed.
+- The gold find's debug log line was `debuglog("Recieved %s gold ...", $gold)`: debuglog() takes no format values, so the
+  text kept a literal `%s` and the amount was stored as the log's target player. The amount is now in the text and
+  the line has no target.
+- A roll of 4 (of 1-4) showed only the opening text; it now ends like the 3 (leaving the rock), so gold and charm
+  keep their 1 in 4 chances.
 
 ## Limits on Resurrection
-- The event calls `page_header()` again with no title, so the forest page's title becomes the game's default title
-  while the event shows, as in 1.1.2. Harmless.
-- As in the original, the gold find's debug log line keeps a literal `%s` (the amount is stored as the log's target
-  number instead of in the text).
+None known.
 
 ## Original
 The unconverted module and its documentation: [`modules/rock.php`](../../modules/rock.php),
