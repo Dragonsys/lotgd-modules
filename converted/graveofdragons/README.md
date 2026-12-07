@@ -1,0 +1,46 @@
+# Grave of Dragons
+
+`graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Nightwind
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A graveyard event: the dead player finds a cavern full of dragon bones under an obelisk. Entering needs soul points
+above 0, and searching needs at least one grave fight. A search can turn up a beast that takes a share of the soul
+points (and grave fights), a dark altar (take the gold and lose all favour, or pray for favour at the cost of all but
+one soul point), a guide's bag of gold, buried gold and gems, a skull that frightens the player into losing favour,
+two gems from a skull's eye sockets, or nothing.
+
+## Installing on Resurrection
+1. Copy `graveofdragons.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'graveofdragons'` to `resurrection_bundled_modules()` and
+   `'graveofdragons' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| mingold | Minimum gold found while searching | range 10-100, step 5 | 50 |
+| maxgold | Maximum gold found while searching | range 150-500, step 10 | 200 |
+| mingems | Minimum gems found while searching | range 1-5 | 2 |
+| maxgems | Maximum gems found while searching | range 1-10 | 4 |
+| lethality | Percent of soul points the beast takes (the altar's favour is this + 10) | range 10-100, step 10 | 50 |
+
+## Changes from the original
+- Added the entry guard.
+- Dropped the closing `?>` at the end of the file.
+- Cast every setting to an integer before `e_rand()` or arithmetic (an empty string is a TypeError in PHP 8), and the
+  gold, gem and favour rolls to integers (`e_rand()` returns a float when both ends are equal).
+- The soul points the beast takes are rounded to an integer before they are subtracted (a float there would be stored
+  in an integer column), and soul points and grave fights are kept at 0 or more (both are unsigned on strict MariaDB).
+
+## Limits on Resurrection
+- The event's choices stay GET links, as the bundled events' do.
+- The doc's note that the player stays inside the event after surviving the beast does not apply here: Resurrection's
+  `handle_event()` clears the event and shows the graveyard when an event adds no links.
+- As in the original, gold found here is given to a dead player, who keeps it.
+
+## Original
+The unconverted module and its documentation: [`modules/graveofdragons.php`](../../modules/graveofdragons.php),
+[`docs/modules/graveofdragons.md`](../../docs/modules/graveofdragons.md).
