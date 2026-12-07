@@ -1,0 +1,33 @@
+# Forest Fire
+
+`forestfire.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A short forest event: the forest is on fire and the player runs for their life, losing one forest fight if they have
+one left. There are no choices.
+
+## Installing on Resurrection
+1. Copy `forestfire.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'forestfire'` to `resurrection_bundled_modules()` and
+   `'forestfire' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The large "F I R E !" heading was wrapped in `<font size='+3'>`, which the Content Security Policy rules out. It now
+  uses `resurrection_presentation('larger')` / `resurrection_presentation('larger-end')` (the `.rz-larger` class).
+
+## Limits on Resurrection
+- The file keeps the original's commented-out line for an optional forest-fire picture. If you turn it on, remove its
+  `width`, `height` and `align` attributes and keep the image on your own server (the policy allows only the game's
+  own images).
+
+## Original
+The unconverted module and its documentation: [`modules/forestfire.php`](../../modules/forestfire.php),
+[`docs/modules/forestfire.md`](../../docs/modules/forestfire.md).
