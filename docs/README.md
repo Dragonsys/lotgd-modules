@@ -719,7 +719,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
 | ❌ | 🟢 | 🚧 | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
 | ❌ | 🟢 | ❌ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
-| ❌ | 🟢 | 📋 | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
+| ❌ | 🟢 | 🚧 | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
 | ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
 | ❌ | 🟢 | ❌ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
