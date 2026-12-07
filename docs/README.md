@@ -582,7 +582,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
 | ❌ | 🔴 | ❌ | [Ocean Quest](modules/oceanquest.md) | A large quest area reached from the forest: the Docks, with fishing, a pub, a trade store and ships. |
 | ❌ | 🔴 | ❌ | [Penguin Overlord](modules/penguin.md) | A once-per-dragon-kill forest boss: the player visits a penguin city and fights the radioactive Penguin Overlord, whose stats scale from the player's own. |
-| ❌ | 🟢 | 📋 | [Poveas's Pheasant Hunt](modules/poveas.md) | A forest side activity: buy a hunting dog, a bow and arrows, then spend a few daily hunting turns for small random rewards (gold, experience, favor, stats, gems) or minor penalties. |
+| ❌ | 🟢 | 🚧 | [Poveas's Pheasant Hunt](modules/poveas.md) | A forest side activity: buy a hunting dog, a bow and arrows, then spend a few daily hunting turns for small random rewards (gold, experience, favor, stats, gems) or minor penalties. |
 | ❌ | 🟡 | ❌ | [The Desert](modules/desert.md) | Turns the forest of one chosen city into a desert: new description, desert-only creatures, an experience bonus and no forest special events there. |
 | ❌ | 🔴 | ❌ | [Witch Hut](modules/witchhut.md) | German-language forest shop ("Das Hexenhaus") where a witch sells extra forest fights, a guaranteed forest special, a random potion, and gem-priced resets of once-per-day actions (master challenge, dragon search, flirting, outhouse, bard, lottery). |
 
