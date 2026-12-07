@@ -616,7 +616,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 📋 | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
 | ❌ | 🔴 | ❌ | [Bridge of Death](modules/bridge.md) | A Monty Python and the Holy Grail spoof: the bridgekeeper asks three questions. |
 | ❌ | 🟡 | ❌ | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
-| ❌ | 🟢 | 📋 | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
+| ❌ | 🟢 | 🚧 | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
 | ❌ | 🟢 | 📋 | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
 | ❌ | 🔴 | ❌ | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
 | ❌ | 🟢 | 📋 | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
