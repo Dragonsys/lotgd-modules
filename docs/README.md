@@ -140,7 +140,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Name Change Alert](modules/changenamealert.md) | Companion to `changename`: locks out players who are still using a forced placeholder name (the changename "basename" plus a number) until they petition for a new name. |
 | ❌ | 🔴 | ❌ | [Name Change module](modules/changename.md) | Moderator tool for forcibly renaming players with inappropriate names to a numbered placeholder (e.g. |
 | ❌ | 🟢 | 🚧 | [Newbie Mute](modules/faqmute.md) | Stops new players (no dragon kills) from posting chat comments until they have opened the FAQ. |
-| ❌ | 🟢 | 📋 | [Newbie Start](modules/newbstart.md) | A one-time starting bonus of gems, gold and favor given at a player's first new day. |
+| ❌ | 🟢 | 🚧 | [Newbie Start](modules/newbstart.md) | A one-time starting bonus of gems, gold and favor given at a player's first new day. |
 | ❌ | 🟢 | 📋 | [Newday Log](modules/newdaylog.md) | Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs. |
 | ❌ | 🔴 | ❌ | [Newday Sql](modules/newday_sql.md) | Lets admins enter raw SQL and raw PHP in the module settings to be run at each game day (once) and/or at every player's new day. |
 | ❌ | 🟢 | 📋 | [NewDAY! Module](modules/newdayfun.md) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. |
