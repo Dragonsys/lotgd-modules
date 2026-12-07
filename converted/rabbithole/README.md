@@ -1,0 +1,32 @@
+# Rabbit Hole
+
+`rabbithole.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A one-page forest event with no choices. With the set chance (50% by default) the player gets a foot stuck in a
+rabbit hole and loses a forest turn (if they have one); otherwise they rest under a tree and gain a forest turn.
+
+## Installing on Resurrection
+1. Copy `rabbithole.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'rabbithole'` to `resurrection_bundled_modules()` and
+   `'rabbithole' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Default | Description |
+|---|---|---|---|
+| `percentage` | range 10-100, step 2 | 50 | Chance (%) the player loses a turn; otherwise they gain one |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- The chance setting is cast to an integer before it is compared with the roll (settings are stored as strings).
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/rabbithole.php`](../../modules/rabbithole.php),
+[`docs/modules/rabbithole.md`](../../docs/modules/rabbithole.md).
