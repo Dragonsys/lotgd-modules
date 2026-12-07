@@ -1308,7 +1308,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Newbie Paycheck](modules/newbiepaycheck.md) | Gives low-DK players a daily gold "paycheck" at each new day that shrinks as their character ages, to help new players get started. |
+| ❌ | 🟢 | 🚧 | [Newbie Paycheck](modules/newbiepaycheck.md) | Gives low-DK players a daily gold "paycheck" at each new day that shrinks as their character ages, to help new players get started. |
 
 ## NPCs
 
