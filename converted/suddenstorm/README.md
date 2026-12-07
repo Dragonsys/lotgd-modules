@@ -1,0 +1,37 @@
+# Sudden Storm
+
+`suddenstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A one-page forest event with no choices: a sudden storm costs the player forest turns. Three times in five the storm
+passes quickly and the player loses `minloss` turns; otherwise it is a long storm and they lose `maxloss` turns.
+Turns never go below 0.
+
+## Installing on Resurrection
+1. Copy `suddenstorm.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'suddenstorm'` to `resurrection_bundled_modules()` and
+   `'suddenstorm' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| minloss | range 1–10 | Turns lost in a short storm | 1 |
+| maxloss | range 2–20 | Turns lost in a long storm | 3 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- The two settings are read as integers.
+
+## Limits on Resurrection
+None known. (As in the original, the loss is exactly `minloss` or `maxloss`, and "1 turns" is not pluralised.)
+
+## Original
+The unconverted module and its documentation: [`modules/suddenstorm.php`](../../modules/suddenstorm.php),
+[`docs/modules/suddenstorm.md`](../../docs/modules/suddenstorm.md).
