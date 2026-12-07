@@ -1,0 +1,32 @@
+# Newday Log
+
+`newdaylog.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+At every player new day (hook priority `INT_MAX`, so after the other new-day modules) it writes a line to the debug
+log with the player's name, level, dragon kills, gold, gems, max hitpoints, weapon damage, armor defense, favor and
+mount id, to help staff trace cheating or bugs.
+
+## Installing on Resurrection
+1. Copy `newdaylog.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'newdaylog'` to `resurrection_bundled_modules()` and
+   `'newdaylog' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+None.
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Removed the colour code from the author (`` `2Oliver Brendel ``): Resurrection shows the author as plain escaped text.
+- The player's name is passed to `sanitize()` as a string.
+
+## Limits on Resurrection
+- One debug log row per player new day, as before; prune the debug log on busy servers.
+
+## Original
+The unconverted module and its documentation: [`modules/newdaylog.php`](../../modules/newdaylog.php),
+[`docs/modules/newdaylog.md`](../../docs/modules/newdaylog.md).
