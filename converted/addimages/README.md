@@ -1,0 +1,49 @@
+# Add Images
+
+`addimages.php` · **Category:** PQcomp · **Version:** 1.13 · **Author:** Lonny Luberts
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Shows a centred picture at the top of common places (village, inn, forest search, gardens, graveyard, gypsy, lodge,
+new day, rock, stables, dragon kill), with a separate "drunk" picture when the player's drunkenness (from the bundled
+`drinks` module) is 50 or more. Each place is turned on by a setting, and players can turn the pictures off in their
+preferences. No images are included: you supply your own.
+
+## Installing on Resurrection
+1. Copy `addimages.php` into the game's `modules/` folder.
+2. Put your own GIFs in the game's `images/` folder, named `village-desc`, `dragonkill`, `forestsearch`, `gardens`,
+   `graveyard`, `gypsy`, `inn-desc`, `lodge`, `newday`, `rock` and `stables-desc`, each with a `...drunk.gif`
+   variant (for example `gardens.gif` and `gardensdrunk.gif`).
+3. Resurrection only installs modules on its bundled list. Add `'addimages'` to `resurrection_bundled_modules()` and
+   `'addimages' => '1.13'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+4. In the game, open the Modules page, install the module, then activate it, and turn on the places you have images for.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| village-desc, dragon, forest, gardens, graveyard, gypsy, inn-desc, lodge, newday, rock, stables-desc | Show the image for that place | bool | No |
+| village-descdrunk, dragondrunk, forestdrunk, ... (one per place) | "Image Drunk" switches; never read (the drunk picture is chosen automatically) | bool | No |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| user_addimages | Display Location Images? | bool | Yes |
+
+## Changes from the original
+- Added the entry guard.
+- Removed the closing `?>` at the end of the file.
+- **Bug fix that changes what the module does:** the on/off check used the hook name as the setting name, so the
+  `dragon` and `forest` settings (hooks `dragonkill` and `forestsearch`) could never turn their pictures on. Those two
+  hooks now read the `dragon` and `forest` settings. The image file names are unchanged (`dragonkill.gif`,
+  `forestsearch.gif`).
+- The drunkenness preference is cast to an integer before it is compared.
+
+## Limits on Resurrection
+- The `...drunk` settings still do nothing, as in the original.
+- Images must be in the game's own `images/` folder (the Content Security Policy allows only the game's own images).
+- Resurrection already shows a scene picture above each player page; these pictures appear in the page text below it.
+
+## Original
+The unconverted module and its documentation: [`modules/addimages.php`](../../modules/addimages.php),
+[`docs/modules/addimages.md`](../../docs/modules/addimages.md).
