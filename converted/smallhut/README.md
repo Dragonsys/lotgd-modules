@@ -1,0 +1,38 @@
+# Small Hut
+
+`smallhut.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A small forest event, converted by its author from a 0.9.7 event. A player below maximum hitpoints may enter a small
+hut; inside is an empty hut, bones, a hunter's gear, a sick woman, or a peasant woman who offers Dandelion tea. The tea
+heals `minhp`, a random `minhp`-`maxhp`, all hitpoints, or nothing. A player at full hitpoints just walks on.
+
+## Installing on Resurrection
+1. Copy `smallhut.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'smallhut'` to `resurrection_bundled_modules()` and
+   `'smallhut' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| minhp | range 1-20 | Minimum hitpoint gain | 1 |
+| maxhp | range 2-50, step 2 | Maximum hitpoint gain | 10 |
+
+No player preferences.
+
+## Changes from the original
+- Added the entry guard; removed the closing `?>`.
+- `minhp` and `maxhp` are read as integers, and the random gain is cast to an integer (`e_rand()` returns a float when
+  both ends are equal).
+
+## Limits on Resurrection
+None known. As in the original, the tea can heal slightly above maximum hitpoints, and "Return to Forest" is offered
+while the tea is pending (going back to the forest then shows the hut again).
+
+## Original
+The unconverted module and its documentation: [`modules/smallhut.php`](../../modules/smallhut.php),
+[`docs/modules/smallhut.md`](../../docs/modules/smallhut.md).
