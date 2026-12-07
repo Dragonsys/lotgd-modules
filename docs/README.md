@@ -726,7 +726,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
 | ❌ | 🟢 | 🚧 | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
 | ❌ | 🟡 | ❌ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
-| ❌ | 🟢 | 📋 | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
+| ❌ | 🟢 | 🚧 | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
 | ❌ | 🟡 | ❌ | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
 | ❌ | 🔴 | ❌ | [Prancing Ninny](modules/ninny.md) | A forest event where the player meets a silly prancing man and can trip him (random reward or harm, one outcome is death) or let him be. |
 | ❌ | 🟡 | ❌ | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
