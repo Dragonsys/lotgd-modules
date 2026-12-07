@@ -1,0 +1,39 @@
+# Realm Flavor
+
+`realmflavor.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A text-only forest event (chance 10) that shows one of 20 short atmospheric scenes: noises, dragon tracks, a raiding
+party, fairies playing and so on. It has no effect on the player. The names some scenes use (a building, two groups
+of warriors, an evil woman, a creature, friendly creatures, a spellcaster) are settings, so they can fit the realm.
+
+## Installing on Resurrection
+1. Copy `realmflavor.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'realmflavor'` to `resurrection_bundled_modules()` and
+   `'realmflavor' => '1.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Default | Description |
+|---|---|---|---|
+| `building` | text | `` `^Elf Treehouse `` | Name of an abandoned building |
+| `name1` | text | `` `6Dwarf Knights `` | A race's knights (plural) |
+| `name2` | text | `` `@Troll Warriors `` | A race's warriors (plural) |
+| `name3` | text | `` `3old Gypsy woman `` | The realm's evil female |
+| `name4` | text | `` `@Basilisk `` | A deadly foul creature |
+| `name5` | text | `` `%Fairies `` | Friendly joyful creatures (plural) |
+| `spellcaster` | text | `` `3Druid `` | A spellcaster |
+
+## Changes from the original
+- Added the entry guard; dropped the closing `?>`.
+- Nothing else needed changing.
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/realmflavor.php`](../../modules/realmflavor.php),
+[`docs/modules/realmflavor.md`](../../docs/modules/realmflavor.md).
