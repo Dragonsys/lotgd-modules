@@ -1763,7 +1763,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. |
 | ❌ | 🟢 | 🚧 | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
 | ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
-| ❌ | 🟢 | 📋 | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
+| ❌ | 🟢 | 🚧 | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
 | ❌ | 🟡 | ❌ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ❌ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟡 | ❌ | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
