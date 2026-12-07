@@ -1592,7 +1592,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Acid Dragon](modules/aciddragon.md) | A forest event in which a dragon may spit acid at players who have more charm than their dragon kills allow, burning off part of the excess. |
+| ❌ | 🟢 | 🚧 | [Acid Dragon](modules/aciddragon.md) | A forest event in which a dragon may spit acid at players who have more charm than their dragon kills allow, burning off part of the excess. |
 | ❌ | 🟡 | ❌ | [Confirm Race and Specialty](modules/confirmrs.md) | Gives players a limited "undo" after picking their race or specialty during a new day. |
 | ❌ | 🟢 | 📋 | [Forest Labyrinth](modules/forest_labyrinth.md) | A forest event meant as a balancing tool: players whose max hitpoints exceed a limit based on dragon kills and level can get lost in a labyrinth and permanently lose some of the excess max HP. |
 | ❌ | 🔴 | ❌ | [Multi Slots](modules/slots.md) | Seven gold slot machines (Dragon, Gem, Death, Fruit, Color, LOTGD, Number) for the PQ Casino, each with its own cost, progressive jackpot and mini-jackpot. |

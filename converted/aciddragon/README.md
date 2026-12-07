@@ -1,0 +1,42 @@
+# Acid Dragon
+
+`aciddragon.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A forest event that works as a charm cap. A dragon lands in front of the player, who can only run. If the player's
+charm is above their dragon kills times the allowed charm per kill, the dragon may spit acid, burning off a random part
+of the excess charm (with a news line and a debug log entry); otherwise the player escapes unharmed. Players with no
+dragon kills have a limit of 0.
+
+## Installing on Resurrection
+1. Copy `aciddragon.php` and the `aciddragon/` folder into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'aciddragon'` to `resurrection_bundled_modules()` and
+   `'aciddragon' => '1.01'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| maxcharmperdk | Maximum charm allowed per dragon kill (int) | 30 |
+| maxpercentlost | Maximum percentage of the excess charm lost (int) | 50 |
+| acidchance | Percent chance the dragon spits acid when the player is over the limit (int) | 25 |
+
+## Changes from the original
+- Added the entry guard and dropped the closing `?>`.
+- Cast the three settings to integers where they are used in arithmetic and comparisons (a blank setting would be a
+  TypeError in PHP 8), and the charm loss to an integer (it came from `ceil()`, a float).
+- The charm loss is capped at the player's current charm, because `charm` is an unsigned column on strict MariaDB.
+  It can only reach that cap if `maxpercentlost` is set above 100, so normal play is unchanged.
+- The support folder holds only the original `readme.txt`, copied unchanged (its install steps are for 1.1.2; use the
+  ones above).
+
+## Limits on Resurrection
+- The install message checks for the misspelt module name `acidragon`, so it always says "Installing" (cosmetic, as in
+  1.1.2).
+
+## Original
+The unconverted module and its documentation: [`modules/aciddragon.php`](../../modules/aciddragon.php),
+[`modules/aciddragon/`](../../modules/aciddragon/), [`docs/modules/aciddragon.md`](../../docs/modules/aciddragon.md).
