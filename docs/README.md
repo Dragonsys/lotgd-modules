@@ -651,7 +651,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | 🚧 | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
 | ❌ | 🟡 | ❌ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
 | ❌ | 🟢 | ❌ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. |
-| ❌ | 🟢 | 📋 | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
+| ❌ | 🟢 | 🚧 | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
 | ❌ | 🟢 | 📋 | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
 | ✅ | — | ✅ | [Find Gold](modules/findgold.md) | Simple special event: the player finds some gold, scaled by level. |
