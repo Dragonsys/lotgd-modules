@@ -17,6 +17,7 @@ These run when someone requests them directly, with no login. Do not copy this r
 | `modules/index.php` ("Mod Hack") | Runs for anyone who opens `/modules/`. Writes the `X-Forwarded-For` header into SQL unescaped (SQL injection). Uses `mysql_*`, so it crashes on PHP 7+. |
 | `modules/uploadavatars/uploadgif.php`, `uploadjpg.php` | Upload pages with no login check. They keep the client's file name and trust the client's MIME type, so anyone can upload a `.php` file and run it. |
 | `modules/witchhut.php`, `modules/racesaur.php`, `modules/racecentaur.php`, `modules/dwarvengemshop.php` | Top-level `op=download` code prints the module's own source when requested directly (source disclosure only). |
+| `modules/bigbio.php`, `modules/dwcityhouses.php` (1.x_modules archive) | Same kind of top-level download code (`showdownloadorsourcecode` / `op=download`): source disclosure when requested directly. |
 
 ## 2. Exploitable without logging in
 
@@ -34,6 +35,8 @@ These run when someone requests them directly, with no login. Do not copy this r
 | topwebgames (original set) | Vote callback skips the nav check and puts `acctid` into SQL unquoted: anyone can grant gems or inject SQL. |
 | smfbridge | Registration login and email go unescaped into the SMF forum database; forum passwords stored in plain text. |
 | bblock | Mails the admin on every reload of an anonymous page; may ban all logged-out visitors once any permanent ban exists. |
+| forgottenpasswordblocker | `r` from the URL goes unescaped into `WHERE login='…'` on the account-creation page, which anyone can open (SQL injection). Posting `force=1` skips its "server full" login block. |
+| donationreceipt | Sends its HTML thank-you mail on donation errors as well as successes, to the posted `payer_email`, with unescaped name fields in the body. |
 
 ## 3. Any logged-in player can run code, inject SQL or reach staff powers
 
@@ -48,6 +51,15 @@ These run when someone requests them directly, with no login. Do not copy this r
 | clanwar, disaster, serverbalance, massmail, marriageconvert, mailaspetition, sitefaq, rsequip | Staff actions with no permission check: start/end clan wars, mail every account, run data conversions, file petitions as others, rewrite FAQs (stored XSS), delete or move anyone's items. |
 | clanmoderate, clanvault, clanforge, dwellings, dwinns, dwitems, house, houseloungekeys, jewmod, jailinator, deputymoderator, bloodbank, pointstransfer, easterbank, elvinbank, dartpotion, deckofmanythings, dianfall, hojsrest, masons, lostruins, mysticalshop, petshop, playergames, prankstore, ruinworld2, springsoul, streetpham, sweets, newnews | Form fields go into SQL unescaped: SQL injection by the players who can reach the form. |
 | doppleganger, letteropener, jobs, perws, statuegallery, bbcodes | Player-written text shown as raw HTML to staff or other players (stored XSS). |
+| bingobook, mailarchive, commentary_download (1.x_modules archive) | Nav check turned off and URL or form values go into SQL: SQL injection by any player. bingobook can delete other players' entries and reflects `ac` into the page (XSS); mailarchive's category change has no owner check; commentary_download lets a player download any chat section, clan and staff rooms included, as a PDF. |
+| mail_download, readmail | Posted message ids go into `messageid IN (…)` unescaped (SQL injection); mail_download also lets any player download anyone's mail. |
+| greatlibrary, loveshack, pqgiftshop, maillimiter, assassins, bingobook_addon, invitationzones, hofbattlearena (1.x_modules archive) | Form fields go into SQL unescaped: SQL injection by the players who can reach the form. greatlibrary's quote handling leaves backslashes, so any book writer can break out of its INSERT. |
+| tableinsertfromcsv | Its CSV "URL" is read with `file()`, so a local path such as `dbconnect.php` works, and the module prints what it read (database login). Needs Edit Users or its access pref, but the run page does not re-check access. |
+| crimsonleaf | Picks a PvP target itself and jumps to `pvp.php?op=fight`, skipping core's target checks (online, protection, level range). |
+| npcchat | With `/npc` on, any player can post under any name and make staff see another account as the author. |
+| visalogin | The visa check only runs when its hidden field is posted, so leaving it out skips the check. |
+| copy_testserver | No superuser check: any player can trigger writes to the test database. Its source had a commented-out MySQL root password, removed from this repo's copy. |
+| alteredcharlist | Calls `system()` to append to `/var/log/naruto/Onlineplayers.log` every time the online list is built. |
 
 Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
 
@@ -58,6 +70,8 @@ Negative or fractional amounts typed into forms: bazaar, hiddenchest, den, darkd
 Prices taken from hidden form fields: additionalrooms, basicitemshop, parkprizes, giftshoppe (original set).
 
 Unchecked or broken sales and rewards: magicarena (sell items you don't own), jewmod (unlimited item copies), storage (duplicates items), petshop (sell pays twice), mysterygems (everything free), cirrhosis, revive and scrollofescape (free), ornament and turkey (pay 300–500x the fee), tell and mysticsea (multiply carried gold), trading (gem arbitrage), cookiejar, pitofdoom and wellenutorf (real donation points from free events), specialtypaladin (repeatable 100-point refund), samurai (free level), temporal (free resurrection), torshop (unlimited forest fights), townfinance (leader can drain the treasury), jailbreak (jailed players drain everyone's bank gold daily).
+
+From the 1.x_modules archive: xmasshoppe (prices from hidden fields, zero or negative pays you; recipient and note also go into SQL unescaped), assassins (posted `acctid|gold|gems` trusted, so a bounty can cost nothing or pay out), kg_reset (saves any posted bloodline allocation without the confirm page's checks), training_bleach (saves any posted specialty), waffenvonyueki (charges 1 gold per weapon), treasure (keys never used up), trickortreathh and wc_trickortreat (no daily limit), snowball (daily limit never counts; unlimited system mail), clanmail (gold not re-checked), santaneji (large one-time gifts), specialtysystem_kekkei_genkai_rinnegan (summon gets 65x the player's HP).
 
 Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, burg/castle, rainbowquest, garrisons, forestcorpse.
 
@@ -77,11 +91,17 @@ Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, 
 | dagnpc, violetnpc, villageevents | Create real, loginable NPC accounts with high stats. |
 | advertisingtracker | Archives password hashes, emails and IPs into its own table. |
 | dppaypal | PayPal recipient and notify URL are hard-coded to the original developers. |
+| specialtygeneric, specialtyMedNinjutsu, specialtyGenjutsu, specialtyNinjutsu, specialtyTaijutsu (1.x_modules archive) | Same specialty-code problems: they reuse core codes (`DA`, `MP`, `TS`), and install or uninstall rewrites or clears other specialties' players. specialtyTaijutsu's install would drop the `thievery` column. |
+| zombie | The automatic cure at new day also takes 3000 gold and 3 gems, so infected players go negative. |
+| npcchat | Uninstall deletes all NPC chat rows from commentary. |
+| callneji, serverdisclaimer, google_analytics | Hard-coded to Shinobi Legends: callneji's staff mail goes to the original author's address by default, serverdisclaimer contains the original owner's postal address, google_analytics has its tracker ID. Change them before use. |
 
 ## 6. Modules that break the whole site on current PHP
 
-These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
+These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). From the 1.x_modules archive: invitationzones and mailarchive both declare `mailarchive_uninstall()`, so with both present any page that loads the two (the module manager, for one) stops with a fatal error; commentary_download loads `fpdf/fpdf.php` (not included) on every page with a comment box; sutitles does not parse (an unclosed brace); uninstalling the Kekkei Genkai specialtysystem add-ons is fatal (misnamed uninstall functions). Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
 
 ## Files left out of the import
 
 `racecentaur`'s download contained an unrelated text file with an old DragonPrime FTP login. It was not added to this repo.
+
+`copy_testserver` (1.x_modules archive) had a MySQL root password in a commented-out line. The value was replaced with `REMOVED`; the rest of the file is as published.
