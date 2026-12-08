@@ -1,6 +1,6 @@
 # Security and data-damage summary
 
-This page collects the most serious problems found while documenting the modules in this repo. Each module's own page (`docs/modules/<module>.md`) has the details under **Notes**. These are third-party modules written for PHP 5-era servers; none of them has been patched here.
+This page collects the most serious problems found while documenting the modules in this repo. Each module's own page (`docs/modules/<module>.md`) has the details under **Notes**. These are third-party modules written for PHP 5-era servers; none of them has been patched here. The Improbable Island modules in `improbable-island/` have their own list in [improbable-island/docs/SECURITY.md](../improbable-island/docs/SECURITY.md).
 
 How findings were judged:
 
@@ -37,6 +37,10 @@ These run when someone requests them directly, with no login. Do not copy this r
 | bblock | Mails the admin on every reload of an anonymous page; may ban all logged-out visitors once any permanent ban exists. |
 | forgottenpasswordblocker | `r` from the URL goes unescaped into `WHERE login='…'` on the account-creation page, which anyone can open (SQL injection). Posting `force=1` skips its "server full" login block. |
 | donationreceipt | Sends its HTML thank-you mail on donation errors as well as successes, to the posted `payer_email`, with unescaped name fields in the body. |
+| faq (lotbd-modules) | Allows anonymous access and skips the nav check, then runs `$op($subOp)` with both values from the URL: anyone can call any PHP function on the server, `system()` included (remote code execution). Do not install. |
+| blog (lotgd_1.x) | Allows anonymous access, so logged-out visitors can delete any post (`op=del&id=N`) or overwrite any post with HTML (stored XSS); URL and form values go into SQL unescaped. |
+| api (lotbd-modules) | Every function registered through its `api` hook (jQueryCommentary and ngchat here) can be called anonymously with any arguments; each has to do its own login checks. |
+| superuserList (lotbd-modules) | Lists chosen staff members' email addresses on a page of the anonymous `faq` module. |
 
 ## 3. Any logged-in player can run code, inject SQL or reach staff powers
 
@@ -60,6 +64,17 @@ These run when someone requests them directly, with no login. Do not copy this r
 | visalogin | The visa check only runs when its hidden field is posted, so leaving it out skips the check. |
 | copy_testserver | No superuser check: any player can trigger writes to the test database. Its source had a commented-out MySQL root password, removed from this repo's copy. |
 | alteredcharlist | Calls `system()` to append to `/var/log/naruto/Onlineplayers.log` every time the online list is built. |
+| settings (lotbd-modules) | Saves posted fields into the serialized `prefs` and writes them with `SET prefs='$prefs'` unescaped: SQL injection on the player's own account row, so a player can set any column, `superuser` included. Posted keys containing `__user` or `__check` set any module's pref. |
+| mail (lotbd-modules) | Skips the nav check and calls `"mail" . ucfirst(op)`, so any player can run other `mail*` functions (`op=_uninstall` deletes the Post Master account). Replying needs no conversation membership and puts the posted subject into SQL unescaped (SQL injection, stored XSS); `op=title` renames any conversation. |
+| shortbio (dragonprime_lotgd.de) | Skips the nav check and puts a non-numeric `char` value into `WHERE login='$char'`: SQL injection by any player. |
+| eq (smok) | Posted item, stone and price go into SQL unescaped; the upgrade never checks that the player owns the item or stone. |
+| sociallinks | Profile names and the Mastodon/Website URLs go into links and form values unescaped: stored XSS on bio pages, `javascript:` links included. |
+| switch (lotbd-modules) | Switching into a linked account skips the normal login, ban check included; the link form allows unlimited password guesses against other accounts. |
+| mpdf_downloader (lotgd_avanae) | Exports posted mail ids without an owner check, and any chat section with any line count: any player can download other players' mail and staff rooms. |
+| jQueryCommentary (lotbd-modules) | Takes the target section from POST, so a player can post into any section (grotto included) and edit system comments; its superuser checks let any flag pass. |
+| juniormoderator | Posted `commentid` goes into SQL unescaped (SQL injection by junior moderators) and any comment can be deleted, not only the public areas shown. |
+| store | Fetches its catalogue over plain HTTP from lotgd.net, runs `unserialize()` on it and prints the item HTML raw. |
+| smallcaptcha_111 | The answer is not kept on the server; the check only compares two posted fields, so a bot can always pass. |
 
 Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
 
@@ -72,6 +87,8 @@ Prices taken from hidden form fields: additionalrooms, basicitemshop, parkprizes
 Unchecked or broken sales and rewards: magicarena (sell items you don't own), jewmod (unlimited item copies), storage (duplicates items), petshop (sell pays twice), mysterygems (everything free), cirrhosis, revive and scrollofescape (free), ornament and turkey (pay 300–500x the fee), tell and mysticsea (multiply carried gold), trading (gem arbitrage), cookiejar, pitofdoom and wellenutorf (real donation points from free events), specialtypaladin (repeatable 100-point refund), samurai (free level), temporal (free resurrection), torshop (unlimited forest fights), townfinance (leader can drain the treasury), jailbreak (jailed players drain everyone's bank gold daily).
 
 From the 1.x_modules archive: xmasshoppe (prices from hidden fields, zero or negative pays you; recipient and note also go into SQL unescaped), assassins (posted `acctid|gold|gems` trusted, so a bounty can cost nothing or pay out), kg_reset (saves any posted bloodline allocation without the confirm page's checks), training_bleach (saves any posted specialty), waffenvonyueki (charges 1 gold per weapon), treasure (keys never used up), trickortreathh and wc_trickortreat (no daily limit), snowball (daily limit never counts; unlimited system mail), clanmail (gold not re-checked), santaneji (large one-time gifts), specialtysystem_kekkei_genkai_rinnegan (summon gets 65x the player's HP).
+
+From the other lotgd-archivist repos: eq (negative stone prices move gold between characters), item_bottle_water (skips the nav check and never checks for a bottle: unlimited stamina), grand_exchange (the buyer pays even when the item cannot be added), lodgetattoos (Purple Dragon gold bonus is +95% instead of +5%).
 
 Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, burg/castle, rainbowquest, garrisons, forestcorpse.
 
@@ -94,11 +111,12 @@ Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, 
 | specialtygeneric, specialtyMedNinjutsu, specialtyGenjutsu, specialtyNinjutsu, specialtyTaijutsu (1.x_modules archive) | Same specialty-code problems: they reuse core codes (`DA`, `MP`, `TS`), and install or uninstall rewrites or clears other specialties' players. specialtyTaijutsu's install would drop the `thievery` column. |
 | zombie | The automatic cure at new day also takes 3000 gold and 3 gems, so infected players go negative. |
 | npcchat | Uninstall deletes all NPC chat rows from commentary. |
+| coinPouch (lotbd-modules) | Cuts every player's carried gold down to the pouch size (100 by default) on every page view. |
 | callneji, serverdisclaimer, google_analytics | Hard-coded to Shinobi Legends: callneji's staff mail goes to the original author's address by default, serverdisclaimer contains the original owner's postal address, google_analytics has its tracker ID. Change them before use. |
 
 ## 6. Modules that break the whole site on current PHP
 
-These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). From the 1.x_modules archive: invitationzones and mailarchive both declare `mailarchive_uninstall()`, so with both present any page that loads the two (the module manager, for one) stops with a fatal error; commentary_download loads `fpdf/fpdf.php` (not included) on every page with a comment box; sutitles does not parse (an unclosed brace); uninstalling the Kekkei Genkai specialtysystem add-ons is fatal (misnamed uninstall functions). Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
+These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). From the 1.x_modules archive: invitationzones and mailarchive both declare `mailarchive_uninstall()`, so with both present any page that loads the two (the module manager, for one) stops with a fatal error; commentary_download loads `fpdf/fpdf.php` (not included) on every page with a comment box; sutitles does not parse (an unclosed brace); uninstalling the Kekkei Genkai specialtysystem add-ons is fatal (misnamed uninstall functions). From the other lotgd-archivist repos: TemplateModule, chatcolor and mcmacs do not parse, and uninstalling specialtysystem_air can stop with "cannot redeclare `specialtysystem_uninstall`". Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
 
 ## Files left out of the import
 
