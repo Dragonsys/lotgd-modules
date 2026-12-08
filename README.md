@@ -1,6 +1,6 @@
 # lotgd-modules
 
-A collection of 1,769 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades and converted copies for Legend of the Green Dragon Resurrection.
+A collection of 1,790 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades and converted copies for Legend of the Green Dragon Resurrection.
 
 The LotGD game code itself, every released version from 0.9.0 to 1.2.7 DragonPrime Edition, is archived at https://github.com/Dragonsys/lotgd-archive.
 
@@ -19,6 +19,7 @@ The LotGD game code itself, every released version from 0.9.0 to 1.2.7 DragonPri
 - 1,267 community modules from dragonprime-reborn.ca.
 - 236 modules from the [lotgd-archivist/1.x_modules](https://github.com/lotgd-archivist/1.x_modules) archive, mostly from the Shinobi Legends server.
 - 79 modules from other [lotgd-archivist](https://github.com/lotgd-archivist) repositories: lotgd_1.x, lotbd-modules (Legend of the Blue Dragon), lotgd_avanae, smok, dragonprime_lotgd.de, logd_modules and a few single-module repos.
+- 21 modules from [NB-Core/modules](https://github.com/NB-Core/modules), the module collection for the "+nb" core edition, and from the old DragonPrime downloads kept in that repo.
 - 180 Improbable Island modules from [lotgd-archivist/Improbable-Island](https://github.com/lotgd-archivist/Improbable-Island), in `improbable-island/`.
 
 Each module's doc page names where it came from.
