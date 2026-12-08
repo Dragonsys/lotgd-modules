@@ -5,9 +5,9 @@ function lockdown_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lockdown",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lockdown/lockdown.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Places a user in the Graveyard, if they try to access the village, a person's bio or the Grotto. Made to have fun with Brendan.",
 		"prefs"=>array(

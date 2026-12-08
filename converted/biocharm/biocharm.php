@@ -5,7 +5,8 @@ function biocharm_getmoduleinfo() {
 	$info = array (
 		"name" => "Display charm in Bio",
 		"author" => "moi<br>Converted by Eric Baugh",
-		"version" => "2.0",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/biocharm/biocharm.zip",
 		"category" => "Moi",
 	);
 	return $info;

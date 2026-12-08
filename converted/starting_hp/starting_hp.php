@@ -5,10 +5,10 @@ require_once("lib/http.php");
 function starting_hp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Starting HP",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Gary Hartzell, Special Thanks to Dave S and Shadow Raven<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-"download"=>"",
+"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/starting_hp/starting_hp.zip",
 "settings"=>array(
 	"perdk"=>"What is the max amount of HP a player can start with (per dk)?,int|-1",
 	"set to -1 for no limit,note",

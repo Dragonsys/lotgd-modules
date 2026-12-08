@@ -4,7 +4,7 @@ function turns_getmoduleinfo(){
 	$info = array(
 		"name"=>"Carry over turns",
 		"author"=>"`%kickme`0<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/turns/turns.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/kickme/",
 		"settings"=>array(
 			"Carry over turns - settings,title",
@@ -15,7 +15,7 @@ function turns_getmoduleinfo(){
 			"turns"=>"Should be zero,int|0"
 			),
 		"category"=>"General",
-		"version"=>"2.0.0"
+		"version"=>"2.0.1"
 		);
 	return $info;
 }

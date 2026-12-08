@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addimages_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add Images",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addimages/addimages.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"settings"=>array(
 			"Add Images Module Settings,title",

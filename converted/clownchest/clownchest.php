@@ -13,9 +13,9 @@ function clownchest_getmoduleinfo(){
 	$info = array(
 		"name"=>"Magic Clown Chest",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clownchest/clownchest.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"Magic Clown Chest Settings,title",

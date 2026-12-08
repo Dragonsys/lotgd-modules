@@ -5,9 +5,9 @@ function madshepherd_getmoduleinfo(){
 	$info = array(
 		'name'       => 'Mad Shepherd',
 		'author'     => 'Nevhiliel aka Harthas<br>Converted by Eric Baugh',
-		'version'    => '2.0',
+		'version'    => '2.0.1',
 		'category'   => 'Forest Specials',
-		'download'   => '',
+		'download'   => 'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/madshepherd/madshepherd.zip',
 		'vertextloc' => 'http://harthas.aufserver1.hieriminternet.de/lotgddownloads/madshepherd/',
 		'settings'   => array(
 			'Mad Shepherd,title',

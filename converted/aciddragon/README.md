@@ -1,6 +1,6 @@
 # Acid Dragon
 
-`aciddragon.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL
+`aciddragon.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -12,11 +12,11 @@ dragon kills have a limit of 0.
 
 ## Installing on Resurrection
 1. Copy `aciddragon.php` and the `aciddragon/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `aciddragon` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `aciddragon` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'aciddragon'` to `resurrection_bundled_modules()` and
-   `'aciddragon' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'aciddragon' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -29,6 +29,7 @@ dragon kills have a limit of 0.
 
 ## Changes from the original
 - Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/aciddragon/aciddragon.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 - Cast the three settings to integers where they are used in arithmetic and comparisons (a blank setting would be a
   TypeError in PHP 8), and the charm loss to an integer (it came from `ceil()`, a float).

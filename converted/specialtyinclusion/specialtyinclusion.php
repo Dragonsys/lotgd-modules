@@ -5,9 +5,9 @@ function specialtyinclusion_getmoduleinfo(){
 		"name"=>"Specialtyinclusion for v1.11",
 		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
 		"description"=>"Includes usage and skill points in the main user editor view.",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/specialtyinclusion/specialtyinclusion.zip",
 	);
 	return $info;
 }

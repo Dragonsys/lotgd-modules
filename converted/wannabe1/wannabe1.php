@@ -8,10 +8,10 @@ Written by Robert of MaddRio dot com
 function wannabe1_getmoduleinfo(){
 	$info = array(
 	"name"=>"Wannabe Knight 1",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/wannabe1/wannabe1.zip",
 	);
 	return $info;
 }

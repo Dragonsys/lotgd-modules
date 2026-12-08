@@ -1,6 +1,6 @@
 # mysteriousfighter
 
-`mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ThriceBornPhoenix
+`mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** ThriceBornPhoenix
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -13,11 +13,11 @@ runs past and nothing happens.
 
 ## Installing on Resurrection
 1. Copy `mysteriousfighter.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mysteriousfighter` 1.0 is on the
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mysteriousfighter` 1.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On
    Resurrection itself, which installs only its bundled modules, add `'mysteriousfighter'` to
-   `resurrection_bundled_modules()` and `'mysteriousfighter' => '1.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'mysteriousfighter' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so
    add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
@@ -27,6 +27,7 @@ None.
 
 ## Changes from the original
 - Version raised from 0.85 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mysteriousfighter/mysteriousfighter.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard; dropped the closing `?>`.
 - The experience bonus (x1.04) and the halved hitpoints are rounded to integers (they were floats; 1.1.2's MySQL
   rounded them when saving, which is what the rounding now does).

@@ -4,9 +4,9 @@ function age_getmoduleinfo(){
 	$info = array(
 		"name"=>"Age",
 		"author"=>"Lurch<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/age/age.zip",
 		"prefs"=>array(
 			"Age Display Preferences,title",
 			"showspec"=>"Do you wish for Age to be displayed,bool|1",

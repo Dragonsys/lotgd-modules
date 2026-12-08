@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function aboutyou_getmoduleinfo(){
 	$info = array(
 		"name"=>"About Your Site",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/aboutyou/aboutyou.zip",
 		"settings"=>array(
 			"About You,title",
 			"addnav1"=>"What is the Nav heading for 1st link,text|",

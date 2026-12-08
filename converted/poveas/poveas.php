@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function poveas_getmoduleinfo(){
 	$info = array(
 	"name"=>"Poveas's Pheasant Hunt",
-	"version"=>"4.0",
+	"version"=>"4.0.1",
 	"author"=>"Reznarth, `3Updates by Lonny Luberts`0<br>Converted by Eric Baugh",
 	"category"=>"Forest",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/poveas/poveas.zip",
 	"vertxtloc"=>"http://www.pqcomp.com/",
 	"settings"=>array(
 	"Poveas Settings,title",

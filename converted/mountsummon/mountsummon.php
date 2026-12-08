@@ -9,11 +9,11 @@ function mountsummon_getmoduleinfo()
 	$info = array
 		(
 		"name"=>"Mount Summoning",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"description"=>"This module grants the user the power to switch his mount buff on/off at the healer",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mountsummon/mountsummon.zip",
 		);
 	return $info;
 }

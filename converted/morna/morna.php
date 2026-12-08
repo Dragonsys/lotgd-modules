@@ -4,9 +4,9 @@ function morna_getmoduleinfo(){
 	$info = array(
 		"name"=>"Morna, a Sandeman W'woman",
 		"author"=>"Coding by Silverfox, text & Sandeman race by Ann Wilson<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/morna/morna.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/ladymari/",
 		"prefs"=>array(
 			)

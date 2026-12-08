@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gardensounds_getmoduleinfo(){
 	$info = array(
 		"name"=>"Garden Sounds",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"WebPixie<br>Converted by Eric Baugh",
 		"category"=>"Garden",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardensounds/gardensounds.zip",
 		"settings"=>array(
 			"Garden Sounds Settings,title",
 			"howoften"=>"Whats the chance to see the garden actions?,int|30"

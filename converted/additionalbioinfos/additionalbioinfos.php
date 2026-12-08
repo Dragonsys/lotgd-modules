@@ -8,10 +8,10 @@ function additionalbioinfos_getmoduleinfo(){
 	$info = array(
 	    "name"=>"Additional Bioinfos",
 		"description"=>"This module offers more text to add to your bioinfos... in an extra box of course",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/additionalbioinfos/additionalbioinfos.zip",
 		"settings"=>array(
 		"Additional Bioinformations - Settings,title",
 		"Note: This restrictions can be up to 65000 Chars,note",

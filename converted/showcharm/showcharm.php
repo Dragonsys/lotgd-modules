@@ -28,9 +28,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function showcharm_getmoduleinfo(){
 	$info = array(
 		"name"=>"Charm Display",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/showcharm/showcharm.zip",
 		"category"=>"Stat Display"
 	);
 	return $info;

@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function ravenswoop_getmoduleinfo(){
      $info = array(
           "name"=>"Raven Swoop",
-          "version"=>"2.0",
+          "version"=>"2.0.1",
           "author"=>"`2Robert`0<br>Converted by Eric Baugh",
           "category"=>"Forest Specials",
-          "download"=>"",
+          "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ravenswoop/ravenswoop.zip",
           );
      return $info;
 }

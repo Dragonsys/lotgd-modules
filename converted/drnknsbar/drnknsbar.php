@@ -10,10 +10,10 @@ function drnknsbar_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"Drunkness Bar",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Death Dragon`2, bug fixed by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/drnknsbar/drnknsbar.zip",
 		// No "requires" entry: on Resurrection 1.1.0 a module with requirements that is loaded on the dragon point page
 		// (this one is, through charstats) stops the new day after a dragon kill (see README). The drinks module is
 		// bundled; without it the bar simply reads Sober.

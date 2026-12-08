@@ -5,7 +5,8 @@ function bio_laston_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bio: Last On",
 		"author"=>"Chris Vorndran, `6Idea: `2Robert`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bio_laston/bio_laston.zip",
 		"category"=>"General",
 	);
 	return $info;

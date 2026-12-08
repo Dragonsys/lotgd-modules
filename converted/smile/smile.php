@@ -10,10 +10,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function smile_getmoduleinfo(){
    $info = array(
     "name"=>"Guiniveres Smile",
-    "version"=>"2.0",
+    "version"=>"2.0.1",
     "author"=>"`2Robert `7- Converted By: Arune`0<br>Converted by Eric Baugh",
     "category"=>"Forest Specials",
-    "download"=>"",
+    "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/smile/smile.zip",
     "settings"=>array(
 	"Guiniveres Smile Settings,title",
 	"who"=>"Name of person - must be Female!,|`!Lady Guinivere",

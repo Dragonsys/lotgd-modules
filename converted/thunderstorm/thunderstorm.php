@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function thunderstorm_getmoduleinfo(){
 	$info = array(
 	"name"=>"Thunder Storm",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/thunderstorm/thunderstorm.zip",
 	"settings"=>array(
 		"Thunder Storm Settings,title",
 		"minloss"=>"Minimum turns to lose if catch a cold,range,1,10,1|1",

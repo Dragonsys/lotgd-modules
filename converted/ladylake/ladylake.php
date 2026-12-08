@@ -48,10 +48,10 @@ ss********************************************ss************/
 function ladylake_getmoduleinfo(){
 	$info = array(
 		"name"=>"LadyLake",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Excalibur & Strider of OGSI / Legendgard<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",	
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ladylake/ladylake.zip",	
 	);
 	return $info;
 }

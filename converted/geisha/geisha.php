@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function geisha_getmoduleinfo(){
 	$info = array(
 	"name"=>"Geisha Girls",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`6Harry B and Kenny Chu`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/geisha/geisha.zip",
 	"settings"=>array(
 	"Geisha Girls Settings,title",
 	"mingold"=>"Minimum gold (multiplied by level),range,100,500,1|100",

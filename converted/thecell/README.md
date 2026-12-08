@@ -1,6 +1,6 @@
 # The Cell
 
-`thecell.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`thecell.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -14,11 +14,11 @@ popup instead. The player's location is saved and blanked while in the room and 
 ## Installing on Resurrection
 1. Copy `thecell.php` into the game's `modules/` folder, and `lib/thecell.php` into `modules/lib/` (the original keeps
    its page code there; the layout is kept).
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `thecell` 3.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `thecell` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'thecell'` to `resurrection_bundled_modules()` and
-   `'thecell' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'thecell' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 4. Give each moderator access by setting their "Admin/Moderator Cell Access" preference in Accounts.
@@ -35,6 +35,7 @@ None.
 
 ## Changes from the original
 - Version raised from 2.1 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/thecell/thecell.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard to both PHP files and removed their closing `?>`.
 - **Every change is a POST.** 1.1.2 changed the cell on GET: loading the page entered the room, and "Let Out", the
   search result names, "Return to the Village" and "Return to the Grotto" were links. They are now buttons in forms

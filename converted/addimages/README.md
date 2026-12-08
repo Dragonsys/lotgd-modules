@@ -1,6 +1,6 @@
 # Add Images
 
-`addimages.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
+`addimages.php` · **Category:** PQcomp · **Version:** 2.0.1 · **Author:** Lonny Luberts
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -15,11 +15,11 @@ preferences. No images are included: you supply your own.
 2. Put your own GIFs in the game's `images/` folder, named `village-desc`, `dragonkill`, `forestsearch`, `gardens`,
    `graveyard`, `gypsy`, `inn-desc`, `lodge`, `newday`, `rock` and `stables-desc`, each with a `...drunk.gif`
    variant (for example `gardens.gif` and `gardensdrunk.gif`).
-3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `addimages` 2.0 is on the game's
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `addimages` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'addimages'` to `resurrection_bundled_modules()` and
-   `'addimages' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'addimages' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page and its Not installed list, install the module, then activate it, and turn on
    the places you have images for.
@@ -36,6 +36,7 @@ preferences. No images are included: you supply your own.
 
 ## Changes from the original
 - Version raised from 1.13 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addimages/addimages.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard.
 - Removed the closing `?>` at the end of the file.
 - **Bug fix that changes what the module does:** the on/off check used the hook name as the setting name, so the

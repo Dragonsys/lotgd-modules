@@ -1,6 +1,6 @@
 # Find Vial
 
-`findvial.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Ozental Gimwald
+`findvial.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Ozental Gimwald
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -11,11 +11,11 @@ gem, experience); examining it depends on the player's race (Dwarf, Elf, Human o
 
 ## Installing on Resurrection
 1. Copy `findvial.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `findvial` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `findvial` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'findvial'` to `resurrection_bundled_modules()` and
-   `'findvial' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'findvial' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -24,6 +24,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.4 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/findvial/findvial.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`; line endings normalised to LF.
 - The hitpoints lost or gained by quaffing are cast to integers (`round()` returns a float).
 - **Behaviour change (bug fix):** the "kick it away, find a gem" outcome did not clear the event, so the player was

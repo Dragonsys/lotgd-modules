@@ -5,9 +5,9 @@ function hiddenplayers_getmoduleinfo(){
     $info = array(
         "name"=>"Hidden Players",
         "author"=>"Sixf00t4 - edit from XChrisX's onlinelist<br>Converted by Eric Baugh",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "category"=>"Administrative",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/hiddenplayers/hiddenplayers.zip",
         "vertxtloc"=>"http://dragonprime.net/users/sixf00t4/",
         "allowanonymous" => 1,
         "prefs"=>array(

@@ -27,10 +27,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forestheal_getmoduleinfo(){
 	$info = array(
 		"name"=>"Random Forest Healer",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestheal/forestheal.zip",
 		"settings"=>array(
 			"Forest Healer Event Settings,title",
                         "percenthurt"=>"Chance to get hurt,range,0,100,1|10"

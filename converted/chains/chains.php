@@ -12,10 +12,10 @@ by Gary M. Hartzell
 function chains_getmoduleinfo(){
 	$info = array (
 		"name"=>"Chains from the Shades",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Gary Hartzell<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/chains/chains.zip",
 		"settings"=>array(
 			"chance"=>"Percentage chance that a player will be resurrected in chains,range,0,100,5|25",
 			"roundsinchains"=>"How many rounds will the chains last?,int"

@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function distress_getmoduleinfo(){
 	$info = array(
 		"name"=>"Damsel In Distress",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Joe Naylor and Matt Clift<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/distress/distress.zip",
 	);
 	return $info;
 }

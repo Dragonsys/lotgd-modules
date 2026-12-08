@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function tablet_getmoduleinfo(){
 	$info = array(
 	"name"=>"the Tablet",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tablet/tablet.zip",
 	"settings"=>array(
 		"the Table Settings,title",
 		"village"=>"What is the name of city the tablet is dedicated to?,string|".getsetting("villagename", LOCATION_FIELDS)

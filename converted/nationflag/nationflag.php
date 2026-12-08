@@ -5,8 +5,8 @@ function nationflag_getmoduleinfo(){
 		"name"=>"National Flags",
 		"author"=>"Chris Vorndran, `6Idea: `2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/nationflag/nationflag.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"National Flags - Settings,title",

@@ -4,9 +4,9 @@ function donatorkills_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donator Kills",
 		"author"=>"Maynard Price<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/donatorkills/donatorkills.zip",
 		"description"=>"Adds donator points when you kill a monster",
 		"settings"=>array(
 			"donatorkills Settings,title",

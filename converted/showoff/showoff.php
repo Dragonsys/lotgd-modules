@@ -5,9 +5,9 @@ function showoff_getmoduleinfo(){
 		$info = array(
 			"name"=>"Showing Off",
 			"author"=>"Steve McCorry<br>Converted by Eric Baugh",
-			"version"=>"1.0",
+			"version"=>"1.0.1",
 			"category"=>"Forest Specials",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/showoff/showoff.zip",
 			"settings"=>array(
 			"Showing Off Settings,title",
 				"charm"=>"How much charm does a player get for showing off?,int|5",

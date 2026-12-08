@@ -9,10 +9,10 @@ function faq_addown_getmoduleinfo()
 	$info = array(
 		"name"=>"FAQ - Add Your Own",
 		"description"=>"Add your own questions and answers without having to edit any files.",
-		"version"=>"1.0.0", 
+		"version"=>"1.0.1", 
 		"author"=>"`@MarcTheSlayer`2, written for Sara`0<br>Converted by Eric Baugh",
 		"category"=>"FAQ",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/faq_addown/faq_addown.zip",
 		"allowanonymous"=>TRUE,
 		"override_forced_nav"=>TRUE,
 		"settings"=>array(

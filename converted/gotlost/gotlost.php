@@ -4,11 +4,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gotlost_getmoduleinfo(){
         $info = array(
                 "name"=>"Getting Lost",
-                "version"=>"2.0",
+                "version"=>"2.0.1",
                 "author"=>"Kevin Hatfield - Arune<br>Converted by Eric Baugh",
                 "category"=>"Forest Specials",
 				"vertxtloc"=>"http://www.dragonprime.net/users/khatfield/",
-				"download"=>"",
+				"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gotlost/gotlost.zip",
 );
         return $info;
 }

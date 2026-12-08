@@ -4,7 +4,8 @@ function mana_getmoduleinfo(){
 	$info = array(
 		"name" => "Mana Core",
 		"author" => "`4Thanatos`0<br>Converted by Eric Baugh",
-		"version" => "2.0",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mana/mana.zip",
 		"category" => "Specialties",
 		"settings"=>array(
       "reqlevels"=>"User must Gain X levels to get an extra mana point?,int|10",

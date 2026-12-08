@@ -4,7 +4,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function entwoods_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ent Grove",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/entwoods/entwoods.zip",
 		"author"=>" John McNally,based on Trollbridge by`%Sneakabout`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 

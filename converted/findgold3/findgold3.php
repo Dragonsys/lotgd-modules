@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findgold3_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Gold III",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Robert, `7based on Eric Stevens Findgold`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/findgold3/findgold3.zip",
 		"settings"=>array(
 			"Find Gold III - forest event Settings,title",
 			"mingold"=>"Minimum gold to find (multiplied by level),range,0,50,1|10",

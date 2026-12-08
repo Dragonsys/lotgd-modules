@@ -1,6 +1,6 @@
 # Clan News
 
-`clannews.php` · **Category:** Clan · **Version:** 1.0 · **Author:** dying
+`clannews.php` · **Category:** Clan · **Version:** 1.0.1 · **Author:** dying
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -10,11 +10,11 @@ player's clan, under "Recent News for <clan>", translated the same way as the da
 
 ## Installing on Resurrection
 1. Copy `clannews.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clannews` 1.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clannews` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'clannews'` to `resurrection_bundled_modules()` and
-   `'clannews' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'clannews' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -25,6 +25,7 @@ player's clan, under "Recent News for <clan>", translated the same way as the da
 
 ## Changes from the original
 - Version raised from 0.1 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clannews/clannews.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard.
 - Dropped the closing `?>` at the end of the file.
 - The news query now binds the clan id and the limit as parameters (`?`) instead of concatenating them into the SQL;

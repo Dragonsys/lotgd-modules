@@ -12,9 +12,9 @@ function weather_getmoduleinfo(){
 	$info = array(
 		"name"=>"Weather",
 		"author"=>"`4Talisman`0<br>Converted by Eric Baugh",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/weather/weather.zip",
 		"settings"=>array(
 			"Normal Weather Settings,title",
 			"wxreport"=>"Village weather message|`n`&Today's weather is expected to be `^%s`&.`n",

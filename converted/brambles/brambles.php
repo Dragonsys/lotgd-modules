@@ -35,10 +35,10 @@ Next Version Notes (Strider)
 function brambles_getmoduleinfo(){
 	$info = array(
 		"name"=>"Brambles",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"LoneStrider of Legendgard<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/brambles/brambles.zip",
 	);
 	return $info;
 }

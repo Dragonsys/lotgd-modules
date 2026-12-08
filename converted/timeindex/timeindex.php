@@ -5,9 +5,9 @@ function timeindex_getmoduleinfo(){
 	$info = array(
 		"name"=>"Date Display on Index",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/timeindex/timeindex.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module displays the current date on the Index Page. Selectable Color.",
 		"settings"=>array(

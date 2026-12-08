@@ -16,8 +16,8 @@ function unclean_getmoduleinfo()
 		"name"=>"Unclean Commentary Tracker",
 		"category"=>"Administrative",
 		"author"=>"dying<br>Converted by Eric Baugh",
-		"version"=> "1.0",
-		"download"=>"",
+		"version"=> "1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/unclean/unclean.zip",
 		"settings"=> array(
 			"Unclean Commentary Settings, title",
 			"hidenav"=>"Hide nav to clear most recent comment,bool|0",

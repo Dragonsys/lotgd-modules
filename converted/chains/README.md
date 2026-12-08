@@ -1,6 +1,6 @@
 # Chains from the Shades
 
-`chains.php` · **Category:** General · **Version:** 2.0 · **Author:** Gary Hartzell
+`chains.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Gary Hartzell
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -11,11 +11,11 @@ the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their atta
 
 ## Installing on Resurrection
 1. Copy `chains.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `chains` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `chains` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'chains'` to `resurrection_bundled_modules()` and
-   `'chains' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'chains' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -27,6 +27,7 @@ the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their atta
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/chains/chains.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - `chance` and `roundsinchains` are cast to integers.
 - **Behaviour fix:** Resurrection refuses a buff whose rounds are not -1 or 1 to 100000, and the new day page would

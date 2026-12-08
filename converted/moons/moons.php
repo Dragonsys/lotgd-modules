@@ -8,9 +8,9 @@ function moons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Moons",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/moons/moons.zip",
 		"settings"=>array(
 			"Moon Settings,title",
 			"First Moon,title",

@@ -17,9 +17,9 @@ function autolevel_getmoduleinfo()
 	$info = array(
 		"name"=>"Auto Level Up",
 		"description"=>"Allow players to auto level up in the forest instead of fighting a Master.",
-		"version"=>"2.0.0",
+		"version"=>"2.0.1",
 		"author"=>"`4Thanatos`2, modified by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/autolevel/autolevel.zip",
 		"category"=>"Forest",
 		"settings"=>array(
 			"levellimit"=>"Maximum level that can be gained:,int|15",

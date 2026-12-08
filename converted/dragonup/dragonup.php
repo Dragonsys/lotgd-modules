@@ -12,10 +12,10 @@ function dragonup_getmoduleinfo(){
         $info = array(
                 "name"=>"Dragon PowerUp",
                "author"=>"Kevin Hatfield changes by Oliver Brendel<br>Converted by Eric Baugh",
-                "version"=>"2.0",
+                "version"=>"2.0.1",
                 "category"=>"Dragon",
 				"vertxtloc"=>"http://www.dragonprime.net/users/khatfield/",
-				"download"=>"",
+				"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dragonup/dragonup.zip",
 				"description"=>"Allows the ability to randomize dragon encounters.",
                 "settings"=>array(
                 "Dragon Buff Module Settings,title",

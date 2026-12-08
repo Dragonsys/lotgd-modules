@@ -1,6 +1,6 @@
 # Grotto Logout
 
-`grotto_logout.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`grotto_logout.php` · **Category:** Administrative · **Version:** 1.0.1 · **Author:** MarcTheSlayer
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -13,11 +13,11 @@ get the link; other accounts need the `allow` preference. If an account loses ac
 
 ## Installing on Resurrection
 1. Copy `grotto_logout.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `grotto_logout` 1.0.0 is on the
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `grotto_logout` 1.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On
    Resurrection itself, which installs only its bundled modules, add `'grotto_logout'` to
-   `resurrection_bundled_modules()` and `'grotto_logout' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'grotto_logout' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so
    add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
@@ -34,6 +34,7 @@ get the link; other accounts need the `allow` preference. If an account loses ac
 
 ## Changes from the original
 - Version raised from 0.0.5 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/grotto_logout/grotto_logout.zip>). Nothing else changed from the tested 1.0.0.
 - Added the entry guard and removed the closing `?>`.
 - **Behaviour change (how the logout happens):** Resurrection logs out only by a POST from its own logout form; a GET of
   `login.php?op=logout&grotto=1` shows that form, whose address drops `grotto=1`, so the original link never reached

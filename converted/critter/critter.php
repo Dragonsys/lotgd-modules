@@ -14,7 +14,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function critter_getmoduleinfo(){
 	$info = array(
 		"name"=>"Critter",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/critter/critter.zip",
 		"author"=>"Rowne-Wuff Mastaile<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 	        "settings"=>array(

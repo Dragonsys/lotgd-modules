@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function wishingwell_getmoduleinfo(){
 	$info = array(
 		"name"=>"Wishingwell",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`@DaFish, `7updated by `2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/wishingwell/wishingwell.zip",
 	);
 	return $info;
 }

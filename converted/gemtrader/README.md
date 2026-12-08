@@ -1,6 +1,6 @@
 # The Gem Trader
 
-`gemtrader.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Gary Hartzell
+`gemtrader.php` · **Category:** Village Specials · **Version:** 2.0.1 · **Author:** Gary Hartzell
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -13,11 +13,11 @@ Readme: `gemtrader/gemtrader.txt`.
 
 ## Installing on Resurrection
 1. Copy `gemtrader.php` and the `gemtrader/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gemtrader` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gemtrader` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'gemtrader'` to `resurrection_bundled_modules()` and
-   `'gemtrader' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'gemtrader' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, **save its settings** (see
    Limits), then activate it.
@@ -38,6 +38,7 @@ Readme: `gemtrader/gemtrader.txt`.
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gemtrader/gemtrader.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - Settings and the visit-count pref are cast to integers before comparisons, arithmetic and `e_rand()` (an empty value
   is a TypeError in PHP 8); the offer is stored as an integer.

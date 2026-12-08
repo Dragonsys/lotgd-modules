@@ -1,6 +1,6 @@
 # Core Program Nav Mover
 
-`coremove.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS, idea by bodinxx
+`coremove.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** DaveS, idea by bodinxx
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -12,11 +12,11 @@ under the chosen heading as `<file>.php?1`, so the block does not catch the new 
 
 ## Installing on Resurrection
 1. Copy `coremove.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `coremove` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `coremove` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'coremove'` to `resurrection_bundled_modules()` and
-   `'coremove' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'coremove' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -42,6 +42,7 @@ Each location has an on/off setting (`bool`, default 0) and a destination (`enum
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/coremove/coremove.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - `move1`, `move2` and `move3` defaulted to 1 (City Gates), a value their lists did not offer, so the default did not fit
   its type. Added "1, City Gates" to those three lists. The default destination is unchanged (City Gates); admins can

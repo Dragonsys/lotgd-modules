@@ -9,9 +9,9 @@ function newbstart_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Start",
 		"author"=>"Middleclaw<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/newbstart/newbstart.zip",
 		"description"=>"Gives a bonus to new players.",
 		"prefs"=>$prefs,
     	"settings"=>array(

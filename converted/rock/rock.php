@@ -10,10 +10,10 @@ require_once("lib/villagenav.php");
 function rock_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Strange Rock",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Lurch<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-    	"download"=>"",
+    	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rock/rock.zip",
 	);
 	return $info;
 }

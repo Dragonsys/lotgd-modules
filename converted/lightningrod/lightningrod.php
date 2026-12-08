@@ -7,8 +7,8 @@ function lightningrod_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lightning Rod",
 		"author" => "Lightbringer, tweaked by`!Enderandrew`0<br>Converted by Eric Baugh",
-		"version" => "2.0",
-		"download" => "",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lightningrod/lightningrod.zip",
 		"category"=>"Forest Specials",
 		"vertxtloc"=>"http://dragonprime.net/users/enderwiggin/",
    	);

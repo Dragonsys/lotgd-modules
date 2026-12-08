@@ -7,9 +7,9 @@ Written by Robert of MaddRio dot com
 function violetpond_getmoduleinfo(){
         $info = array(
         "name"=>"Violet Pond",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`2Robert`0<br>Converted by Eric Baugh",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/violetpond/violetpond.zip",
         "category"=>"Forest Specials",
         "settings"=>array(
 		"Violet Pond Settings,title",

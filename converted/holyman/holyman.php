@@ -12,10 +12,10 @@ require_once("lib/http.php");
 function holyman_getmoduleinfo(){
     $info = array(
         "name"=>"Holy Man",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holyman/holyman.zip",
         "settings"=>array(
             "Holy Man - Settings,title",
 			"favourloss"=>"Amount of favour to lose,range,1,30,1|20"

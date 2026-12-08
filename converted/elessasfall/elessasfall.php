@@ -9,9 +9,9 @@ function elessasfall_getmoduleinfo()
  $info = array(
   "name"=>"Elessas Waterfall",
   "author"=>"`@Elessa, technical assistant: `4Oliver Brendel`0<br>Converted by Eric Baugh",
-  "version"=>"2.0",
+  "version"=>"2.0.1",
   "category"=>"Forest Specials",
-  "download"=>"",
+  "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/elessasfall/elessasfall.zip",
   "settings"=>array(
    "Elessas Fall - Preferences, title",
    "This module is gender-sensitive,note",

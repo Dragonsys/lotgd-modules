@@ -36,9 +36,9 @@ function stumble_getmoduleinfo()
          {$info = array(
                   "name"=>"Stumble",
                   "author"=>"Jake Taft (Zanzaras)<br>Converted by Eric Baugh",
-                  "version"=>"2.0",
+                  "version"=>"2.0.1",
                   "category"=>"Forest Specials",
-                  "download"=>"",
+                  "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stumble/stumble.zip",
                   "description"=>"The players trip and, if they survive, find a gem(s).",
                   "vertxtloc"=>"http://www.dragonprime.net/users/Zanzaras/",
                   "settings"=>array("Stumble - Settings,title",

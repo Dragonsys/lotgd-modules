@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function fallensam2_getmoduleinfo(){
 	$info = array(
 	"name"=>"Fallen Samurai II",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`6Harry B and Kenny Chu`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/fallensam2/fallensam2.zip",
 	"settings"=>array(
 	"Fallen Samurai II Settings,title",
 	"mingold"=>"Minimum gold to find (multiplied by level),range,10,300,1|10",

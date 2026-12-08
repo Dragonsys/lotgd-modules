@@ -5,9 +5,9 @@ function pray_getmoduleinfo(){
 	$info = array(
 		"name"=>"Praying to Ramius",
 		"author"=>"Steve McCorry, Cleaned by: Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Graveyard Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pray/pray.zip",
 		"settings"=>array(
 			"Pray Settings, title",
 			"favor"=>"How much Favor does a player get for praying to Ramius?,int|10",

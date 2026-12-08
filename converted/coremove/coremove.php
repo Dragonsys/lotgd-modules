@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coremove_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Program Nav Mover",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS, idea by bodinxx<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/coremove/coremove.zip",
 		"settings"=>array(
 			"Move Core Programs,title",
 			"forest"=>"Move Forest nav?,bool|0",

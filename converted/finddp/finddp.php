@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function finddp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Donation Points",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Daniel Kalchev<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/finddp/finddp.zip",
                 "settings"=>array(
                         "Find Donation Points Settings,title",
                         "maxpoints"=>"How many points can the player find?,int|10",

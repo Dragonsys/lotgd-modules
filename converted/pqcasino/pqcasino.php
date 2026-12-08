@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pqcasino_getmoduleinfo(){
 	$info = array(
 		"name"=>"Casino",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqcasino/pqcasino.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"settings"=>array(
 			"Casino Module Settings,title",

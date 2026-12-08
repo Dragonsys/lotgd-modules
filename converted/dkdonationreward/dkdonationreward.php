@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dkdonationreward_getmoduleinfo(){
 	$info = array(
 		"name"=>"Donation points for DKs",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Qwyxzl<br>Converted by Eric Baugh",
 		"category"=>"Rewards",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dkdonationreward/dkdonationreward.zip",
 		"settings"=>array(
 			"Donation points for DKs - Settings,title",
 			"note"=>"This module simply divides a player's DKs by the number below and if there is no remainder it applies the reward.,note",

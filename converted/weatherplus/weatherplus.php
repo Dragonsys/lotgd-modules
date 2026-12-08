@@ -29,11 +29,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function weatherplus_getmoduleinfo(){
         $info = array(
                 "name"=>"Weather Plus",
-                "version"=>"2.0",
+                "version"=>"2.0.1",
                 "author"=>"Lightbringer<br>Converted by Eric Baugh",
                 "category"=>"Forest Specials",
         "credits"=>"Based on Stonehenge by Colin Harvie; updates by JT Traub",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/weatherplus/weatherplus.zip",
         );
         return $info;
 }

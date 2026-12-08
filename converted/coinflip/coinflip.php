@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coinflip_getmoduleinfo(){
 	$info = array(
 		"name"=>"Coin Flip",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Jeffrey Riddle<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/coinflip/coinflip.zip",
 		"settings"=>array(
 			"Coin Flip Settings,title",
 			"coinflipchance"=>"Chance the player will be right,range,1,100,1|50",

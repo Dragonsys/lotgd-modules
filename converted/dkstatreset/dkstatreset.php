@@ -10,10 +10,10 @@ function dkstatreset_getmoduleinfo()
 	$info = array(
 			"name"=>"DK Stats Reset",
 			"description"=>"Stop certain stats from being reset after a DK.",
-			"version"=>"1.0.0",
+			"version"=>"1.0.1",
 			"author"=>"`@MarcTheSlayer`0<br>Converted by Eric Baugh",
 			"category"=>"Administrative",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dkstatreset/dkstatreset.zip",
 			"settings"=>array(
 				"Readme,title",
 					"`^`iSome things shouldn't be reset and some things can't be reset.`n`n

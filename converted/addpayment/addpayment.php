@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addpayment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Additional Payment Methods",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`!`bRolland`b`0<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addpayment/addpayment.zip",
 		"settings"=>array(
 			"Addition Payment Methods,title",
 			"name"=>"Name:,text|",

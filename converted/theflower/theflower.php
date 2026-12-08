@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function theflower_getmoduleinfo(){
 	$info = array(
 	"name"=>"the Flower",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/theflower/theflower.zip",
 	"settings"=>array(
 		"The Flower - forest event Settings,title",
 		"percentage"=>"Chance player gains or loses 1 charm,range,10,100,2|50"

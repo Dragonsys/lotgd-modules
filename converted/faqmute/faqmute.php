@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function faqmute_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Mute",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Booger<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/faqmute/faqmute.zip",
 		"prefs"=>array(
 			"Newbie Mute User Prefs, title",
 			"seenfaq"=>"Has the player seen the FAQ,bool|0",

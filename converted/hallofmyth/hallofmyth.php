@@ -18,7 +18,8 @@ function hallofmyth_getmoduleinfo(){
 	$info = array(
 		"name"=>"Hall of Myths",
 		"author"=>"Zachery Delafosse<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/hallofmyth/hallofmyth.zip",
 		"category"=>"Forest Specials",
 	);
 	return $info;

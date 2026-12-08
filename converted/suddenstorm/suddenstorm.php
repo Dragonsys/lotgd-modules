@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function suddenstorm_getmoduleinfo(){
 	$info = array(
 	"name"=>"Sudden Storm",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/suddenstorm/suddenstorm.zip",
 	"settings"=>array(
 		"Sudden Storm Settings,title",
 		"minloss"=>"Minimum turns to lose,range,1,10,1|1",

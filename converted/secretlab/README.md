@@ -1,6 +1,6 @@
 # Secret Laboratory
 
-`secretlab.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`secretlab.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -15,11 +15,11 @@ jar strengths are shared module settings re-rolled on each visit.
 1. Copy `secretlab.php` into the game's `modules/` folder, and `lib/secretlab.php` and `lib/secretlab_func.php` into
    `modules/lib/` (the original keeps its page code there; the layout is kept).
 2. Copy the 21 images from `secretlab/images/` into the game's own `images/` folder.
-3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `secretlab` 3.0 is on the game's
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `secretlab` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'secretlab'` to `resurrection_bundled_modules()` and
-   `'secretlab' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'secretlab' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -29,6 +29,7 @@ preferences `oldjar`, `mix` and `strength` hold each player's picture, bottle co
 
 ## Changes from the original
 - Version raised from 2.21 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/secretlab/secretlab.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard to all three PHP files and removed their closing `?>`.
 - **Adding a chemical is a POST.** 1.1.2 made each bottle a GET link (picture and nav) that changed the player's mix,
   stats and the shared jars. Each bottle is now an image button in a form with the game's one-use action token, bound
