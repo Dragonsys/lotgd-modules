@@ -4,15 +4,16 @@
 
 - ✅ **Converted** (235)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1324)
+- ❌ **Not Converted** (1345)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (210)
 
-One page per module in `modules/` (1769 modules), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 Modules beyond the original DragonPrime set were imported from dragonprime-reborn.ca; each of their pages names the source archive, and any readmes, images or SQL from that archive are in the module's own folder.
 A further 236 modules came from the [lotgd-archivist/1.x_modules](https://github.com/lotgd-archivist/1.x_modules) archive, most of them from the Shinobi Legends server (a Naruto-themed game); their pages name the archive collection, and many expect Shinobi Legends' other modules and core changes.
 Another 79 came from other [lotgd-archivist](https://github.com/lotgd-archivist) repositories (lotgd_1.x, lotbd-modules, lotgd_avanae, smok, dragonprime_lotgd.de, logd_modules and a few single-module repos); their pages name the repo. The lotbd-modules ones were written for Legend of the Blue Dragon and the lotgd_avanae ones for Avanae, so several need that game's newer core.
+Another 21 came from [NB-Core/modules](https://github.com/NB-Core/modules), the module collection for Oliver Brendel's "+nb" core edition (some of them expect that core), and from the old DragonPrime download archives kept in that repo.
 The 180 Improbable Island modules from the same archive are kept apart in [improbable-island/](../improbable-island/README.md), with their own pages, because they need Improbable Island's own core.
 
 See [SECURITY.md](SECURITY.md) for the most serious security and data-damage problems found, and which modules must not be deployed as they are.
@@ -34,9 +35,9 @@ Resurrection's module manager installs only those 24. Any other module is refuse
 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.
 
-- 🟢 **Easy** (297): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
-- 🟡 **Medium** (299): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
-- 🔴 **Hard** (939): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
+- 🟢 **Easy** (300): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
+- 🟡 **Medium** (302): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
+- 🔴 **Hard** (954): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
 - ⚪ **Incompatible** (210): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
@@ -62,6 +63,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
+| ❌ | 🔴 | ❌ | [Abandoned Castle Maze Editor](modules/abandoncastleeditor.md) | A browser-based editor for drawing Abandoned Castle maze layouts and saving them as text files on the server. It only works alongside the newer Shinobi Legends Abandoned Castle module, whose support files are not in this repo. |
 | ❌ | 🟢 | ❌ | [About this Server](modules/aboutThisServer.md) | Replaces the core About page with a module page showing your server name and a free-text description of the server. Written for Legend of the Blue Dragon (LotBD); on stock 1.1.x it mostly works but the nav-rewriting part looks for a LotBD nav section name. |
 | ❌ | 🟢 | ✅ | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
@@ -87,6 +89,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Analytics](modules/analytics.md) | A simple player-retention report for admins: for each registration date, how many characters were created, how many still exist, and how much they donated. |
 | ❌ | 🔴 | ❌ | [Antispam](modules/antispam.md) | Lets staff "mail mute" players: a muted player can still use the mail window, but everything they send is silently redirected to a dummy account and deleted. |
 | ❌ | 🔴 | ❌ | [API](modules/api.md) | A small JSON endpoint framework from Legend of the Blue Dragon: other modules register functions through an `api` hook and JavaScript can call them at `runmodule.php?module=api&mod=<module>&act=<action>`. On its own it does nothing useful; in this repo `jQueryCommentary` and `ngchat` register API functions. |
+| ❌ | 🔴 | ❌ | [Availability API](modules/availabilityapi.md) | A read-only JSON API that tells outside tools (for example Discord bots) which mounts and Ninja Merchant items are available today. Each player can create a personal API token in their preferences. It is written for the NB-Core 2.x core (Doctrine DBAL) and will not run on a DragonPrime 1.1.x core. |
 | ❌ | 🔴 | ❌ | [Badnaved Players](modules/badnaved_players.md) | An admin helper that counts players stuck on the "badnav" page and lets staff reset their navigation in bulk. |
 | ❌ | 🔴 | ❌ | [Ban Editor](modules/baneditor.md) | A replacement ban manager for the superuser grotto: lists bans by how soon they expire, and adds, edits and deletes IP or unique-ID bans. |
 | ❌ | 🔴 | ❌ | [Banner Exchange](modules/banner_exchange.md) | Manages a list of partner sites for a link exchange: a public page with their banners and descriptions, optional nav links and a random banner on the login page, and a "Link To Us" page with your own site's details. |
@@ -131,6 +134,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | ⚪ | ➖ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟢 | ❌ | [Donation Bar](modules/donationBar.md) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. |
+| ❌ | 🔴 | ❌ | [Donation Points for All](modules/alldp.md) | A megauser tool that gives every regular player the same number of donation points in one go and sends each of them a system mail about it. |
 | ❌ | 🔴 | ❌ | [Donation Points for Everybody](modules/playerdp.md) | A megauser tool to give every account the same number of donation points at once, with a system mail to each. |
 | ❌ | 🔴 | ❌ | [Donation Points for Staff](modules/staffdp.md) | A megauser tool that gives the same number of donation points to every staff member at once and sends each of them a system mail about it. |
 | ❌ | ⚪ | ➖ | [DP PayPal Button](modules/dppaypal.md) | Adds an extra PayPal donation button to the page footer. **Incompatible:** Adds a PayPal donate button; payments are disabled and the PayPal area is always emptied. |
@@ -175,6 +179,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Linkchecker for your installed modules](modules/linkchecker.md) | An admin tool that checks whether the "download" URL of every installed module still works, and lists the results in a table. |
 | ❌ | 🟢 | ✅ | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
 | ❌ | 🔴 | ❌ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
+| ❌ | 🔴 | ❌ | [Mass Commentary Post](modules/mass_commentary_post.md) | A superuser tool that posts one comment, as the admin, into every commentary section that has ever been used. Useful for server-wide announcements in chat areas. |
 | ❌ | 🟡 | ❌ | [Mass Module Things](modules/massmodule.md) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
 | ❌ | 🔴 | ❌ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🟢 | ❌ | [Modify Creature Stats](modules/creaturestats.md) | Adds per-creature fields to the creature editor so an admin can add or subtract hit points, attack, defence, gold and gem chance for individual forest creatures without editing the base creature formula. |
@@ -553,6 +558,14 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Data Privacy Module and Downloader](modules/gdpr.md) | A GDPR helper: players can read what personal data the server stores, download a text file of their data, and mark their character as "never restore" before deleting it. Built for Shinobi Legends' database; the export queries tables that a stock install does not have. |
 
+## Der kleine Angler
+
+| Resurrection | Port effort | Conversion | Module | Summary |
+|:---:|:---:|:---:|---|---|
+| ❌ | 🔴 | ❌ | [Anglernpc](modules/Anglernpc.md) | A fake "player" NPC, Der kleine Angler ("the little angler"), who is kept permanently online and randomly posts rude or teasing comments in the village chat, often insulting the player who is viewing the page. Part of the German "Der kleine Angler" set (with duell, news and a stones event) and adapted from Lonny Luberts' Violet NPC. |
+| ❌ | 🟡 | ❌ | [Duel](modules/duell.md) | A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat. |
+| ❌ | 🔴 | ❌ | [news](modules/news.md) | Part of the German "Der kleine Angler" set: on random village page views it adds a made-up news item about Der kleine Angler to the daily news, often naming (and insulting) the player who triggered it. |
+
 ## Der Platz der Voelker
 
 | Resurrection | Port effort | Conversion | Module | Summary |
@@ -878,6 +891,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
 | ❌ | 🟡 | ❌ | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
 | ❌ | 🟢 | ✅ | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
+| ❌ | 🔴 | ❌ | [Forest Special - Draw Item](modules/forest_special_drawitem.md) | On some days a magic deck of cards appears in the forest and lets the player draw a random inventory item, with weighted Common/Uncommon/Rare item categories. The author line says it was AI-generated, and as shipped the draw itself fails on a normal install (see Notes). |
 | ❌ | 🟡 | ❌ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
@@ -970,6 +984,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Secret Cave](modules/jonescave.md) | A three-part forest adventure, a parody of the opening of an Indiana Jones film: hire two guides, reach a cave, fight spiders, swing over a pit and escape a boulder with an artifact. |
 | ❌ | 🟢 | ✅ | [Showing Off](modules/showoff.md) | A small forest event where the player meets a crowd and may show off: usually they gain charm and gold, sometimes they get pelted with tomatoes and lose charm. |
 | ❌ | 🔴 | ❌ | [Sicilian Encounter (a PrincessBride Parody)](modules/sicilian.md) | A Princess Bride parody forest event: a Sicilian kidnapper challenges the player to a battle of wits over two glasses of wine, one poisoned. |
+| ❌ | 🟢 | ❌ | [Sleeping Dwarf](modules/sleeping.md) | A tiny forest event: the player finds a sleeping dwarf and always walks away with some level-scaled gold. No choices, no risk. |
 | ❌ | 🟢 | ✅ | [Small Girl](modules/smallgirl.md) | A small forest event: a lost girl asks to be walked back to the village. |
 | ❌ | 🟢 | ✅ | [Small Hut](modules/smallhut.md) | A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. |
 | ❌ | 🟡 | ❌ | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
@@ -981,6 +996,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
 | ❌ | 🟡 | ❌ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
 | ❌ | 🔴 | ❌ | [Strigoi Tower](modules/strigoitower.md) | A multi-visit forest quest (at least six visits, one per game day) through a vampire's tower: find a stake, fight an Obliviax, search the library and bedroom for keys and clues, clear the bats, and finally kill Strigoi the Vampire for gold, gems, experience and a bio title. |
+| ❌ | 🟢 | ❌ | [Stuck Dwarf](modules/stuckdwarf.md) | A tiny forest event: a dwarf hangs upside down in a snare and the player shakes gold out of him. Always a flat gold gain, no choices. |
 | ❌ | 🟢 | ✅ | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
 | ❌ | 🟢 | ✅ | [Sudden Storm](modules/suddenstorm.md) | A one-page forest event where a storm costs the player forest turns. |
 | ❌ | 🔴 | ❌ | [Tattoo Monster](modules/tatmonster.md) | A forest fight against a three-headed beast whose strength depends on how many tattoos the player has bought from Petra: more tattoos make it weaker. |
@@ -1172,6 +1188,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
 | ❌ | 🔴 | ❌ | [Most Populated Cities](modules/popcities.md) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. |
 | ❌ | 🔴 | ❌ | [Most Recent Accounts](modules/recentaccounts.md) | Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. |
+| ❌ | 🟡 | ❌ | [MotD JS Popup](modules/motd_js_popup.md) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
 | ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
 | ❌ | 🟡 | ❌ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
@@ -1299,6 +1316,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Merry Christmas](modules/merry_xmas.md) | Shows a big rainbow-animated "Merry Christmas, <player name>!" banner on the login (index) page while active. |
 | ❌ | 🔴 | ❌ | [Santa Neji](modules/santaneji.md) | A one-time Christmas event for Shinobi Legends where "Santa Neji" lets each player pick one large present (gold, gems, turns, PvP fights, donation points and more). The rewards are very generous and several options depend on other Shinobi Legends modules; enable it only for a holiday and review the amounts first. |
 | ❌ | 🔴 | ❌ | [The Grinch Miniboss](modules/thegrinch.md) | A Christmas "Winter Challenge" arena reached from the forest, with 12 difficulty tiers of level-19 boss creatures plus minions, item loot, and a per-tier hall of fame shown in the village. Built on a copy of Shinobi Legends' "Elite Forest" and needs specially prepared creatures and inventory items. |
+| ❌ | 🔴 | ❌ | [Winter Snow on HP (timelocked)](modules/wintersnow_home.md) | Decorates the login (home) page with falling snow during a date window, and with fireworks on the day after it ends (New Year's Day with the defaults). Purely cosmetic. |
 | ❌ | 🔴 | ❌ | [Xmas Discount on mounts (timelocked)](modules/xmasdiscount.md) | Lowers the gold and gem price of mounts at the stables during a configurable date window (by default December 24–27). |
 
 ## Holidays/Easter Holiday
@@ -1317,6 +1335,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
+| ❌ | 🔴 | ❌ | [Halloween Ghosts by Yvo (timelocked)](modules/halloweenghosts.md) | A short Halloween forest event, active only between set dates, about the ghosts of a brother and sister who died apart in the "Third Great Ninja War". Meeting both peacefully reunites them; attacking one is a very hard fight. The text is written for the Naruto-themed Shinobi Legends game. |
 | ❌ | 🟢 | ❌ | [Halloween Surprise](modules/halloween.md) | A Halloween PvP free-for-all: everyone gets at least 30 PvP fights a day, every player can be attacked from anywhere, and some PvP attacks turn into a fight against a Halloween monster. There is no date check, so it is active whenever the module is enabled. |
 | ❌ | 🟢 | ❌ | [Halloween XP (timelocked)](modules/halloween_xp.md) | Gives a percentage experience bonus on forest victories during a date range and shows a "Happy Halloween" buff as a reminder. |
 | ❌ | 🔴 | ❌ | [Haunted House](modules/hauntedhouse.md) | A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary. |
@@ -1328,6 +1347,12 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ❌ | [Holiday - Talk like Naruto](modules/holiday_naruto.md) | A joke text filter based on the core "Talk like a Pirate" holiday: between two dates the game's output is rewritten with Naruto-style nicknames and verbal tics. |
+
+## Holidays/Lunar New Year
+
+| Resurrection | Port effort | Conversion | Module | Summary |
+|:---:|:---:|:---:|---|---|
+| ❌ | 🔴 | ❌ | [Meet the Kirin (Lunar New Year) (fixed dates till 2043, when I retire)](modules/lunarnewyear.md) | A Lunar New Year module: during the festival players get a "Lucky Red Envelope" of gold every new day and can meet the legendary Kirin once in the forest for a random reward. It uses a +nb/NB-Core class (`Lotgd\Battle`) and will not run unchanged on a DragonPrime 1.1.x core. |
 
 ## Holidays/Thanksgiving
 
@@ -1453,6 +1478,12 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [vonrohr](modules/vonrohr.md) | A German joke forest event: the player meets two Swiss TV personalities (Roman Kilchsperger and Chris von Rohr) who insist on performing their show. |
+
+## Libraries
+
+| Resurrection | Port effort | Conversion | Module | Summary |
+|:---:|:---:|:---:|---|---|
+| ❌ | 🟡 | ❌ | [Library Module for Date mechanics (on/off) for use in modules](modules/datemanager.md) | A helper library with no game content. Seasonal modules (Halloween Ghosts, Winter Snow on HP) use it to check whether today falls inside a yearly date window. Install and activate it if one of those modules is used. |
 
 ## Library
 
@@ -1796,6 +1827,8 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ❌ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. |
+| ❌ | 🔴 | ❌ | [PQ Gift Shop 2](modules/pqgiftshop2.md) | A second, independently configured copy of Lonny Luberts' PQ Gift Shop: a village shop where a player buys one of twelve gifts for another player, who receives it as a system mail with an optional note. This copy ships with a "gifts for your enemies" theme (lump of coal, coffin, etc.). |
+| ❌ | 🟢 | ❌ | [PQ Gift Shop 3](modules/pqgiftshop3.md) | The third copy of Lonny Luberts' PQ Gift Shop from `pqgiftshop98.zip`: a village shop where players buy one of twelve gifts for another player, delivered as a system mail with an optional note. This copy is themed as gifts for "Fellow Warriors". It behaves exactly like [PQ Gift Shop 2](pqgiftshop2.md); only the module name, clerk and default gift list differ. |
 | ❌ | ⚪ | ➖ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. **Incompatible:** Firing the ranged weapon is a fight action; core fights accept no module actions. |
 | ❌ | 🟢 | ✅ | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
@@ -1848,8 +1881,10 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Artifact Quest](modules/artsearch.md) | A once-per-dragon-kill quest given at Lightbringer's Shrine (lament module): explore the dungeons near the old cemetery, beat a flesh golem and claim a named artifact plus gold and gems. |
 | ❌ | 🔴 | ❌ | [Artifact Quest](modules/dagartifact.md) | A Dag Durnick quest in which a clan leader hires the player to recover a stolen relic from an enemy's keep: a chain of four fights, a boss, and a one-in-three door choice. |
 | ❌ | 🔴 | ❌ | [Bandits Quest](modules/dagbandits.md) | A Dag Durnick quest for mid-level players with some reputation: hunt down a team of five bandits (scout, archer, two swordsmen, captain) at their camp outside the capital, then return to Dag for gold and gems. |
+| ❌ | 🔴 | ❌ | [Configurable Questing Module](modules/questing.md) | Example code from an unfinished module-writing tutorial ("Developing a LotGD Module", 2nd draft). It does not work: the file contains a syntax error and will break any page that loads it. Do not install it; keep it only as tutorial material. |
 | ❌ | 🟡 | ❌ | [Dags Quests](modules/dagquests.md) | Framework module for Dag Durnick's quest line. |
 | ❌ | 🔴 | ❌ | [Dark Wizard's Tower](modules/dagdarkwizard.md) | A Dag Durnick quest: travel to a dark wizard's tower, kill four lesser wizards and then the Dark Wizard himself for a gold/gem bounty. |
+| ❌ | 🔴 | ❌ | [Kirin Hunt](modules/dagkirin.md) | A seasonal quest offered by Dag Durnick in the inn during the Lunar New Year: hunt a Kirin in the forest for gold, gems, experience and Dag quest reputation. Written for the ninja-themed Shinobi Legends game. |
 | ❌ | 🔴 | ❌ | [Manticore Quest](modules/dagmanticore.md) | A Dag Durnick quest for high-level players: search the trails for a manticore that destroyed a wagon, kill it, and keep the loot found at the wreck. |
 | ❌ | 🔴 | ❌ | [Minotaur Quest](modules/dagminotaur.md) | A Dag Durnick quest for mid-level players: search the caves for a minotaur, kill it, and bring its head back to Dag for gold and gems. |
 | ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. |
@@ -2356,6 +2391,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Social Links on Bio Page](modules/sociallinks.md) | Lets players list usernames for about 110 social sites (Discord, Twitch, GitHub, Steam, etc.) and shows them as icon links on their biography page. The links are output without escaping, so it allows stored cross-site scripting. |
+| ❌ | 🔴 | ❌ | [User Status - Appear Offline and more](modules/userstatus.md) | Lets players pick a status (Appear Offline, Visible, Busy, Afk) and a short status message. "Appear Offline" hides them from online lists. It relies on hooks and the Doctrine database layer of the NB-Core core and will not work on a DragonPrime 1.1.x core. |
 
 ## User Interface
 
@@ -2539,6 +2575,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | ⚪ | ➖ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. **Incompatible:** Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. |
 | ❌ | 🟡 | ❌ | [The Tucker Prince](modules/tucker.md) | A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff. |
 | ❌ | 🔴 | ❌ | [Throw Produce](modules/throwstuff.md) | Adds a produce peddler next to the core Village Stocks: players pay gems to throw rotten vegetables at whoever is in the stocks, which costs the victim a point of charm. |
+| ❌ | 🔴 | ❌ | [Tim Hortons](modules/tims.md) | A village coffee-and-doughnut shop (after the Canadian chain) that sells forest turns and hit points for level-scaled gold, plus a "Roll up the Rim" chance at a combat buff after coffee. Rewards are hard-coded and generous, and the code has several bugs (free coffee, a dead menu item, a PHP 8 crash). |
 | ❌ | 🔴 | ❌ | [Toad Temple](modules/toadtemple.md) | A Naruto-themed temple in one village where players can buy a strong combat buff with gold or gems, trade forest fights for an even stronger "Sage Mode" buff, chat, and get a random fortune. |
 | ❌ | 🔴 | ❌ | [Tournament](modules/tournament.md) | A long-running points contest: players pay an entry fee, then take one random-score challenge per character level (1–15). |
 | ❌ | 🔴 | ❌ | [Town Fountain](modules/townfountain.md) | A small fountain in one village where players can toss a coin for a wish, chat, or splash around once a day. |

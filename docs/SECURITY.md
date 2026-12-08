@@ -75,6 +75,7 @@ These run when someone requests them directly, with no login. Do not copy this r
 | juniormoderator | Posted `commentid` goes into SQL unescaped (SQL injection by junior moderators) and any comment can be deleted, not only the public areas shown. |
 | store | Fetches its catalogue over plain HTTP from lotgd.net, runs `unserialize()` on it and prints the item HTML raw. |
 | smallcaptcha_111 | The answer is not kept on the server; the check only compares two posted fields, so a bot can always pass. |
+| Anglernpc (NB-Core snapshot) | Puts the viewing player's name and weapon into its comment SQL inside double quotes, unescaped: injectable wherever players can set a custom weapon name. |
 
 Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
 
@@ -89,6 +90,8 @@ Unchecked or broken sales and rewards: magicarena (sell items you don't own), je
 From the 1.x_modules archive: xmasshoppe (prices from hidden fields, zero or negative pays you; recipient and note also go into SQL unescaped), assassins (posted `acctid|gold|gems` trusted, so a bounty can cost nothing or pay out), kg_reset (saves any posted bloodline allocation without the confirm page's checks), training_bleach (saves any posted specialty), waffenvonyueki (charges 1 gold per weapon), treasure (keys never used up), trickortreathh and wc_trickortreat (no daily limit), snowball (daily limit never counts; unlimited system mail), clanmail (gold not re-checked), santaneji (large one-time gifts), specialtysystem_kekkei_genkai_rinnegan (summon gets 65x the player's HP).
 
 From the other lotgd-archivist repos: eq (negative stone prices move gold between characters), item_bottle_water (skips the nav check and never checks for a bottle: unlimited stamina), grand_exchange (the buyer pays even when the item cannot be added), lodgetattoos (Purple Dragon gold bonus is +95% instead of +5%).
+
+From NB-Core/modules: tims (a typo makes the Double Double free and turns off the gold check, so gold can go negative), lunarnewyear (100–2,500 free gold every new day during the festival), halloweenghosts (the event never marks itself as seen, so its buff can be farmed), alldp (accepts negative amounts, which take donation points from every player; megauser only).
 
 Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, burg/castle, rainbowquest, garrisons, forestcorpse.
 
@@ -111,12 +114,14 @@ Permanent stat gains from repeatable events: geheimgang, henkerstube, stadttor, 
 | specialtygeneric, specialtyMedNinjutsu, specialtyGenjutsu, specialtyNinjutsu, specialtyTaijutsu (1.x_modules archive) | Same specialty-code problems: they reuse core codes (`DA`, `MP`, `TS`), and install or uninstall rewrites or clears other specialties' players. specialtyTaijutsu's install would drop the `thievery` column. |
 | zombie | The automatic cure at new day also takes 3000 gold and 3 gems, so infected players go negative. |
 | npcchat | Uninstall deletes all NPC chat rows from commentary. |
+| Anglernpc (NB-Core snapshot) | Creates a real account that always shows as online, deletes that account's mail, and posts insults naming real players in village chat. Until `howmuch` is set it posts on most village page views. |
+| mass_commentary_post (NB-Core snapshot) | Posts one message into every commentary section ever used, with no confirmation (admin only). |
 | coinPouch (lotbd-modules) | Cuts every player's carried gold down to the pouch size (100 by default) on every page view. |
 | callneji, serverdisclaimer, google_analytics | Hard-coded to Shinobi Legends: callneji's staff mail goes to the original author's address by default, serverdisclaimer contains the original owner's postal address, google_analytics has its tracker ID. Change them before use. |
 
 ## 6. Modules that break the whole site on current PHP
 
-These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). From the 1.x_modules archive: invitationzones and mailarchive both declare `mailarchive_uninstall()`, so with both present any page that loads the two (the module manager, for one) stops with a fatal error; commentary_download loads `fpdf/fpdf.php` (not included) on every page with a comment box; sutitles does not parse (an unclosed brace); uninstalling the Kekkei Genkai specialtysystem add-ons is fatal (misnamed uninstall functions). From the other lotgd-archivist repos: TemplateModule, chatcolor and mcmacs do not parse, and uninstalling specialtysystem_air can stop with "cannot redeclare `specialtysystem_uninstall`". Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
+These hook every page, so one active module stops the game on PHP 7 or 8: holiday_allcaps, holiday_thanksgiving and holiday_troll (`split()`/`eregi`), lotgdutil (`mysql_*` in an every-page hook; its helper files were never published), warplains (ends nearly every page early). From the 1.x_modules archive: invitationzones and mailarchive both declare `mailarchive_uninstall()`, so with both present any page that loads the two (the module manager, for one) stops with a fatal error; commentary_download loads `fpdf/fpdf.php` (not included) on every page with a comment box; sutitles does not parse (an unclosed brace); uninstalling the Kekkei Genkai specialtysystem add-ons is fatal (misnamed uninstall functions). From the other lotgd-archivist repos: TemplateModule, chatcolor, mcmacs and questing do not parse, and uninstalling specialtysystem_air can stop with "cannot redeclare `specialtysystem_uninstall`". Many more fail only in their own pages; each module page lists its PHP 7/8 problems (`mysql_*`, `split()`, `each()`, bare-word array keys, short `<?` tags, `TYPE=MyISAM`).
 
 ## Files left out of the import
 
