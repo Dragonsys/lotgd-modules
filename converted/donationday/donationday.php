@@ -6,10 +6,10 @@ visit dragonprime.net for a German translation*/
 function donationday_getmoduleinfo(){
 	$infos = array(
 		"name"=>"Donation Day",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/donationday/donationday.zip",
 		"description"=>"Get Donationpoints on a new day and after a dk",
 		"settings"=>array(
 			"Donation Day,title",

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function ramiusaltar_getmoduleinfo(){
     $info = array(
         "name"=>"Altar of Ramius",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Enhas<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramiusaltar/ramiusaltar.zip",
         "settings"=>array(
 		"Altar of Ramius Settings,title",
 		"minfavor"=>"Minimum favor that can be gained,range,1,20,1|5",

@@ -1,6 +1,6 @@
 # Forest Labyrinth
 
-`forest_labyrinth.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL and Joker
+`forest_labyrinth.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL and Joker
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -12,11 +12,11 @@ hitpoints, with a news line and a debug log entry. Otherwise they find the way o
 
 ## Installing on Resurrection
 1. Copy `forest_labyrinth.php` and the `forest_labyrinth/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forest_labyrinth` 2.0 is on the
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forest_labyrinth` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On
    Resurrection itself, which installs only its bundled modules, add `'forest_labyrinth'` to
-   `resurrection_bundled_modules()` and `'forest_labyrinth' => '2.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'forest_labyrinth' => '2.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so
    add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
@@ -32,6 +32,7 @@ hitpoints, with a news line and a debug log entry. Otherwise they find the way o
 
 ## Changes from the original
 - Version raised from 1.02 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forest_labyrinth/forest_labyrinth.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 - Converted the file from Windows-1252 to UTF-8 (an en dash and a curly apostrophe in the story text were not valid
   UTF-8 and would have printed as nothing or garbage).

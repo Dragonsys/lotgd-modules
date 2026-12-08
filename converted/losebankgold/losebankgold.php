@@ -15,10 +15,10 @@ their bank gold through an event in the forest.
 function losebankgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Bank Gold",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/losebankgold/losebankgold.zip",
 		"settings"=>array(
 			"losegold"=>"Lose Percentage OR Amount of gold:,enum,0,Percentage,1,Amount|Percentage",
 			"percentage"=>"Percentage of gold to lose:,range,0,100,1|5",

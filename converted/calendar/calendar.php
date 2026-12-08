@@ -8,9 +8,9 @@ function calendar_getmoduleinfo(){
 	$info = array(
 		"name"=>"Calendar",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/calendar/calendar.zip",
 		"settings"=>array(
 			"Calendar Settings,title",
 			"monthsperyear"=>"How many months per year,range,1,15,1|13",

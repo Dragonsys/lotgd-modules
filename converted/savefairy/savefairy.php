@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function savefairy_getmoduleinfo(){
 	$info = array(
 	"name"=>"Save Fairy",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert, `7converted by Arune`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/savefairy/savefairy.zip",
 	);
 	return $info;
 }

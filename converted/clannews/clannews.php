@@ -9,8 +9,8 @@ function clannews_getmoduleinfo()
 		"name"=>"Clan News",
 		"category"=>"Clan",
 		"author"=>"dying<br>Converted by Eric Baugh",
-		"version"=> "1.0",
-		"download"=>"",
+		"version"=> "1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clannews/clannews.zip",
 		"settings"=> array(
 			"Clan News Settings, title",
 			"maxevents"=>"Maximum number of news events to display,range,0,25,1|5"

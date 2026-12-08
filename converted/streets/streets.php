@@ -8,9 +8,9 @@ function streets_getmoduleinfo(){
 		$info = array(
 				"name"=>"Streets",
 				"author"=>"Radioactivebloke<br>Converted by Eric Baugh",
-				"version"=>"2.0",
+				"version"=>"2.0.1",
 				"category"=>"Village",
-				"download"=>"",
+				"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/streets/streets.zip",
 				"description"=>"A street add-on to reduce the crowding in the village.",
 				"settings"=>array(
 						"Text for Main Street,title",

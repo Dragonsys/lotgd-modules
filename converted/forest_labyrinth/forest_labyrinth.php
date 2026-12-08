@@ -6,10 +6,10 @@ function forest_labyrinth_getmoduleinfo()
 	$info = array
 	(
 		"name"		=> "Forest Labyrinth",
-		"version"	=> "2.0",
+		"version"	=> "2.0.1",
 		"author"	=> "RPGSL and Joker<br>Converted by Eric Baugh",
 		"category"	=> "RPGSL",
-		"download"	=> "",
+		"download"	=> "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forest_labyrinth/forest_labyrinth.zip",
 		"vertxtloc" => "http://www.rpdragon.com/",
 		"description"=>"A Labyrinth found in the forest, which will reduce max hitpoints of characters if they have too much. You set the limit in the Module Manager.",
 		"settings"	=> array

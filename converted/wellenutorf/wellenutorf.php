@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function wellenutorf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Well of Enutorf",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-            "download"=>"",
+            "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/wellenutorf/wellenutorf.zip",
             "settings"=>array(
 		"Well of Enutorf Settings,title",
             "buff1"=>"Does the Happiness Vibes buff survive newday,bool|0",

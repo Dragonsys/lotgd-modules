@@ -1,6 +1,6 @@
 # Casino
 
-`pqcasino.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`pqcasino.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -15,11 +15,11 @@ lobby page so other casino game modules can add links there.
    its page code in `modules/lib/pqcasino.php`; the layout is kept).
 2. Copy the 53 card images from `pqcasino/images/` into the game's own `images/` folder (the page shows
    `images/<card>of<suit>.gif`).
-3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqcasino` 3.0 is on the game's
+3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqcasino` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'pqcasino'` to `resurrection_bundled_modules()` and
-   `'pqcasino' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'pqcasino' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -34,6 +34,7 @@ lobby page so other casino game modules can add links there.
 
 ## Changes from the original
 - Version raised from 2.0 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqcasino/pqcasino.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard to both PHP files and removed their closing `?>`.
 - `casinoloc` was a `location` setting, a type Resurrection refuses (the module could not be configured); it is now a
   `string` holding the village name, with the same default.

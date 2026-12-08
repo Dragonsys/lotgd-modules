@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function losegold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lose Gold",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Kevin Hatfield - Arune<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/losegold/losegold.zip",
 );
 	return $info;
 }

@@ -10,9 +10,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function travelers_getmoduleinfo(){
 	$info = array(
 	"name"=>"Travelers",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert `7- Converted by: Arune`0<br>Converted by Eric Baugh",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/travelers/travelers.zip",
 	"category"=>"Forest Specials",
 	);
 	return $info;

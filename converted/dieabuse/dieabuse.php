@@ -7,9 +7,9 @@ function dieabuse_getmoduleinfo(){
 	$info = array(
 		"name"=>"Resurrection Abuse Protection",
 		"author"=>"Michael Tartre<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dieabuse/dieabuse.zip",
 		"settings"=>array(
 			"Resurrection Abuse Settings, title",
 			"penalty"=>"What is the penalty in Forest Fights for a resurrection,int|6"

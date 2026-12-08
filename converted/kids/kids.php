@@ -3,8 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function kids_getmoduleinfo(){
         $info = array(
 		"name"=>"12 year olds beat up players",
-		"version" => "2.0",
-		"download" => "",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/kids/kids.zip",
 		"vertxtloc"=>"http://legendofsix.com/",
 		"author"=>"Sixf00t4, Converted by Lurch<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",

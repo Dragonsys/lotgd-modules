@@ -13,7 +13,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oasis_getmoduleinfo(){
 	$info = array(
 		"name"=>"oasis",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oasis/oasis.zip",
 		"author"=>"Zachery Delafosse<br>Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
 	);

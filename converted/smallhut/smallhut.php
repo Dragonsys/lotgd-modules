@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function smallhut_getmoduleinfo(){
 	$info = array(
 	"name"=>"Small Hut",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/smallhut/smallhut.zip",
 	"settings"=>array(
 		"Small Hut - forest event Settings,title",
 		"minhp"=>"Min hitpoint gain.,range,1,20,1|1",

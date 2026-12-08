@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function annoyingkid_getmoduleinfo(){
 	$info = array(
 		"name"=>"Annoying Kid",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric, edited by Zach, SUPER IDIOT!<br>Converted by Eric Baugh",
 		"dedication"=>"Sichae, Talisman, Elessa, Kickme, Daves, ETC.",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/annoyingkid/annoyingkid.zip",
 	    "settings"=>array(
 			"Annoying Kid Finds Event Settings,title",
 			"gemsgain"=>"Chance to gain a gem (otherwise lose a turn),range,0,100,1|45"

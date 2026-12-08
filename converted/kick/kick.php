@@ -6,8 +6,8 @@ function kick_getmoduleinfo(){
 		"name"=>"Kick Player",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/kick/kick.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Adds a nav to a player's bio, so that they may be logged off from the game, and optionally have their account locked.",
 		"settings"=>array(

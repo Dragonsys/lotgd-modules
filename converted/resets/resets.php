@@ -25,7 +25,8 @@ function resets_getmoduleinfo(){
 		"name"=>"DK Resets: Align/Gems",
 		"category"=>"Administrative",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/resets/resets.zip",
 		"settings"=>array(
 			"DK Resets: Align/Gems - Settings,title",
 			"resetalignment"=>"Reset Alignment or Adjust Alignment with DK?,enum,0,Neither,1,Reset,2,Adjust|0",

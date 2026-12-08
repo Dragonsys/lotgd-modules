@@ -4,9 +4,9 @@ function sulink_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser Link",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/sulink/sulink.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Places a link to the Grotto at the bottom of MOST of the nav areas.",
 		);

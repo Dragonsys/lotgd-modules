@@ -8,11 +8,11 @@ Version 1.0:
 function graveclock_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Graveyard Clock",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"category"=>"Graveyard",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/graveclock/graveclock.zip",
 		"settings"=>array(
 			"The Graveyard Clock,title",
 			"newDay"=>"Show the time till new day?,bool|1",

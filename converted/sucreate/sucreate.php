@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function sucreate_getmoduleinfo(){
 	$info = array(
 		"name"=>"Superuser: Create a Character from the Grotto",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Catscradler<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/sucreate/sucreate.zip",
 	);
 	return $info;
 }

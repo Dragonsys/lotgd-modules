@@ -1,6 +1,6 @@
 # Gift for a Date
 
-`gforadate.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
+`gforadate.php` · **Category:** General · **Version:** 2.0.1 · **Author:** CortalUX
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -11,11 +11,11 @@ gift once on 10 May each year (the author's birthday); that is built into the co
 
 ## Installing on Resurrection
 1. Copy `gforadate.php` and the `gforadate/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gforadate` 2.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gforadate` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'gforadate'` to `resurrection_bundled_modules()` and
-   `'gforadate' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'gforadate' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -34,6 +34,7 @@ gift once on 10 May each year (the author's birthday); that is built into the co
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gforadate/gforadate.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - The `date` setting used the `dayrange` type (a date picker), which Resurrection refuses, so the module could not be
   configured. It is now a text setting of up to 19 characters; type the date as `YYYY-MM-DD HH:MM:SS`

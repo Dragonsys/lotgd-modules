@@ -1,6 +1,6 @@
 # Pit Of Doom?
 
-`pitofdoom.php` · **Category:** Forest Specials · **Version:** 2.0.0 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
+`pitofdoom.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
 
 **Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
@@ -12,11 +12,11 @@ potion, two forest turns or a Hunter's Lodge card worth 50 donation points.
 
 ## Installing on Resurrection
 1. Copy `pitofdoom.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pitofdoom` 2.0.0 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pitofdoom` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'pitofdoom'` to `resurrection_bundled_modules()` and
-   `'pitofdoom' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`
+   `'pitofdoom' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`
    instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -25,6 +25,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.2.1 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pitofdoom/pitofdoom.zip>). Nothing else changed from the tested 2.0.0.
 - Added the entry guard; dropped the closing `?>`.
 - The loot roll picks `e_rand(1, count)` from a list that starts at 0, so its highest roll read a key that does not
   exist: a notice in 1.1.2, a fatal error on Resurrection. That missing entry now reads as an empty find, which is

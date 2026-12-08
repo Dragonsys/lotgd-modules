@@ -13,10 +13,10 @@ A module to give staff a wage of donator points.
 function pointswage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Points Wage",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Red Yates<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pointswage/pointswage.zip",
 		"settings"=>array(
 			"Points Wage Settings,title",
 			"period"=>"How many game days between each payday,int|28",

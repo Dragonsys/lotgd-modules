@@ -17,10 +17,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function commentblock_getmoduleinfo(){
 	$info = array(
 		"name"=>"commentblock Module",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/commentblock/commentblock.zip",
 		"settings"=>array(
 			"Comment Block Settings,title",
 			"clanblock"=>"Block Clans Nav?,bool|1"

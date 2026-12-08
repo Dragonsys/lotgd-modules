@@ -7,10 +7,10 @@ require_once("lib/villagenav.php");
 function playergifts_getmoduleinfo(){
 	$info = array(
 		"name"=>"Player Gifting Module",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`4Talisman`n`@based on Shannon Brown's addgems`0<br>Converted by Eric Baugh",
 		"category"=>"Donator Rewards",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/playergifts/playergifts.zip",
 		"settings"=>array(
 			"gems"=>"How many gems to give?,int|2",
 			"gold"=>"How much gold to give?,int|0",

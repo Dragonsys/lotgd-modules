@@ -20,9 +20,9 @@ function itemdrop_getmoduleinfo(){
 	$info = array(
 		"name"=>"Item Drop Module",
 		"author"=>"Turock<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/itemdrop/itemdrop.zip",
 		"settings"=>array(
             "Item Drop Module Settings,title",
             "armorchance"=>"Chance for armor to be found in forest?,int|1000",

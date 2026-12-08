@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bankedgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Banked Gold Display",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Kurt P., fixes by SexyCook<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>""
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bankedgold/bankedgold.zip"
 	);
 	return $info;
 }

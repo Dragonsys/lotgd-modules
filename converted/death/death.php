@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function death_getmoduleinfo(){
 	$info = array(
 		"name"=>"Death",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Night<br>Converted by Eric Baugh",
 		"category"=>"Event",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/death/death.zip",
 	);
 	return $info;
 }

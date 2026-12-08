@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hoodlems_getmoduleinfo(){
 	$info = array(
 	"name"=>"Hoodlems",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"Fliquid<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/hoodlems/hoodlems.zip",
 	"settings"=>array(
 	"hoodlems Settings,title",
 	"percentage"=>"Chance player gains or loses 1 turn,range,10,100,2|50"

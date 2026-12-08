@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function beehive_getmoduleinfo(){
 	$info = array(
 	"name"=>"Bee Hive",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/beehive/beehive.zip",
 	"settings"=>array(
 	"Bee Hive Settings,title",
 	"percentage"=>"Chance player gains or loses 2 turns,range,0,100,1|50"

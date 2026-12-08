@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function topiary_getmoduleinfo(){
 	$info = array(
 	"name"=>"Topiary",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/topiary/topiary.zip",
 	"description"=>"Something to see while in the Gardens",
 	"settings"=>array(
 		"Garden Topiary - Settings,title",

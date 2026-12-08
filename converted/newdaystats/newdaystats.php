@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newdaystats_getmoduleinfo(){
 	$info = array(
 		"name"=>"New Day Info in Stats",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"Derek0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/newdaystats/newdaystats.zip",
 	);
 	return $info;
 }

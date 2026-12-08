@@ -5,9 +5,9 @@ function rabidwerewolf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Rabid Werewolf",
 		"author"=>"Enhas, based on tatmonster by Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-            "download"=>"",
+            "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rabidwerewolf/rabidwerewolf.zip",
 		"prefs"=>array(
 			"Rabid Werewolf - User Preferences,title",
 			// The forest encounter id of the werewolf fight this player was handed (empty when none).

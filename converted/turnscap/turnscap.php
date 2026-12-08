@@ -5,9 +5,9 @@ function turnscap_getmoduleinfo(){
 	$info = array(
 		"name"=>"Turn cap for dragonkillers",
 		"author"=>"Sixf00t4<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/turnscap/turnscap.zip",
 		"vertxtloc"=>"http://www.legendofsix.com/",
 		"settings"=>array(
 			"cap" => "What is the cap?,int|100",

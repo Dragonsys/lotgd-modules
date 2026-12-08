@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mountage_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mount Age",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mountage/mountage.zip",
 		"settings"=>array(
 			"Mount Age Settings,title",
 			"ageweak"=>"After how many game days can mounts weaken,int|75",

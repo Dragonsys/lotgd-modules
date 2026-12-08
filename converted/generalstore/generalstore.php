@@ -16,10 +16,10 @@ require_once("lib/http.php");
 function generalstore_getmoduleinfo(){
     $info = array(
         "name"=>"General Store",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Billie Kennedy<br>Converted by Eric Baugh",
         "category"=>"Bkobjects",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/generalstore/generalstore.zip",
         "vertxtloc"=>"http://dragonprime.net/users/Dannic/",
         "settings"=>array(
             "General Store - Settings,title",

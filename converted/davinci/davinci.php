@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function davinci_getmoduleinfo(){
 	$info = array(
 		"name"=>"DaVinci the Painter",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-            "download"=>"",
+            "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/davinci/davinci.zip",
             "settings"=>array(
 		"DaVinci the Painter Settings,title",
             "maxgold"=>"Maximum amount of gold DaVinci can pay,int|2000",

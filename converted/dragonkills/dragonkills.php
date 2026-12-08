@@ -5,10 +5,10 @@ function dragonkills_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"DragonKill Display",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"Michael Tartre`2, modified by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dragonkills/dragonkills.zip",
 		"prefs"=>array(
 			"Show DragonKills,title",
 			"showdks"=>"Do you wish for DKs to be shown,bool|0",

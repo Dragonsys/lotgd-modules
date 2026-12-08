@@ -5,8 +5,8 @@ function newbiepaycheck_getmoduleinfo(){
 	$info = array(
 		"name"=>"Newbie Paycheck",
 		"author"=>"Maynard Price<br>Converted by Eric Baugh",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/newbiepaycheck/newbiepaycheck.zip",
 		"category"=>"Newday",
 		"description"=>"Give new players a daily paycheck that gets smaller over time",
 		"settings"=>array(

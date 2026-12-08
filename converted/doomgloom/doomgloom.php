@@ -5,10 +5,10 @@ function doomgloom_getmoduleinfo() {
 	$info = array(
 		"name"=>"Doom and Gloom",
 		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
 		"description"=>"A Ramius-oriented forest event.",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/doomgloom/doomgloom.zip",
 		"settings"=>array(
 			"Doom and Gloom,title",
 			"favorgain"=>"Base favor gained or lost.,int|20",

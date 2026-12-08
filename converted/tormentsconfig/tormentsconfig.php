@@ -4,8 +4,8 @@ function tormentsconfig_getmoduleinfo(){
 	$info = array(
 		"name"=>"Configure Torments",
 		"author" => "Iori<br>Converted by Eric Baugh",
-		"version" => "2.0",
-		"download" => "",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tormentsconfig/tormentsconfig.zip",
 		"category"=>"Graveyard",
 		"settings" => array(
 			"Configure Torments Options,title",

@@ -6,9 +6,9 @@ function balrog_getmoduleinfo(){
 			"name"=>"The Balrog",
 			"author"=>"John M<br>Converted by Eric Baugh",
 			//based on Mad Monk by Ges;
-			"version"=>"2.0",
+			"version"=>"2.0.1",
 			"category"=>"Forest Specials",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/balrog/balrog.zip",
 			"settings"=>array(
 					"Balrogs Settings,title",
 					"mindk"=>"How many DK's before a player encounters the Balrog?,int|10",

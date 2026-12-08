@@ -6,8 +6,8 @@ function gardensroster_getmoduleinfo(){
 		"name"=>"Gardens Roster",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Gardens",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardensroster/gardensroster.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"prefs"=>array(
 			"ingardens"=>"Is this user in the Gardens?,bool|0",

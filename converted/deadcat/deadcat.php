@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function deadcat_getmoduleinfo(){
 	$info = array(
 	"name"=>"Dead Cat",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Graveyard Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/deadcat/deadcat.zip",
 		"settings"=>array(
 		"Dead Cat - Event Settings,title",
 		"name"=>"Who grants the favor?,|Ramius",

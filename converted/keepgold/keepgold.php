@@ -3,7 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function keepgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Money",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/keepgold/keepgold.zip",
 		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
 		"category"=>"Dragonkill",
 		"settings"=>array(

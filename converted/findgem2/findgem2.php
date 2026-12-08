@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findgem2_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Gems II",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"`2Robert, `7updated version of Eric Stevens Findgem`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/findgem2/findgem2.zip",
 	);
 	return $info;
 }

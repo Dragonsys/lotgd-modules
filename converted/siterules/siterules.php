@@ -7,9 +7,9 @@ function siterules_getmoduleinfo(){
 
 		"name"=>"Site Rules",
                 "author"=>"Christopher King<br>Converted by Eric Baugh",
-                "version"=>"2.0",
+                "version"=>"2.0.1",
                 "category"=>"Rule Modules",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/siterules/siterules.zip",
                 "settings"=>array(
                          "Rules,title",
                          "Rule"=>"Add Rule 1,textarea|",

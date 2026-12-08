@@ -7,10 +7,10 @@ function staffrules_getmoduleinfo(){
 
 		"name"=>"Staff Rules",
                 "author"=>"Christopher King<br>Converted by Eric Baugh",
-                "version"=>"2.0",
+                "version"=>"2.0.1",
                 "category"=>"Rule Modules",
-                                "download"=>"",
-                "download"=>"",
+                                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/staffrules/staffrules.zip",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/staffrules/staffrules.zip",
                 "settings"=>array(
                          "Rules,title",
                          "Rule"=>"Add Rule 1,textarea|",

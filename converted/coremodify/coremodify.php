@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coremodify_getmoduleinfo(){
 	$info = array(
 		"name"=>"Core Modification",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/coremodify/coremodify.zip",
 		"settings"=>array(
 			"Core Modifications,title",
 			"wording"=>"What is the announcement on the modules listing page?,text|The following core modules have been modified. Please  contact the site administrator if you wish copies or to review the modifications:",

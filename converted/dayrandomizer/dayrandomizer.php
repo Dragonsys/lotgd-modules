@@ -4,7 +4,8 @@ function dayrandomizer_getmoduleinfo(){
 	$info = array(
 		"name"=>"Day Randomizer",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dayrandomizer/dayrandomizer.zip",
 		"category"=>"Administrative",
 		"settings"=>array(
 			"Day Randomizer,title",

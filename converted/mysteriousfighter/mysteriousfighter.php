@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mysteriousfighter_getmoduleinfo() {
 	$info = array(
 		"name"=>"mysteriousfighter",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"`4Th`\$ri`Qce`^bo`&r`^nP`Qho`\$en`4ix`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mysteriousfighter/mysteriousfighter.zip",
 		"description"=>"For fans of 8-bit Theatre, this forest event should be good for some laughs."
 	);
 	return $info;

@@ -15,10 +15,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function configstartingeq_getmoduleinfo(){
 	$info = array(
 		"name"=>"Configure Starting Equipment",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Torne<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/configstartingeq/configstartingeq.zip",
 		"description"=>"Allow the starting equipment to be changed from the usual Fists and T-Shirt",
 		"settings"=>array(
 			"Starting Equipment Settings,title",

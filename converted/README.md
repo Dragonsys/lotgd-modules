@@ -33,7 +33,11 @@ Every converted module also gets these changes to its module info:
 
 - its major version goes up by one and the rest resets to 0 (1.1 becomes 2.0, 0.0.5 becomes 1.0.0). A version that
   was a date, such as 20070420, becomes 2.0;
-- its download link is left blank, because the original's link points to the unconverted module;
+- its download link is left blank while it is being converted, because the original's link points to the unconverted
+  module. Once the conversion has passed its test, the version's last part goes up by one (2.0 becomes 2.0.1) and the
+  link is set to the module's zip in the public GitHub copy of this repository,
+  `https://github.com/Dragonsys/lotgd-modules/raw/master/converted/<module>/<module>.zip`. That zip holds everything
+  in `converted/<module>/` and is rebuilt whenever the module changes;
 - "Converted by Eric Baugh" is added to its author.
 
 The version in a module's file is the version a server checks: Dragonsys/lotgd-resurrection-enhanced's compatible

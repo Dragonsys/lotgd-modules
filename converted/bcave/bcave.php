@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bcave_getmoduleinfo(){
 	$info = array(
 	"name"=>"Brimstone Cave",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`7/`4Talisman`0<br>Converted by Eric Baugh",
 	"category"=>"Graveyard",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bcave/bcave.zip",
 		"settings"=>array(
 			"Brimstone Cave - Settings,title",
 			"who1"=>"first - 'who' wrote their name on the wall?,|Sir Robert of Camelot",

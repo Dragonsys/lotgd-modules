@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function earscoop_getmoduleinfo(){
 	$info = array(
 	"name"=>"Ear Scoop",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`6Harry B and Kenny Chu`0<br>Converted by Eric Baugh",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/earscoop/earscoop.zip",
 	);
 	return $info;
 }

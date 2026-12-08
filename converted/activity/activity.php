@@ -8,9 +8,9 @@ function activity_getmoduleinfo(){
 	$info = array(
 		"name"=>"Activity Core",
 		"author"=>"Daniel Kalchev<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/activity/activity.zip",
 		"vertxtloc"=>"",
 		"description"=>"This module will record the player's available activity turns.",
 		"settings"=>array(

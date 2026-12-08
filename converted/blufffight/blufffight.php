@@ -8,8 +8,8 @@ function blufffight_getmoduleinfo(){
 		"name"=>"Bluff Fight",
 		"category"=>"Forest Specials",
 		"author"=>"Keith, debugged by DaveS<br>Converted by Eric Baugh",
-		"version"=>"1.0",
-		"download"=>"",
+		"version"=>"1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/blufffight/blufffight.zip",
 		"settings"=>array(
 			"Bluff Fight Settings,title",
 			"chancetofight"=>"Percent Chance to Fight Dragon,int|50",

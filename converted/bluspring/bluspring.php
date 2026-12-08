@@ -5,9 +5,9 @@ function bluspring_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bluspring's Encounter",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bluspring/bluspring.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows a player to best Bluspring and win the chance to challenge their master again.",
 		"settings"=>array(

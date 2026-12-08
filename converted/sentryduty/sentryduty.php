@@ -12,10 +12,10 @@ require_once("lib/http.php");
 function sentryduty_getmoduleinfo(){
 	$info = array(
 	"name"=>"Sentry Duty",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Village Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/sentryduty/sentryduty.zip",
 	"settings"=>array(
 		"Sentry Duty - Settings,title",
 		"turns"=>"Turns lost doing duty?,range,2,10,1|2",

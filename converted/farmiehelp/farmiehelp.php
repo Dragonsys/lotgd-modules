@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function farmiehelp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Farmie Help",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Enhas<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/farmiehelp/farmiehelp.zip",
 		"settings"=>array(
 			"Farmie Help Settings,title",
 			"dklimit"=>"DK limit for receiving help,range,0,4,1|0",

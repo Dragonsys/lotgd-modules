@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function coreblocker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Block Core Programs",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS, idea by Daddlertl and Nightborn<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/coreblocker/coreblocker.zip",
 		"settings"=>array(
 			"Block Core Programs,title",
 			"gardens"=>"Block the Gardens?,bool|0",

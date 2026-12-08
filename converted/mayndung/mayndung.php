@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mayndung_getmoduleinfo(){
 	$info = array(
 		"name"=>"Maynerd's Dungeon",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"Alan Thomson<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mayndung/mayndung.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Atom/",
 	);
 	return $info;

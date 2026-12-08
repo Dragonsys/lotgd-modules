@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dieingwarrior_getmoduleinfo(){
 	$info = array(
 	"name"=>"Dieing Warrior",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Graveyard Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dieingwarrior/dieingwarrior.zip",
 	"settings"=>array(
 		"Dieing Warrior - Settings,title",
 		"lordname"=>"Name of the underworld Lord?,|Ramius",

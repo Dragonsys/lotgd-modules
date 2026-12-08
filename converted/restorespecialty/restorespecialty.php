@@ -6,8 +6,8 @@ function restorespecialty_getmoduleinfo(){
       "name"=>"Restore Specialty",
       "author"=>"Chris Vorndran<br>Converted by Eric Baugh",
       "category"=>"General",
-      "version"=>"2.0",
-	  "download"=>"",
+      "version"=>"2.0.1",
+	  "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/restorespecialty/restorespecialty.zip",
 	  "vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 	  "description"=>"In case a database gets corrupted, this module will reset specialty points for a user, based on their level.",
       "prefs"=>array(
