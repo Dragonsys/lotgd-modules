@@ -7,6 +7,9 @@
 ## Summary
 Adds a page to the About section that lists the server's active modules and lets anyone, logged in or not, download their PHP source. The block list does not work and the download handler accepts arbitrary paths, so this module is not safe to enable.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted modules are kept on GitHub, where each one has its download link and zip, so a page serving module source from the game is not needed. Its block list also does not work and its download handler accepts arbitrary paths.
+
 ## What it does
 - Adds "Download from this Site" to the About page nav. On the module list page (`about.php?op=listmodules`) it adds a short note pointing to it.
 - The module page repeats the About navs and shows a table of all active modules (name, version, author, download link). Modules whose category equals `catNope` are hidden.

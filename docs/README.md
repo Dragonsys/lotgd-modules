@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1229)
+- ❌ **Not Converted** (1228)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (290)
+- ➖ **Not planned** (291)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -51,7 +51,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Download from this Site](modules/aboutdownload.md) | Adds a page to the About section that lists the server's active modules and lets anyone, logged in or not, download their PHP source. |
+| ❌ | 🔴 | ➖ | [Download from this Site](modules/aboutdownload.md) | Adds a page to the About section that lists the server's active modules and lets anyone, logged in or not, download their PHP source. **Not planned:** The converted modules are kept on GitHub, where each one has its download link and zip, so a page serving module source from the game is not needed. Its block list also does not work and its download handler accepts arbitrary paths. |
 
 ## Account
 
