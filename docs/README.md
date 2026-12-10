@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (263)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1312)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1311)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
 
@@ -1294,7 +1294,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Casper RPS Game - Haunted House](modules/casperhh.md) | A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes. |
+| ❌ | 🔴 | 🚧 | [Casper RPS Game - Haunted House](modules/casperhh.md) | A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes. |
 | ❌ | 🔴 | ❌ | [Pumpkin Carving - Haunted Castle](modules/pumpkinhouse.md) | A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village. |
 | ❌ | 🔴 | ❌ | [Trick or Treat - Haunted House](modules/trickortreathh.md) | A Halloween room inside the Haunted House: the player knocks on a locked door, meets one of nine monsters and gets a random "trick" (bad) or "treat" (good) outcome. Several outcomes are harsh (death, losing all gold) and there is no daily limit. |
 
