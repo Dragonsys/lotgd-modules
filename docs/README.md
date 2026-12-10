@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (21)
+- 🚧 **Converted - Not Tested** (22)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (6)
+- 📋 **Planned** (5)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -2295,7 +2295,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [BattleArenaRankings in HOF](modules/hofbattlearena.md) | Hall of Fame pages for the Shinobi Legends Battle Arena: current month, archived months and overall battle-point rankings, per city. |
-| ❌ | 🟢 | 📋 | [Show Favours](modules/showfavors.md) | Tells the player how many favours they have with the death overlord when they visit the gypsy (the seer who lets you talk to the dead). |
+| ❌ | 🟢 | 🚧 | [Show Favours](modules/showfavors.md) | Tells the player how many favours they have with the death overlord when they visit the gypsy (the seer who lets you talk to the dead). |
 
 ## Stores
 
