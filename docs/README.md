@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1232)
+- ❌ **Not Converted** (1229)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (287)
+- ➖ **Not planned** (290)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -1819,7 +1819,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [BlackJack](modules/blackjack.md) | A blackjack table for the PQcomp casino. |
 | ❌ | 🟡 | ❌ | [Bladder](modules/bladder.md) | A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. |
 | ❌ | 🟢 | ✅ | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
-| ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. |
+| ❌ | 🔴 | ➖ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. **Not planned:** An elven copy of the PQ gift shop; the converted `pqgiftshop3` 3.1.0 has its gifts as its "Elven Treasures" shelf. |
 | ❌ | 🔴 | ❌ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
 | ❌ | 🟡 | ❌ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
 | ❌ | 🟢 | ✅ | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
@@ -1830,8 +1830,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
 | ❌ | 🔴 | ❌ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ❌ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
-| ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. |
-| ❌ | 🔴 | ❌ | [PQ Gift Shop 2](modules/pqgiftshop2.md) | A second, independently configured copy of Lonny Luberts' PQ Gift Shop: a village shop where a player buys one of twelve gifts for another player, who receives it as a system mail with an optional note. This copy ships with a "gifts for your enemies" theme (lump of coal, coffin, etc.). |
+| ❌ | 🔴 | ➖ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf. |
+| ❌ | 🔴 | ➖ | [PQ Gift Shop 2](modules/pqgiftshop2.md) | A second, independently configured copy of Lonny Luberts' PQ Gift Shop: a village shop where a player buys one of twelve gifts for another player, who receives it as a system mail with an optional note. This copy ships with a "gifts for your enemies" theme (lump of coal, coffin, etc.). **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gag Gifts for Your Enemies" shelf. |
 | ❌ | 🟢 | ✅ | [PQ Gift Shop 3](modules/pqgiftshop3.md) | The third copy of Lonny Luberts' PQ Gift Shop from `pqgiftshop98.zip`: a village shop where players buy one of twelve gifts for another player, delivered as a system mail with an optional note. This copy is themed as gifts for "Fellow Warriors". It behaves exactly like [PQ Gift Shop 2](pqgiftshop2.md); only the module name, clerk and default gift list differ. |
 | ❌ | ⚪ | ➖ | [Secondaryweapon](modules/secondweapon.md) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. **Incompatible:** Firing the ranged weapon is a fight action; core fights accept no module actions. |
 | ❌ | 🟢 | ✅ | [Secret Laboratory](modules/secretlab.md) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |

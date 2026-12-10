@@ -7,6 +7,9 @@
 ## Summary
 A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop.
 
+## Resurrection compatibility
+**Not planned for conversion.** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf.
+
 ## What it does
 - **Village** (only in `gsloc`): "<owner>'s Gift Shop" under the market nav.
 - The shop lists every gift the player can afford, as links showing name and gold price.

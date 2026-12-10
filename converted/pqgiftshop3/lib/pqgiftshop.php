@@ -8,12 +8,15 @@ $shopurl = "runmodule.php?module=".$shope;
 $op = (string)httpget('op');
 $ispost = ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST';
 // 1.1.2 carried the gift's name and price in the address (op2=<name>&price=<price>); the address now carries only the
-// gift's number (1 to 12), and the name and price are read from the shop's settings.
+// gift's number, and the name and price are read from the shop's settings. The shop has four shelves of twelve gifts
+// (gift 1-12 on shelf 1, 13-24 on shelf 2 and so on); a gift is sold only while its shelf is shown and it has a name.
+$shelves = 4;
+$pershelf = 12;
 $giftno = (int)httpget('gift');
 $gift = "";
 $price = 0;
-if ($giftno >= 1 && $giftno <= 12) {
-	$gift = (string)get_module_setting("gift".$giftno);
+if ($giftno >= 1 && $giftno <= $shelves * $pershelf && get_module_setting("shelf".(intdiv($giftno - 1, $pershelf) + 1))) {
+	$gift = trim((string)get_module_setting("gift".$giftno));
 	$price = (int)get_module_setting("gift".$giftno."price");
 }
 $name = (int)httpget('name');
@@ -52,13 +55,18 @@ output("You walk into the gift shop and see many unique items for sale.`n");
 output("%s is behind the counter, %s smiles politely at you.`n",get_module_setting('gsowner'),get_module_setting('gsheshe'));
 output("You see a sign on the wall that says \"Free Delivery and gift wrapping.\"`n");
 output("This shop specializes in gifts for your %s, things you can afford...`n`n",get_module_setting('special'));
-for ($i=1;$i<13;$i+=1){
-	$currentgift = "gift".$i;
-	$currentprice = "gift".$i."price";
-	if ($session['user']['gold'] >= (int)get_module_setting($currentprice)){
+for ($s=1;$s<=$shelves;$s+=1){
+	if (!get_module_setting("shelf".$s)) continue;
+	$shown = 0;
+	for ($i=($s-1)*$pershelf+1;$i<=$s*$pershelf;$i+=1){
+		$currentgift = trim((string)get_module_setting("gift".$i));
+		$currentprice = (int)get_module_setting("gift".$i."price");
+		if ($currentgift === "" || $session['user']['gold'] < $currentprice) continue;
+		if ($shown == 0) output("`n`b`&%s`0`b`n", get_module_setting("shelf".$s."name"));
+		$shown++;
 		$link = $shopurl."&op=send&gift=".$i;
 		rawoutput("<a href=\"".htmlspecialchars($link, ENT_QUOTES, 'UTF-8')."\">");
-		output("`3%s - %s gold`0", get_module_setting($currentgift), (int)get_module_setting($currentprice));
+		output("`3%s - %s gold`0", $currentgift, $currentprice);
 		rawoutput("</a><br>");
 		addnav("",$link);
 	}
