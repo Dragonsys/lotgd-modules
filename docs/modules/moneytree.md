@@ -4,6 +4,9 @@
 **Requires:** None
 **Source:** moneytree0.zip from dragonprime-reborn.ca
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Losing to the slavers leaves the player alive (1 hitpoint, gold and charm taken); Resurrection's forest fights always kill on a loss. Details: The slaver ambush is a fight inside the event. Resurrection runs no fight inside a random event (`resurrection_forest_forms()` refuses while `specialinc` is set), so a converted event hands its fight to the forest as an ordinary forest fight, and the forest's defeat (`forestdefeat()`) always kills the player, takes all gold on hand and some experience; no hook can stop it. The original's defeat instead sets hitpoints to 1, takes all gold and 2 charm and sends the player on alive, which the forest cannot do. (File paths are in the Resurrection v1.1.0 source.)
+
 ## Summary
 A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers.
 

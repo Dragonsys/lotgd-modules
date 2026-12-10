@@ -4,6 +4,9 @@
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Its "Buy" nav links cannot buy anything: Resurrection's shops buy only through their own POST form with a one-use token. Details: The module adds `weapons.php?op=buy&id=...` and `armor.php?op=buy&id=...` nav links. On Resurrection a GET of those addresses only shows the shop again (`weapons.php` and `armor.php` treat `op=buy` as the listing unless it is a POST with the CSRF token and a one-use action token), and a nav link cannot be a POST, so every link would do nothing. Its other part, a "Back to <location>" link, adds nothing useful on its own. (File paths are in the Resurrection v1.1.0 source.)
+
 ## Summary
 Adds each weapon and armor in the shops as its own "Buy..." nav link with name and price, so items can be bought from the nav bar (the title says it is meant to help translators).
 

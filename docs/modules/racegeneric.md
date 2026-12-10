@@ -4,6 +4,9 @@
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (gemdust_wayback)
 
+## Resurrection compatibility
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Resurrection does not let a module set the race; with no race module active, the core already makes every character Human. Details: `lib/race_onboarding.php` asks `chooserace` only of the active bundled race modules (racehuman, raceelf, racedwarf, racetroll), so this module's `chooserace` hook never runs, and `newday.php` refuses the `?setrace=` link the module relied on: a race is set only by the new day's POST form. With all four race modules deactivated, the core's new day already says no races are installed, sets Human and asks for one Continue click, which is what this module was for. (File paths are in the Resurrection v1.1.0 source.)
+
 ## Summary
 For servers without races: every character silently becomes "Human" with no bonuses, and the race selection step is skipped.
 
