@@ -2,7 +2,7 @@
 
 `poveas.php` · **Category:** Forest · **Version:** 4.0.1 · **Author:** Reznarth, Updates by Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest side activity: buy a hunting dog, then a bow, then arrows, then spend a few daily hunting turns

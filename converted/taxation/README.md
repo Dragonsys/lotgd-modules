@@ -2,7 +2,7 @@
 
 `taxation.php` · **Category:** General · **Version:** 3.0.1 · **Author:** Sneakabout
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 While the tax is on, each new day taxes the player's bank balance: nothing below a tax-free amount (with an optional

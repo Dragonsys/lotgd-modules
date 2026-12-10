@@ -2,7 +2,7 @@
 
 `newbstart.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Middleclaw
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives each player a one-time starting bonus at their first new day after the module is active: `gems1` gems, `gold1`

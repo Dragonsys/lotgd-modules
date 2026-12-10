@@ -2,7 +2,7 @@
 
 `dkstatreset.php` · **Category:** Administrative · **Version:** 1.0.1 · **Author:** MarcTheSlayer
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets the admin choose which character fields are kept instead of reset when a player kills the dragon, for example

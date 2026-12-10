@@ -2,7 +2,7 @@
 
 `coreblocker.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** DaveS, idea by Daddlertl and Nightborn
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets an admin hide chosen core village locations from the village navigation without editing core files. For each

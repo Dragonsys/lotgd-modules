@@ -2,7 +2,7 @@
 
 `newbieturns.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives players extra forest fights during their first days since their last dragon kill, tapering off each day. With the

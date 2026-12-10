@@ -2,7 +2,7 @@
 
 `chatcombat.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Maynard Price, modeled after Fighting Zone Chatroom by Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Chat Combat" link to the village's gate section leading to three role-play chat rooms for "typed" combat:

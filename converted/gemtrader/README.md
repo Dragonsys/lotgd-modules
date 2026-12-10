@@ -2,7 +2,7 @@
 
 `gemtrader.php` · **Category:** Village Specials · **Version:** 2.0.1 · **Author:** Gary Hartzell
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A village special event. If the player has a gem, is between `min_level` and `max_level`, and has met the trader fewer

@@ -2,7 +2,7 @@
 
 `addgems.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-off giveaway: on each player's first new day after the module is activated they get 2 gems and a boxed message

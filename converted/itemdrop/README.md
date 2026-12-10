@@ -2,7 +2,7 @@
 
 `itemdrop.php` · **Category:** Forest · **Version:** 2.0.1 · **Author:** Turock
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one.

@@ -2,7 +2,7 @@
 
 `charmdisplay.php` · **Category:** Stat Display · **Version:** 1.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets players show their charm, and an optional compliment based on it, under Personal Info in the character stats.

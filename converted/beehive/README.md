@@ -2,7 +2,7 @@
 
 `beehive.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-page forest event with no choices: the player breaks open an old bee hive. With the set chance (default 50%) it

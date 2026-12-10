@@ -2,7 +2,7 @@
 
 `blockcorenavs.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Stephen Kise
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets the admin hide nav links on every page by listing their addresses in a setting. On every page hit it calls

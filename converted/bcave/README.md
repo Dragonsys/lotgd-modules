@@ -2,7 +2,7 @@
 
 `bcave.php` · **Category:** Graveyard · **Version:** 2.0.1 · **Author:** Robert / Talisman
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A flavour location in the Shades with nine pointless activities to pass the time while dead: finger wrestling,

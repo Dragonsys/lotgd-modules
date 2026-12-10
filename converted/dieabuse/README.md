@@ -2,7 +2,7 @@
 
 `dieabuse.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Michael Tartre
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Stops players from using a resurrection to get a full set of forest fights back. Whenever a living player loads the

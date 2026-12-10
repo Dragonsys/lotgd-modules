@@ -2,7 +2,7 @@
 
 `dieingwarrior.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A small graveyard event with no choices: a dying warrior begs for water. One time in three the player wets his lips

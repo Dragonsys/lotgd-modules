@@ -2,7 +2,7 @@
 
 `waterfall.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Kevin Kilgore with help from Jake Taft
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: a hidden trail leads to a waterfall. Following it, the player may get lost (lose a forest fight),

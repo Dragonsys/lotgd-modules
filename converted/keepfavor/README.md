@@ -2,7 +2,7 @@
 
 `keepfavor.php` · **Category:** Dragonkill · **Version:** 2.0.1 · **Author:** Jigain To'lerean
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 When a player kills the dragon, the game resets most account fields. This module adds `deathpower` (Ramius's favor)

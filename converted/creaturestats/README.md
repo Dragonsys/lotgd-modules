@@ -2,7 +2,7 @@
 
 `creaturestats.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** JT Traub
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds fields to the creature editor so an admin can add or subtract hit points, attack, defence and gold for single

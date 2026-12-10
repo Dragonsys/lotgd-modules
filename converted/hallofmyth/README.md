@@ -2,7 +2,7 @@
 
 `hallofmyth.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Zachery Delafosse
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event at a temple altar. The player may pray (more forest fights, 5–10% more experience, hitpoints set to

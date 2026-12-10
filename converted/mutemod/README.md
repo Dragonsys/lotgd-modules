@@ -2,7 +2,7 @@
 
 `mutemod.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Sneakabout
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets staff with comment-editing rights mute a player from the commentary, either permanently or for a number of game

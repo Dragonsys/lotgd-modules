@@ -1,13 +1,28 @@
-# Modules converted for Resurrection
+# Modules converted for Resurrection Enhanced
 
 Each folder here holds one module from `modules/` converted to run on
-Legend of the Green Dragon Resurrection v1.1.0 and on [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced),
+[Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced),
 with a `README.md` that covers what it does, how to install it, its settings, every change made from the original, and
 what does not work on Resurrection.
 
 The originals in `modules/` are left as they were. A module's status is shown in the Conversion column of
 [docs/README.md](../docs/README.md): 🚧 Converted - Not Tested means its converted copy is here but has not been tried
 on a server yet.
+
+## Which game the conversions are for
+
+The conversions are made and tested for Resurrection Enhanced, which is built on Legend of the Green Dragon
+Resurrection v1.1.0. They are not updates of the modules for newer versions of LotGD: not for 1.1.2 DragonPrime
+Edition or later releases, NB-Core's +nb edition, or other modernised LotGD cores. They do not run on those games:
+
+- every converted PHP file starts with Resurrection's entry guard, which stops the file unless the game defines
+  `RESURRECTION_ENTRY`, so on any other core the module never loads;
+- some of them call Resurrection's own helpers (its POST forms, action tokens and refusal pages), which other cores
+  do not have.
+
+On another LotGD version, start from the original in `modules/`; its page in [docs/](../docs/README.md) lists the bugs
+and PHP problems found in it. Plain Resurrection v1.1.0 installs only its bundled modules, so a converted module runs
+there only after the extra step under [Installing one](#installing-one).
 
 ## License
 

@@ -2,7 +2,7 @@
 
 `flawlesspause.php` · **Category:** Forest · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Denies the forest's extra turn for a flawless fight after a streak of 3 to 5 flawless victories, so players cannot

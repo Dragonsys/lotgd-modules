@@ -2,7 +2,7 @@
 
 `showfavors.php` · **Category:** Stats · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 At the gypsy's tent (the seer who lets you talk to the dead) it adds the line "You also have N favours with Ramius",

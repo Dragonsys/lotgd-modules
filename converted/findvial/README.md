@@ -2,7 +2,7 @@
 
 `findvial.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Ozental Gimwald
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player spots a glowing bottle by the roadside and chooses to quaff it, pick it up, kick it away,

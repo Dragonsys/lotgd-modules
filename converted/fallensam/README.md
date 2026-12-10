@@ -2,7 +2,7 @@
 
 `fallensam.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Harry B and Kenny Chu
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A tiny forest special with no choices: the player stumbles over a dead samurai and takes the gold in his pouch,

@@ -2,7 +2,7 @@
 
 `bigredbutton.php` · **Category:** Joke · **Version:** 1.0.1 · **Author:** dying
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A joke module. While it is active, every village and forest page shows "OMGWTFBBQ, its teh GREEN DRAGON!!", blocks

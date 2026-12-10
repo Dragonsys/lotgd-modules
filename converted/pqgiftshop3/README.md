@@ -2,7 +2,7 @@
 
 `pqgiftshop3.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A village gift shop (themed as gifts for "Fellow Warriors") where a player buys one of twelve gifts for another

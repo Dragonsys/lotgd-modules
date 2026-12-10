@@ -2,7 +2,7 @@
 
 `availability.php` · **Category:** Equipment Modifications · **Version:** 2.0.1 · **Author:** Christian Rutsch
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives the weapon and armor shops a limited, server-wide stock for each item strength (1 to 15). Each purchase uses up

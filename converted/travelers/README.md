@@ -2,7 +2,7 @@
 
 `travelers.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert - Converted by: Arune
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short forest event with no choices: the player kneels to drink at a sparkling stream, shares the water and some

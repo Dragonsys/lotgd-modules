@@ -1,6 +1,8 @@
 # lotgd-modules
 
-A collection of 1,790 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades and converted copies for Legend of the Green Dragon Resurrection.
+A collection of 1,790 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades and converted copies for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
+
+The converted copies are made and tested for Resurrection Enhanced only. They are not updates for newer versions of LotGD, such as 1.1.2 DragonPrime Edition or later, NB-Core's +nb edition or other modernised LotGD cores, and they do not run on them: see [converted/README.md](converted/README.md#which-game-the-conversions-are-for).
 
 The LotGD game code itself, every released version from 0.9.0 to 1.2.7 DragonPrime Edition, is archived at https://github.com/Dragonsys/lotgd-archive.
 
@@ -12,7 +14,7 @@ This repository lives on GitHub at https://github.com/Dragonsys/lotgd-modules, w
 |---|---|
 | [modules/](modules/) | The modules as published, one `<module>.php` each. Readmes, images and SQL from a module's download are in its own folder, `modules/<module>/`. |
 | [docs/](docs/README.md) | One page per module: what it does, settings, player preferences, hooks, tables and files, and bugs or PHP-version problems found in the source. The index groups them by category and shows each module's Resurrection, port-effort and conversion status. |
-| [converted/](converted/README.md) | 239 modules converted to run on Legend of the Green Dragon Resurrection v1.1.0 and on [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), each with a README listing every change from the original. |
+| [converted/](converted/README.md) | 239 modules converted for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), each with a README listing every change from the original. |
 | [improbable-island/](improbable-island/README.md) | 180 modules from the Improbable Island game, with their own docs. They are kept apart because they need Improbable Island's own core. |
 
 ## Compatible module list

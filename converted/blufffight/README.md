@@ -2,7 +2,7 @@
 
 `blufffight.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Keith, debugged by DaveS
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event (weight 100) in which a man in a Green Dragon costume guards a cave of treasure on a cliff. The player

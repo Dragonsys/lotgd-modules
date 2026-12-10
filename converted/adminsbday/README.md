@@ -2,7 +2,7 @@
 
 `adminsbday.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Daniel Kalchev
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 On the configured date (mm-dd, server time), a player's next new day or village visit gives them a one-off gift of

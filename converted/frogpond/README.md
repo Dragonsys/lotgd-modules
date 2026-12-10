@@ -2,7 +2,7 @@
 
 `frogpond.php` · **Category:** Gardens · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A flavour-only place in the gardens: a **Frog Pond** link under "View" shows one of five short random scenes (frogs on

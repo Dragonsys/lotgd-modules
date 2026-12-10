@@ -2,7 +2,7 @@
 
 `specialtyinclusion.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Christian Rutsch
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An admin helper for the Accounts user editor. It adds a "Specialty points" section listing, for every specialty that

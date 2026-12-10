@@ -2,7 +2,7 @@
 
 `flawlessboost.php` · **Category:** Forest · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Makes forest creatures stronger the more flawless fights (no damage taken) a player wins in a row, to slow down

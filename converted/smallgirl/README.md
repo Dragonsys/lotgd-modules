@@ -2,7 +2,7 @@
 
 `smallgirl.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A small forest event: a lost girl asks to be walked back to the village. Walking her costs a turn; a player with

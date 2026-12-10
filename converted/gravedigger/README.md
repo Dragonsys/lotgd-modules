@@ -2,7 +2,7 @@
 
 `gravedigger.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short forest event: the player meets the grave digger's corpse cart. With `chance`% probability the player catches

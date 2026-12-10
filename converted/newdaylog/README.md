@@ -2,7 +2,7 @@
 
 `newdaylog.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 At every player new day (hook priority `INT_MAX`, so after the other new-day modules) it writes a line to the debug

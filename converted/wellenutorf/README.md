@@ -2,7 +2,7 @@
 
 `wellenutorf.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Enhas
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player finds the golden Well of Enutorf and may throw in 1, 2 or 3 gems (or the Salesman module's

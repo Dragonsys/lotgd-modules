@@ -2,7 +2,7 @@
 
 `newDayIndicator.php` · **Category:** Quality of Life · **Version:** 2.0.1 · **Author:** Joshua Ecklund, Stephen Kise
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a countdown to the next game day after the clock line in the village description: "That means a new day is in

@@ -2,7 +2,7 @@
 
 `clannews.php` · **Category:** Clan · **Version:** 1.0.1 · **Author:** dying
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 In the clan hall, lists the most recent news entries (up to `maxevents`, 5 by default) about any current member of the

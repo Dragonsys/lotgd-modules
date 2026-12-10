@@ -2,7 +2,7 @@
 
 `nationflag.php` · **Category:** Stat Display · **Version:** 2.0.1 · **Author:** Chris Vorndran, Idea: Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Players pick their nationality on an options page linked from Preferences, from a drop-down built from the flag images in

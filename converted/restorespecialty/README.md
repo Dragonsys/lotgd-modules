@@ -2,7 +2,7 @@
 
 `restorespecialty.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A repair tool for a damaged database. On each player's first new day after it is activated, it rewrites the skill

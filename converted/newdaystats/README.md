@@ -2,7 +2,7 @@
 
 `newdaystats.php` · **Category:** Stat Display · **Version:** 1.0.1 · **Author:** Derek0
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Next New Day" line under "Vital Info" in the character stats, showing the real time left until the next game

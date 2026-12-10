@@ -2,7 +2,7 @@
 
 `topdonators.php` · **Category:** PQcomp · **Version:** 2.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Top Donators" link under a "Donators" heading in the Hall of Fame. Its page lists the names (no amounts) of up

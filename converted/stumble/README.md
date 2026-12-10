@@ -2,7 +2,7 @@
 
 `stumble.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Jake Taft (Zanzaras)
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-page forest event with no choices: the player trips while stalking an evil-looking bunny, hits their head on a

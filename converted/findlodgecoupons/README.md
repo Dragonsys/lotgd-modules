@@ -2,7 +2,7 @@
 
 `findlodgecoupons.php` · **Category:** Village Specials · **Version:** 2.0.1 · **Author:** umk, based on Find Gold by Eric Stevens
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A random village event. With an 80% chance someone hands the player fliers that turn out to be lodge coupons worth

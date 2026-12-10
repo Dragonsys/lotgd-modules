@@ -2,7 +2,7 @@
 
 `addimages.php` · **Category:** PQcomp · **Version:** 2.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows a centred picture at the top of common places (village, inn, forest search, gardens, graveyard, gypsy, lodge,

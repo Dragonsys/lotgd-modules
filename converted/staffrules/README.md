@@ -2,7 +2,7 @@
 
 `staffrules.php` · **Category:** Rule Modules · **Version:** 2.0.1 · **Author:** Christopher King
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a **Staff Rules** link for staff (the `superuser` hook). The page shows "The Staff Rules", the top blurb, each

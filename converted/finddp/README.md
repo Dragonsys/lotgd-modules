@@ -2,7 +2,7 @@
 
 `finddp.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Daniel Kalchev
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-screen forest event with no choices: the player finds 1 to `maxpoints` donation (Lodge) points, added to their

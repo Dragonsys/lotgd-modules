@@ -2,7 +2,7 @@
 
 `aciddragon.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event that works as a charm cap. A dragon lands in front of the player, who can only run. If the player's

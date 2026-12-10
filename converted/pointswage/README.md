@@ -2,7 +2,7 @@
 
 `pointswage.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Red Yates
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Pays staff (or anyone) a regular wage in donator points. Staff set a `wage` and an optional `reason` on a player's

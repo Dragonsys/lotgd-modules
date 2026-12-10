@@ -31,6 +31,8 @@ Resurrection's module manager installs only those 24. Any other module is refuse
 
 [Dragonsys/lotgd-resurrection-enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), a modified Resurrection, also installs the modules marked ✅ in the Conversion column below: it ships a compatible module list made from this repository, with each tested module's version and a SHA-256 of each of its PHP files, and its Modules page installs a module only while its files are exactly the tested ones. See [converted/README.md](../converted/README.md#the-compatible-module-list).
 
+The conversions are made for Resurrection Enhanced only, not for newer versions of LotGD (1.1.2 DragonPrime Edition or later, NB-Core's +nb edition or other modernised cores), where they do not load; see [converted/README.md](../converted/README.md#which-game-the-conversions-are-for). The Conversion column below is about Resurrection Enhanced alone.
+
 ## Porting effort
 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.

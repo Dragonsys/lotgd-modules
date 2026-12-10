@@ -2,7 +2,7 @@
 
 `gardensroster.php` · **Category:** Gardens · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows which signed-in players are in the gardens: "Looking around the Gardens you see..." followed by their names (the

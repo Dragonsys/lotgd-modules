@@ -2,7 +2,7 @@
 
 `findpotion.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Peter Corcoran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player trips over a small bottle and may leave it or pick it up and drink it. Drinking succeeds
