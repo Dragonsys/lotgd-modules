@@ -13,6 +13,41 @@ The LotGD game code itself, every released version from 0.9.0 to 1.2.7 DragonPri
 | [converted/](converted/README.md) | 238 modules converted to run on [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) v1.1.0, each with a README listing every change from the original. |
 | [improbable-island/](improbable-island/README.md) | 180 modules from the Improbable Island game, with their own docs. They are kept apart because they need Improbable Island's own core. |
 
+## Compatible module list
+
+[compatible-modules.json](compatible-modules.json) lists every converted module that has been tested and is not
+bundled with Resurrection, for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
+The game installs a module from `converted/` only when its files match one of the versions listed here, so an edited
+copy is never loaded. A game release carries a copy of the list.
+
+```json
+{
+  "format": 1,
+  "modules": {
+    "<module>": [
+      {
+        "version": "2.0.1",
+        "commit": "<the commit of this repo that was hashed>",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/<module>.php": "<SHA-256 of the file>"
+        }
+      }
+    ]
+  }
+}
+```
+
+- Each module lists its tested versions, newest first. An earlier tested version stays listed while the module is
+  still marked tested, so a game running it can still install it.
+- `min_game` is the oldest Resurrection Enhanced version the entry works with.
+- `files` holds every PHP file the module ships, by its path in the game folder (`modules/<module>.php`,
+  `modules/lib/<file>.php`, `modules/<module>/...`), each hashed with CRLF line ends read as LF.
+
+[scripts/build-compatible-modules.py](scripts/build-compatible-modules.py) builds the list from the tested modules in
+the [docs/](docs/README.md) table. It is run on a clean master right after each merge that marks modules tested, and
+the list is committed on its own on top; `--check` says whether it is up to date.
+
 ## Where the modules come from
 
 - The original DragonPrime module set.
