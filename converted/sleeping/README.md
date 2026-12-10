@@ -1,0 +1,39 @@
+# Sleeping Dwarf
+
+`sleeping.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert - Coverted by: Arune
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+A tiny forest event: the player finds a sleeping dwarf and always walks away with gold scaled by level (between
+level × `mingold` and level × `maxgold`). Two times in five the player steals a random amount in that range, two times
+in five the dwarf wakes and drops the minimum, and one time in five he rolls over and the player gets the maximum.
+The gain is written to the debug log. No choices, no risk.
+
+## Installing on Resurrection
+1. Copy `sleeping.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'sleeping'` to `resurrection_bundled_modules()` and
+   `'sleeping' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Type | Description | Default |
+|---|---|---|---|
+| mingold | range 4–20, step 2 | Minimum gold to steal (times level) | 10 |
+| maxgold | range 25–60, step 5 | Maximum gold to steal (times level) | 30 |
+
+No player preferences.
+
+## Changes from the original
+- Version raised from 1.3 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Added the entry guard; dropped the closing `?>` at the end of the file.
+- The `mingold` and `maxgold` settings are read as integers before they are multiplied (settings are strings, and a
+  blank one would throw on PHP 8), and the random gold is cast to an integer (`e_rand()` can return a float).
+
+## Limits on Resurrection
+None known.
+
+## Original
+The unconverted module and its documentation: [`modules/sleeping.php`](../../modules/sleeping.php),
+[`docs/modules/sleeping.md`](../../docs/modules/sleeping.md).
