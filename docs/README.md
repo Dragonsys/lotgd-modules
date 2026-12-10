@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (12)
+- 🚧 **Converted - Not Tested** (13)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (15)
+- 📋 **Planned** (14)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -775,7 +775,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Dragon Place](modules/dragonplace.md) | Makes the Green Dragon live in a different forest each day (per player), so level 15 players have to find the right village's forest. |
 | ❌ | 🔴 | ❌ | [Elite Forest](modules/eliteforest.md) | A separate high-level forest ("Elite Forest Arena") with a daily fight limit, built as a copy of core `forest.php`. As shipped it offers two boss fights against the Kyuubi (Nine-Tailed Fox) and logs every result to a table. |
 | ❌ | 🔴 | ❌ | [Ero Sennin - Rasengan Extension](modules/erosennin_rasengan.md) | Extends the Ero Sennin (Jiraiya) forest encounter with a three-stage training quest that teaches the Rasengan jutsu from the Shinobi Legends specialty system. Naruto-themed, with comic and mildly suggestive text. |
-| ❌ | 🟢 | 📋 | [Flawless Enemy Boost](modules/flawlessboost.md) | Makes forest enemies stronger the more flawless (no damage taken) fights a player wins in a row, to slow down "perfect fight" farming. |
+| ❌ | 🟢 | 🚧 | [Flawless Enemy Boost](modules/flawlessboost.md) | Makes forest enemies stronger the more flawless (no damage taken) fights a player wins in a row, to slow down "perfect fight" farming. |
 | ❌ | 🟢 | ❌ | [Flawless Enemy Boost (forest_scaling)](modules/forest_scaling.md) | Meant to weaken forest creatures for players with very high dragon kill counts (1000+). As shipped it does nothing, because the hook it needs is never registered. Its display name is copied from `flawlessboost`. |
 | ❌ | 🟢 | 📋 | [Flawless Enemy Pause](modules/flawlesspause.md) | Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely. |
 | ❌ | 🔴 | ❌ | [Flawless Fight Cap](modules/flawlesscap.md) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
