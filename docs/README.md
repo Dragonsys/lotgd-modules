@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (263)
-- 🚧 **Converted - Not Tested** (2)
+- ✅ **Converted** (265)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1312)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
@@ -2024,7 +2024,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 🚧 | [Bloodlust](modules/rbufftroll.md) | A racial bonus (intended for Trolls) that adds attack based on the player's number of PvP kills. |
+| ❌ | 🟢 | ✅ | [Bloodlust](modules/rbufftroll.md) | A racial bonus (intended for Trolls) that adds attack based on the player's number of PvP kills. |
 | ❌ | 🟡 | ❌ | [Gold Fever](modules/rbuffdwarf.md) | A racial bonus (intended for Dwarves) that raises the player's maximum hit points according to the gold they carry. |
 
 ## Rassen
@@ -2280,7 +2280,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
 | ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
 | ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
-| ❌ | 🟡 | 🚧 | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
+| ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ❌ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟢 | ✅ | [Specialty Display](modules/specdisplay.md) | Shows the player's specialty name in the character stats panel. |
 | ❌ | 🟡 | ❌ | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |

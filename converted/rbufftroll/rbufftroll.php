@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rbufftroll_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bloodlust",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Jason Tomlinson<br>Converted by Eric Baugh",
 		"category"=>"Racial Buff",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rbufftroll/rbufftroll.zip",
 		"requires"=>array(
 			"pktrack"=>"1.51|Chris Vorndran, PK Tracking",
 		),
