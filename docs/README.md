@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (2)
+- 🚧 **Converted - Not Tested** (3)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (25)
+- 📋 **Planned** (24)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -761,7 +761,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ❌ | [Baluski](modules/baluski.md) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. |
-| ❌ | 🟢 | 📋 | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
+| ❌ | 🟢 | 🚧 | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
 | ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
