@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (6)
+- 🚧 **Converted - Not Tested** (7)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (21)
+- 📋 **Planned** (20)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -1281,7 +1281,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [Clanleader Secret Room (Chatroom)](modules/clanleadersecretroom.md) | Two private chat rooms behind the Gypsy's curtain for clan leaders and founders of all clans. |
+| ❌ | 🟢 | 🚧 | [Clanleader Secret Room (Chatroom)](modules/clanleadersecretroom.md) | Two private chat rooms behind the Gypsy's curtain for clan leaders and founders of all clans. |
 | ❌ | 🔴 | ❌ | [Find the crimson leaf clover!](modules/crimsonleaf.md) | A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected. |
 | ❌ | 🟡 | ❌ | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Gypsy Addon - Spring a Soul](modules/springsoul.md) | Adds a "Free a Soul" option to the Gypsy's tent: for a gem price the player can give a dead player 100 favor with Ramius so they can resurrect. |
