@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (263)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1281)
+- ❌ **Not Converted** (1278)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (246)
+- ➖ **Not planned** (249)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -1066,7 +1066,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Angular Chat](modules/ngchat.md) | An experimental AngularJS replacement for the commentary box: it loads the current section plus a global OOC section through an API endpoint and posts, edits and deletes comments without page reloads. Written for Legend of the Blue Dragon and unfinished; it will not run on stock 1.1.x. |
 | ❌ | 🔴 | ❌ | [Coin Pouch](modules/coinPouch.md) | Caps how much gold a player can carry at their "pouch" size (100 gold by default), with pouch upgrades meant to be bought at the bank. The upgrade shop does not work and the cap silently destroys gold, so this is not ready to use. Written for Legend of the Blue Dragon. |
-| ❌ | 🟢 | ❌ | [Items System](modules/items.md) | An early, unfinished skeleton of an item/inventory/bazaar system from Legend of the Blue Dragon. It defines table layouts but never creates them, and the only working code is a newday clean-up of two JSON prefs. Not usable as is. |
+| ❌ | 🟢 | ➖ | [Items System](modules/items.md) | An early, unfinished skeleton of an item/inventory/bazaar system from Legend of the Blue Dragon. It defines table layouts but never creates them, and the only working code is a newday clean-up of two JSON prefs. Not usable as is. **Not planned:** An unfinished skeleton of an item system: it never creates its tables and has nothing players can use. The `inventory` module is the finished item system. |
 | ❌ | 🔴 | ❌ | [jQuery Commentary](modules/jQueryCommentary.md) | Replaces the page-reload commentary with a JavaScript (AJAX) chat that shows the current section's roleplay chat plus a global OOC chat, with inline edit and delete. Written for Legend of the Blue Dragon; it relies on core functions, hooks and an API endpoint that stock 1.1.x does not have, and the client-side JavaScript is not included. |
 | ❌ | 🔴 | ❌ | [New Mail](modules/mail.md) | Replaces the Ye Olde Mail popup with threaded group conversations (invite and leave), contacts and a block list. Written for Legend of the Blue Dragon and needs its mail table and helpers; on stock 1.1.x it does not work. It also has several serious security holes, so do not enable it on a live server without rework. |
 
@@ -1159,7 +1159,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Easter Egg Hunt](modules/easteregghunt.md) | An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. |
 | ❌ | 🟡 | ❌ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
 | ❌ | 🔴 | ❌ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
-| ❌ | 🟢 | ❌ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. |
+| ❌ | 🟢 | ➖ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
 | ❌ | 🟡 | ❌ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
 | ❌ | 🟡 | ❌ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). |
 | ❌ | 🔴 | ❌ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
@@ -1376,7 +1376,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [House Rooms - Cellar](modules/housecellar.md) | Fills the House Rooms cellar with a once-a-day random encounter and an optional secret tunnel that teleports the player to admin-chosen module locations. |
 | ❌ | 🔴 | ❌ | [House Rooms - Kitchen](modules/housekitchen.md) | Fills the House Rooms kitchen with meals that reduce hunger (Lonny Luberts' usechow module) at the cost of forest fights, and a jar of risky "Power Cookies". |
 | ❌ | 🔴 | ❌ | [House Rooms - Lounge Keycutter](modules/houseloungekeys.md) | Moves key handling of the House System into the lounge as a "Keycutter": the owner can give and withdraw house keys there. |
-| ❌ | 🔴 | ❌ | [House System](modules/house.md) | A player housing system: players build a house in a village, extend it, store gold and gems in a chest, give keys to friends, chat inside and log out ("sleep") there. |
+| ❌ | 🔴 | ➖ | [House System](modules/house.md) | A player housing system: players build a house in a village, extend it, store gold and gems in a chest, give keys to friends, chat inside and log out ("sleep") there. **Not planned:** Would need a full rewrite: form values go straight into SQL in three places, it uses PHP functions removed in PHP 7 (`mysql_*`, `ereg_replace`), and it creates MyISAM tables. |
 
 ## Images
 
