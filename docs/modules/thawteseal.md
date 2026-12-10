@@ -7,6 +7,9 @@
 ## Summary
 Shows a Thawte SSL "site seal" on the login (index) page when the page is served over HTTPS. Only useful if your certificate is from Thawte and the seal service still exists.
 
+## Resurrection compatibility
+**Not planned for conversion.** Loads a script from Thawte, which Resurrection refuses (nothing from other sites), and Thawte's seal service is retired.
+
 ## What it does
 - On the home page (`index` hook, priority 100), if the request came in on port 443, it outputs a centred `<script>` tag that loads Thawte's seal generator.
 - Nothing is shown on plain HTTP. There are no player-facing options.

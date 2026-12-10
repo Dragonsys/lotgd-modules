@@ -7,6 +7,9 @@
 ## Summary
 A helper from Legend of the Blue Dragon that lets other modules add a stylesheet to every page. Modules return `['Name' => 'file']` from a `css` hook and this module inserts `<link rel='stylesheet' href='modules/css/file.css'>` into the page head. Needed by `donationBar` and `faq`.
 
+## Resurrection compatibility
+**Not planned for conversion.** A Legend of the Blue Dragon helper that injects stylesheets into the page head; Resurrection Enhanced has its own styling. donationBar, which needs it, is not planned, and faq would have to be converted to work without it.
+
 ## What it does
 - On every page header (and popup header) it calls the `css` hook, then inserts one stylesheet link per returned entry after the `{script}` placeholder of the template's `header` (or `popuphead`).
 - Stylesheets are loaded from `modules/css/<file>.css`, so a module's CSS file must be copied there (for example `modules/donationBar/css/donationBar.css` to `modules/css/donationBar.css`).

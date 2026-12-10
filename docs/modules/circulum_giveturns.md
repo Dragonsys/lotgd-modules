@@ -7,6 +7,9 @@
 ## Summary
 The example reward module shipped with Circulum Vitae: each pick gives the player extra forest turns every day, permanently.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 ## What it does
 - In the Secret Cave reward list it offers "Additional Turns" (inactive once `stack` reaches `maxstack`, default 5).
 - Choosing it adds 1 to `stack`.

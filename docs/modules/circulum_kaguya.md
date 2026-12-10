@@ -7,6 +7,9 @@
 ## Summary
 A Circulum Vitae rebirth benefit for Shinobi Legends: the player is reborn into the Kaguya clan (Shikotsumyaku, bone weapons). Like the Hyuuga benefit, weapons are blocked and weapon damage is raised by training with Kimimaro.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 ## What it does
 - **Circulum hidden cave**: "Kaguya Ichizoku" in category "Taijutsu". Choosing it raises `stack` by 1.
 - **Weapons**: while active, weapons are marked unavailable ("Your bones are deadly enough").
