@@ -7,6 +7,9 @@
 ## Summary
 The framework for player housing. Players buy, build, name and manage dwellings outside each village, share them with key holders, store gold and gems in coffers, and can log out inside to sleep there. The actual dwelling types (shacks, castles, inns, etc.) come from separate type modules such as `dwshacks` and `dwcastles`.
 
+## Resurrection compatibility
+**Needs changes to the game core.** It requires `cityprefs`, which needs the Cities module, and Resurrection does not include Cities. It stays Not Converted until the game supports it, and so do the modules that need it.
+
 ## What it does
 - **Village nav** (gate section, text from `villagenav`, default "Local Dwellings") leads to the hamlet for the current village. It lists the player's own dwellings and those they hold keys to, offers the Hamlet Registry and "Dwellings for Sale", and lets each installed type module add an "Establish a …" link (via the `dwellings` hook) if the city's limits allow.
 - **Buying** (status 2 "Financing"): the player pays the type's gold/gem cost (plus any extra costs from add-on modules such as `dwcostwood`) in one or several instalments through a form. When fully paid the dwelling moves to construction (status 3).

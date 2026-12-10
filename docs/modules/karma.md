@@ -7,6 +7,9 @@
 ## Summary
 An unfinished stub from Legend of the Blue Dragon for a player karma (+k/-k) system on bios. Only module info and hook registration exist. Do not enable it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Unfinished stub that does nothing.
+
 ## What it does
 Nothing. Comments describe the plan: a coloured karma stat in bios, a button to give karma, mail notifications, respecting blocked players, and a daily reset of who a player has given karma to.
 

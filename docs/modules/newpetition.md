@@ -7,6 +7,9 @@
 ## Summary
 An unfinished stub from Legend of the Blue Dragon meant to replace the petition form and viewer. Only module info and hook registration exist. Do not enable it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Unfinished stub that does nothing.
+
 ## What it does
 Nothing. Comments describe the plan: add title, attachment, reply status and JSON responses to the petitions table; rewrite the petition form with a title, file attachment and Google reCAPTCHA; replace the petition viewer; categorised petition counts in the header; creating/forwarding petitions from mail.
 
