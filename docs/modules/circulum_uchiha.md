@@ -7,6 +7,9 @@
 ## Summary
 A Circulum Vitae rebirth benefit for Shinobi Legends: the Uchiha clan (Sharingan). It grants five specialty increments once per dragon kill and adds a chat-only trainer (Sasuke); the "Uchiha Techniques" specialty is a separate module.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 ## What it does
 - **Circulum hidden cave**: "Uchiha Ichizoku" in category "Doujutsu". Choosing it raises `stack` by 1. The text notes the Mangekyō Sharingan needs two picks.
 - **New day**: the first new day after each change in dragon kill count calls core `increment_specialty()` five times (for the player's current specialty).

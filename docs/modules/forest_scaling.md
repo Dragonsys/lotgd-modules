@@ -7,6 +7,9 @@
 ## Summary
 Meant to weaken forest creatures for players with very high dragon kill counts (1000+). As shipped it does nothing, because the hook it needs is never registered. Its display name is copied from `flawlessboost`.
 
+## Resurrection compatibility
+**Not planned for conversion.** Unfinished: it never registers the hook it needs, so it does nothing.
+
 ## What it does
 - Intended: for players with more than 999 DKs, multiply creature attack, defense and HP by 0.7 (1000–1500 DKs) or by a formula above 1500 DKs.
 - Actual: install only registers `battle-victory`, which the module ignores; the `buffbadguy` code never runs.

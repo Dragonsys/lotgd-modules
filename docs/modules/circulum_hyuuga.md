@@ -7,6 +7,9 @@
 ## Summary
 A Circulum Vitae rebirth benefit for Shinobi Legends: the player is reborn into the Hyuuga clan (Byakugan, Jyuuken). They cannot use weapons but instead raise their bare-hand weapon damage through training. The "Hyuuga Techniques" specialty comes from a separate module.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 ## What it does
 - **Circulum hidden cave**: offered as "Hyūga Ichizoku" in the category "Doujutsu". Choosing it raises `stack` by 1.
 - **Weapons**: while active, the `modify-weapon` hook marks weapons unavailable and prints a note that a Jyuuken user needs no weapon.

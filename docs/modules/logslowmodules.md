@@ -7,6 +7,9 @@
 ## Summary
 A tiny debugging helper from Shinobi Legends that writes a debug line when a module is reported as slow. It does nothing on a standard core.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its hook only fires on the Shinobi Legends core, so it does nothing elsewhere.
+
 ## What it does
 - When its hook fires, it prints a debug line: "Slow module: '<module>' took <n>s to complete on <date>", using the `modulename`, `duration` and `date` values passed in.
 - The settings note says it is only triggered for a user with SU_DEBUG_OUTPUT, so only staff with debug output would see the line.

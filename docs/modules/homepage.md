@@ -7,6 +7,9 @@
 ## Summary
 An unfinished stub from Legend of the Blue Dragon meant to replace the login page with a custom home page and count visits, logins and sign-ups. Only the module info and hook registration exist. Do not enable it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Unfinished stub that does nothing.
+
 ## What it does
 Nothing. The comments describe intended behaviour: count home page views, show POST error messages, restrict navigation on the home page to account creation, the warrior list and link exchange, and count logins, logouts and account creations.
 
