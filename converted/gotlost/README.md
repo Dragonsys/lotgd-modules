@@ -2,7 +2,7 @@
 
 `gotlost.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Kevin Hatfield - Arune
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-line forest event with no choices: the player gets lost and loses one forest turn. The loss is logged in the

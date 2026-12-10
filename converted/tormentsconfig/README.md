@@ -2,7 +2,7 @@
 
 `tormentsconfig.php` · **Category:** Graveyard · **Version:** 2.0.1 · **Author:** Iori
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Changes how many graveyard torments (grave fights) players get each new day, optionally only within a dragon-kill

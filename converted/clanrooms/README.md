@@ -2,7 +2,7 @@
 
 `clanrooms.php` · **Category:** Clan · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A private chat room for each clan's senior ranks. In the clan hall, members of rank 25 or higher (Leader and Founder

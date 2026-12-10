@@ -2,7 +2,7 @@
 
 `pitofdoom.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player falls into a spiked pit. Two times in fifteen they die (losing 5% experience and all gold,

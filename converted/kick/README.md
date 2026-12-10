@@ -2,7 +2,7 @@
 
 `kick.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Kick Player" link under Superuser in a player's bio for staff with user-editing rights. The link opens a page

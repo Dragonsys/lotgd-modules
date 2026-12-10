@@ -2,7 +2,7 @@
 
 `confront.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short joke forest event: the player meets MightyE, the author of LoGD. If the player has more than one forest fight

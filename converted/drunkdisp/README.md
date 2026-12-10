@@ -2,7 +2,7 @@
 
 `drunkdisp.php` · **Category:** Stat Display · **Version:** 2.0.1 · **Author:** Hex
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds "Sobriety" under Extra Info in the character stats. The bundled drinks module's `drunkeness` value is divided by

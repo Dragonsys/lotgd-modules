@@ -2,7 +2,7 @@
 
 `newbiegemgift.php` · **Category:** Rewards · **Version:** 2.0.1 · **Author:** Qwyxzl
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives each new player a one-time gift of gems after a set number of new days. Each new day counts up until `target`

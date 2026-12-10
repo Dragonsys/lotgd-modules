@@ -2,7 +2,7 @@
 
 `ravenswoop.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short forest event with no choices that is always a small setback: a raven swoops at the player, who loses one

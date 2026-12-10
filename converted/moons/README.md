@@ -2,7 +2,7 @@
 
 `moons.php` · **Category:** General · **Version:** 2.0.1 · **Author:** JT Traub
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A flavour module that tracks up to three moons, each with its own lunar cycle. Each game day every active moon moves one

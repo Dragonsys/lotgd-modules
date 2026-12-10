@@ -2,7 +2,7 @@
 
 `clanrequirements.php` · **Category:** Clan · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Requires a number of dragon kills before a player can found a clan. On the clan page of a player in no clan (no `op`,

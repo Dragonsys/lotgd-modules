@@ -2,7 +2,7 @@
 
 `streets.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Radioactivebloke
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Reduces village clutter by moving village links onto four "street" pages (Blades Boulevard, Market Street, Tavern

@@ -2,7 +2,7 @@
 
 `pqcasino.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A village casino with a chat area (commentary section `casino`) and a "High Card" table. At the table the player picks

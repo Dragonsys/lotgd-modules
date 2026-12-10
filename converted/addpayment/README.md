@@ -2,7 +2,7 @@
 
 `addpayment.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Rolland
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds an "Additional Payment Methods" link under "Other Info" in the Hunter's Lodge. The page tells players how to

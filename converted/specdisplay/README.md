@@ -2,7 +2,7 @@
 
 `specdisplay.php` · **Category:** Stat Display · **Version:** 1.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Specialty" line under "Vital Info" in the character stats (both names are settings), showing the name of the

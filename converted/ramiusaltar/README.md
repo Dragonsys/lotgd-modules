@@ -2,7 +2,7 @@
 
 `ramiusaltar.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** Enhas
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A simple graveyard event with no choices: the dead player relights a burned-out candle at an altar to Ramius and

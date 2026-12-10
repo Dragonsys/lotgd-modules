@@ -2,7 +2,7 @@
 
 `geisha.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Harry B and Kenny Chu
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event with no choices: the player chases a bandit away from a Geisha girl and is rewarded with gold, a random

@@ -2,7 +2,7 @@
 
 `dragonkills.php` · **Category:** Stat Display · **Version:** 1.0.1 · **Author:** Michael Tartre, modified by MarcTheSlayer
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Players who turn on the preference see their dragon-kill count as "DragonKills" under Personal Info in the character

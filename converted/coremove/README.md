@@ -2,7 +2,7 @@
 
 `coremove.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** DaveS, idea by bodinxx
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Moves core village links (Forest, Slay Other Players, Mercenary Camp, Hunter's Lodge, Weaponry, Armor, Bank, Gypsy

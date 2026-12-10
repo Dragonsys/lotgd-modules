@@ -2,7 +2,7 @@
 
 `forest_labyrinth.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL and Joker
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event meant as a balancing tool. The player is caught in a maze and can only run back the way they came. If

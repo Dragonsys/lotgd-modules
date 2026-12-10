@@ -2,7 +2,7 @@
 
 `dropthet.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Eric Stevens
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A joke text filter from lotgd.net. Through the game's `holiday` text hook it wraps every letter "t" and "T" in game

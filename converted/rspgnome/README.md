@@ -2,7 +2,7 @@
 
 `rspgnome.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Markus Wienhoefer
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest special event: a three-armed gnome challenges the player to rock-paper-scissors. The first side to two

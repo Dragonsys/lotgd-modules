@@ -2,7 +2,7 @@
 
 `farmiehelp.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Enhas
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Makes the game a little easier for new players. At each new day, characters with no more dragon kills than

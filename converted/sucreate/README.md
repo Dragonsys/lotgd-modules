@@ -2,7 +2,7 @@
 
 `sucreate.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Catscradler
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets staff with the user-editing flag open the game's own character creation page while signed in and create

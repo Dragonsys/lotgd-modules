@@ -2,7 +2,7 @@
 
 `gravegold.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** Harry Balzitch
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A graveyard event with no choices: the dead player searches the bodies lying around and finds "many pouches" of gold.

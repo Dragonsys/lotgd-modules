@@ -2,7 +2,7 @@
 
 `mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** ThriceBornPhoenix
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A comic forest event parodying the 8-bit Theater web comic: a dim fighter in red armour is looking for his lost

@@ -2,7 +2,7 @@
 
 `turnscap.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Sixf00t4
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Caps the number of forest turns a player can have at the start of a new day, for servers where buffs, mounts and

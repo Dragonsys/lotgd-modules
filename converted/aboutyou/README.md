@@ -2,7 +2,7 @@
 
 `aboutyou.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** DaveS
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds up to three info pages, written by the admin, linked from the login page under an "Other Info" heading (for

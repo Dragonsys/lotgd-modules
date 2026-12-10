@@ -2,7 +2,7 @@
 
 `doomgloom.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** ThricebornPhoenix
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Ramius-themed forest event (weight 100): on a grey road a ghostly carriage approaches, and the player can pray, wait

@@ -2,7 +2,7 @@
 
 `pvpimmunity.php` · **Category:** PVP · **Version:** 2.0.1 · **Author:** JT Traub
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets players opt out of player-versus-player fighting with a "Willing to engage in PvP?" option on an options page linked from their Preferences

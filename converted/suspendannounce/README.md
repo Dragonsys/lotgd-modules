@@ -2,7 +2,7 @@
 
 `suspendannounce.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Oliver Brendel based on Server Maintenance Suspension by Eric Stevens
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows a large red banner on every page: "The server will be suspended for maintenance shortly, please log out

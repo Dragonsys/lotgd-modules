@@ -2,7 +2,7 @@
 
 `batteredshrine.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event at a shrine a dragon has wrecked. The knight there asks for a gem (or more, by setting); if the player

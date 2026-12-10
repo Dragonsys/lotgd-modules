@@ -2,7 +2,7 @@
 
 `donationday.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Hands out free donation points, for servers that use donation points as an in-game currency without real donations.

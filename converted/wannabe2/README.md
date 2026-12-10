@@ -2,7 +2,7 @@
 
 `wannabe2.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player fends off a Wannabe Knight and gains 2% experience straight away, then may return to the

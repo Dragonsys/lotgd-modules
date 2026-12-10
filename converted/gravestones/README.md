@@ -2,7 +2,7 @@
 
 `gravestones.php` · **Category:** Shades · **Version:** 2.0.1 · **Author:** ShadowRaven
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds **Places > Read Gravestones** in the Shades. The page shows one of 53 joke epitaphs at random; "Read another

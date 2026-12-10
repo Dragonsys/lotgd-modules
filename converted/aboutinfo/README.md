@@ -2,7 +2,7 @@
 
 `aboutinfo.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets the admin add free text (colour codes and HTML) to the game's About page without editing `about.php`. When the

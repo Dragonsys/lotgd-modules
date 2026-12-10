@@ -2,7 +2,7 @@
 
 `halloween_xp.php` · **Category:** Holidays|Halloween · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives a percentage experience bonus on forest victories during a date range, and a "Happy Halloween" buff as a

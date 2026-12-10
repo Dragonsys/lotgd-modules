@@ -2,7 +2,7 @@
 
 `homenavs.php` · **Category:** PQcomp · **Version:** 2.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets the admin add up to ten custom links, each under its own heading, to the navigation of the home (login) page,

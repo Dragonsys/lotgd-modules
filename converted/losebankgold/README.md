@@ -2,7 +2,7 @@
 
 `losebankgold.php` · **Category:** Forest Specials · **Version:** 4.0.1 · **Author:** DaveS
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event with no choices: the player is knocked out from behind, and an impostor wearing their face withdraws

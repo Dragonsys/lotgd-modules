@@ -2,7 +2,7 @@
 
 `elessasfall.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Elessa, technical assistant: Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A gender-sensitive forest special: the player finds a path to a waterfall where an elven maiden is bathing. They can

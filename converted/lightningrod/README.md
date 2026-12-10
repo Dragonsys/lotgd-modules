@@ -2,7 +2,7 @@
 
 `lightningrod.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Lightbringer, tweaked by Enderandrew
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A harsh forest event: lightning strikes the player's weapon, and what happens depends on the player's spirits for the

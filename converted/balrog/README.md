@@ -2,7 +2,7 @@
 
 `balrog.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** John M
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A rare forest event (weight 15) for veteran players: a Balrog attacks near the town. Players with `mindk` dragon kills

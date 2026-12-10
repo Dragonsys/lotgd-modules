@@ -2,7 +2,7 @@
 
 `lep.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert, Converted by: Arune
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-page forest event: the player comes across a leprechaun relieving himself and quietly takes some gold from his

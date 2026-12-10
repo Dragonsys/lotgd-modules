@@ -2,7 +2,7 @@
 
 `madshepherd.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Nevhiliel aka Harthas
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event (weight 60, no daily limit) in which the player meets a stray sheep. Leaving ends the event; taking a

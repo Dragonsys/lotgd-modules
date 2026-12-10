@@ -2,7 +2,7 @@
 
 `mushstrength.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: a tired player finds a mushroom patch and may take a bite or leave it. A bite is a coin flip: either a

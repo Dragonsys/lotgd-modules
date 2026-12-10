@@ -2,7 +2,7 @@
 
 `chains.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Gary Hartzell
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 On a new day right after being resurrected (spirits below -2), a player has a `chance`% (default 25) of rising from

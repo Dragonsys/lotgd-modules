@@ -2,7 +2,7 @@
 
 `goblinchest.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: two goblins argue over a wooden chest. The player can open it or walk away. Opening it gives one of

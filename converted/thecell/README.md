@@ -2,7 +2,7 @@
 
 `thecell.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A moderation "jail". Staff whose `thecell` preference is set get a **The Cell** link among the staff pages. The cell

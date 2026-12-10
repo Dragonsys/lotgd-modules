@@ -2,7 +2,7 @@
 
 `showoff.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Steve McCorry
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A small forest event: the player comes across a crowd and may show off or pass on by. Showing off gives, 2 times in

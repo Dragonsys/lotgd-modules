@@ -2,7 +2,7 @@
 
 `taleteller.php` · **Category:** Gardens · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Flavour only: adds "Tale Teller" under "View" in the Gardens. Each visit tells one of 14 darkly twisted fairy-tale

@@ -2,7 +2,7 @@
 
 `annoyingkid.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Eric, edited by Zach, SUPER IDIOT!
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A one-page joke event in the forest: a warrior shoves a whining kid, and the player either picks up a dropped gem or

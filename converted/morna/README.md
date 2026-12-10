@@ -2,7 +2,7 @@
 
 `morna.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Coding by Silverfox, text & Sandeman race by Ann Wilson
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player comes across a young woman grooming a "black unicorn". Leaving does nothing. Attacking her

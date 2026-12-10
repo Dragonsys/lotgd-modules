@@ -2,7 +2,7 @@
 
 `graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** Nightwind
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A graveyard event: the dead player finds a cavern full of dragon bones under an obelisk. Entering needs soul points

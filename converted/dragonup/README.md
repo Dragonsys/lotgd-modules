@@ -2,7 +2,7 @@
 
 `dragonup.php` · **Category:** Dragon · **Version:** 2.0.1 · **Author:** Kevin Hatfield changes by Oliver Brendel
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 For players with two or more dragon kills, the Green Dragon is replaced by one of five named variants, picked at

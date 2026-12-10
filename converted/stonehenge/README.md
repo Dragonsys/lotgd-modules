@@ -2,7 +2,7 @@
 
 `stonehenge.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Colin Harvie, updates by JT Traub
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 The classic forest special: the player finds a stone circle and may step into it for an unpredictable result. Of 22

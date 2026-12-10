@@ -2,7 +2,7 @@
 
 `brambles.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** LoneStrider of Legendgard
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short, purely negative forest event with no choices: the player stumbles into a patch of brambles and thorns and

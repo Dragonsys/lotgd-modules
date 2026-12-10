@@ -2,7 +2,7 @@
 
 `autolevel.php` · **Category:** Forest · **Version:** 2.0.1 · **Author:** Thanatos, modified by MarcTheSlayer
 
-**Conversion status:** ✅ Converted (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An opt-in player preference that levels the character up automatically after a winning fight once they have enough
