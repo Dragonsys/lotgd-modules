@@ -6,7 +6,8 @@ function blockcorenavs_getmoduleinfo()
     return [
         'name' => 'Core Blocknavs',
         'author' => 'Stephen Kise<br>Converted by Eric Baugh',
-        'version' => '2.0.0',
+        'version' => '2.0.1',
+        'download' => 'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/blockcorenavs/blockcorenavs.zip',
         'category' => 'Administrative',
         'description' => 'Removes some of core navs that are not necessary',
         'settings' => [
