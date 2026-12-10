@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (3)
+- 🚧 **Converted - Not Tested** (4)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (24)
+- 📋 **Planned** (23)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -2263,7 +2263,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
 | ❌ | 🟢 | ✅ | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
 | ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
-| ❌ | 🟢 | 📋 | [Charm Display](modules/charmdisplay.md) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
+| ❌ | 🟢 | 🚧 | [Charm Display](modules/charmdisplay.md) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
 | ❌ | 🟡 | ❌ | [Collectibles HoF](modules/collecthof.md) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
 | ❌ | 🟢 | 📋 | [Displays Gold in Bank Stat](modules/goldbank.md) | Shows the player's bank balance in brackets next to their gold in the character stats. |
 | ❌ | 🟢 | ✅ | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
