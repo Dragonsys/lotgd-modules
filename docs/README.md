@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (263)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1313)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1312)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
 
@@ -2024,7 +2024,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Bloodlust](modules/rbufftroll.md) | A racial bonus (intended for Trolls) that adds attack based on the player's number of PvP kills. |
+| ❌ | 🟢 | 🚧 | [Bloodlust](modules/rbufftroll.md) | A racial bonus (intended for Trolls) that adds attack based on the player's number of PvP kills. |
 | ❌ | 🟡 | ❌ | [Gold Fever](modules/rbuffdwarf.md) | A racial bonus (intended for Dwarves) that raises the player's maximum hit points according to the gold they carry. |
 
 ## Rassen
