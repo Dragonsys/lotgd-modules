@@ -1,8 +1,8 @@
 # PQ Gift Shop 3
 
-`pqgiftshop3.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`pqgiftshop3.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A village gift shop (themed as gifts for "Fellow Warriors") where a player buys one of twelve gifts for another
@@ -15,10 +15,13 @@ gift and the note (worded as the card's text when the gift's name contains "card
    original keeps its page code in the shared `modules/lib/pqgiftshop.php`; the layout is kept). This converted
    `lib/pqgiftshop.php` replaces the original shared file; the other PQ gift shops (`pqgiftshop`, `pqgiftshop2`) that
    include it would need the same conversion.
-2. Resurrection only installs modules on its bundled list. Add `'pqgiftshop3'` to `resurrection_bundled_modules()` and
-   `'pqgiftshop3' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqgiftshop3` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'pqgiftshop3'` to `resurrection_bundled_modules()` and
+   `'pqgiftshop3' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -31,6 +34,7 @@ gift and the note (worded as the card's text when the gift's name contains "card
 
 ## Changes from the original
 - Version raised from 2.22 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqgiftshop3/pqgiftshop3.zip>). Nothing else changed from the tested 3.0.
 - Replaced the short open tag `<?` with `<?php`, added the entry guard to both PHP files and removed their closing `?>`.
 - `gsloc` was a `location` setting, a type Resurrection refuses (the module could not be configured); it is now a
   `string` holding the village name, with the same default.

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function banknin_getmoduleinfo(){
 	$info = array(
 			"name"=>"Bank Ninja",
-			"version"=>"2.0",
+			"version"=>"2.0.1",
 			"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 			"category"=>"Forest",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/banknin/banknin.zip",
 			"settings"=>array(
 				"uses"=>"How often can somebody use this per day?|99",
 				"name"=>"Name of the bank courier,|Berta",

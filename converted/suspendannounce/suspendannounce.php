@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function suspendannounce_getmoduleinfo(){
 	$info = array(
 		"name"=>"Suspension Announce",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel based on Server Maintenance Suspension by Eric Stevens`0<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/suspendannounce/suspendannounce.zip",
 		"settings"=>array(
 				"Settings for the Announce,title",
 				"reason"=>"Reason for the announce,text",

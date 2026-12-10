@@ -5,9 +5,9 @@ function availability_getmoduleinfo(){
 	$info = array(
 		"name"=>"EquipmentAvailability",
 		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Equipment Modifications",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/availability/availability.zip",
 		"settings"=>array(
 			"Availability - Weapons,title",
 				"weapon1"=>"How many level 1 weapons are currently available?,int|190",

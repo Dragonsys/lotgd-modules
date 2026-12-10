@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pvpquotes_getmoduleinfo(){
 	$info = array(
 		"name"=>"PvP Quotes",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel `@inspired by `tXChrisX`0<br>Converted by Eric Baugh",
 		"category"=>"PVP",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pvpquotes/pvpquotes.zip",
 		"prefs"=>array(
 			"PvP Quotes Preferences,title",
 			"user_win"=>"Give quotes you want to have displayed to the enemy if you attack somebody and defeat him (quotes seperated by ; please),text|",

@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dropthet_getmoduleinfo(){
 	$info = array(
 		'name'=>"Drop the T",
-		'version'=>'2.0',
+		'version'=>'2.0.1',
 		'author'=>'Eric Stevens<br>Converted by Eric Baugh',
 		'category'=>'Administrative',
-		'download'=>'',
+		'download'=>'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dropthet/dropthet.zip',
 	);
 	return $info;
 }

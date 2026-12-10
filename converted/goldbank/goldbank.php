@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function goldbank_getmoduleinfo(){
 	$info = array(
 		"name"=>"Displays Gold in Bank Stat",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Frederic Hutow<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>""
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/goldbank/goldbank.zip"
 	);
 	return $info;
 }

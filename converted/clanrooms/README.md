@@ -1,8 +1,8 @@
 # Clan Rooms (Chatroom)
 
-`clanrooms.php` · **Category:** Clan · **Version:** 2.0 · **Author:** Oliver Brendel
+`clanrooms.php` · **Category:** Clan · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 A private chat room for each clan's senior ranks. In the clan hall, members of rank 25 or higher (Leader and Founder
@@ -11,16 +11,20 @@ on Resurrection) see "Secret Conversation Room" under "Clan Rooms". The room is 
 
 ## Installing on Resurrection
 1. Copy `clanrooms.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'clanrooms'` to `resurrection_bundled_modules()` and
-   `'clanrooms' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clanrooms` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'clanrooms'` to `resurrection_bundled_modules()` and
+   `'clanrooms' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanrooms/clanrooms.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 
 ## Limits on Resurrection

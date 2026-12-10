@@ -5,9 +5,9 @@ function creaturestats_getmoduleinfo(){
 	$info = array(
 		"name"=>"Modify Creature Stats",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/creaturestats/creaturestats.zip",
 		"prefs-creatures"=>array(
 			"Modify Creature Stats,title",
 			"Please note: It is very very easy to make a creature which is too hard or gives too much reward. Please be VERY VERY careful in how you change things. Also -- at low levels even one or two points can be a major change.  Think about the game balance.,note",

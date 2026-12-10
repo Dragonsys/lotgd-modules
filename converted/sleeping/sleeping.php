@@ -13,9 +13,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function sleeping_getmoduleinfo(){
         $info = array(
         "name"=>"Sleeping Dwarf",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`2Robert `7- Coverted by: Arune`0<br>Converted by Eric Baugh",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/sleeping/sleeping.zip",
         "category"=>"Forest Specials",
         "settings"=>array(
 		"Sleeping Dwarf Settings,title",

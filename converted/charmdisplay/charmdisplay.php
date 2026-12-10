@@ -4,9 +4,9 @@ function charmdisplay_getmoduleinfo(){
 	$info = array(
 		"name"=>"Charm Display",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/charmdisplay/charmdisplay.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will allow for users to see how much charm they have and even get a compliment based on their charm level.",
 		"settings"=>array(

@@ -10,7 +10,7 @@ The LotGD game code itself, every released version from 0.9.0 to 1.2.7 DragonPri
 |---|---|
 | [modules/](modules/) | The modules as published, one `<module>.php` each. Readmes, images and SQL from a module's download are in its own folder, `modules/<module>/`. |
 | [docs/](docs/README.md) | One page per module: what it does, settings, player preferences, hooks, tables and files, and bugs or PHP-version problems found in the source. The index groups them by category and shows each module's Resurrection, port-effort and conversion status. |
-| [converted/](converted/README.md) | 211 modules converted to run on [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) v1.1.0, each with a README listing every change from the original. |
+| [converted/](converted/README.md) | 238 modules converted to run on [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) v1.1.0, each with a README listing every change from the original. |
 | [improbable-island/](improbable-island/README.md) | 180 modules from the Improbable Island game, with their own docs. They are kept apart because they need Improbable Island's own core. |
 
 ## Where the modules come from
