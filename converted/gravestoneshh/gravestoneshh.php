@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gravestoneshh_getmoduleinfo(){
         $info = array(
         "name"=>"GraveStones - Haunted House",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`)ShadowRaven - Edited by KainStrider`0<br>Converted by Eric Baugh",
         "category"=>"Shades",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gravestoneshh/gravestoneshh.zip",
 
 );
 return $info;

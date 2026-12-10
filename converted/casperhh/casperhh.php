@@ -11,11 +11,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function casperhh_getmoduleinfo(){
 	$info = array(
 	"name"=>"Casper RPS Game - Haunted House",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert - Incorporated and Edited by `7KainStrider`0<br>Converted by Eric Baugh",
 	"category"=>"Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/casperhh/casperhh.zip",
 	);
 	return $info;
 }

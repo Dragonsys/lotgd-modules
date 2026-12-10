@@ -4,8 +4,8 @@ function trickortreathh_getmoduleinfo(){
 	$info = array(
 			"name" => "Trick or Treat - Haunted House",
 			"author" => "`b`&Ka`6laza`&ar`b Incorporated, Edited, and Cloned by KainStrider`0<br>Converted by Eric Baugh",
-			"version" => "2.0",
-			"download" => "",
+			"version" => "2.0.1",
+			"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trickortreathh/trickortreathh.zip",
 			"category" => "Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
 			"description" => "Monsters play Trick or Treat in the haunted house",

@@ -22,9 +22,9 @@ and getting a small, Audrey-like buff, and  winning 5 times the price.
 function pumpkinhouse_getmoduleinfo(){
 	$info = array(
 		"name"=>"Pumpkin Carving - Haunted Castle",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`\$Red Yates, Edits by KainStrider for Haunted House`0<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pumpkinhouse/pumpkinhouse.zip",
 		"category"=>"Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
 		"settings"=>array(
