@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (1)
+- 🚧 **Converted - Not Tested** (2)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (26)
+- 📋 **Planned** (25)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -697,7 +697,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [EquipmentAvailability](modules/availability.md) | Gives the weapon and armor shops a limited, server-wide stock per item level. Buying uses up stock, low stock raises prices for experienced players, and stock is refilled every game day. |
+| ❌ | 🟢 | 🚧 | [EquipmentAvailability](modules/availability.md) | Gives the weapon and armor shops a limited, server-wide stock per item level. Buying uses up stock, low stock raises prices for experienced players, and stock is refilled every game day. |
 
 ## Equipment Shop
 
