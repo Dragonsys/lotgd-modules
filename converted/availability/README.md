@@ -1,0 +1,58 @@
+# EquipmentAvailability
+
+`availability.php` · **Category:** Equipment Modifications · **Version:** 2.0 · **Author:** Christian Rutsch
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+
+## What it does
+Gives the weapon and armor shops a limited, server-wide stock for each item strength (1 to 15). Each purchase uses up
+one; an item with no stock is shown as "currently not available" and the shop says to check again tomorrow. When stock
+is below 50, players with more than 2 dragon kills see "(only N left!)" and a higher price. Once per game day each
+stock is raised by half its maximum (220 for strength 1, down to 80 for strength 15), and the new stocks are written to
+the game log.
+
+## Installing on Resurrection
+1. Copy `availability.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'availability'` to `resurrection_bundled_modules()` and
+   `'availability' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Type | Default |
+|---|---|---|---|
+| weapon1 … weapon15 | How many weapons of each strength are currently available | int | 190, 180, … 50 |
+| armor1 … armor15 | How many armors of each strength are currently available | int | 190, 180, … 50 |
+| purchasesame | Are players allowed to purchase equipment they already own? | bool | 1 |
+
+| Preference | Description | Type | Default |
+|---|---|---|---|
+| prices | Last valid prices (the prices the player was last shown; serialised) | viewonly | (empty) |
+
+## Changes from the original
+- Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Added the entry guard and removed the closing `?>`.
+- The `modify-weapon` and `modify-armor` hooks are registered at priority 2147483646 instead of `INT_MAX-1`. On 64-bit PHP `INT_MAX-1` is larger than the hook table's `priority` column (a signed 32-bit integer), so the install failed on a strict database; 2147483646 still runs them last.
+- **Bug fixed: `purchasesame` now works.** The code read a setting `allowpurchase` that does not exist (always empty),
+  so players could never buy an item of the strength they already had, whatever the setting said (the doc's Notes).
+  It now reads `purchasesame`: on (the default) allows it, off shows "You already have a weapon (armor) of this
+  strength." in place of the price and offers no buy button.
+- **Buying is a POST on Resurrection.** The shops now buy only through their own POST form; a GET of the old
+  `weapons.php?op=buy` address just shows the shop. The module now treats such a GET as the shop's list, as the shop
+  does. Without that, a restored buy page would have used up one stock of every affordable item it listed.
+- On the purchase the shop calls the module's hook once, inside its locked purchase transaction; the module reverts the
+  price to the one the player was shown and uses up one stock there, as before.
+- `$price` was left unset on some paths (out of stock, players with 2 or fewer dragon kills) and then read, a fatal
+  notice on Resurrection; it now starts as the item's price (the saved price is the same as before).
+- Stocks, strengths, prices and the trade-in value are cast to integers; the raised price is rounded to a whole number.
+- The saved `prices` preference is read with `unserialize()` limited to plain values, and an empty one is an empty list.
+
+## Limits on Resurrection
+- As in the original, a stock is used up when the purchase is checked, just before the shop completes it (both now in
+  one transaction, so a failed purchase uses up nothing).
+- As in the original, the restock maximum (220 … 80) is higher than the install defaults (190 … 50).
+- The "(only N left!)" note and the higher price apply only to players with more than 2 dragon kills, as before.
+
+## Original
+The unconverted module and its documentation: [`modules/availability.php`](../../modules/availability.php),
+[`docs/modules/availability.md`](../../docs/modules/availability.md).
