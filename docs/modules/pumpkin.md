@@ -6,6 +6,9 @@
 ## Summary
 A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. The best carvers get their name displayed in the village.
 
+## Resurrection compatibility
+**Not planned for conversion.** The same carving contest is already converted as `pumpkinhouse`, which runs it in the Haunted House.
+
 ## What it does
 Adds "Pumpkin Patch" to the market section of the village nav in the configured village (none until `pumpkinloc` is set). The player may carve `perday` times per day (default 1) for `cost` gold (default 25). Result roll 1–30:
 

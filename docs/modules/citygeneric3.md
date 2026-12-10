@@ -7,6 +7,9 @@
 ## Summary
 A configurable extra city (default name Teserac) for the cities travel system, with optional DK and Lodge-point access rules, optional "open to everyone" days, and per-service blocking. citygeneric1, citygeneric2 and citygeneric3 are identical apart from their module name and default village name (Corinvale, Geneva, Teserac).
 
+## Resurrection compatibility
+**Not planned for conversion.** Identical to `citygeneric1` apart from the default city name; only `citygeneric1` will be converted.
+
 ## What it does
 - **Travel**: the city appears under More Dangerous Travel for players with at least `mindk` DKs who also have access. Access is granted when `points` is 0, when `points` is 1 and the player's total donation points are at least `cost`, when the player has bought a pass, or when the city is "open" today. If `travel` is Restricted, the link only appears in the `travelfrom` city. SU_EDIT_USERS users always get a superuser travel link.
 - **Lodge access modes** (`points`):

@@ -7,6 +7,9 @@
 ## Summary
 An old-style (non-specialtysystem) Naruto-themed specialty, made by renaming the core Thieving Skills module. It is not selectable as written and it uses the same specialty code `TS` as Thieving Skills, so it clashes with that module; not recommended.
 
+## Resurrection compatibility
+**Not planned for conversion.** A renamed copy of the converted core Thieving Skills (`specialtythiefskills`) that uses the same specialty code `TS`, so the two clash.
+
 ## What it does
 - Specialty code `TS`, colour `` `^ ``, name "Taijutsu".
 - Skill points rise by 1 each time the specialty is incremented; every 3 points gives one more daily use. At new day uses = skill/3, plus the game's `specialtybonus` if this is the player's specialty.

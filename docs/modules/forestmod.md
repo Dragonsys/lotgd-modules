@@ -7,6 +7,9 @@
 ## Summary
 Convenience navs in the forest: a "Complete Healing" link that heals without visiting the healer, and "till the end" search links that fight a forest creature automatically to the finish. Written for DragonPrime 1.1.0; for 1.1.1 and later the author's `forestmod_new` is the replacement.
 
+## Resurrection compatibility
+**Not planned for conversion.** The 1.1.0 version of `forestmod_new`, the same author's forest navs for 1.1.1 and later.
+
 ## What it does
 - Adds an "Actions" section to the forest navs:
   - **Complete Healing (X gold)**: shown when hurt and able to pay. Cost uses the core healer formula, log(level) x (missing HP + 10), times the `healmultiply` hook result. Heals to max HP plus any Tynan bonus HP (`tynan` module pref `hitpoints`), deducts the gold, and returns to the forest ("Marco, the flying healer").

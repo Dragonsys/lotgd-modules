@@ -7,6 +7,9 @@
 ## Summary
 A blank, fully admin-configured "gathering and production" profession: players gather raw materials, refine them, and craft weapons or armor (1–15 attack/defense) they can wear or sell. Prof. 2 ships with every name empty, so nothing useful appears until you fill in the settings. It is one of five identical blank copies (gpprof1–gpprof5) plus the preset gpmining, gpskinning and gpwoodcutting from the same pack.
 
+## Resurrection compatibility
+**Not planned for conversion.** Identical to `gpprof1` apart from its name (a second profession slot); only `gpprof1` will be converted.
+
 ## What it does
 All logic lives in the shared `modules/lib/gphook.php` (hooks) and `modules/lib/gprun.php` (pages); this file only holds settings and prefs. Every page uses the names you configure (`gathername`, `minename`, `raw2bar`, `bar2item`, etc.).
 

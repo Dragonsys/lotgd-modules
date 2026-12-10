@@ -7,6 +7,9 @@
 ## Summary
 Players can catch the flu in the forest, while travelling, or from a sick clan member. While sick they carry a small attack and defense penalty for a few days, then get a few days of immunity.
 
+## Resurrection compatibility
+**Not planned for conversion.** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues.
+
 ## What it does
 - **Forest / travel event** (weights 80 and 25): roll 0–100 against `fluchance` (default 30). On a hit, and if the player is not in a safe period, they get the flu for `flulast` days (default 3) and the "Flu Sickness" buff. Otherwise "you start to feel a little ill, but it soon passes".
 - **New day**:

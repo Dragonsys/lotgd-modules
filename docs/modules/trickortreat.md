@@ -7,6 +7,9 @@
 ## Summary
 A Halloween village feature: a hidden door sometimes appears in the village, and behind it a randomly chosen staff member (names set by the admin) plays trick or treat with the player, with big good or bad effects.
 
+## Resurrection compatibility
+**Not planned for conversion.** The same trick-or-treat door is already converted as `trickortreathh`, which runs it in the Haunted House.
+
 ## What it does
 - Each time the village description is shown there is a `villagepercent` chance (default 10%) that "A strange door has appeared" with a **Hidden Door** link in the gates section.
 - Entering picks one of nine staff members (settings `staff1`–`staff9`), then a 50/50 Trick or Treat. Effects by staff slot:

@@ -7,6 +7,9 @@
 ## Summary
 Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full.
 
+## Resurrection compatibility
+**Not planned for conversion.** An older version of `visalogin`, the same staff login page with a visa preference and a hook added.
+
 ## What it does
 - Visiting `index.php?op=backdoor` redirects to the module's page, which shows a copy of the standard login form plus a hidden field `sulogin`.
 - On login with that field set, players without `SU_EDIT_COMMENTS` or `SU_EDIT_USERS` get an error message and are sent back to the home page.
