@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (14)
+- 🚧 **Converted - Not Tested** (15)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (13)
+- 📋 **Planned** (12)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -2265,7 +2265,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟢 | 🚧 | [Charm Display](modules/charmdisplay.md) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
 | ❌ | 🟡 | ❌ | [Collectibles HoF](modules/collecthof.md) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
-| ❌ | 🟢 | 📋 | [Displays Gold in Bank Stat](modules/goldbank.md) | Shows the player's bank balance in brackets next to their gold in the character stats. |
+| ❌ | 🟢 | 🚧 | [Displays Gold in Bank Stat](modules/goldbank.md) | Shows the player's bank balance in brackets next to their gold in the character stats. |
 | ❌ | 🟢 | ✅ | [DragonKill Display](modules/dragonkills.md) | Lets players show their dragon-kill count in the character stats panel. |
 | ❌ | 🟢 | ✅ | [Drunk Display](modules/drunkdisp.md) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
 | ❌ | 🟢 | ✅ | [Drunkness Bar](modules/drnknsbar.md) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
