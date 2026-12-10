@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function clanadmin_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clan Admin Functions",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Clan",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanadmin/clanadmin.zip",
 	);
 	return $info;
 }

@@ -8,9 +8,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function stuckdwarf_getmoduleinfo(){
         $info = array(
         "name"=>"Stuck Dwarf",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`2Robert`0<br>Converted by Eric Baugh",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stuckdwarf/stuckdwarf.zip",
         "category"=>"Forest Specials",
         "settings"=>array(
 		"Stuck Dwarf Settings,title",

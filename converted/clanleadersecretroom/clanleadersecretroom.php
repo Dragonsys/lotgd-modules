@@ -5,9 +5,9 @@ function clanleadersecretroom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clanleader Secret Room (Chatroom)",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Gypsy",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanleadersecretroom/clanleadersecretroom.zip",
 	);
 	return $info;
 }

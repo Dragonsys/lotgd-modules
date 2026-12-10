@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function taxation_getmoduleinfo(){
 	$info = array(
 		"name"=>"Taxation System",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"Sneakabout<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/taxation/taxation.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"settings"=>array(
 			"Taxation System Settings,title",

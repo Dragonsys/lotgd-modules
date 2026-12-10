@@ -9,9 +9,9 @@ function showfavors_getmoduleinfo()
 	$info = array(
 	"name"=>"Show Favours",
 	"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"category"=>"Stats",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/showfavors/showfavors.zip",
 	);
 	return $info;
 }

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function healer_buffremoval_getmoduleinfo(){
 	$info = array(
 			"name"=>"Healer removes bad buffs",
-			"version"=>"2.0",
+			"version"=>"2.0.1",
 			"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 			"category"=>"Forest",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/healer_buffremoval/healer_buffremoval.zip",
 			"vertxtloc"=>"",
 			"description"=>"Healer will remove certain buffs that are bad",
 			"settings"=>array(

@@ -4,7 +4,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function chipmunks_getmoduleinfo(){
 	$info = array(
 		"name"=>"Chipmunks",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/chipmunks/chipmunks.zip",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"prefs"=>

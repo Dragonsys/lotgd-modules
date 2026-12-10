@@ -5,9 +5,9 @@ function clanrooms_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clan Rooms (Chatroom)",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Clan",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanrooms/clanrooms.zip",
 	);
 	return $info;
 }

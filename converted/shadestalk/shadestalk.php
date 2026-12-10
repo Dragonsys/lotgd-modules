@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function shadestalk_getmoduleinfo(){
     $info = array(
         "name"=>"Another Place In The Shades",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
         "category"=>"Shades",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/shadestalk/shadestalk.zip",
     );
     return $info;
 }

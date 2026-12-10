@@ -4,9 +4,9 @@ function specdisplay_getmoduleinfo(){
 	$info = array(
 		"name"=>"Specialty Display",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/specdisplay/specdisplay.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will display the Specialty that a user is using, in their Vital Info area.",
 		"settings"=>array(

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pqgiftshop3_getmoduleinfo(){
 	$info = array(
 		"name"=>"PQ Gift Shop 3",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqgiftshop3/pqgiftshop3.zip",
 		"settings"=>array(
 			"PQ Gift Shop Module Settings,title",
 			"gsloc"=>"Where does the Gift Shop appear,string|".getsetting("villagename", LOCATION_FIELDS),

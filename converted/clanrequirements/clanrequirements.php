@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function clanrequirements_getmoduleinfo(){
     $info = array(
         "name"=>"Clan Requirements",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
         "category"=>"Clan",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanrequirements/clanrequirements.zip",
         "settings"=>array(
             "Clan Reqs - Settings,title",
 			"mindks"=>"How many dks do founders need, range,1,30,1|8",

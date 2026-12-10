@@ -1,8 +1,8 @@
 # Charm Display
 
-`charmdisplay.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Chris Vorndran
+`charmdisplay.php` · **Category:** Stat Display · **Version:** 1.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Lets players show their charm, and an optional compliment based on it, under Personal Info in the character stats.
@@ -11,10 +11,13 @@ characters) chosen by four charm thresholds.
 
 ## Installing on Resurrection
 1. Copy `charmdisplay.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'charmdisplay'` to `resurrection_bundled_modules()` and
-   `'charmdisplay' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `charmdisplay` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'charmdisplay'` to `resurrection_bundled_modules()` and
+   `'charmdisplay' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -33,6 +36,7 @@ characters) chosen by four charm thresholds.
 
 ## Changes from the original
 - Version raised from 0.2 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/charmdisplay/charmdisplay.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard and removed the closing `?>`.
 - The charm and the four thresholds are cast to integers before they are compared (settings are strings).
 - The compliment starts empty, so thresholds set out of order can no longer leave it undefined (a fatal notice on

@@ -1,8 +1,8 @@
 # Halloween XP (timelocked)
 
-`halloween_xp.php` · **Category:** Holidays|Halloween · **Version:** 2.0 · **Author:** Oliver Brendel
+`halloween_xp.php` · **Category:** Holidays|Halloween · **Version:** 2.0.1 · **Author:** Oliver Brendel
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection v1.1.0)
+**Conversion status:** ✅ Converted (Resurrection v1.1.0)
 
 ## What it does
 Gives a percentage experience bonus on forest victories during a date range, and a "Happy Halloween" buff as a
@@ -12,10 +12,13 @@ no effect.
 
 ## Installing on Resurrection
 1. Copy `halloween_xp.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'halloween_xp'` to `resurrection_bundled_modules()`
-   and `'halloween_xp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `halloween_xp` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'halloween_xp'` to `resurrection_bundled_modules()` and
+   `'halloween_xp' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -29,6 +32,7 @@ no effect.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/halloween_xp/halloween_xp.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard.
 - **The bonus moved to another hook.** Resurrection never fires `forest-victory-xp` (it is not in the guide's list), so
   the bonus could never be paid. The module now hooks `battle-victory` and pays the bonus there on a won forest fight
