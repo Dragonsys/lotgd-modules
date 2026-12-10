@@ -391,6 +391,16 @@
         }
       }
     ],
+    "blockcorenavs": [
+      {
+        "version": "2.0.1",
+        "commit": "41e57ea31b4a3527aa9a35e4364684564e64ad14",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/blockcorenavs.php": "e994057586f4f2fe0665dd5ecb6bebad51e4593419e55880d96c74ed9ddfc51b"
+        }
+      }
+    ],
     "blufffight": [
       {
         "version": "1.0.1",
