@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (17)
+- 🚧 **Converted - Not Tested** (18)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (10)
+- 📋 **Planned** (9)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -1871,7 +1871,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | 📋 | [New Day Indicator](modules/newDayIndicator.md) | Adds a countdown to the next game day after the clock line in village descriptions. Small and harmless; works on stock 1.1.x as long as the village passes a `clock` entry to `villagetext`. |
+| ❌ | 🟢 | 🚧 | [New Day Indicator](modules/newDayIndicator.md) | Adds a countdown to the next game day after the clock line in village descriptions. Small and harmless; works on stock 1.1.x as long as the village passes a `clock` entry to `villagetext`. |
 
 ## Quest
 
