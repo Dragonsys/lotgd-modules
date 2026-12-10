@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (19)
+- 🚧 **Converted - Not Tested** (20)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (8)
+- 📋 **Planned** (7)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -1864,7 +1864,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
 | ❌ | 🟢 | ✅ | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
 | ❌ | 🟡 | ❌ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
-| ❌ | 🟢 | 📋 | [PvP Quotes](modules/pvpquotes.md) | Lets players set taunts that an attacker sees after losing a PvP fight to them. |
+| ❌ | 🟢 | 🚧 | [PvP Quotes](modules/pvpquotes.md) | Lets players set taunts that an attacker sees after losing a PvP fight to them. |
 | ❌ | 🟡 | ❌ | [War](modules/villagewar.md) | A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes. |
 
 ## Quality of Life
