@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (20)
+- 🚧 **Converted - Not Tested** (21)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (7)
+- 📋 **Planned** (6)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -2087,7 +2087,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Alternative Resurrection](modules/alternativeresurrect.md) | Replaces the death overlord's normal resurrection with one that does not grant a new day. |
-| ❌ | 🟢 | 📋 | [Another Place In The Shades](modules/shadestalk.md) | Adds a second chat room, "The Mourning Cemetery", for dead players in the Shades. |
+| ❌ | 🟢 | 🚧 | [Another Place In The Shades](modules/shadestalk.md) | Adds a second chat room, "The Mourning Cemetery", for dead players in the Shades. |
 | ❌ | 🟢 | ✅ | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
 | ❌ | 🟢 | ❌ | [GraveStones - Haunted House](modules/gravestoneshh.md) | A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens. |
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. |
