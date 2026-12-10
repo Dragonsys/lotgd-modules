@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (5)
+- 🚧 **Converted - Not Tested** (6)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (22)
+- 📋 **Planned** (21)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -445,7 +445,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Avatars in PvP](modules/pvpavatars.md) | Shows the defender's validated avatar picture at the top of the PvP fight page. |
-| ❌ | 🟢 | 📋 | [Clan Admin Functions](modules/clanadmin.md) | Lets clan leaders close their clan to new applications, and blocks applications to closed clans. |
+| ❌ | 🟢 | 🚧 | [Clan Admin Functions](modules/clanadmin.md) | Lets clan leaders close their clan to new applications, and blocks applications to closed clans. |
 | ❌ | 🔴 | ❌ | [Clan Approval](modules/clanadminapproval.md) | Requires staff approval before a newly founded clan can use its clan hall. |
 | ❌ | 🔴 | ❌ | [Clan Automatic DK Rewards](modules/clandkrewards.md) | Pays clan members a reward of gold and/or gems from the clan vault (clanvault module) after each dragon kill, with an optional extra bonus for fast DKs. |
 | ❌ | 🔴 | ❌ | [Clan Avatars](modules/clan_avatars.md) | Lets clan leaders upload an image as their clan's avatar for a gem fee. |
