@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (0)
+- 🚧 **Converted - Not Tested** (1)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (27)
+- 📋 **Planned** (26)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -1117,7 +1117,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [About Page Server Info](modules/aboutinfo.md) | Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`. |
 | ❌ | 🟢 | ✅ | [Activity Core](modules/activity.md) | A small core module that keeps a per-player pool of "activity turns" for other modules to spend. |
-| ❌ | 🟢 | 📋 | [Add HOF](modules/addhof.md) | Adds a "Hall of Fame" link to the village, the shades and the graveyard so players can reach the Hall of Fame from more places, including while dead. |
+| ❌ | 🟢 | 🚧 | [Add HOF](modules/addhof.md) | Adds a "Hall of Fame" link to the village, the shades and the graveyard so players can reach the Hall of Fame from more places, including while dead. |
 | ❌ | 🟢 | ✅ | [Additional Bioinfos](modules/additionalbioinfos.md) | Lets players add extra free text and simple physical details (age, height, eye and hair colour) to their bio, set from their preferences page. |
 | ❌ | 🔴 | ❌ | [Advertising](modules/advertising.md) | Framework for showing banner ads on every page, with an approval queue for user-submitted banners and a Hunter's Lodge option for players to pay donator points to opt out of ads. |
 | ❌ | 🔴 | ❌ | [Advertising -- Amazon](modules/advertising_amazon.md) | Ad provider for the `advertising` module that supplies Amazon Associates banners tagged with your tracking ID. |
