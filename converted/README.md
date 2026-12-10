@@ -1,7 +1,7 @@
 # Modules converted for Resurrection
 
 Each folder here holds one module from `modules/` converted to run on
-[Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) v1.1.0,
+Legend of the Green Dragon Resurrection v1.1.0 and on [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced),
 with a `README.md` that covers what it does, how to install it, its settings, every change made from the original, and
 what does not work on Resurrection.
 
@@ -46,7 +46,7 @@ module list records it, and on Resurrection itself it must match the one added t
 
 ## The compatible module list
 
-[Dragonsys/lotgd-resurrection-enhanced](https://git.dragonroost.org/Dragonsys/lotgd-resurrection-enhanced), a modified
+[Dragonsys/lotgd-resurrection-enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), a modified
 Resurrection, ships a list of the modules here that are converted and tested (✅ in the Conversion column of
 [docs/README.md](../docs/README.md)): each one's tested version and the SHA-256 of every PHP file it ships. Its Modules
 page installs a module only while every one of those files is exactly the tested one (line ends aside), and it checks
