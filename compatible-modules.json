@@ -19,6 +19,16 @@
         }
       }
     ],
+    "aboutthisserver": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/aboutthisserver.php": "6f1a76c9a5c2269f6d9adfa3f11f783cd88aea5744758bf51fc7c184ad6ab820"
+        }
+      }
+    ],
     "aboutyou": [
       {
         "version": "2.0.1",
@@ -524,6 +534,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/calendar.php": "5db4892fae214ad8286916b0c2f0cbbbcb24b36bd8c3c34d8f6963dbdf9325e6"
+        }
+      }
+    ],
+    "casperhh": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/casperhh.php": "58b1dad7d09892e0f566840f30bc437ecc80c3ea9531abb490374a12173e8341"
         }
       }
     ],
@@ -1961,6 +1981,16 @@
         }
       }
     ],
+    "gravestoneshh": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravestoneshh.php": "5c5a4f436500510b0987334fa07a8cdfda7b2656f97600f7191ff564302eedf7"
+        }
+      }
+    ],
     "grotto_logout": [
       {
         "version": "1.0.1",
@@ -2022,6 +2052,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/halloween_xp.php": "4538bbab41840014fe31765172bef0f4a9c2e1a4af693c3311c62b01f53bf00c"
+        }
+      }
+    ],
+    "hauntedhouse": [
+      {
+        "version": "1.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/hauntedhouse.php": "9756d76d60a35aece344905add3f31258ffbdff33738b8bede48de70e425d9e4"
         }
       }
     ],
@@ -2873,6 +2913,16 @@
         }
       }
     ],
+    "pktrack": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pktrack.php": "895ea10ba3b6a1c1b6cb910dca8c8949c18c24110fda939ec346255917627a88"
+        }
+      }
+    ],
     "playergifts": [
       {
         "version": "2.0.1",
@@ -2996,6 +3046,16 @@
         }
       }
     ],
+    "pumpkinhouse": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pumpkinhouse.php": "a7a55f3631c40501ec0375c6a4e8fc4dcc7c84752cd716d8b27c120cacf3e992"
+        }
+      }
+    ],
     "pvpimmunity": [
       {
         "version": "2.0.1",
@@ -3093,6 +3153,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/ravenswoop.php": "bc92045a5c3c41aebdee01eda80b636bad07718d258a34f6ae17a6afb8599256"
+        }
+      }
+    ],
+    "rbufftroll": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rbufftroll.php": "56bc8e42d13d3c541fa02b0eaf3164424bbbd6f08ba6033b455f3b8a5bc40b3e"
         }
       }
     ],
@@ -3853,6 +3923,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/travelers.php": "c5e3060ab2cdb9dd0de8b8d122323f77cf8e67addd5b9952d99a71c49c952dad"
+        }
+      }
+    ],
+    "trickortreathh": [
+      {
+        "version": "2.0.1",
+        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/trickortreathh.php": "446fd0037acfc78d7588932e2b17801458807c277bb4425e117ec5bc6cd50f1e"
         }
       }
     ],
