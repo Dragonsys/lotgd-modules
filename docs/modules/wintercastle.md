@@ -7,9 +7,6 @@
 ## Summary
 A seasonal explorable location reached from the village gates during a date window (default all of December). It is mostly descriptive rooms with chat areas, plus links to the Winter Castle trick-or-treat door and Casper's rock-paper-scissors game.
 
-## Resurrection compatibility
-**Not planned for conversion.** A winter-text copy of `hauntedhouse`, which is already converted.
-
 ## What it does
 - **Village** (between `start` and `end`): a line about an ice parlor near the gates and a "Winter Castle" link in the Village Gates section.
 - Rooms:

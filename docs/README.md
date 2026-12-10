@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1229)
+- ❌ **Not Converted** (1232)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (290)
+- ➖ **Not planned** (287)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -2653,6 +2653,6 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Casper RPS Game - Haunted House](modules/wc_casper.md) | A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news. **Not planned:** A winter copy of `casper`; the same game is already converted as `casperhh`. |
-| ❌ | 🔴 | ➖ | [Trick or Treat for Winter Castle, based on Haunted House](modules/wc_trickortreat.md) | A winter re-skin of `trickortreathh`: in the Winter Castle the player knocks on a locked door and gets a random "Frosty Bite" (bad) or "Frosty Kiss" (good) from one of nine winter characters. Same harsh outcomes and no daily limit. **Not planned:** A winter copy of `trickortreat`; the same feature is already converted as `trickortreathh`. |
-| ❌ | 🔴 | ➖ | [Winter Castle, copy of Haunted House](modules/wintercastle.md) | A seasonal explorable location reached from the village gates during a date window (default all of December). It is mostly descriptive rooms with chat areas, plus links to the Winter Castle trick-or-treat door and Casper's rock-paper-scissors game. **Not planned:** A winter-text copy of `hauntedhouse`, which is already converted. |
+| ❌ | 🔴 | ❌ | [Casper RPS Game - Haunted House](modules/wc_casper.md) | A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news. |
+| ❌ | 🔴 | ❌ | [Trick or Treat for Winter Castle, based on Haunted House](modules/wc_trickortreat.md) | A winter re-skin of `trickortreathh`: in the Winter Castle the player knocks on a locked door and gets a random "Frosty Bite" (bad) or "Frosty Kiss" (good) from one of nine winter characters. Same harsh outcomes and no daily limit. |
+| ❌ | 🔴 | ❌ | [Winter Castle, copy of Haunted House](modules/wintercastle.md) | A seasonal explorable location reached from the village gates during a date window (default all of December). It is mostly descriptive rooms with chat areas, plus links to the Winter Castle trick-or-treat door and Casper's rock-paper-scissors game. |
