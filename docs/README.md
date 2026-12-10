@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (266)
+- ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1275)
+- ❌ **Not Converted** (1270)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (249)
 
@@ -1296,9 +1296,9 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Casper RPS Game - Haunted House](modules/casperhh.md) | A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes. |
-| ❌ | 🔴 | ❌ | [Pumpkin Carving - Haunted Castle](modules/pumpkinhouse.md) | A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village. |
-| ❌ | 🔴 | ❌ | [Trick or Treat - Haunted House](modules/trickortreathh.md) | A Halloween room inside the Haunted House: the player knocks on a locked door, meets one of nine monsters and gets a random "trick" (bad) or "treat" (good) outcome. Several outcomes are harsh (death, losing all gold) and there is no daily limit. |
+| ❌ | 🔴 | ✅ | [Casper RPS Game - Haunted House](modules/casperhh.md) | A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes. |
+| ❌ | 🔴 | ✅ | [Pumpkin Carving - Haunted Castle](modules/pumpkinhouse.md) | A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village. |
+| ❌ | 🔴 | ✅ | [Trick or Treat - Haunted House](modules/trickortreathh.md) | A Halloween room inside the Haunted House: the player knocks on a locked door, meets one of nine monsters and gets a random "trick" (bad) or "treat" (good) outcome. Several outcomes are harsh (death, losing all gold) and there is no daily limit. |
 
 ## Holiday Texts
 
@@ -1342,7 +1342,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Halloween Ghosts by Yvo (timelocked)](modules/halloweenghosts.md) | A short Halloween forest event, active only between set dates, about the ghosts of a brother and sister who died apart in the "Third Great Ninja War". Meeting both peacefully reunites them; attacking one is a very hard fight. The text is written for the Naruto-themed Shinobi Legends game. |
 | ❌ | 🟢 | ❌ | [Halloween Surprise](modules/halloween.md) | A Halloween PvP free-for-all: everyone gets at least 30 PvP fights a day, every player can be attacked from anywhere, and some PvP attacks turn into a fight against a Halloween monster. There is no date check, so it is active whenever the module is enabled. |
 | ❌ | 🟢 | ✅ | [Halloween XP (timelocked)](modules/halloween_xp.md) | Gives a percentage experience bonus on forest victories during a date range and shows a "Happy Halloween" buff as a reminder. |
-| ❌ | 🔴 | ❌ | [Haunted House](modules/hauntedhouse.md) | A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary. |
+| ❌ | 🔴 | ✅ | [Haunted House](modules/hauntedhouse.md) | A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary. |
 | ❌ | 🔴 | ❌ | [Holiday - Monsters at Halloween](modules/halloween_monsters.md) | During a set date range, replaces the names, weapons and messages of forest enemies with Halloween monsters (ghosts, zombies, witches and so on), with a picture for each. The default dates make it never activate until the admin sets them. |
 | ❌ | 🔴 | ❌ | [The Pumpkin King in the Forest](modules/pumpkinking.md) | A Halloween forest event where the "Pumpkin King" demands candy. Players who give candy items receive random Halloween-class items in return. |
 
@@ -2093,7 +2093,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Alternative Resurrection](modules/alternativeresurrect.md) | Replaces the death overlord's normal resurrection with one that does not grant a new day. |
 | ❌ | 🟢 | ✅ | [Another Place In The Shades](modules/shadestalk.md) | Adds a second chat room, "The Mourning Cemetery", for dead players in the Shades. |
 | ❌ | 🟢 | ✅ | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
-| ❌ | 🟢 | ❌ | [GraveStones - Haunted House](modules/gravestoneshh.md) | A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens. |
+| ❌ | 🟢 | ✅ | [GraveStones - Haunted House](modules/gravestoneshh.md) | A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens. |
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. |
 | ❌ | 🟡 | ❌ | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
 | ❌ | 🔴 | ❌ | [PvP in Shades](modules/pvpshades.md) | Lets dead players attack other dead, logged-out players in the Shades, fighting with soul points for favor. |
