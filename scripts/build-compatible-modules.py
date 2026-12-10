@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Builds compatible-modules.json, the list of converted modules a Resurrection Enhanced game may install.
+
+The list takes every module docs/README.md marks as converted and tested for Resurrection (the Conversion column is a
+tick) and not bundled with Resurrection (the Resurrection column is a cross). For each one it records the version its
+file declares, the commit of this repo that was hashed, the oldest Resurrection Enhanced version the module works with
+(min_game), and the SHA-256 of every PHP file the module ships, at the path the file has in a game folder:
+
+- converted/<m>/<m>.php is modules/<m>.php
+- converted/<m>/lib/<f>.php is modules/lib/<f>.php
+- converted/<m>/<m>/<...>.php is modules/<m>/<...>.php
+
+A file is hashed with CRLF line ends read as LF, so a copy saved with either line end matches. The game installs,
+activates, reinstalls or uninstalls such a module only when every listed file of one listed version is in its game
+folder with that hash.
+
+A version already in the list stays, with the commit it was tested at, while its module is still on the tested list,
+so a host running an earlier tested version can still install it. Modules are sorted by name and each module's
+versions newest first.
+
+    python3 scripts/build-compatible-modules.py            # rewrite compatible-modules.json
+    python3 scripts/build-compatible-modules.py --check    # fail if it is out of date
+    python3 scripts/build-compatible-modules.py --previous old.json   # also keep the versions in old.json
+
+The checkout must be clean, so the commit named in each new entry is the code that was hashed. Run it on master right
+after the merge that changed the modules, and commit only compatible-modules.json on top.
+"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / 'compatible-modules.json'
+FORMAT = 1
+MIN_GAME = '1.5.0'
+# Modules that need a newer game than MIN_GAME, by module name.
+MIN_GAME_BY_MODULE = {}
+ROW = re.compile(r'^\| ❌ \| [^|]* \| ✅ \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
+VERSION = re.compile(r'''["']version["']\s*=>\s*["']([^"']+)["']''')
+HEX40 = re.compile(r'\A[0-9a-f]{40}\Z')
+HEX64 = re.compile(r'\A[0-9a-f]{64}\Z')
+
+
+def git(*args):
+    return subprocess.run(['git', '-C', str(ROOT), *args], capture_output=True, text=True, check=True).stdout
+
+
+def fingerprint(path):
+    return hashlib.sha256(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+
+
+def module_files(module):
+    """Every PHP file the module ships, by its path in a game folder."""
+    base = ROOT / 'converted' / module
+    files = {}
+    for path in sorted(base.rglob('*.php')):
+        relative = path.relative_to(base).as_posix()
+        if relative == module + '.php' or re.fullmatch(r'lib/[^/]+\.php', relative) or relative.startswith(module + '/'):
+            files['modules/' + relative] = fingerprint(path)
+        else:
+            raise SystemExit(f'{module}: {relative} has no place in a game folder')
+    if 'modules/' + module + '.php' not in files:
+        raise SystemExit(f'{module}: no converted/{module}/{module}.php')
+    return dict(sorted(files.items()))
+
+
+def version_key(version):
+    return [(0, int(part), '') if part.isdigit() else (1, 0, part) for part in re.split(r'[.\-]', version)]
+
+
+def read_checkout(allow_dirty):
+    # Only what is hashed must match HEAD: the modules and the table that names the tested ones.
+    status = git('status', '--porcelain', '--', 'converted', 'docs/README.md')
+    if status.strip() and not allow_dirty:
+        raise SystemExit('The checkout has changes; commit or remove them first:\n' + status)
+    commit = git('rev-parse', 'HEAD').strip()
+    names = sorted({m.group(1) for line in (ROOT / 'docs' / 'README.md').read_text(encoding='utf-8').splitlines()
+                    for m in [ROW.match(line)] if m})
+    if not names:
+        raise SystemExit('No converted and tested module found in docs/README.md')
+    owners, modules = {}, {}
+    for module in names:
+        files = module_files(module)
+        for path in files:
+            if path in owners:
+                raise SystemExit(f'{path} is shipped by both {owners[path]} and {module}')
+            owners[path] = module
+        source = (ROOT / 'converted' / module / (module + '.php')).read_text(encoding='utf-8', errors='replace')
+        versions = set(VERSION.findall(source))
+        if len(versions) != 1:
+            raise SystemExit(f'{module}: expected one declared version, found {sorted(versions)}')
+        modules[module] = {'version': versions.pop(), 'commit': commit,
+                           'min_game': MIN_GAME_BY_MODULE.get(module, MIN_GAME), 'files': files}
+    return commit, modules
+
+
+def load(path):
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if data.get('format') != FORMAT:
+        raise SystemExit(f'{path}: format {data.get("format")!r}, expected {FORMAT}')
+    return data['modules']
+
+
+def merge(modules, previous):
+    merged = {}
+    for module in sorted(modules):
+        entry = modules[module]
+        for old in previous.get(module, []):
+            # The same version with the same files keeps the commit it was first listed at, so a rerun changes nothing.
+            if old['version'] == entry['version'] and old['files'] == entry['files']:
+                entry = dict(entry, commit=old['commit'], min_game=old.get('min_game', entry['min_game']))
+        versions = {entry['version']: entry}
+        for old in previous.get(module, []):
+            if old['version'] not in versions:
+                versions[old['version']] = {'version': old['version'], 'commit': old['commit'],
+                                            'min_game': old.get('min_game', MIN_GAME),
+                                            'files': dict(sorted(old['files'].items()))}
+        merged[module] = sorted(versions.values(), key=lambda e: version_key(e['version']), reverse=True)
+    return merged
+
+
+def validate(merged):
+    for module, entries in merged.items():
+        for e in entries:
+            if list(e) != ['version', 'commit', 'min_game', 'files'] or not HEX40.match(e['commit']) \
+                    or not e['files'] or not all(HEX64.match(h) for h in e['files'].values()):
+                raise SystemExit(f'{module} {e.get("version")}: malformed entry')
+
+
+def render(merged):
+    return json.dumps({'format': FORMAT, 'modules': merged}, indent=2, ensure_ascii=False) + '\n'
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
+    parser.add_argument('--check', action='store_true',
+                        help="fail unless each module's newest entry matches the checkout")
+    parser.add_argument('--previous', type=Path, help='another list in this format whose versions are kept too')
+    args = parser.parse_args()
+    commit, modules = read_checkout(allow_dirty=args.check)
+    current = load(OUTPUT)
+    if args.check:
+        problems = [m for m in sorted(set(modules) | set(current))
+                    if m not in modules or m not in current
+                    or {k: current[m][0][k] for k in ('version', 'files')} != {k: modules[m][k] for k in ('version', 'files')}]
+        if problems:
+            raise SystemExit(f'{OUTPUT.name} is out of date for: ' + ', '.join(problems))
+        print(f'{OUTPUT.name} matches the checkout: {len(modules)} modules')
+        return
+    previous = current
+    if args.previous:
+        for module, entries in load(args.previous).items():
+            previous.setdefault(module, [])
+            previous[module] += [e for e in entries if e['version'] not in {x['version'] for x in previous[module]}]
+    merged = merge(modules, previous)
+    validate(merged)
+    OUTPUT.write_text(render(merged), encoding='utf-8', newline='\n')
+    print(f'Wrote {OUTPUT.name}: {len(merged)} modules, {sum(map(len, merged.values()))} versions, at {commit}')
+
+
+if __name__ == '__main__':
+    sys.exit(main())
