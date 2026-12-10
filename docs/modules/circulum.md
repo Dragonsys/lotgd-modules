@@ -8,6 +8,8 @@
 A "rebirth" system: once a player has enough dragon kills they can reset their character in a secret forest cave in exchange for a permanent bonus supplied by add-on modules (circulum_giveturns, circulum_atk, circulum_def, circulum_exp, circulumregen, circulumdmgshld). The core module only performs the reset and handles titles; it offers no bonuses on its own.
 
 ## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 **Works on Resurrection v1.1.0, with one part lost.** Rebirth works, but its free new day right after the reset is refused (one new day per game day). Details: modules/circulum/run/hiddencave.php:20-26 sets lasthit to 0000-00-00 and links "It is a new day!" to newday.php. Core: lib/newday_daily.php:126-130 uses the lastnewday marker first, so no second new day that game day. The reset itself (dragon.php-like field reset, race/specialty re-chosen) is porting work. (Core file paths are in the Resurrection v1.1.0 source.)
 
 ## What it does

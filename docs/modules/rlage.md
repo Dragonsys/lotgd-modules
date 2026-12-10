@@ -7,6 +7,9 @@
 ## Summary
 An unfinished stub from Legend of the Blue Dragon meant to record a player's date of birth and whether they are an adult. Only the module info and install function exist; it does nothing and should not be enabled.
 
+## Resurrection compatibility
+**Not planned for conversion.** Unfinished stub that does nothing.
+
 ## What it does
 Nothing yet. The install function registers three hooks whose intended purpose is given in comments:
 - `create-form` – add date-of-birth fields to the character creation form.

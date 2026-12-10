@@ -4,6 +4,9 @@
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 
+## Resurrection compatibility
+**Converted as `aboutthisserver`.** The converted copy is [`converted/aboutthisserver`](../../converted/aboutthisserver/): it is renamed to all lower case because Resurrection opens a module's settings page only for a lower-case module name (`resurrection_editor_module()` in `lib/typed_editor.php` accepts `[a-z][a-z0-9_]*`), and this module's settings (the server name, short name and description) could not be saved under its original name. This page keeps documenting the original `modules/aboutThisServer.php`.
+
 ## Summary
 Replaces the core About page with a module page showing your server name and a free-text description of the server. Written for Legend of the Blue Dragon (LotBD); on stock 1.1.x it mostly works but the nav-rewriting part looks for a LotBD nav section name.
 

@@ -7,6 +7,9 @@
 ## Summary
 An early, unfinished skeleton of an item/inventory/bazaar system from Legend of the Blue Dragon. It defines table layouts but never creates them, and the only working code is a newday clean-up of two JSON prefs. Not usable as is.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished skeleton of an item system: it never creates its tables and has nothing players can use. The `inventory` module is the finished item system.
+
 ## What it does
 - Nothing player-facing. No navs, shops or item use.
 - On new day, it walks the `in_use` pref and trims the `items` pref (removes items not present, caps counts at the in-use amount).

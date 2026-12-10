@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin choose which other modules' player preferences are wiped when a player does a Circulum Vitae reset, and optionally clears the player's inventory.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+
 ## What it does
 - On a Circulum reset, the module names listed in the `reset` setting are added to the list of modules whose prefs the circulum core deletes for that player.
 - If `inventoryreset` is on, all of the player's rows in the `inventory` table are deleted.
