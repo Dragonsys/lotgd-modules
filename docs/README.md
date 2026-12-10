@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (25)
+- 🚧 **Converted - Not Tested** (26)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (2)
+- 📋 **Planned** (1)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -241,7 +241,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. |
 | ❌ | 🔴 | ❌ | [Superuser Messaging](modules/supermessage.md) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
 | ❌ | 🟢 | ✅ | [Superuser: Create a Character from the Grotto](modules/sucreate.md) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
-| ❌ | 🟢 | 📋 | [Suspension Announce](modules/suspendannounce.md) | Shows a large red "the server will be suspended for maintenance shortly, please log out" banner, with an admin-set reason, on every page. Activate it shortly before maintenance and deactivate it afterwards; it does not block anything itself. |
+| ❌ | 🟢 | 🚧 | [Suspension Announce](modules/suspendannounce.md) | Shows a large red "the server will be suspended for maintenance shortly, please log out" banner, with an admin-set reason, on every page. Activate it shortly before maintenance and deactivate it afterwards; it does not block anything itself. |
 | ❌ | 🟢 | ❌ | [Thawte Seal on homepage](modules/thawteseal.md) | Shows a Thawte SSL "site seal" on the login (index) page when the page is served over HTTPS. Only useful if your certificate is from Thawte and the seal service still exists. |
 | ❌ | 🔴 | ❌ | [The Scriptor](modules/scriptor.md) | An admin statistics page in the grotto showing counts of players by mount, sex, marriage, specialty, race, location, alive/dead, level, and totals of gold and gems. |
 | ❌ | 🔴 | ❌ | [The Watcher](modules/watcher.md) | An admin cheat-monitoring tool. |
