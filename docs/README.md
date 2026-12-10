@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (262)
+- ✅ **Converted** (263)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1315)
+- ❌ **Not Converted** (1314)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
 
@@ -113,7 +113,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Code String Search](modules/codestring_search.md) | An admin tool that searches the PHP files of the modules folder (and optionally the core) for a text string and shows syntax-highlighted source with the matches marked. |
 | ❌ | 🔴 | ❌ | [Color Picker](modules/colorpicker.md) | An unfinished Legend of the Blue Dragon tool for defining new colour codes from the Superuser Grotto. It relies on a `color-codes` hook that stock 1.1.x does not have, and the CSS it writes is invalid, so it has no effect on 1.1.x. |
 | ❌ | 🟢 | ✅ | [commentblock Module](modules/commentblock.md) | Cuts down moderation work on small servers (originally for tournament play) by hiding some social areas: the Curious Rock and clan halls in the village, the inn's conversation area, and the Grassy Field and Dark Horse Tavern chats. |
-| ❌ | 🟢 | ❌ | [Core Blocknavs](modules/blockCoreNavs.md) | Lets the admin hide any core nav link on every page by listing its URL in a setting. Works on stock 1.1.x. **Pending decision:** converted and tested, but Resurrection opens a module's settings page only for an all-lower-case module name, so its one setting cannot be saved. It waits on a rename to `blockcorenavs` or a change to the game. |
+| ❌ | 🟢 | ✅ | [Core Blocknavs](modules/blockcorenavs.md) | Lets the admin hide any core nav link on every page by listing its URL in a setting. Works on stock 1.1.x. Converted as `blockcorenavs` (lower case, so its settings page opens on Resurrection). |
 | ❌ | 🟢 | ✅ | [Core Modification](modules/coremodify.md) | Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes. |
 | ❌ | 🔴 | ❌ | [Core Names: 2 Cities](modules/namemod.md) | Lets the admin rename the village links for core buildings (forest, mercenary camp, lodge, weapons, armor, bank, gypsy, gardens, rock, clan halls) in up to two chosen cities. |
 | ❌ | 🟢 | ✅ | [Core Program Nav Mover](modules/coremove.md) | Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street). |
