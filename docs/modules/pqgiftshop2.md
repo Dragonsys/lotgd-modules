@@ -7,6 +7,9 @@
 ## Summary
 A second, independently configured copy of Lonny Luberts' PQ Gift Shop: a village shop where a player buys one of twelve gifts for another player, who receives it as a system mail with an optional note. This copy ships with a "gifts for your enemies" theme (lump of coal, coffin, etc.).
 
+## Resurrection compatibility
+**Not planned for conversion.** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gag Gifts for Your Enemies" shelf.
+
 ## What it does
 - **Village** (only when the player is in `gsloc`): "<clerk>'s Gift Shop" under the market nav.
 - The shop lists every gift whose price the player can currently afford (gold), as links "name - price gold".

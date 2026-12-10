@@ -7,6 +7,9 @@
 ## Summary
 A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. Purely social: the recipient only gets a mail.
 
+## Resurrection compatibility
+**Not planned for conversion.** An elven copy of the PQ gift shop; the converted `pqgiftshop3` 3.1.0 has its gifts as its "Elven Treasures" shelf.
+
 ## What it does
 - Adds "<clerk>'s Gift Shop" under the market nav in the `gsloc` village.
 - Lists the 12 configured gifts the player can afford (prices from 0 to 3000 gold by default).
