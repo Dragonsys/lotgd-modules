@@ -7,6 +7,9 @@
 ## Summary
 A player housing system: players build a house in a village, extend it, store gold and gems in a chest, give keys to friends, chat inside and log out ("sleep") there. It is the base module for the "house pack" add-ons (bathroom, bedroom vault, kitchen, lounge/keys, rooms, cellar) and Home Potions.
 
+## Resurrection compatibility
+**Not planned for conversion.** Would need a full rewrite: form values go straight into SQL in three places, it uses PHP functions removed in PHP 7 (`mysql_*`, `ereg_replace`), and it creates MyISAM tables.
+
 ## What it does
 - **Village nav** "<village> Estates" (gate nav section) opens the residential area of the current village.
 - **Residential area:** a paged list (`housesperpage`) of every house in this village with name, owner, location and size ("In Construction" while unpaid). Once per day (pref `praise`) an owner visiting their own village's area gets a random appraisal event (if `appon`):

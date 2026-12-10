@@ -7,6 +7,9 @@
 ## Summary
 A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only refunds players who own a house in the `house` module, which is not planned.
+
 ## What it does
 - On each new day, if the player's `house` module pref `housesize` is above 0 and they have not been refunded yet, they receive `gold` (default 5000) gold and `gems` (default 50) gems, a "Refund!" system mail about the demolition of the Estates District, and a debuglog entry. The `refund` pref is then set so it only happens once.
 

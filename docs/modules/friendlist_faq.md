@@ -7,6 +7,9 @@
 ## Summary
 Adds a short FAQ page about friend lists to the in-game FAQ.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only documents the `friendlist` module, which is not planned.
+
 ## What it does
 - Adds "Frequently Asked Questions on Friend Lists" to the FAQ table of contents.
 - The popup explains where the friend list is (link at the top of the mail page), what it does (mutual requests, see friends' status and location, ignore players; admin mail still gets through).

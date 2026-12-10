@@ -7,6 +7,9 @@
 ## Summary
 Optional automatic chat and mail refresh every 10 seconds for players who switch it on. It only emits JavaScript; the server side it calls (`ajax.php`) is a core file from the original German server and is not part of stock 1.1.x or this module.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its auto-refresh is inline JavaScript, which Resurrection refuses, and it calls an `ajax.php` from another server's core that LotGD does not have.
+
 ## What it does
 - Players get a preference "Aktiviere automatisches Update der Chats" (enable automatic chat updates).
 - When it is on, every commentary area adds a script that every 10 seconds requests `ajax.php?op=mail` (written into the element with id `mail`) and `ajax.php?op=content&section=<section>` (written into the element with id `commentary`).
