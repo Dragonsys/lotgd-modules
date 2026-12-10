@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (13)
+- 🚧 **Converted - Not Tested** (14)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (14)
+- 📋 **Planned** (13)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -777,7 +777,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Ero Sennin - Rasengan Extension](modules/erosennin_rasengan.md) | Extends the Ero Sennin (Jiraiya) forest encounter with a three-stage training quest that teaches the Rasengan jutsu from the Shinobi Legends specialty system. Naruto-themed, with comic and mildly suggestive text. |
 | ❌ | 🟢 | 🚧 | [Flawless Enemy Boost](modules/flawlessboost.md) | Makes forest enemies stronger the more flawless (no damage taken) fights a player wins in a row, to slow down "perfect fight" farming. |
 | ❌ | 🟢 | ❌ | [Flawless Enemy Boost (forest_scaling)](modules/forest_scaling.md) | Meant to weaken forest creatures for players with very high dragon kill counts (1000+). As shipped it does nothing, because the hook it needs is never registered. Its display name is copied from `flawlessboost`. |
-| ❌ | 🟢 | 📋 | [Flawless Enemy Pause](modules/flawlesspause.md) | Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely. |
+| ❌ | 🟢 | 🚧 | [Flawless Enemy Pause](modules/flawlesspause.md) | Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely. |
 | ❌ | 🔴 | ❌ | [Flawless Fight Cap](modules/flawlesscap.md) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
 | ❌ | 🟡 | ❌ | [Forest Banking Vulture](modules/forestbankvulture.md) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
 | ❌ | 🔴 | ❌ | [Forest Nav for Golinda](modules/golinda_eznav.md) | Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link. |
