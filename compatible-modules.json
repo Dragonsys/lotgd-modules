@@ -3019,6 +3019,15 @@
     ],
     "pqgiftshop3": [
       {
+        "version": "3.1.0",
+        "commit": "af35c6649e6296a88befaee067eeaaf2f5ce20c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/pqgiftshop.php": "abbb697747f2c8c84dfc5b35b73f3369f519e91fbb93842ba00592bb4fa86656",
+          "modules/pqgiftshop3.php": "c712429d4886ad108d0625d40526236d80c1335d5e9c5d7733f082b841ef5a61"
+        }
+      },
+      {
         "version": "3.0.1",
         "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
         "min_game": "1.5.0",
