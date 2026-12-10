@@ -3,7 +3,7 @@
 `modules/goldmine.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Ville Valtokari
 **Requires:** None (death odds come from race modules via the `raceminedeath` hook)
 
-> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
+> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
 
 ## Summary
 Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. Mounts can be configured to enter the mine, die in it, or rescue the player.

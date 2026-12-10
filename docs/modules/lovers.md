@@ -3,7 +3,7 @@
 `modules/lovers.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
-> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection](https://git.dragonroost.org/Dragonsys/legend-of-the-green-dragon-resurrection) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
+> **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.
 
 ## Summary
 The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. Also lets players chat with the same-sex NPC for a charm rating. Core gameplay; usually left enabled.
