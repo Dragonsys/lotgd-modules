@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (263)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1314)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1313)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
 
@@ -1340,7 +1340,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Halloween Ghosts by Yvo (timelocked)](modules/halloweenghosts.md) | A short Halloween forest event, active only between set dates, about the ghosts of a brother and sister who died apart in the "Third Great Ninja War". Meeting both peacefully reunites them; attacking one is a very hard fight. The text is written for the Naruto-themed Shinobi Legends game. |
 | ❌ | 🟢 | ❌ | [Halloween Surprise](modules/halloween.md) | A Halloween PvP free-for-all: everyone gets at least 30 PvP fights a day, every player can be attacked from anywhere, and some PvP attacks turn into a fight against a Halloween monster. There is no date check, so it is active whenever the module is enabled. |
 | ❌ | 🟢 | ✅ | [Halloween XP (timelocked)](modules/halloween_xp.md) | Gives a percentage experience bonus on forest victories during a date range and shows a "Happy Halloween" buff as a reminder. |
-| ❌ | 🔴 | ❌ | [Haunted House](modules/hauntedhouse.md) | A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary. |
+| ❌ | 🔴 | 🚧 | [Haunted House](modules/hauntedhouse.md) | A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary. |
 | ❌ | 🔴 | ❌ | [Holiday - Monsters at Halloween](modules/halloween_monsters.md) | During a set date range, replaces the names, weapons and messages of forest enemies with Halloween monsters (ghosts, zombies, witches and so on), with a picture for each. The default dates make it never activate until the admin sets them. |
 | ❌ | 🔴 | ❌ | [The Pumpkin King in the Forest](modules/pumpkinking.md) | A Halloween forest event where the "Pumpkin King" demands candy. Players who give candy items receive random Halloween-class items in return. |
 
