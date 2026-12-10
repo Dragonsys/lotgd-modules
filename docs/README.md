@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (8)
+- 🚧 **Converted - Not Tested** (9)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (19)
+- 📋 **Planned** (18)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -466,7 +466,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Clan Pyramid](modules/clanpyramid.md) | A clan-versus-clan territory game: three grid-map pyramids that clans try to capture by breaking through walls and beating guardians, then defend against other clans. |
 | ❌ | 🔴 | ❌ | [Clan Ranks](modules/clanranks.md) | Lets each clan define its own rank titles, up to 30 numbered ranks, instead of the fixed Applicant / Member / Officer / Leader / Founder names. |
 | ❌ | 🟢 | 🚧 | [Clan Requirements](modules/clanrequirements.md) | Requires a minimum number of dragon kills before a player can found a clan. |
-| ❌ | 🟢 | 📋 | [Clan Rooms (Chatroom)](modules/clanrooms.md) | A private chat room per clan for its senior ranks. |
+| ❌ | 🟢 | 🚧 | [Clan Rooms (Chatroom)](modules/clanrooms.md) | A private chat room per clan for its senior ranks. |
 | ❌ | 🔴 | ❌ | [Clan Training Room](modules/trainingroom.md) | A training room in the clan hall where clan members fight a Black Knight for a fixed experience reward, paid for in gold (or gems at higher DKs), with a cooldown of several days between sessions. |
 | ❌ | 🔴 | ❌ | [Clan Turn Training (enhanced)](modules/clantrain.md) | A clan hall training room where members convert forest fights plus gold directly into experience, at three difficulty levels. |
 | ❌ | 🔴 | ❌ | [Clan Vault for gems and gold](modules/clanvault.md) | A shared clan treasury for gold and gems. |
