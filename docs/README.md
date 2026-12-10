@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (9)
+- 🚧 **Converted - Not Tested** (10)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (18)
+- 📋 **Planned** (17)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -841,7 +841,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Chipmunk Boos](modules/chipmunk_boss.md) | A boss fight add-on for the `chipmunks` module: follow a gold-stealing chipmunk to its hoard and fight the Giant Chipmunk Boss, whose AI gets angrier and acts more often as the fight goes on. Also shows a "most gold lost to chipmunks" list in the village and on the login page. |
 | ❌ | 🟢 | 🚧 | [Chipmunks](modules/chipmunks.md) | A one-screen joke event in which a chipmunk steals a small amount of gold from the player. The closing text ("Lirpa Loof", April Fool backwards) suggests it was meant to be switched on for April 1st. |
 | ❌ | 🟢 | ✅ | [Coin Flip](modules/coinflip.md) | A forest event where a dwarf offers a coin-flip bet for a fixed amount of gold. |
-| ❌ | 🟢 | 📋 | [Confront](modules/confront.md) | A short joke encounter with MightyE (the LotGD author) who either ties the player to a tree, costing turns, or wanders off, sometimes handing over a turn. |
+| ❌ | 🟢 | 🚧 | [Confront](modules/confront.md) | A short joke encounter with MightyE (the LotGD author) who either ties the player to a tree, costing turns, or wanders off, sometimes handing over a turn. |
 | ❌ | 🟢 | ❌ | [Cora im Wald (Cora in the Forest)](modules/cora.md) | A German-language joke forest event: the player finds Cora (a ranting woman, name configurable) stuck in a tree and can help her, taunt her, fight her or walk away. |
 | ✅ | — | ✅ | [Crazy Audrey's Petting Zoo](modules/crazyaudrey.md) | A forest special and occasional village visitor: Crazy Audrey and her baskets of kittens (the animal is configurable). |
 | ❌ | 🟢 | ✅ | [Critter](modules/critter.md) | A short forest event where a shifting, many-coloured "Wolf" either ignores the player, or knocks them out and trades experience for a hit-point boost and gems. |
