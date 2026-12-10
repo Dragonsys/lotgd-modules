@@ -7,6 +7,9 @@
 ## Summary
 A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. Contains a serious balance bug and SQL injection; see Notes.
 
+## Resurrection compatibility
+**Not planned for conversion.** Requires `theflu`, which is not planned (`getflu` replaces it).
+
 ## What it does
 - "The Street Pharmacist" nav in the tavern section of the village set in `streetphamloc`.
 - Items (price = setting x player level, each with a confirm screen):

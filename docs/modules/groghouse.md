@@ -7,6 +7,9 @@
 ## Summary
 A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module).
 
+## Resurrection compatibility
+**Not planned for conversion.** A pirate-text copy of `holidayhotel`, which has the same two-drink bar with every name as a setting.
+
 ## What it does
 - Link "The Grog House" in the tavern section of the village set by `groghouseloc`.
 - One-eyed Jake refuses to serve players whose drunkenness (drinks module pref) is above the drinks module's `maxdrunk`.

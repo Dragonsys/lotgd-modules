@@ -7,6 +7,9 @@
 ## Summary
 A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. The amount is based on one of the player's stats.
 
+## Resurrection compatibility
+**Not planned for conversion.** The same event as `dpr` moved to the forest, where it never appears on servers with more than one village.
+
 ## What it does
 - Forest event, weight 100, but only when the cities module is **not** active (weight 0 otherwise).
 - **Continue on your way:** nothing happens.

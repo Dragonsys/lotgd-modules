@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1249)
+- ❌ **Not Converted** (1226)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (270)
+- ➖ **Not planned** (293)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -139,7 +139,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [Donation Bar](modules/donationBar.md) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. **Not planned:** Its bar goes into the `{paypal}` footer area, which Resurrection always empties because payments are removed, and it needs the `css` module, which is not planned. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. |
 | ❌ | 🔴 | ❌ | [Donation Points for All](modules/alldp.md) | A megauser tool that gives every regular player the same number of donation points in one go and sends each of them a system mail about it. |
-| ❌ | 🔴 | ❌ | [Donation Points for Everybody](modules/playerdp.md) | A megauser tool to give every account the same number of donation points at once, with a system mail to each. |
+| ❌ | 🔴 | ➖ | [Donation Points for Everybody](modules/playerdp.md) | A megauser tool to give every account the same number of donation points at once, with a system mail to each. **Not planned:** The same donation-point grant as `alldp`, which adds the missing request check. |
 | ❌ | 🔴 | ❌ | [Donation Points for Staff](modules/staffdp.md) | A megauser tool that gives the same number of donation points to every staff member at once and sends each of them a system mail about it. |
 | ❌ | ⚪ | ➖ | [DP PayPal Button](modules/dppaypal.md) | Adds an extra PayPal donation button to the page footer. **Incompatible:** Adds a PayPal donate button; payments are disabled and the PayPal area is always emptied. |
 | ❌ | 🟢 | ✅ | [Drop the T](modules/dropthet.md) | A joke text filter from lotgd.net: it wraps every letter "t" in game text in the `` `t `` colour code so it can be greyed out ("drop the T"). Enable it only as a deliberate gag. |
@@ -249,7 +249,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [Thawte Seal on homepage](modules/thawteseal.md) | Shows a Thawte SSL "site seal" on the login (index) page when the page is served over HTTPS. Only useful if your certificate is from Thawte and the seal service still exists. **Not planned:** Loads a script from Thawte, which Resurrection refuses (nothing from other sites), and Thawte's seal service is retired. |
 | ❌ | 🔴 | ❌ | [The Scriptor](modules/scriptor.md) | An admin statistics page in the grotto showing counts of players by mount, sex, marriage, specialty, race, location, alive/dead, level, and totals of gold and gems. |
 | ❌ | 🔴 | ❌ | [The Watcher](modules/watcher.md) | An admin cheat-monitoring tool. |
-| ❌ | 🔴 | ❌ | [Title Change](modules/titlechange2.md) | A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. |
+| ❌ | 🔴 | ➖ | [Title Change](modules/titlechange2.md) | A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. **Not planned:** A free village copy of `titlechange` whose form posts to `titlechange`. |
 | ❌ | 🟡 | ❌ | [Title Filter at Creation](modules/createfiltertitle.md) | Blocks new character names that start or end with a dragon-kill title (e.g. |
 | ❌ | 🔴 | ❌ | [Tools Translators](modules/toolstrans.md) | A small superuser report that counts how many translation rows each current translator has written, per language or in total. |
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. |
@@ -307,7 +307,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ❌ | [Class Hall of Fame](modules/classhof.md) | Adds a "Class HoF" page to the Hall of Fame listing the highest-ranked players of each class specialty. Specialty modules supply the data; in this repo only `specialtydrunkenmaster` does. |
-| ❌ | 🟡 | ❌ | [Class HoF - Drunken Master](modules/drunkenhof.md) | A Hall of Fame page ranking players of the Drunken Master specialty by their class level, shown as rank titles. A standalone variant of `classhof` hard-wired to `specialtydrunkenmaster`. |
+| ❌ | 🟡 | ➖ | [Class HoF - Drunken Master](modules/drunkenhof.md) | A Hall of Fame page ranking players of the Drunken Master specialty by their class level, shown as rank titles. A standalone variant of `classhof` hard-wired to `specialtydrunkenmaster`. **Not planned:** `classhof` hard-wired to the drunken master specialty; `classhof` already covers it. |
 | ❌ | 🔴 | ❌ | [Specialty - Drunken Master](modules/specialtydrunkenmaster.md) | A premium specialty bought with donation points in the Hunter's Lodge. Drunken Masters fuel combat skills with drunkenness from the `drinks` module, gain a "Class Proficiency" level over many level-ups, and unlock stronger skills and permanent buffs up to proficiency 56, after which the specialty is free to pick. |
 
 ## Bank
@@ -359,7 +359,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Der Rittersaal](modules/rittersaal.md) | German-language add-on for the Burg (castle) pack: a knights' hall with chat, a throne room chat for messages to the admins, and a fireplace with risky random rewards. |
+| ❌ | 🔴 | ➖ | [Der Rittersaal](modules/rittersaal.md) | German-language add-on for the Burg (castle) pack: a knights' hall with chat, a throne room chat for messages to the admins, and a fireplace with risky random rewards. **Not planned:** A German add-on that requires `burg`, which is not planned (`castle` is the English version). |
 | ❌ | 🔴 | ➖ | [Die Burg](modules/burg.md) | German-language castle location above one village, with a chat courtyard, a tower that gives charm (or kills you), and a tavern selling food and drink for gold. **Not planned:** The German version of `castle`, which is the author's English translation. |
 | ❌ | 🔴 | ➖ | [Die Wolkeninsel](modules/wolkeninsel.md) | German-language role-play location for Apollon's castle (`burg`) pack: a castle garden leading to a misty "cloud island" with a pavilion and a chat area reserved for in-character talk. **Not planned:** The German version of `cloud`, the English cloud island. |
 
@@ -720,7 +720,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Weekend Events](modules/corona_virus.md) | A "Corona Support" bonus written during the 2020 lockdowns: on certain days players get extra forest fights at new day. The code was meant to rotate five weekend bonuses but, as shipped, only the forest-fight bonus is used, and it runs on weekdays. |
+| ❌ | 🔴 | ➖ | [Weekend Events](modules/corona_virus.md) | A "Corona Support" bonus written during the 2020 lockdowns: on certain days players get extra forest fights at new day. The code was meant to rotate five weekend bonuses but, as shipped, only the forest-fight bonus is used, and it runs on weekdays. **Not planned:** A copy of `weekend_events` with bigger bonuses and the rotation stuck on forest fights. |
 | ❌ | 🔴 | ❌ | [Weekend Events](modules/weekend_events.md) | Gives every player a bonus on each new day during weekends (Friday to Sunday, server time). The bonus rotates by which weekend of the month it is: PvP fights, forest fights, gold, an attack buff, or a companion. |
 
 ## Exclusive
@@ -856,7 +856,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [DaVinci the Painter](modules/davinci.md) | A small forest event: a painter offers gold, based on the player's charm, in exchange for sitting for a portrait, which costs a few forest fights. |
 | ❌ | 🟢 | ✅ | [Dead Warrior](modules/deadwarrior.md) | A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold. |
 | ❌ | 🔴 | ❌ | [Deck of Many Things](modules/deckofmanythings.md) | A once-per-day forest event with an old gypsy who, for a price, lets the player draw one of 20 tarot-style cards (inspired by the D&D artifact and NetHack). |
-| ❌ | 🟡 | ❌ | [Deedee's Rich Ogre](modules/richogre.md) | A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. |
+| ❌ | 🟡 | ➖ | [Deedee's Rich Ogre](modules/richogre.md) | A forest event where the player can follow a careless ogre: either pick up gold he drops or have gold taken by him. **Not planned:** The same event as `dpr` moved to the forest, where it never appears on servers with more than one village. |
 | ❌ | 🔴 | ❌ | [Der Fremde (The Stranger)](modules/derfremde.md) | A German-language forest event in which a hooded stranger (Ramius in disguise) confronts the player. |
 | ❌ | 🟢 | ✅ | [Doom and Gloom](modules/doomgloom.md) | A Ramius-themed forest special: on a grey road a ghostly carriage approaches, and the player can pray, wait, or run. |
 | ❌ | 🔴 | ❌ | [Doppleganger](modules/doppleganger.md) | A forest special that honours experienced players: a shapeshifter takes the name, weapon and armour of a random qualifying player and duels whoever meets it, shouting that player's staff-approved battle cries. |
@@ -976,7 +976,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
 | ❌ | 🟢 | ✅ | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
 | ❌ | 🔴 | ❌ | [Riddling Gnome](modules/riddles.md) | A forest event where a gnome asks a riddle from a database of 157 classic riddles. |
-| ❌ | 🔴 | ❌ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. |
+| ❌ | 🔴 | ➖ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. **Not planned:** A harsher copy of `riddles` that cannot be installed as shipped (wrong file name and include) and clashes with it. |
 | ❌ | 🟡 | ❌ | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
 | ❌ | 🔴 | ❌ | [River Sword](modules/riversword.md) | A forest event, available on days when someone has killed the dragon, where the player spots a sword in a river and trades their weapon for a "River Sword" that is a little better or a little worse. |
 | ❌ | 🟡 | ❌ | [Robin Hood and his band of Merry Men](modules/robinhood.md) | A forest event where Robin Hood demands the gold of wealthier players and gives it to players with empty bank accounts. |
@@ -1008,13 +1008,13 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
 | ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
-| ❌ | 🔴 | ❌ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. |
+| ❌ | 🔴 | ➖ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ➖ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
 | ❌ | 🟡 | ❌ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
 | ❌ | 🟡 | ❌ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
-| ❌ | 🔴 | ❌ | [The penguin Lady](modules/penguinlady.md) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. |
+| ❌ | 🔴 | ➖ | [The penguin Lady](modules/penguinlady.md) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. **Not planned:** A penguin reskin of `squirrellady` with stronger monsters; `squirrellady` covers it. |
 | ❌ | 🔴 | ❌ | [The Punishers - Swift and Sharp](modules/punishers.md) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
 | ❌ | 🟢 | ✅ | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
 | ❌ | 🔴 | ❌ | [The Squirrel Lady](modules/squirrellady.md) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
@@ -1106,7 +1106,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Temple of Shadow and Light](modules/temple.md) | A forest event where players help or harm people in distress to shift their alignment and earn points, and a temple in the Gardens where those points buy specialty uses, attack or defense. |
 | ❌ | 🟢 | ✅ | [the Tablet](modules/tablet.md) | Flavour only: a memorial stone tablet in the Gardens dedicated to the heroes of a city who fell to the Green Dragon. |
 | ❌ | 🟢 | ✅ | [Topiary](modules/topiary.md) | A flavour-only page in the Gardens describing hedges trimmed into shapes. |
-| ❌ | 🔴 | ❌ | [Wedding Party, based on gardenparty by Eric Stevens](modules/weddingparty.md) | A copy of the core `gardenparty` module re-themed as a wedding celebration (originally for two Shinobi Legends players). During a set time window the gardens sell cake and drinks that post an emote to the garden chat and give a mild defense buff. |
+| ❌ | 🔴 | ➖ | [Wedding Party, based on gardenparty by Eric Stevens](modules/weddingparty.md) | A copy of the core `gardenparty` module re-themed as a wedding celebration (originally for two Shinobi Legends players). During a set time window the gardens sell cake and drinks that post an emote to the garden chat and give a mild defense buff. **Not planned:** A wedding-themed copy of `gardenparty`, and the couple's name never shows in the gardens because of a bug. |
 | ❌ | 🟢 | ✅ | [Wooden Horse](modules/woodenhorse.md) | A tiny flavour addition to the gardens: the player can sit on a children's wooden horse and gets one of three short humorous texts. |
 
 ## Garten
@@ -1289,7 +1289,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Find the crimson leaf clover!](modules/crimsonleaf.md) | A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected. |
 | ❌ | 🟡 | ❌ | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Gypsy Addon - Spring a Soul](modules/springsoul.md) | Adds a "Free a Soul" option to the Gypsy's tent: for a gem price the player can give a dead player 100 favor with Ramius so they can resurrect. |
-| ❌ | 🟢 | ❌ | [Jounin Secret Room (Chatroom)](modules/jouninsecretroom.md) | Two private chat rooms behind the gypsy's tent for players with 8+ dragon kills ("Jounin" rank on Shinobi Legends). In this version the rooms are closed and only show a notice. |
+| ❌ | 🟢 | ➖ | [Jounin Secret Room (Chatroom)](modules/jouninsecretroom.md) | Two private chat rooms behind the gypsy's tent for players with 8+ dragon kills ("Jounin" rank on Shinobi Legends). In this version the rooms are closed and only show a notice. **Not planned:** A copy of `clanleadersecretroom` gated by dragon kills, and its rooms never open because of a bug. |
 | ❌ | 🔴 | ❌ | [Show the Crimson Leaf Clover in HOF](modules/hofcrimsonleaf.md) | Adds a Hall of Fame page listing the monthly winners recorded by the `crimsonleaf` (Crimson Leaf Clover) module. |
 
 ## Haunted House
@@ -1567,7 +1567,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ❌ | [Amulet of Fingol](modules/fingol.md) | A Hunter's Lodge item: an amulet bought with donation points that, for a few game days, gives extra forest fights and a small attack/defence buff each morning. |
-| ❌ | 🟡 | ❌ | [Amulet of Ru](modules/amuletru.md) | A Hunter's Lodge item bought with donation points. |
+| ❌ | 🟡 | ➖ | [Amulet of Ru](modules/amuletru.md) | A Hunter's Lodge item bought with donation points. **Not planned:** A renamed rework of `fingol`, the original Lodge amulet. |
 | ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
 | ❌ | 🔴 | ❌ | [Buy a blog](modules/buyablog.md) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
 | ❌ | 🟡 | ❌ | [Buy Attack](modules/buyattack.md) | Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it. |
@@ -1892,7 +1892,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Manticore Quest](modules/dagmanticore.md) | A Dag Durnick quest for high-level players: search the trails for a manticore that destroyed a wagon, kill it, and keep the loot found at the wreck. |
 | ❌ | 🔴 | ❌ | [Minotaur Quest](modules/dagminotaur.md) | A Dag Durnick quest for mid-level players: search the caves for a minotaur, kill it, and bring its head back to Dag for gold and gems. |
 | ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. |
-| ❌ | 🔴 | ❌ | [Quest - Lost Son](modules/quest_lostson.md) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". |
+| ❌ | 🔴 | ➖ | [Quest - Lost Son](modules/quest_lostson.md) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not planned:** A re-texted copy of `quest_gemtears` with the same rewards and bugs, and leftover names from the original. |
 | ❌ | 🔴 | ❌ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. |
 | ❌ | 🔴 | ❌ | [Quester](modules/quester.md) | Cedrik the bartender hands out randomly generated multi-stage quests: find named items or kill named monsters in the forest of a given city, ending with a boss. |
 | ❌ | 🔴 | ❌ | [roc Quest](modules/dagroc.md) | A short Dag Durnick quest for high-level players: lie in wait at a village near the forest and kill a giant Roc bird. |
@@ -2440,7 +2440,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Apothecary/Clinic](modules/clinic.md) | Players can catch poison ivy in the forest (a small permanent attack/defense penalty) and get it cured at a village apothecary, either directly for a fee or by collecting three herbal ingredients found while fighting in the forest. |
 | ❌ | 🟡 | ❌ | [Aravis' Talismans](modules/abc.md) | A village shop that sells a one-use Talisman for favor. |
 | ❌ | 🟡 | ❌ | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
-| ❌ | 🟡 | ❌ | [Atlantis Fishnet](modules/fishnet.md) | A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. |
+| ❌ | 🟡 | ➖ | [Atlantis Fishnet](modules/fishnet.md) | A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. **Not planned:** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it. |
 | ❌ | 🔴 | ❌ | [Aura's Gypsy Dance Hut](modules/gdance.md) | A village shop where the player can learn one dance per day for a small buff, extra hitpoints or charm. |
 | ❌ | 🔴 | ❌ | [Bank w/Gem interest](modules/bankgems.md) | Adds gem deposits and withdrawals to the bank, daily gem interest, and a flat extra gold interest. |
 | ❌ | 🔴 | ❌ | [Beggars Lane](modules/beggarslane.md) | A village chat area where players can beg, and other players can give alms. |
@@ -2462,8 +2462,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Configurable Statue Shoppe](modules/statueshop.md) | Players find up to three named statues in the forest, get a small new-day bonus while carrying them, and can trade them in at a village shop for experience, gems or max HP (each with a drawback). |
 | ❌ | 🔴 | ❌ | [Cory's Caricatures](modules/caricature.md) | A village shop that paints a caricature for gold. |
 | ❌ | 🔴 | ❌ | [Costume Shop](modules/costumeshop.md) | A seasonal shop ("Haunter's Lodge" for Halloween, or "Costume Shop" with Christmas text) where players rent a costume for a few game days. |
-| ❌ | 🔴 | ❌ | [Costume Shop No. 2](modules/costumeshop2.md) | A copy of Booger's costume shop ("Haunter's Lodge" / Count Nesretep) that can be placed in another village. |
-| ❌ | 🔴 | ❌ | [Costume Shop No. 3](modules/costumeshop3.md) | A copy of Booger's costume shop ("Haunter's Lodge" / Count Nesretep) that can be placed in another village. |
+| ❌ | 🔴 | ➖ | [Costume Shop No. 2](modules/costumeshop2.md) | A copy of Booger's costume shop ("Haunter's Lodge" / Count Nesretep) that can be placed in another village. **Not planned:** A copy of `costumeshop` that only adds a second village placement. |
+| ❌ | 🔴 | ➖ | [Costume Shop No. 3](modules/costumeshop3.md) | A copy of Booger's costume shop ("Haunter's Lodge" / Count Nesretep) that can be placed in another village. **Not planned:** A copy of `costumeshop` that only adds a third village placement (identical to `costumeshop2`). |
 | ❌ | 🔴 | ❌ | [Dark Slayer's Guild](modules/slayerguild.md) | An evil-aligned village guild: members collect the souls of "graveyard" creatures they kill in the forest and trade them for specialty uses, gems, and permanent attack/defense/max HP. |
 | ❌ | 🔴 | ❌ | [Deimos' Haberdashery](modules/haberdasher.md) | A pure-luxury gold sink: players buy and upgrade a hat whose "size" grows with the gold spent, and can compare hats on a public customer list. |
 | ❌ | 🔴 | ❌ | [Derek's Stat Shop](modules/derek.md) | A village shop where players buy and sell permanent stat points (attack, defense, hit points, forest fights, charm) for gold, with daily limits and a shared stock. |
@@ -2487,12 +2487,12 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
 | ❌ | 🔴 | ❌ | [Garrison's Training Center](modules/garrisons.md) | A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. |
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
-| ❌ | 🔴 | ❌ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. |
+| ❌ | 🔴 | ➖ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. **Not planned:** An older copy of `villhut` with Halloween text; the code and rewards are the same. |
 | ❌ | 🔴 | ❌ | [Gladiator Arena's](modules/arena.md) | A "Battlegrounds" in the village where registered players challenge each other to turn-based, real-time duels that do not affect their real hitpoints or kill them. |
-| ❌ | 🟡 | ❌ | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. |
+| ❌ | 🟡 | ➖ | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. **Not planned:** A copy of `holidayhotel`, which has the same two-drink bar with every name as a setting. |
 | ❌ | 🔴 | ❌ | [Goody Shop](modules/goodyshop.md) | A village bakery ("Gizmo's Goodies") with a shop cat. |
 | ❌ | 🔴 | ❌ | [Great Library](modules/greatlibrary.md) | A village library where players write books, read other players' books and "check out" copies they can read from the stats panel. Licensed CC BY-NC-SA 2.0 UK. The write/revise forms are open to SQL injection. |
-| ❌ | 🟡 | ❌ | [Grog House](modules/groghouse.md) | A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module). |
+| ❌ | 🟡 | ➖ | [Grog House](modules/groghouse.md) | A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module). **Not planned:** A pirate-text copy of `holidayhotel`, which has the same two-drink bar with every name as a setting. |
 | ❌ | 🟡 | ❌ | [Halleys Corner (PvP->Travel)](modules/halleyscorner.md) | A small inn in the Konohagakure village where players trade PvP fights for extra travels, plus a chat room. Built for Shinobi Legends; only appears in a city named "Konohagakure". |
 | ❌ | 🔴 | ❌ | [Hara's Bakery](modules/bakery.md) | A village bakery selling one pastry per day with random, mostly positive effects, plus an expensive "special cake" with a file baked in that can be eaten for a strong buff or smuggled to a jailed player (jail module). |
 | ❌ | 🔴 | ❌ | [Heidi Donate All](modules/heididonateall.md) | Adds a "Donate all" option to Heidi's well (core `heidi` module): give away all gold on hand, in the bank, or both, for a longer "Unselfishness" defense buff. |
@@ -2552,11 +2552,11 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Sichae's Apple Shop](modules/sichshop.md) | A village shop selling magic apples for a small, level-based gold price. |
 | ❌ | 🔴 | ❌ | [Skinning and Tanning](modules/skintan.md) | A hunting side-job: players buy a skinning knife at a tanner's tent, skin forest monsters after winning fights, level up their skinning skill and sell the hides for gold. |
 | ❌ | 🔴 | ❌ | [Skronky Pot](modules/skronkypot.md) | A crude-humour village gag (from Improbable Island): players cough phlegm into a bucket kept by two midgets for a little gold each time. |
-| ❌ | 🔴 | ❌ | [Snow Bank](modules/snowbank.md) | A holiday-themed copy of the core bank, run by one of Santa's elves, placed in one village. |
+| ❌ | 🔴 | ➖ | [Snow Bank](modules/snowbank.md) | A holiday-themed copy of the core bank, run by one of Santa's elves, placed in one village. **Not planned:** A text-only copy of `bloodbank` (an elf takes gifts instead of a vampire taking blood); `bloodbank` covers it. |
 | ❌ | 🔴 | ❌ | [Snowman Building Contest](modules/snowbuild.md) | A winter village minigame: pay gold to build a snowman and possibly win prize money; the latest first-prize winner is named in the village description. |
 | ❌ | 🔴 | ❌ | [Soup Kitchen](modules/soupkitchen.md) | A small flavour shop in the village ("senseless mod" per its own description): players can rob it once a day for a few gold at the cost of the same amount of charm, or donate gold to gain charm. |
 | ❌ | 🔴 | ❌ | [Statue Gallery](modules/statuegallery.md) | A village gallery where players with enough dragon kills can spend gems to commission a statue of themselves (or a pet or object) with a custom name and inscription, shown in a public gallery. |
-| ❌ | 🔴 | ❌ | [Street Pharmacist](modules/streetpham.md) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. |
+| ❌ | 🔴 | ➖ | [Street Pharmacist](modules/streetpham.md) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. **Not planned:** Requires `theflu`, which is not planned (`getflu` replaces it). |
 | ❌ | 🟢 | ✅ | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
 | ❌ | 🔴 | ❌ | [Sympathy Buy](modules/sympathy.md) | A joke shop in the Shinobi Legends village Konohagakure where a shopkeeper sells the player "sympathy" once a day for gold, with a small chance of a gem or a charm point. |
 | ❌ | 🔴 | ❌ | [Tactical Studio](modules/tactics.md) | An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios. |
@@ -2653,6 +2653,6 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Casper RPS Game - Haunted House](modules/wc_casper.md) | A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news. |
-| ❌ | 🔴 | ❌ | [Trick or Treat for Winter Castle, based on Haunted House](modules/wc_trickortreat.md) | A winter re-skin of `trickortreathh`: in the Winter Castle the player knocks on a locked door and gets a random "Frosty Bite" (bad) or "Frosty Kiss" (good) from one of nine winter characters. Same harsh outcomes and no daily limit. |
+| ❌ | 🔴 | ➖ | [Casper RPS Game - Haunted House](modules/wc_casper.md) | A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news. **Not planned:** A winter copy of `casper`; the same game is already converted as `casperhh`. |
+| ❌ | 🔴 | ➖ | [Trick or Treat for Winter Castle, based on Haunted House](modules/wc_trickortreat.md) | A winter re-skin of `trickortreathh`: in the Winter Castle the player knocks on a locked door and gets a random "Frosty Bite" (bad) or "Frosty Kiss" (good) from one of nine winter characters. Same harsh outcomes and no daily limit. **Not planned:** A winter copy of `trickortreat`; the same feature is already converted as `trickortreathh`. |
 | ❌ | 🔴 | ➖ | [Winter Castle, copy of Haunted House](modules/wintercastle.md) | A seasonal explorable location reached from the village gates during a date window (default all of December). It is mostly descriptive rooms with chat areas, plus links to the Winter Castle trick-or-treat door and Casper's rock-paper-scissors game. **Not planned:** A winter-text copy of `hauntedhouse`, which is already converted. |

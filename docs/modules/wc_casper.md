@@ -7,6 +7,9 @@
 ## Summary
 A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news.
 
+## Resurrection compatibility
+**Not planned for conversion.** A winter copy of `casper`; the same game is already converted as `casperhh`.
+
 ## What it does
 - Reached from `wintercastle` (cellar, "The Left Room", "Speak To Casper", `op=playgame`).
 - The player picks Rock, Paper or Scissors; Casper picks at random (1 in 3 each). Results are win, lose or draw. There is also a rules page.

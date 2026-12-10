@@ -7,6 +7,9 @@
 ## Summary
 A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. As shipped it cannot be installed (wrong include file name) and clashes with the core `riddles` module.
 
+## Resurrection compatibility
+**Not planned for conversion.** A harsher copy of `riddles` that cannot be installed as shipped (wrong file name and include) and clashes with it.
+
 ## What it does
 - Forest special event (weight 100). The gnome offers 10 gems for solving a riddle, death for failing.
 - **Yes**: a random riddle from the `Evilriddles` table; the player types an answer. Answers are normalised (leading words like "a", "the", "your" and endings like "s", "ing", "ed" removed) and allowed a Levenshtein distance of 2 for answers longer than 2 characters. Multiple answers are separated by `;`.

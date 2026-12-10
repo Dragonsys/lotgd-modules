@@ -7,6 +7,9 @@
 ## Summary
 An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active.
 
+## Resurrection compatibility
+**Not planned for conversion.** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village).
+
 ## What it does
 - Forest event, weight 50.
 - If the player is **not** in Kirigakure (hard-coded): it runs `punishers_runevent()` from `modules/punishers.php` when that module is active, otherwise shows a harmless "noises passing by" message.

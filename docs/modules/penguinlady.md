@@ -7,6 +7,9 @@
 ## Summary
 A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them.
 
+## Resurrection compatibility
+**Not planned for conversion.** A penguin reskin of `squirrellady` with stronger monsters; `squirrellady` covers it.
+
 ## What it does
 - **Village event** (weight 100 until seen that day): Darkmaster Pengu rants about penguins stealing his threads. Seeing it unlocks the forest part.
 - **Forest event** (weight 100 once the village part was seen and the penguins have not been met today):

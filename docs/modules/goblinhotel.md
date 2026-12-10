@@ -6,6 +6,9 @@
 ## Summary
 A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** A copy of `holidayhotel`, which has the same two-drink bar with every name as a setting.
+
 ## What it does
 Adds "The Goblin Hotel" to the tavern section of the village nav in the configured village. The bartender (randomly costumed) offers drinks unless the player's `drinks` drunkenness is above the `drinks` module's max:
 - **Bloodbath** (default 5 gold): +20 drunkenness, HP ×1.07, buff "Bloodbath Buzz" (10 rounds, attack ×1.02).

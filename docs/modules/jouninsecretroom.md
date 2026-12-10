@@ -7,6 +7,9 @@
 ## Summary
 Two private chat rooms behind the gypsy's tent for players with 8+ dragon kills ("Jounin" rank on Shinobi Legends). In this version the rooms are closed and only show a notice.
 
+## Resurrection compatibility
+**Not planned for conversion.** A copy of `clanleadersecretroom` gated by dragon kills, and its rooms never open because of a bug.
+
 ## What it does
 - At the gypsy, players with at least 8 DKs see "Secret Conversation Room #1" and "#2".
 - Each room currently shows a barmaid saying the rooms were closed by the kage, with a link back to the gypsy.
