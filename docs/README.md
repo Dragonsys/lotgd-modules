@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (263)
-- 🚧 **Converted - Not Tested** (1)
+- ✅ **Converted** (264)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1313)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (213)
@@ -66,7 +66,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Abandoned Castle Maze Editor](modules/abandoncastleeditor.md) | A browser-based editor for drawing Abandoned Castle maze layouts and saving them as text files on the server. It only works alongside the newer Shinobi Legends Abandoned Castle module, whose support files are not in this repo. |
-| ❌ | 🟢 | 🚧 | [About this Server](modules/aboutthisserver.md) | Replaces the core About page with a module page showing your server name and a free-text description of the server. Written for Legend of the Blue Dragon (LotBD); on stock 1.1.x it mostly works but the nav-rewriting part looks for a LotBD nav section name. Converted as `aboutthisserver` (lower case, so its settings page opens on Resurrection). |
+| ❌ | 🟢 | ✅ | [About this Server](modules/aboutthisserver.md) | Replaces the core About page with a module page showing your server name and a free-text description of the server. Written for Legend of the Blue Dragon (LotBD); on stock 1.1.x it mostly works but the nav-rewriting part looks for a LotBD nav section name. Converted as `aboutthisserver` (lower case, so its settings page opens on Resurrection). |
 | ❌ | 🟢 | ✅ | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
 | ❌ | 🟡 | ❌ | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |

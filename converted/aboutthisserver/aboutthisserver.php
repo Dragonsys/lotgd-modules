@@ -6,7 +6,8 @@ function aboutthisserver_getmoduleinfo()
     return [
         'name' => 'About this Server',
         'author' => 'Stephen Kise<br>Converted by Eric Baugh',
-        'version' => '2.0.0',
+        'version' => '2.0.1',
+        'download' => 'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/aboutthisserver/aboutthisserver.zip',
         'category' => 'Administrative',
         'description' => 'Changes the way the about page is displayed.',
         'allowanonymous' => true,
