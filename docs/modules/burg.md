@@ -7,6 +7,9 @@
 ## Summary
 German-language castle location above one village, with a chat courtyard, a tower that gives charm (or kills you), and a tavern selling food and drink for gold. It is also the base for German add-ons (Rittersaal, Wolkeninsel) that attach via its hooks. An English version of the same module is `castle`.
 
+## Resurrection compatibility
+**Not planned for conversion.** The German version of `castle`, which is the author's English translation.
+
 ## What it does
 - Village nav "Zur Burg" (fight section) and a village description line (`bube`) in `burgloc`. The castle is named `buna` (default Drakenstein).
 - **Courtyard:** description, commentary section `burg`, navs to the tower and tavern; other modules can add navs via the `burg` hook.

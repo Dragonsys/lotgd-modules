@@ -7,6 +7,9 @@
 ## Summary
 A village coffee-and-doughnut shop (after the Canadian chain) that sells forest turns and hit points for level-scaled gold, plus a "Roll up the Rim" chance at a combat buff after coffee. Rewards are hard-coded and generous, and the code has several bugs (free coffee, a dead menu item, a PHP 8 crash).
 
+## Resurrection compatibility
+**Not planned for conversion.** An older version of `coffeeshop`, the fixed copy of this shop with a choice of shop name.
+
 ## What it does
 - **Village**: "Tim Hortons" under the market nav, in every village, or only in `timsloc` when `hook` is on.
 - Entering is allowed while the player's purchases today are below `allow` (default 2); otherwise "we have completely run out of Coffee and Doughnuts today". "Browse Tim Hortons Menu" shows the menu. Prices are per player level (L):

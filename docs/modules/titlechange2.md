@@ -7,6 +7,9 @@
 ## Summary
 A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. As shipped its form posts to the other `titlechange` module, so it is not self-contained.
 
+## Resurrection compatibility
+**Not planned for conversion.** A free village copy of `titlechange` whose form posts to `titlechange`.
+
 ## What it does
 - Adds **Customize Title** under "Other" in the village for players with at least `dk` dragon kills (default 0, so everyone).
 - The page shows the current title and a 25-character input. Preview strips `` `b ``/`` `i `` if disallowed, removes `` `c ``, `` `H ``, `` `w `` codes and sanitizes HTML; an empty title is allowed if `blank` is on.

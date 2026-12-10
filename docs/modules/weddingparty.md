@@ -7,6 +7,9 @@
 ## Summary
 A copy of the core `gardenparty` module re-themed as a wedding celebration (originally for two Shinobi Legends players). During a set time window the gardens sell cake and drinks that post an emote to the garden chat and give a mild defense buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** A wedding-themed copy of `gardenparty`, and the couple's name never shows in the gardens because of a bug.
+
 ## What it does
 - Active only between `partystart` and `partystart + partyduration` (default 72 hours).
 - **Village**: a large "There's a party going on in the gardens! It's a <partytype>!" banner.

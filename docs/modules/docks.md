@@ -7,6 +7,9 @@
 ## Summary
 Part of the Dragon Eggs expansion: a fishing area reached from the forest, with a bait shop, dock fishing, a deep-sea fishing ship with a map, fishing leaderboards and a server-wide record fish. It also adds a forest event where players dig up bait.
 
+## Resurrection compatibility
+**Not planned for conversion.** An older, cut-down copy of the docks in `oceanquest`; the two use the same forest nav and cannot run together.
+
 ## What it does
 - **Access**: "The Docks" nav in the forest for players with at least `dockdks` dragon kills (default 1), in every forest or only in `oceanloc` if `limitloc` is on.
 - **Bait and Tackle Shack** (Hoglin): buy a fishing pole (`fishingpole`, 500 gold; lost at each dragon kill), a fishing book (125 gold; explains how gauge readings affect catches), a daily box of nightcrawlers (`fishingbait`, 25 gold; bait expires at each new day), or sell your nightcrawlers back (75% of the price, scaled by casts left; selling ends fishing for the day). Also notices/joke ads and leaderboards (biggest fish, most weight, most fish).

@@ -7,6 +7,9 @@
 ## Summary
 A forest event at "Aris' Spring" where players can win one of 20 unique magic stones; each stone gives its owner a daily new-day effect (mostly good, one cursed). Only one player can hold each stone, and a later finder may take it from its owner. Old code: its table creation fails on modern MySQL and several queries ignore the table prefix.
 
+## Resurrection compatibility
+**Not planned for conversion.** An older version of `aris_stones`, MarcTheSlayer's rewrite of the same Magic Stones with settings, a Hall of Fame and bug fixes.
+
 ## What it does
 - **Forest event** (weight 100, always).
 - **Players without a stone:** choose **Leave the Spring** (a water jet knocks off half their current HP) or **Push the Button**. A random stone 1–20 is drawn:

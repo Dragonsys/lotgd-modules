@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge item bought with donation points. For a few game days it gives extra forest turns and a small attack/defense buff each new day, then disappears.
 
+## Resurrection compatibility
+**Not planned for conversion.** A renamed rework of `fingol`, the original Lodge amulet.
+
 ## What it does
 - **Lodge**: "Buy an Amulet of Ru (N points)" when the player has no amulet. Costs `cost` donation points (default 150). If the player lacks points they are told so.
 - Nothing happens on purchase day. On each following new day the amulet:

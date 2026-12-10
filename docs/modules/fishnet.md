@@ -7,6 +7,9 @@
 ## Summary
 A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. Whoever examines it frees the previous victim and gets stuck in the net themselves. A reskin of the core "stocks" module.
 
+## Resurrection compatibility
+**Not planned for conversion.** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it.
+
 ## What it does
 - Only in the village description of the location "Port Royal" (hard-coded).
 - If nobody is in the net, the description mentions the display with an "Examine Nautical Display" link. If someone else is stuck, it names them and offers the same link. If the player is the one stuck, they see a message about being entangled and gawked at.

@@ -7,6 +7,9 @@
 ## Summary
 German-language role-play location for Apollon's castle (`burg`) pack: a castle garden leading to a misty "cloud island" with a pavilion and a chat area reserved for in-character talk.
 
+## Resurrection compatibility
+**Not planned for conversion.** The German version of `cloud`, the English cloud island.
+
 ## What it does
 - Adds "In den Burggarten" to the castle and a description line about the garden to the castle text.
 - **Castle garden**: a walk along the pond with one of ten random scenery texts. Hidden "role-play rewards": 2 in 10 give +1 charm, 1 in 10 multiplies current hitpoints by 1.01.

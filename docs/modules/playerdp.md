@@ -7,6 +7,9 @@
 ## Summary
 A megauser tool to give every account the same number of donation points at once, with a system mail to each.
 
+## Resurrection compatibility
+**Not planned for conversion.** The same donation-point grant as `alldp`, which adds the missing request check.
+
 ## What it does
 - **Grotto** (megausers only): "Donation Points for Everybody" under Mechanics.
 - The page lists all accounts, then shows a form with subject, body and points (default 200).

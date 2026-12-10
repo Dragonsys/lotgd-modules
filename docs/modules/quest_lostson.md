@@ -7,6 +7,9 @@
 ## Summary
 A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". It has the same huge default rewards and the same skippable-fight bug.
 
+## Resurrection compatibility
+**Not planned for conversion.** A re-texted copy of `quest_gemtears` with the same rewards and bugs, and leftover names from the original.
+
 ## What it does
 Steps (quest stations):
 - 0 → 1: village event in the human village (weight 50): Angul asks the player to find her son (only if no other quest is in progress).
