@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (235)
-- 🚧 **Converted - Not Tested** (26)
+- 🚧 **Converted - Not Tested** (27)
 - ❌ **Not Converted** (1315)
-- 📋 **Planned** (1)
+- 📋 **Planned** (0)
 - ➖ **Not planned** (213)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
@@ -1217,7 +1217,7 @@ Every port also needs play-testing whatever its grade: Resurrection turns every 
 | ❌ | 🔴 | ❌ | [Show Modules link on Home page](modules/modules.md) | Adds a "Module Info" link to the login page that lists the server's installed modules. |
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
 | ❌ | 🟢 | ✅ | [SysAdmin's Birth Day Gifts module](modules/adminsbday.md) | On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold. |
-| ❌ | 🟢 | 📋 | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
+| ❌ | 🟢 | 🚧 | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
 | ❌ | 🟡 | ❌ | [Template Module](modules/TemplateModule.md) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. |
 | ❌ | 🔴 | ❌ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
 | ❌ | 🟡 | ❌ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
