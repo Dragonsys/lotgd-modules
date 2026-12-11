@@ -15,9 +15,9 @@ function user_getmoduleinfo() {
 	$info = array(
 		"name"=>"User",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/user/user.zip",
 		"settings"=>array(
 			"Various user settings,title",
 				"ort"=>"Village that gets a Refresh link (village name),text|".getsetting("villagename", LOCATION_FIELDS)

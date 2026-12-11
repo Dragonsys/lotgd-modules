@@ -1,8 +1,8 @@
 # Itemdat Editor
 
-`itemdat_editor.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Antic
+`itemdat_editor.php` · **Category:** Administrative · **Version:** 1.0.1 · **Author:** Antic
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An item database ("itemdat") with class-based rules. Staff with the mount editor flag define item prototypes (name,
@@ -16,10 +16,13 @@ translated from German.
 
 ## Installing on Resurrection
 1. Copy `itemdat_editor.php` and the `itemdat_editor/` folder into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'itemdat_editor'` to `resurrection_bundled_modules()`
-   and `'itemdat_editor' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. The editor is under Module editors,
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `itemdat_editor` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'itemdat_editor'` to `resurrection_bundled_modules()` and
+   `'itemdat_editor' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. The editor is under Module editors,
    "Item Editor", for staff with the Edit Mounts flag.
 
 ## Settings
@@ -28,6 +31,7 @@ and `itemclass` (one rule per class), made on install and kept on uninstall.
 
 ## Changes from the original
 - Version raised from 0.6.04 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/itemdat_editor/itemdat_editor.zip>). Nothing else changed from the tested 1.0.0.
 - Added the entry guard to every PHP file; dropped the closing `?>`; the files are saved as UTF-8 (the editor page was
   Latin-1) with Unix line ends.
 - The support files moved from `modules/itemdat/` to `modules/itemdat_editor/` (the module's own folder), with the same

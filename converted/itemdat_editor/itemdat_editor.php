@@ -11,9 +11,9 @@ function itemdat_editor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Itemdat Editor",
 		"author"=>"`3Antic`0<br>Converted by Eric Baugh",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/itemdat_editor/itemdat_editor.zip",
 	);
 	return $info;
 }

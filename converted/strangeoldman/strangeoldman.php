@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function strangeoldman_getmoduleinfo(){
 	$info = array(
 		"name"=>"Strange Old Man in the Forest",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Christian Rutsch, Christoph Meyer, Thomas Kramer<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/strangeoldman/strangeoldman.zip",
 	);
 	return $info;
 }

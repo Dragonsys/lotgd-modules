@@ -13,11 +13,11 @@ require_once("lib/sanitize.php");
 function impressum_getmoduleinfo(){
 	$info = array(
 		"name"=>"Legal Notice",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
 		"allowanonymous"=>true,
 		"category"=>"Informative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/impressum/impressum.zip",
 		"settings"=>array(
 			"Legal Notice,title",
 				"vorname"=>"Operator's first name|",

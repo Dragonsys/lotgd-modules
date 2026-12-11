@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function halloween_getmoduleinfo(){
 	$info = array(
 		"name"=>"`qHallo`Qween `~Surprise`0",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Holidays|Halloween",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/halloween/halloween.zip",
 		"prefs"=>array(
 			"Halloween Surprise - User Preferences,title",
 			"encounter"=>"Monster fight in progress (forest encounter id),viewonly",

@@ -1,8 +1,8 @@
 # Legal Notice (Impressum)
 
-`impressum.php` · **Category:** Informative · **Version:** 2.0 · **Author:** Arvex
+`impressum.php` · **Category:** Informative · **Version:** 2.0.1 · **Author:** Arvex
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a **Legal Notice** link to the login page. It opens a page anyone can read without signing in, showing the
@@ -12,10 +12,14 @@ for the content and an optional disclaimer. Every detail is a module setting. Th
 
 ## Installing on Resurrection
 1. Copy `impressum.php` and the `impressum/` folder into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'impressum'` to `resurrection_bundled_modules()` and
-   `'impressum' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it, and fill in its settings.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `impressum` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'impressum'` to `resurrection_bundled_modules()` and
+   `'impressum' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it, and fill in
+   its settings.
 
 ## Settings
 | Setting | Description | Default |
@@ -41,6 +45,7 @@ No player preferences. Everything entered here is public: anyone who opens the p
 
 ## Changes from the original
 - Version raised from 1.02 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/impressum/impressum.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - Translated every visible text into plain English: the module name ("Impressum" is now "Legal Notice"), the
   category ("Informativ" is now "Informative"), the link on the login page, the page title and headings, the nav

@@ -4,9 +4,9 @@ function dpafterwk_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Fight DonationPoints",
 		"author"=>"Daisuke<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dpafterwk/dpafterwk.zip",
 		"settings"=>array(
 		"Forest Fight DonationPoints - Settings,title",
 			"dp"=>"Donation points for a perfect forest fight,range,1,15,1|1",

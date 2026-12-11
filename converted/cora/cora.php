@@ -6,9 +6,9 @@ function cora_getmoduleinfo()
  $info = array(
 	"name"=>"Cora in the Forest",
 	"author"=>"`@Nightborn`0<br>Converted by Eric Baugh",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/cora/cora.zip",
 	"settings"=>array(
 	"Cora - Settings,title",
 	"loss"=>"Experience lost to Cora's treatment (percent),range,1,20,1|5",

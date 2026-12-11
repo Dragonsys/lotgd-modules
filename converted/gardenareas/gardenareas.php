@@ -11,9 +11,9 @@ function gardenareas_getmoduleinfo(){
 	$info = array(
 		"name"=>"Garden Areas",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Gardens",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardenareas/gardenareas.zip",
 	);
 	return $info;
 }

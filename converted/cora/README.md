@@ -1,8 +1,8 @@
 # Cora in the Forest
 
-`cora.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Nightborn
+`cora.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Nightborn
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A joke forest event (weight 100): the player finds Cora (a ranting woman; the name is a setting) stuck in a tree and
@@ -13,10 +13,13 @@ against a foe one level above the player ("little Cora" below level 5, "mighty C
 
 ## Installing on Resurrection
 1. Copy `cora.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'cora'` to `resurrection_bundled_modules()` and
-   `'cora' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `cora` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'cora'` to `resurrection_bundled_modules()` and
+   `'cora' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -33,6 +36,7 @@ One player preference, shown only (not editable):
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/cora/cora.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - Translated every player-visible text (outputs, nav labels, the news lines, the buff names and messages, the foe's
   names and weapons) and the settings' labels from German into plain English, keeping the meaning, tone and colour
