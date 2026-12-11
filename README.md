@@ -12,7 +12,7 @@ This repository lives on GitHub at https://github.com/Dragonsys/lotgd-modules, w
 
 | Folder | Contents |
 |---|---|
-| [modules/](modules/) | The modules as published, one `<module>.php` each. Readmes, images and SQL from a module's download are in its own folder, `modules/<module>/`. |
+| [modules/](modules/) | ⚠️ **Unsafe: do not install these on a production site.** They are the modules as published, unpatched, for PHP 5-era servers: some are unsafe just by being on a web server, and some let anyone run code or inject SQL (see [Before you deploy anything](#before-you-deploy-anything)). Use the tested copies in `converted/` instead. One `<module>.php` each; readmes, images and SQL from a module's download are in its own folder, `modules/<module>/`. |
 | [docs/](docs/README.md) | One page per module: what it does, settings, player preferences, hooks, tables and files, and bugs or PHP-version problems found in the source. The index groups them by category and shows each module's Resurrection, port-effort and conversion status. |
 | [converted/](converted/README.md) | 263 modules converted for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), each with a README listing every change from the original. |
 | [improbable-island/](improbable-island/README.md) | 180 modules from the Improbable Island game, with their own docs. They are kept apart because they need Improbable Island's own core. |
