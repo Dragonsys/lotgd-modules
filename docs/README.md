@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1201)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1200)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -1098,7 +1098,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
 | ❌ | 🔴 | ❌ | [Gardener](modules/gardener.md) | A once-per-day quiz that teaches the rules of the Gardens chat area: a gardener asks a true/false question about Gardens etiquette and rewards correct answers with gold or a gem. |
 | ❌ | 🟢 | ✅ | [Gardens Roster](modules/gardensroster.md) | Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see..."). |
-| ❌ | 🟢 | ❌ | [Gartenareale (Garden Areas)](modules/gardenareas.md) | German-language module that adds four extra roleplay chat areas to the gardens, each with a short description and its own commentary section. |
+| ❌ | 🟢 | 🚧 | [Gartenareale (Garden Areas)](modules/gardenareas.md) | German-language module that adds four extra roleplay chat areas to the gardens, each with a short description and its own commentary section. |
 | ❌ | 🔴 | ❌ | [Lily Pond](modules/lilypond.md) | A once-a-day spot in the gardens where a sober player can relax by a pond for a small random bonus. |
 | ❌ | 🔴 | ❌ | [Loveshack](modules/loveshack.md) | A flirting bar reached from the Gardens, where players can send each other drinks, roses, kisses or slaps by system mail, and chat at the bar. This is a cut-down version of CortalUX's marriage-module Loveshack, and much of its flirt-point logic is commented out. |
 | ❌ | 🔴 | ❌ | [Snowball](modules/snowball.md) | A winter toy in the Gardens: throw a snowball at another player, who gets a system mail about it. The daily limit is never enforced, so it can be used to spam mail. |

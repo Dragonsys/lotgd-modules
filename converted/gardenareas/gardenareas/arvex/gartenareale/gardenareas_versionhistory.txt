@@ -1,0 +1,11 @@
+Vier zusätzliche Gartenareale
+
+Nach einer Idee von Todesengel Tatiascha
+Umgesetzt von Sir Arvex; © 2005
+Erstmalig auf Anagromataf.de erschienen
+Bugs und Fehler an arvex@anagromataf.de
+
+Version-Infos:
+ 	V1.00 - Erster Offizieller Release
+ 	V1.01 - Moderationlink hinzugefügt - Datei aufgeslpittet
+ 	V1.02 - Checkday() hinzugefügt da sonst kein Neuer Tag in den Gartenbereichen initialisiert wurde
