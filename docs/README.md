@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1203)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1202)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -1396,7 +1396,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Impressum](modules/impressum.md) | Adds a German-style legal notice ("Impressum") page linked from the login page, showing the server operator's name, address and contact details as required by German law (TDG/MDStV) at the time. |
+| ❌ | 🟢 | 🚧 | [Impressum](modules/impressum.md) | Adds a German-style legal notice ("Impressum") page linked from the login page, showing the server operator's name, address and contact details as required by German law (TDG/MDStV) at the time. |
 
 ## Inn
 

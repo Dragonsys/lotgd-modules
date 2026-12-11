@@ -1,0 +1,10 @@
+Impressum für den Serverbetreiber
+
+Idee und Umsetzung von Sir Arvex; © 2005
+Erstmalig auf Anagromataf.de erschienen
+Bugs und Fehler an arvex@anagromataf.de
+
+Version-Infos:
+	V1.00 - Erster offizieller Release
+	V1.01 - Telefonnummer kann mit angegeben werden
+	V1.02 - Datei aufgesplittet - Code Cleanup
