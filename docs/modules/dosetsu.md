@@ -7,6 +7,9 @@
 ## Summary
 An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. The story text is placeholder ("bla bla bla ... anpassen" = "customise this") and the fight has no result handling, so it is not usable as shipped.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished forest event template (in German) that was never completed.
+
 ## What it does
 Forest special, weight 100. Choices:
 - **Listen to him** ("Höre ihm zu"): below level 15, gain 25–250 experience. At level 15, lose `charmlose` (2) charm.

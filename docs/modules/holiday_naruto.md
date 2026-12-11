@@ -7,6 +7,9 @@
 ## Summary
 A joke text filter based on the core "Talk like a Pirate" holiday: between two dates the game's output is rewritten with Naruto-style nicknames and verbal tics.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a text filter that rewrites the game's output with Naruto nicknames.
+
 ## What it does
 - Between `start` and `end` (month and day), all text passed through the core `holiday` hook is altered, unless the player turned it off in preferences.
 - Examples: Genin → Elite Warrior, Jounin → Uber Warrior, Tsunade → Tsunade Oobaa-san, Neji → Wobbly Tobbly, Lee → Fuzzy Eyebrows, Naruto → The Main Boy, forest → war zone, Bank → Gama Treasury, gold/money → pieces o' gold, "-ing " → "-in' ", "he"/"she" → "that gutless moron", "hello" → "dattebayo", and random ", 'tebayo." / ", ne..ne," / ". Avast," insertions.

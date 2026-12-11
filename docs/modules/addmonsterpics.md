@@ -7,6 +7,9 @@
 ## Summary
 Shows a picture of each enemy above every battle round. It ships with about 860 Naruto-themed creature GIFs from Shinobi Legends, matched to creatures by name and level.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): the creature pictures it ships are Naruto-themed and matched to that server's creatures.
+
 ## What it does
 - On every battle page, for each enemy in the fight, it looks for an image and prints all found images centred above the fight.
 - If the enemy array has an `image` field (a Shinobi Legends core addition to creatures) that path is used directly.

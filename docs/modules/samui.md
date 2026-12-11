@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters.
+
 ## What it does
 Forest event, weight 100. Choices:
 - **Share your knowledge** – 50%: they thank you, and half of those times you get 100 gold. Otherwise they think you are lying and half of those times you lose a forest turn.

@@ -7,6 +7,9 @@
 ## Summary
 Makes the final boss (the "dragon", Orochimaru on Shinobi Legends) harder for veteran players: from 25 dragon kills he can split off clones during the fight, and very experienced players also face extra enemies.
 
+## Resurrection compatibility
+**Not planned for conversion.** It gives the dragon a creature AI script that spawns clones in the fight, and Resurrection does not run creature AI scripts or spawn creatures mid-fight. Its texts and reinforcements are also Shinobi Legends ones.
+
 ## What it does
 - Only for players with 25 or more dragon kills.
 - Gives the boss an AI script: each round, 1 in 4 chance (while his HP is above `minhp`, default 100) that he reduces his HP to `multiplierhp` × current (default 0.6) and spawns a clone with that HP. Clones are not the essential leader and are not auto-targeted.
