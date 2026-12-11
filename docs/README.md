@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (287)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1163)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1162)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2264,7 +2264,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Age](modules/age.md) | Shows the character's age in the stat bar. |
-| ❌ | 🟡 | ❌ | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
+| ❌ | 🟡 | 🚧 | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
 | ❌ | 🟢 | ✅ | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
 | ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟢 | ✅ | [Charm Display](modules/charmdisplay.md) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
