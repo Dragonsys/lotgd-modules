@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1216)
+- ❌ **Not Converted** (1214)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (303)
+- ➖ **Not planned** (305)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -611,7 +611,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Dragon PowerUp](modules/dragonup.md) | Replaces the Green Dragon with one of five named variants that have altered stats. |
-| ❌ | 🟢 | ❌ | [Spawn Orochimaru](modules/spawnorochi.md) | Makes the final boss (the "dragon", Orochimaru on Shinobi Legends) harder for veteran players: from 25 dragon kills he can split off clones during the fight, and very experienced players also face extra enemies. |
+| ❌ | 🟢 | ➖ | [Spawn Orochimaru](modules/spawnorochi.md) | Makes the final boss (the "dragon", Orochimaru on Shinobi Legends) harder for veteran players: from 25 dragon kills he can split off clones during the fight, and very experienced players also face extra enemies. **Not planned:** It gives the dragon a creature AI script that spawns clones in the fight, and Resurrection does not run creature AI scripts or spawn creatures mid-fight. Its texts and reinforcements are also Shinobi Legends ones. |
 
 ## Dragon Expansion
 
@@ -685,7 +685,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [EGW Stamina System](modules/stamina.md) | EarthGoneWrong's stamina system, meant to replace forest turns with a stamina pool that fights use up, plus daily fullness and intoxication counters for food and drink modules. Marked beta, and several parts do not work as written. |
+| ❌ | 🟢 | ➖ | [EGW Stamina System](modules/stamina.md) | EarthGoneWrong's stamina system, meant to replace forest turns with a stamina pool that fights use up, plus daily fullness and intoxication counters for food and drink modules. Marked beta, and several parts do not work as written. **Not planned:** An unfinished (beta) system to replace forest turns: it needs the `afterlife` and autolevel modules, which are not in this repo, its forest check does not stop the fight, and every battle gets a drunkenness debuff until an admin sets a value. |
 
 ## Eliwoods Module
 
