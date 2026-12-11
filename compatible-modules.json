@@ -239,6 +239,14 @@
     ],
     "availability": [
       {
+        "version": "2.1.0",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/availability.php": "63a97d212790430e4c4196de53bbb9ff2d0573af5acf91eff9e943ee57ea7b54"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
         "min_game": "1.5.0",
@@ -825,6 +833,16 @@
         }
       }
     ],
+    "customweapons_troll": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/customweapons_troll.php": "bd2a3bd67b620339f0ffa3d854d57a1d0145f0ccece4c8889bb159541ac362a6"
+        }
+      }
+    ],
     "davinci": [
       {
         "version": "2.0.1",
@@ -1059,6 +1077,16 @@
         }
       }
     ],
+    "dpafterdk": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dpafterdk.php": "37b94260119f4d1352cdf345ebf82ced57d7fcea3b36a322f08b8679a7f15519"
+        }
+      }
+    ],
     "dragonkills": [
       {
         "version": "1.0.1",
@@ -1210,6 +1238,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/elessasfall.php": "5e1101cbe35723439ff3faa5f0912c4f0a241d1108c09b610ba907b9f52a25be"
+        }
+      }
+    ],
+    "elis_rarearmors": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/elis_rarearmors.php": "0f1b25892eec75a916c74a8658e04a86ab0fb6ba46cc29a037d02d43bb4630be"
+        }
+      }
+    ],
+    "elis_rareweapons": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/elis_rareweapons.php": "634875d755dcbbb030bbe285108df930235fc9f2f614861405c62523e9d36a77"
         }
       }
     ],
@@ -2687,6 +2735,16 @@
         }
       }
     ],
+    "mysticsea": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mysticsea.php": "dc048f8a603c2b8f5cd16e3d074f6ebdcc86b899b85ab4e09cbabf97afc929f0"
+        }
+      }
+    ],
     "nationflag": [
       {
         "version": "2.0.1",
@@ -2874,6 +2932,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/oldbridge.php": "92b15cfcdb7467f8e6cc13c0c2f7387d2e5bc3994e7d929caf37be8e77e2f5ff"
+        }
+      }
+    ],
+    "olibear": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/olibear.php": "04875270d483dbb136472b4171321f98df4e44d8d74a39c58154ee7f4dc5b853"
         }
       }
     ],
@@ -4122,6 +4190,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/weatherplus.php": "5345dfabb091ed100de135f6840b1488b5cd5b5491e1d89782e83a2502aa6f0d"
+        }
+      }
+    ],
+    "welcomemail": [
+      {
+        "version": "2.0.1",
+        "commit": "a907b1cf78a00d052ac4ec2144fd0dd29f233820",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/welcomemail.php": "18e89d5a352255ac07af498793dab85abb66af3fe2e510038028589efbe36af7"
         }
       }
     ],
