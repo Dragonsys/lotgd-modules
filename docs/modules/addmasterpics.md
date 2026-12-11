@@ -7,6 +7,9 @@
 ## Summary
 Shows a picture of the training master above the training page when the player challenges or fights them. The bundled pictures are Naruto characters from the Shinobi Legends server, one per level.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): the training-master pictures it ships are Naruto characters.
+
 ## What it does
 - On the training page (`train.php`), when `op` is `challenge`, `question` or `fight`, or whenever the player is level 15, a centred image of the master is printed at the top.
 - The image is chosen by player level: 1 Umino Iruka, 2 Ebisu, 3 Yuuhi Kurenai, 4 Shizune, 5 Maito Gai, 6 Gekkou Hayate, 7 Nara Shikamaru, 8 Inuzuka Hana, 9 Aburame Shibi, 10 Akimichi Choza, 11 Yamanaka Inoichi, 12 Hyuuga Hiashi, 13 Hatake Kakashi, 14 Jiraiya, anything else Hyuuga Hiashi.

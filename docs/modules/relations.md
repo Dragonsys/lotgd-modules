@@ -7,6 +7,9 @@
 ## Summary
 Flavour text showing diplomatic relations between the Shinobi Legends villages. The village names and relations are hard-coded, so it is only useful on a server with exactly those villages.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): the village names and relations it shows are hard-coded.
+
 ## What it does
 - **Village**: when the player is in a village other than their home city, a centred line says how the current village relates to their home (e.g. "Konohagakure is hostile towards Otogakure").
 - **Login page (index)**: lists Konohagakure's relations to every other village.

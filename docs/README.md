@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (271)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1228)
+- ❌ **Not Converted** (1216)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (291)
+- ➖ **Not planned** (303)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -218,7 +218,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | ⚪ | ➖ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. **Incompatible:** Adds history/favourites to the Raw SQL page, which Resurrection removed. |
 | ❌ | 🟡 | ❌ | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
 | ❌ | 🔴 | ❌ | [Rules Accept](modules/rulesaccept.md) | Forces every player to click "Accept rules" before they can use the village. |
-| ❌ | 🟢 | ❌ | [Rules of this Server](modules/rulesofthisgame.md) | A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server. |
+| ❌ | 🟢 | ➖ | [Rules of this Server](modules/rulesofthisgame.md) | A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its rules text is that server's own and hard-coded. `siterules` gives a rules page whose text is set in its settings. |
 | ❌ | 🔴 | ❌ | [Schafweide](modules/schafweide.md) | German-language admin tool against players with unsuitable names. |
 | ❌ | 🔴 | ❌ | [Server Cost Log](modules/servercostlog.md) | A grotto tool for the server owner to record hosting payments and compare them month by month against PayPal donations in the core `paylog`. Admin-only bookkeeping; no player impact. |
 | ❌ | 🔴 | ❌ | [Server FAQ](modules/faq.md) | Replaces the core FAQ link with a popup FAQ whose articles are supplied by other modules (in this repo `superuserList` adds a "Superusers" article). **It lets anyone, including logged-out visitors, call any PHP function on the server; do not enable it.** |
@@ -335,7 +335,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Forehead Protectors](modules/forehead.md) | Shows a village forehead-protector (Naruto headband) image at the top of a player's bio, chosen by race. On Shinobi Legends the "races" are the ninja villages. |
+| ❌ | 🟢 | ➖ | [Forehead Protectors](modules/forehead.md) | Shows a village forehead-protector (Naruto headband) image at the top of a player's bio, chosen by race. On Shinobi Legends the "races" are the ninja villages. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): it shows a Naruto village headband chosen by the server's ninja-village races. |
 | ❌ | 🔴 | ❌ | [Grössere Bio](modules/bigbio.md) | A German-language "extended biography": players can write a long bio (default up to 2048 characters) shown on a separate page linked from their normal bio. Meant to be reviewed by staff, but the review editor was never written. |
 
 ## Bkobjects
@@ -589,7 +589,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Relations](modules/relations.md) | Flavour text showing diplomatic relations between the Shinobi Legends villages. The village names and relations are hard-coded, so it is only useful on a server with exactly those villages. |
+| ❌ | 🟢 | ➖ | [Relations](modules/relations.md) | Flavour text showing diplomatic relations between the Shinobi Legends villages. The village names and relations are hard-coded, so it is only useful on a server with exactly those villages. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the village names and relations it shows are hard-coded. |
 | ❌ | 🟡 | ❌ | [Vote](modules/jouninvote.md) | A one-off, hard-coded player poll from a Shinobi Legends story event: Leaf and Wind players vote on how much to pay Rice Field Country for help in a war. |
 | ❌ | 🟡 | ❌ | [Vote](modules/jouninvote2.md) | A one-off yes/no poll from a Shinobi Legends story event: Sound players vote on whether to offer mercenary support to Water Country. |
 | ❌ | 🟡 | ❌ | [Vote](modules/jouninvote_multiple.md) | A one-off multiple-choice poll from a Shinobi Legends story event: Mist players vote on which shop to "steal" from Wind Country or which facility to shut down for a month. A copy of `jouninvote` with different text. |
@@ -876,7 +876,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
 | ❌ | 🟡 | ❌ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
-| ❌ | 🟢 | ❌ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. |
+| ❌ | 🟢 | ➖ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. **Not planned:** An unfinished forest event template (in German) that was never completed. |
 | ❌ | 🟢 | ✅ | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
 | ❌ | 🟢 | ✅ | [Find Gems II](modules/findgem2.md) | Replacement for the core Find Gem forest event: the player finds one gem, with one of ten random flavour texts instead of one. |
@@ -1004,7 +1004,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
 | ❌ | 🟢 | ✅ | [Sudden Storm](modules/suddenstorm.md) | A one-page forest event where a storm costs the player forest turns. |
 | ❌ | 🔴 | ❌ | [Tattoo Monster](modules/tatmonster.md) | A forest fight against a three-headed beast whose strength depends on how many tattoos the player has bought from Petra: more tattoos make it weaker. |
-| ❌ | 🟢 | ❌ | [Team Samui](modules/samui.md) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. |
+| ❌ | 🟢 | ➖ | [Team Samui](modules/samui.md) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
 | ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
@@ -1027,7 +1027,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🔴 | ❌ | [Treasure Chest](modules/treasure.md) | Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it. |
 | ❌ | 🟡 | ❌ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
-| ❌ | 🟢 | ❌ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. |
+| ❌ | 🟢 | ➖ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
 | ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
@@ -1350,7 +1350,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Holiday - Talk like Naruto](modules/holiday_naruto.md) | A joke text filter based on the core "Talk like a Pirate" holiday: between two dates the game's output is rewritten with Naruto-style nicknames and verbal tics. |
+| ❌ | 🟢 | ➖ | [Holiday - Talk like Naruto](modules/holiday_naruto.md) | A joke text filter based on the core "Talk like a Pirate" holiday: between two dates the game's output is rewritten with Naruto-style nicknames and verbal tics. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a text filter that rewrites the game's output with Naruto nicknames. |
 
 ## Holidays/Lunar New Year
 
@@ -1690,7 +1690,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [New Homepage](modules/homepage.md) | An unfinished stub from Legend of the Blue Dragon meant to replace the login page with a custom home page and count visits, logins and sign-ups. Only the module info and hook registration exist. Do not enable it. **Not planned:** Unfinished stub that does nothing. |
 | ❌ | 🔴 | ❌ | [Settings](modules/settings.md) | A replacement for the core Preferences page from Legend of the Blue Dragon, grouping account, display and game options plus every module's `user_` prefs into categories. It has a serious SQL injection and lets players write any module pref, so it should not be enabled as is. |
 | ❌ | 🔴 | ❌ | [Switch Accounts](modules/switch.md) | Lets a player link several of their characters and switch between them with one click instead of logging out and in. From Legend of the Blue Dragon. It skips the normal login checks, including bans, which matters on servers that limit multi-accounting. |
-| ❌ | 🟢 | ❌ | [The Dark Tower](modules/thedarktower.md) | A tiny Stephen King "Dark Tower" joke: it gives an existing account with login "The Dark Man" a new random alias of Randall Flagg (The Walkin' Dude, The Man in Black, Marten Broadcloak, etc.) on every new day. |
+| ❌ | 🟢 | ➖ | [The Dark Tower](modules/thedarktower.md) | A tiny Stephen King "Dark Tower" joke: it gives an existing account with login "The Dark Man" a new random alias of Randall Flagg (The Walkin' Dude, The Man in Black, Marten Broadcloak, etc.) on every new day. **Not planned:** A joke that renames one account with the login "The Dark Man"; it does nothing for other servers. |
 
 ## Moi
 
@@ -1774,8 +1774,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [Add masterpics](modules/addmasterpics.md) | Shows a picture of the training master above the training page when the player challenges or fights them. The bundled pictures are Naruto characters from the Shinobi Legends server, one per level. |
-| ❌ | 🟢 | ❌ | [Add Monster Pics](modules/addmonsterpics.md) | Shows a picture of each enemy above every battle round. It ships with about 860 Naruto-themed creature GIFs from Shinobi Legends, matched to creatures by name and level. |
+| ❌ | 🟢 | ➖ | [Add masterpics](modules/addmasterpics.md) | Shows a picture of the training master above the training page when the player challenges or fights them. The bundled pictures are Naruto characters from the Shinobi Legends server, one per level. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the training-master pictures it ships are Naruto characters. |
+| ❌ | 🟢 | ➖ | [Add Monster Pics](modules/addmonsterpics.md) | Shows a picture of each enemy above every battle round. It ships with about 860 Naruto-themed creature GIFs from Shinobi Legends, matched to creatures by name and level. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the creature pictures it ships are Naruto-themed and matched to that server's creatures. |
 | ❌ | 🟡 | ❌ | [Add Mountpics](modules/addmountpics.md) | Shows a picture of the mount being examined (or the player's own mount) in the stables. The bundled pictures are the Shinobi Legends summons and tailed beasts. |
 
 ## Poseidon Pool
@@ -2619,7 +2619,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
 | ❌ | 🟡 | ❌ | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
 | ❌ | 🟡 | ❌ | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
-| ❌ | 🟢 | ❌ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. |
+| ❌ | 🟢 | ➖ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards. |
 | ❌ | 🔴 | ❌ | [Drunk Stumble](modules/drunkstumble.md) | A village event where a drunk player stumbles around and may lose gold, gems, a forest fight or charm. |
 | ❌ | 🟢 | ✅ | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
 | ❌ | 🟡 | ❌ | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
@@ -2628,7 +2628,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Hidden Nin](modules/hiddennin.md) | A forest encounter for veteran players that sells a map to the hidden village of the `hokagevillage` module for 100 gems. Shinobi Legends content (Hokage, Kazekage, Orochimaru). |
 | ❌ | 🔴 | ❌ | [Konohamaru](modules/konohamaru.md) | A village event where Konohamaru's gang offers to prank a random player from your bingo book for gems. The victim suffers a random penalty at their next new day and both sides get a mail. Once he has been seen often enough, he starts throwing rocks at players in Konohagakure. |
 | ❌ | 🟢 | ✅ | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
-| ❌ | 🟢 | ❌ | [Menos](modules/menos.md) | A flavour village event where a cultist praises "Menos Grande". A server-wide counter of sightings slowly darkens the description of the Wind Country village and drains hitpoints there. |
+| ❌ | 🟢 | ➖ | [Menos](modules/menos.md) | A flavour village event where a cultist praises "Menos Grande". A server-wide counter of sightings slowly darkens the description of the Wind Country village and drains hitpoints there. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event tied to that server's Wind Country village. |
 | ❌ | 🔴 | ❌ | [Needy Beggar](modules/beggar.md) | A village event with an old beggar who asks for a coin. |
 | ❌ | 🟡 | ❌ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
 | ❌ | 🟡 | ❌ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |

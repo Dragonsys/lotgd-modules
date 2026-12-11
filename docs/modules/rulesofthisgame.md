@@ -7,6 +7,9 @@
 ## Summary
 A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): its rules text is that server's own and hard-coded. `siterules` gives a rules page whose text is set in its settings.
+
 ## What it does
 - Adds "Rules of this Game" under "Info" on the login page and in the village. The page is viewable without logging in.
 - The page lists ten rules (no pornographic content, discrimination, rude language or racism; be nice; multi-accounts allowed but not to benefit each other or move donation points; no advertising other LotGD games; report bugs; use normal language; the email holder owns the account; shared-computer bans), signed "Neji".

@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters.
+
 ## What it does
 Forest event (weight 100). Three choices:
 - **Approach Tsunade** – 50%: she either punches you (lose half your current HP) or waves you off (25% each). Otherwise she offers a dice game:
