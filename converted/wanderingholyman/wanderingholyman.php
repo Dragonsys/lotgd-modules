@@ -12,10 +12,10 @@ History Log:
 function wanderingholyman_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Wandering Holy Man",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Jon Jagan, Six`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/wanderingholyman/wanderingholyman.zip",
 		"settings"=>array(
 			"Wandering Holy Man - Preferences,title",
 			"aligngood"=>"Gain how many alignment points for small donation?,int|5",

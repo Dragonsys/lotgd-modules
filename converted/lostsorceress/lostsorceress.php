@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lostsorceress_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lost Sorceress",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"shadowblack<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lostsorceress/lostsorceress.zip",
     "vertxtloc"=>"http://dragonprime.net/users/shadowblack/",
 		"description"=>"",
     "settings"=>array(

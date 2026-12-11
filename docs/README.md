@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (287)
-- 🚧 **Converted - Not Tested** (5)
+- ✅ **Converted** (292)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1158)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -934,7 +934,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Lose Gems](modules/losegem.md) | A forest special where the player falls off a cliff and loses some gems. |
 | ❌ | 🟢 | ✅ | [Lose Gold](modules/losegold.md) | A forest special where the player drops all the gold they are carrying. |
 | ❌ | 🔴 | ❌ | [Lost Little Girl](modules/littlegirl.md) | Based on a LORD2 event: the player meets a lost girl in the forest and can escort her. |
-| ❌ | 🟡 | 🚧 | [Lost Sorceress](modules/lostsorceress.md) | A forest special where the player meets a lost young sorceress and can help her, ignore her or rob her, each with random rewards or penalties and optional alignment changes. |
+| ❌ | 🟡 | ✅ | [Lost Sorceress](modules/lostsorceress.md) | A forest special where the player meets a lost young sorceress and can help her, ignore her or rob her, each with random rewards or penalties and optional alignment changes. |
 | ❌ | 🟢 | ✅ | [Lu-Tze, History Monk](modules/lutze.md) | A forest and travel random event based on Lu-Tze from Terry Pratchett's Discworld. |
 | ❌ | 🟢 | ✅ | [Mad Shepherd](modules/madshepherd.md) | A forest event where looking at a stray sheep provokes a fight with its shepherd. |
 | ❌ | 🟢 | ✅ | [Magic Clown Chest](modules/clownchest.md) | A forest event with a charm-locked chest. |
@@ -1020,7 +1020,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [The Squirrel Lady](modules/squirrellady.md) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
 | ❌ | 🟢 | ✅ | [The Strange Rock](modules/rock.md) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
 | ❌ | 🟡 | ❌ | [The Villain's Cave](modules/villain.md) | A forest and travel event where the player is knocked out and wakes up tied to a table in the cave of Balufac, a would-be world ruler who explains his evil plan. |
-| ❌ | 🟡 | 🚧 | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
+| ❌ | 🟡 | ✅ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
 | ❌ | 🔴 | ❌ | [The Wedgie Man!](modules/wedgieman.md) | A joke forest event in which a bully, the "Wedgie Man", pranks the player. Outcomes are meant to depend on attribute checks (dexterity, constitution, intelligence, strength), but a bug makes every check fail. |
 | ❌ | 🟢 | ✅ | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
 | ❌ | 🟡 | ❌ | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
@@ -1128,7 +1128,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Advertising -- Google](modules/advertising_google.md) | Ad provider for the `advertising` module that serves Google AdSense text/image ads, plus optional Google conversion tracking on the signup page. |
 | ❌ | 🔴 | ❌ | [Advertising -- SplitReason](modules/advertising_splitreason.md) | Ad provider for the `advertising` module that supplies two SplitReason (merchandise store) affiliate banners. |
 | ❌ | 🔴 | ❌ | [Alignment Buffs](modules/alignmentbuffs.md) | Gives a daily combat buff based on how good or evil the player is. |
-| ❌ | 🟡 | 🚧 | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
+| ❌ | 🟡 | ✅ | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
 | ❌ | 🔴 | ❌ | [Alternate Currencies](modules/altcurrency.md) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ❌ | [Alternate Titles](modules/atitles.md) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. |
 | ❌ | 🟡 | ❌ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
@@ -2264,7 +2264,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Age](modules/age.md) | Shows the character's age in the stat bar. |
-| ❌ | 🟡 | 🚧 | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
+| ❌ | 🟡 | ✅ | [Alignment Core](modules/alignment.md) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
 | ❌ | 🟢 | ✅ | [Banked Gold Display](modules/bankedgold.md) | Shows the player's bank balance in the character stats panel. |
 | ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) | Adds the player's charm value to the character stats bar. |
 | ❌ | 🟢 | ✅ | [Charm Display](modules/charmdisplay.md) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
@@ -2565,7 +2565,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Temple of Suimar](modules/templesuimar.md) | A village temple where a priestess sells a small blessing buff or, for a much higher price, removes curse buffs left by other modules and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Thanksgiving Feast Contest](modules/turkey.md) | A seasonal village shop where players pay a small fee to cook a Thanksgiving feast and may win gold; the best result puts the player's name on a display in the village. |
 | ❌ | 🟡 | ❌ | [The Dark Alley](modules/darkalley.md) | Adds a "Dark Alley" location off the village with its own chat area and its own random-event slot (`darkalley`). |
-| ❌ | 🟡 | 🚧 | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
+| ❌ | 🟡 | ✅ | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
 | ❌ | 🔴 | ❌ | [The Gauntlet](modules/gauntlet.md) | A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. |
 | ❌ | 🔴 | ❌ | [The Haunted Library](modules/hauntedlibrary.md) | A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect. |
 | ❌ | 🟡 | ❌ | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |

@@ -1,8 +1,8 @@
 # Lost Sorceress
 
-`lostsorceress.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** shadowblack
+`lostsorceress.php` · **Category:** Forest Specials · **Version:** 3.0.1 · **Author:** shadowblack
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player meets a lost young sorceress and can help her to the village, leave her, or rob her. Helping
@@ -15,10 +15,13 @@ her moves an evil or good player toward neutral.
 The alignment effects need the converted Alignment Core (`alignment`); without it the event runs without them.
 
 1. Copy `lostsorceress.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'lostsorceress'` to `resurrection_bundled_modules()`
-   and `'lostsorceress' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostsorceress` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'lostsorceress'` to `resurrection_bundled_modules()` and
+   `'lostsorceress' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -35,6 +38,7 @@ No player preferences.
 
 ## Changes from the original
 - Version raised from 2.0 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lostsorceress/lostsorceress.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard; removed the closing `?>`.
 - The unconditional `require_once("./modules/alignment/func.php")` at the top of the file (a fatal error without the
   alignment module's folder; the doc's Notes) is gone. `modules/alignment/func.php` is loaded only inside the three

@@ -4,9 +4,9 @@ function alignmenthof_getmoduleinfo(){
 	$info = array(
 		"name"=>"Alignment for HoF",
 		"author"=>"danbi<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/alignmenthof/alignmenthof.zip",
 //		"vertxtloc">"",
 		"description"=>"Show Alignment in HoF",
 		"settings"=>array(

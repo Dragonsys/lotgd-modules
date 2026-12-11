@@ -5,9 +5,9 @@ function falls_of_truth_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Falls of Truth",
 		"author"=>"`LKurt Mills`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/falls_of_truth/falls_of_truth.zip",
 		"settings"=>array(
             "The Falls of Truth - Settings,title",
 			"falls_of_truthloc"=>"Where does the game appear,string|".getsetting("villagename", LOCATION_FIELDS) //Kumogakure

@@ -5,9 +5,9 @@ function alignment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Alignment Core",
 		"author"=>"Chris Vorndran - `6Original Script by: `QWebPixie`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/alignment/alignment.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will display the alignment of a character (Evil, Neutral, Good). Certain events in the LotGD universe will affect this alignment.",
 		"settings"=>array(
