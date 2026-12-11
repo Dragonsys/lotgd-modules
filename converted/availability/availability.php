@@ -5,7 +5,7 @@ function availability_getmoduleinfo(){
 	$info = array(
 		"name"=>"EquipmentAvailability",
 		"author"=>"Christian Rutsch<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Equipment Modifications",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/availability/availability.zip",
 		"settings"=>array(
@@ -75,6 +75,8 @@ function availability_dohook($hookname,$args){
 	switch ($hookname) {
 		case "modify-weapon":
 			$damage = (int)$args['damage'];
+			// Only strengths 1 to 15 are stocked. Leave any other item (e.g. elis_rareweapons' 16-30) alone.
+			if ($damage < 1 || $damage > 15) break;
 			$setting = "weapon$damage";
 			$amount = (int)get_module_setting($setting);
 			// 1.1.2 left $price unset on some paths (out of stock, fewer than 3 dragon kills) and then read it.
@@ -129,6 +131,8 @@ function availability_dohook($hookname,$args){
 			break;
 		case "modify-armor":
 			$damage = (int)$args['defense'];
+			// Only strengths 1 to 15 are stocked. Leave any other item (e.g. elis_rarearmors' 16-30) alone.
+			if ($damage < 1 || $damage > 15) break;
 			$setting = "armor$damage";
 			$amount = (int)get_module_setting($setting);
 			// 1.1.2 left $price unset on some paths (out of stock, fewer than 3 dragon kills) and then read it.

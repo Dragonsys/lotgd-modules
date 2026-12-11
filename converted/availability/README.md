@@ -1,6 +1,6 @@
 # EquipmentAvailability
 
-`availability.php` · **Category:** Equipment Modifications · **Version:** 2.0.1 · **Author:** Christian Rutsch
+`availability.php` · **Category:** Equipment Modifications · **Version:** 2.1.0 · **Author:** Christian Rutsch
 
 **Conversion status:** ✅ Converted (Resurrection Enhanced)
 
@@ -13,11 +13,11 @@ the game log.
 
 ## Installing on Resurrection
 1. Copy `availability.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `availability` 2.0.1 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `availability` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'availability'` to `resurrection_bundled_modules()` and
-   `'availability' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'availability' => '2.1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -35,6 +35,9 @@ the game log.
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/availability/availability.zip>). Nothing else changed from the tested 2.0.
+- Version 2.1.0 leaves items of a strength it does not stock alone. It stocks only strengths 1 to 15, and it used to mark
+  any other item "currently not available", so the rare items of `elis_rareweapons` and `elis_rarearmors` (strength
+  16 to 30) could never be bought while this module was active.
 - Added the entry guard and removed the closing `?>`.
 - The `modify-weapon` and `modify-armor` hooks are registered at priority 2147483646 instead of `INT_MAX-1`. On 64-bit PHP `INT_MAX-1` is larger than the hook table's `priority` column (a signed 32-bit integer), so the install failed on a strict database; 2147483646 still runs them last.
 - **Bug fixed: `purchasesame` now works.** The code read a setting `allowpurchase` that does not exist (always empty),
@@ -55,6 +58,8 @@ the game log.
 - As in the original, a stock is used up when the purchase is checked, just before the shop completes it (both now in
   one transaction, so a failed purchase uses up nothing).
 - As in the original, the restock maximum (220 … 80) is higher than the install defaults (190 … 50).
+- Items of strength above 15 (rare items from other modules) have no stock, no "(only N left!)" note and no raised
+  price.
 - The "(only N left!)" note and the higher price apply only to players with more than 2 dragon kills, as before.
 
 ## Original
