@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function welcomemail_getmoduleinfo(){
 	$info = array(
 		"name"=>"Welcome Mail",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Mail",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/welcomemail/welcomemail.zip",
 		"settings"=>array(
 			"Welcome Mail - Settings,title",
 			"subject"=>"Subject of the welcome mail,text|Welcome to the realm!",

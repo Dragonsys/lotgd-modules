@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (278)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1221)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
@@ -694,8 +694,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Die Hoehle (Waldspecial) (The Cave, forest special)](modules/elis_special_hoehle.md) | German forest special: the player finds a hollow in a rock, which is either a small treasure or a hidden cave with an altar of gold and rings where greed is often fatal. |
 | ❌ | 🟡 | ❌ | [Forestfindmount](modules/elis_forestfindmount.md) | Forest special in which a player without a mount sees a young wild animal (a random entry from the mounts table) and can try to catch it with a rope. |
 | ❌ | 🟡 | ❌ | [Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)](modules/elis_fightspec.md) | Framework (German) that makes each player pick a "fighting specialization" (e.g. |
-| ❌ | 🟢 | 🚧 | [Seltene Rüstungen (Rare Armours)](modules/elis_rarearmors.md) | On random "rare days" (default 1 in 20), Pegasus's armour shop sells a much stronger set of armors: every item gets defense 16–30 instead of 1–15, at high prices. |
-| ❌ | 🟢 | 🚧 | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
+| ❌ | 🟢 | ✅ | [Seltene Rüstungen (Rare Armours)](modules/elis_rarearmors.md) | On random "rare days" (default 1 in 20), Pegasus's armour shop sells a much stronger set of armors: every item gets defense 16–30 instead of 1–15, at high prices. |
+| ❌ | 🟢 | ✅ | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
 
 ## Equipment Modifications
 
@@ -949,12 +949,12 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
 | ❌ | 🟢 | ✅ | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
-| ❌ | 🟢 | 🚧 | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
+| ❌ | 🟢 | ✅ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
 | ❌ | 🔴 | ❌ | [Ninja Merchant](modules/ninjamerchant.md) | A forest event with a travelling merchant who buys and sells inventory items. His stock is re-rolled every game day. |
 | ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
 | ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
-| ❌ | 🟢 | 🚧 | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
+| ❌ | 🟢 | ✅ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
 | ❌ | 🟢 | ✅ | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
 | ❌ | 🟡 | ❌ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
@@ -1152,7 +1152,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
 | ❌ | 🟡 | ❌ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
 | ❌ | 🔴 | ❌ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
-| ❌ | 🟢 | 🚧 | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
+| ❌ | 🟢 | ✅ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
 | ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
 | ❌ | 🟡 | ❌ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
 | ❌ | 🟡 | ❌ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
@@ -1642,7 +1642,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ❌ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
 | ❌ | 🟡 | ❌ | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
-| ❌ | 🟢 | 🚧 | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
+| ❌ | 🟢 | ✅ | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
 
 ## Map
 
@@ -1926,7 +1926,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | ⚪ | ➖ | [Race - canadian](modules/racecanadian.md) | A joke race (Canadians "jazzed on Timmy's") that copies the core Human race: extra forest fights each day, plus a village (Ottawa) with its own rebranded stable, "Petland". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Celestial](modules/racecelestial.md) | A cloud-dwelling race with a small combat buff and its own village, Tyranith. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Centaur](modules/racecentaur.md) | A horse-folk race that lives in the Human village and gets extra travel between cities each day. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟢 | 🚧 | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
+| ❌ | 🟢 | ✅ | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
 | ❌ | ⚪ | ➖ | [Race - Cyclops](modules/racecyclops.md) | A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Dark Elf](modules/racedarkelf.md) | A Dark Elf race with a very small defense bonus and its own gloomy village, Kemsley. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Dark Felyne](modules/racedarkfelyne.md) | A dark variant of the core Felyne (cat) race with a defense bonus. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |

@@ -10,9 +10,9 @@ function dpafterdk_getmoduleinfo(){
 	$info = array(
 		"name"=>"DK DonationPoints",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dpafterdk/dpafterdk.zip",
 		"settings"=>array(
 		"DK DonationPoints - Settings,title",
 			"maxdp1"=>"Maximum DP for up to and including 10 DKs,range,1,25,1|20",

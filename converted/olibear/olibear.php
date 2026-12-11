@@ -6,9 +6,9 @@ function olibear_getmoduleinfo()
  $info = array(
 	"name"=>"Oli the Dancing Bear",
 	"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"category"=>"Forest Specials",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/olibear/olibear.zip",
 	"settings"=>array(
 	"Oli the Dancing Bear - Settings,title",
 	"loss"=>"Experience lost to the bear's licking (percent),range,1,20,1|3",

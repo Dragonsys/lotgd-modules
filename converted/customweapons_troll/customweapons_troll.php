@@ -5,8 +5,8 @@ function customweapons_troll_getmoduleinfo(){
 	$info = array(
 		"name" => "Race - Custom Troll Weapons",
 		"author" => "Christian Rutsch<br>Converted by Eric Baugh",
-		"version" => "2.0",
-		"download" => "",
+		"version" => "2.0.1",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/customweapons_troll/customweapons_troll.zip",
 		"category" => "Races",
 		"requires"=>array(
 			"racetroll" => "1.0|core_module",

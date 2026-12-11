@@ -12,7 +12,8 @@ function elis_rarearmors_getmoduleinfo()
 		"name"=>"Rare Armors",
 		"category"=>"Eliwoods Module",
 		"author"=>"`QEliwood`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/elis_rarearmors/elis_rarearmors.zip",
 		"settings"=>array(
       "General settings,title",
       "hasrare"=>"Rare armor on sale today (set each game day),bool|0",

@@ -12,7 +12,8 @@ function elis_rareweapons_getmoduleinfo()
 		"name"=>"Rare Weapons",
 		"category"=>"Eliwoods Module",
 		"author"=>"`QEliwood`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/elis_rareweapons/elis_rareweapons.zip",
 		"settings"=>array(
       "General settings,title",
       "hasrare"=>"Rare weapons on sale today (set each game day),bool|0",

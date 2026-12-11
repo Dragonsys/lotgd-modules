@@ -10,9 +10,9 @@ function mysticsea_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mystic Lake",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mysticsea/mysticsea.zip",
 	);
 	return $info;
 }
