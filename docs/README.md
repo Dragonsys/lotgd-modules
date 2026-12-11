@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (287)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1161)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1160)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2565,7 +2565,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Temple of Suimar](modules/templesuimar.md) | A village temple where a priestess sells a small blessing buff or, for a much higher price, removes curse buffs left by other modules and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Thanksgiving Feast Contest](modules/turkey.md) | A seasonal village shop where players pay a small fee to cook a Thanksgiving feast and may win gold; the best result puts the player's name on a display in the village. |
 | ❌ | 🟡 | ❌ | [The Dark Alley](modules/darkalley.md) | Adds a "Dark Alley" location off the village with its own chat area and its own random-event slot (`darkalley`). |
-| ❌ | 🟡 | ❌ | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
+| ❌ | 🟡 | 🚧 | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
 | ❌ | 🔴 | ❌ | [The Gauntlet](modules/gauntlet.md) | A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. |
 | ❌ | 🔴 | ❌ | [The Haunted Library](modules/hauntedlibrary.md) | A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect. |
 | ❌ | 🟡 | ❌ | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |
