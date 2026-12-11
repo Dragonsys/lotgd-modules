@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1202)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1201)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -1637,7 +1637,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Mailarchive](modules/mailarchive.md) | Gives each player a personal mail archive with seven nameable categories. Archived messages are moved into a separate table, so they are safe from normal mail expiry. |
 | ❌ | 🔴 | ❌ | [Maillimiter](modules/maillimiter.md) | Caps the number of messages a player's mailbox can hold. Mail to a full inbox is refused, and the owner is warned when the inbox is nearly or completely full. |
 | ❌ | 🔴 | ❌ | [Mailnotepad](modules/mailnotepad.md) | Adds a "Mail Notepad" tab to the mail popup with two free-text notepads the player can save. |
-| ❌ | 🟢 | ❌ | [mailrejecters](modules/mailrejecters.md) | Shows an admin-written text on the character creation form, used on Shinobi Legends to warn about mail providers that reject the game's mails. |
+| ❌ | 🟢 | 🚧 | [mailrejecters](modules/mailrejecters.md) | Shows an admin-written text on the character creation form, used on Shinobi Legends to warn about mail providers that reject the game's mails. |
 | ❌ | 🟡 | ❌ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. |
 | ❌ | 🔴 | ❌ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ❌ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
