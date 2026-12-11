@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (287)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1199)
+- ❌ **Not Converted** (1163)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (304)
+- ➖ **Not planned** (340)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -72,7 +72,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
 | ❌ | 🟡 | ❌ | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |
-| ❌ | 🟡 | ❌ | [Additional Commentary Args](modules/viewcommentaryargs.md) | A helper for other modules from Legend of the Blue Dragon: it enriches each commentary line passed through the `viewcommentary` hook with the comment's id, raw text, date, section and author details. It has no visible effect on its own and adds two database queries per displayed comment. |
+| ❌ | 🟡 | ➖ | [Additional Commentary Args](modules/viewcommentaryargs.md) | A helper for other modules from Legend of the Blue Dragon: it enriches each commentary line passed through the `viewcommentary` hook with the comment's id, raw text, date, section and author details. It has no visible effect on its own and adds two database queries per displayed comment. **Not planned:** A Legend of the Blue Dragon helper with no effect of its own, and no module in this repo reads the details it adds. |
 | ❌ | 🔴 | ❌ | [Additional Module Operations](modules/last_installed.md) | An admin helper for the module manager. |
 | ❌ | 🟢 | ✅ | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
 | ❌ | 🔴 | ❌ | [Admin Call](modules/callneji.md) | An "emergency call" page in the superuser grotto that emails (and on Shinobi Legends, texted) the head admin "Neji". The default address is the original author's private email, so it must be changed before use. |
@@ -130,14 +130,14 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Delete All Comments](modules/delallcomments.md) | Adds a "Delete All" link to the commentary moderation page that wipes every chat line in the game in one click. |
 | ❌ | 🔴 | ❌ | [Deputy Moderator](modules/deputymoderator.md) | Lets staff deputize ordinary players to delete comments in one specific commentary area, without giving them grotto access. |
 | ❌ | 🔴 | ❌ | [Developer Test Module](modules/devtest.md) | A testing page for developers that other modules can hook into, plus cheat tools for privileged testers to add or remove gold and gems. |
-| ❌ | 🟡 | ❌ | [Developers No Timeout Window](modules/devnotimeout.md) | Gives developers a small popup window that reloads itself shortly before the login timeout, so their session does not expire while they test. |
+| ❌ | 🟡 | ➖ | [Developers No Timeout Window](modules/devnotimeout.md) | Gives developers a small popup window that reloads itself shortly before the login timeout, so their session does not expire while they test. **Not planned:** The whole module is an inline-JavaScript page that reloads itself, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [Disable Commentary](modules/commdisable.md) | A one-switch "mute everyone" for the whole game: comment moderators can turn off posting in all commentary areas for non-staff players. |
 | ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
 | ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
 | ❌ | 🟡 | ❌ | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
 | ❌ | ⚪ | ➖ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟢 | ➖ | [Donation Bar](modules/donationBar.md) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. **Not planned:** Its bar goes into the `{paypal}` footer area, which Resurrection always empties because payments are removed, and it needs the `css` module, which is not planned. |
-| ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. |
+| ❌ | 🟡 | ➖ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. **Not planned:** A page asking players to donate; the game takes no payment, and contributor points are granted by staff. |
 | ❌ | 🔴 | ❌ | [Donation Points for All](modules/alldp.md) | A megauser tool that gives every regular player the same number of donation points in one go and sends each of them a system mail about it. |
 | ❌ | 🔴 | ➖ | [Donation Points for Everybody](modules/playerdp.md) | A megauser tool to give every account the same number of donation points at once, with a system mail to each. **Not planned:** The same donation-point grant as `alldp`, which adds the missing request check. |
 | ❌ | 🔴 | ❌ | [Donation Points for Staff](modules/staffdp.md) | A megauser tool that gives the same number of donation points to every staff member at once and sends each of them a system mail about it. |
@@ -149,7 +149,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
 | ❌ | 🔴 | ❌ | [Faq Addon](modules/faqaddon.md) | A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. |
 | ❌ | 🟢 | ✅ | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
-| ❌ | 🟡 | ❌ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. |
+| ❌ | 🟡 | ➖ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. **Not planned:** Does nothing on this game: it only has checksums for LotGD 1.0.0–1.0.6. |
 | ❌ | 🔴 | ❌ | [Finding Commentary](modules/findcomm.md) | Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts. |
 | ❌ | 🔴 | ❌ | [First YOM](modules/firstyom.md) | Sends a welcome in-game mail (Ye Olde Mail) to every newly created character. |
 | ❌ | 🔴 | ❌ | [Fixnavs in petitions](modules/petitionfixnavs.md) | Adds one-click "fix navs" buttons to the petition viewer for the common "I'm stuck on a page" petition, plus "close and next" shortcuts. |
@@ -254,7 +254,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Tools Translators](modules/toolstrans.md) | A small superuser report that counts how many translation rows each current translator has written, per language or in total. |
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. |
 | ❌ | 🔴 | ❌ | [Tourney Lock Module](modules/tourneylock.md) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
-| ❌ | 🟡 | ❌ | [Twitter Display](modules/twitter.md) | Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source. |
+| ❌ | 🟡 | ➖ | [Twitter Display](modules/twitter.md) | Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): it embeds that server's Twitter timeline, and the embed loads a script from another site, which Resurrection refuses. |
 | ❌ | 🟢 | ✅ | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
 | ❌ | 🟡 | ❌ | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
 | ❌ | 🟢 | ✅ | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
@@ -380,7 +380,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [NewdayRückblick (New Day Review)](modules/newdayreview.md) | Lets a player re-read the text of their last new day in a popup. German-language nav labels. Small and useful, but it depends on an `accounts_output.newdaytext` column that stock 1.1.x does not have. |
+| ❌ | 🟡 | ➖ | [NewdayRückblick (New Day Review)](modules/newdayreview.md) | Lets a player re-read the text of their last new day in a popup. German-language nav labels. Small and useful, but it depends on an `accounts_output.newdaytext` column that stock 1.1.x does not have. **Not planned:** It re-reads a `newdaytext` column that only the LotBD core writes; the game keeps no copy of the new-day text to show. |
 
 ## Chat
 
@@ -438,8 +438,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Ekwipunek (Equipment)](modules/eq.md) | An unfinished Polish equipment system: item slots in the character stats, a smith's shop, random item drops, upgrade stones and a player market for stones. It cannot equip items, depends on constants and files it does not include, and has SQL injection and item-duplication holes. Not usable as-is. |
-| ❌ | 🟡 | ❌ | [Finalna walka ze Smokiem (Final Dragon Fight)](modules/final.md) | A stub for an end-game fight against "The Final Green Dragon" from the Polish "smok" server. Nothing links to it and the texts are placeholders, so it has no effect on a normal game. |
-| ❌ | 🟡 | ❌ | [Reputacja](modules/rep.md) | An unfinished Polish "reputation" module. It only displays a player's reputation and the total reputation of their home city in the character stats; nothing in the module awards reputation. |
+| ❌ | 🟡 | ➖ | [Finalna walka ze Smokiem (Final Dragon Fight)](modules/final.md) | A stub for an end-game fight against "The Final Green Dragon" from the Polish "smok" server. Nothing links to it and the texts are placeholders, so it has no effect on a normal game. **Not planned:** An unfinished Polish stub: nothing links to it and its texts are placeholders. |
+| ❌ | 🟡 | ➖ | [Reputacja](modules/rep.md) | An unfinished Polish "reputation" module. It only displays a player's reputation and the total reputation of their home city in the character stats; nothing in the module awards reputation. **Not planned:** An unfinished Polish reputation module: it only shows a value that nothing ever awards. |
 | ❌ | 🔴 | ❌ | [Status Donatora (Donator Status)](modules/donator.md) | An unfinished Polish module that sells a timed "Donator" status in the Hunter's Lodge for donation points, giving a title. The benefits text is a placeholder and the expiry is still set to a 3-minute test value. |
 | ❌ | 🔴 | ❌ | [Tytuly](modules/titles.md) | An unfinished Polish module for admin-awarded custom titles ("Tytuły"): admins give players named titles with a reason, the titles appear on the bio page, and players can pick one as their name prefix. Adding and removing titles call functions that do not exist, so it does not work. |
 | ❌ | 🔴 | ❌ | [Walka z Bossem (Boss Fight)](modules/boss.md) | An unfinished Polish replacement for the dragon kill: at level 15 the player must first find a "pokeball" (crystal) in a forest fight, then fight a boss in a specific city; winning counts as a dragon kill and resets the character. Text is Polish with many `[FIXME]` placeholders, and it depends on a database table and city names from the original "smok" server. |
@@ -545,7 +545,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Musicshop Converter](modules/musicshopconvert.md) | A one-time migration tool that moves pre-5.0 Music Shop data (about 40 separate prefs per player) into the single serialized `allprefs` pref that musicshop 5.x uses. |
 | ❌ | 🔴 | ❌ | [Signet Converter](modules/signetconvert.md) | A one-time migration tool for servers upgrading the Signet Series dungeons from a pre-5.0 release. |
 | ❌ | 🔴 | ❌ | [Trading Converter](modules/tradingconvert.md) | A one-time admin tool that migrates player data from the old Trading module (separate prefs per good) to DaveS's modified Trading 5.x, which stores everything in a single serialized `allprefs` pref. |
-| ❌ | 🟡 | ❌ | [treeguard Converter](modules/treeguardconvert.md) | A one-time admin tool that migrates Tree Guard data from versions before 5.0 (separate prefs) to the 5.x format (one serialized `allprefs` pref). |
+| ❌ | 🟡 | ➖ | [treeguard Converter](modules/treeguardconvert.md) | A one-time admin tool that migrates Tree Guard data from versions before 5.0 (separate prefs) to the 5.x format (one serialized `allprefs` pref). **Not planned:** A one-time migration of pre-5.0 Tree Guard data; a Resurrection server has no such data to convert. |
 
 ## Darkhorse Game
 
@@ -590,9 +590,9 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ➖ | [Relations](modules/relations.md) | Flavour text showing diplomatic relations between the Shinobi Legends villages. The village names and relations are hard-coded, so it is only useful on a server with exactly those villages. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the village names and relations it shows are hard-coded. |
-| ❌ | 🟡 | ❌ | [Vote](modules/jouninvote.md) | A one-off, hard-coded player poll from a Shinobi Legends story event: Leaf and Wind players vote on how much to pay Rice Field Country for help in a war. |
-| ❌ | 🟡 | ❌ | [Vote](modules/jouninvote2.md) | A one-off yes/no poll from a Shinobi Legends story event: Sound players vote on whether to offer mercenary support to Water Country. |
-| ❌ | 🟡 | ❌ | [Vote](modules/jouninvote_multiple.md) | A one-off multiple-choice poll from a Shinobi Legends story event: Mist players vote on which shop to "steal" from Wind Country or which facility to shut down for a month. A copy of `jouninvote` with different text. |
+| ❌ | 🟡 | ➖ | [Vote](modules/jouninvote.md) | A one-off, hard-coded player poll from a Shinobi Legends story event: Leaf and Wind players vote on how much to pay Rice Field Country for help in a war. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a one-off story poll hard-coded to that server's villages and countries. |
+| ❌ | 🟡 | ➖ | [Vote](modules/jouninvote2.md) | A one-off yes/no poll from a Shinobi Legends story event: Sound players vote on whether to offer mercenary support to Water Country. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a one-off story poll hard-coded to that server's villages and countries. |
+| ❌ | 🟡 | ➖ | [Vote](modules/jouninvote_multiple.md) | A one-off multiple-choice poll from a Shinobi Legends story event: Mist players vote on which shop to "steal" from Wind Country or which facility to shut down for a month. A copy of `jouninvote` with different text. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a copy of `jouninvote`, the same hard-coded story poll with different text. |
 
 ## Donation
 
@@ -764,7 +764,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
-| ❌ | 🟡 | ❌ | [Baluski](modules/baluski.md) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. |
+| ❌ | 🟡 | ➖ | [Baluski](modules/baluski.md) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. **Not planned:** A favour for one Shinobi Legends player (login "Baluski" or account 7) that summons that server's Ninja Merchant. |
 | ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
 | ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
@@ -790,10 +790,10 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
 | ✅ | — | ✅ | [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
 | ❌ | 🟢 | ✅ | [Healer removes bad buffs](modules/healer_buffremoval.md) | Lets the healer's hut remove listed harmful buffs (poisons and similar) for gold. The admin lists which buff names count as "bad". |
-| ❌ | 🟡 | ❌ | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. |
+| ❌ | 🟡 | ➖ | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. **Not planned:** The older version of `bankeagle`, which replaces it; keep `bankeagle`. |
 | ❌ | 🔴 | ❌ | [Isolde Banking](modules/isoldebanking.md) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
 | ❌ | 🟢 | ✅ | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
-| ❌ | 🟡 | ❌ | [Jutsu-using forest creatures](modules/jutsucreatures.md) | Lets specific named forest creatures use a Naruto jutsu against the player. Each supported creature has a small PHP file in `modules/jutsucreatures/` named after it; the jutsu is applied as a buff at the start of the fight. |
+| ❌ | 🟡 | ➖ | [Jutsu-using forest creatures](modules/jutsucreatures.md) | Lets specific named forest creatures use a Naruto jutsu against the player. Each supported creature has a small PHP file in `modules/jutsucreatures/` named after it; the jutsu is applied as a buff at the start of the fight. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): each of its files gives a Naruto-character creature that character's jutsu. |
 | ❌ | 🟡 | ❌ | [Keep Track of Monster Kills](modules/monsterkills.md) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
 | ❌ | 🟡 | ❌ | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
 | ❌ | 🟢 | ✅ | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
@@ -871,7 +871,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
 | ❌ | 🟢 | ✅ | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | ✅ | [Ent Grove](modules/entwoods.md) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
-| ❌ | 🟡 | ❌ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. |
+| ❌ | 🟡 | ➖ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters (Jiraiya and his toad summons). |
 | ❌ | 🟡 | ❌ | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
@@ -885,7 +885,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Find Gold III](modules/findgold3.md) | An additional (not replacement) find-gold forest event with twelve flavour texts, mostly small rewards for helping someone. |
 | ❌ | 🟢 | ✅ | [Find Lodge Points](modules/findlp.md) | Forest/travel event in which the player finds a coupon worth Lodge (donation) points. |
 | ❌ | 🟢 | ✅ | [Find Potion](modules/findpotion.md) | A forest/travel event where the player trips over a small bottle and can drink it: either a charm boost or the loss of half their hitpoints. |
-| ❌ | 🟡 | ❌ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. |
+| ❌ | 🟡 | ➖ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. **Not planned:** The converted `findpotion` with a ring instead of a potion (same event and odds); keep `findpotion`. |
 | ❌ | 🟢 | ✅ | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
 | ❌ | 🟡 | ❌ | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
@@ -1141,7 +1141,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
 | ❌ | 🟢 | ✅ | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
 | ❌ | 🟢 | ✅ | [Chains from the Shades](modules/chains.md) | A penalty for being resurrected: a resurrected player may wake up wrapped in chains that weaken them in combat for a number of rounds. |
-| ❌ | 🟡 | ❌ | [Change Player](modules/changeplayer.md) | A developer utility, with no player-facing content. |
+| ❌ | 🟡 | ➖ | [Change Player](modules/changeplayer.md) | A developer utility, with no player-facing content. **Not planned:** A developer helper with no content of its own, and no module in this repo calls it. |
 | ❌ | 🟢 | ➖ | [Chatrefresh Tool](modules/ajax_chat.md) | Optional automatic chat and mail refresh every 10 seconds for players who switch it on. It only emits JavaScript; the server side it calls (`ajax.php`) is a core file from the original German server and is not part of stock 1.1.x or this module. **Not planned:** Its auto-refresh is inline JavaScript, which Resurrection refuses, and it calls an `ajax.php` from another server's core that LotGD does not have. |
 | ❌ | 🔴 | ❌ | [City Preferences Addon](modules/cityprefs.md) | A library/editor module that gives each city an id so other modules can store per-city settings (`prefs-city` object prefs). |
 | ❌ | 🔴 | ❌ | [Collapsible Content Sections](modules/collapse.md) | Lets players fold away blocks of page text and nav sections with a small [-]/[+] handle, remembering their choice. |
@@ -1161,14 +1161,14 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
 | ❌ | 🟢 | ➖ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
 | ❌ | 🟡 | ❌ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
-| ❌ | 🟡 | ❌ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). |
+| ❌ | 🟡 | ➖ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). **Not planned:** Its drop-down menu is inline JavaScript, which Resurrection refuses; `extlinks` gives the same links as plain navs. |
 | ❌ | 🔴 | ❌ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
-| ❌ | 🟡 | ❌ | [FAQ for the Naruto Theme Server](modules/faq_naruto.md) | Two extra FAQ pages written for Shinobi Legends: a server rules ("customs") page and a Naruto-specific FAQ. The text is entirely about that server and would need rewriting for any other game. |
+| ❌ | 🟡 | ➖ | [FAQ for the Naruto Theme Server](modules/faq_naruto.md) | Two extra FAQ pages written for Shinobi Legends: a server rules ("customs") page and a Naruto-specific FAQ. The text is entirely about that server and would need rewriting for any other game. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its FAQ and rules pages are entirely about that server. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten](modules/fertigkeiten.md) | Base module of the German "Fertigkeiten" (skills) system. |
 | ❌ | ⚪ | ➖ | [Game Day Accumulation](modules/daysave.md) | Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days. **Incompatible:** Banks missed game days to spend later as extra new days; core allows one new day per game day. |
 | ❌ | ⚪ | ➖ | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. **Incompatible:** Resurrection's new day refuses races and specialties outside the bundled ones, so its forced values would block every new day. |
 | ❌ | 🟢 | ✅ | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
-| ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. |
+| ❌ | 🟡 | ➖ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. **Not planned:** Loads each player's picture from gravatar.com, and Resurrection loads nothing from other sites. |
 | ❌ | 🟡 | ❌ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
 | ❌ | 🔴 | ❌ | [Hall of Fame: Clan Dragon Kills](modules/hofclandk.md) | Adds a Hall of Fame page ranking clans by the total dragon kills of their members. |
 | ❌ | 🔴 | ❌ | [Hall of Fame: Clan Player Kills](modules/hofclanpk.md) | A Hall of Fame list ranking clans by the total player kills of their members, using the `pktrack` module's counts. |
@@ -1192,7 +1192,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Moons](modules/moons.md) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
 | ❌ | 🔴 | ❌ | [Most Populated Cities](modules/popcities.md) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. |
 | ❌ | 🔴 | ❌ | [Most Recent Accounts](modules/recentaccounts.md) | Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. |
-| ❌ | 🟡 | ❌ | [MotD JS Popup](modules/motd_js_popup.md) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. |
+| ❌ | 🟡 | ➖ | [MotD JS Popup](modules/motd_js_popup.md) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. **Not planned:** Inline JavaScript that needs jQuery and scripts from a CDN, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
 | ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
 | ❌ | 🟡 | ❌ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
@@ -1200,14 +1200,14 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Musik](modules/sutitles.md) | Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded. |
 | ❌ | 🟡 | ❌ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
 | ❌ | 🔴 | ❌ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
-| ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. |
+| ❌ | 🟡 | ➖ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. **Not planned:** Opens a pop-up window (optionally of another site's page) with inline JavaScript, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
 | ❌ | 🟢 | ✅ | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🔴 | ❌ | [NPC Chat](modules/npcchat.md) | Adds chat commands that let players speak or emote as their squire (Dycedarg's Academy), their pet (Pet Shop), or any named NPC. Generic NPC speech is off by default. |
 | ❌ | 🟡 | ❌ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
 | ❌ | 🟡 | ❌ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🔴 | ❌ | [Privacy Policy](modules/privacy.md) | Adds a "Privacy Policy" popup linked from the login page, the About page and the character creation form. The text is the original lotgd.net / logd.dragoncat.net policy, so any other server must rewrite it before using the module. |
-| ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. |
+| ❌ | 🟡 | ➖ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. **Not planned:** Rewards real-money donations in $5 steps; the game takes no payment. |
 | ❌ | 🔴 | ❌ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
 | ❌ | 🔴 | ❌ | [Random Quotes](modules/quotes.md) | Shows a random quote in the page header or footer, with a quote editor and a way for staff to "quote" lines straight from commentary. |
 | ❌ | 🟡 | ❌ | [Registration Date](modules/regdate.md) | Records the date and time each new character is created and shows it on their bio page. |
@@ -1222,7 +1222,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
 | ❌ | 🟢 | ✅ | [SysAdmin's Birth Day Gifts module](modules/adminsbday.md) | On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold. |
 | ❌ | 🟢 | ✅ | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
-| ❌ | 🟡 | ❌ | [Template Module](modules/TemplateModule.md) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. |
+| ❌ | 🟡 | ➖ | [Template Module](modules/TemplateModule.md) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. **Not planned:** A developer template that is not a working module and does not even load (syntax error). |
 | ❌ | 🔴 | ❌ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
 | ❌ | 🟡 | ❌ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
 | ❌ | 🔴 | ❌ | [The Mystic's Den](modules/mysticden.md) | A hidden shop for Mystical Powers users. |
@@ -1593,7 +1593,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Lodge DK Point Reset](modules/lodgedkpointreset.md) | A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points so they can be spent again on the next new day. The price rises with each use. |
 | ❌ | 🔴 | ❌ | [Lodge Gems](modules/lodgegems.md) | Lets players spend donator (lodge) points on gems in the Hunter's Lodge, at three configurable price tiers. |
 | ❌ | 🔴 | ❌ | [Lodge Gold](modules/lodgegold.md) | Lets players spend donator (lodge) points on gold in the Hunter's Lodge, at three configurable price tiers. |
-| ❌ | 🟡 | ❌ | [Lodge Incentives](modules/lodge_incentives.md) | Adds a public "Donation Incentives" page, linked from the login page, explaining donations and listing what donator (lodge) points can buy. |
+| ❌ | 🟡 | ➖ | [Lodge Incentives](modules/lodge_incentives.md) | Adds a public "Donation Incentives" page, linked from the login page, explaining donations and listing what donator (lodge) points can buy. **Not planned:** Explains donations and sets the points per dollar; the game takes no payment and the Lodge already explains contributor points. |
 | ❌ | 🔴 | ❌ | [Lodge Tattoos](modules/lodgetattoos.md) | Sells three extra tattoo designs in the Hunter's Lodge for donation points. Once bought, Petra the tattoo artist can ink them, and each finished tattoo gives a small permanent bonus. Note that the Purple Dragon gold bonus is miscalculated and is far larger than the setting says. |
 | ❌ | 🔴 | ❌ | [Mount Naming](modules/mountname.md) | A Hunter's Lodge donation-point perk that lets players give their mount a personal name, shown in the stats bar and in bios (e.g. |
 | ❌ | 🔴 | ❌ | [Name Armor or Weapon](modules/nameaw.md) | A Hunter's Lodge option ("Wolf Den") that lets players give their current weapon or armor a custom name for donation points. |
@@ -1638,7 +1638,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Maillimiter](modules/maillimiter.md) | Caps the number of messages a player's mailbox can hold. Mail to a full inbox is refused, and the owner is warned when the inbox is nearly or completely full. |
 | ❌ | 🔴 | ❌ | [Mailnotepad](modules/mailnotepad.md) | Adds a "Mail Notepad" tab to the mail popup with two free-text notepads the player can save. |
 | ❌ | 🟢 | ✅ | [mailrejecters](modules/mailrejecters.md) | Shows an admin-written text on the character creation form, used on Shinobi Legends to warn about mail providers that reject the game's mails. |
-| ❌ | 🟡 | ❌ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. |
+| ❌ | 🟡 | ➖ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. **Not planned:** An unfinished JavaScript experiment that only works for account 7. |
 | ❌ | 🔴 | ❌ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ❌ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
 | ❌ | 🟡 | ❌ | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
@@ -1733,13 +1733,13 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Namesextension](modules/namesextension.md) | A helper that stores each player's bare name (without title) in a module pref, plus a one-shot megauser conversion that fills the pref for all accounts. |
+| ❌ | 🟡 | ➖ | [Namesextension](modules/namesextension.md) | A helper that stores each player's bare name (without title) in a module pref, plus a one-shot megauser conversion that fills the pref for all accounts. **Not planned:** A helper that stores bare names for other modules, and no module in this repo uses it. |
 
 ## Navigation
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Enhanced Keyboard Navigation](modules/enhancedkeyboardnav.md) | Optional per-player JavaScript helpers: move between nav links with the arrow keys, and press Escape to leave a text box. Licensed CC BY-NC-SA 4.0. |
+| ❌ | 🟡 | ➖ | [Enhanced Keyboard Navigation](modules/enhancedkeyboardnav.md) | Optional per-player JavaScript helpers: move between nav links with the arrow keys, and press Escape to leave a text box. Licensed CC BY-NC-SA 4.0. **Not planned:** The whole module is inline JavaScript key handling, which Resurrection refuses. |
 
 ## Newday
 
@@ -1776,7 +1776,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ➖ | [Add masterpics](modules/addmasterpics.md) | Shows a picture of the training master above the training page when the player challenges or fights them. The bundled pictures are Naruto characters from the Shinobi Legends server, one per level. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the training-master pictures it ships are Naruto characters. |
 | ❌ | 🟢 | ➖ | [Add Monster Pics](modules/addmonsterpics.md) | Shows a picture of each enemy above every battle round. It ships with about 860 Naruto-themed creature GIFs from Shinobi Legends, matched to creatures by name and level. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the creature pictures it ships are Naruto-themed and matched to that server's creatures. |
-| ❌ | 🟡 | ❌ | [Add Mountpics](modules/addmountpics.md) | Shows a picture of the mount being examined (or the player's own mount) in the stables. The bundled pictures are the Shinobi Legends summons and tailed beasts. |
+| ❌ | 🟡 | ➖ | [Add Mountpics](modules/addmountpics.md) | Shows a picture of the mount being examined (or the player's own mount) in the stables. The bundled pictures are the Shinobi Legends summons and tailed beasts. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): the mount pictures it ships are that server's Naruto summons and tailed beasts. |
 
 ## Poseidon Pool
 
@@ -1869,7 +1869,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
 | ❌ | 🟡 | ❌ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
 | ❌ | 🟢 | ✅ | [PvP Quotes](modules/pvpquotes.md) | Lets players set taunts that an attacker sees after losing a PvP fight to them. |
-| ❌ | 🟡 | ❌ | [War](modules/villagewar.md) | A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes. |
+| ❌ | 🟡 | ➖ | [War](modules/villagewar.md) | A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a war between that server's ninja villages, and only its scoreboard works. |
 
 ## Quality of Life
 
@@ -2324,7 +2324,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Testing Module](modules/testmodule.md) | The sample/template module shipped with LotGD for developers. |
+| ❌ | 🟡 | ➖ | [Testing Module](modules/testmodule.md) | The sample/template module shipped with LotGD for developers. **Not planned:** The developer sample module; it fires test events on almost every page and is not meant for a live game. |
 
 ## Testserver
 
@@ -2343,7 +2343,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Kagetitles](modules/kagetitles.md) | Replaces dragon-kill titles from 50 DKs upward with race-specific Kage titles (Hokage, Kazekage, Mizukage, Tsuchikage, Raikage) and lets players switch their title to Japanese kanji at the Veterans' rock. Depends on Shinobi Legends race names and DK title names. |
+| ❌ | 🟡 | ➖ | [Kagetitles](modules/kagetitles.md) | Replaces dragon-kill titles from 50 DKs upward with race-specific Kage titles (Hokage, Kazekage, Mizukage, Tsuchikage, Raikage) and lets players switch their title to Japanese kanji at the Veterans' rock. Depends on Shinobi Legends race names and DK title names. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): Kage titles and kanji built on that server's races and ninja ranks. |
 
 ## Tournament
 
@@ -2377,7 +2377,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [The Akatsuki - Swift and Sharp](modules/akatsuki.md) | A travel event that punishes Slayer Guild ("Akatsuki") members who left a large bank debt at their last dragon kill: city guards stop them at the gate and force a fight. Written for Shinobi Legends' cities. |
+| ❌ | 🟡 | ➖ | [The Akatsuki - Swift and Sharp](modules/akatsuki.md) | A travel event that punishes Slayer Guild ("Akatsuki") members who left a large bank debt at their last dragon kill: city guards stop them at the gate and force a fight. Written for Shinobi Legends' cities. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a travel event for its Akatsuki guild and ninja villages. |
 | ❌ | 🔴 | ❌ | [The Sphinx](modules/sphinx.md) | A travel event where a Sphinx blocks the road between cities and demands a fight. |
 | ❌ | 🔴 | ❌ | [The Troll Booth](modules/trollbooth.md) | A travel event: a troll's toll booth on the road between villages. |
 | ❌ | 🔴 | ❌ | [Traveller's Grave](modules/grave.md) | A small travel event: the player can spend a forest fight praying at a roadside grave to gain favor with the death overlord (Ramius). |
@@ -2451,7 +2451,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Cemetery Spook Module](modules/cemetery.md) | A cross-world chat gimmick: living players in one village get an "Old Cemetery" where they can whisper to the dead, and dead players in the Shades can "haunt" that village. |
 | ❌ | 🔴 | ❌ | [Charmed One's Shop](modules/charmshop.md) | A village shop (themed on the TV show Charmed) that gives either extra forest fights or an attack buff, a limited number of times per day. |
 | ❌ | 🟢 | ✅ | [Chat Combat](modules/chatcombat.md) | Three role-play chat rooms for "typed" combat. |
-| ❌ | 🟡 | ❌ | [Christmas Lottery](modules/xmas_lottery.md) | An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable. |
+| ❌ | 🟡 | ➖ | [Christmas Lottery](modules/xmas_lottery.md) | An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable. **Not planned:** An empty placeholder ("It's a lottery, yeah.") that can leave players stuck in an event. |
 | ❌ | 🔴 | ❌ | [Christmas Ornament Contest](modules/ornament.md) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ❌ | [City Events](modules/cityevents.md) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
 | ❌ | 🟡 | ❌ | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
@@ -2493,7 +2493,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Goody Shop](modules/goodyshop.md) | A village bakery ("Gizmo's Goodies") with a shop cat. |
 | ❌ | 🔴 | ❌ | [Great Library](modules/greatlibrary.md) | A village library where players write books, read other players' books and "check out" copies they can read from the stats panel. Licensed CC BY-NC-SA 2.0 UK. The write/revise forms are open to SQL injection. |
 | ❌ | 🟡 | ➖ | [Grog House](modules/groghouse.md) | A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module). **Not planned:** A pirate-text copy of `holidayhotel`, which has the same two-drink bar with every name as a setting. |
-| ❌ | 🟡 | ❌ | [Halleys Corner (PvP->Travel)](modules/halleyscorner.md) | A small inn in the Konohagakure village where players trade PvP fights for extra travels, plus a chat room. Built for Shinobi Legends; only appears in a city named "Konohagakure". |
+| ❌ | 🟡 | ➖ | [Halleys Corner (PvP->Travel)](modules/halleyscorner.md) | A small inn in the Konohagakure village where players trade PvP fights for extra travels, plus a chat room. Built for Shinobi Legends; only appears in a city named "Konohagakure". **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): an inn that only appears in its Konohagakure village. |
 | ❌ | 🔴 | ❌ | [Hara's Bakery](modules/bakery.md) | A village bakery selling one pastry per day with random, mostly positive effects, plus an expensive "special cake" with a file baked in that can be eaten for a strong buff or smuggled to a jailed player (jail module). |
 | ❌ | 🔴 | ❌ | [Heidi Donate All](modules/heididonateall.md) | Adds a "Donate all" option to Heidi's well (core `heidi` module): give away all gold on hand, in the bank, or both, for a longer "Unselfishness" defense buff. |
 | ❌ | 🔴 | ❌ | [Hikaru's Literature](modules/hiklit.md) | A village shop where players read comics for small daily boosts (forest fights, experience, hitpoints) or, once per dragon kill each, books that give +1 attack, +1 defense or charm. |

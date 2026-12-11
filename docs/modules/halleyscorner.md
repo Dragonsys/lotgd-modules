@@ -7,6 +7,9 @@
 ## Summary
 A small inn in the Konohagakure village where players trade PvP fights for extra travels, plus a chat room. Built for Shinobi Legends; only appears in a city named "Konohagakure".
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): an inn that only appears in its Konohagakure village.
+
 ## What it does
 - Adds "Halley's Corner" to the market nav of the Konohagakure village for players with at least 1 dragon kill.
 - **Take a sip of the drink** – costs `cost` PvP fights (default 1) and gives `gain` extra travels (default 1) for today, by lowering the `cities` module's `traveltoday` pref. The option only shows when the player has enough PvP fights left. Logged with `debuglog`.

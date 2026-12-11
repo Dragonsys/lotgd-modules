@@ -7,6 +7,9 @@
 ## Summary
 Optional per-player JavaScript helpers: move between nav links with the arrow keys, and press Escape to leave a text box. Licensed CC BY-NC-SA 4.0.
 
+## Resurrection compatibility
+**Not planned for conversion.** The whole module is inline JavaScript key handling, which Resurrection refuses.
+
 ## What it does
 - Both features are off by default; players turn them on in Preferences.
 - **Arrow key nav** (`arrowkeyNav.js`): builds a list of nav sections from the `a.nav` links. Up/Down move focus through links (wrapping into the next/previous section), Left/Right jump between sections, Enter follows the focused link. Arrow keys are ignored inside inputs and text areas and when Alt is held. It also re-implements single-key hotkeys: pressing a letter clicks the nav link with that `accessKey`.

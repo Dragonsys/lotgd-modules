@@ -7,6 +7,9 @@
 ## Summary
 Gives developers a small popup window that reloads itself shortly before the login timeout, so their session does not expire while they test.
 
+## Resurrection compatibility
+**Not planned for conversion.** The whole module is an inline-JavaScript page that reloads itself, which Resurrection refuses.
+
 ## What it does
 - In the Grotto, users with the Developer flag get a "No Timeout Window" link (600x400 popup) under "Developers".
 - The popup shows a seconds counter and reloads itself every `LOGINTIMEOUT` − 20 seconds (game setting, default 900 s), which keeps the session alive.

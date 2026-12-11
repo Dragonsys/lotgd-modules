@@ -7,6 +7,9 @@
 ## Summary
 A helper for other modules from Legend of the Blue Dragon: it enriches each commentary line passed through the `viewcommentary` hook with the comment's id, raw text, date, section and author details. It has no visible effect on its own and adds two database queries per displayed comment.
 
+## Resurrection compatibility
+**Not planned for conversion.** A Legend of the Blue Dragon helper with no effect of its own, and no module in this repo reads the details it adds.
+
 ## What it does
 - Remembers the current commentary section from the `blockcommentarea` hook.
 - For each comment line (`viewcommentary`, priority 1 so it runs first):

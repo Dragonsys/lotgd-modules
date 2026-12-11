@@ -7,6 +7,9 @@
 ## Summary
 Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet.
 
+## Resurrection compatibility
+**Not planned for conversion.** Inline JavaScript that needs jQuery and scripts from a CDN, which Resurrection refuses.
+
 ## What it does
 - On every village page it checks the newest MoTD entry. If it is newer than the player's `lastmotd`, it loads the jquery-modal plugin from cdnjs and opens `motd.php` in a modal dialog (fade 1 second, closing only with the close button).
 - Reading the MoTD in `motd.php` updates `lastmotd` as usual, so the popup stops once the player has seen it.

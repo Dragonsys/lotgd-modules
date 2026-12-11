@@ -6,6 +6,9 @@
 ## Summary
 The sample/template module shipped with LotGD for developers. Its file header documents the module API in detail. It should not be active on a live server: it fires an event on almost every village, inn and graveyard visit and spams new-day messages.
 
+## Resurrection compatibility
+**Not planned for conversion.** The developer sample module; it fires test events on almost every page and is not meant for a live game.
+
 ## What it does
 - **Events** (chance 100 each, so it will win most event rolls): village ("You wrinkle your nose at the stench of some garbage", no choice), inn ("loose floor board") and graveyard ("loose bone"), each with a single nav back.
 - **New day**: prints three test messages, showing normal, early (priority 25) and late (priority 75) hook order.

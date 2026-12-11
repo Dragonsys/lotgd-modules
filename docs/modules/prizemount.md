@@ -6,6 +6,9 @@
 ## Summary
 Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back.
 
+## Resurrection compatibility
+**Not planned for conversion.** Rewards real-money donations in $5 steps; the game takes no payment.
+
 ## What it does
 - When `awarding` is on and a donation is recorded, the donor gets `daysper5` game days (default 3) per $5 (500 points) unless they opted out (`user_reject`). They get a system mail. A reversed (negative) donation removes days and mails the player.
 - On the first new day with days left, the player's current mount is saved and replaced by the prize mount (or its `mountupgrade` form via the `gainprizemount` hook). Each new day counts down and tells the player how many days remain.

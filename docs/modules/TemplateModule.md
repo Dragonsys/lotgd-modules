@@ -7,6 +7,9 @@
 ## Summary
 A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer template that is not a working module and does not even load (syntax error).
+
 ## What it does
 Nothing on a live server. The info array describes, in a format no released core reads:
 - a `user_text` pref and a `setting` bool with default values (`prefs_values`, `settings_values`),

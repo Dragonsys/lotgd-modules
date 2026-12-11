@@ -7,6 +7,9 @@
 ## Summary
 A travel event that punishes Slayer Guild ("Akatsuki") members who left a large bank debt at their last dragon kill: city guards stop them at the gate and force a fight. Written for Shinobi Legends' cities.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a travel event for its Akatsuki guild and ninja villages.
+
 ## What it does
 - At each dragon kill, if the player is in the Slayer Guild and has less than -499 gold in the bank, the pref `slayercheater` is set; otherwise it is cleared.
 - While `slayercheater` is set, the travel event fires with chance 100 on every journey (0 otherwise, and 0 if `slayerguild` is inactive).

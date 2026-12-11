@@ -7,6 +7,9 @@
 ## Summary
 A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a war between that server's ninja villages, and only its scoreboard works.
+
 ## What it does
 - **Village** (every village): shows "Current Warcount" with total kills for Faction Wind (races Sand + Leaf) vs Faction Mist (race Mist), and each race's count, read from the `killcounter` setting.
 - Code (not registered on install) exists for:

@@ -7,6 +7,9 @@
 ## Summary
 A helper that stores each player's bare name (without title) in a module pref, plus a one-shot megauser conversion that fills the pref for all accounts.
 
+## Resurrection compatibility
+**Not planned for conversion.** A helper that stores bare names for other modules, and no module in this repo uses it.
+
 ## What it does
 - **Grotto** (megausers only): "Name Conversion" under Conversions.
 - The conversion walks every account, strips the custom title (or, if none, the normal title) from the front of `name`, removes `` `0 `` codes, saves the result in the `name` pref, and prints one line per account.

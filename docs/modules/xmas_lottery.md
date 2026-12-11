@@ -7,6 +7,9 @@
 ## Summary
 An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable.
 
+## Resurrection compatibility
+**Not planned for conversion.** An empty placeholder ("It's a lottery, yeah.") that can leave players stuck in an event.
+
 ## What it does
 - **Village** (market section): "XMAS!" nav to the module page.
 - **Page**: "It's a lottery, yeah. <name>", a "Refresh" nav and a village link. No lottery logic exists.

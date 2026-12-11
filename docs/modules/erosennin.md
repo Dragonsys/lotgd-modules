@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. Content is suggestive (voyeurism jokes).
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters (Jiraiya and his toad summons).
+
 ## What it does
 - Forest special event (weight 100).
 - **Walk away**: nothing.

@@ -7,6 +7,9 @@
 ## Summary
 Shows a picture of the mount being examined (or the player's own mount) in the stables. The bundled pictures are the Shinobi Legends summons and tailed beasts.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): the mount pictures it ships are that server's Naruto summons and tailed beasts.
+
 ## What it does
 - In the stables, on any page with an `op` (e.g. examining or buying a mount), it takes the mount id from the URL, or the player's current mount if none, looks up the mount name and shows `modules/addmountpics/<mountname>.png` (or `.gif`) at 150 px.
 - Only shown when the `addimages` module is active and the player's `addimages` preference `user_addimages` is on. The module's own preference is commented out.
