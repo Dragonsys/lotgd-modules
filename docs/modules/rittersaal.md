@@ -8,7 +8,7 @@
 German-language add-on for the Burg (castle) pack: a knights' hall with chat, a throne room chat for messages to the admins, and a fireplace with risky random rewards. One outcome permanently raises max hitpoints by 10%.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A German add-on that requires `burg`, which is not planned (`castle` is the English version).
+**Not converted yet.** A German add-on written for `burg`, which is not planned (`castle` is its English version). There is no English version of this module, so converting it means translating it into English and moving it from `burg` to `castle`, once `castle` is converted.
 
 ## What it does
 - The castle courtyard gets "Zum Rittersaal". The hall has a commentary area (`rittersaal`) and links to the throne room and the fireplace.

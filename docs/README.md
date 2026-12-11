@@ -4,9 +4,9 @@
 
 - ✅ **Converted** (287)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1198)
+- ❌ **Not Converted** (1199)
 - 📋 **Planned** (0)
-- ➖ **Not planned** (305)
+- ➖ **Not planned** (304)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -359,7 +359,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Der Rittersaal](modules/rittersaal.md) | German-language add-on for the Burg (castle) pack: a knights' hall with chat, a throne room chat for messages to the admins, and a fireplace with risky random rewards. **Not planned:** A German add-on that requires `burg`, which is not planned (`castle` is the English version). |
+| ❌ | 🔴 | ❌ | [Der Rittersaal](modules/rittersaal.md) | German-language add-on for the Burg (castle) pack: a knights' hall with chat, a throne room chat for messages to the admins, and a fireplace with risky random rewards. No English version exists; converting it means translating it and moving it from `burg` to `castle`, once `castle` is converted. |
 | ❌ | 🔴 | ➖ | [Die Burg](modules/burg.md) | German-language castle location above one village, with a chat courtyard, a tower that gives charm (or kills you), and a tavern selling food and drink for gold. **Not planned:** The German version of `castle`, which is the author's English translation. |
 | ❌ | 🔴 | ➖ | [Die Wolkeninsel](modules/wolkeninsel.md) | German-language role-play location for Apollon's castle (`burg`) pack: a castle garden leading to a misty "cloud island" with a pavilion and a chat area reserved for in-character talk. **Not planned:** The German version of `cloud`, the English cloud island. |
 
