@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (287)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1162)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1161)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1128,7 +1128,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Advertising -- Google](modules/advertising_google.md) | Ad provider for the `advertising` module that serves Google AdSense text/image ads, plus optional Google conversion tracking on the signup page. |
 | ❌ | 🔴 | ❌ | [Advertising -- SplitReason](modules/advertising_splitreason.md) | Ad provider for the `advertising` module that supplies two SplitReason (merchandise store) affiliate banners. |
 | ❌ | 🔴 | ❌ | [Alignment Buffs](modules/alignmentbuffs.md) | Gives a daily combat buff based on how good or evil the player is. |
-| ❌ | 🟡 | ❌ | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
+| ❌ | 🟡 | 🚧 | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
 | ❌ | 🔴 | ❌ | [Alternate Currencies](modules/altcurrency.md) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ❌ | [Alternate Titles](modules/atitles.md) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. |
 | ❌ | 🟡 | ❌ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
