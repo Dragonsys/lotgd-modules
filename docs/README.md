@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1225)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1224)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
 
@@ -1642,7 +1642,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ❌ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
 | ❌ | 🟡 | ❌ | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
-| ❌ | 🟢 | ❌ | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
+| ❌ | 🟢 | 🚧 | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
 
 ## Map
 
