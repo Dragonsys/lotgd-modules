@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1226)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1225)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
 
@@ -1926,7 +1926,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | ⚪ | ➖ | [Race - canadian](modules/racecanadian.md) | A joke race (Canadians "jazzed on Timmy's") that copies the core Human race: extra forest fights each day, plus a village (Ottawa) with its own rebranded stable, "Petland". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Celestial](modules/racecelestial.md) | A cloud-dwelling race with a small combat buff and its own village, Tyranith. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Centaur](modules/racecentaur.md) | A horse-folk race that lives in the Human village and gets extra travel between cities each day. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟢 | ❌ | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
+| ❌ | 🟢 | 🚧 | [Race - Custom Troll Weapons](modules/customweapons_troll.md) | Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city. |
 | ❌ | ⚪ | ➖ | [Race - Cyclops](modules/racecyclops.md) | A fully configurable "giant" race from a generic race-pack template: every stat bonus is a setting, and the race itself levels up as the player wins fights. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Dark Elf](modules/racedarkelf.md) | A Dark Elf race with a very small defense bonus and its own gloomy village, Kemsley. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ➖ | [Race - Dark Felyne](modules/racedarkfelyne.md) | A dark variant of the core Felyne (cat) race with a defense bonus. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
