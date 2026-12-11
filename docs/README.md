@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1199)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1198)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -257,7 +257,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Twitter Display](modules/twitter.md) | Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source. |
 | ❌ | 🟢 | ✅ | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
 | ❌ | 🟡 | ❌ | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
-| ❌ | 🟢 | ❌ | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
+| ❌ | 🟢 | 🚧 | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
 | ❌ | 🔴 | ❌ | [Varied Villages](modules/variedvillage.md) | Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. |
 | ❌ | 🔴 | ❌ | [View Last Page Hit](modules/su_viewlastpage.md) | Replaces the User Editor's "last page hit" link with one that opens the player's last rendered page in a new window, with iframes and focus scripts disabled. |
 | ❌ | 🔴 | ❌ | [Visa Login (formerly Superuserlogin)](modules/visalogin.md) | Adds a separate "Entry for staff members" login page so staff, and players given a "visa" pref, can log in when the home page hides the login form because the server is full. |
