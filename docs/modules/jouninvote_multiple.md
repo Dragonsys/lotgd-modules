@@ -7,6 +7,9 @@
 ## Summary
 A one-off multiple-choice poll from a Shinobi Legends story event: Mist players vote on which shop to "steal" from Wind Country or which facility to shut down for a month. A copy of `jouninvote` with different text.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a copy of `jouninvote`, the same hard-coded story poll with different text.
+
 ## What it does
 - In the "Water Country" village, players of race Mist with more than 7 DKs see "<name>'s Meeting".
 - Options (hard-coded): nothing, Petra's Tattoo Parlor, Bertold's Beasts, or shut down the clan halls / mission HQ / gardens for a month. Voting is free.

@@ -7,6 +7,9 @@
 ## Summary
 Two extra FAQ pages written for Shinobi Legends: a server rules ("customs") page and a Naruto-specific FAQ. The text is entirely about that server and would need rewriting for any other game.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): its FAQ and rules pages are entirely about that server.
+
 ## What it does
 - Adds two links to the FAQ table of contents: "Customs on this Server" and "Naruto FAQ extension (with Spoilers)". Both open as popups and link back to the FAQ.
 - **Customs:** eight server rules (don't be a jerk, no filter circumvention, no spoilers, all ages, no chatspeak, stay in character per area, alts must not interact, listen to staff).

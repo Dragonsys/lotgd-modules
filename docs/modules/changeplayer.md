@@ -7,6 +7,9 @@
 ## Summary
 A developer utility, with no player-facing content. Other modules use it to queue changes to another player's account fields (add, set or multiply). The changes are applied the next time that player loads a page, so they are not overwritten by the player's own session.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer helper with no content of its own, and no module in this repo calls it.
+
 ## What it does
 - Provides a function `changeplayer($acctid, $field, $value, $type)` that inserts a queued change. Types: `CP_ADD` (1, add), `CP_SET` (2, set), `CP_CHANGE` (4, multiply).
 - On every page hit, the module loads any queued rows for the current player, applies them to `$session['user'][field]`, and deletes them.

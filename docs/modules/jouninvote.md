@@ -7,6 +7,9 @@
 ## Summary
 A one-off, hard-coded player poll from a Shinobi Legends story event: Leaf and Wind players vote on how much to pay Rice Field Country for help in a war.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a one-off story poll hard-coded to that server's villages and countries.
+
 ## What it does
 - In the "Wind Country" and "Fire Country" villages, players of race Leaf or Wind with more than 7 DKs see "<name>'s Meeting".
 - The question and five options (from "Nothing" up to "500,000 gold and 800 gems") are hard-coded. Voting costs nothing.

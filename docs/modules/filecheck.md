@@ -7,6 +7,9 @@
 ## Summary
 Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. It only has checksums for versions 1.0.0 to 1.0.6, so on a DragonPrime Edition 1.1.x server it just reports that the version is not supported.
 
+## Resurrection compatibility
+**Not planned for conversion.** Does nothing on this game: it only has checksums for LotGD 1.0.0–1.0.6.
+
 ## What it does
 - Megausers (SU_MEGAUSER) get "File Check" under Actions in the Grotto.
 - The page shows an explanation and a "Check files" nav. Checking compares each known file with `md5_file()` and lists "X is missing" or "X has been changed", then "Done."

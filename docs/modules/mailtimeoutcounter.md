@@ -7,6 +7,9 @@
 ## Summary
 An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished JavaScript experiment that only works for account 7.
+
 ## What it does
 - On the mail "write" page (`op=write`), and only for the account with acctid 7, it prints a script and a read-only box counting down to now + `LOGINTIMEOUT` seconds. When the time runs out, the box shows "TIMEOUT! Login or copy the text!".
 

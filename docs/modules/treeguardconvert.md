@@ -7,6 +7,9 @@
 ## Summary
 A one-time admin tool that migrates Tree Guard data from versions before 5.0 (separate prefs) to the 5.x format (one serialized `allprefs` pref). Uninstall it after use.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration of pre-5.0 Tree Guard data; a Resurrection server has no such data to convert.
+
 ## What it does
 - **On install**: copies each account's old `treeguard` prefs (`fgold`, `fwood`, `fturn`, `ftime`, `tguard`) into this module's `allprefs` pref, and copies the old module's settings into its own settings. Then tells the admin to uninstall the old treeguard, install the new one, and run the converter.
 - **Grotto → Converters → Convert Treeguard**: copies `allprefs` into the new `treeguard` module for every account and restores the settings.

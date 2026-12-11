@@ -7,6 +7,9 @@
 ## Summary
 Replaces dragon-kill titles from 50 DKs upward with race-specific Kage titles (Hokage, Kazekage, Mizukage, Tsuchikage, Raikage) and lets players switch their title to Japanese kanji at the Veterans' rock. Depends on Shinobi Legends race names and DK title names.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): Kage titles and kanji built on that server's races and ninja ranks.
+
 ## What it does
 - **On dragon kill and on race selection:** sets the player's title from the normal DK title, overridden by:
   - 50–80 DKs: the race's Kage title (Sand → Kazekage, Mist → Mizukage, Leaf → Hokage, Rock → Tsuchikage, Lightning → Raikage, other → Hokage).

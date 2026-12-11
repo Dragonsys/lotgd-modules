@@ -7,6 +7,9 @@
 ## Summary
 Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). Built on an old Internet Explorer-era DynamicDrive script; check it in current browsers before relying on it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its drop-down menu is inline JavaScript, which Resurrection refuses; `extlinks` gives the same links as plain navs.
+
 ## What it does
 - On every page hit the module prints a style block, loads `modules/extlinks2/menu.js` (DynamicDrive "Top Nav bar script v2.1") and builds a menu: one top item per distinct heading, with each slot's text/URL as a sub-item. Slots without both text and URL are skipped (their heading may still appear as an empty item).
 - A timer re-positions the bar on scroll in Internet Explorer only.

@@ -7,6 +7,9 @@
 ## Summary
 An unfinished Polish "reputation" module. It only displays a player's reputation and the total reputation of their home city in the character stats; nothing in the module awards reputation.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished Polish reputation module: it only shows a value that nothing ever awards.
+
 ## What it does
 - Adds a "Reputacja" (reputation) block to the character stats with:
   - "Twoja" (yours): the player's `rep` pref.

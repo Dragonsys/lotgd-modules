@@ -7,6 +7,9 @@
 ## Summary
 Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village.
 
+## Resurrection compatibility
+**Not planned for conversion.** The older version of `bankeagle`, which replaces it; keep `bankeagle`.
+
 ## What it does
 - In the forest, when the player carries gold: "All Gold", and "Keep 100/500/1000 gold" if they have more than that amount.
 - The chosen amount is moved to `goldinbank` instantly and free of charge; the page reports the new balance (or remaining debt) and shows the forest navs again.

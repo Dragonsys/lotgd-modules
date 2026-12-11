@@ -7,6 +7,9 @@
 ## Summary
 Shows each player's Gravatar (looked up by their registered email address) on their bio page. Depends on the old gravatar.com `avatar.php` URL format.
 
+## Resurrection compatibility
+**Not planned for conversion.** Loads each player's picture from gravatar.com, and Resurrection loads nothing from other sites.
+
 ## What it does
 - On a player's bio page it outputs "Gravatar:" and an 80x80 image from `http://www.gravatar.com/avatar.php?rating=...&gravatar_id=<md5 of email>&default=<pathTo>&size=80`, with an optional coloured border.
 - Images above the configured `rating` are replaced by gravatar.com with the default image.

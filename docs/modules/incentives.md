@@ -7,6 +7,9 @@
 ## Summary
 Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades.
 
+## Resurrection compatibility
+**Not planned for conversion.** A page asking players to donate; the game takes no payment, and contributor points are granted by staff.
+
 ## What it does
 - Each link location has its own on/off switch, nav section header and link name.
 - All links show the same `text` under the `header` title, with a nav back to where the player came from (village, lodge, login page, shades). The character stats link opens it in a popup.

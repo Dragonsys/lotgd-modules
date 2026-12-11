@@ -7,6 +7,9 @@
 ## Summary
 Lets specific named forest creatures use a Naruto jutsu against the player. Each supported creature has a small PHP file in `modules/jutsucreatures/` named after it; the jutsu is applied as a buff at the start of the fight.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): each of its files gives a Naruto-character creature that character's jutsu.
+
 ## What it does
 - When a forest creature is prepared, there is a 50% chance to check for a file `modules/jutsucreatures/<creaturename>.php`. If it exists and the player has at least 8 dragon kills, the creature's opening line is shown and a buff named `jutsucreatures` is applied to the player.
 - Included creatures (they must exist in the creatures table with exactly these names):

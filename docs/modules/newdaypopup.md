@@ -7,6 +7,9 @@
 ## Summary
 Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image.
 
+## Resurrection compatibility
+**Not planned for conversion.** Opens a pop-up window (optionally of another site's page) with inline JavaScript, which Resurrection refuses.
+
 ## What it does
 - At new day, outputs JavaScript that opens a pop-up: the `link` URL (720x560) if `tol` = Use Link, or the module's own page (620x460) with `title`, `text` and optional image `images/notices/<img>` placed at top or bottom.
 - Skipped on resurrection new days unless `resnd`, and on dragon-kill new days unless `dknd`.

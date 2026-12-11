@@ -7,6 +7,9 @@
 ## Summary
 Adds a public "Donation Incentives" page, linked from the login page, explaining donations and listing what donator (lodge) points can buy. It can also change how many points a $1 donation is worth.
 
+## Resurrection compatibility
+**Not planned for conversion.** Explains donations and sets the points per dollar; the game takes no payment and the Lodge already explains contributor points.
+
 ## What it does
 - **Login page**: "Donation Incentives" nav under Other Info (readable without logging in).
 - **Main page**: explains donating, shows `points` points per $1, the referral award (core `refereraward` / `referminlevel`), and optional extra text (`incentmsg`).

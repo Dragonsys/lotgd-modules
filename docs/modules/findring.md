@@ -6,6 +6,9 @@
 ## Summary
 Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `findpotion` with a ring instead of a potion (same event and odds); keep `findpotion`.
+
 ## What it does
 - If the `cities` module is active, this is a travel event (chance 100) and never a forest event; otherwise it is a forest event (chance 100).
 - Choose "Pick it up" or "Leave it Alone".

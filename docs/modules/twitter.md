@@ -7,6 +7,9 @@
 ## Summary
 Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): it embeds that server's Twitter timeline, and the embed loads a script from another site, which Resurrection refuses.
+
 ## What it does
 - On every page footer, if the script is `/home.php`, it appends a block containing a Twitter timeline widget for `https://twitter.com/NejiSL` (widget id 300514420239515648) to the `nav` footer slot.
 - No player options.
