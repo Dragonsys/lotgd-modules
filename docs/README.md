@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1227)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1226)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
 
@@ -695,7 +695,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Forestfindmount](modules/elis_forestfindmount.md) | Forest special in which a player without a mount sees a young wild animal (a random entry from the mounts table) and can try to catch it with a rope. |
 | ❌ | 🟡 | ❌ | [Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)](modules/elis_fightspec.md) | Framework (German) that makes each player pick a "fighting specialization" (e.g. |
 | ❌ | 🟢 | 🚧 | [Seltene Rüstungen (Rare Armours)](modules/elis_rarearmors.md) | On random "rare days" (default 1 in 20), Pegasus's armour shop sells a much stronger set of armors: every item gets defense 16–30 instead of 1–15, at high prices. |
-| ❌ | 🟢 | ❌ | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
+| ❌ | 🟢 | 🚧 | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
 
 ## Equipment Modifications
 
