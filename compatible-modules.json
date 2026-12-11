@@ -201,6 +201,27 @@
         }
       }
     ],
+    "alignment": [
+      {
+        "version": "2.0.1",
+        "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/alignment.php": "97259b6ec038058325691d18c463a0db046c1ee3fca58efe1e7ae9ff375f4ec4",
+          "modules/alignment/func.php": "a2a98f55bf82eba7d5bf79faeec1158392697a35d0edb58ec9c7aeb99e7c0584"
+        }
+      }
+    ],
+    "alignmenthof": [
+      {
+        "version": "2.0.1",
+        "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/alignmenthof.php": "a808519ae9d0694a76d5e87499c8f901da46282a7a253b5cf08d9e6baf53a2e6"
+        }
+      }
+    ],
     "annoyingkid": [
       {
         "version": "2.0.1",
@@ -1332,6 +1353,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/fallensam2.php": "58ca11bd8bf4c9b05da5397b3d4a1e830c883c5ddb12e76edec32faadaaba57e"
+        }
+      }
+    ],
+    "falls_of_truth": [
+      {
+        "version": "2.0.1",
+        "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/falls_of_truth.php": "71786e912b6c85b4d547fa623119cf85f792f4c976f1815eb314610a2d3a7e4f"
         }
       }
     ],
@@ -2550,6 +2581,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/losegold.php": "b92a6a3d35a99461aeaab77f8c2fdaa11d7dd208d33607d28c8de2d47171c5bb"
+        }
+      }
+    ],
+    "lostsorceress": [
+      {
+        "version": "3.0.1",
+        "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lostsorceress.php": "a4dd7883e6484beed02bf028e7e7e457a557114f6e5553629379a929895a453f"
         }
       }
     ],
@@ -4200,6 +4241,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/violetpond.php": "59fb95b702e2a90db52e078ce00a1006bae00346cba38c5ca9b85fdcddec0a43"
+        }
+      }
+    ],
+    "wanderingholyman": [
+      {
+        "version": "2.0.1",
+        "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/wanderingholyman.php": "179f0ee6bc461c29f494fa50c11abd05e8cfba646d932ba2b322a0f9161b4a75"
         }
       }
     ],
