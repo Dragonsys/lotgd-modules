@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1200)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1199)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -175,7 +175,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
 | ❌ | 🔴 | ❌ | [Inventory Viewer for Admins](modules/inventoryviewer.md) | Shows a player's item inventory inside the Grotto user editor and lets the admin add or delete items. |
 | ❌ | 🟡 | ❌ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. |
-| ❌ | 🟢 | ❌ | [Itemdat Editor](modules/itemdat_editor.md) | A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. |
+| ❌ | 🟢 | 🚧 | [Itemdat Editor](modules/itemdat_editor.md) | A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. |
 | ❌ | 🔴 | ❌ | [Junior Moderator](modules/juniormoderator.md) | Lets staff give selected players a "delete stick" for public chat areas without full superuser access. Each deletion is kept for review, and staff can validate it (move it to the moderated comments log) or restore the comment. Derived from the deputy moderator module. |
 | ❌ | 🟢 | ✅ | [Kick Player](modules/kick.md) | Adds a "Kick Player" link to player bios for staff with user-editing rights, to log a disruptive player out (and optionally lock the account). |
 | ❌ | 🔴 | ❌ | [Letter opener](modules/letteropener.md) | A staff tool for reading players' private mail (Ye Olde Mail). |
