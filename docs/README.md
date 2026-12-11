@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1223)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1222)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
 
@@ -954,7 +954,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
 | ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
-| ❌ | 🟢 | ❌ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
+| ❌ | 🟢 | 🚧 | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
 | ❌ | 🟢 | ✅ | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
 | ❌ | 🟡 | ❌ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
