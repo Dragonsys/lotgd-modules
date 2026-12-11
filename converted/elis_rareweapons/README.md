@@ -60,9 +60,9 @@ No player preferences.
 - Rare names longer than 50 characters (with colour codes) do not fit the player's weapon column; keep the names short.
 - As in 1.1.2, an item bought on a rare day keeps its high value, so the normal trade-in returns a large part of the
   price later.
-- Does not work alongside the `availability` module (EquipmentAvailability), as in 1.1.2: that module runs its
-  `modify-weapon` hook last and keeps stock only for weapon1 to weapon15, so on a rare day every rare row (strength 16 to 30)
-  shows "This weapon is currently not available." and cannot be bought. Deactivate one of the two.
+- With the `availability` module (EquipmentAvailability), use its version 2.1.0 or later. Older versions keep stock
+  only for weapon1 to weapon15, so on a rare day every rare row (strength 16 to 30) showed "This weapon is currently
+  not available." and could not be bought (as in 1.1.2). From 2.1.0 the rare items have no stock limit or raised price.
 
 ## Original
 The unconverted module and its documentation: [`modules/elis_rareweapons.php`](../../modules/elis_rareweapons.php),
