@@ -751,6 +751,16 @@
         }
       }
     ],
+    "cora": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/cora.php": "ff1d81fa25f62d67db2b75791e79e3c03f41d68979432f165719d6258ac3f606"
+        }
+      }
+    ],
     "coreblocker": [
       {
         "version": "2.0.1",
@@ -1084,6 +1094,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/dpafterdk.php": "37b94260119f4d1352cdf345ebf82ced57d7fcea3b36a322f08b8679a7f15519"
+        }
+      }
+    ],
+    "dpafterwk": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dpafterwk.php": "507c7a59812d5c3464091906811564ac88ee01f7e451fe000ed317dc2b32c4c4"
         }
       }
     ],
@@ -1659,6 +1679,16 @@
         }
       }
     ],
+    "gardenareas": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gardenareas.php": "08d76c6851ddf655ff842117c61b5f138794edb5d3d7dbe5ddc65dd97fa16493"
+        }
+      }
+    ],
     "gardenbench": [
       {
         "version": "2.0.1",
@@ -2093,6 +2123,16 @@
         }
       }
     ],
+    "halloween": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/halloween.php": "aa2ed6c658c82518f3fd81f9bab5f134751db55b93096eaf8e4c4d8ad69b5af2"
+        }
+      }
+    ],
     "halloween_xp": [
       {
         "version": "2.0.1",
@@ -2228,6 +2268,36 @@
         "min_game": "1.5.0",
         "files": {
           "modules/hoodlems.php": "efdc156af8fafd42b0212a1d5cf506eccc1172842f5a039844f3d6bd2c7b54ff"
+        }
+      }
+    ],
+    "impressum": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/impressum.php": "fc581a2bc9a2bd989be80de1ea65389f73c6a4884c00c45c3f8cd36ce5417fc5"
+        }
+      }
+    ],
+    "itemdat_editor": [
+      {
+        "version": "1.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/itemdat_editor.php": "b10c8849cb0fd87fb174c15207d49d69e416969fdaa2d50662dd694ca9027052",
+          "modules/itemdat_editor/battle-defeat.php": "3986b860e55d9de1a5b76a8ac46fc2636443f1bd13bdf134d2c9e9fe80e6de8b",
+          "modules/itemdat_editor/battle-victory.php": "17ef79620abd41b73330f6ccd264085ddb1700a6fe70c0700b12e0a6f800fd16",
+          "modules/itemdat_editor/dragonkill.php": "4398481a48c3942bc9ec698c7e4c27226a52e5835731bbd79c743af6114274ae",
+          "modules/itemdat_editor/install.php": "ec5c32361bc4d6b4be807c8d689fb2698050f2c8fa9e9e2741e831b2574a5095",
+          "modules/itemdat_editor/newday-runonce.php": "6e4a17661741f0b16f1e0c0b980a042c2911714f122e76ea9fa7c1af10a13346",
+          "modules/itemdat_editor/newday.php": "d3525e58c7dbd4db1d09383f67d3114d73ca13ae6c822e8a7a80a291298e3ae2",
+          "modules/itemdat_editor/pvploss.php": "19b1ccd029a4d97c949db5e8fbf73822718dfdf93a91546889f4d1227443a5a7",
+          "modules/itemdat_editor/pvpwin.php": "203a94c6745749b05eb41c9dc48f03e7c868e02603f11d8ab6b594eeb8af3452",
+          "modules/itemdat_editor/run.php": "aca2edc4a94cfdb207ef1b2e7f27994f54ce14dee6a8caccee719d86199d09db",
+          "modules/itemdat_editor/superuser.php": "0f9ba52d531b240eb3d8d27b436154b31018be891e4912ea2bf741025972326d"
         }
       }
     ],
@@ -2516,6 +2586,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/madshepherd.php": "44a74176de35ce5324556758a88761843e30835041ade5cf4c3606b77a4a7d6e"
+        }
+      }
+    ],
+    "mailrejecters": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mailrejecters.php": "0270c3a6d0e93315f385c122755d188ff1de3bfebb28f81195c1ba6a1808f0e7"
         }
       }
     ],
@@ -3683,6 +3763,16 @@
         }
       }
     ],
+    "strangeoldman": [
+      {
+        "version": "2.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/strangeoldman.php": "be061815f68d48411871a1de439477638411a61658a54b2327f7fb879bd2209d"
+        }
+      }
+    ],
     "streets": [
       {
         "version": "2.0.1",
@@ -4064,6 +4154,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/unclean.php": "1ddbf07983fae7e4b2298ed721655a9174ea71c953a1c8b0cb148dace38dde5a"
+        }
+      }
+    ],
+    "user": [
+      {
+        "version": "1.0.1",
+        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/user.php": "cd08c80e90c35bce128d692cd56176db8262dd2f1576d015b7f04d06e4d00f0d"
         }
       }
     ],
