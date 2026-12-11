@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (271)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1224)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1223)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (291)
 
@@ -949,7 +949,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. |
 | ❌ | 🟢 | ✅ | [mysteriousfighter](modules/mysteriousfighter.md) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
-| ❌ | 🟢 | ❌ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
+| ❌ | 🟢 | 🚧 | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
 | ❌ | 🔴 | ❌ | [Ninja Merchant](modules/ninjamerchant.md) | A forest event with a travelling merchant who buys and sells inventory items. His stock is re-rolled every game day. |
 | ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
 | ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |

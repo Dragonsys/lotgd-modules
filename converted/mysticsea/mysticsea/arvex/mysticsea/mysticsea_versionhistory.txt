@@ -1,0 +1,17 @@
+Waldspecial mit je 3 Möglichkeiten
+
+Nach einer Idee von Todesengel Tatiascha
+Umgesetzt von Sir Arvex; © 2005
+Erstmalig auf Anagromataf.de erschienen
+Bugs und Fehler an arvex@anagromataf.de
+
+Version-Infos:
+ 	V1.0 - Erster Offizieller Release
+ 	V1.01 - Kleiner Bugfix wenn man im See stirbt
+ 	V1.02 - Erfahrung beim Steinspringen wird jetzt richtig ausgegeben
+ 	V1.03 - $session['user']['specialinc']=""; hatte mehrfach gefehlt 
+ 	      - Pageheader war überflüssigerweise mehrfach vorhanden
+ 	      - Bezeichnung des See's wechselte zwischendurch
+ 	      - Wenn Spieler zu wenig (Null Gold,Runden, etc...) hat werden feste Angaben verrechnet
+ 	V1.04 - Feste Angaben werden jetzt richtig verrechnet vorher wurden nur noch feste Angaben verrechnet
+ 	V1.05 - Datei aufgesplittet
