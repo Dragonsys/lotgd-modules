@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (278)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1205)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1204)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (305)
 
@@ -1239,7 +1239,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Weather](modules/weather.md) | Picks a random weather description each game day and shows it in the villages, gardens, Shades and login page. |
 | ❌ | 🔴 | ❌ | [WeatherFX](modules/weatherfx.md) | Cosmetic add-on to Talisman's weather module: shows animated rain, snow or falling soot on the village, gardens and shades pages when the current weather matches. |
 | ❌ | 🔴 | ❌ | [Who's There](modules/whosthere.md) | Rewrite of "Who's Here" that lists the other players currently at a chat section, shown above that section's commentary. |
-| ❌ | 🟢 | ❌ | [WK DonationPoints](modules/dpafterwk.md) | A tiny German module that grants donation points for a flawless ("perfect") thrill-seeking forest fight. "WK" is German shorthand for Waldkampf (forest fight). |
+| ❌ | 🟢 | 🚧 | [WK DonationPoints](modules/dpafterwk.md) | A tiny German module that grants donation points for a flawless ("perfect") thrill-seeking forest fight. "WK" is German shorthand for Waldkampf (forest fight). |
 
 ## Graveyard
 
