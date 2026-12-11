@@ -7,6 +7,9 @@
 ## Summary
 Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards.
+
 ## What it does
 - Random village event (weight 5). The player overhears locals fearing an attack; if they are in Fire Country or Rice Field Country the rumour is about their own city.
 - After the event has been seen more than 1300 times in total, the text in those two cities adds that the war is near.

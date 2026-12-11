@@ -7,6 +7,9 @@
 ## Summary
 EarthGoneWrong's stamina system, meant to replace forest turns with a stamina pool that fights use up, plus daily fullness and intoxication counters for food and drink modules. Marked beta, and several parts do not work as written.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished (beta) system to replace forest turns: it needs the `afterlife` and autolevel modules, which are not in this repo, its forest check does not stop the fight, and every battle gets a drunkenness debuff until an admin sets a value.
+
 ## What it does
 - **New day**: stamina is set to `base_stamina` + the player's `bonus_stamina` (default 100). Fullness and intoxication reset to 0. If the `afterlife` module flagged the player as just resurrected, stamina and hit points are cut by afterlife's `stamina_loss` / `hp_loss` percentages instead.
 - **Fights**: each won fight costs `fight_stamina` (default 5) and lowers intoxication by 1.

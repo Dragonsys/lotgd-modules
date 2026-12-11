@@ -7,6 +7,9 @@
 ## Summary
 A flavour village event where a cultist praises "Menos Grande". A server-wide counter of sightings slowly darkens the description of the Wind Country village and drains hitpoints there.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event tied to that server's Wind Country village.
+
 ## What it does
 - **Village event** (weight 25): a dark-clothed figure shouts about Menos Grande. Each sighting adds 1 to the global `seen` counter. Choices:
   - **Praise Menos Grande**: 50% chance of -1 charm.

@@ -7,6 +7,9 @@
 ## Summary
 A tiny Stephen King "Dark Tower" joke: it gives an existing account with login "The Dark Man" a new random alias of Randall Flagg (The Walkin' Dude, The Man in Black, Marten Broadcloak, etc.) on every new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** A joke that renames one account with the login "The Dark Man"; it does nothing for other servers.
+
 ## What it does
 - On each player's new day, picks one of 33 names at random and sets the `name` of the account whose login is `The Dark Man` to it.
 - The admin must create that account (login exactly "The Dark Man") themselves; nothing else is set up.
