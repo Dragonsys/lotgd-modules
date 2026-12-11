@@ -1,0 +1,49 @@
+name: Checks
+# Checks our own work on every pull request and every push to master: the modules converted for Resurrection Enhanced
+# (converted/), the tools (scripts/) and the docs that count them. The original modules in modules/ and
+# improbable-island/ are kept as they were published, for an old PHP, and are never checked.
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  lint:
+    name: Lint (PHP ${{ matrix.php }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5']   # the PHP versions Resurrection Enhanced supports
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24, verified 2026-11-06
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0, node24, verified 2026-11-06
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: PHP syntax of every converted module file
+        run: |
+          # -d error_reporting=-1 makes deprecations show; any output besides "No syntax errors" fails the step.
+          out=$(git ls-files -z 'converted/*.php' | xargs -0 -n1 php -d error_reporting=-1 -d display_errors=1 -l 2>&1 | grep -v '^No syntax errors detected in ' || true)
+          if [ -n "$out" ]; then echo "$out"; exit 1; fi
+          echo "$(git ls-files 'converted/*.php' | wc -l) files: no syntax errors or deprecations"
+  rules:
+    name: Conversion rules and docs counts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1, node24, verified 2026-11-06
+        with:
+          persist-credentials: false
+      - name: Check the converted modules and the docs
+        run: python3 scripts/check-converted.py
+      - name: Python syntax of the tools
+        run: python3 -m py_compile scripts/*.py
