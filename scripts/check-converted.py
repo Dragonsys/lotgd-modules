@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Checks the converted modules and the docs that count them. Run by .github/workflows/check.yml on every pull request.
+
+Only our own work is checked: converted/ (the modules converted for Resurrection Enhanced) and the docs that list
+them. The originals in modules/ and improbable-island/ are kept as they were published, for an old PHP, and are not
+checked.
+
+For every PHP file under converted/:
+- the first statement after <?php is the entry guard Resurrection requires;
+- the file does not end with a closing ?> (whitespace after it would be output);
+- none of the PHP removed in PHP 8 or refused by Resurrection is used: each(), create_function(), ereg*(), split(),
+  mysql_*(), and no inline script, event attribute, javascript: link, style attribute, <font> or bgcolor.
+
+For the docs:
+- each module folder in converted/ has its README.md and its <module>.php, and a page in docs/modules/;
+- the legend counts in docs/README.md match the table;
+- the count in README.md ("N modules converted for") matches the folders in converted/;
+- compatible-modules.json is valid JSON.
+
+    python3 scripts/check-converted.py     # prints each problem; exit status 1 if there is any
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+GUARD = "if (!\\defined('RESURRECTION_ENTRY') && \\PHP_SAPI !== 'cli') { \\http_response_code(404); exit; }"
+
+# (name, pattern) pairs; a match in code is a problem. Comments are not stripped, so keep them free of these too.
+FORBIDDEN = [
+    ("each()", re.compile(r"(?<![\w$>:])each\s*\(")),
+    ("create_function()", re.compile(r"\bcreate_function\s*\(")),
+    ("ereg*()", re.compile(r"\beregi?(?:_replace)?\s*\(")),
+    ("split()", re.compile(r"(?<![\w$>:])split\s*\(")),
+    ("mysql_*()", re.compile(r"\bmysql_\w+\s*\(")),
+    ("<script>", re.compile(r"<script\b", re.I)),
+    ("on...= event attribute", re.compile(r"<[a-z][^>]*\son[a-z]+\s*=", re.I)),
+    ("javascript: link", re.compile(r"javascript:", re.I)),
+    ("style attribute", re.compile(r"<[a-z][^>]*\sstyle\s*=", re.I)),
+    ("<style>", re.compile(r"<style\b", re.I)),
+    ("<font>", re.compile(r"<font\b", re.I)),
+    ("bgcolor", re.compile(r"\bbgcolor\s*=", re.I)),
+]
+
+problems = []
+
+
+def problem(where, what):
+    problems.append(f"{where}: {what}")
+
+
+def check_php(path):
+    rel = path.relative_to(ROOT).as_posix()
+    text = path.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n")
+    lines = text.split("\n")
+    first = next((i for i, line in enumerate(lines) if line.strip() != ""), None)
+    if first is None or lines[first].strip() != "<?php":
+        problem(rel, "does not start with <?php")
+    else:
+        nxt = next((line.strip() for line in lines[first + 1:] if line.strip() != ""), "")
+        if nxt != GUARD:
+            problem(rel, "the first statement is not the entry guard")
+    if text.rstrip().endswith("?>"):
+        problem(rel, "ends with a closing ?>")
+    for n, line in enumerate(lines, 1):
+        for name, rx in FORBIDDEN:
+            if rx.search(line):
+                problem(f"{rel}:{n}", f"uses {name}")
+
+
+def check_docs():
+    conv = ROOT / "converted"
+    folders = sorted(p.name for p in conv.iterdir() if p.is_dir())
+    for m in folders:
+        if not (conv / m / "README.md").is_file():
+            problem(f"converted/{m}", "has no README.md")
+        if not (conv / m / f"{m}.php").is_file():
+            problem(f"converted/{m}", f"has no {m}.php")
+        if not (ROOT / "docs" / "modules" / f"{m}.md").is_file():
+            problem(f"converted/{m}", f"has no docs/modules/{m}.md")
+
+    index = (ROOT / "docs" / "README.md").read_text(encoding="utf-8").replace("\r\n", "\n")
+    for icon, label in [("✅", "Converted"), ("🚧", "Converted - Not Tested"), ("❌", "Not Converted"),
+                        ("📋", "Planned"), ("➖", "Not planned")]:
+        rows = len(re.findall(r"^\| [^|]* \| [^|]* \| " + re.escape(icon) + r" \| \[", index, re.M))
+        m = re.search(r"^- " + re.escape(icon) + r" \*\*" + re.escape(label) + r"\*\* \((\d+)\)$", index, re.M)
+        if not m:
+            problem("docs/README.md", f"has no legend line for {label}")
+        elif int(m.group(1)) != rows:
+            problem("docs/README.md", f"legend says {m.group(1)} {label}, the table has {rows}")
+
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    m = re.search(r"\| (\d+) modules converted for", readme)
+    if not m:
+        problem("README.md", "has no \"N modules converted for\" count")
+    elif int(m.group(1)) != len(folders):
+        problem("README.md", f"says {m.group(1)} modules converted, converted/ has {len(folders)} folders")
+
+    try:
+        json.loads((ROOT / "compatible-modules.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        problem("compatible-modules.json", f"is not valid JSON ({error})")
+
+
+def main():
+    files = sorted((ROOT / "converted").rglob("*.php"))
+    for path in files:
+        check_php(path)
+    check_docs()
+    for line in problems:
+        print(line)
+    print(f"{len(files)} converted PHP files checked, {len(problems)} problem(s)")
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
