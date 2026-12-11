@@ -63,6 +63,20 @@ the list is committed on its own on top; `--check` says whether it is up to date
 
 Each module's doc page names where it came from.
 
+## Checks
+
+Every pull request and every push to master runs two GitHub Actions workflows on our own work only: the converted
+modules in `converted/`, the tools in `scripts/` and the docs that count them. The original modules in `modules/` and
+`improbable-island/` are kept as they were published, for an old PHP, and are never checked.
+
+- [Checks](.github/workflows/check.yml):
+  - a PHP lint of every converted file on PHP 8.4 and 8.5, the versions Resurrection Enhanced supports;
+  - [scripts/check-converted.py](scripts/check-converted.py), which checks the conversion rules a machine can check
+    (the entry guard, no closing `?>`, no removed PHP functions or inline scripts and styles), the docs counts and
+    `compatible-modules.json`.
+- [SonarQube Cloud](.github/workflows/sonarqube.yml) scans `converted/` and `scripts/` (settings in
+  [.github/sonar-project.properties](.github/sonar-project.properties)).
+
 ## Before you deploy anything
 
 These are third-party modules written for PHP 5-era servers. Apart from the copies in `converted/`, none of them has been patched.
