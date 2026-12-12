@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (321)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1124)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1123)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1011,7 +1011,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ➖ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
-| ❌ | 🟡 | ❌ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
+| ❌ | 🟡 | 🚧 | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
 | ❌ | 🟡 | ❌ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ➖ | [The penguin Lady](modules/penguinlady.md) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. **Not planned:** A penguin reskin of `squirrellady` with stronger monsters; `squirrellady` covers it. |
