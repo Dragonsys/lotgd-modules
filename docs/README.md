@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1130)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1129)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -977,7 +977,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
 | ❌ | 🔴 | ❌ | [Riddling Gnome](modules/riddles.md) | A forest event where a gnome asks a riddle from a database of 157 classic riddles. |
 | ❌ | 🔴 | ➖ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. **Not planned:** A harsher copy of `riddles` that cannot be installed as shipped (wrong file name and include) and clashes with it. |
-| ❌ | 🟡 | ❌ | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
+| ❌ | 🟡 | 🚧 | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
 | ❌ | 🔴 | ❌ | [River Sword](modules/riversword.md) | A forest event, available on days when someone has killed the dragon, where the player spots a sword in a river and trades their weapon for a "River Sword" that is a little better or a little worse. |
 | ❌ | 🟡 | ❌ | [Robin Hood and his band of Merry Men](modules/robinhood.md) | A forest event where Robin Hood demands the gold of wealthier players and gives it to players with empty bank accounts. |
 | ❌ | 🔴 | ❌ | [Ruin World 1: Advanced Weapons Shop](modules/ruinworld1.md) | A forest special (also reachable from the Lost Ruins module) that drops the player into a modern gun shop. |
