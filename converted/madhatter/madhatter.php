@@ -10,11 +10,11 @@ History Log:
 function madhatter_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Mad Hatter",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"CortalUX<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/madhatter/madhatter.zip",
 		"settings"=>array(
 			"Mad Hatter - Settings,title",
 			"cost"=>"How much gold should it cost at the least for this hatter to increase your hat?,int|1900",

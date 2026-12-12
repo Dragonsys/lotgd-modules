@@ -7,10 +7,10 @@ function villain_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Villain's Cave",
 		"description"=>"The hero gets caught by the evil overlord and might have the chance to escape.",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Christian Rutsch, inspired by Talisman, improved by Elessa<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/villain/villain.zip",
 		"settings"=>array(
 			"forest"=>"Base chance in forest,range,5,100,5|100",
 			"travel"=>"Base chance during travel,range,5,100,5|100",

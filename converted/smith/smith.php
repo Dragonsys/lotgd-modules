@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function smith_getmoduleinfo(){
 	$info = array(
 		"name"=>"Smiythe the Smith",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/smith/smith.zip",
 		"settings"=>array(
 			"Smiythe The Smith Settings,title",
 			"improvechance"=>"Chance for Smiythe to improve item,range,0,100,1|60",

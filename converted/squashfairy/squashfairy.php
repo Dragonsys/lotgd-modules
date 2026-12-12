@@ -13,10 +13,10 @@ Translation compatible.
 function squashfairy_getmoduleinfo(){
 	$info = array(
 		"name"=>"Squash a Fairy",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/squashfairy/squashfairy.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(
 			"Squash a Fairy - Main,title",

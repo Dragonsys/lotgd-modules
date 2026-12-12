@@ -11,10 +11,10 @@ require_once("lib/villagenav.php");
 function haunted_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Haunted Museum",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Lurch<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/haunted/haunted.zip",
 		"prefs"=>array(
 			"The Haunted Museum - User Preferences,title",
 			// The forest encounter id of the mummy fight this player was handed (empty when none).

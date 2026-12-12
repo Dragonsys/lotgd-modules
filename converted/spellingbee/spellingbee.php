@@ -32,10 +32,10 @@ v3.11 Changed new reporting so you know how many people have won the spelling be
 function spellingbee_getmoduleinfo(){
 	$info = array(
 		"name"=>"Spelling Bee",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/spellingbee/spellingbee.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/DaveS/",
 		"settings"=>array(
 			"Spelling Bee - Settings,title",

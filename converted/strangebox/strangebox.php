@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function strangebox_getmoduleinfo(){
 	$info = array(
 		"name"=>"Strange Box",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Jeffrey Riddle-Built with Module Builder by Lonny Luberts<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/strangebox/strangebox.zip",
 		"settings"=>array(
 			"Strange Box Settings,title",
 			"basestat"=>"Stat to base increase and decrease on,enum,charm,Charm,hitpoints,Hitpoints,attack,Attack,defense,Defense,gold,Gold,gems,Gems,1,Random|1",

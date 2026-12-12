@@ -5,9 +5,9 @@ function madmonk_getmoduleinfo(){
 	$info = array(
 			"name"=>"The Mad Monk",
 			"author"=>"ges<br>Converted by Eric Baugh",
-			"version"=>"2.0",
+			"version"=>"2.0.1",
 			"category"=>"Forest Specials",
-			"download"=>"",
+			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/madmonk/madmonk.zip",
 			"settings"=>array(
 					"Mad Monk's Scrolls Settings,title",
 					"aug"=>"Allow users to receive knowledge outside their specialty,bool|1",
