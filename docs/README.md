@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1120)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1119)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1023,7 +1023,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
 | ❌ | 🔴 | ❌ | [The Wedgie Man!](modules/wedgieman.md) | A joke forest event in which a bully, the "Wedgie Man", pranks the player. Outcomes are meant to depend on attribute checks (dexterity, constitution, intelligence, strength), but a bug makes every check fail. |
 | ❌ | 🟢 | ✅ | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
-| ❌ | 🟡 | ❌ | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
+| ❌ | 🟡 | 🚧 | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
 | ❌ | 🟢 | ✅ | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🔴 | ❌ | [Treasure Chest](modules/treasure.md) | Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it. |
 | ❌ | 🟡 | ❌ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
