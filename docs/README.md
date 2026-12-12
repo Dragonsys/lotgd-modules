@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1147)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1146)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -889,7 +889,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
 | ❌ | 🟡 | 🚧 | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
-| ❌ | 🟡 | ❌ | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
+| ❌ | 🟡 | 🚧 | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
 | ✅ | — | ✅ | [Foilwench](modules/foilwench.md) | Classic forest special: an old woman offers to teach the player's specialty in exchange for a gem. |
 | ✅ | — | ✅ | [Forest Fairy](modules/fairy.md) | Classic forest special: a fairy asks for a gem. |
 | ❌ | 🟢 | ✅ | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
