@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1141)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1140)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -914,7 +914,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
 | ❌ | 🟢 | ✅ | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
 | ❌ | 🟢 | ✅ | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
-| ❌ | 🟡 | ❌ | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
+| ❌ | 🟡 | 🚧 | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
 | ❌ | 🟢 | ✅ | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
 | ❌ | 🟢 | ✅ | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |
 | ❌ | 🟢 | ✅ | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
