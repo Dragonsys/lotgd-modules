@@ -1684,6 +1684,26 @@
         }
       }
     ],
+    "foilwench2": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/foilwench2.php": "dbbf3a53b2a9e98207fa7720608bf46b8885185b2c0ddd7738b52c4e9b4f2f48"
+        }
+      }
+    ],
+    "foilwench3": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/foilwench3.php": "7bb0ac434f99925bb2da5ba6fc8535d54c966e47f22553fa09cb0ad9df1b717b"
+        }
+      }
+    ],
     "forest_labyrinth": [
       {
         "version": "2.0.1",
@@ -1720,6 +1740,16 @@
         }
       }
     ],
+    "forestfool": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forestfool.php": "42faf24485bc1308baa9745986ec1bac1589305a20e2a9df54b77b80dfd57f79"
+        }
+      }
+    ],
     "forestheal": [
       {
         "version": "2.0.1",
@@ -1735,6 +1765,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/forestheal.php": "4e84e3475a053bcb0be25658b85a2df90a316a769f04a1d6d562000c2928d1ed"
+        }
+      }
+    ],
+    "forestspook": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forestspook.php": "dc8c73e8f3436a53a2b977693f5e25f0c8c6d1e5ac24ec3ad9d4ed505cffbe71"
         }
       }
     ],
@@ -1771,6 +1811,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/foundsnake.php": "41d640a73c5a16162af60af74b22ddc57ebb58d0d143de5366eee4d8adca8a8a"
+        }
+      }
+    ],
+    "foursword": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/foursword.php": "6cd25aa3408334234648bb52ea504242cd356158865c151104201200b8540d8d"
         }
       }
     ],
@@ -1964,6 +2014,26 @@
         }
       }
     ],
+    "getflu": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/getflu.php": "94250a343fe6e286c88a30b463159586b4deb210725c9d6dd0ee8372cb6f4707"
+        }
+      }
+    ],
+    "gewtom": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gewtom.php": "5f3abddb6830a854ddbb2adbf30bd73b21f9b382f9c32bd883a9289e6eacd047"
+        }
+      }
+    ],
     "gforadate": [
       {
         "version": "2.0.1",
@@ -2079,6 +2149,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/gotlost.php": "dcceef9fcf5b29a658bd62c28c39435863dc4ca5c1c6f40c5faba774bdac6032"
+        }
+      }
+    ],
+    "grassyfield": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/grassyfield.php": "cbf6dae49771c09108188d8251a971dde2e030ad4130c084a99e2f012f571060"
         }
       }
     ],
@@ -2794,6 +2874,16 @@
         }
       }
     ],
+    "mercs": [
+      {
+        "version": "2.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mercs.php": "d81f851ab1b70615784f4463f61a2639c526950d1a574e5d60447c45ca03c41c"
+        }
+      }
+    ],
     "midgargarden": [
       {
         "version": "2.0.1",
@@ -3153,6 +3243,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/oldbridge.php": "92b15cfcdb7467f8e6cc13c0c2f7387d2e5bc3994e7d929caf37be8e77e2f5ff"
+        }
+      }
+    ],
+    "oldhag": [
+      {
+        "version": "3.0.1",
+        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/oldhag.php": "32d53bb552ec45f628adbe1e59460029961d27820c271ec5cf8460bd20ac8efb"
         }
       }
     ],
