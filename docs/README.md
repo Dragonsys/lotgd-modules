@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (337)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1106)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1105)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1146,7 +1146,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [City Preferences Addon](modules/cityprefs.md) | A library/editor module that gives each city an id so other modules can store per-city settings (`prefs-city` object prefs). |
 | ❌ | 🔴 | ❌ | [Collapsible Content Sections](modules/collapse.md) | Lets players fold away blocks of page text and nav sections with a small [-]/[+] handle, remembering their choice. |
 | ❌ | 🟢 | ✅ | [Configure Starting Equipment](modules/configstartingeq.md) | Lets the admin change the names of the starting weapon and armor from the usual "Fists" and "T-Shirt". |
-| ❌ | 🟡 | ❌ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
+| ❌ | 🟡 | 🚧 | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
 | ❌ | ⚪ | ➖ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (such as a head or a battery) that the player can aim for in combat, each with its own hit points. **Incompatible:** Resurrection's combat refuses its extra enemy fields and its AI script, so the fight would stop. |
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
 | ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
