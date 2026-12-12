@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1134)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1133)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -964,7 +964,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Prancing Ninny](modules/ninny.md) | A forest event where the player meets a silly prancing man and can trip him (random reward or harm, one outcome is death) or let him be. |
 | ❌ | 🟡 | 🚧 | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
-| ❌ | 🟡 | ❌ | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
+| ❌ | 🟡 | 🚧 | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
 | ❌ | 🟢 | ✅ | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
 | ❌ | 🟢 | ✅ | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
