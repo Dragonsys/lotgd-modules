@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gewtom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Get even with the old man",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Damien<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gewtom/gewtom.zip",
 		"settings"=>array(
 			"Get even with the old man Settings, title",
 			"bribecost"=>"Price of the bribe,int|200",

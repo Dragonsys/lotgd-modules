@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oldhag_getmoduleinfo(){
 $info = array(
 "name"=>"Old Hag",
-"version"=>"3.0",
+"version"=>"3.0.1",
 "author"=>"Gary Hartzell<br>Converted by Eric Baugh",
 "category"=>"Forest Specials",
-"download"=>"",
+"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oldhag/oldhag.zip",
 // Added in the conversion; the default (0) keeps the original's behaviour: no limit.
 "settings"=>array(
 "Old Hag Settings,title",

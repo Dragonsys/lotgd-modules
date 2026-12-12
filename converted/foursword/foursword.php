@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function foursword_getmoduleinfo(){
 	$info = array(
 		"name"=>"Four Sword",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Soj Services w/ coding support from L and Kala of dragonprime.net<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/foursword/foursword.zip",
 		// Added in the conversion; the defaults keep the original's strength and chance (see README).
 		"settings"=>array(
 			"Four Sword Settings,title",

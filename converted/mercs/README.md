@@ -1,8 +1,8 @@
 # Mercenaries
 
-`mercs.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Talisman
+`mercs.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Talisman
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event from the 1.1 core: a covered wagon full of mercenaries. For a number of gems (default 1) the player
@@ -12,10 +12,13 @@ has too few gems is attacked and loses 9% of their hitpoints (never below 1).
 
 ## Installing on Resurrection
 1. Copy `mercs.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'mercs'` to `resurrection_bundled_modules()` and
-   `'mercs' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mercs` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'mercs'` to `resurrection_bundled_modules()` and
+   `'mercs' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -29,6 +32,7 @@ has too few gems is attacked and loses 9% of their hitpoints (never below 1).
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mercs/mercs.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - The event chances were computed (`return (is_module_active('cities')?0:100);` for the forest, the reverse for
   travel), which Resurrection refuses at runtime. Resurrection has no Cities module, so the forest event is registered

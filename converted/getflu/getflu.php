@@ -21,10 +21,10 @@ function getflu_getmoduleinfo()
 	$info = array(
 		"name"=>"Get Flu",
 		"description"=>"Catch the flu in the forest which then can get passed on to clan members. Negative buff that lasts several newdays.",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"MR Zone, modified by MarcTheSlayer.<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/getflu/getflu.zip",
 		"settings"=>array(
 			"Get Flu Event Settings,title",
 				"fluchance"=>"Chance to get the Flu,range,20,100,5|20",

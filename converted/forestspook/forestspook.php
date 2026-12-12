@@ -13,10 +13,10 @@ require_once("lib/villagenav.php");
 function forestspook_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Spook",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestspook/forestspook.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(
 			"Forest Spook - Main,title",

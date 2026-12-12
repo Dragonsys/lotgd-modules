@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function foilwench3_getmoduleinfo(){
 	$info = array(
 		"name"=>"Foil Wench Part 3",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS, NightBorn; based on FoilWench<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/foilwench3/foilwench3.zip",
 		"settings"=>array(
 			"Foil Wench Part 3,title",
 			"points"=>"How many skills points in their current specialty before Foil Wench won't increment specialty?,int|10",

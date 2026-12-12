@@ -11,10 +11,10 @@ By Robert (Maddnet) and Talisman (DragonPrime)
 function mercs_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mercenaries",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Talisman<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mercs/mercs.zip",
 		"settings"=>array(
 			"Mercenaries in the Forest,title",
 			"cost"=>"Number of gems charged,int|1",

@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function foilwench2_getmoduleinfo(){
 	$info = array(
 		"name"=>"Foil Wench Part 2",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS, XChrisX; based on FoilWench<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/foilwench2/foilwench2.zip",
 		"settings"=>array(
 			"Foil Wench Part 2,title",
 			"forest"=>"Chance to encounter in the forest:,range,1,100,1|100",
