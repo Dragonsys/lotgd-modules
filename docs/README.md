@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1133)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1132)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -968,7 +968,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
 | ❌ | 🟢 | ✅ | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
-| ❌ | 🟡 | ❌ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
+| ❌ | 🟡 | 🚧 | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
 | ❌ | 🟡 | ❌ | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
 | ❌ | 🟡 | ❌ | [Random Encounter](modules/randomencounter.md) | A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. |
 | ❌ | 🟢 | ✅ | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
