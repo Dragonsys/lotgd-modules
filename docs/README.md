@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (9)
-- ❌ **Not Converted** (1139)
+- 🚧 **Converted - Not Tested** (10)
+- ❌ **Not Converted** (1138)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -952,7 +952,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
 | ❌ | 🔴 | ❌ | [Ninja Merchant](modules/ninjamerchant.md) | A forest event with a travelling merchant who buys and sells inventory items. His stock is re-rolled every game day. |
 | ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
-| ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
+| ❌ | 🟡 | 🚧 | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
 | ❌ | 🟢 | ✅ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
