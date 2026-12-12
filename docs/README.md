@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (321)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1129)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1128)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -991,7 +991,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Sleeping Dwarf](modules/sleeping.md) | A tiny forest event: the player finds a sleeping dwarf and always walks away with some level-scaled gold. No choices, no risk. |
 | ❌ | 🟢 | ✅ | [Small Girl](modules/smallgirl.md) | A small forest event: a lost girl asks to be walked back to the village. |
 | ❌ | 🟢 | ✅ | [Small Hut](modules/smallhut.md) | A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. |
-| ❌ | 🟡 | ❌ | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
+| ❌ | 🟡 | 🚧 | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
 | ❌ | 🟢 | ✅ | [Solar Eclipse](modules/solar.md) | A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP. |
 | ❌ | 🟡 | ❌ | [Spelling Bee](modules/spellingbee.md) | A humorous forest event where the player stumbles onto a stage and must spell three words correctly to win a spelling bee hosted by a snobbish bee, or can attack the bee instead. |
 | ❌ | 🟡 | ❌ | [Squash a Fairy](modules/squashfairy.md) | A small comic forest event: the player sits or steps on a fairy. |
