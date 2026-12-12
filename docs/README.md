@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (337)
-- 🚧 **Converted - Not Tested** (9)
-- ❌ **Not Converted** (1104)
+- 🚧 **Converted - Not Tested** (10)
+- ❌ **Not Converted** (1103)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1216,7 +1216,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds Display Nav](modules/rss_nav.md) | Adds an "RSS News Feeds" link to the village that opens a page explaining the game's RSS feeds and linking to them. Companion to the `rss` module. |
 | ❌ | 🔴 | ❌ | [Rucksack und Equipment (german)](modules/rsequip.md) | German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. |
-| ❌ | 🟡 | ❌ | [Save Days](modules/savedays.md) | Gives players extra forest turns for game days they missed, so occasional players can catch up. Players can opt out. |
+| ❌ | 🟡 | 🚧 | [Save Days](modules/savedays.md) | Gives players extra forest turns for game days they missed, so occasional players can catch up. Players can opt out. |
 | ❌ | ⚪ | ➖ | [Save turns](modules/sturns.md) | Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. **Incompatible:** Resurrection allows one new day per game day, so banked days can never be taken. |
 | ❌ | 🔴 | ❌ | [Show Modules link on Home page](modules/modules.md) | Adds a "Module Info" link to the login page that lists the server's installed modules. |
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
