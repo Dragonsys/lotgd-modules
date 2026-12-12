@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (337)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1113)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1112)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -766,7 +766,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ➖ | [Baluski](modules/baluski.md) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. **Not planned:** A favour for one Shinobi Legends player (login "Baluski" or account 7) that summons that server's Ninja Merchant. |
 | ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
-| ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
+| ❌ | 🟡 | 🚧 | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
 | ❌ | 🟡 | ❌ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
