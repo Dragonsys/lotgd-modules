@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1145)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1144)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -896,7 +896,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
 | ❌ | 🟢 | ✅ | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
 | ❌ | 🔴 | ❌ | [Forest Special - Draw Item](modules/forest_special_drawitem.md) | On some days a magic deck of cards appears in the forest and lets the player draw a random inventory item, with weighted Common/Uncommon/Rare item categories. The author line says it was AI-generated, and as shipped the draw itself fails on a normal install (see Notes). |
-| ❌ | 🟡 | ❌ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
+| ❌ | 🟡 | 🚧 | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
 | ❌ | 🟡 | ❌ | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
