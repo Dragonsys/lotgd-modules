@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1151)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1150)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -872,7 +872,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | ✅ | [Ent Grove](modules/entwoods.md) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
 | ❌ | 🟡 | ➖ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters (Jiraiya and his toad summons). |
-| ❌ | 🟡 | ❌ | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
+| ❌ | 🟡 | 🚧 | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
 | ❌ | 🟡 | ❌ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
