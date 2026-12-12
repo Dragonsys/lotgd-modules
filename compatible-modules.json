@@ -201,6 +201,16 @@
         }
       }
     ],
+    "alienencounter": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/alienencounter.php": "c3b4dbee2ee17cdbab16b14f34527809d6d3c4c720b5ada64b5f18a7fc641b76"
+        }
+      }
+    ],
     "alignment": [
       {
         "version": "2.0.1",
@@ -219,6 +229,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/alignmenthof.php": "a808519ae9d0694a76d5e87499c8f901da46282a7a253b5cf08d9e6baf53a2e6"
+        }
+      }
+    ],
+    "altar": [
+      {
+        "version": "3.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/altar.php": "8422ffe4c91544618981efda9b0254f3a117d0f2a847cafbc19ac28524983a58"
         }
       }
     ],
@@ -509,6 +529,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/brambles.php": "7a7f43c5e83f7637e96e4c6b78158b5a7badcb8ea64e057dbb55755f1892bf5a"
+        }
+      }
+    ],
+    "brother": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/brother.php": "8b400bb741bf1c848939554614fdb9c26aabcd3bc510ffac906ee75b21195d44"
         }
       }
     ],
@@ -1210,6 +1240,26 @@
         }
       }
     ],
+    "drowning": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/drowning.php": "59a910a110131d8e849ff3583e39b72f7db19a7bd88482073072587f66237b04"
+        }
+      }
+    ],
+    "druid": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/druid.php": "c6d21e507d2f14e449aee245c8768d10104487fa495968997965507afb70c5cd"
+        }
+      }
+    ],
     "drunkdisp": [
       {
         "version": "2.0.1",
@@ -1225,6 +1275,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/drunkdisp.php": "356d5cf5bc6fa9911dda1ebc1473f657ab319c3f72f2fa7d10b58160e44abbdd"
+        }
+      }
+    ],
+    "duelofhonor": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/duelofhonor.php": "a099a4f8aa8a23baa70e400d17cabb767a8039b2bfaead3703b9bd148e440f1f"
+        }
+      }
+    ],
+    "dwarfpak": [
+      {
+        "version": "3.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dwarfpak.php": "3da2a48d9be101f6f220d0387745812d5eb359939d7bb3973a13211e4e782d7e"
         }
       }
     ],
@@ -1282,6 +1352,16 @@
         }
       }
     ],
+    "elis_forestfindmount": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/elis_forestfindmount.php": "8da3eb8d5e6f8f34e3bc65f8f82e7eaa8284d4107b27689315a35064c9c710bd"
+        }
+      }
+    ],
     "elis_rarearmors": [
       {
         "version": "2.0.1",
@@ -1317,6 +1397,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/entwoods.php": "90f930c03462010326678c253450868cc62adb99f8ce133d4aea01c8a8d3ea1e"
+        }
+      }
+    ],
+    "extrav": [
+      {
+        "version": "1.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/extrav.php": "095b30b234f27ae0c62c6ee9ca7e3f2f7f75c7089f58f15fc009066ac7d1bb7e"
         }
       }
     ],
@@ -1417,6 +1507,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/farmiehelp.php": "f9f393553821cd096e7182600e51f8be666ef67b0a617cb68cd7d8de1b57883e"
+        }
+      }
+    ],
+    "ferryman": [
+      {
+        "version": "2.0.1",
+        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ferryman.php": "c65f0f21786ed7703b2d08e866ac68fd462fd1db9eed04d73d4d36f7ef168c0a"
         }
       }
     ],
