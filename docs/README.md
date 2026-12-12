@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1118)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1117)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1032,7 +1032,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🔴 | ❌ | [Vampire Lord's Bride](modules/vampirelord_bride.md) | A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names). |
-| ❌ | 🟡 | ❌ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
+| ❌ | 🟡 | 🚧 | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
 | ❌ | 🟢 | ✅ | [Violet Pond](modules/violetpond.md) | A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm. |
 | ❌ | 🟢 | ✅ | [Wannabe Knight 1](modules/wannabe1.md) | A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience. |
 | ❌ | 🟢 | ✅ | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
