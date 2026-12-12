@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1158)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1157)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -808,7 +808,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Alien Encounter](modules/alienencounter.md) | A comic forest event: two small green aliens beam down. |
+| ❌ | 🟡 | 🚧 | [Alien Encounter](modules/alienencounter.md) | A comic forest event: two small green aliens beam down. |
 | ❌ | 🔴 | ❌ | [Hidden Chest](modules/hiddenchest.md) | A forest event that gives the player a private chest in the woods for storing gold and gems that survives dragon kills (with a chance to forget it). |
 
 ## Forest Specials
