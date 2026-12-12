@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1140)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1139)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -941,7 +941,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
 | ❌ | 🟢 | ✅ | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
 | ❌ | 🔴 | ❌ | [Meet the Kirin (Chinese New Year)](modules/chinesenewyear.md) | A seasonal forest event: the player finds a scale and is attacked by the Kirin, a legendary beast. Win for a red-packet reward. It is once per character and has no date check, so it runs all year until every player has had it. |
-| ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
+| ❌ | 🟡 | 🚧 | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
 | ❌ | ⚪ | ➖ | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. **Incompatible:** Losing to the slavers leaves the player alive (1 hitpoint, gold and charm taken); Resurrection's forest fights always kill on a loss. |
 | ❌ | 🟢 | ✅ | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
