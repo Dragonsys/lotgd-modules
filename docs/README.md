@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1155)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1154)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -863,7 +863,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Dragon Queen](modules/dragonqueen.md) | A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. |
 | ❌ | ⚪ | ➖ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. **Incompatible:** Its purpose is a fight-menu special attack; core fights never show or accept module abilities. |
 | ❌ | 🟢 | ✅ | [Dragon Tracks](modules/dragontracks.md) | A one-screen flavour event: the player finds fresh dragon tracks in the forest and fails to follow them. |
-| ❌ | 🟡 | ❌ | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
+| ❌ | 🟡 | 🚧 | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
 | ❌ | 🟡 | ❌ | [Druid](modules/druid.md) | Forest special where an old druid offers a bowl of broth. |
 | ❌ | 🟡 | ❌ | [Duel of Honor](modules/duelofhonor.md) | A forest event where an offended young nobleman challenges the player to a duel. |
 | ❌ | 🟡 | ❌ | [Dwarf Pak](modules/dwarfpak.md) | Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. |
