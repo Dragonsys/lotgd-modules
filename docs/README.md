@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1138)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1137)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -957,7 +957,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
 | ❌ | 🟢 | ✅ | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
-| ❌ | 🟡 | ❌ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
+| ❌ | 🟡 | 🚧 | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
 | ❌ | 🟢 | ✅ | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
 | ❌ | 🟡 | ❌ | [Potion Peddler](modules/potionpeddler.md) | A forest peddler who sells potions for gems that permanently raise (or lower) maximum hitpoints. Two rare potions appear on some days. |
 | ❌ | 🟡 | ❌ | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
