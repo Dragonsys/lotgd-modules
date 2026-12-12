@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1156)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1155)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -838,7 +838,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Book of Death](modules/bookofdeath.md) | A gamble event in the forest and on travel: a skin-bound "Book of Death" that either kills the reader outright or, after costing forest fights, grants a reward. With the alignment module, reading it makes you more evil and trying to burn it makes you more good (and dead). |
 | ❌ | 🟢 | ✅ | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
 | ❌ | 🔴 | ❌ | [Bridge of Death](modules/bridge.md) | A Monty Python and the Holy Grail spoof: the bridgekeeper asks three questions. |
-| ❌ | 🟡 | ❌ | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
+| ❌ | 🟡 | 🚧 | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
 | ❌ | 🟢 | ✅ | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
 | ❌ | 🟢 | ✅ | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
 | ❌ | 🔴 | ❌ | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
