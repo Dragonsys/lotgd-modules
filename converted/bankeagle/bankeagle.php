@@ -12,10 +12,10 @@ function bankeagle_getmoduleinfo() {
 	$info = array(
 		"name"=>"Banking Eagle",
 		"author"=>"`^CortalUX`& - `@Based on Instabank by `^Arune`@.`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bankeagle/bankeagle.zip",
 		"settings"=>array(
 			"Bankeagle - General Settings,title",
 			"goldbank"=>"Allow Gold banking?,bool|1",

@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forestmod_new_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forst Modification inspired by XChrisX for 1.1.1 DP Version",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestmod_new/forestmod_new.zip",
 
 	);
 	return $info;

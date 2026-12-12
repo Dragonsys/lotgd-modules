@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function miniboss_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mini Bosses",
-		"version"=>"6.0",
+		"version"=>"6.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/miniboss/miniboss.zip",
 		"settings"=>array(
 			"Mini Bosses - Settings,title",
 			"level"=>"What level does the  player encounter the Mini Boss?,int|10",

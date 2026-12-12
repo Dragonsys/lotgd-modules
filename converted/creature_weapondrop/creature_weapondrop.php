@@ -9,10 +9,10 @@ function creature_weapondrop_getmoduleinfo()
 	$info = array(
 		"name"=>"Creature Weapon and Armour Drop",
 		"description"=>"Give each creature armour and a weapon which they can drop if you defeat them.",
-		"version"=>"2.0.0",
+		"version"=>"2.0.1",
 		"author"=>"`@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/creature_weapondrop/creature_weapondrop.zip",
 		"settings"=>array(
 			"Weapon/Armour Drop,title",
 				"mindks"=>"Minimum DK's before weapon/armour drops:,int|10",

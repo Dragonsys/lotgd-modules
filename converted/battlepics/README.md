@@ -1,8 +1,8 @@
 # Battlepics
 
-`battlepics.php` · **Category:** General · **Version:** 2.0 · **Author:** Melisande, mod. by Dorian and eph
+`battlepics.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Melisande, mod. by Dorian and eph
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows a picture of the opponent on battle pages, chosen by the creature's name and level, with default pictures for
@@ -12,10 +12,13 @@ player. About 45 creature pictures and five default pictures come with it.
 ## Installing on Resurrection
 1. Copy `battlepics.php` into the game's `modules/` folder, and the `images/battlepics/` folder into the game's own
    `images/` folder (so the pictures end up in `images/battlepics/`).
-2. Resurrection only installs modules on its bundled list. Add `'battlepics'` to `resurrection_bundled_modules()` and
-   `'battlepics' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `battlepics` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'battlepics'` to `resurrection_bundled_modules()` and
+   `'battlepics' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 To add pictures, put them in `images/battlepics/` named `<level>_<name>.<jpg|png|gif>` (or `lev<level>_<name>...`),
 `grave_<name>...` for graveyard foes, or `special_<name>...` for any fight; `<name>` is the creature's name in lower
@@ -42,6 +45,7 @@ case with spaces and other non-word characters (colour codes too) removed.
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/battlepics/battlepics.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - **Removed the "download" snippet** at the top of the file: a request for `modules/battlepics.php?op=download`
   printed the module's source, and it read `$_GET['op']` raw on every load (an undefined-index warning, fatal on

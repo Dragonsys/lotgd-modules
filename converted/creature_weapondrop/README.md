@@ -1,8 +1,8 @@
 # Creature Weapon and Armour Drop
 
-`creature_weapondrop.php` · **Category:** Forest · **Version:** 2.0.0 · **Author:** MarcTheSlayer
+`creature_weapondrop.php` · **Category:** Forest · **Version:** 2.0.1 · **Author:** MarcTheSlayer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives creatures a named weapon and armour (set per creature in the creature editor) that they can drop when the player
@@ -12,10 +12,13 @@ difference) and, if set, its value. Drops only happen for players with at least 
 
 ## Installing on Resurrection
 1. Copy `creature_weapondrop.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'creature_weapondrop'` to `resurrection_bundled_modules()` and
-   `'creature_weapondrop' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `creature_weapondrop` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'creature_weapondrop'` to `resurrection_bundled_modules()` and
+   `'creature_weapondrop' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 Each creature's drop is set in the creature editor: edit a creature, then open the module's entry under the editor's
 module links ("Weapon/Armour Drop").
@@ -38,6 +41,7 @@ module links ("Weapon/Armour Drop").
 
 ## Changes from the original
 - Version raised from 1.0.0 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/creature_weapondrop/creature_weapondrop.zip>). Nothing else changed from the tested 2.0.0.
 - Added the entry guard; dropped the closing `?>`. Removed the install and uninstall messages.
 - **Armour defence fixed.** The code read `$prefs['armordef']`, but the creature preference is `armourdef`, so armour
   drops never improved defence. It now reads `armourdef`.

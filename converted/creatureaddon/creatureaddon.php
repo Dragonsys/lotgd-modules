@@ -12,9 +12,9 @@ function creatureaddon_getmoduleinfo(){
 	$info = array(
 		"name"=>"Creature Addon",
 		"author"=>"Billie Kennedy<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/creatureaddon/creatureaddon.zip",
 		"vertxtloc"=>"http://www.orpgs.com/downloads/",
 		"prefs-creatures"=>array(
 			"Creature Addons,title",

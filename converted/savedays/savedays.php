@@ -8,9 +8,9 @@ function savedays_getmoduleinfo(){
 	$info = array(
 		"name"=>"Save Days",
 		"author"=>"`JShinobiIceSlayer`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/savedays/savedays.zip",
 		"settings"=>array(
 			"Saved Days Module Settings,title",
 			"turns"=>"What is the number of turns gain for each missed day?,range,1,25,1|10",

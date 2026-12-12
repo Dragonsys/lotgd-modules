@@ -56,9 +56,9 @@ function battlepics_getmoduleinfo(){
 	$info = array(
 		"name"=>"Battlepics",
 		"author"=>"Melisande, mod. by Dorian and eph<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/battlepics/battlepics.zip",
 		"settings"=>array(
 		"Image Display,title",
 		"allowforestpics"=>"Display images of creatures during forest fights,bool|1",

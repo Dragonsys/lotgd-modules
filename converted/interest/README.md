@@ -1,8 +1,8 @@
 # Bonus Interest
 
-`interest.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** DaveS, idea by tarepanda
+`interest.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** DaveS, idea by tarepanda
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event with Elessa the Banker, worried about the bank's solvency. A player who gives her the asked-for gold
@@ -13,10 +13,13 @@ forest floor instead. The bank shows the player's current bonus rate.
 
 ## Installing on Resurrection
 1. Copy `interest.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'interest'` to `resurrection_bundled_modules()` and
-   `'interest' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `interest` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'interest'` to `resurrection_bundled_modules()` and
+   `'interest' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -36,6 +39,7 @@ forest floor instead. The bank shows the player's current bonus rate.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/interest/interest.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`.
 - **Toned-down default.** The default maximum bonus rate is now **3%** instead of 10%. Resurrection's own bank pays a
   random 1% to 10% a day (`mininterest`/`maxinterest`) on balances below 100,000 gold, so a 10% bonus on up to 10,000

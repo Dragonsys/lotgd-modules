@@ -11,10 +11,10 @@ Also a proof of concept for "secret" navs. I'm almost completely certain this wo
 function forestbankvulture_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Banking Vulture",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Catscradler<br>Converted by Eric Baugh",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestbankvulture/forestbankvulture.zip",
 	);
 	return $info;
 }

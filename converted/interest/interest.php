@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function interest_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bonus Interest",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"DaveS, idea by tarepanda<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/interest/interest.zip",
 		"settings"=>array(
 			"Bonus Interest,title",
 			"Note: If you want to turn off the Standard Interest You will need to go set: Game Settings: Bank Settings: 'Over what amount of gold does the bank cease paying interest?' to 1,note",
