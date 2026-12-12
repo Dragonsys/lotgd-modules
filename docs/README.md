@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (321)
+- ✅ **Converted** (330)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1129)
+- ❌ **Not Converted** (1120)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -991,14 +991,14 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Sleeping Dwarf](modules/sleeping.md) | A tiny forest event: the player finds a sleeping dwarf and always walks away with some level-scaled gold. No choices, no risk. |
 | ❌ | 🟢 | ✅ | [Small Girl](modules/smallgirl.md) | A small forest event: a lost girl asks to be walked back to the village. |
 | ❌ | 🟢 | ✅ | [Small Hut](modules/smallhut.md) | A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. |
-| ❌ | 🟡 | ❌ | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
+| ❌ | 🟡 | ✅ | [Smiythe the Smith](modules/smith.md) | A travelling blacksmith who, for 1 gem, tries to improve the player's weapon or armor by +1. |
 | ❌ | 🟢 | ✅ | [Solar Eclipse](modules/solar.md) | A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP. |
-| ❌ | 🟡 | ❌ | [Spelling Bee](modules/spellingbee.md) | A humorous forest event where the player stumbles onto a stage and must spell three words correctly to win a spelling bee hosted by a snobbish bee, or can attack the bee instead. |
-| ❌ | 🟡 | ❌ | [Squash a Fairy](modules/squashfairy.md) | A small comic forest event: the player sits or steps on a fairy. |
+| ❌ | 🟡 | ✅ | [Spelling Bee](modules/spellingbee.md) | A humorous forest event where the player stumbles onto a stage and must spell three words correctly to win a spelling bee hosted by a snobbish bee, or can attack the bee instead. |
+| ❌ | 🟡 | ✅ | [Squash a Fairy](modules/squashfairy.md) | A small comic forest event: the player sits or steps on a fairy. |
 | ❌ | 🟡 | ❌ | [St. Patrick's Day Leprechaun](modules/stpatsday.md) | A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. |
-| ❌ | 🟡 | ❌ | [Staggering Warrior](modules/staggeringwarrior.md) | A forest event in which a struggling figure turns out to be a reanimated skeleton. |
+| ❌ | 🟡 | ✅ | [Staggering Warrior](modules/staggeringwarrior.md) | A forest event in which a struggling figure turns out to be a reanimated skeleton. |
 | ❌ | 🟢 | ✅ | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
-| ❌ | 🟡 | ❌ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
+| ❌ | 🟡 | ✅ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
 | ❌ | 🔴 | ❌ | [Strigoi Tower](modules/strigoitower.md) | A multi-visit forest quest (at least six visits, one per game day) through a vampire's tower: find a stake, fight an Obliviax, search the library and bedroom for keys and clues, clear the bats, and finally kill Strigoi the Vampire for gold, gems, experience and a bio title. |
 | ❌ | 🟢 | ✅ | [Stuck Dwarf](modules/stuckdwarf.md) | A tiny forest event: a dwarf hangs upside down in a snare and the player shakes gold out of him. Always a flat gold gain, no choices. |
 | ❌ | 🟢 | ✅ | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
@@ -1011,15 +1011,15 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ➖ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
-| ❌ | 🟡 | ❌ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
-| ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
-| ❌ | 🟡 | ❌ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
+| ❌ | 🟡 | ✅ | [The Haunted Museum](modules/haunted.md) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
+| ❌ | 🟡 | ✅ | [The Mad Hatter](modules/madhatter.md) | A once-per-day forest event with a mad dwarf in a giant hat. |
+| ❌ | 🟡 | ✅ | [The Mad Monk](modules/madmonk.md) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ➖ | [The penguin Lady](modules/penguinlady.md) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. **Not planned:** A penguin reskin of `squirrellady` with stronger monsters; `squirrellady` covers it. |
 | ❌ | 🔴 | ❌ | [The Punishers - Swift and Sharp](modules/punishers.md) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
 | ❌ | 🟢 | ✅ | [The RSP gnome](modules/rspgnome.md) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
 | ❌ | 🔴 | ❌ | [The Squirrel Lady](modules/squirrellady.md) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
 | ❌ | 🟢 | ✅ | [The Strange Rock](modules/rock.md) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
-| ❌ | 🟡 | ❌ | [The Villain's Cave](modules/villain.md) | A forest and travel event where the player is knocked out and wakes up tied to a table in the cave of Balufac, a would-be world ruler who explains his evil plan. |
+| ❌ | 🟡 | ✅ | [The Villain's Cave](modules/villain.md) | A forest and travel event where the player is knocked out and wakes up tied to a table in the cave of Balufac, a would-be world ruler who explains his evil plan. |
 | ❌ | 🟡 | ✅ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
 | ❌ | 🔴 | ❌ | [The Wedgie Man!](modules/wedgieman.md) | A joke forest event in which a bully, the "Wedgie Man", pranks the player. Outcomes are meant to depend on attribute checks (dexterity, constitution, intelligence, strength), but a bug makes every check fail. |
 | ❌ | 🟢 | ✅ | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
