@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1116)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1115)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1045,7 +1045,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Wishingwell](modules/wishingwell.md) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. |
 | ❌ | 🔴 | ❌ | [Witches Garden](modules/witchgarden.md) | Forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. |
 | ❌ | 🔴 | ❌ | [Zombie Outbreak](modules/zombie.md) | A zombie infection: infected players get a weakening debuff and the title "Zombie", can pass it on to anyone who beats them in PvP, and can buy a cure from a figure at the gypsy. The forest event that starts the outbreak is installed with chance 0, so an admin must change it to start one. |
-| ❌ | 🟡 | ❌ | [Zork](modules/zork.md) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
+| ❌ | 🟡 | 🚧 | [Zork](modules/zork.md) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
 
 ## Forest Specials - Holiday
 
