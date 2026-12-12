@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (337)
+- ✅ **Converted** (347)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1113)
+- ❌ **Not Converted** (1103)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -104,7 +104,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ❌ | [Block Forgotten Passwords when Maxon reached](modules/forgottenpasswordblocker.md) | Enforces the "max players online" limit in places core does not: it blocks logins and account e-mail validation while the server is full, and blocks self-referral sign-ups. Contains an SQL injection on the account-creation page. |
 | ❌ | 🔴 | ❌ | [Blocker](modules/blocker.md) | Blocks new account registrations whose email address matches a block list, optionally only warning the admin. |
-| ❌ | 🟡 | ❌ | [Bonus Interest](modules/interest.md) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
+| ❌ | 🟡 | ✅ | [Bonus Interest](modules/interest.md) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
 | ❌ | 🔴 | ❌ | [Brendan Blocker](modules/bblock.md) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. |
 | ❌ | 🔴 | ❌ | [Captcha](modules/captcha.md) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. |
 | ❌ | 🟡 | ❌ | [Changelog](modules/changelog.md) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. |
@@ -766,10 +766,10 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ➖ | [Baluski](modules/baluski.md) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. **Not planned:** A favour for one Shinobi Legends player (login "Baluski" or account 7) that summons that server's Ninja Merchant. |
 | ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
-| ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
+| ❌ | 🟡 | ✅ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
-| ❌ | 🟡 | ❌ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
+| ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ❌ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
 | ❌ | 🟡 | ❌ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. |
 | ❌ | 🟢 | ✅ | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
@@ -783,11 +783,11 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [Flawless Enemy Boost (forest_scaling)](modules/forest_scaling.md) | Meant to weaken forest creatures for players with very high dragon kill counts (1000+). As shipped it does nothing, because the hook it needs is never registered. Its display name is copied from `flawlessboost`. **Not planned:** Unfinished: it never registers the hook it needs, so it does nothing. |
 | ❌ | 🟢 | ✅ | [Flawless Enemy Pause](modules/flawlesspause.md) | Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely. |
 | ❌ | 🔴 | ❌ | [Flawless Fight Cap](modules/flawlesscap.md) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
-| ❌ | 🟡 | ❌ | [Forest Banking Vulture](modules/forestbankvulture.md) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
+| ❌ | 🟡 | ✅ | [Forest Banking Vulture](modules/forestbankvulture.md) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
 | ❌ | 🔴 | ❌ | [Forest Nav for Golinda](modules/golinda_eznav.md) | Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link. |
-| ❌ | 🟡 | ❌ | [Forest Special Ops(=call events)](modules/forest_ops.md) | Gives players a daily "Special Mission" link in the forest that starts a chosen forest special event directly instead of waiting for it to come up at random. |
+| ❌ | 🟡 | ✅ | [Forest Special Ops(=call events)](modules/forest_ops.md) | Gives players a daily "Special Mission" link in the forest that starts a chosen forest special event directly instead of waiting for it to come up at random. |
 | ❌ | 🔴 | ➖ | [Forst Modification inspired by XChrisX](modules/forestmod.md) | Convenience navs in the forest: a "Complete Healing" link that heals without visiting the healer, and "till the end" search links that fight a forest creature automatically to the finish. **Not planned:** The 1.1.0 version of `forestmod_new`, the same author's forest navs for 1.1.1 and later. |
-| ❌ | 🟡 | ❌ | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
+| ❌ | 🟡 | ✅ | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
 | ✅ | — | ✅ | [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
 | ❌ | 🟢 | ✅ | [Healer removes bad buffs](modules/healer_buffremoval.md) | Lets the healer's hut remove listed harmful buffs (poisons and similar) for gold. The admin lists which buff names count as "bad". |
 | ❌ | 🟡 | ➖ | [Instant Banking](modules/instabank.md) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. **Not planned:** The older version of `bankeagle`, which replaces it; keep `bankeagle`. |
@@ -795,7 +795,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Item Drop Module](modules/itemdrop.md) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
 | ❌ | 🟡 | ➖ | [Jutsu-using forest creatures](modules/jutsucreatures.md) | Lets specific named forest creatures use a Naruto jutsu against the player. Each supported creature has a small PHP file in `modules/jutsucreatures/` named after it; the jutsu is applied as a buff at the start of the fight. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): each of its files gives a Naruto-character creature that character's jutsu. |
 | ❌ | 🟡 | ❌ | [Keep Track of Monster Kills](modules/monsterkills.md) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
-| ❌ | 🟡 | ❌ | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
+| ❌ | 🟡 | ✅ | [Mini Bosses](modules/miniboss.md) | Once per dragon kill, players reaching a set level must defeat a "mini boss" before they can keep training or fight the Green Dragon. |
 | ❌ | 🟢 | ✅ | [Mount Summoning](modules/mountsummon.md) | Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help. |
 | ❌ | 🔴 | ❌ | [Ocean Quest](modules/oceanquest.md) | A large quest area reached from the forest: the Docks, with fishing, a pub, a trade store and ships. |
 | ❌ | 🔴 | ❌ | [Penguin Overlord](modules/penguin.md) | A once-per-dragon-kill forest boss: the player visits a penguin city and fights the radioactive Penguin Overlord, whose stats scale from the player's own. |
@@ -1134,7 +1134,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
 | ❌ | 🔴 | ❌ | [Avatars](modules/avatars.md) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
 | ❌ | 🔴 | ❌ | [Background Music](modules/background_music.md) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. |
-| ❌ | 🟡 | ❌ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
+| ❌ | 🟡 | ✅ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
 | ❌ | 🟢 | ✅ | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
 | ❌ | 🔴 | ❌ | [Bio: Personal Website](modules/perws.md) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
 | ❌ | 🟡 | ❌ | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
@@ -1146,7 +1146,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [City Preferences Addon](modules/cityprefs.md) | A library/editor module that gives each city an id so other modules can store per-city settings (`prefs-city` object prefs). |
 | ❌ | 🔴 | ❌ | [Collapsible Content Sections](modules/collapse.md) | Lets players fold away blocks of page text and nav sections with a small [-]/[+] handle, remembering their choice. |
 | ❌ | 🟢 | ✅ | [Configure Starting Equipment](modules/configstartingeq.md) | Lets the admin change the names of the starting weapon and armor from the usual "Fists" and "T-Shirt". |
-| ❌ | 🟡 | ❌ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
+| ❌ | 🟡 | ✅ | [Creature Addon](modules/creatureaddon.md) | Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work). |
 | ❌ | ⚪ | ➖ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (such as a head or a battery) that the player can aim for in combat, each with its own hit points. **Incompatible:** Resurrection's combat refuses its extra enemy fields and its AI script, so the fight would stop. |
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
 | ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
@@ -1216,7 +1216,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds Display Nav](modules/rss_nav.md) | Adds an "RSS News Feeds" link to the village that opens a page explaining the game's RSS feeds and linking to them. Companion to the `rss` module. |
 | ❌ | 🔴 | ❌ | [Rucksack und Equipment (german)](modules/rsequip.md) | German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. |
-| ❌ | 🟡 | ❌ | [Save Days](modules/savedays.md) | Gives players extra forest turns for game days they missed, so occasional players can catch up. Players can opt out. |
+| ❌ | 🟡 | ✅ | [Save Days](modules/savedays.md) | Gives players extra forest turns for game days they missed, so occasional players can catch up. Players can opt out. |
 | ❌ | ⚪ | ➖ | [Save turns](modules/sturns.md) | Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. **Incompatible:** Resurrection allows one new day per game day, so banked days can never be taken. |
 | ❌ | 🔴 | ❌ | [Show Modules link on Home page](modules/modules.md) | Adds a "Module Info" link to the login page that lists the server's installed modules. |
 | ❌ | 🔴 | ❌ | [Slap Challenge](modules/slap.md) | A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. |
