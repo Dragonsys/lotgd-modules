@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (337)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1110)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1109)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -785,7 +785,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Flawless Fight Cap](modules/flawlesscap.md) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
 | ❌ | 🟡 | 🚧 | [Forest Banking Vulture](modules/forestbankvulture.md) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
 | ❌ | 🔴 | ❌ | [Forest Nav for Golinda](modules/golinda_eznav.md) | Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link. |
-| ❌ | 🟡 | ❌ | [Forest Special Ops(=call events)](modules/forest_ops.md) | Gives players a daily "Special Mission" link in the forest that starts a chosen forest special event directly instead of waiting for it to come up at random. |
+| ❌ | 🟡 | 🚧 | [Forest Special Ops(=call events)](modules/forest_ops.md) | Gives players a daily "Special Mission" link in the forest that starts a chosen forest special event directly instead of waiting for it to come up at random. |
 | ❌ | 🔴 | ➖ | [Forst Modification inspired by XChrisX](modules/forestmod.md) | Convenience navs in the forest: a "Complete Healing" link that heals without visiting the healer, and "till the end" search links that fight a forest creature automatically to the finish. **Not planned:** The 1.1.0 version of `forestmod_new`, the same author's forest navs for 1.1.1 and later. |
 | ❌ | 🟡 | ❌ | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
 | ✅ | — | ✅ | [Gnomish Outhouse](modules/outhouse.md) | A joke forest location with a paid and a free toilet. |
