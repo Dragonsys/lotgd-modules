@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (302)
+- ✅ **Converted** (312)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1148)
+- ❌ **Not Converted** (1138)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -888,33 +888,33 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [Find Ring](modules/findring.md) | Small special event: the player finds a pearl ring and can put it on for a chance at +1 charm or a small HP loss. **Not planned:** The converted `findpotion` with a ring instead of a potion (same event and odds); keep `findpotion`. |
 | ❌ | 🟢 | ✅ | [Find Vial](modules/findvial.md) | A forest/travel event with a glowing bottle by the roadside and five choices, with small random rewards and penalties, some depending on the player's race. |
 | ❌ | 🔴 | ❌ | [Find Weenie Tots](modules/findweenietots.md) | A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away. |
-| ❌ | 🟡 | ❌ | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
-| ❌ | 🟡 | ❌ | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
+| ❌ | 🟡 | ✅ | [Foil Wench Part 2](modules/foilwench2.md) | A variant of the core Foilwench forest event: for one gem, Foilwench refreshes the player's specialty uses for the day (instead of raising the specialty level). |
+| ❌ | 🟡 | ✅ | [Foil Wench Part 3](modules/foilwench3.md) | A Foilwench variant where she hits the player with a giant "wand": the player's specialty level goes up by one but hitpoints drop to 1. |
 | ✅ | — | ✅ | [Foilwench](modules/foilwench.md) | Classic forest special: an old woman offers to teach the player's specialty in exchange for a gem. |
 | ✅ | — | ✅ | [Forest Fairy](modules/fairy.md) | Classic forest special: a fairy asks for a gem. |
 | ❌ | 🟢 | ✅ | [Forest Fire](modules/forestfire.md) | A one-screen forest event: the forest is on fire and the player loses a forest fight while running away. |
-| ❌ | 🟡 | ❌ | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
+| ❌ | 🟡 | ✅ | [Forest Fool](modules/forestfool.md) | A silly forest event: a random other player "jumps out of the bushes" and hits the player in the face with a pie, wet trout or similar, and it is reported in the news. |
 | ❌ | 🟢 | ✅ | [Forest Goat](modules/goat.md) | One-screen forest event: after a nap in an abandoned house, a goat follows the player around for 40 combat rounds. |
 | ❌ | 🔴 | ❌ | [Forest Special - Draw Item](modules/forest_special_drawitem.md) | On some days a magic deck of cards appears in the forest and lets the player draw a random inventory item, with weighted Common/Uncommon/Rare item categories. The author line says it was AI-generated, and as shipped the draw itself fails on a normal install (see Notes). |
-| ❌ | 🟡 | ❌ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
+| ❌ | 🟡 | ✅ | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
-| ❌ | 🟡 | ❌ | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
+| ❌ | 🟡 | ✅ | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
 | ❌ | 🟢 | ✅ | [Fruit Tree](modules/fruittree.md) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
 | ❌ | 🔴 | ❌ | [Fuujin & Raijin](modules/fuujinraijin.md) | A Naruto-themed rework of the core Tattoo Monster event: the food-obsessed brothers Fuujin and Raijin ambush the player. The player can flee, bribe them with food from the inventory, or fight both at once; tattoos from Petra make the fight easier. |
 | ❌ | 🟢 | ✅ | [Geisha Girls](modules/geisha.md) | One-screen forest event: the player chases off a bandit and receives a gold reward. |
 | ❌ | 🟢 | ✅ | [Geisha Wagon](modules/geishawagon.md) | A forest event with mildly adult-themed text: a wagon of Geisha offers "service" for a gem. |
 | ❌ | 🟢 | ✅ | [Gem Giant](modules/gemgiant.md) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
 | ❌ | 🔴 | ❌ | [Gem's Gnome](modules/gnomogemme.md) | A forest gambling event: a gnome with a bag of gems lets the player pay gems to guess dice rolls on dice with an increasing number of faces. |
-| ❌ | 🟡 | ❌ | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
-| ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
+| ❌ | 🟡 | ✅ | [Get even with the old man](modules/gewtom.md) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
+| ❌ | 🟡 | ✅ | [Get Flu](modules/getflu.md) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
 | ❌ | 🟢 | ✅ | [Getting Lost](modules/gotlost.md) | One-line forest event: the player gets lost and loses one forest turn. |
 | ✅ | — | ✅ | [Glowing Stream](modules/glowingstream.md) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
 | ❌ | 🟢 | ✅ | [Goblin Chest](modules/goblinchest.md) | Forest event: two goblins argue over a chest. |
 | ✅ | — | ✅ | [Gold Mine](modules/goldmine.md) | Forest special event where the player can spend a forest fight digging in an abandoned mine for gold and gems, with a small chance of a deadly cave-in. |
 | ❌ | 🟢 | ✅ | [Goose Walk](modules/goosewalk.md) | One-line forest event: wading through a flock of geese, the player finds some gold. |
 | ❌ | 🟢 | ✅ | [Gopher Hole](modules/gopherhole.md) | One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom. |
-| ❌ | 🟡 | ❌ | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
+| ❌ | 🟡 | ✅ | [Grassy Field](modules/grassyfield.md) | A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. |
 | ❌ | 🟢 | ✅ | [Grave Digger](modules/gravedigger.md) | A short forest event: the player meets the grave digger's corpse cart and may catch an illness that lowers attack and defense for 20 rounds. |
 | ❌ | 🟢 | ✅ | [Guiniveres Smile](modules/smile.md) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. |
 | ❌ | 🟢 | ✅ | [Gypsy Camp](modules/gypsycamp.md) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
@@ -941,7 +941,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Masked Bandit](modules/maskedbandit.md) | A tiny forest event: a bandit steals a random amount of gold. |
 | ❌ | 🟢 | ✅ | [Maynerd's Dungeon](modules/mayndung.md) | A comic forest event where the player trips a trap and wakes up in a torture dungeon. |
 | ❌ | 🔴 | ❌ | [Meet the Kirin (Chinese New Year)](modules/chinesenewyear.md) | A seasonal forest event: the player finds a scale and is attacked by the Kirin, a legendary beast. Win for a red-packet reward. It is once per character and has no date check, so it runs all year until every player has had it. |
-| ❌ | 🟡 | ❌ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
+| ❌ | 🟡 | ✅ | [Mercenaries](modules/mercs.md) | A random event where the player can hire a mercenary for gems; the mercenary is a temporary combat buff. |
 | ❌ | 🔴 | ❌ | [Mieser kleiner Heckenschütze ("Nasty little sniper")](modules/tell.md) | A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. |
 | ❌ | ⚪ | ➖ | [Money Tree](modules/moneytree.md) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. **Incompatible:** Losing to the slavers leaves the player alive (1 hitpoint, gold and charm taken); Resurrection's forest fights always kill on a loss. |
 | ❌ | 🟢 | ✅ | [Morna, a Sandeman W'woman](modules/morna.md) | A forest encounter with a warrior woman grooming a "black unicorn". |
@@ -952,7 +952,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |
 | ❌ | 🔴 | ❌ | [Ninja Merchant](modules/ninjamerchant.md) | A forest event with a travelling merchant who buys and sells inventory items. His stock is re-rolled every game day. |
 | ❌ | 🟢 | ✅ | [Old Bridge](modules/oldbridge.md) | A forest event with a rickety bridge over a ravine. |
-| ❌ | 🟡 | ❌ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
+| ❌ | 🟡 | ✅ | [Old Hag](modules/oldhag.md) | A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health. |
 | ❌ | 🔴 | ❌ | [Old Man](modules/oldman.md) | A forest special with a strange old man who may be harmless, a gambler or an evil necromancer. |
 | ❌ | 🟢 | ✅ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
