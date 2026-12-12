@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (302)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1144)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1143)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -899,7 +899,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Forest Spook](modules/forestspook.md) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
-| ❌ | 🟡 | ❌ | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
+| ❌ | 🟡 | 🚧 | [Four Sword](modules/foursword.md) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
 | ❌ | 🟢 | ✅ | [Fruit Tree](modules/fruittree.md) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
 | ❌ | 🔴 | ❌ | [Fuujin & Raijin](modules/fuujinraijin.md) | A Naruto-themed rework of the core Tattoo Monster event: the food-obsessed brothers Fuujin and Raijin ambush the player. The player can flee, bribe them with food from the inventory, or fight both at once; tattoos from Petra make the fight easier. |
 | ❌ | 🟢 | ✅ | [Geisha Girls](modules/geisha.md) | One-screen forest event: the player chases off a bandit and receives a gold reward. |
