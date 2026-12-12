@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1119)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1118)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1026,7 +1026,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
 | ❌ | 🟢 | ✅ | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🔴 | ❌ | [Treasure Chest](modules/treasure.md) | Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it. |
-| ❌ | 🟡 | ❌ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
+| ❌ | 🟡 | 🚧 | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🟢 | ➖ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
 | ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
