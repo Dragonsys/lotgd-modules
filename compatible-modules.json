@@ -3348,6 +3348,16 @@
         }
       }
     ],
+    "poked": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/poked.php": "6c4f9d4e2d6aa6530a48cdec759bc5e3a17d33f896195967299887355f3ed465"
+        }
+      }
+    ],
     "pool": [
       {
         "version": "2.0.1",
@@ -3363,6 +3373,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/pool.php": "9ecf50243f269c8d173230fc35b91d02e9724cfafa89fd4ef23673e2572df73a"
+        }
+      }
+    ],
+    "potionpeddler": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/potionpeddler.php": "dcad1f0d03c4d60fd5b63ba6a8b3e26e2dd77a12c232161edf456127baf6b063"
         }
       }
     ],
@@ -3383,6 +3403,16 @@
         "files": {
           "modules/lib/poveas.php": "8d277d663e8194ce2e28545314b438151c5a96f421fded05881920dd6a640715",
           "modules/poveas.php": "ecc85e0495513a6d631a2cebb7bc7deab21234331b9c722581f53f8324e5a48b"
+        }
+      }
+    ],
+    "powerbee": [
+      {
+        "version": "3.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/powerbee.php": "ab03f5b5e55136af9ecdec07df51bae95d0368678abb09170ec52741f687ffe2"
         }
       }
     ],
@@ -3454,6 +3484,16 @@
         }
       }
     ],
+    "punjistakes": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/punjistakes.php": "01c01ec39884ab4a6dd2455dcf8eb3226632792a800178768bb7b419a7912296"
+        }
+      }
+    ],
     "pvpimmunity": [
       {
         "version": "2.0.1",
@@ -3479,6 +3519,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/pvpquotes.php": "11601bb5fd564376989e40b0e9214c942477dafb9e7a60037ddf1b6fee08f461"
+        }
+      }
+    ],
+    "quicksand": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/quicksand.php": "955353dc47c33104a48c47e51c43ea0afbe49efde42a53871a532d064793bd01"
         }
       }
     ],
@@ -3533,6 +3583,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/ramiusaltar.php": "f7d0b59d0746b504e8da4720d5c3550f4a47afbe68b3f54c033049c51e10caa0"
+        }
+      }
+    ],
+    "randomencounter": [
+      {
+        "version": "1.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/randomencounter.php": "c8bf1d464e8ecb37a3215f68142b0673f51bd9b29c61d29edecfa3ffdde74397"
+        }
+      }
+    ],
+    "randop": [
+      {
+        "version": "1.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/randop.php": "bef9f50502e48426d98240257c571483c53821f7812fb92cb02d54d5b3fe76ac"
         }
       }
     ],
@@ -3615,6 +3685,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/restorespecialty.php": "009777b13e3ab19d5370617dc912f43fd2d8b2bcfd637a279ae828cc925d6dd4"
+        }
+      }
+    ],
+    "ridingaccident": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ridingaccident.php": "ef62aa469c12c1844370554df4f7dd3a07fd72cf7b2e3f7134e9da61cb094cd0"
+        }
+      }
+    ],
+    "rndbounty": [
+      {
+        "version": "2.0.1",
+        "commit": "6954aeb19820531b902f87bb4c2287a79849084f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rndbounty.php": "b73db4a4f2ac368ebe9a2168b96a56ff9807eda1a164778f48142cb578837297"
         }
       }
     ],
