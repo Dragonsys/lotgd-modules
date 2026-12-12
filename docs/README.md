@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1114)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1113)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1007,7 +1007,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [Team Samui](modules/samui.md) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
-| ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
+| ❌ | 🟡 | 🚧 | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
 | ❌ | 🔴 | ➖ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ➖ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
