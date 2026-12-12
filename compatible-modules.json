@@ -2354,6 +2354,16 @@
         }
       }
     ],
+    "haunted": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/haunted.php": "b9ed414bdafd1dae256feec17817b708b4aba92bbfdce41a51d2d99fce2fe6c0"
+        }
+      }
+    ],
     "hauntedhouse": [
       {
         "version": "1.0.1",
@@ -2789,6 +2799,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/lutze.php": "dd509edb6c9e5c84c2a9904fcca8b07478953407cbf3eeab18243d2c5a1e15cb"
+        }
+      }
+    ],
+    "madhatter": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/madhatter.php": "505dc4b931bdc6f33df55f691c2eeb6cf72d8c209ad5dfac614d049be4b510bd"
+        }
+      }
+    ],
+    "madmonk": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/madmonk.php": "06d210ad9af45a2680bb11efe62efaca991e3700487af2714bc1d8fe6545874c"
         }
       }
     ],
@@ -3976,6 +4006,16 @@
         }
       }
     ],
+    "smith": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/smith.php": "c5f3461f22eab33000dd1c0b6b6ba381f16bd9ff6dc0efd13b18638bdcaf3eb1"
+        }
+      }
+    ],
     "solar": [
       {
         "version": "2.0.1",
@@ -4040,6 +4080,27 @@
         }
       }
     ],
+    "spellingbee": [
+      {
+        "version": "4.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/spellingbee.php": "9fc67ee3592e9c801b2df3fa36b7d90158ef9c2a91d1d2fcb3622e532d50ac41",
+          "modules/spellingbee/spellingbee.php": "3c73b82c0e4eccf3f9a29bed00e444832c3f22fd206676c94d42de51fefa2511"
+        }
+      }
+    ],
+    "squashfairy": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/squashfairy.php": "12d346d8f5c62a459ba6242836c5af0c58fa7f80698108d88c0adc1b58244e51"
+        }
+      }
+    ],
     "staffrules": [
       {
         "version": "2.0.1",
@@ -4055,6 +4116,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/staffrules.php": "6dad167763bde4a76f30d5f473ae877877160ad42dcd9a70f07c110016b00233"
+        }
+      }
+    ],
+    "staggeringwarrior": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/staggeringwarrior.php": "fb9b62c4523798c1f7cf58a9ff2698b7486007d1d7defbfabb4e141000aaaf37"
         }
       }
     ],
@@ -4091,6 +4162,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/stonehenge.php": "cad70436136220bc05621230f769312fa60d948f83035a28483b42810b3cf478"
+        }
+      }
+    ],
+    "strangebox": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/strangebox.php": "660a3bb9106e3a5df21c1794107261ba8012bab650aefae9829f7e18db9f8fbd"
         }
       }
     ],
@@ -4513,6 +4594,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/vampirelord.php": "6c8cbb730a42ebf2f3a1d21fb8ca1ef57a9014b338583fb85ef4ad2195a4fc5a"
+        }
+      }
+    ],
+    "villain": [
+      {
+        "version": "2.0.1",
+        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/villain.php": "53b2a4f84ec50144610d72a25f76f11ef814f510c5d76f5521646e0814fd9354"
         }
       }
     ],
