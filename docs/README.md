@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1150)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1149)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -875,7 +875,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
-| ❌ | 🟡 | ❌ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
+| ❌ | 🟡 | 🚧 | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
 | ❌ | 🟢 | ➖ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. **Not planned:** An unfinished forest event template (in German) that was never completed. |
 | ❌ | 🟢 | ✅ | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |
