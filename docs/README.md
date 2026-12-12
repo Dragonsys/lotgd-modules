@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1136)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1135)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -960,7 +960,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
 | ❌ | 🟢 | ✅ | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
 | ❌ | 🟡 | 🚧 | [Potion Peddler](modules/potionpeddler.md) | A forest peddler who sells potions for gems that permanently raise (or lower) maximum hitpoints. Two rare potions appear on some days. |
-| ❌ | 🟡 | ❌ | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
+| ❌ | 🟡 | 🚧 | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
 | ❌ | 🔴 | ❌ | [Prancing Ninny](modules/ninny.md) | A forest event where the player meets a silly prancing man and can trip him (random reward or harm, one outcome is death) or let him be. |
 | ❌ | 🟡 | ❌ | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
