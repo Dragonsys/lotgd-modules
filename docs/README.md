@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1115)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1114)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -816,7 +816,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
-| ❌ | 🟡 | ❌ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
+| ❌ | 🟡 | 🚧 | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
 | ❌ | 🟡 | ✅ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
 | ❌ | 🟢 | ✅ | [Alter Mann im Wald](modules/strangeoldman.md) | A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward. |
