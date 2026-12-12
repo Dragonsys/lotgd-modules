@@ -1158,6 +1158,16 @@
         }
       }
     ],
+    "dragonattack": [
+      {
+        "version": "2.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dragonattack.php": "68fd0fea3e09333603b6e8742f723a8b582ce4e615b642ed3bf1135525d43577"
+        }
+      }
+    ],
     "dragonkills": [
       {
         "version": "1.0.1",
@@ -4433,6 +4443,16 @@
         }
       }
     ],
+    "toji": [
+      {
+        "version": "2.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/toji.php": "a6fa71b8b578309d1bcafeb3fa91958d5fadf4f3020970b984dadf16f0695ddd"
+        }
+      }
+    ],
     "topdonators": [
       {
         "version": "2.0.1",
@@ -4515,6 +4535,16 @@
         }
       }
     ],
+    "trogdor": [
+      {
+        "version": "2.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/trogdor.php": "94abc95f73be0fe235620ea63f17e01306a41b7abbf2a18009cef74053bbb102"
+        }
+      }
+    ],
     "turns": [
       {
         "version": "2.0.1",
@@ -4548,6 +4578,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/turnscap.php": "ef5eff79017979dc12bebd605ed9762565c0b6134b4d68d67675c51eb46ebbcb"
+        }
+      }
+    ],
+    "twowarriors": [
+      {
+        "version": "2.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/twowarriors.php": "a54bb9f13afe07e69f579976f285ba1ddd154e7926395522dfff44e064173726"
         }
       }
     ],
@@ -4594,6 +4634,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/vampirelord.php": "6c8cbb730a42ebf2f3a1d21fb8ca1ef57a9014b338583fb85ef4ad2195a4fc5a"
+        }
+      }
+    ],
+    "villageidiot": [
+      {
+        "version": "3.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/villageidiot.php": "2885293a8d14239b85dafc3871f848d87be32bb7741a0c1a5b2350741c45fb90"
         }
       }
     ],
@@ -4753,6 +4803,16 @@
         }
       }
     ],
+    "whitesod": [
+      {
+        "version": "4.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/whitesod.php": "ac69040252a54f93ac6b81e1558258b675f46f2d56493e0e2727e786d6b45d1d"
+        }
+      }
+    ],
     "wishingwell": [
       {
         "version": "2.0.1",
@@ -4786,6 +4846,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/woodenhorse.php": "1027e6378ca02a49129bac8fd841377f4dce4776ee5414905169ae930930986c"
+        }
+      }
+    ],
+    "zork": [
+      {
+        "version": "2.0.1",
+        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/zork.php": "6b6b354336f1c46f801341b6429bb827d02da4a1bf0f4e073f085418c33a93f4"
         }
       }
     ]
