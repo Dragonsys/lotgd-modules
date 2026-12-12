@@ -23,10 +23,13 @@ versions newest first.
     python3 scripts/build-compatible-modules.py --previous old.json   # also keep the versions in old.json
 
 The checkout must be clean, so the commit named in each new entry is the code that was hashed. Run it on master right
-after the merge that changed the modules, and commit only compatible-modules.json on top.
+after the merge that changed the modules, and commit only compatible-modules.json and compatible-modules.json.sig on
+top. Each time it writes the list it signs it (scripts/sign-compatible-modules.py), so it needs the signing key; without
+the key it stops before writing anything.
 """
 import argparse
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -137,6 +140,13 @@ def render(merged):
     return json.dumps({'format': FORMAT, 'modules': merged}, indent=2, ensure_ascii=False) + '\n'
 
 
+def signer():
+    spec = importlib.util.spec_from_file_location('sign_compatible_modules', ROOT / 'scripts' / 'sign-compatible-modules.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--check', action='store_true',
@@ -153,6 +163,10 @@ def main():
             raise SystemExit(f'{OUTPUT.name} is out of date for: ' + ', '.join(problems))
         print(f'{OUTPUT.name} matches the checkout: {len(modules)} modules')
         return
+    sign = signer()
+    if not sign.key_path().is_file():
+        raise SystemExit(f'No signing key at {sign.key_path()} (set LOTGD_MODULES_SIGNING_KEY to its file): '
+                         f'{OUTPUT.name} not written, so it is never published unsigned')
     previous = current
     if args.previous:
         for module, entries in load(args.previous).items():
@@ -162,6 +176,7 @@ def main():
     validate(merged)
     OUTPUT.write_text(render(merged), encoding='utf-8', newline='\n')
     print(f'Wrote {OUTPUT.name}: {len(merged)} modules, {sum(map(len, merged.values()))} versions, at {commit}')
+    sign.sign()
 
 
 if __name__ == '__main__':

@@ -35,6 +35,8 @@ jobs:
           out=$(git ls-files -z 'converted/*.php' | xargs -0 -n1 php -d error_reporting=-1 -d display_errors=1 -l 2>&1 | grep -v '^No syntax errors detected in ' || true)
           if [ -n "$out" ]; then echo "$out"; exit 1; fi
           echo "$(git ls-files 'converted/*.php' | wc -l) files: no syntax errors or deprecations"
+      - name: The compatible list's signature verifies against the public key games ship
+        run: python3 scripts/sign-compatible-modules.py --verify
   rules:
     name: Conversion rules and docs counts
     runs-on: ubuntu-24.04
