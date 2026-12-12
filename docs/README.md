@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (10)
+- ✅ **Converted** (302)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1148)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -692,7 +692,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Die Hoehle (Waldspecial) (The Cave, forest special)](modules/elis_special_hoehle.md) | German forest special: the player finds a hollow in a rock, which is either a small treasure or a hidden cave with an altar of gold and rings where greed is often fatal. |
-| ❌ | 🟡 | 🚧 | [Forestfindmount](modules/elis_forestfindmount.md) | Forest special in which a player without a mount sees a young wild animal (a random entry from the mounts table) and can try to catch it with a rope. |
+| ❌ | 🟡 | ✅ | [Forestfindmount](modules/elis_forestfindmount.md) | Forest special in which a player without a mount sees a young wild animal (a random entry from the mounts table) and can try to catch it with a rope. |
 | ❌ | 🟡 | ❌ | [Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)](modules/elis_fightspec.md) | Framework (German) that makes each player pick a "fighting specialization" (e.g. |
 | ❌ | 🟢 | ✅ | [Seltene Rüstungen (Rare Armours)](modules/elis_rarearmors.md) | On random "rare days" (default 1 in 20), Pegasus's armour shop sells a much stronger set of armors: every item gets defense 16–30 instead of 1–15, at high prices. |
 | ❌ | 🟢 | ✅ | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
@@ -808,7 +808,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Alien Encounter](modules/alienencounter.md) | A comic forest event: two small green aliens beam down. |
+| ❌ | 🟡 | ✅ | [Alien Encounter](modules/alienencounter.md) | A comic forest event: two small green aliens beam down. |
 | ❌ | 🔴 | ❌ | [Hidden Chest](modules/hiddenchest.md) | A forest event that gives the player a private chest in the woods for storing gold and gems that survives dragon kills (with a chance to forget it). |
 
 ## Forest Specials
@@ -818,7 +818,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
 | ❌ | 🟡 | ❌ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
-| ❌ | 🟡 | 🚧 | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
+| ❌ | 🟡 | ✅ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
 | ❌ | 🟢 | ✅ | [Alter Mann im Wald](modules/strangeoldman.md) | A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward. |
 | ❌ | 🟢 | ✅ | [Annoying Kid](modules/annoyingkid.md) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. |
 | ❌ | 🔴 | ❌ | [Anti-Acronymist Movement](modules/antiacronym.md) | A humorous forest event: a mob of scholars is about to launch a chat-speak (or leet-speak) user into the sky on a giant firework. |
@@ -838,7 +838,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Book of Death](modules/bookofdeath.md) | A gamble event in the forest and on travel: a skin-bound "Book of Death" that either kills the reader outright or, after costing forest fights, grants a reward. With the alignment module, reading it makes you more evil and trying to burn it makes you more good (and dead). |
 | ❌ | 🟢 | ✅ | [Brambles](modules/brambles.md) | A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights. |
 | ❌ | 🔴 | ❌ | [Bridge of Death](modules/bridge.md) | A Monty Python and the Holy Grail spoof: the bridgekeeper asks three questions. |
-| ❌ | 🟡 | 🚧 | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
+| ❌ | 🟡 | ✅ | [Brothers in Arms](modules/brother.md) | Forest event where an old wandering warrior challenges the player to chess. |
 | ❌ | 🟢 | ✅ | [Bubble](modules/bubble.md) | A mostly harmful forest event based on the "bubbles of evil" from the Wheel of Time books. |
 | ❌ | 🟢 | ✅ | [Butter Cup](modules/buttercup.md) | A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight. |
 | ❌ | 🔴 | ❌ | [Cave of Mystery](modules/mysterycave.md) | A once-per-day forest event where the player can enter a cave and get one of ten random outcomes, from a free new day or gems to losing all gold and turns. |
@@ -863,19 +863,19 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Dragon Queen](modules/dragonqueen.md) | A multi-step forest event in which the player explores a cavern looking for the Dragon Queen. |
 | ❌ | ⚪ | ➖ | [Dragon Reject](modules/dragonreject.md) | A forest event that gives the player a short-sighted "Dragon Reject" companion, which adds a limited-use special attack to the fight menu. **Incompatible:** Its purpose is a fight-menu special attack; core fights never show or accept module abilities. |
 | ❌ | 🟢 | ✅ | [Dragon Tracks](modules/dragontracks.md) | A one-screen flavour event: the player finds fresh dragon tracks in the forest and fails to follow them. |
-| ❌ | 🟡 | 🚧 | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
-| ❌ | 🟡 | 🚧 | [Druid](modules/druid.md) | Forest special where an old druid offers a bowl of broth. |
-| ❌ | 🟡 | 🚧 | [Duel of Honor](modules/duelofhonor.md) | A forest event where an offended young nobleman challenges the player to a duel. |
-| ❌ | 🟡 | 🚧 | [Dwarf Pak](modules/dwarfpak.md) | Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. |
+| ❌ | 🟡 | ✅ | [Drowning Villager](modules/drowning.md) | A forest event where the player can rescue or ignore a drowning villager. |
+| ❌ | 🟡 | ✅ | [Druid](modules/druid.md) | Forest special where an old druid offers a bowl of broth. |
+| ❌ | 🟡 | ✅ | [Duel of Honor](modules/duelofhonor.md) | A forest event where an offended young nobleman challenges the player to a duel. |
+| ❌ | 🟡 | ✅ | [Dwarf Pak](modules/dwarfpak.md) | Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. |
 | ❌ | 🔴 | ❌ | [Dwarven Fight](modules/dwarvenfight.md) | A forest event around a dwarven patrol. |
 | ❌ | 🟢 | ✅ | [Ear Scoop](modules/earscoop.md) | A forest special based on a Chinese fairy tale: a poor old woman offers to sell her silver ear scoop for 10 gems. |
 | ❌ | 🟢 | ✅ | [Elessas Waterfall](modules/elessasfall.md) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | ✅ | [Ent Grove](modules/entwoods.md) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
 | ❌ | 🟡 | ➖ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters (Jiraiya and his toad summons). |
-| ❌ | 🟡 | 🚧 | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
+| ❌ | 🟡 | ✅ | [Exhausted Traveller](modules/extrav.md) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
-| ❌ | 🟡 | 🚧 | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
+| ❌ | 🟡 | ✅ | [Ferryman](modules/ferryman.md) | Forest special where a hooded ferryman offers to take the player across a river. |
 | ❌ | 🟢 | ➖ | [Fight vs Dosetsu](modules/dosetsu.md) | An unfinished German forest special template: the sword master Dosetsu can be listened to (experience) or fought. **Not planned:** An unfinished forest event template (in German) that was never completed. |
 | ❌ | 🟢 | ✅ | [Find Donation Points](modules/finddp.md) | A one-screen forest/travel event in which the player simply finds donation (Lodge) points. |
 | ✅ | — | ✅ | [Find Gems](modules/findgem.md) | Simplest possible special event: the player finds one gem. |

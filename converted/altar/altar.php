@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function altar_getmoduleinfo(){
         $info = array(
                 "name"=>"Altar",
-                "version"=>"3.0",
+                "version"=>"3.0.1",
                 "author"=>"Unknown; converted for vers. 1.x.x and modified by ShadowRaven<br>Converted by Eric Baugh",
                 "category"=>"Forest Specials",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/altar/altar.zip",
 
         "settings"=>array(
 

@@ -46,9 +46,9 @@ function ferryman_getmoduleinfo() {
 	$info = array(
 		"name"=>"Ferryman",
 		"author"=>"Ben Wong, based on a concept by Ken Stephens<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ferryman/ferryman.zip",
 		"settings"=>array(
 			"Ferryman Settings,title",
 			"ferrycost"=>"Cost in gold of passage on the ferry,int|25",

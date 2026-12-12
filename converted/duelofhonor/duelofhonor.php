@@ -12,10 +12,10 @@ Translation compatible.
 function duelofhonor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Duel of Honor",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/duelofhonor/duelofhonor.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(
 			"Duel of Honor - Main,title",

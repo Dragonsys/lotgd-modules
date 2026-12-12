@@ -13,7 +13,8 @@ function elis_forestfindmount_getmoduleinfo()
     "name"=>"Forestfindmount",
     "category"=>"Eliwoods Module",
     "author"=>"`QEliwood`0<br>Converted by Eric Baugh",
-    "version"=>"2.0",
+    "version"=>"2.0.1",
+    "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/elis_forestfindmount/elis_forestfindmount.zip",
     "settings"=>array(
       "Forestfindmount,title",
       "catchchance"=>"Chance to catch the mount (Second argument in function e_rand),range,10,100,1|25",

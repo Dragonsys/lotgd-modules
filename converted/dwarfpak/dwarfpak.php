@@ -10,10 +10,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dwarfpak_getmoduleinfo(){
 	$info = array(
 		"name"=>"Dwarf Pak",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dwarfpak/dwarfpak.zip",
 		"settings"=>array(
 			"Dwarf Pak - Settings,title",
 			"turnset"=>"How many turns to gain or lose?,range,1,10,1|1",

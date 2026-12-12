@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function brother_getmoduleinfo(){
 	$info = array(
 		"name"=>"Brothers in Arms",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/brother/brother.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"A small Forest Event in which a player will battle against an Old Warrior in a game of Chess.",
 		"settings"=>array(

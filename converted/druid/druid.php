@@ -18,10 +18,10 @@ function druid_getmoduleinfo()
 {
 	$info = array (
 		"name" => "Druid",
-		"version" => "2.0",
+		"version" => "2.0.1",
 		"author" => "Strider and Talisman of Legendgard / Dragonprime<br>Converted by Eric Baugh",
 		"category" => "Forest Specials",
-		"download" =>"",
+		"download" =>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/druid/druid.zip",
 		"settings"=>array(
 			"Druid Forest Event Settings,title",
 			"carrydk"=>"Do max hitpoints gained carry across DKs?,bool|0",

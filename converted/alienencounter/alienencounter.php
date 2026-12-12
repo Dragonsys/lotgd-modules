@@ -14,10 +14,10 @@ require_once("lib/villagenav.php");
 function alienencounter_getmoduleinfo(){
     $info = array(
         "name"=>"Alien Encounter",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Eth<br>Converted by Eric Baugh",
         "category"=>"Forest Events",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/alienencounter/alienencounter.zip",
         "vertxtloc"=>"http://dragonprime.net/users/Eth/",
         "settings"=>array(
             "Alien Encounter - Main Settings,title",

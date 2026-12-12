@@ -5,9 +5,9 @@ function extrav_getmoduleinfo(){
 	$info = array(
 		"name"=>"Exhausted Traveller",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extrav/extrav.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows for a user to be able to trade their mount upon meeting the person. Yet, the mount is covered until a player leaves or trades, so it is entirely random.",
 			"settings"=>array(

@@ -1,8 +1,8 @@
 # Dwarf Pak
 
-`dwarfpak.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** Robert
+`dwarfpak.php` · **Category:** Forest Specials · **Version:** 3.0.1 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Seven small forest events about dwarves (or whoever the `nameset` setting names), shown in a fixed rotation: each time
@@ -14,10 +14,13 @@ With the Alignment Core module some outcomes depend on, and change, the player's
 The Alignment Core (`alignment`) is optional. Without it the player is treated as evil in the events that ask.
 
 1. Copy `dwarfpak.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'dwarfpak'` to `resurrection_bundled_modules()` and
-   `'dwarfpak' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dwarfpak` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'dwarfpak'` to `resurrection_bundled_modules()` and
+   `'dwarfpak' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -32,6 +35,7 @@ The Alignment Core (`alignment`) is optional. Without it the player is treated a
 
 ## Changes from the original
 - Version raised from 2.0 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dwarfpak/dwarfpak.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard; removed the closing `?>`.
 - Removed the stray `</a>` from the author.
 - The note "The name setting can be whoever, dwarf is default" had a comma, which split it into a label and an
