@@ -14,10 +14,10 @@ function randomencounter_getmoduleinfo()
 	$info = array(
 		"name"=>"Random Encounter",
 		"description"=>"Random encounter with somebody sleeping in the fields. You swap weapons in a scuffle.",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Chris Vorndran`2, modified by `@MarcTheSlayer`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/randomencounter/randomencounter.zip",
 		// Added in the conversion; the default (0) keeps the original's behaviour: any sleeping player.
 		"settings"=>array(
 			"Random Encounter Settings,title",

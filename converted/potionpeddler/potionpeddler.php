@@ -9,9 +9,9 @@ function potionpeddler_getmoduleinfo() {
 	$info = array(
 		"name"=>"Potion Peddler",
 		"author"=>"`2Oliver Brendel, text by `4Gyururu`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/potionpeddler/potionpeddler.zip",
 		"settings"=>array(
 			"The Potion Peddler - Preferences, title",
 			"available_glowing"=>"Is the glowing potion here today?,bool|1",

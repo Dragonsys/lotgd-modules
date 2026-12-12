@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function ridingaccident_getmoduleinfo(){
 	$info = array(
 		"name"=>"Riding Accident 1.1",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Fliquid<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ridingaccident/ridingaccident.zip",
 		// Added in the conversion; the default (25, the registered forest chance) keeps the original's behaviour.
 		"settings"=>array(
 			"Riding Accident Settings,title",

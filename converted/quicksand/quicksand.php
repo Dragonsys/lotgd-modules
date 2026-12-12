@@ -13,10 +13,10 @@ require_once("lib/http.php");
 function quicksand_getmoduleinfo(){
     $info = array(
         "name"=>"Quicksand",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Forest Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quicksand/quicksand.zip",
         "settings"=>array(
             "Quicksand - Settings,title",
 			"dkprot"=>"Protect users under this many DKs,int|0",

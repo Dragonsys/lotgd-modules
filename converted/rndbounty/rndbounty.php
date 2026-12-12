@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rndbounty_getmoduleinfo(){
 	$info = array(
 		"name"=>"Random Bounty",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rndbounty/rndbounty.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		// No "requires" entry: the bounty table is Dag Durnick's (dag, bundled with Resurrection). While dag is not
 		// active the collect-events hook keeps this event from being drawn, and the event itself does nothing.

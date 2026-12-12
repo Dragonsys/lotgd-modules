@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function powerbee_getmoduleinfo(){
 	$info = array(
 		"name"=>"Power Bee",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"Fliquid<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/powerbee/powerbee.zip",
 		"settings"=>array(
 			"Power Bee Event Settings,title",
 			"minhitpoints"=>"Minimum hitpoints increase,range,1,5,1|1",

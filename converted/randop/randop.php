@@ -5,9 +5,9 @@ function randop_getmoduleinfo(){
 	$info = array(
 		"name"=>"Random Doppleganger",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/randop/randop.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Player can encounter a doppelganger of another player, and get their weaponname switched.",
 		);

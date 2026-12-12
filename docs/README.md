@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (312)
-- 🚧 **Converted - Not Tested** (9)
+- ✅ **Converted** (321)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1129)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -957,27 +957,27 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Oli der Tanzbär (Oli the Dancing Bear)](modules/olibear.md) | A German-language forest event: a small circus woman asks the player to liven up her lazy dancing bear. |
 | ❌ | 🔴 | ❌ | [Pinata](modules/pinata.md) | A green-dragon pinata the player can swat for a random reward or mishap. |
 | ❌ | 🟢 | ✅ | [Pit Of Doom?](modules/pitofdoom.md) | Forest event where the player falls into a spiked pit: usually they land on a corpse and may loot it, sometimes they die. |
-| ❌ | 🟡 | 🚧 | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
+| ❌ | 🟡 | ✅ | [Poked](modules/poked.md) | Small forest event where someone pokes the player and runs off. |
 | ❌ | 🟢 | ✅ | [Pool of Water](modules/pool.md) | Tiny forest event: a clear pool; drinking from it gives a small bonus. |
-| ❌ | 🟡 | 🚧 | [Potion Peddler](modules/potionpeddler.md) | A forest peddler who sells potions for gems that permanently raise (or lower) maximum hitpoints. Two rare potions appear on some days. |
-| ❌ | 🟡 | 🚧 | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
+| ❌ | 🟡 | ✅ | [Potion Peddler](modules/potionpeddler.md) | A forest peddler who sells potions for gems that permanently raise (or lower) maximum hitpoints. Two rare potions appear on some days. |
+| ❌ | 🟡 | ✅ | [Power Bee](modules/powerbee.md) | A tiny random event: a bee stings the player and temporarily raises their current hit points. |
 | ❌ | 🔴 | ❌ | [Prancing Ninny](modules/ninny.md) | A forest event where the player meets a silly prancing man and can trip him (random reward or harm, one outcome is death) or let him be. |
-| ❌ | 🟡 | 🚧 | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
+| ❌ | 🟡 | ✅ | [Punji Stakes](modules/punjistakes.md) | A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. |
 | ❌ | 🔴 | ❌ | [Pvps to forest fights](modules/pvpstoforest.md) | A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights. |
-| ❌ | 🟡 | 🚧 | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
+| ❌ | 🟡 | ✅ | [Quicksand](modules/quicksand.md) | A forest hazard: the player falls into quicksand, loses forest fights while struggling, and is always rescued with 1 hit point left. |
 | ❌ | 🟢 | ✅ | [Rabbit Hole](modules/rabbithole.md) | A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one. |
 | ❌ | 🟢 | ✅ | [Rabid Werewolf](modules/rabidwerewolf.md) | A forest fight event against a rabid werewolf. |
 | ❌ | 🔴 | ❌ | [Rainbow Quest - Hunt for Gold](modules/rainbowquest.md) | A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). |
-| ❌ | 🟡 | 🚧 | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
-| ❌ | 🟡 | 🚧 | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
-| ❌ | 🟡 | 🚧 | [Random Encounter](modules/randomencounter.md) | A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. |
+| ❌ | 🟡 | ✅ | [Random Bounty](modules/rndbounty.md) | A forest event where "the authorities" place a random bounty on the player, which other players can then collect through Dag Durnick's bounty system. |
+| ❌ | 🟡 | ✅ | [Random Doppleganger](modules/randop.md) | A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. |
+| ❌ | 🟡 | ✅ | [Random Encounter](modules/randomencounter.md) | A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. |
 | ❌ | 🟢 | ✅ | [Random Events](modules/rvent.md) | A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral. |
 | ❌ | 🟢 | ✅ | [Random Forest Healer](modules/forestheal.md) | A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away. |
 | ❌ | 🟢 | ✅ | [Raven Swoop](modules/ravenswoop.md) | A short, always-negative forest event: a raven swoops at the player with one of four small penalties. |
 | ❌ | 🟢 | ✅ | [Realm Flavor](modules/realmflavor.md) | A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). |
 | ❌ | 🔴 | ❌ | [Riddling Gnome](modules/riddles.md) | A forest event where a gnome asks a riddle from a database of 157 classic riddles. |
 | ❌ | 🔴 | ➖ | [Riddling Gnome (Evil Riddles)](modules/evilriddles.md) | A harsher copy of the core Riddling Gnome (`riddles`) forest special: a correct answer usually pays 10 gems, a wrong answer kills the player. **Not planned:** A harsher copy of `riddles` that cannot be installed as shipped (wrong file name and include) and clashes with it. |
-| ❌ | 🟡 | 🚧 | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
+| ❌ | 🟡 | ✅ | [Riding Accident 1.1](modules/ridingaccident.md) | A harsh forest/travel event: a player with a mount loses it permanently; a player without one finds a gem. |
 | ❌ | 🔴 | ❌ | [River Sword](modules/riversword.md) | A forest event, available on days when someone has killed the dragon, where the player spots a sword in a river and trades their weapon for a "River Sword" that is a little better or a little worse. |
 | ❌ | 🟡 | ❌ | [Robin Hood and his band of Merry Men](modules/robinhood.md) | A forest event where Robin Hood demands the gold of wealthier players and gives it to players with empty bank accounts. |
 | ❌ | 🔴 | ❌ | [Ruin World 1: Advanced Weapons Shop](modules/ruinworld1.md) | A forest special (also reachable from the Lost Ruins module) that drops the player into a modern gun shop. |
