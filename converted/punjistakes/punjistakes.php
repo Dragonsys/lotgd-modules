@@ -34,7 +34,7 @@ function punjistakes_runevent($type,$link) {
 	$from = $link;
 	$op = httpget('op');
 	$session['user']['specialinc'] = "module:punjistakes";
-	$rand = rand(1,6);
+	$rand = e_rand(1, 6);
 	if($rand == 1){
 		output("`2As you travel though the forest you suddenly feel a sharp pain in the chest`n`n");
 		output("As you look down you relise you have been trapped in an old Punji stake trap");
@@ -63,7 +63,7 @@ function punjistakes_runevent($type,$link) {
 		output("`2As you travel though the forest you suddenly feel a sharp pain in the chest`n`n");
 		output("As you look down you relise you have been trapped in an old Punji stake trap");
 		$hp = (int)$session['user']['hitpoints'];
-		$amt = rand(1,max(1,$hp));
+		$amt = e_rand(1, max(1, $hp));
 		// The stakes miss the heart: the player keeps at least 1 hitpoint (1.1.2 could leave them alive at 0).
 		if ($amt >= $hp) $amt = max(0,$hp-1);
 		output("`n`%Luckly it misses your heart and other important parts of your body.`n");

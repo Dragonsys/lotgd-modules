@@ -24,7 +24,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
-- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/punjistakes/punjistakes.zip>). Nothing else changed from the tested 2.0.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/punjistakes/punjistakes.zip>), and the trap's two rolls use the game's `e_rand()` instead of PHP's `rand()` (same ranges and odds). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **The death.** It is the event's own death, as in the original and as the bundled Glowing Stream event kills:
   `alive` off, hitpoints 0, all gold on hand lost, 10% experience lost, a "Daily News" link (which takes the dead
