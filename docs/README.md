@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (292)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1157)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1156)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -818,7 +818,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
 | ❌ | 🟡 | ❌ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
-| ❌ | 🟡 | ❌ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
+| ❌ | 🟡 | 🚧 | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
 | ❌ | 🟢 | ✅ | [Alter Mann im Wald](modules/strangeoldman.md) | A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward. |
 | ❌ | 🟢 | ✅ | [Annoying Kid](modules/annoyingkid.md) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. |
 | ❌ | 🔴 | ❌ | [Anti-Acronymist Movement](modules/antiacronym.md) | A humorous forest event: a mob of scholars is about to launch a chat-speak (or leet-speak) user into the sky on a giant firework. |
