@@ -5,9 +5,9 @@ function trogdor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Trogdor the Burninator",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trogdor/trogdor.zip",
 		"prefs"=>array(
 			"Trogdor the Burninator Prefs,title",
 				"burn"=>"How many times has this player been Burninated?,int|0",

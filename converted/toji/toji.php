@@ -3,9 +3,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function toji_getmoduleinfo(){
 	$info = array(
 		"name"=>"Toji, the Breathless Trooper",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Jasper Croft<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/toji/toji.zip",
 		"category"=>"Forest Specials",
 		"settings"=>array(
 			"Toji the Breathless Trooper Settings,title",

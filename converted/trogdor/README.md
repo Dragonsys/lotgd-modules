@@ -1,8 +1,8 @@
 # Trogdor the Burninator
 
-`trogdor.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Chris Vorndran
+`trogdor.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A joke forest event (a nod to Homestar Runner's Trogdor): the player finds a shimmering light in a clearing and can
@@ -12,10 +12,13 @@ count goes up and a news line is posted), otherwise it is his birthday and he gi
 
 ## Installing on Resurrection
 1. Copy `trogdor.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'trogdor'` to `resurrection_bundled_modules()` and
-   `'trogdor' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `trogdor` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'trogdor'` to `resurrection_bundled_modules()` and
+   `'trogdor' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None.
@@ -26,6 +29,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trogdor/trogdor.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **The death** is the event's own, as the bundled Glowing Stream event kills: `alive` off, hitpoints 0, the event
   ended and a news line. As in the original, no gold or experience is lost (the joke text is kept). The original's

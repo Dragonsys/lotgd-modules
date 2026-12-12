@@ -1,8 +1,8 @@
 # Zork
 
-`zork.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Deadmouse with help from DaveS
+`zork.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Deadmouse with help from DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A once-per-day forest event parodying the Zork text adventure. In the growing dark the player must make three right
@@ -13,10 +13,13 @@ death overlord. The text blames a random other player for locking him in.
 
 ## Installing on Resurrection
 1. Copy `zork.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'zork'` to `resurrection_bundled_modules()` and
-   `'zork' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `zork` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'zork'` to `resurrection_bundled_modules()` and
+   `'zork' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -43,6 +46,7 @@ death overlord. The text blames a random other player for locking him in.
 
 ## Changes from the original
 - Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/zork/zork.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - Removed the colour codes from the author (it is shown escaped).
 - The file was saved in Windows-1252; it is now UTF-8 (the "Red Bull™" sign was a single 1252 byte, which would have

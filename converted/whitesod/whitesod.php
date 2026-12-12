@@ -18,10 +18,10 @@ Now it's here in Monster form!!!
 function whitesod_getmoduleinfo(){
 	$info = array(
 		"name"=>"White Screen of Death",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/whitesod/whitesod.zip",
 		"vertxtloc"=>"",
 		"settings"=>array(
 			"forestf"=>"one in x chance to lose a turn during the attack:,int|8",

@@ -23,11 +23,11 @@ The user also may have to fight A Grue, depending on choices made durring the ev
 function zork_getmoduleinfo(){
     $info = array(
         "name"=>"Zork",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Deadmouse with help from DaveS<br>Converted by Eric Baugh",
         "description"=>"Get out alive!",
         "category"=>"Forest Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/zork/zork.zip",
         "settings"=>array(
             "Zork - Settings,title",
             "The reward is one of the 4 following results,note",

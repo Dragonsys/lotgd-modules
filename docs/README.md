@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (330)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (337)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1113)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -816,7 +816,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
-| ❌ | 🟡 | 🚧 | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
+| ❌ | 🟡 | ✅ | [Adventures of 2 Warriors](modules/twowarriors.md) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
 | ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
 | ❌ | 🟡 | ✅ | [Altar](modules/altar.md) | A forest event with an altar holding six items. |
 | ❌ | 🟢 | ✅ | [Alter Mann im Wald](modules/strangeoldman.md) | A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward. |
@@ -1007,7 +1007,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [Team Samui](modules/samui.md) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) | A forest event with a freshly killed animal by the trail. |
-| ❌ | 🟡 | 🚧 | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
+| ❌ | 🟡 | ✅ | [The Dragon Attacks](modules/dragonattack.md) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
 | ❌ | 🔴 | ➖ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ➖ | [The Flu](modules/theflu.md) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
@@ -1023,16 +1023,16 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [The Wandering Holy Man](modules/wanderingholyman.md) | A forest event where an old holy man asks for donations for an orphan school. |
 | ❌ | 🔴 | ❌ | [The Wedgie Man!](modules/wedgieman.md) | A joke forest event in which a bully, the "Wedgie Man", pranks the player. Outcomes are meant to depend on attribute checks (dexterity, constitution, intelligence, strength), but a bug makes every check fail. |
 | ❌ | 🟢 | ✅ | [Thunder Storm](modules/thunderstorm.md) | A forest event where the player is caught in a storm and may catch a cold or the flu, costing forest fights on the following days. |
-| ❌ | 🟡 | 🚧 | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
+| ❌ | 🟡 | ✅ | [Toji, the Breathless Trooper](modules/toji.md) | A forest event where the player finds a dead trooper and can search his body for a random reward (gold, experience, a turn, or permanent attack/defense) or a penalty (damaged weapon/armor). |
 | ❌ | 🟢 | ✅ | [Travelers](modules/travelers.md) | A short forest event: the player shares a drink at a stream with another traveler and gains 1 charm. |
 | ❌ | 🔴 | ❌ | [Treasure Chest](modules/treasure.md) | Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it. |
-| ❌ | 🟡 | 🚧 | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
+| ❌ | 🟡 | ✅ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🟢 | ➖ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
 | ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🔴 | ❌ | [Vampire Lord's Bride](modules/vampirelord_bride.md) | A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names). |
-| ❌ | 🟡 | 🚧 | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
+| ❌ | 🟡 | ✅ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
 | ❌ | 🟢 | ✅ | [Violet Pond](modules/violetpond.md) | A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm. |
 | ❌ | 🟢 | ✅ | [Wannabe Knight 1](modules/wannabe1.md) | A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience. |
 | ❌ | 🟢 | ✅ | [Wannabe Knight II](modules/wannabe2.md) | A forest event where the player fends off a Wannabe Knight (gaining 2% experience) and can chase him for a random result, from more experience or gold to death. |
@@ -1041,11 +1041,11 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Weapons based on alignment](modules/alignmentbasedweapon.md) | A forest/travel event with a sword in a stone that only a player of the matching alignment and demeanor can draw. Winning a fight against a ghostly monk gives a strong permanent weapon (until the next dragon kill), and a garden shrine lets the owner meditate on it for a daily combat buff. |
 | ❌ | 🟢 | ✅ | [Weather Plus](modules/weatherplus.md) | A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. |
 | ❌ | 🟢 | ✅ | [Well of Enutorf](modules/wellenutorf.md) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. |
-| ❌ | 🟡 | 🚧 | [White Screen of Death](modules/whitesod.md) | A joke forest encounter: the "White Screen of Death" (a nod to blank-page server errors) attacks as a monster matched to the player's stats and may steal forest turns during the fight. |
+| ❌ | 🟡 | ✅ | [White Screen of Death](modules/whitesod.md) | A joke forest encounter: the "White Screen of Death" (a nod to blank-page server errors) attacks as a monster matched to the player's stats and may steal forest turns during the fight. |
 | ❌ | 🟢 | ✅ | [Wishingwell](modules/wishingwell.md) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. |
 | ❌ | 🔴 | ❌ | [Witches Garden](modules/witchgarden.md) | Forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. |
 | ❌ | 🔴 | ❌ | [Zombie Outbreak](modules/zombie.md) | A zombie infection: infected players get a weakening debuff and the title "Zombie", can pass it on to anyone who beats them in PvP, and can buy a cure from a figure at the gypsy. The forest event that starts the outbreak is installed with chance 0, so an admin must change it to start one. |
-| ❌ | 🟡 | 🚧 | [Zork](modules/zork.md) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
+| ❌ | 🟡 | ✅ | [Zork](modules/zork.md) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
 
 ## Forest Specials - Holiday
 

@@ -1,8 +1,8 @@
 # Toji, the Breathless Trooper
 
-`toji.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Jasper Croft
+`toji.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Jasper Croft
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A forest event: the player follows the smell of blood to a dead trooper, Toji, and can search his body or walk away.
@@ -13,10 +13,13 @@ or no limit).
 
 ## Installing on Resurrection
 1. Copy `toji.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'toji'` to `resurrection_bundled_modules()` and
-   `'toji' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `toji` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'toji'` to `resurrection_bundled_modules()` and
+   `'toji' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -34,6 +37,7 @@ or no limit).
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/toji/toji.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - Removed the colour code from the author (it is shown escaped).
 - **`limit` now defaults to 1 (once per day).** With the original default 2 (no limit) and chance 100, players could

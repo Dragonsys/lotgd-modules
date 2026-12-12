@@ -7,10 +7,10 @@ function twowarriors_getmoduleinfo(){
 	$info = array(
 		"name"=>"Adventures of 2 Warriors",
 		"author"=>"Kyle Spence (Ignatus)<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest Specials",
 		"description"=>"Find an old house to recount the adventures of Two Warriors",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/twowarriors/twowarriors.zip",
 		"settings"=>array(
 			"Adventures of The Two Warriors,title",
 			// The defaults were the names of the author's friends; any two names may be set here.

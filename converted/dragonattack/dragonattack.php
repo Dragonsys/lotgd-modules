@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dragonattack_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Dragon Attacks",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dragonattack/dragonattack.zip",
 		"settings"=>array(
 			"Dragon Attack Settings,title",
 			"daysfree"=>"Days until player is a potential victim,int|2",

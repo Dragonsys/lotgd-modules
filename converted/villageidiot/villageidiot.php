@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function villageidiot_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village Idiot Pak",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"Robert<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/villageidiot/villageidiot.zip",
 		"settings"=>array(
 			"Village Idiot Pak - Settings,title",
 			"turnlose"=>"How many turns to lose?,range,1,10,1|1",
