@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (321)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1125)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1124)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -998,7 +998,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [St. Patrick's Day Leprechaun](modules/stpatsday.md) | A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. |
 | ❌ | 🟡 | 🚧 | [Staggering Warrior](modules/staggeringwarrior.md) | A forest event in which a struggling figure turns out to be a reanimated skeleton. |
 | ❌ | 🟢 | ✅ | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
-| ❌ | 🟡 | ❌ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
+| ❌ | 🟡 | 🚧 | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
 | ❌ | 🔴 | ❌ | [Strigoi Tower](modules/strigoitower.md) | A multi-visit forest quest (at least six visits, one per game day) through a vampire's tower: find a stake, fight an Obliviax, search the library and bedroom for keys and clues, clear the bats, and finally kill Strigoi the Vampire for gold, gems, experience and a bio title. |
 | ❌ | 🟢 | ✅ | [Stuck Dwarf](modules/stuckdwarf.md) | A tiny forest event: a dwarf hangs upside down in a snare and the player shakes gold out of him. Always a flat gold gain, no choices. |
 | ❌ | 🟢 | ✅ | [Stumble](modules/stumble.md) | A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive. |
