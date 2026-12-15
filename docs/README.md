@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (347)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1098)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1097)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2630,7 +2630,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
 | ❌ | 🟢 | ➖ | [Menos](modules/menos.md) | A flavour village event where a cultist praises "Menos Grande". A server-wide counter of sightings slowly darkens the description of the Wind Country village and drains hitpoints there. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event tied to that server's Wind Country village. |
 | ❌ | 🔴 | ❌ | [Needy Beggar](modules/beggar.md) | A village event with an old beggar who asks for a coin. |
-| ❌ | 🟡 | ❌ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
+| ❌ | 🟡 | 🚧 | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
 | ❌ | 🟡 | ❌ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
 | ❌ | 🟡 | ❌ | [Random Bandit Attack](modules/randombandit.md) | A village event where a bandit attacks the player once a day. |
 | ❌ | 🟢 | ✅ | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
