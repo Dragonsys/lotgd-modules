@@ -1,6 +1,6 @@
 # Get even with the old man
 
-`gewtom.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Damien
+`gewtom.php` · **Category:** Forest Specials · **Version:** 2.0.2 · **Author:** Damien
 
 **Conversion status:** ✅ Converted (Resurrection Enhanced)
 
@@ -13,15 +13,17 @@ day. Players who never gambled just see him resting and gain a charm point or a 
 
 ## Installing on Resurrection
 1. Copy `gewtom.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gewtom` 2.0.1 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gewtom` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'gewtom'` to `resurrection_bundled_modules()` and
-   `'gewtom' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'gewtom' => '2.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
-Needs the `darkhorse` and `game_dice` modules, which Resurrection bundles; install and activate them first.
+Needs the `darkhorse` and `game_dice` modules, which Resurrection bundles; install and activate them first. The
+module lists both as requirements, so the game refuses to install it (and does not load it) while either is
+missing or inactive.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -40,6 +42,7 @@ Needs the `darkhorse` and `game_dice` modules, which Resurrection bundles; insta
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gewtom/gewtom.zip>). Nothing else changed from the tested 2.0.
+- Version 2.0.2 lists `game_dice` and `darkhorse` (1.0 or later) under `requires` in the module info, so the game refuses the install before it writes the module row; before, the row was written and only then did the install function refuse, leaving a half-installed entry. The install function keeps its own check. The module hooks nothing the dragon point page runs, so the requirement does not trip the problem the other modules avoid by having none. Nothing else changed from 2.0.1.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **Loss tracking.** The original compared the player's gold before (`header-runmodule`) and after
   (`footer-runmodule`) a GET of `game_dice` with `bet>0&what=keep`. Resurrection's dice game is rewritten: it is a

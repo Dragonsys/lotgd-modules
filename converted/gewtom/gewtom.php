@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gewtom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Get even with the old man",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"Damien<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gewtom/gewtom.zip",
@@ -21,8 +21,13 @@ function gewtom_getmoduleinfo(){
 			"lastlose"=>"Amount of gold a player lost last time to the old man,int|0",
 			"lastgame"=>"Last dice game counted (wager id),viewonly",
 		),
-		// No "requires" entry: it hooks footer-* hooks (see README). It needs game_dice and darkhorse, which
-		// Resurrection bundles; the install checks for both.
+		// It needs game_dice and darkhorse, which Resurrection bundles: listing them here makes the game refuse
+		// the install before it writes the module row (the install function keeps its own check as well). It hooks
+		// no page the dragon point page runs, so a "requires" entry is safe here (see README).
+		"requires"=>array(
+			"game_dice"=>"1.0|core_module",
+			"darkhorse"=>"1.0|core_module",
+		),
 	);
 	return $info;
 }
