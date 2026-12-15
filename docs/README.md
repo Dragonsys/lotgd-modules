@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (354)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1096)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1095)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2636,7 +2636,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
 | ❌ | 🔴 | ❌ | [Sorry](modules/sorry.md) | A one-off village event the Shinobi Legends owner used to hand out compensation items after server outages. It gives specific inventory item IDs from that server, so it is not usable elsewhere without editing. |
 | ❌ | 🟡 | ❌ | [Spooky Gold](modules/spookygold.md) | A village special where the player spots a dark alley with a gem or gold coin lying in it. |
-| ❌ | 🟡 | ❌ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
+| ❌ | 🟡 | 🚧 | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
 | ❌ | 🔴 | ❌ | [The Avatars](modules/theavatars.md) | A random event that can strike almost anywhere: the player is pulled into a fog and meets one of three Avatars (good, balance, evil). |
 | ❌ | 🔴 | ❌ | [The Barrel](modules/barrel.md) | A village event: two men leave a barrel behind the bank. |
 | ❌ | 🟢 | ✅ | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
