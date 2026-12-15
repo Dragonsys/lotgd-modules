@@ -29,11 +29,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 
 function ambumule_getmoduleinfo()
          {$info = array("name"=>"Ambumule",
-                        "version"=>"2.0",
+                        "version"=>"2.0.1",
                         "author"=>"Jake Taft (Zanzaras)<br>Converted by Eric Baugh",
                         "category"=>"Village Specials",
                         "description"=>"The players encounter the cart & mule that serves as the village ambulance.",
-                        "download"=>"",
+                        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ambumule/ambumule.zip",
                         "settings"=>array("AmbuMule - Settings,title",
                                           "damage"=>"Amount of damage taken when the AmbuMule runs over a player,int|10",
                                           "heal"=>"Number of hitpoints healed by the AmbuMule,int|10",

@@ -21,10 +21,10 @@ require_once("lib/partner.php");
 function abigail_getmoduleinfo(){
 	$info = array(
 		"name"=>"Abigail the Street Hawker",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Shannon Brown, changes by Christian Rutsch<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/abigail/abigail.zip",
 		"requires"=>array(
 			"lovers" => "1.0|Eric Stevens, core_module",
 		),

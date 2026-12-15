@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (347)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (354)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1096)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1714,7 +1714,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Dread Pirate Roberts](modules/dpr.md) | A short village/travel special: the Dread Pirate Roberts barrels through town, and a player who nods to him either receives a few gems or has to pay him gold. |
+| ❌ | 🟡 | ✅ | [Dread Pirate Roberts](modules/dpr.md) | A short village/travel special: the Dread Pirate Roberts barrels through town, and a player who nods to him either receives a few gems or has to pay him gold. |
 
 ## Multichecker
 
@@ -2613,12 +2613,12 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
+| ❌ | 🟡 | ✅ | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
 | ❌ | 🔴 | ❌ | [Akatsuki Souls](modules/akasoul.md) | A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message. |
-| ❌ | 🟡 | 🚧 | [Ambumule](modules/ambumule.md) | A small flavour event: the village "ambulance" (a mule cart) runs into the player. |
+| ❌ | 🟡 | ✅ | [Ambumule](modules/ambumule.md) | A small flavour event: the village "ambulance" (a mule cart) runs into the player. |
 | ❌ | 🟡 | ❌ | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
-| ❌ | 🟡 | 🚧 | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
-| ❌ | 🟡 | 🚧 | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
+| ❌ | 🟡 | ✅ | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
+| ❌ | 🟡 | ✅ | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
 | ❌ | 🟢 | ➖ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards. |
 | ❌ | 🔴 | ❌ | [Drunk Stumble](modules/drunkstumble.md) | A village event where a drunk player stumbles around and may lose gold, gems, a forest fight or charm. |
 | ❌ | 🟢 | ✅ | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
@@ -2630,8 +2630,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Lady or Gentleman](modules/ladyorgent.md) | A village event in which a passing lady (for male players) or gentleman (for female players) drops an earring or hat ornament. |
 | ❌ | 🟢 | ➖ | [Menos](modules/menos.md) | A flavour village event where a cultist praises "Menos Grande". A server-wide counter of sightings slowly darkens the description of the Wind Country village and drains hitpoints there. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event tied to that server's Wind Country village. |
 | ❌ | 🔴 | ❌ | [Needy Beggar](modules/beggar.md) | A village event with an old beggar who asks for a coin. |
-| ❌ | 🟡 | 🚧 | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
-| ❌ | 🟡 | 🚧 | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
+| ❌ | 🟡 | ✅ | [Offering Special](modules/offering.md) | A village random event where a strange woman asks for a gold "offering" to the death overlord; paying it gives favor with the overlord. |
+| ❌ | 🟡 | ✅ | [Peer Pressure](modules/peerpressure.md) | Pushes players who sit at level 15 too long into fighting the Green Dragon: villagers carry them to the dragon's cave and give them a small combat buff. |
 | ❌ | 🟡 | ❌ | [Random Bandit Attack](modules/randombandit.md) | A village event where a bandit attacks the player once a day. |
 | ❌ | 🟢 | ✅ | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
 | ❌ | 🔴 | ❌ | [Sorry](modules/sorry.md) | A one-off village event the Shinobi Legends owner used to hand out compensation items after server outages. It gives specific inventory item IDs from that server, so it is not usable elsewhere without editing. |

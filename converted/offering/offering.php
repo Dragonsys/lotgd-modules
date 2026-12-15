@@ -16,10 +16,10 @@ require_once("lib/http.php");
 function offering_getmoduleinfo(){
 	$info = array(
 		"name"=>"Offering Special",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/offering/offering.zip",
 		"prefs"=>array(
 			"Offering Special User Preferences,title",
 			"seen"=>"Times the offering special was seen today,int|0",

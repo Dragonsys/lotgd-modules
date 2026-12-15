@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function peerpressure_getmoduleinfo(){
 	$info = array(
 		"name"=>"Peer Pressure",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`\$Red Yates`0<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/peerpressure/peerpressure.zip",
 		"settings"=>array(
 			"Peer Pressure Settings,title",
 			"daysfree"=>"Days until player is a potential victim,int|2",

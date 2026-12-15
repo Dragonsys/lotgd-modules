@@ -1,8 +1,8 @@
 # Ambumule
 
-`ambumule.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Jake Taft (Zanzaras)
+`ambumule.php` · **Category:** Village Specials · **Version:** 2.0.1 · **Author:** Jake Taft (Zanzaras)
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A small flavour event: the village "ambulance", a mule and cart, runs into the player. On the first sighting of the
@@ -13,10 +13,13 @@ only show the cart parked outside the inn.
 
 ## Installing on Resurrection
 1. Copy `ambumule.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'ambumule'` to `resurrection_bundled_modules()` and
-   `'ambumule' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `ambumule` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'ambumule'` to `resurrection_bundled_modules()` and
+   `'ambumule' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -31,6 +34,7 @@ only show the cart parked outside the inn.
 
 ## Changes from the original
 - Version raised from 1.3 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ambumule/ambumule.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **Event chance.** 1.1.2 registered the village event with a computed chance
   (`require_once(...); return get_module_setting("rawchance","ambumule")`), which Resurrection refuses at runtime. The

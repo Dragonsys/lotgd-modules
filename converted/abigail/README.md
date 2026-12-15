@@ -1,8 +1,8 @@
 # Abigail the Street Hawker
 
-`abigail.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** Shannon Brown, changes by Christian Rutsch
+`abigail.php` · **Category:** Village Specials · **Version:** 2.0.1 · **Author:** Shannon Brown, changes by Christian Rutsch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A random village or gardens encounter: Abigail, an elf peddler, offers a gift (picked by the player's sex) for the
@@ -12,10 +12,13 @@ Abigail sends her away for 10 game days. Other modules can add gift names throug
 
 ## Installing on Resurrection
 1. Copy `abigail.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'abigail'` to `resurrection_bundled_modules()` and
-   `'abigail' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `abigail` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'abigail'` to `resurrection_bundled_modules()` and
+   `'abigail' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 It requires the `lovers` module (a Resurrection bundled module), which supplies the partner's name.
 
@@ -34,6 +37,7 @@ It requires the `lovers` module (a Resurrection bundled module), which supplies 
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/abigail/abigail.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **Event chance.** 1.1.2 registered both events (village and gardens) with a computed chance
   (`$bought?0:50`), which Resurrection refuses at runtime. They are now registered with `"return 50;"`, and a

@@ -10,10 +10,10 @@ require_once("lib/http.php");
 function dpr_getmoduleinfo(){
 	$info = array(
 		"name"=>"Dread Pirate Roberts",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`%Deedee`0 - Built with Module Builder by `3Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"Multi Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dpr/dpr.zip",
 		"settings"=>array(
 		"Dread Pirate Roberts Settings,title",
 		"basestat"=>"Stat to base increase and decrease on,enum,charm,Charm,maxhitpoints,Hitpoints,dragonkills,Dragonkills,attack,Attack,defense,Defense|maxhitpoints",

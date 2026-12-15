@@ -17,10 +17,10 @@ require_once("lib/http.php");
 function cityevents1b_getmoduleinfo(){
 	$info = array(
 		"name"=>"City Events 1b (Toki)",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"eph<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/cityevents1b/cityevents1b.zip",
         "settings"=>array(
             "City Events - Settings,title",
 			"cityevents1bloc"=>"Use the events for what city (the village name)?,string,25|".getsetting("villagename", LOCATION_FIELDS)
