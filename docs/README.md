@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (347)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1103)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1102)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1714,7 +1714,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Dread Pirate Roberts](modules/dpr.md) | A short village/travel special: the Dread Pirate Roberts barrels through town, and a player who nods to him either receives a few gems or has to pay him gold. |
+| ❌ | 🟡 | 🚧 | [Dread Pirate Roberts](modules/dpr.md) | A short village/travel special: the Dread Pirate Roberts barrels through town, and a player who nods to him either receives a few gems or has to pay him gold. |
 
 ## Multichecker
 
