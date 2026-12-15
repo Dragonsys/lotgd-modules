@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (347)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1102)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1101)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2613,7 +2613,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
+| ❌ | 🟡 | 🚧 | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
 | ❌ | 🔴 | ❌ | [Akatsuki Souls](modules/akasoul.md) | A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message. |
 | ❌ | 🟡 | ❌ | [Ambumule](modules/ambumule.md) | A small flavour event: the village "ambulance" (a mule cart) runs into the player. |
 | ❌ | 🟡 | ❌ | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
