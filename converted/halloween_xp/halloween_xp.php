@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function halloween_xp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Halloween XP (timelocked)",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Holidays|Halloween",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/halloween_xp/halloween_xp.zip",
@@ -63,7 +63,6 @@ function halloween_xp_dohook($hookname,$args){
 		}
 		break;
 	case "newday":
-		case "newday":
 	$buffname = (string)get_module_setting('buffname');
 				$buffturns = -1;
 				$buffcolor = (string)get_module_setting('buffcolor');
