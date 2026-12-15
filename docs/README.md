@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (354)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1095)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1094)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2643,7 +2643,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [The Ghost of Valentine](modules/heartbreak.md) | A Valentine-themed village event: a little girl sings about stolen hearts and the player can give her a gold piece, beat her up, or ignore her. Outcomes range from small buffs and poems to robbery, charm loss and sudden death. |
 | ❌ | 🟡 | ❌ | [The Little Old Lady](modules/littleoldlady.md) | A village event: a little old lady with groceries walks by and the player can help her, trip her or ignore her. |
 | ❌ | 🔴 | ❌ | [The Vampire](modules/ethvampire.md) | A random event in which a vampire bites the player once per dragon kill. |
-| ❌ | 🟡 | ❌ | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
+| ❌ | 🟡 | 🚧 | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
 | ❌ | 🟡 | ❌ | [Village Klutz](modules/klutz.md) | A tiny village event: a clumsy lady bumps into the player, who helps her pick up her things and may be rewarded with a gem. |
 | ❌ | 🟡 | ❌ | [Village Shell Giver](modules/calleman.md) | A random village event: a strange man who hands out free caravan tickets, or calle shells to players wearing the crying lady's tiger tooth bracelet. |
 | ❌ | 🟡 | ❌ | [Village Thief](modules/villagethief.md) | A once-per-day village event where the player is jostled by a stranger (children, a passer-by, a pretty stranger) and may find their money pouch lighter afterwards. |
