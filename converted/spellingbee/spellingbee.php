@@ -32,7 +32,7 @@ v3.11 Changed new reporting so you know how many people have won the spelling be
 function spellingbee_getmoduleinfo(){
 	$info = array(
 		"name"=>"Spelling Bee",
-		"version"=>"4.0.1",
+		"version"=>"4.0.2",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/spellingbee/spellingbee.zip",
@@ -175,9 +175,12 @@ function spellingbee_dohook($hookname,$args){
 			// The battle card: the bee has no portrait of its own; show the beast fallback while its fight is this
 			// player's (cosmetic only). The fight page's GET has no battle options, so its type is '' there.
 			$creature = $args['creature'] ?? array();
+			// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+			// carry this module's encounter id too, as the newday hook checks.
+			$encounter = (string)get_module_pref("encounter", "spellingbee");
 			if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 				(string)($creature['creatureid'] ?? '') === '2147483647' &&
-				(string)get_module_pref("encounter", "spellingbee") !== '') {
+				$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 				$args['type'] = 'beast';
 			}
 		break;

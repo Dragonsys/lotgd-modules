@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function miniboss_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mini Bosses",
-		"version"=>"6.0.1",
+		"version"=>"6.0.2",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/miniboss/miniboss.zip",
@@ -235,9 +235,12 @@ function miniboss_dohook($hookname,$args){
 		break;
 		case "creatureportrait":
 			$creature = $args['creature'] ?? array();
+			// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+			// carry this module's encounter id too, as the newday hook checks.
+			$encounter = (string)get_module_pref("encounter", "miniboss");
 			if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 				(string)($creature['creatureid'] ?? '') === '2147483647' &&
-				(string)get_module_pref("encounter", "miniboss") !== '') {
+				$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 				$args['type'] = 'monster';
 			}
 		break;

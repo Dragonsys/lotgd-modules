@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function entwoods_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ent Grove",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/entwoods/entwoods.zip",
 		"author"=>" John McNally,based on Trollbridge by`%Sneakabout`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
@@ -161,9 +161,12 @@ function entwoods_dohook($hookname,$args){
 		// The battle screen's card: the Ent has no portrait of its own; show the plant fallback while its fight is
 		// this player's (cosmetic only). The fight page's GET has no battle options, so its type is '' there.
 		$creature = $args['creature'] ?? array();
+		// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+		// carry this module's encounter id too, as the newday hook checks.
+		$encounter = (string)get_module_pref("encounter", "entwoods");
 		if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 			(string)($creature['creatureid'] ?? '') === '2147483647' &&
-			(string)get_module_pref("encounter", "entwoods") !== '') {
+			$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 			$args['type'] = 'plant';
 		}
 		break;

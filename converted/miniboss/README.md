@@ -1,6 +1,6 @@
 # Mini Bosses
 
-`miniboss.php` · **Category:** Forest · **Version:** 6.0.1 · **Author:** DaveS
+`miniboss.php` · **Category:** Forest · **Version:** 6.0.2 · **Author:** DaveS
 
 **Conversion status:** ✅ Converted (Resurrection Enhanced)
 
@@ -14,11 +14,11 @@ colour with the last digit of the dragon kills. Beating it gives experience and 
 
 ## Installing on Resurrection
 1. Copy `miniboss.php` and the `miniboss/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `miniboss` 6.0.1 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `miniboss` 6.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'miniboss'` to `resurrection_bundled_modules()` and
-   `'miniboss' => '6.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'miniboss' => '6.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -41,6 +41,7 @@ colour with the last digit of the dragon kills. Beating it gives experience and 
 ## Changes from the original
 - Version raised from 5.03 to 6.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Version 6.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/miniboss/miniboss.zip>). Nothing else changed from the tested 6.0.
+- Version 6.0.2 fixes the battle card: the `creatureportrait` hook now also requires that the stored fight is this module's own (the stored fight holds this module's encounter id), as the `newday` hook already does. The preference alone stays set after a successful Run until the next new day, so another module's special fight (creature id 2147483647) showed this module's picture. Nothing else changed from 6.0.1.
 - Added the entry guard to both files; dropped the closing `?>`. The support file is included with `__DIR__`.
 - **The fight is handed to the forest.** The original ran the fight on its own page (`battle.php`, `fightnav()` on
   `runmodule.php`), which Resurrection does not allow; a loss there can be a forest death, so the 9c pattern carries

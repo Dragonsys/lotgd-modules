@@ -1,6 +1,6 @@
 # The Mad Hatter
 
-`madhatter.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** CortalUX
+`madhatter.php` · **Category:** Forest Specials · **Version:** 2.0.2 · **Author:** CortalUX
 
 **Conversion status:** ✅ Converted (Resurrection Enhanced)
 
@@ -16,11 +16,11 @@ The Haberdasher module (`haberdasher`) is optional and is not part of Resurrecti
 choice is simply not offered.
 
 1. Copy `madhatter.php` and the `madhatter/` folder into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `madhatter` 2.0.1 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `madhatter` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'madhatter'` to `resurrection_bundled_modules()` and
-   `'madhatter' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'madhatter' => '2.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -38,6 +38,7 @@ choice is simply not offered.
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/madhatter/madhatter.zip>). Nothing else changed from the tested 2.0.
+- Version 2.0.2 fixes the battle card: the `creatureportrait` hook now also requires that the stored fight is this module's own (the stored fight holds this module's encounter id), as the `newday` hook already does. The preference alone stays set after a successful Run until the next new day, so another module's special fight (creature id 2147483647) showed this module's picture. Nothing else changed from 2.0.1.
 - Added the entry guard; dropped the closing `?>` at the end of the file. The `madhatter/` folder holds only the
   original `readme.txt`, copied unchanged.
 - Removed the colour code from the author text (shown escaped on Resurrection).
