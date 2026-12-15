@@ -1,6 +1,6 @@
 # Duel of Honor
 
-`duelofhonor.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Eth
+`duelofhonor.php` · **Category:** Forest Specials · **Version:** 2.0.2 · **Author:** Eth
 
 **Conversion status:** ✅ Converted (Resurrection Enhanced)
 
@@ -15,11 +15,11 @@ until the next new day. With the Alignment Core module, sparing raises alignment
 The Alignment Core (`alignment`) is optional; without it, alignment is simply not changed.
 
 1. Copy `duelofhonor.php` into the game's `modules/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `duelofhonor` 2.0.1 is on the game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `duelofhonor` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'duelofhonor'` to `resurrection_bundled_modules()` and
-   `'duelofhonor' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   `'duelofhonor' => '2.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -39,6 +39,7 @@ The Alignment Core (`alignment`) is optional; without it, alignment is simply no
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/duelofhonor/duelofhonor.zip>). Nothing else changed from the tested 2.0.
+- Version 2.0.2 fixes the battle card: the `creatureportrait` hook now also requires that the stored fight is this module's own (the stored fight holds this module's encounter id), as the `newday` hook already does. The preference alone stays set after a successful Run until the next new day, so another module's special fight (creature id 2147483647) showed this module's picture. Nothing else changed from 2.0.1.
 - Added the entry guard; removed the closing `?>`.
 - `case forest:` (an undefined constant, an Error on PHP 8) is now `case "forest":`.
 - **The event chance.** 1.1.2 registered a computed chance (`duelofhonor_test()`: `findchance`, or 0 once dueled

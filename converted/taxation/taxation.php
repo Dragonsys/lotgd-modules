@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function taxation_getmoduleinfo(){
 	$info = array(
 		"name"=>"Taxation System",
-		"version"=>"3.0.1",
+		"version"=>"3.0.2",
 		"author"=>"Sneakabout<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/taxation/taxation.zip",
@@ -168,9 +168,12 @@ function taxation_dohook($hookname,$args){
 	case "creatureportrait":
 		// The guard has no portrait of its own; show the humanoid fallback while its fight is this player's.
 		$creature = $args['creature'] ?? array();
+		// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+		// carry this module's encounter id too, as the newday hook checks.
+		$encounter = (string)get_module_pref("encounter","taxation");
 		if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 			(string)($creature['creatureid'] ?? '') === '2147483647' &&
-			(string)get_module_pref("encounter","taxation") !== '') {
+			$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 			$args['type'] = 'humanoid';
 		}
 		break;

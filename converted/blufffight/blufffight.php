@@ -8,7 +8,7 @@ function blufffight_getmoduleinfo(){
 		"name"=>"Bluff Fight",
 		"category"=>"Forest Specials",
 		"author"=>"Keith, debugged by DaveS<br>Converted by Eric Baugh",
-		"version"=>"1.0.1",
+		"version"=>"1.0.2",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/blufffight/blufffight.zip",
 		"settings"=>array(
 			"Bluff Fight Settings,title",
@@ -145,9 +145,12 @@ function blufffight_dohook($hookname,$args){
 		// The battle screen's card: the costumed dragon has no portrait of its own; show the dragon fallback while
 		// its fight is this player's (cosmetic only). The fight page's GET has no battle options, so its type is ''.
 		$creature = $args['creature'] ?? array();
+		// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+		// carry this module's encounter id too, as the newday hook checks.
+		$encounter = (string)get_module_pref("encounter", "blufffight");
 		if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 			(string)($creature['creatureid'] ?? '') === '2147483647' &&
-			(string)get_module_pref("encounter", "blufffight") !== '') {
+			$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 			$args['type'] = 'dragon';
 		}
 		break;

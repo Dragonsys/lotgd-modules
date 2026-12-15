@@ -12,7 +12,7 @@ Translation compatible.
 function duelofhonor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Duel of Honor",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/duelofhonor/duelofhonor.zip",
@@ -199,9 +199,12 @@ function duelofhonor_dohook($hookname,$args){
 		// The battle screen's card: the noble has no portrait of his own; show the humanoid fallback while his duel
 		// is this player's (cosmetic only). The fight page's GET has no battle options, so its type is '' there.
 		$creature = $args['creature'] ?? array();
+		// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+		// carry this module's encounter id too, as the newday hook checks.
+		$encounter = (string)get_module_pref("encounter", "duelofhonor");
 		if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 			(string)($creature['creatureid'] ?? '') === '2147483647' &&
-			(string)get_module_pref("encounter", "duelofhonor") !== '') {
+			$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 			$args['type'] = 'humanoid';
 		}
 		break;

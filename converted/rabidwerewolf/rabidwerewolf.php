@@ -5,7 +5,7 @@ function rabidwerewolf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Rabid Werewolf",
 		"author"=>"Enhas, based on tatmonster by Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"category"=>"Forest Specials",
             "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rabidwerewolf/rabidwerewolf.zip",
 		"prefs"=>array(
@@ -137,10 +137,13 @@ function rabidwerewolf_dohook($hookname,$args){
 		// The battle screen's card: the werewolf has no portrait of its own; show the beast fallback while its fight
 		// is this player's (cosmetic only).
 		$creature = $args['creature'] ?? array();
+		// The mark alone outlives a fight that ended another way (a successful Run): the stored fight must
+		// carry this module's encounter id too, as the newday hook checks.
+		$encounter = (string)get_module_pref("encounter", "rabidwerewolf");
 		// The fight page's GET has no battle options, so its type is '' there.
 		if (in_array($args['fight'] ?? '', array('forest', ''), true) && is_array($creature) &&
 			(string)($creature['creatureid'] ?? '') === '2147483647' &&
-			(string)get_module_pref("encounter", "rabidwerewolf") !== '') {
+			$encounter !== '' && str_contains((string)$session['user']['badguy'], $encounter)) {
 			$args['type'] = 'beast';
 		}
 		break;
