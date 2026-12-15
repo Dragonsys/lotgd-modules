@@ -5,7 +5,7 @@ function mushstrength_getmoduleinfo()
 {
 	$info = array(
 		"name"=>"Mushroom Strength",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"RPGSL<br>Converted by Eric Baugh",
 		"category"=>"RPGSL",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mushstrength/mushstrength.zip",
@@ -51,7 +51,6 @@ function mushstrength_runevent($type)
 	}
 	elseif ($op=="bite")
 	{
-		$session['user']['attack']=$session['user']['attack'];
 		$rand = e_rand(1,2);
 		//output("Unknowing if you'd find your way out of the Forest in time to assuage your lack of energy, you decided to take the chance...`n`n`n");
 		switch ($rand)

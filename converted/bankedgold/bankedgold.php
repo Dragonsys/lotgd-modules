@@ -9,7 +9,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bankedgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Banked Gold Display",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"Kurt P., fixes by SexyCook<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bankedgold/bankedgold.zip"
@@ -28,13 +28,10 @@ function bankedgold_uninstall(){
 
 function bankedgold_dohook($hookname,$args){
 	global $session;
-	switch($hookname){
-	case "charstats":
+	if ($hookname === "charstats") {
 		$u = floor($session['user']['goldinbank']);
 		addcharstat("Personal Info");
 		addcharstat("Banked Gold", $u);
-		break;
-	default:
 	}
 	return $args;
 }
