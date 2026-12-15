@@ -878,6 +878,16 @@
         }
       }
     ],
+    "cookie": [
+      {
+        "version": "2.0.1",
+        "commit": "3078caaa73d130bf3d40ce48141b805610fff7e4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/cookie.php": "5a5ae22225a4bc59de529bffb2d539095919a196e7ac47b8181abe6307574a21"
+        }
+      }
+    ],
     "cora": [
       {
         "version": "2.0.2",
@@ -2824,6 +2834,16 @@
         }
       }
     ],
+    "klutz": [
+      {
+        "version": "2.0.1",
+        "commit": "3078caaa73d130bf3d40ce48141b805610fff7e4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/klutz.php": "417444cbe2fb605821e02f6d3500c073c2f8d8eeb7a9708265c8f2d0fe3e0fa1"
+        }
+      }
+    ],
     "ladylake": [
       {
         "version": "2.0.1",
@@ -2911,6 +2931,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/listspam_blocker.php": "0cf947a38e29179e3cf52d5390ab55455680be96120cae1e7ffa918079647df1"
+        }
+      }
+    ],
+    "littleoldlady": [
+      {
+        "version": "2.0.1",
+        "commit": "3078caaa73d130bf3d40ce48141b805610fff7e4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/littleoldlady.php": "ec5147f661215f939c742a5aeac208c060d597a16dbe36b2a7e191386e9c8774"
         }
       }
     ],
@@ -4946,6 +4976,16 @@
         }
       }
     ],
+    "vending": [
+      {
+        "version": "1.0.1",
+        "commit": "3078caaa73d130bf3d40ce48141b805610fff7e4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/vending.php": "ad6bdf06564708876d0bf84c9bef604b14ce0e3e563e94116a077ce374aad6bf"
+        }
+      }
+    ],
     "villageidiot": [
       {
         "version": "3.0.1",
@@ -4953,6 +4993,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/villageidiot.php": "2885293a8d14239b85dafc3871f848d87be32bb7741a0c1a5b2350741c45fb90"
+        }
+      }
+    ],
+    "villagethief": [
+      {
+        "version": "2.0.1",
+        "commit": "3078caaa73d130bf3d40ce48141b805610fff7e4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/villagethief.php": "78fd681441b121e0c2cb972ba40d49316feb7ca7fa66b8f5e99ac6d1f2db6542"
         }
       }
     ],
