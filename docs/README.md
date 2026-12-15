@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (354)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1093)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1092)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2646,7 +2646,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
 | ❌ | 🟡 | 🚧 | [Village Klutz](modules/klutz.md) | A tiny village event: a clumsy lady bumps into the player, who helps her pick up her things and may be rewarded with a gem. |
 | ❌ | 🟡 | ❌ | [Village Shell Giver](modules/calleman.md) | A random village event: a strange man who hands out free caravan tickets, or calle shells to players wearing the crying lady's tiger tooth bracelet. |
-| ❌ | 🟡 | ❌ | [Village Thief](modules/villagethief.md) | A once-per-day village event where the player is jostled by a stranger (children, a passer-by, a pretty stranger) and may find their money pouch lighter afterwards. |
+| ❌ | 🟡 | 🚧 | [Village Thief](modules/villagethief.md) | A once-per-day village event where the player is jostled by a stranger (children, a passer-by, a pretty stranger) and may find their money pouch lighter afterwards. |
 | ❌ | 🔴 | ❌ | [Wise Man](modules/wiseman.md) | A village event from Kalazaar's arena package: an old hermit gives a random hint about the potion-brewing ingredients and recipes used by the arena/witch garden modules. |
 
 ## Winter
