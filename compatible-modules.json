@@ -354,6 +354,14 @@
     ],
     "bankedgold": [
       {
+        "version": "2.0.2",
+        "commit": "06d84f236b95e5e012905bf50384e051edb3f61f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/bankedgold.php": "0773915858d22c48d09557c957dfabc63d7b9a1d39e55a81ae71190139c576fc"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -2550,6 +2558,14 @@
     ],
     "halloween_xp": [
       {
+        "version": "2.0.2",
+        "commit": "06d84f236b95e5e012905bf50384e051edb3f61f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/halloween_xp.php": "ce136643f7b2cf468d9b76f17124af204058b1d0aa19e8076d626737b76e2834"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
         "min_game": "1.5.0",
@@ -3309,6 +3325,14 @@
       }
     ],
     "mushstrength": [
+      {
+        "version": "2.0.2",
+        "commit": "06d84f236b95e5e012905bf50384e051edb3f61f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mushstrength.php": "0198801dc6e1f9cd42db32144aac9a8855a5d37eb26dad7465622a7ac6e063b2"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
