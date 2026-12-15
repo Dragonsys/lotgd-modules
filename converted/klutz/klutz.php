@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function klutz_getmoduleinfo(){
     $info = array(
         "name"=>"Village Klutz",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/klutz/klutz.zip",
 		"prefs"=>array(
 			"Klutz User Preferences,title",
 			"gotgem"=>"Has player received a gem today?,bool|0",

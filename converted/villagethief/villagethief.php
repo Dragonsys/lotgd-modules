@@ -15,10 +15,10 @@ require_once("lib/http.php");
 function villagethief_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village Thief",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/villagethief/villagethief.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(
 		"villagechance"=>"Chance of seeing thief in village?,range,0,100,1|50",

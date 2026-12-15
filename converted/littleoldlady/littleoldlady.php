@@ -15,10 +15,10 @@ require_once("lib/http.php");
 function littleoldlady_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Little Old Lady",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/littleoldlady/littleoldlady.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(		
 		"chance"=>"Chance of seeing her?,int|50",

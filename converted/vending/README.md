@@ -1,8 +1,8 @@
 # Vending Machine
 
-`vending.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`vending.php` · **Category:** Village Specials · **Version:** 1.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A village random event: the player finds a vending machine in the village square. If they have the price (default 50
@@ -13,10 +13,13 @@ lost, news line).
 
 ## Installing on Resurrection
 1. Copy `vending.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'vending'` to `resurrection_bundled_modules()` and
-   `'vending' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `vending` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'vending'` to `resurrection_bundled_modules()` and
+   `'vending' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -29,6 +32,7 @@ lost, news line).
 
 ## Changes from the original
 - Version raised from 0.3 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/vending/vending.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard; dropped the closing `?>` at the end of the file.
 - **Event chance.** 1.1.2 registered the village event with a computed chance
   (`$count=get_module_pref("count","vending");return ($count?0:50);`), which Resurrection refuses at runtime. The event

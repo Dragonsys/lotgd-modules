@@ -5,9 +5,9 @@ function cookie_getmoduleinfo(){
 	$info = array(
 		"name"=>"Thalia's Cookie Stand",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/cookie/cookie.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"A village special, that calls for a random boon to a player, depending on whether they want a cookie or not.",
 			"prefs"=>array(

@@ -4,9 +4,9 @@ function vending_getmoduleinfo(){
 	$info = array(
 		"name"=>"Vending Machine",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/vending/vending.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Player finds a vending machine, and can get certain boons from the machine.",
 			"settings"=>array(
