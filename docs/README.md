@@ -2,9 +2,9 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (354)
+- ✅ **Converted** (359)
 - 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1096)
+- ❌ **Not Converted** (1091)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2636,17 +2636,17 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Sentry Duty](modules/sentryduty.md) | A village event where the Mayor drafts the player for guard duty once per dragon kill, costing a few forest turns. |
 | ❌ | 🔴 | ❌ | [Sorry](modules/sorry.md) | A one-off village event the Shinobi Legends owner used to hand out compensation items after server outages. It gives specific inventory item IDs from that server, so it is not usable elsewhere without editing. |
 | ❌ | 🟡 | ❌ | [Spooky Gold](modules/spookygold.md) | A village special where the player spots a dark alley with a gem or gold coin lying in it. |
-| ❌ | 🟡 | ❌ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
+| ❌ | 🟡 | ✅ | [Thalia's Cookie Stand](modules/cookie.md) | A village event where Thalia offers a free cookie sample, with a small random good or bad result. |
 | ❌ | 🔴 | ❌ | [The Avatars](modules/theavatars.md) | A random event that can strike almost anywhere: the player is pulled into a fog and meets one of three Avatars (good, balance, evil). |
 | ❌ | 🔴 | ❌ | [The Barrel](modules/barrel.md) | A village event: two men leave a barrel behind the bank. |
 | ❌ | 🟢 | ✅ | [The Gem Trader](modules/gemtrader.md) | A village event where a trader offers to buy one gem for a random amount of gold, intended as a gem sink on servers where players hoard gems. |
 | ❌ | 🔴 | ❌ | [The Ghost of Valentine](modules/heartbreak.md) | A Valentine-themed village event: a little girl sings about stolen hearts and the player can give her a gold piece, beat her up, or ignore her. Outcomes range from small buffs and poems to robbery, charm loss and sudden death. |
-| ❌ | 🟡 | ❌ | [The Little Old Lady](modules/littleoldlady.md) | A village event: a little old lady with groceries walks by and the player can help her, trip her or ignore her. |
+| ❌ | 🟡 | ✅ | [The Little Old Lady](modules/littleoldlady.md) | A village event: a little old lady with groceries walks by and the player can help her, trip her or ignore her. |
 | ❌ | 🔴 | ❌ | [The Vampire](modules/ethvampire.md) | A random event in which a vampire bites the player once per dragon kill. |
-| ❌ | 🟡 | ❌ | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
-| ❌ | 🟡 | ❌ | [Village Klutz](modules/klutz.md) | A tiny village event: a clumsy lady bumps into the player, who helps her pick up her things and may be rewarded with a gem. |
+| ❌ | 🟡 | ✅ | [Vending Machine](modules/vending.md) | A village event where the player finds a vending machine and can buy a soda for gold. |
+| ❌ | 🟡 | ✅ | [Village Klutz](modules/klutz.md) | A tiny village event: a clumsy lady bumps into the player, who helps her pick up her things and may be rewarded with a gem. |
 | ❌ | 🟡 | ❌ | [Village Shell Giver](modules/calleman.md) | A random village event: a strange man who hands out free caravan tickets, or calle shells to players wearing the crying lady's tiger tooth bracelet. |
-| ❌ | 🟡 | ❌ | [Village Thief](modules/villagethief.md) | A once-per-day village event where the player is jostled by a stranger (children, a passer-by, a pretty stranger) and may find their money pouch lighter afterwards. |
+| ❌ | 🟡 | ✅ | [Village Thief](modules/villagethief.md) | A once-per-day village event where the player is jostled by a stranger (children, a passer-by, a pretty stranger) and may find their money pouch lighter afterwards. |
 | ❌ | 🔴 | ❌ | [Wise Man](modules/wiseman.md) | A village event from Kalazaar's arena package: an old hermit gives a random hint about the potion-brewing ingredients and recipes used by the arena/witch garden modules. |
 
 ## Winter
