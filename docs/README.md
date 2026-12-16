@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1068)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1067)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2536,7 +2536,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Plastic surgeon](modules/surgeon.md) | A village clinic ("Black Jack's Clinic") where players pay gems for an operation that raises or lowers charm, followed by a multi-day healing period with hitpoint loss. |
 | ❌ | 🔴 | ❌ | [Prankatorium](modules/prankstore.md) | A village shop that sometimes appears and sells one prank per day against another player: a mass mail, a news line, a scrolling village banner, a silly weapon or title for a day, or fake "vital info". |
 | ❌ | 🔴 | ➖ | [Pumpkin Carving Contest](modules/pumpkin.md) | A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. **Not planned:** The same carving contest is already converted as `pumpkinhouse`, which runs it in the Haunted House. |
-| ❌ | 🟡 | ❌ | [Quiz Game 1](modules/quizgame1.md) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
+| ❌ | 🟡 | 🚧 | [Quiz Game 1](modules/quizgame1.md) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
 | ❌ | 🔴 | ❌ | [Quiz Game 2: Gods and Goddesses](modules/quizgame2.md) | A mythology quiz of up to 8 riddles about gods from various pantheons, for players with at least 10 dragon kills. |
 | ❌ | 🟡 | 🚧 | [Quiz Loader](modules/quizload.md) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
 | ❌ | 🔴 | ❌ | [Recent Players List](modules/recentplayers.md) | A "Most Recent Players" page listing who has been online most recently, linked from the village, the login screen and the Warrior List. |
