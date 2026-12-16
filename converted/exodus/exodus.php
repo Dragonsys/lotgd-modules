@@ -15,9 +15,9 @@ function exodus_getmoduleinfo(){
 	$info = array(
 		"name"=>"Exodus Specialty",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/exodus/exodus.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows a user to spend Gems in order to gain extra use points for their specialty. X amount of times per DK, can it be used.",
 		"settings"=>array(

@@ -5,10 +5,10 @@ function abc_getmoduleinfo(){
 	$info = array(
 		"name"=>"Aravis' Talismans",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
 		"description"=>"A shoppe that sells Talismans. A Talisman will revive a character upon death.",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/abc/abc.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"Aravis' Talismans Settings,title",

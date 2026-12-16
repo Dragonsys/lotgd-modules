@@ -5,10 +5,10 @@ require_once("lib/villagenav.php");
 function clinic_getmoduleinfo(){
         $info = array(
                 "name"=>"Apothecary/Clinic",
-                "version"=>"1.0",
+                "version"=>"1.0.1",
                 "author"=>"ShadowRaven<br>Converted by Eric Baugh",
                 "category"=>"Village",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clinic/clinic.zip",
                 "settings"=>array(
                         "Apothecary,title",
                         "clinicname"=>"What is the clinic called?,string,50|Apothecary",

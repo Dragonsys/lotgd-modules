@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function skillshop_getmoduleinfo(){
     $info = array(
         "name"=>"Minzer's Skill Shop",
-        "version"=>"3.0",
+        "version"=>"3.0.1",
         "author"=>"Reznarth, updated by Chris Vorndran<br>Converted by Eric Baugh",
         "category"=>"Village",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/skillshop/skillshop.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"User can pay to have their specialty usage points refreshed.",
 		"settings"=>array(

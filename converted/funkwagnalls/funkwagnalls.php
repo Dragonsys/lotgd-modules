@@ -7,9 +7,9 @@ function funkwagnalls_getmoduleinfo(){
 	$info = array(
 		"name"=>"Funk & Wagnalls",
 		"author"=>"Deedee & Mentaloid<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/funkwagnalls/funkwagnalls.zip",
 		"description"=>"Allows a user to be able to spend a configurable amount of gems & gold to buy an enchanted mayo jar.  Fan tribute to Johnny Carson.",
 		"settings"=>array(
 			"Funk & Wagnalls,title",

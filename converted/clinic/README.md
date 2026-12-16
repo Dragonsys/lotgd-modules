@@ -1,8 +1,8 @@
 # Apothecary/Clinic
 
-`clinic.php` · **Category:** Village · **Version:** 1.0 · **Author:** ShadowRaven
+`clinic.php` · **Category:** Village · **Version:** 1.0.1 · **Author:** ShadowRaven
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 After a won fight a player who is not sick has a `random`% chance to catch poison ivy: attack and defense x0.98 until
@@ -15,10 +15,13 @@ still sick.
 
 ## Installing on Resurrection
 1. Copy `clinic.php` and the `clinic/` folder into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'clinic'` to `resurrection_bundled_modules()` and
-   `'clinic' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clinic` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'clinic'` to `resurrection_bundled_modules()` and
+   `'clinic' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -46,6 +49,7 @@ still sick.
 
 ## Changes from the original
 - Version raised from 0.8 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clinic/clinic.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard to both files; dropped the closing `?>`. The page code in the support file `clinic/clinic.php`
   is now in functions (`clinic_main()` and helpers) instead of running at file level, and the module's run function loads
   it and calls `clinic_main()`.

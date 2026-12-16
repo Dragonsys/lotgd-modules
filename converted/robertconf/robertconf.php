@@ -5,9 +5,9 @@ function robertconf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Confections Shop",
 		"author"=>"Chris Vorndran, idea: Robert<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/robertconf/robertconf.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"settings"=>array(
 			"Confections Settings,title",

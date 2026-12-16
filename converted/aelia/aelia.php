@@ -9,9 +9,9 @@ function aelia_getmoduleinfo() {
 	$info = array(
 		"name" => "Aelia's Gem Shop",
 		"author" => "Aelia, minor update by Iori<br>Converted by Eric Baugh",
-		"version" => "2.0",
+		"version" => "2.0.1",
 		"category" => "Village",
-		"download" => "",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/aelia/aelia.zip",
 		"settings" => array(
 			"aelialoc"=>"What is the Gem Shops location? (village name),string,25|".getsetting('villagename', LOCATION_FIELDS),
 			"allowed" => "Amount of site points allowed to be bought per DK,int|200",

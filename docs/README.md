@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (368)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (375)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1075)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -2431,14 +2431,14 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Additional Tattoos](modules/additionaltattoos.md) | Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. |
 | ❌ | 🔴 | ❌ | [Advance Village Statue](modules/astatue.md) | An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. |
 | ❌ | ⚪ | ➖ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. **Incompatible:** Levels players past 15 by replacing a core file; Resurrection's experience table and training stop at level 15. |
-| ❌ | 🟡 | 🚧 | [Aelia's Gem Shop](modules/aelia.md) | A village shop that sells donation (lodge) points for gems, with a cap on points per dragon kill. |
+| ❌ | 🟡 | ✅ | [Aelia's Gem Shop](modules/aelia.md) | A village shop that sells donation (lodge) points for gems, with a cap on points per dragon kill. |
 | ❌ | 🔴 | ❌ | [Akatsuchi's Rock Stacking](modules/rockstack.md) | A small push-your-luck village game: pay gold to stack rocks, one at a time, and try to beat the server's record height. A remake of the snowman-building module with a Naruto (Iwagakure) theme. |
 | ❌ | ⚪ | ➖ | [Allow Newday Purchasing](modules/newday.md) | A "Newday machine" in the village market that sells an immediate new day for gold. **Incompatible:** Sells an immediate extra new day; core allows one new day per game day. |
 | ❌ | 🔴 | ❌ | [Aloysius' Market](modules/aloysius.md) | A village trader who takes forest fights in exchange for a chance at one extra PvP fight. |
 | ❌ | 🔴 | ❌ | [Amleine's Music Shop](modules/musicshop.md) | A long-term village shop where players study one of 15 music disciplines per dragon kill. |
 | ❌ | 🔴 | ❌ | [Angul's Alchemy](modules/alchemy.md) | A village shop where players pay gold and gems for a random elixir: combat buffs, charm, extra forest fights or experience. |
-| ❌ | 🟡 | 🚧 | [Apothecary/Clinic](modules/clinic.md) | Players can catch poison ivy in the forest (a small permanent attack/defense penalty) and get it cured at a village apothecary, either directly for a fee or by collecting three herbal ingredients found while fighting in the forest. |
-| ❌ | 🟡 | 🚧 | [Aravis' Talismans](modules/abc.md) | A village shop that sells a one-use Talisman for favor. |
+| ❌ | 🟡 | ✅ | [Apothecary/Clinic](modules/clinic.md) | Players can catch poison ivy in the forest (a small permanent attack/defense penalty) and get it cured at a village apothecary, either directly for a fee or by collecting three herbal ingredients found while fighting in the forest. |
+| ❌ | 🟡 | ✅ | [Aravis' Talismans](modules/abc.md) | A village shop that sells a one-use Talisman for favor. |
 | ❌ | 🟡 | ✅ | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
 | ❌ | 🟡 | ➖ | [Atlantis Fishnet](modules/fishnet.md) | A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. **Not planned:** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it. |
 | ❌ | 🔴 | ❌ | [Aura's Gypsy Dance Hut](modules/gdance.md) | A village shop where the player can learn one dance per day for a small buff, extra hitpoints or charm. |
@@ -2458,7 +2458,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Coffee Shop](modules/coffeeshop.md) | A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. |
 | ❌ | 🔴 | ❌ | [Color World Store](modules/colorworld.md) | A village shop where veteran players can recolour their name and, later, their title, once per dragon kill by default, with a fee that grows with dragon kills. |
 | ❌ | 🔴 | ❌ | [Community Brothel](modules/brothel.md) | An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. |
-| ❌ | 🟡 | 🚧 | [Confections Shop](modules/robertconf.md) | A village candy shop: each confection costs a little gold and heals a few hitpoints, but eating too many gives a tummy ache that bans the player for a few days and costs hitpoints each morning. |
+| ❌ | 🟡 | ✅ | [Confections Shop](modules/robertconf.md) | A village candy shop: each confection costs a little gold and heals a few hitpoints, but eating too many gives a tummy ache that bans the player for a few days and costs hitpoints each morning. |
 | ❌ | 🔴 | ❌ | [Configurable Statue Shoppe](modules/statueshop.md) | Players find up to three named statues in the forest, get a small new-day bonus while carrying them, and can trade them in at a village shop for experience, gems or max HP (each with a drawback). |
 | ❌ | 🔴 | ❌ | [Cory's Caricatures](modules/caricature.md) | A village shop that paints a caricature for gold. |
 | ❌ | 🔴 | ❌ | [Costume Shop](modules/costumeshop.md) | A seasonal shop ("Haunter's Lodge" for Halloween, or "Costume Shop" with Christmas text) where players rent a costume for a few game days. |
@@ -2478,12 +2478,12 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Ella's Dance Studio](modules/ella.md) | A village shop where players trade forest turns and permanent max hit points for charm by taking dance lessons, with a cooldown of several days between lessons. |
 | ❌ | 🔴 | ❌ | [Elvin Bank](modules/elvinbank.md) | "Finwe's Bank", a reskinned copy of the core bank for one village (made for an elven city), replacing the core bank there. |
 | ❌ | 🔴 | ❌ | [Exchange](modules/exchange.md) | A "forge" where players pay gold and gems to rename their current weapon or armour to any text they type. |
-| ❌ | 🟡 | 🚧 | [Exodus Specialty](modules/exodus.md) | A village shop where a chained demon, Exodus, raises the player's specialty skill in exchange for gems and gold, a limited number of times per dragon kill. |
+| ❌ | 🟡 | ✅ | [Exodus Specialty](modules/exodus.md) | A village shop where a chained demon, Exodus, raises the player's specialty skill in exchange for gems and gold, a limited number of times per dragon kill. |
 | ❌ | 🔴 | ❌ | [Far East Marvels](modules/marvels.md) | A village shop where an old merchant sells five items for gems, each giving a small random boost (attack, defence, turns, hitpoints or charm). |
 | ❌ | 🟢 | ❌ | [Fighting Zone (Shades) and Clanhall Shades](modules/fightingzone_shades.md) | The dead-player version of the Fighting Zone: role-play fight chat rooms in the Shades. It also lets dead clan members visit their clan hall. |
 | ❌ | 🔴 | ❌ | [Fighting Zone Chatroom](modules/fightingzone.md) | A set of role-play chat rooms where players describe their fights in text ("zone fighting"). One main zone plus themed arenas, with extra arenas unlocked by dragon kills. Naruto-themed descriptions. |
 | ❌ | 🔴 | ❌ | [Fruit Orchard](modules/orchard.md) | A long-running seed quest: the orchard keeper Elendir tells the player where to find each of ten fruit seeds in turn; each planted seed grows into a tree that later lets the player eat fruit for extra hitpoints once a day. |
-| ❌ | 🟡 | 🚧 | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
+| ❌ | 🟡 | ✅ | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
 | ❌ | 🟢 | ✅ | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
 | ❌ | 🔴 | ❌ | [Garrison's Training Center](modules/garrisons.md) | A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. |
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
@@ -2522,7 +2522,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Mayors House](modules/mayor.md) | A simple village building where players can read admin notices, see the staff list and post problem reports in a commentary area. |
 | ❌ | 🔴 | ❌ | [McMac's](modules/mcmacs.md) | A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load. |
 | ❌ | 🔴 | ❌ | [Melagos the Smith](modules/melagos.md) | A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee. |
-| ❌ | 🟡 | 🚧 | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
+| ❌ | 🟡 | ✅ | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
 | ❌ | 🟡 | ❌ | [Mischief and Mayhem, Attorneys-at-Law](modules/mephisto.md) | A village law office where a devilish lawyer removes all bounties on the player's head for one gem. |
 | ❌ | 🔴 | ❌ | [Money Box](modules/moneybox.md) | A village jackpot machine: players feed gold into a shared box, and whoever puts in the coin that pushes it past a hidden threshold wins 90% of the pot. |
 | ❌ | 🔴 | ❌ | [Movie Theater](modules/movietheater.md) | A village movie theater with opening hours, a snack stand and three films that can each be watched once per day for a small reward. |
