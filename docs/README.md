@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1070)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1069)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1838,7 +1838,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
 | ❌ | 🟢 | ✅ | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
 | ❌ | 🟢 | ✅ | [Top Donators](modules/topdonators.md) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
-| ❌ | 🟡 | ❌ | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
+| ❌ | 🟡 | 🚧 | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ❌ | [Uploadavatars](modules/uploadavatars.md) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. |
 | ❌ | 🔴 | ❌ | [Use Chow](modules/usechow.md) | Adds hunger and a small food pack. |
 | ❌ | 🟡 | ❌ | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
