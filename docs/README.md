@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1086)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1085)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2519,7 +2519,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Lucky Dip](modules/luckydip.md) | A cheap village stand where players pay a few gold for a random prize. |
 | ❌ | 🔴 | ❌ | [Magical Arena](modules/magicarena.md) | An add-on to the Arena module that adds a second, potion-based player-vs-player arena. |
 | ❌ | 🟡 | 🚧 | [Market](modules/market.md) | Adds "The Market", a village location for out-of-character chatter that also shows the latest Message of the Day (rendered as Markdown) and the latest news line above its chat. Simple, but the MoTD part needs the league/commonmark library, which stock 1.1.x does not ship. |
-| ❌ | 🟡 | ❌ | [Mayors House](modules/mayor.md) | A simple village building where players can read admin notices, see the staff list and post problem reports in a commentary area. |
+| ❌ | 🟡 | 🚧 | [Mayors House](modules/mayor.md) | A simple village building where players can read admin notices, see the staff list and post problem reports in a commentary area. |
 | ❌ | 🔴 | ❌ | [McMac's](modules/mcmacs.md) | A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load. |
 | ❌ | 🔴 | ❌ | [Melagos the Smith](modules/melagos.md) | A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee. |
 | ❌ | 🟡 | ❌ | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
