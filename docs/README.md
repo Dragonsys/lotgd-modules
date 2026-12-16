@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1055)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1054)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1277,7 +1277,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | ✅ | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
 | ❌ | 🟡 | ❌ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
-| ❌ | 🟡 | ❌ | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
+| ❌ | 🟡 | 🚧 | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
 | ❌ | 🟢 | ✅ | [Soul Gems](modules/soulgem.md) | A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor. |
 | ❌ | 🟢 | ✅ | [Talk Ramius](modules/talktoram.md) | A graveyard event where the dead player chats with Ramius and gains grave fights and favor. |
 
