@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (368)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1082)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1081)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2431,7 +2431,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Additional Tattoos](modules/additionaltattoos.md) | Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. |
 | ❌ | 🔴 | ❌ | [Advance Village Statue](modules/astatue.md) | An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. |
 | ❌ | ⚪ | ➖ | [Advanced Hunting Grounds](modules/ahg.md) | An unfinished high-level hunting area meant to let veteran players level past 15. **Incompatible:** Levels players past 15 by replacing a core file; Resurrection's experience table and training stop at level 15. |
-| ❌ | 🟡 | ❌ | [Aelia's Gem Shop](modules/aelia.md) | A village shop that sells donation (lodge) points for gems, with a cap on points per dragon kill. |
+| ❌ | 🟡 | 🚧 | [Aelia's Gem Shop](modules/aelia.md) | A village shop that sells donation (lodge) points for gems, with a cap on points per dragon kill. |
 | ❌ | 🔴 | ❌ | [Akatsuchi's Rock Stacking](modules/rockstack.md) | A small push-your-luck village game: pay gold to stack rocks, one at a time, and try to beat the server's record height. A remake of the snowman-building module with a Naruto (Iwagakure) theme. |
 | ❌ | ⚪ | ➖ | [Allow Newday Purchasing](modules/newday.md) | A "Newday machine" in the village market that sells an immediate new day for gold. **Incompatible:** Sells an immediate extra new day; core allows one new day per game day. |
 | ❌ | 🔴 | ❌ | [Aloysius' Market](modules/aloysius.md) | A village trader who takes forest fights in exchange for a chance at one extra PvP fight. |
