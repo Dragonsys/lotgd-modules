@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (368)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1079)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1078)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2458,7 +2458,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Coffee Shop](modules/coffeeshop.md) | A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. |
 | ❌ | 🔴 | ❌ | [Color World Store](modules/colorworld.md) | A village shop where veteran players can recolour their name and, later, their title, once per dragon kill by default, with a fee that grows with dragon kills. |
 | ❌ | 🔴 | ❌ | [Community Brothel](modules/brothel.md) | An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. |
-| ❌ | 🟡 | ❌ | [Confections Shop](modules/robertconf.md) | A village candy shop: each confection costs a little gold and heals a few hitpoints, but eating too many gives a tummy ache that bans the player for a few days and costs hitpoints each morning. |
+| ❌ | 🟡 | 🚧 | [Confections Shop](modules/robertconf.md) | A village candy shop: each confection costs a little gold and heals a few hitpoints, but eating too many gives a tummy ache that bans the player for a few days and costs hitpoints each morning. |
 | ❌ | 🔴 | ❌ | [Configurable Statue Shoppe](modules/statueshop.md) | Players find up to three named statues in the forest, get a small new-day bonus while carrying them, and can trade them in at a village shop for experience, gems or max HP (each with a drawback). |
 | ❌ | 🔴 | ❌ | [Cory's Caricatures](modules/caricature.md) | A village shop that paints a caricature for gold. |
 | ❌ | 🔴 | ❌ | [Costume Shop](modules/costumeshop.md) | A seasonal shop ("Haunter's Lodge" for Halloween, or "Costume Shop" with Christmas text) where players rent a costume for a few game days. |
