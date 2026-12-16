@@ -11,9 +11,9 @@ function mephisto_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mischief and Mayhem, Attorneys-at-Law",
 		"author"=>"Silverfox<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mephisto/mephisto.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/ladymari/",
 		"requires"=>array(
 			"dag"=>"1.0|Dag Durnick's bounty office (bundled with Resurrection)",

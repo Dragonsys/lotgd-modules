@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function talentwagon_getmoduleinfo(){
 	$info = array(
 		"name"=>"TalentWagon",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"matt@mattmullen.net<br>Converted by Eric Baugh",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/talentwagon/talentwagon.zip",
 		"settings"=>array(
 			"justice"=>"Amount of justice (not used by the module),range,1,10,1|5",
 			"talentwagonloc"=>"Where does the talent wagon appear,string,50|".getsetting("villagename", LOCATION_FIELDS)

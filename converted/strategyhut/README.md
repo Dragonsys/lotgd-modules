@@ -1,8 +1,8 @@
 # The Strategy Hut
 
-`strategyhut.php` · **Category:** Village · **Version:** 2.0.0 · **Author:** Atrus
+`strategyhut.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Atrus
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A small hut where Atrus gives a piece of advice about the game for a fee in gold. The village link is shown to players
@@ -10,10 +10,13 @@ without a dragon kill (and to staff); the advice is picked at random from a list
 
 ## Installing on Resurrection
 1. Copy `strategyhut.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'strategyhut'` to `resurrection_bundled_modules()` and
-   `'strategyhut' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `strategyhut` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'strategyhut'` to `resurrection_bundled_modules()` and
+   `'strategyhut' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -25,6 +28,7 @@ No preferences.
 
 ## Changes from the original
 - Version raised from 1.0.2 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/strategyhut/strategyhut.zip>). Nothing else changed from the tested 2.0.0.
 - Added the entry guard; dropped the closing `?>`. `hutloc` was a `location` setting, which Resurrection refuses; it is
   now a `string` of 50 characters with the same default and follows a renamed village. The `cost` label said "per level"
   but the code always charged the flat amount; the label now says so.

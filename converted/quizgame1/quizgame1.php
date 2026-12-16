@@ -22,9 +22,9 @@ function quizgame1_getmoduleinfo() {
 	$info = array(
 		"name"=>"Quiz Game 1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quizgame1/quizgame1.zip",
 		"vertxtloc"=>"",
 		"settings"=>array(
 			"Quiz Game 1,title",

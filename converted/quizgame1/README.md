@@ -1,8 +1,8 @@
 # Quiz Game 1
 
-`quizgame1.php` · **Category:** Village · **Version:** 4.0 · **Author:** DaveS
+`quizgame1.php` · **Category:** Village · **Version:** 4.0.1 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 The "New Player Exam": a quiz for new players to find their way around the realm. Seven riddles, one a day, each answered
@@ -13,10 +13,13 @@ itself in the Quiz Loader's HQ when that module is active, and otherwise has its
 ## Installing on Resurrection
 1. Copy `quizgame1.php` into the game's `modules/` folder. (The original is `quizgame1.php` plus a support file
    `quizgame1/quizgame1.php`; they are merged into this one file, so there is no support folder.)
-2. Resurrection only installs modules on its bundled list. Add `'quizgame1'` to `resurrection_bundled_modules()` and
-   `'quizgame1' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `quizgame1` 4.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'quizgame1'` to `resurrection_bundled_modules()` and
+   `'quizgame1' => '4.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 The Quiz Loader (`quizload`) is optional. With it active the exam is listed in the Quiz HQ and a win is also entered in the
 player's Quiz Book; without it the exam shows in the village (`quizgame1loc`) and keeps no book.
@@ -43,6 +46,7 @@ One more setting, `secret`, is made at install and is not shown: the server's ke
 
 ## Changes from the original
 - Version raised from 3.03 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 4.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quizgame1/quizgame1.zip>). Nothing else changed from the tested 4.0.
 - Added the entry guard; dropped the closing `?>`. `quizgame1loc` was a `location` setting, which Resurrection refuses; it
   is now a `string` of 50 characters with the same default and follows a renamed village. The module and its support file
   are merged and the riddle pages are written once, driven by the settings.

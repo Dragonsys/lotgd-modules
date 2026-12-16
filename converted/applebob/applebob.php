@@ -12,10 +12,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function applebob_getmoduleinfo(){
     $info = array(
         "name"=>"Sichae's Apple Bobbing",
-        "version"=>"5.0",
+        "version"=>"5.0.1",
         "author"=>"Chris Vorndran & Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/applebob/applebob.zip",
         "settings"=>array(
             "Apple Bobbing - Settings,title",
 			"eatallowed"=>"How many apples may the player eat?,int|3",

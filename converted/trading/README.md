@@ -1,8 +1,8 @@
 # Trading
 
-`trading.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`trading.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A trading post in each village where players buy and sell twelve goods (Fox Pelts, Fish Eyes, Worms, Bat Wings, Eye of
@@ -13,10 +13,13 @@ Robbers", can take goods, gold or gems. Dragon kills empty the pack.
 ## Installing on Resurrection
 1. Copy `trading.php` into the game's `modules/` folder. (The original is split into `trading.php` and the support files
    `lib/trading.php` and `lib/trading_event.php`; they are merged into this one file, so there is no support folder.)
-2. Resurrection only installs modules on its bundled list. Add `'trading'` to `resurrection_bundled_modules()` and
-   `'trading' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `trading` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'trading'` to `resurrection_bundled_modules()` and
+   `'trading' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -34,6 +37,7 @@ Robbers", can take goods, gold or gems. Dragon kills empty the pack.
 
 ## Changes from the original
 - Version raised from 2.2 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trading/trading.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard; dropped the closing `?>`. The two support files are merged into the module and the code is table
   driven (one list of the goods). The credit link to pqcomp.com is dropped. The 24 per-player price and availability
   preferences, the `shop` preference and the undeclared `message` preference are dropped (see the next item).

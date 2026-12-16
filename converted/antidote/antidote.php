@@ -11,10 +11,10 @@ Translation Ready
 function antidote_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gypsy Addon - Poison Healing",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Seekey - Name Settings Idea by Iori<br>Converted by Eric Baugh",
 		"category"=>"Gypsy",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/antidote/antidote.zip",
 		"settings"=>array(
             "Poison Healing - Settings,title",
 			"costgems"=>"How much gems for Healing the Poison?,int|3",

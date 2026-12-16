@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (8)
+- ✅ **Converted** (383)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1067)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1287,7 +1287,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Clanleader Secret Room (Chatroom)](modules/clanleadersecretroom.md) | Two private chat rooms behind the Gypsy's curtain for clan leaders and founders of all clans. |
 | ❌ | 🔴 | ❌ | [Find the crimson leaf clover!](modules/crimsonleaf.md) | A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected. |
-| ❌ | 🟡 | 🚧 | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
+| ❌ | 🟡 | ✅ | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Gypsy Addon - Spring a Soul](modules/springsoul.md) | Adds a "Free a Soul" option to the Gypsy's tent: for a gem price the player can give a dead player 100 favor with Ramius so they can resurrect. |
 | ❌ | 🟢 | ➖ | [Jounin Secret Room (Chatroom)](modules/jouninsecretroom.md) | Two private chat rooms behind the gypsy's tent for players with 8+ dragon kills ("Jounin" rank on Shinobi Legends). In this version the rooms are closed and only show a notice. **Not planned:** A copy of `clanleadersecretroom` gated by dragon kills, and its rooms never open because of a bug. |
 | ❌ | 🔴 | ❌ | [Show the Crimson Leaf Clover in HOF](modules/hofcrimsonleaf.md) | Adds a Hall of Fame page listing the monthly winners recorded by the `crimsonleaf` (Crimson Leaf Clover) module. |
@@ -1838,7 +1838,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Stones](modules/stonesgame.md) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
 | ❌ | 🟢 | ✅ | [The Cell](modules/thecell.md) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
 | ❌ | 🟢 | ✅ | [Top Donators](modules/topdonators.md) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
-| ❌ | 🟡 | 🚧 | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
+| ❌ | 🟡 | ✅ | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ❌ | [Uploadavatars](modules/uploadavatars.md) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. |
 | ❌ | 🔴 | ❌ | [Use Chow](modules/usechow.md) | Adds hunger and a small food pack. |
 | ❌ | 🟡 | ❌ | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
@@ -2523,7 +2523,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [McMac's](modules/mcmacs.md) | A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load. |
 | ❌ | 🔴 | ❌ | [Melagos the Smith](modules/melagos.md) | A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee. |
 | ❌ | 🟡 | ✅ | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
-| ❌ | 🟡 | 🚧 | [Mischief and Mayhem, Attorneys-at-Law](modules/mephisto.md) | A village law office where a devilish lawyer removes all bounties on the player's head for one gem. |
+| ❌ | 🟡 | ✅ | [Mischief and Mayhem, Attorneys-at-Law](modules/mephisto.md) | A village law office where a devilish lawyer removes all bounties on the player's head for one gem. |
 | ❌ | 🔴 | ❌ | [Money Box](modules/moneybox.md) | A village jackpot machine: players feed gold into a shared box, and whoever puts in the coin that pushes it past a hidden threshold wins 90% of the pot. |
 | ❌ | 🔴 | ❌ | [Movie Theater](modules/movietheater.md) | A village movie theater with opening hours, a snack stand and three films that can each be watched once per day for a small reward. |
 | ❌ | 🔴 | ❌ | [Muad's Smoothie Shoppe](modules/muad.md) | A village smoothie shop selling a combat buff that is addictive: regular drinkers grow more addicted, prices rise, and skipping a day brings a withdrawal debuff. |
@@ -2536,9 +2536,9 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Plastic surgeon](modules/surgeon.md) | A village clinic ("Black Jack's Clinic") where players pay gems for an operation that raises or lowers charm, followed by a multi-day healing period with hitpoint loss. |
 | ❌ | 🔴 | ❌ | [Prankatorium](modules/prankstore.md) | A village shop that sometimes appears and sells one prank per day against another player: a mass mail, a news line, a scrolling village banner, a silly weapon or title for a day, or fake "vital info". |
 | ❌ | 🔴 | ➖ | [Pumpkin Carving Contest](modules/pumpkin.md) | A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. **Not planned:** The same carving contest is already converted as `pumpkinhouse`, which runs it in the Haunted House. |
-| ❌ | 🟡 | 🚧 | [Quiz Game 1](modules/quizgame1.md) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
+| ❌ | 🟡 | ✅ | [Quiz Game 1](modules/quizgame1.md) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
 | ❌ | 🔴 | ❌ | [Quiz Game 2: Gods and Goddesses](modules/quizgame2.md) | A mythology quiz of up to 8 riddles about gods from various pantheons, for players with at least 10 dragon kills. |
-| ❌ | 🟡 | 🚧 | [Quiz Loader](modules/quizload.md) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
+| ❌ | 🟡 | ✅ | [Quiz Loader](modules/quizload.md) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
 | ❌ | 🔴 | ❌ | [Recent Players List](modules/recentplayers.md) | A "Most Recent Players" page listing who has been online most recently, linked from the village, the login screen and the Warrior List. |
 | ❌ | 🔴 | ❌ | [Roman Bath](modules/romanbath.md) | An exclusive chat room for the top dragon killers (and players an admin grants access to), linked from the gardens or the inn. |
 | ❌ | 🔴 | ❌ | [Rune Scavenging](modules/runes.md) | Players find rune stones in the forest and graveyard and trade them at a village shop for random rewards or, in combinations, permanent stat increases. |
@@ -2548,7 +2548,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Seaendithas Smithe](modules/seaendithassmithe.md) | Monsters drop metal nuggets that a village smith is supposed to turn into an improved weapon or armor. |
 | ❌ | 🔴 | ❌ | [Secret Order of Masons](modules/masons.md) | An invitation-only secret society. |
 | ❌ | 🔴 | ❌ | [Shaman Shawn's](modules/shawns.md) | A replacement healer for the EarthGoneWrong setting: a chain of shaman tents that heals hit points for gold. It hides the core healer's hut and charges a flat price per hit point based on level. |
-| ❌ | 🟡 | 🚧 | [Sichae's Apple Bobbing](modules/applebob.md) | A small village market stand where players pay gold to bob for apples, with a chance of a small defence buff, a small defence penalty, or a minor heal. |
+| ❌ | 🟡 | ✅ | [Sichae's Apple Bobbing](modules/applebob.md) | A small village market stand where players pay gold to bob for apples, with a chance of a small defence buff, a small defence penalty, or a minor heal. |
 | ❌ | 🔴 | ❌ | [Sichae's Apple Shop](modules/sichshop.md) | A village shop selling magic apples for a small, level-based gold price. |
 | ❌ | 🔴 | ❌ | [Skinning and Tanning](modules/skintan.md) | A hunting side-job: players buy a skinning knife at a tanner's tent, skin forest monsters after winning fights, level up their skinning skill and sell the hides for gold. |
 | ❌ | 🔴 | ❌ | [Skronky Pot](modules/skronkypot.md) | A crude-humour village gag (from Improbable Island): players cough phlegm into a bucket kept by two midgets for a little gold each time. |
@@ -2560,7 +2560,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Streets](modules/streets.md) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
 | ❌ | 🔴 | ❌ | [Sympathy Buy](modules/sympathy.md) | A joke shop in the Shinobi Legends village Konohagakure where a shopkeeper sells the player "sympathy" once a day for gold, with a small chance of a gem or a charm point. |
 | ❌ | 🔴 | ❌ | [Tactical Studio](modules/tactics.md) | An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios. |
-| ❌ | 🟡 | 🚧 | [TalentWagon](modules/talentwagon.md) | A village job board where charming players perform as minstrel, actor, dancer or piper for gold; the job's charm requirement decides success or a humiliating failure. |
+| ❌ | 🟡 | ✅ | [TalentWagon](modules/talentwagon.md) | A village job board where charming players perform as minstrel, actor, dancer or piper for gold; the job's charm requirement decides success or a humiliating failure. |
 | ❌ | 🔴 | ❌ | [Tattoo DK Rewards](modules/tatdk.md) | Gives players bonus charm, gems and/or gold after a dragon kill, scaled by how many tattoos they have from the Petra module. |
 | ❌ | 🔴 | ❌ | [Temple of Suimar](modules/templesuimar.md) | A village temple where a priestess sells a small blessing buff or, for a much higher price, removes curse buffs left by other modules and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Thanksgiving Feast Contest](modules/turkey.md) | A seasonal village shop where players pay a small fee to cook a Thanksgiving feast and may win gold; the best result puts the player's name on a display in the village. |
@@ -2575,7 +2575,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [The Old Church](modules/oldchurch.md) | A spooky village location run by a shady priest. |
 | ❌ | 🟡 | ❌ | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
 | ❌ | 🔴 | ❌ | [The Starry Sky](modules/starrysky.md) | An unfinished village add-on (the readme marks it UNSTABLE): a "Starshrine" that lifts the player into a 20x20 starry sky grid with an alignment-based title while inside. |
-| ❌ | 🟡 | 🚧 | [The Strategy Hut](modules/strategyhut.md) | A newbie help shop: for a few gold, Atrus gives a random gameplay tip. |
+| ❌ | 🟡 | ✅ | [The Strategy Hut](modules/strategyhut.md) | A newbie help shop: for a few gold, Atrus gives a random gameplay tip. |
 | ❌ | ⚪ | ➖ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. **Incompatible:** Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. |
 | ❌ | 🟡 | ❌ | [The Tucker Prince](modules/tucker.md) | A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff. |
 | ❌ | 🔴 | ❌ | [Throw Produce](modules/throwstuff.md) | Adds a produce peddler next to the core Village Stocks: players pay gems to throw rotten vegetables at whoever is in the stocks, which costs the victim a point of charm. |

@@ -1,8 +1,8 @@
 # Quiz Loader
 
-`quizload.php` · **Category:** Village · **Version:** 4.0 · **Author:** DaveS
+`quizload.php` · **Category:** Village · **Version:** 4.0.1 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 The Quiz HQ, a village office where staff load a quiz of up to eight riddles. Each player may answer one riddle a day,
@@ -13,10 +13,13 @@ of winners or the days it stays open. Other quiz modules (such as Quiz Game 1) l
 ## Installing on Resurrection
 1. Copy `quizload.php` into the game's `modules/` folder. (The original is `quizload.php` plus a support file
    `quizload/quizload.php`; they are merged into this one file, so there is no support folder.)
-2. Resurrection only installs modules on its bundled list. Add `'quizload'` to `resurrection_bundled_modules()` and
-   `'quizload' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `quizload` 4.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'quizload'` to `resurrection_bundled_modules()` and
+   `'quizload' => '4.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 The settings page keeps the original's fields:
@@ -45,6 +48,7 @@ One more setting, `secret`, is made at install and is not shown: the server's ke
 
 ## Changes from the original
 - Version raised from 3.01 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 4.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quizload/quizload.zip>). Nothing else changed from the tested 4.0.
 - Added the entry guard; dropped the closing `?>`. `quizloadloc` was a `location` setting, which Resurrection refuses; it
   is now a `string` of 50 characters with the same default and follows a renamed village. The module and its support
   file are merged. The riddle pages, the answers and the reset are written once and driven by the settings instead of

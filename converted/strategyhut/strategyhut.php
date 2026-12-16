@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function strategyhut_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Strategy Hut",
-		"version"=>"2.0.0",
+		"version"=>"2.0.1",
 		"author"=>"Atrus<br>Converted by Eric Baugh",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/strategyhut/strategyhut.zip",
 		"settings"=>array(
 			"cost"=>"How much gold does a visit cost,int|5",
 			"hutloc"=>"Where does it appear,string,50|".getsetting("villagename", LOCATION_FIELDS)

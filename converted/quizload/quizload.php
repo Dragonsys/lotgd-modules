@@ -19,9 +19,9 @@ function quizload_getmoduleinfo() {
 	$info = array(
 		"name"=>"Quiz Loader",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quizload/quizload.zip",
 		"vertxtloc"=>"",
 		"settings"=>array(
 			"Quiz Load,title",

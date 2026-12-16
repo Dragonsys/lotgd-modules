@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function trading_getmoduleinfo(){
 	$info = array(
 		"name"=>"Trading",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"Lonny Luberts<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trading/trading.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"prefs"=>array(
 			"Trading Module User Preferences,title",
