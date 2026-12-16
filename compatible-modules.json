@@ -366,6 +366,16 @@
         }
       }
     ],
+    "backdoor": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/backdoor.php": "9eb3c953d6cb5686e07a6c402ee6210e43ccd4477103e9b49169112939d3be41"
+        }
+      }
+    ],
     "balrog": [
       {
         "version": "2.0.2",
@@ -1478,6 +1488,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/druid.php": "c6d21e507d2f14e449aee245c8768d10104487fa495968997965507afb70c5cd"
+        }
+      }
+    ],
+    "drunkard": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/drunkard.php": "c2e193ab3450fb419c08c33fa07c2b7763f080d19259a71f80ef8524ce423fb7"
         }
       }
     ],
@@ -2841,6 +2861,16 @@
         }
       }
     ],
+    "innchat": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/innchat.php": "edb7140b15849b3f2e1131aee6214cf4497f818a80d550b40253e89b91f062ae"
+        }
+      }
+    ],
     "interest": [
       {
         "version": "2.0.1",
@@ -3150,6 +3180,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/lostsorceress.php": "a4dd7883e6484beed02bf028e7e7e457a557114f6e5553629379a929895a453f"
+        }
+      }
+    ],
+    "lowspirits": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lowspirits.php": "178d1a26597e2bae007cc0857c66e6e9fd9bb2347709dbc60f682afd01e60d23"
         }
       }
     ],
@@ -4301,6 +4341,16 @@
         }
       }
     ],
+    "salesman": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/salesman.php": "71d8065d36b31fc53e1fd3504a0c8af945a506ada8d1d7d74da2d296dc1197c5"
+        }
+      }
+    ],
     "samurai": [
       {
         "version": "2.0.1",
@@ -4542,6 +4592,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/smith.php": "c5f3461f22eab33000dd1c0b6b6ba381f16bd9ff6dc0efd13b18638bdcaf3eb1"
+        }
+      }
+    ],
+    "sneeze": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/sneeze.php": "a5645f4aa20497a4f3bbdd75731f81a335af0156d7b988fc5705b6d1d5398a13"
         }
       }
     ],
@@ -4988,6 +5048,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/theflower.php": "6b6bec85ff190b40c2ffa33b8a580850f0398f612db909e317c3978a67657644"
+        }
+      }
+    ],
+    "thiefden": [
+      {
+        "version": "2.0.1",
+        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/thiefden.php": "19bcf3234c45d3a9ae2345469ec8b4b713e28660b76b5c1807a0e1fdacb1e063"
         }
       }
     ],
