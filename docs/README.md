@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1075)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1074)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2523,7 +2523,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [McMac's](modules/mcmacs.md) | A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load. |
 | ❌ | 🔴 | ❌ | [Melagos the Smith](modules/melagos.md) | A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee. |
 | ❌ | 🟡 | ✅ | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
-| ❌ | 🟡 | ❌ | [Mischief and Mayhem, Attorneys-at-Law](modules/mephisto.md) | A village law office where a devilish lawyer removes all bounties on the player's head for one gem. |
+| ❌ | 🟡 | 🚧 | [Mischief and Mayhem, Attorneys-at-Law](modules/mephisto.md) | A village law office where a devilish lawyer removes all bounties on the player's head for one gem. |
 | ❌ | 🔴 | ❌ | [Money Box](modules/moneybox.md) | A village jackpot machine: players feed gold into a shared box, and whoever puts in the coin that pushes it past a hidden threshold wins 90% of the pot. |
 | ❌ | 🔴 | ❌ | [Movie Theater](modules/movietheater.md) | A village movie theater with opening hours, a snack stand and three films that can each be watched once per day for a small reward. |
 | ❌ | 🔴 | ❌ | [Muad's Smoothie Shoppe](modules/muad.md) | A village smoothie shop selling a combat buff that is addictive: regular drinkers grow more addicted, prices rise, and skipping a day brings a withdrawal debuff. |
