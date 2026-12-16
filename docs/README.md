@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (383)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1063)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1062)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1429,7 +1429,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ❌ | [Crying Lady](modules/crying.md) | An inn event that pays off the diamond ring found by breaking into the inn (`breakin` module). |
-| ❌ | 🟡 | ❌ | [Drunkard](modules/drunkard.md) | Small inn event: a drunk patron bumps into the player, who either gets ale spilled on them (lose 1 charm) or helps him to a chair (gain 1 charm). |
+| ❌ | 🟡 | 🚧 | [Drunkard](modules/drunkard.md) | Small inn event: a drunk patron bumps into the player, who either gets ale spilled on them (lose 1 charm) or helps him to a chair (gain 1 charm). |
 | ❌ | 🟡 | ❌ | [Shady Salesman](modules/salesman.md) | An inn special event where a shady salesman offers a mystery item for gold. |
 | ❌ | 🟡 | ❌ | [Sneeze](modules/sneeze.md) | An inn event where a sick patron sneezes on the player, who wakes up next day with a cold (a defense penalty). |
 
