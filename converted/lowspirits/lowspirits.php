@@ -10,10 +10,10 @@ require_once("lib/http.php");
 function lowspirits_getmoduleinfo() {
 	$info = array(
 		"name"=>"Low Spirits",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Deedee and Mentaloid<br>Converted by Eric Baugh",
 		"category"=>"Inn",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lowspirits/lowspirits.zip",
 		"settings"=>array(
 			"Low Spirits,title",
 			"cost"=>"How many gems does this action cost,int|2",

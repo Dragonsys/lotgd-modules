@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (383)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (390)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1060)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1402,7 +1402,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Additional Inn Chat topics](modules/innchat.md) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. |
+| ❌ | 🟡 | ✅ | [Additional Inn Chat topics](modules/innchat.md) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. |
 | ❌ | 🔴 | ❌ | [Arcade Game](modules/arcadegame.md) | An arcade machine in the inn. |
 | ❌ | 🔴 | ❌ | [Billboard](modules/billboard.md) | A notice board in the inn where each player can pin one short offer per game day. Posts expire after a set number of days, and there is a chat area under the board. |
 | ❌ | 🔴 | ❌ | [Breakin Module](modules/breakin.md) | Adds a hidden back door to the inn, reached from the capital's stables, letting players with PvP fights left try to sneak in and attack sleeping inn guests. |
@@ -1415,13 +1415,13 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ✅ | — | ✅ | [Exotic Drinks](modules/drinks.md) | Core drinks and drunkenness system for the inn bar. |
 | ❌ | 🔴 | ❌ | [Flirt with Others](modules/flirt.md) | Player-to-player flirting at the Inn: send one flirt a day to an unmarried player of the opposite sex, who can accept or ignore it for an experience gain or loss. |
 | ❌ | 🔴 | ❌ | [Free Ale](modules/freeale.md) | Players can pay for a round of ale at the Inn bar; the paid ales are then free for other players (one free ale per player per day). |
-| ❌ | 🟡 | 🚧 | [Inn Backdoor](modules/backdoor.md) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. |
+| ❌ | 🟡 | ✅ | [Inn Backdoor](modules/backdoor.md) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. |
 | ❌ | 🔴 | ❌ | [Inn Cellar](modules/cellar.md) | Adds an explorable cellar to the inn with a daily number of "cellar moves". |
 | ❌ | 🔴 | ❌ | [Kneipenerweiterungen (Inn Extensions)](modules/kneipenerweiterung.md) | German-language additions to the inn: buy a round of free ale for everyone, die of alcohol poisoning when too drunk, and a paid bulletin board ("Schwarzes Brett") shown in the inn description. |
-| ❌ | 🟡 | 🚧 | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
+| ❌ | 🟡 | ✅ | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
 | ✅ | — | ✅ | [Seth the Bard's Songs](modules/sethsong.md) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | ❌ | 🔴 | ❌ | [Six's Super Six](modules/supersix.md) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. |
-| ❌ | 🟡 | 🚧 | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
+| ❌ | 🟡 | ✅ | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
 | ✅ | — | ✅ | [Violet and Seth Lovers](modules/lovers.md) | The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
 
 ## Inn Specials
@@ -1429,9 +1429,9 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ❌ | [Crying Lady](modules/crying.md) | An inn event that pays off the diamond ring found by breaking into the inn (`breakin` module). |
-| ❌ | 🟡 | 🚧 | [Drunkard](modules/drunkard.md) | Small inn event: a drunk patron bumps into the player, who either gets ale spilled on them (lose 1 charm) or helps him to a chair (gain 1 charm). |
-| ❌ | 🟡 | 🚧 | [Shady Salesman](modules/salesman.md) | An inn special event where a shady salesman offers a mystery item for gold. |
-| ❌ | 🟡 | 🚧 | [Sneeze](modules/sneeze.md) | An inn event where a sick patron sneezes on the player, who wakes up next day with a cold (a defense penalty). |
+| ❌ | 🟡 | ✅ | [Drunkard](modules/drunkard.md) | Small inn event: a drunk patron bumps into the player, who either gets ale spilled on them (lose 1 charm) or helps him to a chair (gain 1 charm). |
+| ❌ | 🟡 | ✅ | [Shady Salesman](modules/salesman.md) | An inn special event where a shady salesman offers a mystery item for gold. |
+| ❌ | 🟡 | ✅ | [Sneeze](modules/sneeze.md) | An inn event where a sick patron sneezes on the player, who wakes up next day with a cold (a defense penalty). |
 
 ## Inventory
 

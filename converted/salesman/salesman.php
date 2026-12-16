@@ -45,10 +45,10 @@ Modified so that Cedrick's potions will give as much bonus as the ones he sells.
 function salesman_getmoduleinfo(){
 	$info = array(
 		"name"=>"Shady Salesman",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`\$Red Yates`0<br>Converted by Eric Baugh",
 		"category"=>"Inn Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/salesman/salesman.zip",
 		"settings"=>array(
 			"Shady Salesman Settings,title",
 			"rawchance"=>"Raw chance of encountering the salesman,range,5,100,1|50",

@@ -1,8 +1,8 @@
 # Inn Backdoor
 
-`backdoor.php` · **Category:** Inn · **Version:** 2.0 · **Author:** Robert
+`backdoor.php` · **Category:** Inn · **Version:** 2.0.1 · **Author:** Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds "Open the Backdoor" to the inn. Each time the door is opened, one of 15 small scenes shows: a cat chased by a dog,
@@ -12,10 +12,13 @@ gold coin on the ground gives 1 gold, and a rat bite costs one forest fight.
 
 ## Installing on Resurrection
 1. Copy `backdoor.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'backdoor'` to `resurrection_bundled_modules()` and
-   `'backdoor' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `backdoor` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'backdoor'` to `resurrection_bundled_modules()` and
+   `'backdoor' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -28,6 +31,7 @@ No preferences.
 
 ## Changes from the original
 - Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/backdoor/backdoor.zip>). Nothing else changed from the tested 2.0.
 - Version raised from 1.2 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`. The three settings had no type (a 255-character box); they are now
   `string` of 50 characters, and every `get_module_setting()` names the module.

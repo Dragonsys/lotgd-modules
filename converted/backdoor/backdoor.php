@@ -5,9 +5,9 @@ function backdoor_getmoduleinfo(){
 	$info = array(
 	"name"=>"Inn Backdoor",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"category"=>"Inn",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/backdoor/backdoor.zip",
 	"settings"=>array(
 		"the Inn Backdoor Settings,title",
 		"male"=>"Name of male seen kissing?,string,50|Seth",

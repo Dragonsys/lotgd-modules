@@ -1,8 +1,8 @@
 # Shady Salesman
 
-`salesman.php` · **Category:** Inn Specials · **Version:** 2.0 · **Author:** Red Yates
+`salesman.php` · **Category:** Inn Specials · **Version:** 2.0.1 · **Author:** Red Yates
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An inn event. A shady figure offers a mystery item for a price of gold per level. The player accepts or passes. Most
@@ -12,10 +12,13 @@ once a day and only to players who can pay.
 
 ## Installing on Resurrection
 1. Copy `salesman.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'salesman'` to `resurrection_bundled_modules()` and
-   `'salesman' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `salesman` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'salesman'` to `resurrection_bundled_modules()` and
+   `'salesman' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -32,6 +35,7 @@ once a day and only to players who can pay.
 
 ## Changes from the original
 - Version raised from 1.5 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/salesman/salesman.zip>). Nothing else changed from the tested 2.0.
 - Version raised from 1.5 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`. The settings group title was corrected; `extrahps` had no default
   (now 0); every `get_module_setting()` / `get_module_pref()` / `set_module_pref()` names the module.

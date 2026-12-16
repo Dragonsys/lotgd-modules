@@ -7,10 +7,10 @@ require_once("lib/http.php");
 function thiefden_getmoduleinfo() {
     $info = array(
         "name"=>"The Thieves Den and Upstairs",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Sneakabout<br>Converted by Eric Baugh",
         "category"=>"Inn",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/thiefden/thiefden.zip",
         "settings"=>array(
             "Thieves Den and Upstairs - Settings,title",
             "traintimes"=>"How many times can you train each day?,int|3",

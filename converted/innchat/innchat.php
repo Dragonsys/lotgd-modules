@@ -7,9 +7,9 @@ function innchat_getmoduleinfo(){
 	$info = array(
 		"name"=>"Additional Inn Chat topics",
 		"author"=>"JT Traub (as a demo for Anpera)<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Inn",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/innchat/innchat.zip",
 	);
 	return $info;
 }

@@ -13,10 +13,10 @@ require_once("lib/http.php");
 function sneeze_getmoduleinfo(){
     $info = array(
         "name"=>"Sneeze",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Inn Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/sneeze/sneeze.zip",
         "settings"=>array(
             "Sneeze - Settings,title",
 			"dkprot"=>"Protect users under this many DKs,int|0",

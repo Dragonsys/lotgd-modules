@@ -1,8 +1,8 @@
 # Drunkard
 
-`drunkard.php` · **Category:** Inn Specials · **Version:** 2.0 · **Author:** JT Traub, with mods suggested by Jason Still
+`drunkard.php` · **Category:** Inn Specials · **Version:** 2.0.1 · **Author:** JT Traub, with mods suggested by Jason Still
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An inn event. A very drunk patron stumbles into the player. Most of the time his glass is empty, the player helps him to
@@ -11,10 +11,13 @@ spills over the player, who loses a point of charm. The drunk shows up a limited
 
 ## Installing on Resurrection
 1. Copy `drunkard.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'drunkard'` to `resurrection_bundled_modules()` and
-   `'drunkard' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `drunkard` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'drunkard'` to `resurrection_bundled_modules()` and
+   `'drunkard' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -28,6 +31,7 @@ spills over the player, who loses a point of charm. The drunk shows up a limited
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/drunkard/drunkard.zip>). Nothing else changed from the tested 2.0.
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author. The
   author text had an HTML line break; it is plain text now.
 - Added the entry guard; dropped the closing `?>`. Every setting and preference call names the module.

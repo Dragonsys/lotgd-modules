@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function drunkard_getmoduleinfo(){
 	$info = array(
 		"name"=>"Drunkard",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub, with mods suggested by Jason Still<br>Converted by Eric Baugh",
 		"category"=>"Inn Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/drunkard/drunkard.zip",
 		"settings"=>array(
 			"Drunkard Event Settings,title",
 			"spillchance"=>"Chance that the drunk spills beer on you.,range,0,100,1|30",
