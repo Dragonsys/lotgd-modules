@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (383)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1067)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1066)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1402,7 +1402,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Additional Inn Chat topics](modules/innchat.md) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. |
+| ❌ | 🟡 | 🚧 | [Additional Inn Chat topics](modules/innchat.md) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. |
 | ❌ | 🔴 | ❌ | [Arcade Game](modules/arcadegame.md) | An arcade machine in the inn. |
 | ❌ | 🔴 | ❌ | [Billboard](modules/billboard.md) | A notice board in the inn where each player can pin one short offer per game day. Posts expire after a set number of days, and there is a chat area under the board. |
 | ❌ | 🔴 | ❌ | [Breakin Module](modules/breakin.md) | Adds a hidden back door to the inn, reached from the capital's stables, letting players with PvP fights left try to sneak in and attack sleeping inn guests. |
