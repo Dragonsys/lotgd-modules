@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1069)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1068)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2538,7 +2538,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Pumpkin Carving Contest](modules/pumpkin.md) | A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. **Not planned:** The same carving contest is already converted as `pumpkinhouse`, which runs it in the Haunted House. |
 | ❌ | 🟡 | ❌ | [Quiz Game 1](modules/quizgame1.md) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
 | ❌ | 🔴 | ❌ | [Quiz Game 2: Gods and Goddesses](modules/quizgame2.md) | A mythology quiz of up to 8 riddles about gods from various pantheons, for players with at least 10 dragon kills. |
-| ❌ | 🟡 | ❌ | [Quiz Loader](modules/quizload.md) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
+| ❌ | 🟡 | 🚧 | [Quiz Loader](modules/quizload.md) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
 | ❌ | 🔴 | ❌ | [Recent Players List](modules/recentplayers.md) | A "Most Recent Players" page listing who has been online most recently, linked from the village, the login screen and the Warrior List. |
 | ❌ | 🔴 | ❌ | [Roman Bath](modules/romanbath.md) | An exclusive chat room for the top dragon killers (and players an admin grants access to), linked from the gardens or the inn. |
 | ❌ | 🔴 | ❌ | [Rune Scavenging](modules/runes.md) | Players find rune stones in the forest and graveyard and trade them at a village shop for random rewards or, in combinations, permanent stat increases. |
