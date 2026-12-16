@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1090)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1089)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -277,7 +277,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Abandoned House](modules/abh.md) | A flavour-only location for the Dark Alley module: an empty abandoned house with nothing to do. |
-| ❌ | 🟡 | ❌ | [Eva's House](modules/eva.md) | A medium's house in the Dark Alley that replaces the core gypsy: pay gold to hold a seance and chat in the Shades commentary with dead players. |
+| ❌ | 🟡 | 🚧 | [Eva's House](modules/eva.md) | A medium's house in the Dark Alley that replaces the core gypsy: pay gold to hold a seance and chat in the Shades commentary with dead players. |
 | ❌ | 🔴 | ❌ | [Myrrdin's House](modules/myrrdin.md) | A shop in the Dark Alley where players buy an extra use/level of any specialty skill for gold and gems. |
 | ❌ | 🔴 | ❌ | [Nerwen's House](modules/nerwen.md) | An elven fortune teller in the Dark Alley. |
 | ❌ | 🔴 | ❌ | [Raimus' Aide](modules/raide.md) | A Dark Alley shop where players buy favour with Ramius (spelled "Raimus" in the module) for gold. |
