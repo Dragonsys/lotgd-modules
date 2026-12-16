@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1071)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1070)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1287,7 +1287,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Clanleader Secret Room (Chatroom)](modules/clanleadersecretroom.md) | Two private chat rooms behind the Gypsy's curtain for clan leaders and founders of all clans. |
 | ❌ | 🔴 | ❌ | [Find the crimson leaf clover!](modules/crimsonleaf.md) | A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected. |
-| ❌ | 🟡 | ❌ | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
+| ❌ | 🟡 | 🚧 | [Gypsy Addon - Poison Healing](modules/antidote.md) | Lets the Gypsy sell an antidote that removes a named "poison" buff and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Gypsy Addon - Spring a Soul](modules/springsoul.md) | Adds a "Free a Soul" option to the Gypsy's tent: for a gem price the player can give a dead player 100 favor with Ramius so they can resurrect. |
 | ❌ | 🟢 | ➖ | [Jounin Secret Room (Chatroom)](modules/jouninsecretroom.md) | Two private chat rooms behind the gypsy's tent for players with 8+ dragon kills ("Jounin" rank on Shinobi Legends). In this version the rooms are closed and only show a notice. **Not planned:** A copy of `clanleadersecretroom` gated by dragon kills, and its rooms never open because of a bug. |
 | ❌ | 🔴 | ❌ | [Show the Crimson Leaf Clover in HOF](modules/hofcrimsonleaf.md) | Adds a Hall of Fame page listing the monthly winners recorded by the `crimsonleaf` (Crimson Leaf Clover) module. |
