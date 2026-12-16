@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1085)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1084)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2593,7 +2593,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Vessa's Gem Shop](modules/vessa.md) | A village gem exchange where players buy gems for gold and sell gems back, with daily limits, a level range and a shared stock of gems. |
 | ❌ | 🔴 | ❌ | [Village Events](modules/villageevents.md) | Posts random atmospheric lines (a dragon flying over, an imp scuttling past, a goat nibbling a player's clothes) into village chat, posted by an NPC account the module creates. |
 | ❌ | 🟡 | ❌ | [Village module switcher](modules/vmodswitch.md) | Adds variety to the village by picking a few random village modules each server day and either hiding them (so they are "closed" that day) or showing only them. |
-| ❌ | 🟡 | ❌ | [Village Statue](modules/statue.md) | Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page. |
+| ❌ | 🟡 | 🚧 | [Village Statue](modules/statue.md) | Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page. |
 | ❌ | 🟡 | ❌ | [Village Stocks](modules/stocks.md) | A flavor item in the capital: a set of stocks that one player at a time can get stuck in by examining them, freeing whoever was there before. |
 | ❌ | 🔴 | ❌ | [Villager's Hut](modules/villhut.md) | A small seasonal village stop (trick-or-treat style): take bags of sweets from an unattended porch for a little healing, but greed is punished. |
 | ❌ | 🔴 | ❌ | [Vypera the Gainer](modules/vypera.md) | A village shop where players trade forest turns for experience at a reduced rate, for players short on time. |
