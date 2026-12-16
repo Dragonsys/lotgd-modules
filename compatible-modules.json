@@ -957,6 +957,16 @@
         }
       }
     ],
+    "consolation": [
+      {
+        "version": "1.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/consolation.php": "726e1f114dc7be828fe1c081c9b85b43e5cf582566fa5dcc6938bb3054f5e060"
+        }
+      }
+    ],
     "cookie": [
       {
         "version": "2.0.1",
@@ -2595,6 +2605,16 @@
         }
       }
     ],
+    "gravespeak": [
+      {
+        "version": "1.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravespeak.php": "9212f89437351fd8672b0dfcd5b23dfa0ab11dea74712cb4caefe2570934a646"
+        }
+      }
+    ],
     "gravestones": [
       {
         "version": "2.0.1",
@@ -3052,6 +3072,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/lep.php": "f7c2a5058f36f2ff2b7eba7c18e294a6df6bbf63820a802ae6f0ef5e4120112f"
+        }
+      }
+    ],
+    "lichencounter": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lichencounter.php": "7d56c4418dd6714286242200b229cea961d5f69a5e60d2c644b35ff9285f0202"
         }
       }
     ],
@@ -3797,6 +3827,16 @@
         }
       }
     ],
+    "otherwayresurrect": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/otherwayresurrect.php": "7d83539aec8a516d7ae0c0481cb9dca5e4c69fdb2e1c771fc65a317a5f285ada"
+        }
+      }
+    ],
     "peerpressure": [
       {
         "version": "2.0.1",
@@ -4137,6 +4177,16 @@
         }
       }
     ],
+    "ramcry": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ramcry.php": "d486b37e094f608f803b93c1ba83a310d59c02fd79c1574648038b66eda944af"
+        }
+      }
+    ],
     "ramiusaltar": [
       {
         "version": "2.0.1",
@@ -4152,6 +4202,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/ramiusaltar.php": "f7d0b59d0746b504e8da4720d5c3550f4a47afbe68b3f54c033049c51e10caa0"
+        }
+      }
+    ],
+    "ramiuspleased": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ramiuspleased.php": "71397622276c57d8a674f66c1bc8bc3176f6bf25c5d1b3fdf2a97c9105d605c3"
         }
       }
     ],
@@ -4221,6 +4281,16 @@
         }
       }
     ],
+    "resbalance": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/resbalance.php": "7e558db6dd407add98b69078b0947196b09c2d5059b392b25cb29f4ff64e75b3"
+        }
+      }
+    ],
     "resets": [
       {
         "version": "4.0.1",
@@ -4239,6 +4309,16 @@
         }
       }
     ],
+    "restoresoul": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/restoresoul.php": "1a3f0a802065210dc5aa576b97959facd1046bb8c250aa60e507aa38b2060b1b"
+        }
+      }
+    ],
     "restorespecialty": [
       {
         "version": "2.0.1",
@@ -4254,6 +4334,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/restorespecialty.php": "009777b13e3ab19d5370617dc912f43fd2d8b2bcfd637a279ae828cc925d6dd4"
+        }
+      }
+    ],
+    "rewardtheshadows": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rewardtheshadows.php": "df3ee780a6e4f57410534302c40f9acd819d1c715d28ffb6157778ee1ccfe746"
         }
       }
     ],
@@ -4394,6 +4484,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/savefairy.php": "116a75aaf7ef246c4c0bbe6411e80eb084c6d0fdcf78c082c2f51d422115f38a"
+        }
+      }
+    ],
+    "scavenge": [
+      {
+        "version": "2.0.1",
+        "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/scavenge.php": "e86ef1025d903cb2c12d023ac8dfa96595227c5246a86b4b306e69a47504ba5c"
         }
       }
     ],
