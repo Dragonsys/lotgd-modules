@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (375)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1073)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1072)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2548,7 +2548,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Seaendithas Smithe](modules/seaendithassmithe.md) | Monsters drop metal nuggets that a village smith is supposed to turn into an improved weapon or armor. |
 | ❌ | 🔴 | ❌ | [Secret Order of Masons](modules/masons.md) | An invitation-only secret society. |
 | ❌ | 🔴 | ❌ | [Shaman Shawn's](modules/shawns.md) | A replacement healer for the EarthGoneWrong setting: a chain of shaman tents that heals hit points for gold. It hides the core healer's hut and charges a flat price per hit point based on level. |
-| ❌ | 🟡 | ❌ | [Sichae's Apple Bobbing](modules/applebob.md) | A small village market stand where players pay gold to bob for apples, with a chance of a small defence buff, a small defence penalty, or a minor heal. |
+| ❌ | 🟡 | 🚧 | [Sichae's Apple Bobbing](modules/applebob.md) | A small village market stand where players pay gold to bob for apples, with a chance of a small defence buff, a small defence penalty, or a minor heal. |
 | ❌ | 🔴 | ❌ | [Sichae's Apple Shop](modules/sichshop.md) | A village shop selling magic apples for a small, level-based gold price. |
 | ❌ | 🔴 | ❌ | [Skinning and Tanning](modules/skintan.md) | A hunting side-job: players buy a skinning knife at a tanner's tent, skin forest monsters after winning fights, level up their skinning skill and sell the hides for gold. |
 | ❌ | 🔴 | ❌ | [Skronky Pot](modules/skronkypot.md) | A crude-humour village gag (from Improbable Island): players cough phlegm into a bucket kept by two midgets for a little gold each time. |
