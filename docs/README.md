@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1083)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1082)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2421,7 +2421,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Restore Soul from Ancient Halls](modules/refreshsoul.md) | The Valhalla equivalent of Ramius' "restore soul": in the Ancient Halls, dead players can pay favour to Odin to refill their soul points. |
 | ❌ | 🔴 | ❌ | [Spring of Urda](modules/urda.md) | A random event in the Valhalla module's Ancient Hall (the afterlife for good-aligned players). |
 | ❌ | 🔴 | ❌ | [Talk Odin](modules/talktoodin.md) | A Valhalla version of Talk to Ramius: in the Ancient Halls the player chats with Odin and gains grave fights and favor. |
-| ❌ | 🟡 | ❌ | [Yggdrasil - The Tree Of Life](modules/yggdrasil.md) | A gem sink: at the Tree of Life in a chosen village, players offer gems to Odin for favour (`deathpower`), up to a daily limit, optionally at the cost of forest fights or grave fights. |
+| ❌ | 🟡 | 🚧 | [Yggdrasil - The Tree Of Life](modules/yggdrasil.md) | A gem sink: at the Tree of Life in a chosen village, players offer gems to Odin for favour (`deathpower`), up to a daily limit, optionally at the cost of forest fights or grave fights. |
 
 ## Village
 
