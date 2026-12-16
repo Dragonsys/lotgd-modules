@@ -13,10 +13,10 @@ require_once("lib/http.php");
 function mayor_getmoduleinfo(){
 	$info = array(
 	"name"=>"Mayors House",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Village",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mayor/mayor.zip",
 	"settings"=>array(
 		"Mayors House - Settings,title",
 		"where"=>"Where is the Mayors House located? (village name),string,25|".getsetting("villagename", LOCATION_FIELDS),

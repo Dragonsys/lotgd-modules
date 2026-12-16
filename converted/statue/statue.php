@@ -10,9 +10,9 @@ function statue_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village Statue",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/statue/statue.zip",
 		"settings"=>array(
 			"Village Statue Settings,title",
 			"hero"=>"Who is the statue of? (account id)|",

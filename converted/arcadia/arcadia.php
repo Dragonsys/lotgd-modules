@@ -8,10 +8,10 @@ require_once("lib/villagenav.php");
 function arcadia_getmoduleinfo(){
         $info = array(
                 "name"=>"Arcadia Village",
-                "version"=>"3.0",
+                "version"=>"3.0.1",
                 "author"=>"`4D`)hampir `4K`)ampf`0<br>Converted by Eric Baugh",
                 "category"=>"Village",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/arcadia/arcadia.zip",
                 "vertxtloc"=>"http://dragonprime.net/users/Dhampir/",
                 "settings"=>array(
                         "Aracadia Settings,title",

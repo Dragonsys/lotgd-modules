@@ -5,9 +5,9 @@ function darkalley_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Dark Alley",
 		"author"=>"Spider<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/darkalley/darkalley.zip",
 		"settings"=>array(
 			"specialchance"=>"Chance for Something Special in the Alley,range,0,100,1|15",
 			"alleyloc"=>"What city is the alley in? (village name),string,25|".getsetting("villagename", LOCATION_FIELDS)

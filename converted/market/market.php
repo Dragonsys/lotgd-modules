@@ -12,9 +12,9 @@ CC-BY-SA 4.0 github:tifasnow https://github.com/tifasnow/logd_market/
         $info = array(
             "name"=>"Market",
             "author"=>"Tifa Zabat<br>Converted by Eric Baugh",
-            "version"=>"2.0",
+            "version"=>"2.0.1",
             "category"=>"Village",
-            "download"=>"",
+            "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/market/market.zip",
             "prefs"=>array(
                 "Market,title",
                 "market"=>"Has the user visited the Market?,bool|0",

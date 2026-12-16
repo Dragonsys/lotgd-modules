@@ -5,9 +5,9 @@ function eva_getmoduleinfo(){
 	$info = array(
 		"name"=>"Eva's House",
 		"author"=>"Spider<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Alley",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/eva/eva.zip",
 		"requires"=>array(
 			"darkalley"=>"1.2|Spider, The Dark Alley",
 		),

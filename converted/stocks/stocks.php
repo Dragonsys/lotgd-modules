@@ -10,9 +10,9 @@ function stocks_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village Stocks",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stocks/stocks.zip",
 		"settings"=>array(
 			"Village Stocks Settings,title",
 			"victim"=>"Who is in the stocks? (account id)|",

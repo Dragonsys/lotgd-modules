@@ -5,9 +5,9 @@ function yggdrasil_getmoduleinfo(){
 	$info = array(
 		"name"=>"Yggdrasil - The Tree Of Life",
 		"author"=>"`6Chris Vorndran,(Ramius Crystals) `%K`1alisiin `6Modifications`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Valhalla Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/yggdrasil/yggdrasil.zip",
 		"description"=>"Gem Dump. Gem is traded for favor.",
 		"settings"=>array(
 			"Yggdrasil - General Settings,title",

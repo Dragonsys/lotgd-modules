@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (9)
+- ✅ **Converted** (368)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1082)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -277,7 +277,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Abandoned House](modules/abh.md) | A flavour-only location for the Dark Alley module: an empty abandoned house with nothing to do. |
-| ❌ | 🟡 | 🚧 | [Eva's House](modules/eva.md) | A medium's house in the Dark Alley that replaces the core gypsy: pay gold to hold a seance and chat in the Shades commentary with dead players. |
+| ❌ | 🟡 | ✅ | [Eva's House](modules/eva.md) | A medium's house in the Dark Alley that replaces the core gypsy: pay gold to hold a seance and chat in the Shades commentary with dead players. |
 | ❌ | 🔴 | ❌ | [Myrrdin's House](modules/myrrdin.md) | A shop in the Dark Alley where players buy an extra use/level of any specialty skill for gold and gems. |
 | ❌ | 🔴 | ❌ | [Nerwen's House](modules/nerwen.md) | An elven fortune teller in the Dark Alley. |
 | ❌ | 🔴 | ❌ | [Raimus' Aide](modules/raide.md) | A Dark Alley shop where players buy favour with Ramius (spelled "Raimus" in the module) for gold. |
@@ -1094,7 +1094,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
 | ❌ | 🟡 | ❌ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
 | ❌ | 🟢 | ✅ | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
-| ❌ | 🟡 | 🚧 | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
+| ❌ | 🟡 | ✅ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ❌ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
 | ❌ | 🔴 | ❌ | [Gardener](modules/gardener.md) | A once-per-day quiz that teaches the rules of the Gardens chat area: a gardener asks a true/false question about Gardens etiquette and rewards correct answers with gold or a gem. |
 | ❌ | 🟢 | ✅ | [Gardens Roster](modules/gardensroster.md) | Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see..."). |
@@ -2421,7 +2421,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Restore Soul from Ancient Halls](modules/refreshsoul.md) | The Valhalla equivalent of Ramius' "restore soul": in the Ancient Halls, dead players can pay favour to Odin to refill their soul points. |
 | ❌ | 🔴 | ❌ | [Spring of Urda](modules/urda.md) | A random event in the Valhalla module's Ancient Hall (the afterlife for good-aligned players). |
 | ❌ | 🔴 | ❌ | [Talk Odin](modules/talktoodin.md) | A Valhalla version of Talk to Ramius: in the Ancient Halls the player chats with Odin and gains grave fights and favor. |
-| ❌ | 🟡 | 🚧 | [Yggdrasil - The Tree Of Life](modules/yggdrasil.md) | A gem sink: at the Tree of Life in a chosen village, players offer gems to Odin for favour (`deathpower`), up to a daily limit, optionally at the cost of forest fights or grave fights. |
+| ❌ | 🟡 | ✅ | [Yggdrasil - The Tree Of Life](modules/yggdrasil.md) | A gem sink: at the Tree of Life in a chosen village, players offer gems to Odin for favour (`deathpower`), up to a daily limit, optionally at the cost of forest fights or grave fights. |
 
 ## Village
 
@@ -2439,7 +2439,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Angul's Alchemy](modules/alchemy.md) | A village shop where players pay gold and gems for a random elixir: combat buffs, charm, extra forest fights or experience. |
 | ❌ | 🟡 | ❌ | [Apothecary/Clinic](modules/clinic.md) | Players can catch poison ivy in the forest (a small permanent attack/defense penalty) and get it cured at a village apothecary, either directly for a fee or by collecting three herbal ingredients found while fighting in the forest. |
 | ❌ | 🟡 | ❌ | [Aravis' Talismans](modules/abc.md) | A village shop that sells a one-use Talisman for favor. |
-| ❌ | 🟡 | 🚧 | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
+| ❌ | 🟡 | ✅ | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
 | ❌ | 🟡 | ➖ | [Atlantis Fishnet](modules/fishnet.md) | A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. **Not planned:** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it. |
 | ❌ | 🔴 | ❌ | [Aura's Gypsy Dance Hut](modules/gdance.md) | A village shop where the player can learn one dance per day for a small buff, extra hitpoints or charm. |
 | ❌ | 🔴 | ❌ | [Bank w/Gem interest](modules/bankgems.md) | Adds gem deposits and withdrawals to the bank, daily gem interest, and a flat extra gold interest. |
@@ -2518,8 +2518,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Lost Reindeer](modules/reindeer.md) | A Christmas scavenger hunt: Santa in the village asks the player to find his nine reindeer, which turn up one per day at fixed places around the game. |
 | ❌ | 🔴 | ❌ | [Lucky Dip](modules/luckydip.md) | A cheap village stand where players pay a few gold for a random prize. |
 | ❌ | 🔴 | ❌ | [Magical Arena](modules/magicarena.md) | An add-on to the Arena module that adds a second, potion-based player-vs-player arena. |
-| ❌ | 🟡 | 🚧 | [Market](modules/market.md) | Adds "The Market", a village location for out-of-character chatter that also shows the latest Message of the Day (rendered as Markdown) and the latest news line above its chat. Simple, but the MoTD part needs the league/commonmark library, which stock 1.1.x does not ship. |
-| ❌ | 🟡 | 🚧 | [Mayors House](modules/mayor.md) | A simple village building where players can read admin notices, see the staff list and post problem reports in a commentary area. |
+| ❌ | 🟡 | ✅ | [Market](modules/market.md) | Adds "The Market", a village location for out-of-character chatter that also shows the latest Message of the Day (rendered as Markdown) and the latest news line above its chat. Simple, but the MoTD part needs the league/commonmark library, which stock 1.1.x does not ship. |
+| ❌ | 🟡 | ✅ | [Mayors House](modules/mayor.md) | A simple village building where players can read admin notices, see the staff list and post problem reports in a commentary area. |
 | ❌ | 🔴 | ❌ | [McMac's](modules/mcmacs.md) | A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load. |
 | ❌ | 🔴 | ❌ | [Melagos the Smith](modules/melagos.md) | A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee. |
 | ❌ | 🟡 | ❌ | [Minzer's Skill Shop](modules/skillshop.md) | A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day. |
@@ -2564,7 +2564,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Tattoo DK Rewards](modules/tatdk.md) | Gives players bonus charm, gems and/or gold after a dragon kill, scaled by how many tattoos they have from the Petra module. |
 | ❌ | 🔴 | ❌ | [Temple of Suimar](modules/templesuimar.md) | A village temple where a priestess sells a small blessing buff or, for a much higher price, removes curse buffs left by other modules and fully heals the player. |
 | ❌ | 🔴 | ❌ | [Thanksgiving Feast Contest](modules/turkey.md) | A seasonal village shop where players pay a small fee to cook a Thanksgiving feast and may win gold; the best result puts the player's name on a display in the village. |
-| ❌ | 🟡 | 🚧 | [The Dark Alley](modules/darkalley.md) | Adds a "Dark Alley" location off the village with its own chat area and its own random-event slot (`darkalley`). |
+| ❌ | 🟡 | ✅ | [The Dark Alley](modules/darkalley.md) | Adds a "Dark Alley" location off the village with its own chat area and its own random-event slot (`darkalley`). |
 | ❌ | 🟡 | ✅ | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
 | ❌ | 🔴 | ❌ | [The Gauntlet](modules/gauntlet.md) | A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. |
 | ❌ | 🔴 | ❌ | [The Haunted Library](modules/hauntedlibrary.md) | A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect. |
@@ -2593,8 +2593,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Vessa's Gem Shop](modules/vessa.md) | A village gem exchange where players buy gems for gold and sell gems back, with daily limits, a level range and a shared stock of gems. |
 | ❌ | 🔴 | ❌ | [Village Events](modules/villageevents.md) | Posts random atmospheric lines (a dragon flying over, an imp scuttling past, a goat nibbling a player's clothes) into village chat, posted by an NPC account the module creates. |
 | ❌ | 🟡 | ❌ | [Village module switcher](modules/vmodswitch.md) | Adds variety to the village by picking a few random village modules each server day and either hiding them (so they are "closed" that day) or showing only them. |
-| ❌ | 🟡 | 🚧 | [Village Statue](modules/statue.md) | Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page. |
-| ❌ | 🟡 | 🚧 | [Village Stocks](modules/stocks.md) | A flavor item in the capital: a set of stocks that one player at a time can get stuck in by examining them, freeing whoever was there before. |
+| ❌ | 🟡 | ✅ | [Village Statue](modules/statue.md) | Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page. |
+| ❌ | 🟡 | ✅ | [Village Stocks](modules/stocks.md) | A flavor item in the capital: a set of stocks that one player at a time can get stuck in by examining them, freeing whoever was there before. |
 | ❌ | 🔴 | ❌ | [Villager's Hut](modules/villhut.md) | A small seasonal village stop (trick-or-treat style): take bags of sweets from an unattended porch for a little healing, but greed is punished. |
 | ❌ | 🔴 | ❌ | [Vypera the Gainer](modules/vypera.md) | A village shop where players trade forest turns for experience at a reduced rate, for players short on time. |
 | ❌ | 🔴 | ❌ | [Well-wisher module](modules/heidi.md) | "Heidi's Place", a village hut where players can trade PvP fights for forest fights, donate gold for a small buff, and (optionally) pay gems to re-choose their dragon point allocation. |

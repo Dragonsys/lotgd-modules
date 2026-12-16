@@ -11,8 +11,8 @@ function gardenparty_getmoduleinfo(){
 		"name"=>"Garden Party",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Gardens",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardenparty/gardenparty.zip",
 		"settings"=>array(
 			"Garden Party Settings,title",
 			"partytype"=>"Type of party?|birthday party for MightyE",
