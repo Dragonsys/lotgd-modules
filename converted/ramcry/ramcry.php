@@ -8,9 +8,9 @@ function ramcry_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ramius' Crystals",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Graveyard",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramcry/ramcry.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Gem Dump. Gem is traded for favor.",
 		"settings"=>array(

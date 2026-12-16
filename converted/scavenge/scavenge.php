@@ -10,10 +10,10 @@ require_once("lib/villagenav.php");
 function scavenge_getmoduleinfo(){
     $info = array(
         "name"=>"Scavenger",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Copied and Pasted by Sneakabout<br>Converted by Eric Baugh",
         "category"=>"Graveyard Specials",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/scavenge/scavenge.zip",
         "settings"=>array(
             "Scavenger - Settings,title",
             "villagechance"=>"Raw Chance of Wraith appearing in the Village?,range,0,100,5|20",

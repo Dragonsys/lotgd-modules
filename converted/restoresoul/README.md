@@ -1,8 +1,8 @@
 # Restore Soul from Graveyard
 
-`restoresoul.php` · **Category:** Shades · **Version:** 2.0 · **Author:** SexyCook
+`restoresoul.php` · **Category:** Shades · **Version:** 2.0.1 · **Author:** SexyCook
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A dead player at the graveyard can pay favour to Ramius to have their soul points restored to the most a soul can hold
@@ -12,16 +12,20 @@ one whose soul is full is told off.
 
 ## Installing on Resurrection
 1. Copy `restoresoul.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'restoresoul'` to `resurrection_bundled_modules()` and
-   `'restoresoul' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `restoresoul` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'restoresoul'` to `resurrection_bundled_modules()` and
+   `'restoresoul' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/restoresoul/restoresoul.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`; the `require_once("common.php")` at the top (the game has already loaded
   it) was removed, and `lib/villagenav.php` is loaded for the way back a living visitor gets.
 - **The restore is a POST.** The original's page took the favour and filled the soul as soon as the link was followed (it did

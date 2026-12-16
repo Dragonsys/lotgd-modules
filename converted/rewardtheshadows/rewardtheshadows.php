@@ -6,10 +6,10 @@ require_once("lib/villagenav.php");
 function rewardtheshadows_getmoduleinfo(){
 	$info = array(
 		"name"=>"Reward the Shadows",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Night<br>Converted by Eric Baugh",
 		"category"=>"Made By Night",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rewardtheshadows/rewardtheshadows.zip",
 		"settings"=> Array(
 			"Reward the Shades Settings,title",
 				"attempts"=>"How many times are they allowed to reap a reward?,int|1",

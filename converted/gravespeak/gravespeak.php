@@ -9,9 +9,9 @@ function gravespeak_getmoduleinfo(){
 	$info = array(
 		"name"=>"Grave Speak",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Graveyard",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gravespeak/gravespeak.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows for dead players to be able to speak to the living.",
 		"settings"=>array(

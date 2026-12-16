@@ -1,8 +1,8 @@
 # Reward the Shadows
 
-`rewardtheshadows.php` · **Category:** Made By Night · **Version:** 2.0 · **Author:** Night
+`rewardtheshadows.php` · **Category:** Made By Night · **Version:** 2.0.1 · **Author:** Night
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 The Shades have a "Flourishing Spirits" link, under "Things to do". A spirit there offers a dead player a random gift box
@@ -11,10 +11,13 @@ new armor name. The number of tries a day is a setting.
 
 ## Installing on Resurrection
 1. Copy `rewardtheshadows.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'rewardtheshadows'` to `resurrection_bundled_modules()` and
-   `'rewardtheshadows' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `rewardtheshadows` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'rewardtheshadows'` to `resurrection_bundled_modules()` and
+   `'rewardtheshadows' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -33,6 +36,7 @@ new armor name. The number of tries a day is a setting.
 
 ## Changes from the original
 - Version raised from 1.7 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rewardtheshadows/rewardtheshadows.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`. Every preference and setting call names the module. A typo in the armor
   setting's label ("Name of the new Mane") was corrected.
 - **The gift is a POST.** The original's gift was a link (`op=gimmie`) that rolled and paid out on every load of its

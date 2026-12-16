@@ -10,7 +10,8 @@ function resbalance_getmoduleinfo(){
 	$info = array(
 		"name"=>"Resurrection Balance Protection",
 		"author"=>"Lisstrielle<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/resbalance/resbalance.zip",
 		"category"=>"Underworld",
 		"settings"=>array(
 			"Resurrection Balance Settings,title",

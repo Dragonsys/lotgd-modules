@@ -1,8 +1,8 @@
 # Ramius is Pleased
 
-`ramiuspleased.php` · **Category:** Graveyard · **Version:** 2.0 · **Author:** CortalUX
+`ramiuspleased.php` · **Category:** Graveyard · **Version:** 2.0.1 · **Author:** CortalUX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 An admin-switchable "Ramius is pleased" mode. While the `pleased` setting is on, every third forest death on the server
@@ -13,10 +13,13 @@ same favour a second time, and the extra favour is taken back at the next new da
 
 ## Installing on Resurrection
 1. Copy `ramiuspleased.php` (and the `ramiuspleased/` folder, which holds only the original `readme.txt`) into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'ramiuspleased'` to `resurrection_bundled_modules()` and
-   `'ramiuspleased' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `ramiuspleased` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'ramiuspleased'` to `resurrection_bundled_modules()` and
+   `'ramiuspleased' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -33,6 +36,7 @@ same favour a second time, and the extra favour is taken back at the next new da
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramiuspleased/ramiuspleased.zip>). Nothing else changed from the tested 2.0.
 - The file began with the short open tag `<?`, which a modern PHP prints as text; it is now `<?php`, with the entry
   guard, and the closing `?>` is dropped.
 - **The favour doubling is closed.** The original doubled the player's whole favour after every won torment

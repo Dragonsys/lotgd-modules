@@ -1,8 +1,8 @@
 # Grave Speak
 
-`gravespeak.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Chris Vorndran
+`gravespeak.php` · **Category:** Graveyard · **Version:** 1.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets a dead player buy, for favour, a pass to read and post in a village chat from the Shades ("speaks from beyond").
@@ -12,10 +12,13 @@ pass is used up by one visit. The pass is gone at the next new day either way.
 
 ## Installing on Resurrection
 1. Copy `gravespeak.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'gravespeak'` to `resurrection_bundled_modules()` and
-   `'gravespeak' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravespeak` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'gravespeak'` to `resurrection_bundled_modules()` and
+   `'gravespeak' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -30,6 +33,7 @@ pass is used up by one visit. The pass is gone at the next new day either way.
 
 ## Changes from the original
 - Version raised from 0.9 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gravespeak/gravespeak.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard and dropped the closing `?>`.
 - The hook moved from `ramiusfavors` to `mausoleum` (see Limits).
 - **The purchase is a POST.** The original's purchase page took the favour on any visit, without checking that the player

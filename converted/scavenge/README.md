@@ -1,8 +1,8 @@
 # Scavenger
 
-`scavenge.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** Copied and Pasted by Sneakabout
+`scavenge.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** Copied and Pasted by Sneakabout
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A graveyard special in which a dead player can loot a pit of bodies (gems, gold and favour, or a bite, a lost soul, a
@@ -13,10 +13,13 @@ skill, they can banish a vengeful wraith.
 
 ## Installing on Resurrection
 1. Copy `scavenge.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'scavenge'` to `resurrection_bundled_modules()` and
-   `'scavenge' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `scavenge` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'scavenge'` to `resurrection_bundled_modules()` and
+   `'scavenge' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -31,6 +34,7 @@ skill, they can banish a vengeful wraith.
 
 ## Changes from the original
 - Version raised from 1.25 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/scavenge/scavenge.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`. Every preference and setting call names the module.
 - **The event chances.** The original registered both events with `"return get_module_setting(...);"`, which Resurrection
   refuses (an event chance must be a plain number). Both are registered with `return 100;`, and the `collect-events` hook gives

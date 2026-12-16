@@ -15,8 +15,8 @@ function consolation_getmoduleinfo()
 		"name"=>"Consolation Prize",
 		"category"=>"Graveyard",
 		"author"=>"dying<br>Converted by Eric Baugh",
-		"version"=>"1.0",
-		"download"=>"",
+		"version"=>"1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/consolation/consolation.zip",
 		"settings"=>array(
 			"Consolation Prize Settings,title",
 			"tormentsgiven"=>"Number of torments player is given after being awarded with the consolation prize,range,1,50,1|10"

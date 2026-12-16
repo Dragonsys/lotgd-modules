@@ -17,8 +17,8 @@ require_once("lib/villagenav.php");
 function otherwayresurrect_getmoduleinfo(){
 	$info = array(
 	"name"=>"Other Way Resurrection",
-	"version"=>"2.0",
-	"download"=>"",
+	"version"=>"2.0.1",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/otherwayresurrect/otherwayresurrect.zip",
 	"author"=>"Seekey - based on Alternative Resurrection by Maeher<br>Converted by Eric Baugh",
 	"category"=>"Shades",
 	"description"=>"Other Way Resurrection includes some Settings. Admin can choose to block normal Resurrection, block the forest an pvp nav and players loose all turns.",

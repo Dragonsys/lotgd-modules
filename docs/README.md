@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (10)
+- ✅ **Converted** (400)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1050)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1248,15 +1248,15 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Brimstone Cave](modules/bcave.md) | A flavour location in the Shades with nine pointless activities to pass the time while dead. |
 | ❌ | 🟡 | ➖ | [Casper RPS](modules/casper.md) | A rock-paper-scissors game against a spirit, for dead players in the Shades. **Not planned:** The same rock-paper-scissors game is already converted as `casperhh`, which runs it in the Haunted House. |
 | ❌ | 🟢 | ✅ | [Configure Torments](modules/tormentsconfig.md) | Changes how many graveyard torments (grave fights) players get each new day, optionally only within a dragon-kill range. |
-| ❌ | 🟡 | 🚧 | [Consolation Prize](modules/consolation.md) | A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left. |
+| ❌ | 🟡 | ✅ | [Consolation Prize](modules/consolation.md) | A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left. |
 | ❌ | 🔴 | ❌ | [Dead City](modules/dc.md) | Adds a "dead city" reachable from the Shades for players with enough dragon kills: rent a Poe guide with favour, visit a gypsy for a random boon or curse, chat in the Killing Fields, and drink at a tavern. |
 | ❌ | 🔴 | ❌ | [Gems Demon](modules/gemsdemon.md) | A shop in the Shades where dead players trade gems for favor with Ramius (`favor` per gem, default 15). |
-| ❌ | 🟡 | 🚧 | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
+| ❌ | 🟡 | ✅ | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
 | ❌ | 🔴 | ❌ | [Graveyard Haunting](modules/graveyard_haunt.md) | The core "Haunt a foe" graveyard favour pulled out into a module for Shinobi Legends' graveyard. It is unfinished: its hooks only run for account id 7 and the haunting itself is buggy. |
-| ❌ | 🟡 | 🚧 | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
+| ❌ | 🟡 | ✅ | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
 | ❌ | 🟡 | ❌ | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
 | ❌ | 🔴 | ❌ | [Ramius' Blessing](modules/gravebless.md) | A favor sink in the graveyard: for a large amount of favor (default 500), the death overlord blesses the player's armor or weapon for the rest of the dragon kill, with a small chance of a curse instead. |
-| ❌ | 🟡 | 🚧 | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
+| ❌ | 🟡 | ✅ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ❌ | [Soul Doodads](modules/souldoodad.md) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
 | ❌ | 🔴 | ❌ | [The Dark Den](modules/darkden.md) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. |
 | ❌ | 🟢 | ✅ | [The Graveyard Clock](modules/graveclock.md) | Meant to show dead players, in the graveyard description, how long until the next game day. |
@@ -1273,11 +1273,11 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
 | ❌ | 🟢 | ✅ | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
 | ❌ | 🟢 | ✅ | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
-| ❌ | 🟡 | 🚧 | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
+| ❌ | 🟡 | ✅ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
 | ❌ | 🟢 | ✅ | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | ✅ | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
 | ❌ | 🟡 | ❌ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
-| ❌ | 🟡 | 🚧 | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
+| ❌ | 🟡 | ✅ | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
 | ❌ | 🟢 | ✅ | [Soul Gems](modules/soulgem.md) | A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor. |
 | ❌ | 🟢 | ✅ | [Talk Ramius](modules/talktoram.md) | A graveyard event where the dead player chats with Ramius and gains grave fights and favor. |
 
@@ -1619,7 +1619,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Cookie Jar](modules/cookiejar.md) | A village "steal a cookie" jar with 32 equally likely random results, from small boosts to death, a sex change or a free new day. |
-| ❌ | 🟡 | 🚧 | [Reward the Shadows](modules/rewardtheshadows.md) | A Shades link where a spirit offers dead players a random gift box: favor, extra torments, or (intended) a new weapon or armor name. |
+| ❌ | 🟡 | ✅ | [Reward the Shadows](modules/rewardtheshadows.md) | A Shades link where a spirit offers dead players a random gift box: favor, extra torments, or (intended) a new weapon or armor name. |
 
 ## Mail
 
@@ -2095,9 +2095,9 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
 | ❌ | 🟢 | ✅ | [GraveStones - Haunted House](modules/gravestoneshh.md) | A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens. |
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. |
-| ❌ | 🟡 | 🚧 | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
+| ❌ | 🟡 | ✅ | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
 | ❌ | 🔴 | ❌ | [PvP in Shades](modules/pvpshades.md) | Lets dead players attack other dead, logged-out players in the Shades, fighting with soul points for favor. |
-| ❌ | 🟡 | 🚧 | [Restore Soul from Graveyard](modules/restoresoul.md) | Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full. |
+| ❌ | 🟡 | ✅ | [Restore Soul from Graveyard](modules/restoresoul.md) | Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full. |
 
 ## Shadowblack
 
@@ -2387,7 +2387,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Resurrection Balance Protection](modules/resbalance.md) | Adds penalties to the new day a player gets when resurrected by Ramius: lost forest fights and, optionally, no visit to the training master that day. |
+| ❌ | 🟡 | ✅ | [Resurrection Balance Protection](modules/resbalance.md) | Adds penalties to the new day a player gets when resurrected by Ramius: lost forest fights and, optionally, no visit to the training master that day. |
 | ❌ | 🔴 | ❌ | [valhalla](modules/valhalla.md) | An alternative afterlife for good-aligned players. |
 
 ## User

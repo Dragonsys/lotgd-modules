@@ -14,10 +14,10 @@ require_once("lib/http.php");
 function lichencounter_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lich Encounter",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eth<br>Converted by Eric Baugh",
 		"category"=>"Graveyard Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lichencounter/lichencounter.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Eth/",
 		"settings"=>array(
 			"Lich Encounter - Main,title",

@@ -16,9 +16,9 @@ function ramiuspleased_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ramius is Pleased",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Graveyard",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramiuspleased/ramiuspleased.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"settings"=>array(
 			"Ramius is Pleased,title",

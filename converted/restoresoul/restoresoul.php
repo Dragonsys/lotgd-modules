@@ -6,10 +6,10 @@ require_once("lib/villagenav.php");
 function restoresoul_getmoduleinfo(){
     $info = array(
         "name"=>"Restore Soul from Graveyard",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"SexyCook<br>Converted by Eric Baugh",
         "category"=>"Shades",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/restoresoul/restoresoul.zip",
         );
     return $info;
 
