@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (383)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1065)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1064)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1418,7 +1418,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Inn Backdoor](modules/backdoor.md) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. |
 | ❌ | 🔴 | ❌ | [Inn Cellar](modules/cellar.md) | Adds an explorable cellar to the inn with a daily number of "cellar moves". |
 | ❌ | 🔴 | ❌ | [Kneipenerweiterungen (Inn Extensions)](modules/kneipenerweiterung.md) | German-language additions to the inn: buy a round of free ale for everyone, die of alcohol poisoning when too drunk, and a paid bulletin board ("Schwarzes Brett") shown in the inn description. |
-| ❌ | 🟡 | ❌ | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
+| ❌ | 🟡 | 🚧 | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
 | ✅ | — | ✅ | [Seth the Bard's Songs](modules/sethsong.md) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | ❌ | 🔴 | ❌ | [Six's Super Six](modules/supersix.md) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. |
 | ❌ | 🟡 | ❌ | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
