@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1054)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1053)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1619,7 +1619,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Cookie Jar](modules/cookiejar.md) | A village "steal a cookie" jar with 32 equally likely random results, from small boosts to death, a sex change or a free new day. |
-| ❌ | 🟡 | ❌ | [Reward the Shadows](modules/rewardtheshadows.md) | A Shades link where a spirit offers dead players a random gift box: favor, extra torments, or (intended) a new weapon or armor name. |
+| ❌ | 🟡 | 🚧 | [Reward the Shadows](modules/rewardtheshadows.md) | A Shades link where a spirit offers dead players a random gift box: favor, extra torments, or (intended) a new weapon or armor name. |
 
 ## Mail
 
