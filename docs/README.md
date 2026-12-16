@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1053)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1052)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2095,7 +2095,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [GraveStones](modules/gravestones.md) | A flavour page in the Shades where dead players read a random joke epitaph. |
 | ❌ | 🟢 | ✅ | [GraveStones - Haunted House](modules/gravestoneshh.md) | A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens. |
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. |
-| ❌ | 🟡 | ❌ | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
+| ❌ | 🟡 | 🚧 | [Other Way Resurrection](modules/otherwayresurrect.md) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
 | ❌ | 🔴 | ❌ | [PvP in Shades](modules/pvpshades.md) | Lets dead players attack other dead, logged-out players in the Shades, fighting with soul points for favor. |
 | ❌ | 🟡 | ❌ | [Restore Soul from Graveyard](modules/restoresoul.md) | Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full. |
 
