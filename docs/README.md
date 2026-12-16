@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (359)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1088)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1087)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2439,7 +2439,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Angul's Alchemy](modules/alchemy.md) | A village shop where players pay gold and gems for a random elixir: combat buffs, charm, extra forest fights or experience. |
 | ❌ | 🟡 | ❌ | [Apothecary/Clinic](modules/clinic.md) | Players can catch poison ivy in the forest (a small permanent attack/defense penalty) and get it cured at a village apothecary, either directly for a fee or by collecting three herbal ingredients found while fighting in the forest. |
 | ❌ | 🟡 | ❌ | [Aravis' Talismans](modules/abc.md) | A village shop that sells a one-use Talisman for favor. |
-| ❌ | 🟡 | ❌ | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
+| ❌ | 🟡 | 🚧 | [Arcadia Village](modules/arcadia.md) | A private "City of Gods" page for veteran players (default 31+ dragon kills) or players an admin lets in: a chat area plus up to ten admin-configured shortcut navs. |
 | ❌ | 🟡 | ➖ | [Atlantis Fishnet](modules/fishnet.md) | A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. **Not planned:** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it. |
 | ❌ | 🔴 | ❌ | [Aura's Gypsy Dance Hut](modules/gdance.md) | A village shop where the player can learn one dance per day for a small buff, extra hitpoints or charm. |
 | ❌ | 🔴 | ❌ | [Bank w/Gem interest](modules/bankgems.md) | Adds gem deposits and withdrawals to the bank, daily gem interest, and a flat extra gold interest. |
