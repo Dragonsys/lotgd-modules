@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1056)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1055)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1273,7 +1273,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Grave Gold](modules/gravegold.md) | A graveyard special event where the dead player finds pouches of gold. |
 | ❌ | 🟢 | ✅ | [Grave of Dragons](modules/graveofdragons.md) | A graveyard (Shades) special event: dead players find a cavern full of dragon bones that they can search for gold, gems and favor, at some risk to their soul points and favor. |
 | ❌ | 🟢 | ✅ | [Holy Man](modules/holyman.md) | A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. |
-| ❌ | 🟡 | ❌ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
+| ❌ | 🟡 | 🚧 | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
 | ❌ | 🟢 | ✅ | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | ✅ | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
 | ❌ | 🟡 | ❌ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
