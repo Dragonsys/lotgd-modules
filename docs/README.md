@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1058)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1057)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1253,7 +1253,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Gems Demon](modules/gemsdemon.md) | A shop in the Shades where dead players trade gems for favor with Ramius (`favor` per gem, default 15). |
 | ❌ | 🟡 | 🚧 | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
 | ❌ | 🔴 | ❌ | [Graveyard Haunting](modules/graveyard_haunt.md) | The core "Haunt a foe" graveyard favour pulled out into a module for Shinobi Legends' graveyard. It is unfinished: its hooks only run for account id 7 and the haunting itself is buggy. |
-| ❌ | 🟡 | ❌ | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
+| ❌ | 🟡 | 🚧 | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
 | ❌ | 🟡 | ❌ | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
 | ❌ | 🔴 | ❌ | [Ramius' Blessing](modules/gravebless.md) | A favor sink in the graveyard: for a large amount of favor (default 500), the death overlord blesses the player's armor or weapon for the rest of the dragon kill, with a small chance of a curse instead. |
 | ❌ | 🟡 | ❌ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
