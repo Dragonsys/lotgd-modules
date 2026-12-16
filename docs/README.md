@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1060)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1059)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1248,7 +1248,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Brimstone Cave](modules/bcave.md) | A flavour location in the Shades with nine pointless activities to pass the time while dead. |
 | ❌ | 🟡 | ➖ | [Casper RPS](modules/casper.md) | A rock-paper-scissors game against a spirit, for dead players in the Shades. **Not planned:** The same rock-paper-scissors game is already converted as `casperhh`, which runs it in the Haunted House. |
 | ❌ | 🟢 | ✅ | [Configure Torments](modules/tormentsconfig.md) | Changes how many graveyard torments (grave fights) players get each new day, optionally only within a dragon-kill range. |
-| ❌ | 🟡 | ❌ | [Consolation Prize](modules/consolation.md) | A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left. |
+| ❌ | 🟡 | 🚧 | [Consolation Prize](modules/consolation.md) | A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left. |
 | ❌ | 🔴 | ❌ | [Dead City](modules/dc.md) | Adds a "dead city" reachable from the Shades for players with enough dragon kills: rent a Poe guide with favour, visit a gypsy for a random boon or curse, chat in the Killing Fields, and drink at a tavern. |
 | ❌ | 🔴 | ❌ | [Gems Demon](modules/gemsdemon.md) | A shop in the Shades where dead players trade gems for favor with Ramius (`favor` per gem, default 15). |
 | ❌ | 🟡 | ❌ | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
