@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (383)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1064)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1063)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1421,7 +1421,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Low Spirits](modules/lowspirits.md) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
 | ✅ | — | ✅ | [Seth the Bard's Songs](modules/sethsong.md) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | ❌ | 🔴 | ❌ | [Six's Super Six](modules/supersix.md) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. |
-| ❌ | 🟡 | ❌ | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
+| ❌ | 🟡 | 🚧 | [The Thieves Den and Upstairs](modules/thiefden.md) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
 | ✅ | — | ✅ | [Violet and Seth Lovers](modules/lovers.md) | The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
 
 ## Inn Specials
