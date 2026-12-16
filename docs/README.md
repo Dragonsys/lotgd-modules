@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (368)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1077)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1076)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2483,7 +2483,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Fighting Zone (Shades) and Clanhall Shades](modules/fightingzone_shades.md) | The dead-player version of the Fighting Zone: role-play fight chat rooms in the Shades. It also lets dead clan members visit their clan hall. |
 | ❌ | 🔴 | ❌ | [Fighting Zone Chatroom](modules/fightingzone.md) | A set of role-play chat rooms where players describe their fights in text ("zone fighting"). One main zone plus themed arenas, with extra arenas unlocked by dragon kills. Naruto-themed descriptions. |
 | ❌ | 🔴 | ❌ | [Fruit Orchard](modules/orchard.md) | A long-running seed quest: the orchard keeper Elendir tells the player where to find each of ten fruit seeds in turn; each planted seed grows into a tree that later lets the player eat fruit for extra hitpoints once a day. |
-| ❌ | 🟡 | ❌ | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
+| ❌ | 🟡 | 🚧 | [Funk & Wagnalls](modules/funkwagnalls.md) | A village shop (a Johnny Carson "Carnac" joke) where high-level players pay gold and gems to seal gold in an enchanted mayonnaise jar, which they can only open after they drop below the minimum level again, i.e. |
 | ❌ | 🟢 | ✅ | [Garden of Honor](modules/midgargarden.md) | A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. |
 | ❌ | 🔴 | ❌ | [Garrison's Training Center](modules/garrisons.md) | A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. |
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
