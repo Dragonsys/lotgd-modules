@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (390)
-- 🚧 **Converted - Not Tested** (9)
-- ❌ **Not Converted** (1051)
+- 🚧 **Converted - Not Tested** (10)
+- ❌ **Not Converted** (1050)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2387,7 +2387,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Resurrection Balance Protection](modules/resbalance.md) | Adds penalties to the new day a player gets when resurrected by Ramius: lost forest fights and, optionally, no visit to the training master that day. |
+| ❌ | 🟡 | 🚧 | [Resurrection Balance Protection](modules/resbalance.md) | Adds penalties to the new day a player gets when resurrected by Ramius: lost forest fights and, optionally, no visit to the training master that day. |
 | ❌ | 🔴 | ❌ | [valhalla](modules/valhalla.md) | An alternative afterlife for good-aligned players. |
 
 ## User
