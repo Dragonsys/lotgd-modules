@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (368)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1078)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1077)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2478,7 +2478,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Ella's Dance Studio](modules/ella.md) | A village shop where players trade forest turns and permanent max hit points for charm by taking dance lessons, with a cooldown of several days between lessons. |
 | ❌ | 🔴 | ❌ | [Elvin Bank](modules/elvinbank.md) | "Finwe's Bank", a reskinned copy of the core bank for one village (made for an elven city), replacing the core bank there. |
 | ❌ | 🔴 | ❌ | [Exchange](modules/exchange.md) | A "forge" where players pay gold and gems to rename their current weapon or armour to any text they type. |
-| ❌ | 🟡 | ❌ | [Exodus Specialty](modules/exodus.md) | A village shop where a chained demon, Exodus, raises the player's specialty skill in exchange for gems and gold, a limited number of times per dragon kill. |
+| ❌ | 🟡 | 🚧 | [Exodus Specialty](modules/exodus.md) | A village shop where a chained demon, Exodus, raises the player's specialty skill in exchange for gems and gold, a limited number of times per dragon kill. |
 | ❌ | 🔴 | ❌ | [Far East Marvels](modules/marvels.md) | A village shop where an old merchant sells five items for gems, each giving a small random boost (attack, defence, turns, hitpoints or charm). |
 | ❌ | 🟢 | ❌ | [Fighting Zone (Shades) and Clanhall Shades](modules/fightingzone_shades.md) | The dead-player version of the Fighting Zone: role-play fight chat rooms in the Shades. It also lets dead clan members visit their clan hall. |
 | ❌ | 🔴 | ❌ | [Fighting Zone Chatroom](modules/fightingzone.md) | A set of role-play chat rooms where players describe their fights in text ("zone fighting"). One main zone plus themed arenas, with extra arenas unlocked by dragon kills. Naruto-themed descriptions. |
