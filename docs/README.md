@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1029)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1028)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1029,7 +1029,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🟢 | ➖ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
-| ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
+| ❌ | 🟡 | 🚧 | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🔴 | ❌ | [Vampire Lord's Bride](modules/vampirelord_bride.md) | A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names). |
 | ❌ | 🟡 | ✅ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
