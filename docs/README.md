@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (436)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1012)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1011)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1210,7 +1210,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. **Not planned:** Rewards real-money donations in $5 steps; the game takes no payment. |
 | ❌ | 🔴 | ❌ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
 | ❌ | 🔴 | ❌ | [Random Quotes](modules/quotes.md) | Shows a random quote in the page header or footer, with a quote editor and a way for staff to "quote" lines straight from commentary. |
-| ❌ | 🟡 | ❌ | [Registration Date](modules/regdate.md) | Records the date and time each new character is created and shows it on their bio page. |
+| ❌ | 🟡 | 🚧 | [Registration Date](modules/regdate.md) | Records the date and time each new character is created and shows it on their bio page. |
 | ❌ | 🟢 | ✅ | [Restore Specialty](modules/restorespecialty.md) | A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player. |
 | ❌ | 🟢 | ✅ | [Resurrection Abuse Protection](modules/dieabuse.md) | Stops players from using a resurrection to get a full set of forest fights back: after a resurrection the player only gets the forest fights they had left when they died, minus a penalty. |
 | ❌ | 🔴 | ❌ | [RSS News Feeds](modules/rss.md) | Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. |
