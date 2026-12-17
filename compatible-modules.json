@@ -366,6 +366,16 @@
         }
       }
     ],
+    "azrael": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/azrael.php": "e1ece59abd044c5c8e4b3509bafd7932928950fa7c9d69aabf710e1e6813d5c1"
+        }
+      }
+    ],
     "backdoor": [
       {
         "version": "2.0.1",
@@ -1873,6 +1883,16 @@
         }
       }
     ],
+    "findfoolgold": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/findfoolgold.php": "1117c1f4f854e8e0af947d9de9c4ac16ce7b66a6e2b5345f47a4089d4942a506"
+        }
+      }
+    ],
     "findgem2": [
       {
         "version": "3.0.1",
@@ -2217,6 +2237,16 @@
         }
       }
     ],
+    "frosty": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/frosty.php": "2db3db18b6d6f3a08b439fd60d246551ec9a5b9840d3295a3db20e974a6b873a"
+        }
+      }
+    ],
     "fruittree": [
       {
         "version": "2.0.1",
@@ -2488,6 +2518,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/goblinchest.php": "ff8e103d767169d4d20673a41bf8d20bbb681e41d22f10ac09f6a3335e08f602"
+        }
+      }
+    ],
+    "goblinhotel": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/goblinhotel.php": "f7d413e7ec75e8609fea5f34bd9b72467dba001f65e63a12ea0a4a0bd1bdb304"
         }
       }
     ],
@@ -3008,6 +3048,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/hoodlems.php": "efdc156af8fafd42b0212a1d5cf506eccc1172842f5a039844f3d6bd2c7b54ff"
+        }
+      }
+    ],
+    "icecastle": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/icecastle.php": "ef149e8dcdff40af1ba3b637944aa9f6c114b19f1acb5015fd4ef524d0cdf172"
         }
       }
     ],
@@ -3994,6 +4044,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/oldhag.php": "32d53bb552ec45f628adbe1e59460029961d27820c271ec5cf8460bd20ac8efb"
+        }
+      }
+    ],
+    "oldhouse": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/oldhouse.php": "6eaed82ed84f99fe0dbe101ead0b45b3f87a8b57ea3fb67c84dee296c0c646b0"
         }
       }
     ],
@@ -5081,6 +5141,16 @@
         }
       }
     ],
+    "stpatsday": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/stpatsday.php": "a49ec0bda36f53a4860385127e0f30ed0b0b2b4a4b1506c7edb1417c40945089"
+        }
+      }
+    ],
     "strangebox": [
       {
         "version": "2.0.1",
@@ -5509,6 +5579,16 @@
         }
       }
     ],
+    "tucker": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/tucker.php": "3850d65424158fd96d980ac4f61d0880b39e4ba1c267923d3789fb99e282bda9"
+        }
+      }
+    ],
     "turns": [
       {
         "version": "2.0.1",
@@ -5580,6 +5660,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/user.php": "cd08c80e90c35bce128d692cd56176db8262dd2f1576d015b7f04d06e4d00f0d"
+        }
+      }
+    ],
+    "valentine": [
+      {
+        "version": "2.0.1",
+        "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/valentine.php": "fb1f3acf11ccdddc1a29e69ddc6c5a2f3f041bc978e20c666998e347944792b0"
         }
       }
     ],
