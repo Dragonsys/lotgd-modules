@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (412)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1033)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1032)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1309,7 +1309,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Holiday - Christmas](modules/holiday_xmas.md) | During a date window (default December 15–25), re-themes game text for Christmas: the forest becomes the Winter Wonderland, the dragon the Abominable Snowman, and so on. |
 | ❌ | 🟡 | 🚧 | [Holiday - JCP's Birthday (l33t speak)](modules/holiday_leet.md) | On April 28 (JCP's birthday, configurable), rewrites game text into "l33t speak" with deliberate typos. |
 | ❌ | 🟡 | 🚧 | [Holiday - Talk like a Pirate day](modules/holiday_pirate.md) | On September 19 (Talk Like a Pirate Day, configurable), rewrites game text into pirate speak. |
-| ❌ | 🟡 | ❌ | [Holiday - Talk like a Troll day](modules/holiday_troll.md) | A holiday text filter that rewrites game text in "troll speak" on one day (default September 19). |
+| ❌ | 🟡 | 🚧 | [Holiday - Talk like a Troll day](modules/holiday_troll.md) | A holiday text filter that rewrites game text in "troll speak" on one day (default September 19). |
 | ❌ | 🟡 | ❌ | [Holiday - Thanksgiving](modules/holiday_thanksgiving.md) | A holiday text filter that swaps game words for Thanksgiving jokes on one day (default November 24). |
 
 ## Holidays/Christmas
