@@ -7,7 +7,7 @@
 The core multi-village system. It turns the default village into the capital, splits features between the capital, the player's home city and other cities, and adds travel between villages with a daily allowance and a chance of being ambushed on the road. Most race and village modules depend on it.
 
 ## Resurrection compatibility
-**Needs changes to the game core.** Resurrection does not include Cities, its `travel` event type never fires, and its module guide does not admit the Cities module. It stays Not Converted until the game supports it, and so do the modules that need it.
+**Needs changes to the game core.** Resurrection does not include Cities, its `travel` event type never fires, and its module guide does not admit the Cities module. It stays Not Started until the game supports it, and so do the modules that need it.
 
 ## What it does
 - **Village layout (villagetext):** the capital gets its own description, title, clock text, calendar text and nav headings (Combat Avenue, Store Street, Ale Alley). Feature split:
