@@ -81,8 +81,9 @@ def check_docs():
             problem(f"converted/{m}", f"has no docs/modules/{m}.md")
 
     index = (ROOT / "docs" / "README.md").read_text(encoding="utf-8").replace("\r\n", "\n")
-    for icon, label in [("✅", "Converted"), ("🚧", "Converted - Not Tested"), ("❌", "Not Converted"),
-                        ("📋", "Planned"), ("➖", "Not planned")]:
+    for icon, label in [("📦", "Resurrection Enhanced"), ("✅", "Converted"), ("🚧", "Converted - Not Tested"),
+                        ("➖", "Not Started"),
+                        ("📋", "Planned"), ("❌", "Not Planned")]:
         rows = len(re.findall(r"^\| [^|]* \| [^|]* \| " + re.escape(icon) + r" \| \[", index, re.M))
         m = re.search(r"^- " + re.escape(icon) + r" \*\*" + re.escape(label) + r"\*\* \((\d+)\)$", index, re.M)
         if not m:
