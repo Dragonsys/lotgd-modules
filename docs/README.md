@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1023)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1022)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2616,7 +2616,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
 | ❌ | 🔴 | ❌ | [Akatsuki Souls](modules/akasoul.md) | A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message. |
 | ❌ | 🟡 | ✅ | [Ambumule](modules/ambumule.md) | A small flavour event: the village "ambulance" (a mule cart) runs into the player. |
-| ❌ | 🟡 | ❌ | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
+| ❌ | 🟡 | 🚧 | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
 | ❌ | 🟡 | ✅ | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
 | ❌ | 🟡 | ✅ | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
 | ❌ | 🟢 | ➖ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards. |
