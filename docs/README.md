@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (436)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1008)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1007)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -57,7 +57,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Creation Color](modules/creationColor.md) | New characters pick a name colour on the character creation form, and any character whose name does not start with a colour code gets one added automatically. Uses only stock hooks and works on 1.1.x. |
+| ❌ | 🟡 | 🚧 | [Creation Color](modules/creationColor.md) | New characters pick a name colour on the character creation form, and any character whose name does not start with a colour code gets one added automatically. Uses only stock hooks and works on 1.1.x. |
 | ❌ | 🟢 | ➖ | [Guest Book](modules/guestbook.md) | An unfinished stub from Legend of the Blue Dragon (a modernised LotGD fork) meant to add a guestbook to player bios. It contains only module info and an install function; nothing works. Do not enable it. **Not planned:** Unfinished stub that does nothing. |
 | ❌ | 🟢 | ➖ | [Karma](modules/karma.md) | An unfinished stub from Legend of the Blue Dragon for a player karma (+k/-k) system on bios. Only module info and hook registration exist. Do not enable it. **Not planned:** Unfinished stub that does nothing. |
 | ❌ | 🟢 | ➖ | [Login Data](modules/logins.md) | An unfinished stub from Legend of the Blue Dragon meant to let players see their recent logins. Only module info and hook registration exist. Do not enable it. **Not planned:** Unfinished stub that does nothing. |
