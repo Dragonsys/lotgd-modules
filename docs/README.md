@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1016)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1015)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2401,7 +2401,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Extra Stats](modules/extrastats.md) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. |
+| ❌ | 🟡 | 🚧 | [Extra Stats](modules/extrastats.md) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. |
 
 ## Valhalla
 
