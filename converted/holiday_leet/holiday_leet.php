@@ -5,9 +5,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function holiday_leet_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - JCP's Birthday (l33t speak)",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_leet/holiday_leet.zip",
 		"category"=>"Holiday Texts",
 		"settings"=>array(
 			"JCP's Birthday Settings,title",

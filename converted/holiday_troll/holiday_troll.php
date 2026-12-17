@@ -11,11 +11,11 @@ History Log:
 function holiday_troll_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - Talk like a Troll day",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"category"=>"Holiday Texts",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_troll/holiday_troll.zip",
 		"settings"=>array(
 			"Talk Like A Troll Day Settings,title",
 			"activate"=>"Activation date (mm-dd)|9-19",

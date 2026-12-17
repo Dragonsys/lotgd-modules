@@ -1,18 +1,21 @@
 # Holiday - Talk like a Troll day
 
-`holiday_troll.php` · **Category:** Holiday Texts · **Version:** 2.0 · **Author:** CortalUX
+`holiday_troll.php` · **Category:** Holiday Texts · **Version:** 2.0.1 · **Author:** CortalUX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 On September 19 (configurable) the game text is rewritten into troll speak: you/your become 'oo/oor, "the" becomes "t'", "-ing" becomes "-'ng", "and" becomes "ahn", numbers one to ten become "eeny" and "miney" counting, gold and money become "spahkewes", gems become "Shi'nies", Forest becomes Grash, "new day" becomes "Nu dah". Players can opt out with a preference. The module comes with a small readme in its own folder.
 
 ## Installing on Resurrection
 1. Copy `holiday_troll.php` and the `holiday_troll/` folder into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'holiday_troll'` to `resurrection_bundled_modules()` and
-   `'holiday_troll' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_troll` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'holiday_troll'` to `resurrection_bundled_modules()` and
+   `'holiday_troll' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting or preference | Description | Default |
@@ -22,6 +25,7 @@ On September 19 (configurable) the game text is rewritten into troll speak: you/
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_troll/holiday_troll.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard, and dropped the closing `?>`.
 - `split("-", ...)` (removed in PHP 7, a fatal error on every page) is now `explode()`. A setting without a month or a day part counts as 0 and the holiday stays off, instead of raising an undefined-index diagnostic.
 - The hook leaves `$args` alone when its `text` is missing or is not a string, and the text function casts its input to a string (PHP 8 refuses `null` in string functions).

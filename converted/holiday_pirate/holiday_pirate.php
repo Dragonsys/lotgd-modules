@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function holiday_pirate_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - Talk like a Pirate day",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Holiday Texts",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_pirate/holiday_pirate.zip",
 		"settings"=>array(
 			"Talk Like A Pirate Day Settings,title",
 			"activate"=>"Activation date (mm-dd)|9-19",

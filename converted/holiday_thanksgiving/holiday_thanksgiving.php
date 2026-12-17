@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function holiday_thanksgiving_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - Thanksgiving",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Sixf00t4<br>Converted by Eric Baugh",
 		"category"=>"Holiday Texts",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_thanksgiving/holiday_thanksgiving.zip",
 		"settings"=>array(
 			"Thanksgiving Holiday Settings,title",
 			"activate"=>"Activation date (mm-dd)|11-24",

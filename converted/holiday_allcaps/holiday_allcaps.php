@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function holiday_allcaps_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - ALL CAPS day",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"sixf00t4<br>Converted by Eric Baugh",
 		"category"=>"Holiday Texts",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_allcaps/holiday_allcaps.zip",
 		"settings"=>array(
 			"ALL CAPS Day Settings,title",
 			"activate"=>"Activation date (mm-dd)|10-22",

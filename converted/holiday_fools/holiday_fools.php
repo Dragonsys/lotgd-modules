@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function holiday_fools_getmoduleinfo(){
 	$info = array(
 		"name"=>"Holiday - April Fool's day",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Holiday Texts",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/holiday_fools/holiday_fools.zip",
 		"settings"=>array(
 			"April Fool's Holiday Settings,title",
 			"activate"=>"Activation date (mm-dd)|4-1",
