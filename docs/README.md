@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (8)
-- ❌ **Not Converted** (1022)
+- 🚧 **Converted - Not Tested** (9)
+- ❌ **Not Converted** (1021)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2622,7 +2622,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ➖ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards. |
 | ❌ | 🔴 | ❌ | [Drunk Stumble](modules/drunkstumble.md) | A village event where a drunk player stumbles around and may lose gold, gems, a forest fight or charm. |
 | ❌ | 🟢 | ✅ | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
-| ❌ | 🟡 | ❌ | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
+| ❌ | 🟡 | 🚧 | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
 | ❌ | 🔴 | ❌ | [Gem's Eternal Mysteries](modules/mysterygems.md) | A village gem shop (G.E.M.) where players buy cheap magic stones that give a random good, bad or terrible effect on hitpoints, gems, turns, experience, mount or favor. |
 | ❌ | 🟡 | ❌ | [Hepzibah the Spook](modules/hepzibah.md) | A Halloween village event: a creepy old woman hands the player a free pizza voucher for the Marquee. |
 | ❌ | 🔴 | ❌ | [Hidden Nin](modules/hiddennin.md) | A forest encounter for veteran players that sells a map to the hidden village of the `hokagevillage` module for 100 gems. Shinobi Legends content (Hokage, Kazekage, Orochimaru). |
