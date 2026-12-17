@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (436)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1013)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1012)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1137,7 +1137,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
 | ❌ | 🟢 | ✅ | [Bio: Last On](modules/bio_laston.md) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
 | ❌ | 🔴 | ❌ | [Bio: Personal Website](modules/perws.md) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
-| ❌ | 🟡 | ❌ | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
+| ❌ | 🟡 | 🚧 | [Bio: Show Weapon/Armor](modules/bioequip.md) | Shows the weapon and armor names of the player whose bio is being viewed. |
 | ❌ | 🟢 | ✅ | [Calendar](modules/calendar.md) | Adds an in-game fantasy calendar (named months and weekdays) that advances one day per game day and is announced on new day and in the village. |
 | ❌ | 🟢 | ✅ | [Carry over turns](modules/turns.md) | Unused forest fights carry over to the next game day, up to a configurable limit. |
 | ❌ | 🟢 | ✅ | [Chains from the Shades](modules/chains.md) | A penalty for being resurrected: a resurrected player may wake up wrapped in chains that weaken them in combat for a number of rounds. |
