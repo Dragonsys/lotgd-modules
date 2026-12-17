@@ -10,13 +10,12 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dwarfpak_getmoduleinfo(){
 	$info = array(
 		"name"=>"Dwarf Pak",
-		"version"=>"3.0.1",
+		"version"=>"3.0.2",
 		"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dwarfpak/dwarfpak.zip",
 		"settings"=>array(
 			"Dwarf Pak - Settings,title",
-			"turnset"=>"How many turns to gain or lose?,range,1,10,1|1",
 			"The gold setting is multiplied by player level,note",
 			"goldset"=>"How much gold to gain or lose?,range,2,100,2|20",
 			"The name setting can be whoever - dwarf is default,note",
