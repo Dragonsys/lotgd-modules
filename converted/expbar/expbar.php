@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function expbar_getmoduleinfo(){
 	$info = array(
 		"name"=>"Experience Bar",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub, based on idea by Dan Van Dyke<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/expbar/expbar.zip",
 		"settings"=>array(
 			"Experience Bar Module Settings,title",
 			"showexpnumber"=>"Show current experience number,bool|1",

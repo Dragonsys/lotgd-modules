@@ -9,8 +9,8 @@ function mouseover_getmoduleinfo(){
 		"name"=>"Mouse Over Script",
 		"author"=>"TeMpTeD, with modifications by CortalUX.<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
-		"version"=>"2.0",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mouseover/mouseover.zip",
+		"version"=>"2.0.1",
 		"prefs"=>array(
 			"Mouse Over,title",
 			"user_weapon"=>"Show weapon with mouseover?,bool|1",

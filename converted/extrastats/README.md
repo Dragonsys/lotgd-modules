@@ -1,8 +1,8 @@
 # Extra Stats
 
-`extrastats.php` · **Category:** User Interface · **Version:** 2.0 · **Author:** UnderDark
+`extrastats.php` · **Category:** User Interface · **Version:** 2.0.1 · **Author:** UnderDark
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds three numbers to the character stats: "Weapon Damage" and "Armor Strength" under Equipment Info and
@@ -10,16 +10,20 @@ Adds three numbers to the character stats: "Weapon Damage" and "Armor Strength" 
 
 ## Installing on Resurrection
 1. Copy `extrastats.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'extrastats'` to `resurrection_bundled_modules()` and
-   `'extrastats' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `extrastats` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'extrastats'` to `resurrection_bundled_modules()` and
+   `'extrastats' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extrastats/extrastats.zip>). Nothing else changed from the tested 2.0.
 - Replaced the short open tag `<?` with `<?php` and added the entry guard; removed the tabs before it (sent as output).
 - The array keys were bare words (`$session[user][weapondmg]`), a fatal error on PHP 8; they are quoted, cast to
   integers and default to 0 when missing.

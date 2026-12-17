@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (7)
+- ✅ **Converted** (436)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1014)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1195,7 +1195,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [MotD JS Popup](modules/motd_js_popup.md) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. **Not planned:** Inline JavaScript that needs jQuery and scripts from a CDN, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
 | ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
-| ❌ | 🟡 | 🚧 | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
+| ❌ | 🟡 | ✅ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
 | ❌ | ⚪ | ➖ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. **Incompatible:** Admin-defined specialty classes with their own codes; any non-bundled specialty stops the player's new day. |
 | ❌ | 🔴 | ❌ | [Musik](modules/sutitles.md) | Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded. |
 | ❌ | 🟡 | ❌ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
@@ -2274,18 +2274,18 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Drunk Display](modules/drunkdisp.md) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
 | ❌ | 🟢 | ✅ | [Drunkness Bar](modules/drnknsbar.md) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
 | ❌ | 🔴 | ❌ | [Dwelling Stats Display](modules/dwellingstats.md) | Adds a "Dwellings" block to the character stats showing how many finished dwellings the player owns, the gold and gems in their coffers and their guards. |
-| ❌ | 🟡 | 🚧 | [Experience Bar](modules/expbar.md) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. |
+| ❌ | 🟡 | ✅ | [Experience Bar](modules/expbar.md) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten-Anzeige (Skill Display)](modules/statsfert.md) | Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. |
 | ❌ | 🔴 | ❌ | [Gems Inbank](modules/gembank.md) | Tiny display add-on for Spider's bank module: shows the number of gems the player has stored in the bank next to their gems in the character stats. |
-| ❌ | 🟡 | 🚧 | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
+| ❌ | 🟡 | ✅ | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. |
 | ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
-| ❌ | 🟡 | 🚧 | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
+| ❌ | 🟡 | ✅ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
 | ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
 | ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
-| ❌ | 🟡 | 🚧 | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
+| ❌ | 🟡 | ✅ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟢 | ✅ | [Specialty Display](modules/specdisplay.md) | Shows the player's specialty name in the character stats panel. |
-| ❌ | 🟡 | 🚧 | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
+| ❌ | 🟡 | ✅ | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
 | ❌ | 🔴 | ❌ | [Stat Tracker](modules/stattracker.md) | Records per-dragon-kill statistics for each player (fights, flawless rate, PvP results, base stats, days to kill) and shows them as a table from the player's bio. |
 
 ## Statistics
@@ -2401,7 +2401,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Extra Stats](modules/extrastats.md) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. |
+| ❌ | 🟡 | ✅ | [Extra Stats](modules/extrastats.md) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. |
 
 ## Valhalla
 

@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function healthbar_getmoduleinfo(){
 	$info = array(
 		"name"=>"Health Bar",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/healthbar/healthbar.zip",
 		"settings"=>array(
 			"Health Bar Module Settings,title",
 			"showcurrent"=>"Show current health number,bool|1",

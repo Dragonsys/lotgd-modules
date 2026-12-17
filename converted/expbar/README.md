@@ -1,8 +1,8 @@
 # Experience Bar
 
-`expbar.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** JT Traub, based on idea by Dan Van Dyke
+`expbar.php` · **Category:** Stat Display · **Version:** 2.0.1 · **Author:** JT Traub, based on idea by Dan Van Dyke
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Changes the Experience line of the character stats: it can show the current experience number, the experience needed
@@ -12,10 +12,13 @@ so the module now only sets the number beside it.
 
 ## Installing on Resurrection
 1. Copy `expbar.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'expbar'` to `resurrection_bundled_modules()` and
-   `'expbar' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `expbar` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'expbar'` to `resurrection_bundled_modules()` and
+   `'expbar' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Meaning | Default |
@@ -26,6 +29,7 @@ so the module now only sets the number beside it.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/expbar/expbar.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`; removed the HTML (`<br>`) from the author text.
 - Removed the inline-styled `<table>` bar (`style=`, `bgcolor` are refused by the Content Security Policy) and the bar
   maths that fed it. The experience bar is drawn by the game's own panel from the player's experience, which keeps its

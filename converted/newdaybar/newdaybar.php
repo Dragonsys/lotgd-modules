@@ -29,9 +29,9 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function newdaybar_getmoduleinfo(){
 	$info = array(
 		"name"=>"New Day Bar",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/newdaybar/newdaybar.zip",
 		"category"=>"Stat Display",
 		"settings"=>array(
 			"New Day Bar Module Settings,title",

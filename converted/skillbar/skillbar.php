@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function skillbar_getmoduleinfo(){
 	$info = array(
 		"name"=>"Skill Bar",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Christian Rutsch, bug fixed by MarcTheSlayer<br>Converted by Eric Baugh",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/skillbar/skillbar.zip",
 		"prefs"=>array(
 			"Skill Bar Module Preferences,title",
 			"max"=>"An array of all available specialties:,viewonly",

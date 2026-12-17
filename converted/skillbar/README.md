@@ -1,8 +1,8 @@
 # Skill Bar
 
-`skillbar.php` · **Category:** Stat Display · **Version:** 2.0 · **Author:** Christian Rutsch, bug fixed by MarcTheSlayer
+`skillbar.php` · **Category:** Stat Display · **Version:** 2.0.1 · **Author:** Christian Rutsch, bug fixed by MarcTheSlayer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Under a "Skills" heading in the character stats, shows one line for each specialty the player has uses left in:
@@ -13,10 +13,13 @@ right. Works with any specialty module that keeps its remaining uses in a pref n
 
 ## Installing on Resurrection
 1. Copy `skillbar.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'skillbar'` to `resurrection_bundled_modules()` and
-   `'skillbar' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `skillbar` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'skillbar'` to `resurrection_bundled_modules()` and
+   `'skillbar' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 No settings. One player preference, view only (the module keeps it; the Preferences page has no field for it):
@@ -29,6 +32,7 @@ The module also stores a `skills` preference (the skill level per specialty at t
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/skillbar/skillbar.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; removed the colour codes from the author text.
 - The bar was an inline-styled `<table>` (`style=`, `bgcolor` are refused by the Content Security Policy); it is now the
   game's own bar classes (`rz-statbar-track` and `rz-statbar-fill rz-fill-N`). The number takes the colour the bar had

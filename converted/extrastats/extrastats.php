@@ -6,9 +6,9 @@ function extrastats_getmoduleinfo(){
 	$info = array(
 		"name"=>"Extra Stats",
 		"author"=>"UnderDark<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"User Interface",
-		"download"=>""
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extrastats/extrastats.zip"
 	);
 	return $info;
 }

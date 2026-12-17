@@ -5,9 +5,9 @@ function displaycp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Stat Display Control Panel",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Stat Display",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/displaycp/displaycp.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will display many different things for a user, including drunkeness, specialty, charm, DKs and many other things.",
 		"settings"=>array(
