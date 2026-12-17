@@ -21,9 +21,9 @@ function bioviewing_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bio Viewing",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bioviewing/bioviewing.zip",
 		"settings"=>array(
 			"Bio Viewing,title",
 			"masterssee"=>"Allow Everyone to see ALL details?,bool|0",

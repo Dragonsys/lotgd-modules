@@ -5,9 +5,9 @@ function bioequip_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bio: Show Weapon/Armor",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bioequip/bioequip.zip",
 //		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"This module will display the equipment of the user that's bio you are looking at. The user can turn on/off a pref to disable this viewing.",
 		"settings"=>array(

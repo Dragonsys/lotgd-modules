@@ -1,8 +1,8 @@
 # Add-A-HoF
 
-`addahof.php` · **Category:** Administrative · **Version:** 4.0 · **Author:** DaveS
+`addahof.php` · **Category:** Administrative · **Version:** 4.0.1 · **Author:** DaveS
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets the admin add up to eight pages to the Hall of Fame without writing code. Each page ranks the players by one
@@ -12,10 +12,13 @@ page with page links.
 
 ## Installing on Resurrection
 1. Copy `addahof.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'addahof'` to `resurrection_bundled_modules()` and
-   `'addahof' => '4.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `addahof` 4.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'addahof'` to `resurrection_bundled_modules()` and
+   `'addahof' => '4.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 For each page 1 to 8: `hofN` (title of the page), `hofmodN` (the module's name, without `.php`), `hofprefN` (the
@@ -25,6 +28,7 @@ empty. `pp`: listings per page (40).
 
 ## Changes from the original
 - Version raised from 3.01 to 4.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 4.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addahof/addahof.zip>). Nothing else changed from the tested 4.0.
 - Added the entry guard and removed the closing `?>`.
 - **Settings declarations.** The `hofN` and `hofmodN` settings had no comma before `text`, so the form showed "text" as
   part of the label (the doc's Notes). All 40 text settings now have the comma.

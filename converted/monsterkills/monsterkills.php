@@ -4,9 +4,9 @@ function monsterkills_getmoduleinfo(){
 	$info = array(
 		"name"=>"Keep Track of Monster Kills",
 		"author"=>"Sixf00t4<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Forest",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/monsterkills/monsterkills.zip",
 //		"vertxtloc"=>"http://www.legendofsix.com/",
 		"description"=>"Keeps a running count of monsters killed in the forest",
 		"settings"=>array(

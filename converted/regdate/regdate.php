@@ -5,9 +5,9 @@ function regdate_getmoduleinfo(){
 	 $info = array(
 		"name"=>"Registration Date",
 		"author"=>"Sixf00t4, and CortalUX.<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/regdate/regdate.zip",
 //		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"settings"=>array(
 			"Registration Date - Settings,title",

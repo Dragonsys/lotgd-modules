@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addahof_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add-A-HoF",
-		"version"=>"4.0",
+		"version"=>"4.0.1",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addahof/addahof.zip",
 //		"vertxtloc"=>"",
 		"settings"=>array(
 			"Settings,title",

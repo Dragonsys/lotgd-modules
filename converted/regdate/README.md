@@ -1,8 +1,8 @@
 # Registration Date
 
-`regdate.php` · **Category:** General · **Version:** 2.0 · **Author:** Sixf00t4, and CortalUX.
+`regdate.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Sixf00t4, and CortalUX.
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Records the date and time each new character is created and shows them in the bio ("Registration Date" and
@@ -12,10 +12,13 @@ player can switch the rows off for themselves on the Preferences page.
 
 ## Installing on Resurrection
 1. Copy `regdate.php` and the `regdate/` folder (only a `readme.txt`) into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'regdate'` to `resurrection_bundled_modules()` and
-   `'regdate' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `regdate` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'regdate'` to `resurrection_bundled_modules()` and
+   `'regdate' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Meaning | Default |
@@ -29,6 +32,7 @@ Player preferences: `check_show` (show registration dates in bios, Yes by defaul
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/regdate/regdate.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`; the `require_once("common.php")` at the top is gone (the game has
   loaded it already).
 - **Sign-up.** The `process-create` hook looked the new account up by `global $shortname`, which Resurrection's sign-up

@@ -10,8 +10,8 @@ function createfiltertitle_getmoduleinfo()
 		"name"=>"Title Filter at Creation",
 		"category"=>"Administrative",
 		"author"=>"dying<br>Converted by Eric Baugh",
-		"version"=> "1.0",
-		"download"=>"",
+		"version"=> "1.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/createfiltertitle/createfiltertitle.zip",
 	);
    return $info;
 }

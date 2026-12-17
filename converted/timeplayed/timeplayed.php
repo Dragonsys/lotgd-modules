@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function timeplayed_getmoduleinfo(){
 	$info = array(
 		"name"=>"Time Played Counter",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/timeplayed/timeplayed.zip",
 		"prefs"=>array(
 			"Time Played user settings,title",
 			"countedtime"=>"Actual time counted between hits,int|0",

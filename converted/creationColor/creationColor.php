@@ -6,7 +6,8 @@ function creationColor_getmoduleinfo()
     return [
         'name' => 'Creation Color',
         'author' => 'Stephen Kise<br>Converted by Eric Baugh',
-        'version' => '2.0.0',
+        'version' => '2.0.1',
+        'download' => 'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/creationColor/creationColor.zip',
         'category' => 'Account',
         'description' => 'Characters start with one selected color.',
         'prefs' => [
