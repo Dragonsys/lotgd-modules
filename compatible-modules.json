@@ -2869,6 +2869,76 @@
         }
       }
     ],
+    "holiday_allcaps": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_allcaps.php": "6e4c9967308df6ebb2cc50ea5ce6add5a6190120c8ebf531f52b368bc70d71d3"
+        }
+      }
+    ],
+    "holiday_fools": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_fools.php": "f9ce495fb5bd7725538ec4a2f8acf09cac3e7172d601ea63541228c8f2b4f93a"
+        }
+      }
+    ],
+    "holiday_leet": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_leet.php": "833bf16582e0299d729fd9316601c8c270a031955af3f37adb85796a8a0bbc24"
+        }
+      }
+    ],
+    "holiday_pirate": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_pirate.php": "5d8167410359002a00fba0f2f7dc37d6a0e66bd1b537bd18aeb2ff627f31549c"
+        }
+      }
+    ],
+    "holiday_thanksgiving": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_thanksgiving.php": "d97547c826c82881fda62103755c7d0e8c06f31a33cfd6ec68c254956b9d5752"
+        }
+      }
+    ],
+    "holiday_troll": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_troll.php": "a5c7d7bc3e3edee936a02b0a6b4fcf7cc58bb74951ad284a72cf2262d79aaea4"
+        }
+      }
+    ],
+    "holiday_xmas": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/holiday_xmas.php": "1666476ce490eea2f834139d51f116b3e627335c954019dbdbbfb18f5cdae06b"
+        }
+      }
+    ],
     "hollowtreefind": [
       {
         "version": "2.0.1",
@@ -3504,6 +3574,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/mercs.php": "d81f851ab1b70615784f4463f61a2639c526950d1a574e5d60447c45ca03c41c"
+        }
+      }
+    ],
+    "merry_xmas": [
+      {
+        "version": "2.0.1",
+        "commit": "2e93778e9335a645ea3ad3915150bc164ba7028e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/merry_xmas.php": "e8af9a73b7bdb98657a3b534ebc13e1a2b037855ab2977dc76133fe59e3aaaaf"
         }
       }
     ],
