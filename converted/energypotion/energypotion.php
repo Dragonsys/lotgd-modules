@@ -7,8 +7,8 @@ function energypotion_getmoduleinfo()
 		"name"=>"Energy Potion",
 		"category"=>"Lodge",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"version"=> "2.0",
-		"download"=>"",
+		"version"=> "2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/energypotion/energypotion.zip",
 		"requires"=>array(
 		),
 		"settings"=>array(

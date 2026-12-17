@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function fingol_getmoduleinfo(){
 	$info = array(
 		"name"=>"Amulet of Fingol",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/fingol/fingol.zip",
 		"settings"=>array(
 			"Amulet of Fingol Settings,title",
 			"days"=>"Average number of game days the amulet will last,range,1,10,1|3",

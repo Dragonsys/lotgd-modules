@@ -7,9 +7,9 @@ function extraturns_getmoduleinfo(){
 	$info = array(
 		"name"=>"Extra Turns",
 		"author"=>"Turock<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extraturns/extraturns.zip",
 		"settings"=>array(
 			"Extra Turn Module Settings,title",
 			"cost"=>"How much does 10 extra turns cost?,int,0,1000000|25"

@@ -18,9 +18,9 @@ function buyattack_getmoduleinfo(){
 	$info = array(
 		"name"=>"Buy Attack",
 		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/buyattack/buyattack.zip",
 		"settings"=>array(
 			"Buy Attack Module Settings,title",
 			"attcost"=>"Attack point cost in points?,int,0,1000000|500",

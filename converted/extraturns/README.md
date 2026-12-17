@@ -1,8 +1,8 @@
 # Extra Turns
 
-`extraturns.php` · **Category:** Lodge · **Version:** 2.0 · **Author:** Turock
+`extraturns.php` · **Category:** Lodge · **Version:** 2.0.1 · **Author:** Turock
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Hunter's Lodge item: for donation points (default 25) a player buys a vial worth 10 forest fights, which is stored.
@@ -11,10 +11,13 @@ limit on using vials. The Lodge's points list shows the price.
 
 ## Installing on Resurrection
 1. Copy `extraturns.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'extraturns'` to `resurrection_bundled_modules()` and
-   `'extraturns' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `extraturns` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'extraturns'` to `resurrection_bundled_modules()` and
+   `'extraturns' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -27,6 +30,7 @@ limit on using vials. The Lodge's points list shows the price.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extraturns/extraturns.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 - **Buying is a POST that spends the points correctly.** The original's confirm page added the vial and took the points
   on any visit to its address and never checked the points, so a direct link gave vials without points, over and over.

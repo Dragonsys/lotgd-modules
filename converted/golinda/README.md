@@ -1,8 +1,8 @@
 # Golinda
 
-`golinda.php` · **Category:** Lodge · **Version:** 2.0 · **Author:** JT Traub, slightly modified by Christian Rutsch
+`golinda.php` · **Category:** Lodge · **Version:** 2.0.1 · **Author:** JT Traub, slightly modified by Christian Rutsch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Hunter's Lodge perk: a healer, Golinda, who charges a fraction of the normal healer's gold price (`costpercent`, 50% by
@@ -14,10 +14,13 @@ Heal section, and the normal healer's link can be hidden there. Points spent on 
 
 ## Installing on Resurrection
 1. Copy `golinda.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'golinda'` to `resurrection_bundled_modules()` and
-   `'golinda' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `golinda` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'golinda'` to `resurrection_bundled_modules()` and
+   `'golinda' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -32,6 +35,7 @@ Heal section, and the normal healer's link can be hidden there. Points spent on 
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/golinda/golinda.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 - **Buying a potion is a POST that charges gold and points correctly.** The original healed, took the gold and charged
   the fee on any visit to its "buy" address, never checked the points on that step (the receptionist's check on the page

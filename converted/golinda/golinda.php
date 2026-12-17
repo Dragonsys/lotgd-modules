@@ -6,9 +6,9 @@ function golinda_getmoduleinfo(){
 	$info = array(
 		"name"=>"Golinda",
 		"author"=>"JT Traub, slightly modified by Christian Rutsch<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/golinda/golinda.zip",
 		"settings"=>array(
 			"Golinda Module Settings,title",
 			"points"=>"How many points are needed to see Golinda during a day?,int,0,1000000|50",
