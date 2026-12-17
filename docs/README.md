@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (436)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1007)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1006)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -250,7 +250,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [The Scriptor](modules/scriptor.md) | An admin statistics page in the grotto showing counts of players by mount, sex, marriage, specialty, race, location, alive/dead, level, and totals of gold and gems. |
 | ❌ | 🔴 | ❌ | [The Watcher](modules/watcher.md) | An admin cheat-monitoring tool. |
 | ❌ | 🔴 | ➖ | [Title Change](modules/titlechange2.md) | A free variant of the core title-change module that lets players set a custom title from the village once they have a set number of dragon kills. **Not planned:** A free village copy of `titlechange` whose form posts to `titlechange`. |
-| ❌ | 🟡 | ❌ | [Title Filter at Creation](modules/createfiltertitle.md) | Blocks new character names that start or end with a dragon-kill title (e.g. |
+| ❌ | 🟡 | 🚧 | [Title Filter at Creation](modules/createfiltertitle.md) | Blocks new character names that start or end with a dragon-kill title (e.g. |
 | ❌ | 🔴 | ❌ | [Tools Translators](modules/toolstrans.md) | A small superuser report that counts how many translation rows each current translator has written, per language or in total. |
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. |
 | ❌ | 🔴 | ❌ | [Tourney Lock Module](modules/tourneylock.md) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
