@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (400)
-- 🚧 **Converted - Not Tested** (0)
-- ❌ **Not Converted** (1050)
+- 🚧 **Converted - Not Tested** (1)
+- ❌ **Not Converted** (1049)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1566,7 +1566,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Amulet of Fingol](modules/fingol.md) | A Hunter's Lodge item: an amulet bought with donation points that, for a few game days, gives extra forest fights and a small attack/defence buff each morning. |
+| ❌ | 🟡 | 🚧 | [Amulet of Fingol](modules/fingol.md) | A Hunter's Lodge item: an amulet bought with donation points that, for a few game days, gives extra forest fights and a small attack/defence buff each morning. |
 | ❌ | 🟡 | ➖ | [Amulet of Ru](modules/amuletru.md) | A Hunter's Lodge item bought with donation points. **Not planned:** A renamed rework of `fingol`, the original Lodge amulet. |
 | ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
 | ❌ | 🔴 | ❌ | [Buy a blog](modules/buyablog.md) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
