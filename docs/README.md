@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (412)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1036)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1035)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1306,7 +1306,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | 🚧 | [Holiday - ALL CAPS day](modules/holiday_allcaps.md) | A holiday text filter that turns all game text into capital letters on one day of the year (default October 22, "Caps Lock Day"). |
 | ❌ | 🟡 | 🚧 | [Holiday - April Fool's day](modules/holiday_fools.md) | On April 1 (configurable), rewrites game text into Swedish-Chef style "bork bork" speech. |
-| ❌ | 🟡 | ❌ | [Holiday - Christmas](modules/holiday_xmas.md) | During a date window (default December 15–25), re-themes game text for Christmas: the forest becomes the Winter Wonderland, the dragon the Abominable Snowman, and so on. |
+| ❌ | 🟡 | 🚧 | [Holiday - Christmas](modules/holiday_xmas.md) | During a date window (default December 15–25), re-themes game text for Christmas: the forest becomes the Winter Wonderland, the dragon the Abominable Snowman, and so on. |
 | ❌ | 🟡 | ❌ | [Holiday - JCP's Birthday (l33t speak)](modules/holiday_leet.md) | On April 28 (JCP's birthday, configurable), rewrites game text into "l33t speak" with deliberate typos. |
 | ❌ | 🟡 | ❌ | [Holiday - Talk like a Pirate day](modules/holiday_pirate.md) | On September 19 (Talk Like a Pirate Day, configurable), rewrites game text into pirate speak. |
 | ❌ | 🟡 | ❌ | [Holiday - Talk like a Troll day](modules/holiday_troll.md) | A holiday text filter that rewrites game text in "troll speak" on one day (default September 19). |
