@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1019)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1018)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2280,7 +2280,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. |
 | ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
-| ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
+| ❌ | 🟡 | 🚧 | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
 | ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
 | ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ❌ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
