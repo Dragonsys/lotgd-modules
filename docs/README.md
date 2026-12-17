@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1025)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1024)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2573,7 +2573,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [The Lost Ruins](modules/lostruins.md) | A village location where players spend forest turns exploring ancient ruins, drawing one of 25 random events (gold, gems, buffs, fights, jokes, and a few player-versus-player pranks). |
 | ❌ | 🔴 | ❌ | [The Marauder's Map](modules/maraudersmap.md) | A single, server-wide magic map (based on the Harry Potter one) that one player at a time can own. |
 | ❌ | 🔴 | ❌ | [The Old Church](modules/oldchurch.md) | A spooky village location run by a shady priest. |
-| ❌ | 🟡 | ❌ | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
+| ❌ | 🟡 | 🚧 | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
 | ❌ | 🔴 | ❌ | [The Starry Sky](modules/starrysky.md) | An unfinished village add-on (the readme marks it UNSTABLE): a "Starshrine" that lifts the player into a 20x20 starry sky grid with an alignment-based title while inside. |
 | ❌ | 🟡 | ✅ | [The Strategy Hut](modules/strategyhut.md) | A newbie help shop: for a few gold, Atrus gives a random gameplay tip. |
 | ❌ | ⚪ | ➖ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. **Incompatible:** Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. |
