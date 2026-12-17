@@ -1579,6 +1579,14 @@
     ],
     "dwarfpak": [
       {
+        "version": "3.0.2",
+        "commit": "ae4b8543b5e6ece2c7bbeea736ff72d4e58c5e8d",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dwarfpak.php": "f29eae4e74d4c566b89086cf4cb9cd1d67dc64aba3081510b50ec9dc45ae4bd9"
+        }
+      },
+      {
         "version": "3.0.1",
         "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
         "min_game": "1.5.0",
