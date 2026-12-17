@@ -1427,6 +1427,16 @@
         }
       }
     ],
+    "dragonpoints": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dragonpoints.php": "f05e52210b14711a58ccfa0e905e9f2d4d78dd467708f579eb39610d1449a6d9"
+        }
+      }
+    ],
     "dragontracks": [
       {
         "version": "2.0.1",
@@ -2951,6 +2961,16 @@
         }
       }
     ],
+    "inncoupons": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/inncoupons.php": "7bca8eacb930877f8a15aa7895a8f5026eb799ea0627f3171b1cdb3c5545b69d"
+        }
+      }
+    ],
     "interest": [
       {
         "version": "2.0.1",
@@ -3206,6 +3226,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/lockdown.php": "95203f596830ac378b496ac930ccc9900fa8a390180d552651cfc7e435a00747"
+        }
+      }
+    ],
+    "lodgedkpointreset": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lodgedkpointreset.php": "c9a368b7df691bfc616185ffb35d31511b7819cddd599f314aa98728199b21a9"
+        }
+      }
+    ],
+    "lodgemountbuff": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lodgemountbuff.php": "67fc4d3aa54d6ca10bcfe47026070f47d61bd2d775e4d00ccac87061c4d5e073"
         }
       }
     ],
@@ -4755,6 +4795,16 @@
         }
       }
     ],
+    "smokescreen": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/smokescreen.php": "897da0da0e42d0455a4211af17e648b855aad22eb2b96b48d3c96c6d30667563"
+        }
+      }
+    ],
     "sneeze": [
       {
         "version": "2.0.1",
@@ -5254,6 +5304,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/timeindex.php": "5c6c9aa0ff95f2ff7d631ef08a14b3d3cd2e3f6d13b1e2ec3a4de6cc7f11854d"
+        }
+      }
+    ],
+    "timeturner": [
+      {
+        "version": "2.0.1",
+        "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/timeturner.php": "20bf02d645bd6028243edf18eedc3651b8ad9688de167cf1eb558f6058af763f"
         }
       }
     ],
