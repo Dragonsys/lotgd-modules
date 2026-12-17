@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (406)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1039)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1038)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1609,7 +1609,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | ⚪ | ➖ | [Scroll Of Escape](modules/scrollofescape.md) | A Lodge item meant to cost donation points: during a fight the player reads the scroll to escape to the village, at the cost of a charm point. **Incompatible:** The escape scroll is a fight action; core fights never show module fight links. |
 | ❌ | 🔴 | ❌ | [Smoke Bomb](modules/smokebomb.md) | A Hunter's Lodge item: players spend donation points on smoke bombs, which let them escape Lonestrider's thieves forest event instead of paying or fighting. |
 | ❌ | 🟡 | 🚧 | [Smoke Screen](modules/smokescreen.md) | A Hunter's Lodge item bought with donation points: smoke ampules that weaken an enemy for one fight or let the player escape Lonestrider's thieves (`thieves` module). |
-| ❌ | 🟡 | ❌ | [Time Turner](modules/timeturner.md) | A Hunter's Lodge item bought with donation points that grants an extra new day. Overuse builds up "feebleness" that eventually cripples the player's combat stats for several days. |
+| ❌ | 🟡 | 🚧 | [Time Turner](modules/timeturner.md) | A Hunter's Lodge item bought with donation points that grants an extra new day. Overuse builds up "feebleness" that eventually cripples the player's combat stats for several days. |
 | ❌ | 🔴 | ❌ | [Title Change](modules/titlechange.md) | A Hunter's Lodge reward that lets donors set a custom title (the prefix before their name). |
 | ❌ | 🔴 | ❌ | [User Rename](modules/namechange.md) | A German-language Lodge option meant to let players change their character name (and login) for donation points. |
 | ❌ | 🔴 | ❌ | [Wolf Den](modules/den.md) | A referral and points shop linked from the village and the Hunter's Lodge: shows the player's referral link and referral rankings, a donation address, and lets players spend donation/referral points on charm, gold, gems and custom weapon/armor names. |
