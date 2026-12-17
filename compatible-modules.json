@@ -1263,6 +1263,16 @@
         }
       }
     ],
+    "displaycp": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/displaycp.php": "54054f38566377c5fa5fe81d4a9a936e69b997ef1ff964c4ff01d807b6a8d5c0"
+        }
+      }
+    ],
     "distress": [
       {
         "version": "2.0.1",
@@ -1732,6 +1742,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/exodus.php": "f2872b358abde74f709084ade827b012b1d3ca36cc55bddb631bbd81f8ebe157"
+        }
+      }
+    ],
+    "expbar": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/expbar.php": "7b4c23ddff85055b2049369ecb3199f2baf7e2d3950261ccae6f7c952000876d"
+        }
+      }
+    ],
+    "extrastats": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/extrastats.php": "315fe879209b5b851462f6d77069a1ee14df58c57bf016d08a64bb7fb45d4f68"
         }
       }
     ],
@@ -2881,6 +2911,16 @@
         }
       }
     ],
+    "healthbar": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/healthbar.php": "fb0784411538387184566ea7c0c0292ee9915fa5bbee9842b5d814a0a7cf8b59"
+        }
+      }
+    ],
     "hiddenplayers": [
       {
         "version": "2.0.1",
@@ -3773,6 +3813,16 @@
         }
       }
     ],
+    "mouseover": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mouseover.php": "f13fed14b3146538d6ec584b9bef950b1464d5998544113a50589acbb3112365"
+        }
+      }
+    ],
     "mushstrength": [
       {
         "version": "2.0.2",
@@ -3942,6 +3992,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/newbstart.php": "6efa52812ae70ca63e4bece4fcadcff6c75597add04ac92a480d4e06c21833b7"
+        }
+      }
+    ],
+    "newdaybar": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/newdaybar.php": "c0a19bf5477901139186ed14c9694e7b0816fd9f34a1c76496707f3d8cfc5118"
         }
       }
     ],
@@ -4856,6 +4916,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/siterules.php": "4c2b7995753e1f0b8e3fc341350d842c227f1ba1a964d0041032755fbd3b1b64"
+        }
+      }
+    ],
+    "skillbar": [
+      {
+        "version": "2.0.1",
+        "commit": "b5a492a35529dcaa201cc23f24b4058f4dff6ea8",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/skillbar.php": "1daaf58ea017e9f3c12c45576da5bf5be7b76ac84b1780429e7b4be2dbfc32e0"
         }
       }
     ],
