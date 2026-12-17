@@ -1,18 +1,21 @@
 # The Ice Castle
 
-`icecastle.php` · **Category:** Village · **Version:** 2.0 · **Author:** Shannon Brown
+`icecastle.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A winter attraction (shown as "The Ice Palace") in the tavern section of the village menu in the configured village. The player picks a route through coloured ice rooms. Every route ends in the same ten-sided roll: a gem, 100 gold, meeting a staff member in a snowman costume (hitpoints x1.05), mints (+1 charm), a dancing queen (-1 charm), a staff member jumping out (hitpoints x0.9), a candy cane (+1 forest fight, or +2 for players with 5 or fewer dragon kills), a slip near a polar bear (-1 forest fight and hitpoints x0.7) or an icy hand (hitpoints x0.9). A scare ends visits until the next new day.
 
 ## Installing on Resurrection
 1. Copy `icecastle.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'icecastle'` to `resurrection_bundled_modules()` and
-   `'icecastle' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `icecastle` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'icecastle'` to `resurrection_bundled_modules()` and
+   `'icecastle' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -23,6 +26,7 @@ Preference: `scaretoday` (scared already today, 0).
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/icecastle/icecastle.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing tag.
 - The `location` setting type is not supported, so `icecastleloc` is a text setting that defaults to the village name. The `changesetting` hook still moves it when the village is renamed.
 - The last room of each route now shows its text and a "Look around" POST form with an action token; the roll and its changes happen only on that form. A page opened by address, a stale form, a double press, a forged post and a form pressed after the day rolled over change nothing. The roll is checked against the scare lock again at that moment.

@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (9)
+- ✅ **Converted** (429)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1021)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -995,7 +995,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Solar Eclipse](modules/solar.md) | A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP. |
 | ❌ | 🟡 | ✅ | [Spelling Bee](modules/spellingbee.md) | A humorous forest event where the player stumbles onto a stage and must spell three words correctly to win a spelling bee hosted by a snobbish bee, or can attack the bee instead. |
 | ❌ | 🟡 | ✅ | [Squash a Fairy](modules/squashfairy.md) | A small comic forest event: the player sits or steps on a fairy. |
-| ❌ | 🟡 | 🚧 | [St. Patrick's Day Leprechaun](modules/stpatsday.md) | A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. |
+| ❌ | 🟡 | ✅ | [St. Patrick's Day Leprechaun](modules/stpatsday.md) | A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. |
 | ❌ | 🟡 | ✅ | [Staggering Warrior](modules/staggeringwarrior.md) | A forest event in which a struggling figure turns out to be a reanimated skeleton. |
 | ❌ | 🟢 | ✅ | [Stonehenge](modules/stonehenge.md) | The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death. |
 | ❌ | 🟡 | ✅ | [Strange Box](modules/strangebox.md) | A once-a-day forest event: the player finds a box with a button and may push it to gain or lose a stat. |
@@ -1029,7 +1029,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Trogdor the Burninator](modules/trogdor.md) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🟢 | ➖ | [Tsunade's Field Trip](modules/tsunade.md) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
-| ❌ | 🟡 | 🚧 | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
+| ❌ | 🟡 | ✅ | [Valentine](modules/valentine.md) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🔴 | ❌ | [Vampire Lord's Bride](modules/vampirelord_bride.md) | A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names). |
 | ❌ | 🟡 | ✅ | [Village Idiot Pak](modules/villageidiot.md) | Six short forest encounters with the Village Idiot, shown in rotation (1 through 6, then back to 1). |
@@ -1333,7 +1333,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | 🚧 | [Find Fools Gold](modules/findfoolgold.md) | An April Fools' joke event: on 1 April players "find" a huge random amount of gold and gems, then learn it was a prank. Nothing is actually awarded. |
+| ❌ | 🟡 | ✅ | [Find Fools Gold](modules/findfoolgold.md) | An April Fools' joke event: on 1 April players "find" a huge random amount of gold and gems, then learn it was a prank. Nothing is actually awarded. |
 
 ## Holidays/Halloween
 
@@ -2489,7 +2489,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
 | ❌ | 🔴 | ❌ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. |
 | ❌ | 🔴 | ❌ | [Gladiator Arena's](modules/arena.md) | A "Battlegrounds" in the village where registered players challenge each other to turn-based, real-time duels that do not affect their real hitpoints or kill them. |
-| ❌ | 🟡 | 🚧 | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. |
+| ❌ | 🟡 | ✅ | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. |
 | ❌ | 🔴 | ❌ | [Goody Shop](modules/goodyshop.md) | A village bakery ("Gizmo's Goodies") with a shop cat. |
 | ❌ | 🔴 | ❌ | [Great Library](modules/greatlibrary.md) | A village library where players write books, read other players' books and "check out" copies they can read from the stats panel. Licensed CC BY-NC-SA 2.0 UK. The write/revise forms are open to SQL injection. |
 | ❌ | 🟡 | ➖ | [Grog House](modules/groghouse.md) | A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module). **Not planned:** A pirate-text copy of `holidayhotel`, which has the same two-drink bar with every name as a setting. |
@@ -2568,16 +2568,16 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
 | ❌ | 🔴 | ❌ | [The Gauntlet](modules/gauntlet.md) | A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. |
 | ❌ | 🔴 | ❌ | [The Haunted Library](modules/hauntedlibrary.md) | A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect. |
-| ❌ | 🟡 | 🚧 | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |
+| ❌ | 🟡 | ✅ | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |
 | ❌ | 🔴 | ❌ | [The Kissing Booth](modules/kissingbooth.md) | A once-per-day booth (in a village or the gardens) where players pay a small level-based donation to kiss a named NPC for a random small bonus or mishap. |
 | ❌ | 🔴 | ❌ | [The Lost Ruins](modules/lostruins.md) | A village location where players spend forest turns exploring ancient ruins, drawing one of 25 random events (gold, gems, buffs, fights, jokes, and a few player-versus-player pranks). |
 | ❌ | 🔴 | ❌ | [The Marauder's Map](modules/maraudersmap.md) | A single, server-wide magic map (based on the Harry Potter one) that one player at a time can own. |
 | ❌ | 🔴 | ❌ | [The Old Church](modules/oldchurch.md) | A spooky village location run by a shady priest. |
-| ❌ | 🟡 | 🚧 | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
+| ❌ | 🟡 | ✅ | [The Old House](modules/oldhouse.md) | A haunted-house village location for a holiday/Halloween town. |
 | ❌ | 🔴 | ❌ | [The Starry Sky](modules/starrysky.md) | An unfinished village add-on (the readme marks it UNSTABLE): a "Starshrine" that lifts the player into a 20x20 starry sky grid with an alignment-based title while inside. |
 | ❌ | 🟡 | ✅ | [The Strategy Hut](modules/strategyhut.md) | A newbie help shop: for a few gold, Atrus gives a random gameplay tip. |
 | ❌ | ⚪ | ➖ | [The Temporal Mistress](modules/temporal.md) | A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day. **Incompatible:** Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. |
-| ❌ | 🟡 | 🚧 | [The Tucker Prince](modules/tucker.md) | A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff. |
+| ❌ | 🟡 | ✅ | [The Tucker Prince](modules/tucker.md) | A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff. |
 | ❌ | 🔴 | ❌ | [Throw Produce](modules/throwstuff.md) | Adds a produce peddler next to the core Village Stocks: players pay gems to throw rotten vegetables at whoever is in the stocks, which costs the victim a point of charm. |
 | ❌ | 🔴 | ➖ | [Tim Hortons](modules/tims.md) | A village coffee-and-doughnut shop (after the Canadian chain) that sells forest turns and hit points for level-scaled gold, plus a "Roll up the Rim" chance at a combat buff after coffee. Rewards are hard-coded and generous, and the code has several bugs (free coffee, a dead menu item, a PHP 8 crash). **Not planned:** An older version of `coffeeshop`, the fixed copy of this shop with a choice of shop name. |
 | ❌ | 🔴 | ❌ | [Toad Temple](modules/toadtemple.md) | A Naruto-themed temple in one village where players can buy a strong combat buff with gold or gems, trade forest fights for an even stronger "Sage Mode" buff, chat, and get a random fortune. |
@@ -2616,13 +2616,13 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Abigail the Street Hawker](modules/abigail.md) | A random village/gardens encounter with an elf peddler who sells a gift for the player's partner. |
 | ❌ | 🔴 | ❌ | [Akatsuki Souls](modules/akasoul.md) | A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message. |
 | ❌ | 🟡 | ✅ | [Ambumule](modules/ambumule.md) | A small flavour event: the village "ambulance" (a mule cart) runs into the player. |
-| ❌ | 🟡 | 🚧 | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
+| ❌ | 🟡 | ✅ | [Azrael the Spook](modules/azrael.md) | A Halloween-style "trick or treat" village encounter with a child in a sheet. |
 | ❌ | 🟡 | ✅ | [City Events (Elves)](modules/cityevents2b.md) | The elven-city counterpart of City Events 1b: eight flavour events for one chosen village, with small HP, charm, gold, gem and turn effects. |
 | ❌ | 🟡 | ✅ | [City Events 1b (Toki)](modules/cityevents1b.md) | A set of eight flavour events for one chosen village, written for a Toki (rabbit) race city. |
 | ❌ | 🟢 | ➖ | [countrywar](modules/countrywar.md) | Flavour event that builds up rumours of a coming war between Fire Country and Rice Field Country (Shinobi Legends city names). No rewards or penalties. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a flavour event about a war between that server's countries, with no rewards. |
 | ❌ | 🔴 | ❌ | [Drunk Stumble](modules/drunkstumble.md) | A village event where a drunk player stumbles around and may lose gold, gems, a forest fight or charm. |
 | ❌ | 🟢 | ✅ | [Find Lodge Coupons](modules/findlodgecoupons.md) | A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points. |
-| ❌ | 🟡 | 🚧 | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
+| ❌ | 🟡 | ✅ | [Frosty the Snowman](modules/frosty.md) | Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. |
 | ❌ | 🔴 | ❌ | [Gem's Eternal Mysteries](modules/mysterygems.md) | A village gem shop (G.E.M.) where players buy cheap magic stones that give a random good, bad or terrible effect on hitpoints, gems, turns, experience, mount or favor. |
 | ❌ | 🟡 | ❌ | [Hepzibah the Spook](modules/hepzibah.md) | A Halloween village event: a creepy old woman hands the player a free pizza voucher for the Marquee. |
 | ❌ | 🔴 | ❌ | [Hidden Nin](modules/hiddennin.md) | A forest encounter for veteran players that sells a map to the hidden village of the `hokagevillage` module for 100 gems. Shinobi Legends content (Hokage, Kazekage, Orochimaru). |

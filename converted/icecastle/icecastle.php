@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function icecastle_getmoduleinfo(){
     $info = array(
         "name"=>"The Ice Castle",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/icecastle/icecastle.zip",
         "settings"=>array(
             "Ice Castle - Settings,title",
 			"icecastleloc"=>"Where does the castle appear (village name),string,50|".getsetting("villagename", LOCATION_FIELDS)

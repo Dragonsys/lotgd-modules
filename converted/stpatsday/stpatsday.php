@@ -9,10 +9,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function stpatsday_getmoduleinfo(){
 	$info = array(
 		"name"=>"St. Patrick's Day Leprechaun",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Robert - Talisman<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stpatsday/stpatsday.zip",
 		"settings"=>array(
 		"St. Patrick's Day Leprechaun,title",
 		"repeat"=>"Number of times to find,int|1",

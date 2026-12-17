@@ -1,18 +1,21 @@
 # St. Patrick's Day Leprechaun
 
-`stpatsday.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert - Talisman
+`stpatsday.php` · **Category:** Forest Specials · **Version:** 2.0.1 · **Author:** Robert - Talisman
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A short three-step forest quest. Over three sightings a player meets a young leprechaun who lost his pot of gold, finds the pot, and returns it. The leprechaun then offers a wish of gold or gems. Four times in six he pays the chosen reward; otherwise he runs off and drops a smaller amount. News lines are posted. One sighting in four is only a glimpse of a leprechaun and does not move the quest on.
 
 ## Installing on Resurrection
 1. Copy `stpatsday.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'stpatsday'` to `resurrection_bundled_modules()` and
-   `'stpatsday' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `stpatsday` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'stpatsday'` to `resurrection_bundled_modules()` and
+   `'stpatsday' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -29,6 +32,7 @@ Preferences: `stage` (stage of the quest, 0) and `done` (times completed, 0).
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stpatsday/stpatsday.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing tag.
 - Every setting and preference read is cast to a number, so an empty value counts as 0 instead of throwing on PHP 8.
 - The two "Settings" and "User Prefs" heading entries are now written `Title,title` as the settings page expects.

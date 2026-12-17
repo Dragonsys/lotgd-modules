@@ -4,7 +4,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function findfoolgold_getmoduleinfo(){
 	$info = array(
 		"name"=>"Find Fools Gold",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/findfoolgold/findfoolgold.zip",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Holidays|Forest Specials",
 		"settings"=>array(

@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function frosty_getmoduleinfo(){
 	$info = array(
 		"name"=>"Frosty the Snowman",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Talisman<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/frosty/frosty.zip",
 		"settings"=>array(
 			"Frosty the Snowman Settings,title",
 			"rawchance"=>"Raw chance of encountering Frosty,range,5,100,1|50",

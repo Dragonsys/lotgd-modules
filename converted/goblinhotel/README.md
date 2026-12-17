@@ -1,8 +1,8 @@
 # Goblin Hotel
 
-`goblinhotel.php` · **Category:** Village · **Version:** 2.0 · **Author:** Shannon Brown
+`goblinhotel.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Halloween bar in the village, the seasonal version of the Holiday Hotel. "The Goblin Hotel" is added to the tavern section of the village menu in the configured village. A randomly costumed bartender sells two cheap novelty drinks as long as the player is not too drunk: the Bloodbath (+20 drunkenness, hitpoints x1.07, a 10-round "Bloodbath Buzz" attack buff of x1.02) and the Corpse Cocktail (+30 drunkenness, hitpoints x1.15, a 10-round "Corpse Cocktail Buzz" buff of x1.04). Both use the shared `buzz` buff slot. A player without the gold gets a frown.
@@ -11,10 +11,13 @@ It needs the `drinks` module (1.1), which Resurrection bundles. Leave the Holida
 
 ## Installing on Resurrection
 1. Copy `goblinhotel.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'goblinhotel'` to `resurrection_bundled_modules()` and
-   `'goblinhotel' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `goblinhotel` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'goblinhotel'` to `resurrection_bundled_modules()` and
+   `'goblinhotel' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -27,6 +30,7 @@ Preferences: none (it uses the `drinks` module's `drunkeness` preference).
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/goblinhotel/goblinhotel.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing tag.
 - The `location` setting type is not supported, so `goblinhotelloc` is a text setting that defaults to the village name. The `changesetting` hook still moves it when the village is renamed.
 - Each drink is now a POST form with a once-only action token, because it changes gold, hitpoints, drunkenness and a buff. A page opened by address, a stale form, a double press, a forged post and a form pressed after the day rolled over change nothing and show a refusal page. After a drink a "Back to the Bar" link is offered.

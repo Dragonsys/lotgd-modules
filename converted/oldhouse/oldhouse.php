@@ -11,10 +11,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oldhouse_getmoduleinfo(){
     $info = array(
         "name"=>"The Old House",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oldhouse/oldhouse.zip",
         "settings"=>array(
             "Old House - Settings,title",
 			"oldhouseloc"=>"Where does the old house appear (village name),string,50|".getsetting("villagename", LOCATION_FIELDS),

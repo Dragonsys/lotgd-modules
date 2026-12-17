@@ -13,10 +13,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function tucker_getmoduleinfo(){
     $info = array(
 		"name"=>"The Tucker Prince",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Shannon Brown, based on code by Markus Wienhoefer<br>Converted by Eric Baugh",
 		"category"=>"Village",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tucker/tucker.zip",
         "settings"=>array(
             "Tucker Prince - Settings,title",
 			"tuckerloc"=>"Where does the stand appear (village name),string,50|".getsetting("villagename", LOCATION_FIELDS)

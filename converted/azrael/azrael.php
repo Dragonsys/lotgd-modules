@@ -12,10 +12,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function azrael_getmoduleinfo(){
 	$info = array(
 		"name"=>"Azrael the Spook",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
 		"category"=>"Village Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/azrael/azrael.zip",
 		"settings"=>array(
 			"Azrael the Spook - Settings,title",
 			"azraelloc"=>"Where does the Azrael appear (village name),string,50|".getsetting("villagename", LOCATION_FIELDS)

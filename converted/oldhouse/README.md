@@ -1,18 +1,21 @@
 # The Old House
 
-`oldhouse.php` · **Category:** Village · **Version:** 2.0 · **Author:** Shannon Brown
+`oldhouse.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Shannon Brown
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Halloween haunted house in the tavern section of the village menu in the configured village. The player walks in and picks a room: the parlor, the kitchen, the corridor, or upstairs to the chamber's bureau or bed, or the study's chest or desk. Searching a room is a ten-sided roll: a gem, 100 gold (three chances in ten), meeting a staff member in a costume (hitpoints x1.05), chocolates (+1 charm), a dancing queen (-1 charm), a staff member jumping out (hitpoints x0.9), a decaying head (hitpoints x0.95) or an icy hand (hitpoints x0.9). A scare ends visits until the next new day.
 
 ## Installing on Resurrection
 1. Copy `oldhouse.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'oldhouse'` to `resurrection_bundled_modules()` and
-   `'oldhouse' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oldhouse` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'oldhouse'` to `resurrection_bundled_modules()` and
+   `'oldhouse' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -24,6 +27,7 @@ Preferences: `scaretoday` (scared already today, 0) and `visitstoday` (rooms sea
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oldhouse/oldhouse.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing tag.
 - New setting `visitsperday` and preference `visitstoday`, because the original had no daily cap. Every search counts as one visit. Both reset at the new day.
 - The `location` setting type is not supported, so `oldhouseloc` is a text setting that defaults to the village name. The `changesetting` hook still moves it when the village is renamed.

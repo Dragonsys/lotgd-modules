@@ -1,18 +1,21 @@
 # The Tucker Prince
 
-`tucker.php` · **Category:** Village · **Version:** 2.0 · **Author:** Shannon Brown, based on code by Markus Wienhoefer
+`tucker.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Shannon Brown, based on code by Markus Wienhoefer
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A holiday version of the rock-paper-scissors gnome. "Tucker Prince" is added to the tavern section of the village menu in the configured village. The player plays "candy cane, latke, rasgulla" against a dwarf prince; the first to two points wins and ties score nothing. A win pays one gem and the "Tucker Triumph!" attack buff (x1.05 for 30 rounds, or 20 above 10 dragon kills) and ends play for the day. A loss costs 20% of the current hitpoints but gives the "Tucker Feast" attack buff (x1.02 for 15 rounds, or 10 above 10 dragon kills); the player may try again.
 
 ## Installing on Resurrection
 1. Copy `tucker.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'tucker'` to `resurrection_bundled_modules()` and
-   `'tucker' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `tucker` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'tucker'` to `resurrection_bundled_modules()` and
+   `'tucker' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -23,6 +26,7 @@ Preferences: `playedtoday` (won today, 0), `playerpoints` and `princepoints` (po
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tucker/tucker.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing tag.
 - The `location` setting type is not supported, so `tuckerloc` is a text setting that defaults to the village name. The `changesetting` hook still moves it when the village is renamed.
 - Starting a game and each of the three weapon buttons are now POST forms with action tokens, because they change preferences, gems, hitpoints and buffs. A weapon page opened by address shows the weapon and changes nothing; a stale form, a double press, a forged post and a form pressed after the day rolled over are refused.
