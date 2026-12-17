@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (436)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1010)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1009)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -71,7 +71,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [About this Server](modules/aboutthisserver.md) | Replaces the core About page with a module page showing your server name and a free-text description of the server. Written for Legend of the Blue Dragon (LotBD); on stock 1.1.x it mostly works but the nav-rewriting part looks for a LotBD nav section name. Converted as `aboutthisserver` (lower case, so its settings page opens on Resurrection). |
 | ❌ | 🟢 | ✅ | [About Your Site](modules/aboutyou.md) | Adds up to three admin-written info pages linked from the login page, for things like rules or server information. |
 | ❌ | 🔴 | ❌ | [Add News](modules/admnews.md) | Lets moderators post a custom line to the Daily News. |
-| ❌ | 🟡 | ❌ | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |
+| ❌ | 🟡 | 🚧 | [Add-A-HoF](modules/addahof.md) | Lets the admin add up to eight extra Hall of Fame pages, each ranking players by a numeric pref from any other module, without writing code. |
 | ❌ | 🟡 | ➖ | [Additional Commentary Args](modules/viewcommentaryargs.md) | A helper for other modules from Legend of the Blue Dragon: it enriches each commentary line passed through the `viewcommentary` hook with the comment's id, raw text, date, section and author details. It has no visible effect on its own and adds two database queries per displayed comment. **Not planned:** A Legend of the Blue Dragon helper with no effect of its own, and no module in this repo reads the details it adds. |
 | ❌ | 🔴 | ❌ | [Additional Module Operations](modules/last_installed.md) | An admin helper for the module manager. |
 | ❌ | 🟢 | ✅ | [Additional Payment Methods](modules/addpayment.md) | Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters. |
