@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (406)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1042)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1041)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1577,7 +1577,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Custom Equipment](modules/customeq.md) | Hunter's Lodge purchase that lets players spend donator points to give their weapon and armour custom names. |
 | ❌ | 🔴 | ❌ | [Delete Commentary](modules/commentdelete.md) | A Hunter's Lodge item: players spend donation points on "magic ink" to delete their own most recent comment anywhere in the game. |
 | ❌ | ⚪ | ➖ | [Donator Skin](modules/donatorskin.md) | Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. **Incompatible:** Sells access to "donator" skins; Resurrection has one template and no skin choice. |
-| ❌ | 🟡 | ❌ | [Dragon points reset](modules/dragonpoints.md) | A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points. |
+| ❌ | 🟡 | 🚧 | [Dragon points reset](modules/dragonpoints.md) | A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points. |
 | ❌ | 🟡 | ✅ | [Energy Potion](modules/energypotion.md) | A Hunter's Lodge item: spend donation points on a potion that usually gives one extra forest fight, sometimes none and sometimes several. |
 | ❌ | 🟡 | 🚧 | [Extended Mount Buff Rounds](modules/lodgemountbuff.md) | A Hunter's Lodge purchase: for donator points, the player's mount buff lasts longer (by a percentage) for a number of game days. |
 | ❌ | 🔴 | ❌ | [Extra Forest Fights](modules/extrafights.md) | Hunter's Lodge (donation points) item: spend points for one extra forest fight per game day for a set number of days. |
