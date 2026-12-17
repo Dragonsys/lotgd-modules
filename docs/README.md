@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (2)
-- ❌ **Not Converted** (1028)
+- 🚧 **Converted - Not Tested** (3)
+- ❌ **Not Converted** (1027)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1333,7 +1333,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Find Fools Gold](modules/findfoolgold.md) | An April Fools' joke event: on 1 April players "find" a huge random amount of gold and gems, then learn it was a prank. Nothing is actually awarded. |
+| ❌ | 🟡 | 🚧 | [Find Fools Gold](modules/findfoolgold.md) | An April Fools' joke event: on 1 April players "find" a huge random amount of gold and gems, then learn it was a prank. Nothing is actually awarded. |
 
 ## Holidays/Halloween
 
