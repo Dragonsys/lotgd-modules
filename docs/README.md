@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (412)
-- 🚧 **Converted - Not Tested** (7)
-- ❌ **Not Converted** (1031)
+- 🚧 **Converted - Not Tested** (8)
+- ❌ **Not Converted** (1030)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1317,7 +1317,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ❌ | [Holiday Christmas Gift Shop (timelocked)](modules/xmasshoppe.md) | The core holiday gift shop, in Shinobi Legends' copy: before Christmas players buy gifts for other players, and from Christmas Day they open their presents at the `stocking` module's fireplace, plus an optional free gift from "Santa". This copy only shows the shop in the village Sunagakure, and it trusts prices sent back in the form. |
-| ❌ | 🟡 | ❌ | [Merry Christmas](modules/merry_xmas.md) | Shows a big rainbow-animated "Merry Christmas, <player name>!" banner on the login (index) page while active. |
+| ❌ | 🟡 | 🚧 | [Merry Christmas](modules/merry_xmas.md) | Shows a big rainbow-animated "Merry Christmas, <player name>!" banner on the login (index) page while active. |
 | ❌ | 🔴 | ❌ | [Santa Neji](modules/santaneji.md) | A one-time Christmas event for Shinobi Legends where "Santa Neji" lets each player pick one large present (gold, gems, turns, PvP fights, donation points and more). The rewards are very generous and several options depend on other Shinobi Legends modules; enable it only for a holiday and review the amounts first. |
 | ❌ | 🔴 | ❌ | [The Grinch Miniboss](modules/thegrinch.md) | A Christmas "Winter Challenge" arena reached from the forest, with 12 difficulty tiers of level-19 boss creatures plus minions, item loot, and a per-tier hall of fame shown in the village. Built on a copy of Shinobi Legends' "Elite Forest" and needs specially prepared creatures and inventory items. |
 | ❌ | 🔴 | ❌ | [Winter Snow on HP (timelocked)](modules/wintersnow_home.md) | Decorates the login (home) page with falling snow during a date window, and with fireworks on the day after it ends (New Year's Day with the defaults). Purely cosmetic. |
