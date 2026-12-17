@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (400)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1049)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1048)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1570,7 +1570,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [Amulet of Ru](modules/amuletru.md) | A Hunter's Lodge item bought with donation points. **Not planned:** A renamed rework of `fingol`, the original Lodge amulet. |
 | ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
 | ❌ | 🔴 | ❌ | [Buy a blog](modules/buyablog.md) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
-| ❌ | 🟡 | ❌ | [Buy Attack](modules/buyattack.md) | Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it. |
+| ❌ | 🟡 | 🚧 | [Buy Attack](modules/buyattack.md) | Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it. |
 | ❌ | 🔴 | ❌ | [Buy non-expiration account](modules/lodgenonexpiration.md) | A Hunter's Lodge purchase that makes the player's account never expire, by setting the core "never expire" superuser flag. Also shows an "Eternal Ninja" label on the MoTD link. |
 | ❌ | 🔴 | ❌ | [Buy travel](modules/lodgetravel.md) | Intended to let players spend Lodge points on extra daily travels between cities. |
 | ❌ | ⚪ | ➖ | [Chronos Gem](modules/chronosgem.md) | A Hunter's Lodge item bought with donation points that the player can later use to get an immediate new day. **Incompatible:** Its whole purpose is an instant extra new day bought with Lodge points; core allows one new day per game day. |
