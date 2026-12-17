@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (6)
-- ❌ **Not Converted** (1015)
+- 🚧 **Converted - Not Tested** (7)
+- ❌ **Not Converted** (1014)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1195,7 +1195,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [MotD JS Popup](modules/motd_js_popup.md) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. **Not planned:** Inline JavaScript that needs jQuery and scripts from a CDN, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) | Shows the most recent Message of the Day at the top of the Daily News page. |
 | ❌ | 🟢 | ✅ | [Mount Age](modules/mountage.md) | Mounts grow older each game day; old mounts sometimes tire (shorter buff) and very old mounts can die of old age. |
-| ❌ | 🟡 | ❌ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
+| ❌ | 🟡 | 🚧 | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
 | ❌ | ⚪ | ➖ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. **Incompatible:** Admin-defined specialty classes with their own codes; any non-bundled specialty stops the player's new day. |
 | ❌ | 🔴 | ❌ | [Musik](modules/sutitles.md) | Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded. |
 | ❌ | 🟡 | ❌ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
