@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lodgedkpointreset_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lodge DK Point Reset",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lodgedkpointreset/lodgedkpointreset.zip",
 		"settings"=>array(
 			"Lodge Reset Settings,title",
 			"pointscost"=>"Costs how many DP for one rest,range,0,1000,50|500"

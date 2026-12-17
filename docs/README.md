@@ -2,8 +2,8 @@
 
 **Conversion status** (the Conversion column in the tables below):
 
-- ✅ **Converted** (406)
-- 🚧 **Converted - Not Tested** (6)
+- ✅ **Converted** (412)
+- 🚧 **Converted - Not Tested** (0)
 - ❌ **Not Converted** (1038)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
@@ -1577,20 +1577,20 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Custom Equipment](modules/customeq.md) | Hunter's Lodge purchase that lets players spend donator points to give their weapon and armour custom names. |
 | ❌ | 🔴 | ❌ | [Delete Commentary](modules/commentdelete.md) | A Hunter's Lodge item: players spend donation points on "magic ink" to delete their own most recent comment anywhere in the game. |
 | ❌ | ⚪ | ➖ | [Donator Skin](modules/donatorskin.md) | Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. **Incompatible:** Sells access to "donator" skins; Resurrection has one template and no skin choice. |
-| ❌ | 🟡 | 🚧 | [Dragon points reset](modules/dragonpoints.md) | A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points. |
+| ❌ | 🟡 | ✅ | [Dragon points reset](modules/dragonpoints.md) | A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points. |
 | ❌ | 🟡 | ✅ | [Energy Potion](modules/energypotion.md) | A Hunter's Lodge item: spend donation points on a potion that usually gives one extra forest fight, sometimes none and sometimes several. |
-| ❌ | 🟡 | 🚧 | [Extended Mount Buff Rounds](modules/lodgemountbuff.md) | A Hunter's Lodge purchase: for donator points, the player's mount buff lasts longer (by a percentage) for a number of game days. |
+| ❌ | 🟡 | ✅ | [Extended Mount Buff Rounds](modules/lodgemountbuff.md) | A Hunter's Lodge purchase: for donator points, the player's mount buff lasts longer (by a percentage) for a number of game days. |
 | ❌ | 🔴 | ❌ | [Extra Forest Fights](modules/extrafights.md) | Hunter's Lodge (donation points) item: spend points for one extra forest fight per game day for a set number of days. |
 | ❌ | 🔴 | ❌ | [Extra Travels](modules/extratravels.md) | A Hunter's Lodge purchase that gives one extra city-to-city travel per game day for a set number of days, modelled on the core Extra Forest Fights lodge item. |
 | ❌ | 🟡 | ✅ | [Extra Turns](modules/extraturns.md) | Hunter's Lodge item: players spend donation points on "vials" of 10 extra forest fights, stored and used from the forest whenever they like. |
 | ❌ | 🔴 | ❌ | [Fairy Dust](modules/fairydust.md) | Hunter's Lodge item: buy bottles of fairy dust for donation points plus a gem, then use them in the forest for the same random rewards as the Forest Fairy event, optionally with a small defense buff. |
 | ❌ | 🟡 | ✅ | [Golinda](modules/golinda.md) | A Hunter's Lodge perk: for a daily donation-point fee, players can use Golinda, a healer charging a fraction of the normal healer's price, from the Lodge and (once paid) from the forest. |
 | ❌ | 🟡 | ✅ | [Healer Discount](modules/healerdiscount.md) | A Hunter's Lodge item: spend donation points for a wooden token that gives a percentage discount at the healer for a number of game days. |
-| ❌ | 🟡 | 🚧 | [Inn Coupons](modules/inncoupons.md) | A Hunter's Lodge perk: spend donation points for ten free inn stays, then use them from the inn's room menu. |
+| ❌ | 🟡 | ✅ | [Inn Coupons](modules/inncoupons.md) | A Hunter's Lodge perk: spend donation points for ten free inn stays, then use them from the inn's room menu. |
 | ❌ | 🔴 | ❌ | [Kekkei Genkai Reset](modules/kg_reset.md) | A Hunter's Lodge (donation points) option that lets players redistribute the reset points they have put into Kekkei Genkai bloodline abilities of the Shinobi Legends `circulum` system. |
 | ❌ | 🔴 | ❌ | [Lodge - Account Never Expires](modules/lodgeneverexpire.md) | Lets players buy a "never expire" flag with Lodge (donation) points, and awards it automatically to big spenders and veteran dragon slayers. |
 | ❌ | 🔴 | ❌ | [Lodge Color Table](modules/lodge_colortable.md) | Adds a colour-code reference page to the Hunter's Lodge with a box to preview text in colour. Small and harmless, but it calls an output method that stock 1.1.x does not have. |
-| ❌ | 🟡 | 🚧 | [Lodge DK Point Reset](modules/lodgedkpointreset.md) | A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points so they can be spent again on the next new day. The price rises with each use. |
+| ❌ | 🟡 | ✅ | [Lodge DK Point Reset](modules/lodgedkpointreset.md) | A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points so they can be spent again on the next new day. The price rises with each use. |
 | ❌ | 🔴 | ❌ | [Lodge Gems](modules/lodgegems.md) | Lets players spend donator (lodge) points on gems in the Hunter's Lodge, at three configurable price tiers. |
 | ❌ | 🔴 | ❌ | [Lodge Gold](modules/lodgegold.md) | Lets players spend donator (lodge) points on gold in the Hunter's Lodge, at three configurable price tiers. |
 | ❌ | 🟡 | ➖ | [Lodge Incentives](modules/lodge_incentives.md) | Adds a public "Donation Incentives" page, linked from the login page, explaining donations and listing what donator (lodge) points can buy. **Not planned:** Explains donations and sets the points per dollar; the game takes no payment and the Lodge already explains contributor points. |
@@ -1608,8 +1608,8 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | ⚪ | ➖ | [Revive Serum](modules/revive.md) | Tournament add-on: a Lodge item that lets a dead player come back from the Shades with a new day, limited to five purchases per tournament. **Incompatible:** Lodge item whose purpose is an extra full new day from the Shades. |
 | ❌ | ⚪ | ➖ | [Scroll Of Escape](modules/scrollofescape.md) | A Lodge item meant to cost donation points: during a fight the player reads the scroll to escape to the village, at the cost of a charm point. **Incompatible:** The escape scroll is a fight action; core fights never show module fight links. |
 | ❌ | 🔴 | ❌ | [Smoke Bomb](modules/smokebomb.md) | A Hunter's Lodge item: players spend donation points on smoke bombs, which let them escape Lonestrider's thieves forest event instead of paying or fighting. |
-| ❌ | 🟡 | 🚧 | [Smoke Screen](modules/smokescreen.md) | A Hunter's Lodge item bought with donation points: smoke ampules that weaken an enemy for one fight or let the player escape Lonestrider's thieves (`thieves` module). |
-| ❌ | 🟡 | 🚧 | [Time Turner](modules/timeturner.md) | A Hunter's Lodge item bought with donation points that grants an extra new day. Overuse builds up "feebleness" that eventually cripples the player's combat stats for several days. |
+| ❌ | 🟡 | ✅ | [Smoke Screen](modules/smokescreen.md) | A Hunter's Lodge item bought with donation points: smoke ampules that weaken an enemy for one fight or let the player escape Lonestrider's thieves (`thieves` module). |
+| ❌ | 🟡 | ✅ | [Time Turner](modules/timeturner.md) | A Hunter's Lodge item bought with donation points that grants an extra new day. Overuse builds up "feebleness" that eventually cripples the player's combat stats for several days. |
 | ❌ | 🔴 | ❌ | [Title Change](modules/titlechange.md) | A Hunter's Lodge reward that lets donors set a custom title (the prefix before their name). |
 | ❌ | 🔴 | ❌ | [User Rename](modules/namechange.md) | A German-language Lodge option meant to let players change their character name (and login) for donation points. |
 | ❌ | 🔴 | ❌ | [Wolf Den](modules/den.md) | A referral and points shop linked from the village and the Hunter's Lodge: shows the player's referral link and referral rankings, a donation address, and lets players spend donation/referral points on charm, gold, gems and custom weapon/armor names. |

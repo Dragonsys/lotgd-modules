@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function timeturner_getmoduleinfo() {
 	$info = array(
 		"name"=>"Time Turner",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/timeturner/timeturner.zip",
 		"settings"=>array(
 			"Time Turner Settings,title",
 			"cost"=>"Cost in Donation points,int,0,1000000|500",

@@ -4,9 +4,9 @@ function lodgemountbuff_getmoduleinfo(){
 	$info = array(
 		"name" => "Extended Mount Buff Rounds",
 		"author" => "Iori, using Extra Forest Fights as a template<br>Converted by Eric Baugh",
-		"version" => "2.0",
+		"version" => "2.0.1",
 		"category" => "Lodge",
-		"download" => "",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lodgemountbuff/lodgemountbuff.zip",
 		"settings" => array(
 			"Extended Mount Buff Rounds Module Settings,title",
 			"points" => "How many points per purchase?,int,0,1000000|200",

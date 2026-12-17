@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function smokescreen_getmoduleinfo(){
 	$info = array(
 		"name"=>"Smoke Screen",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/smokescreen/smokescreen.zip",
 		"settings"=>array(
 			"Smokescreen Settings,title",
 			"cost"=>"Smokescreen cost in Donation points,int,0,1000000|100",

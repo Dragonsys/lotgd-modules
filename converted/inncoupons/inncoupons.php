@@ -7,9 +7,9 @@ function inncoupons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Inn Coupons",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/inncoupons/inncoupons.zip",
 		"settings"=>array(
 			"Inn Coupons Module Settings,title",
 			"cost"=>"How many donator points needed for ten free stays?,int,0,1000000|30",

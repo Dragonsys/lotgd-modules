@@ -5,9 +5,9 @@ function dragonpoints_getmoduleinfo(){
 	$info = array(
 		"name"=>"Dragon points reset",
 		"author"=>"ShadowRaven<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Lodge",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dragonpoints/dragonpoints.zip",
 		"description"=>"Players can spend Donation points to reset their Dragon points and redistribute them..",
 		"settings"=>array(
 			"Lodge Settings,title",

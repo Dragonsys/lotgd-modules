@@ -1,8 +1,8 @@
 # Extended Mount Buff Rounds
 
-`lodgemountbuff.php` · **Category:** Lodge · **Version:** 2.0 · **Author:** Iori, using Extra Forest Fights as a template
+`lodgemountbuff.php` · **Category:** Lodge · **Version:** 2.0.1 · **Author:** Iori, using Extra Forest Fights as a template
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A Hunter's Lodge item: for donation points (default 200) the player's mount buff lasts a percentage longer (default 50%) for
@@ -11,10 +11,13 @@ days are left. The bonus starts the game day after the purchase.
 
 ## Installing on Resurrection
 1. Copy `lodgemountbuff.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'lodgemountbuff'` to `resurrection_bundled_modules()` and
-   `'lodgemountbuff' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lodgemountbuff` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'lodgemountbuff'` to `resurrection_bundled_modules()` and
+   `'lodgemountbuff' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |
@@ -29,6 +32,7 @@ days are left. The bonus starts the game day after the purchase.
 
 ## Changes from the original
 - Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lodgemountbuff/lodgemountbuff.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and dropped the closing `?>`.
 - **Buying is a POST that spends the points correctly** (scope `lodgemountbuff-buy`): one-use action token, the points and
   "no purchase running" rechecked on the locked account, a refusal with a way back, the purchase written to the debug log, a
