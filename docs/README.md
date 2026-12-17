@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (1)
-- ❌ **Not Converted** (1020)
+- 🚧 **Converted - Not Tested** (2)
+- ❌ **Not Converted** (1019)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2277,7 +2277,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Experience Bar](modules/expbar.md) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten-Anzeige (Skill Display)](modules/statsfert.md) | Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. |
 | ❌ | 🔴 | ❌ | [Gems Inbank](modules/gembank.md) | Tiny display add-on for Spider's bank module: shows the number of gems the player has stored in the bank next to their gems in the character stats. |
-| ❌ | 🟡 | ❌ | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
+| ❌ | 🟡 | 🚧 | [Health Bar](modules/healthbar.md) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. |
 | ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
 | ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
