@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (406)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1041)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1040)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1590,7 +1590,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Kekkei Genkai Reset](modules/kg_reset.md) | A Hunter's Lodge (donation points) option that lets players redistribute the reset points they have put into Kekkei Genkai bloodline abilities of the Shinobi Legends `circulum` system. |
 | ❌ | 🔴 | ❌ | [Lodge - Account Never Expires](modules/lodgeneverexpire.md) | Lets players buy a "never expire" flag with Lodge (donation) points, and awards it automatically to big spenders and veteran dragon slayers. |
 | ❌ | 🔴 | ❌ | [Lodge Color Table](modules/lodge_colortable.md) | Adds a colour-code reference page to the Hunter's Lodge with a box to preview text in colour. Small and harmless, but it calls an output method that stock 1.1.x does not have. |
-| ❌ | 🟡 | ❌ | [Lodge DK Point Reset](modules/lodgedkpointreset.md) | A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points so they can be spent again on the next new day. The price rises with each use. |
+| ❌ | 🟡 | 🚧 | [Lodge DK Point Reset](modules/lodgedkpointreset.md) | A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points so they can be spent again on the next new day. The price rises with each use. |
 | ❌ | 🔴 | ❌ | [Lodge Gems](modules/lodgegems.md) | Lets players spend donator (lodge) points on gems in the Hunter's Lodge, at three configurable price tiers. |
 | ❌ | 🔴 | ❌ | [Lodge Gold](modules/lodgegold.md) | Lets players spend donator (lodge) points on gold in the Hunter's Lodge, at three configurable price tiers. |
 | ❌ | 🟡 | ➖ | [Lodge Incentives](modules/lodge_incentives.md) | Adds a public "Donation Incentives" page, linked from the login page, explaining donations and listing what donator (lodge) points can buy. **Not planned:** Explains donations and sets the points per dollar; the game takes no payment and the Lodge already explains contributor points. |
