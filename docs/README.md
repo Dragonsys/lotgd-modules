@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (429)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1018)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1017)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2283,7 +2283,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [New Day Bar](modules/newdaybar.md) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
 | ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) | Shows the real time remaining until the next game day in the stat panel. |
 | ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
-| ❌ | 🟡 | ❌ | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
+| ❌ | 🟡 | 🚧 | [Skill Bar](modules/skillbar.md) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟢 | ✅ | [Specialty Display](modules/specdisplay.md) | Shows the player's specialty name in the character stats panel. |
 | ❌ | 🟡 | ❌ | [Stat Display Control Panel](modules/displaycp.md) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
 | ❌ | 🔴 | ❌ | [Stat Tracker](modules/stattracker.md) | Records per-dragon-kill statistics for each player (fights, flawless rate, PvP results, base stats, days to kill) and shows them as a table from the player's bio. |
