@@ -702,6 +702,16 @@
         }
       }
     ],
+    "buyattack": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/buyattack.php": "a3fd6f1d9bb658ee790b23a915e65d9de65fb6751e172caa3ccb0a723c024772"
+        }
+      }
+    ],
     "calendar": [
       {
         "version": "2.0.1",
@@ -1641,6 +1651,16 @@
         }
       }
     ],
+    "energypotion": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/energypotion.php": "458830ec3f4589f2622cc87a54cce5bc689c2eebb5a9ddab6b17f86218998374"
+        }
+      }
+    ],
     "entwoods": [
       {
         "version": "2.0.2",
@@ -1684,6 +1704,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/exodus.php": "f2872b358abde74f709084ade827b012b1d3ca36cc55bddb631bbd81f8ebe157"
+        }
+      }
+    ],
+    "extraturns": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/extraturns.php": "98381557dca4fce81a97eea44ccdc6915ca39c4b572c5fd4c2a9e9829e95d05f"
         }
       }
     ],
@@ -1956,6 +1986,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/findvial.php": "3ca2a2211e20d22aff06d158ec3ccec4857cc310c2afa97fa96269f656d89816"
+        }
+      }
+    ],
+    "fingol": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/fingol.php": "c07e6ca869f7477ac11ff33c23d29c14ed14de24516fdca7739a95798d0ed773"
         }
       }
     ],
@@ -2451,6 +2491,16 @@
         }
       }
     ],
+    "golinda": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/golinda.php": "4dd9f2d06f8be50a8505d15e686209e9cf6c8ad46ddadf6ec3e2f24ee2d13776"
+        }
+      }
+    ],
     "goosewalk": [
       {
         "version": "2.0.1",
@@ -2760,6 +2810,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/healer_buffremoval.php": "17b66db783451bac56d6e8cec887a5848a6a5c4f0e9c468880d2a6b5c429bb3c"
+        }
+      }
+    ],
+    "healerdiscount": [
+      {
+        "version": "2.0.1",
+        "commit": "501879f15b5210254f90535613348000faa20be1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/healerdiscount.php": "d8bbed532cda8a8a9fae55c260fa8a569a5dbc0d49e348970c327bb13a186fea"
         }
       }
     ],
