@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (400)
-- 🚧 **Converted - Not Tested** (5)
-- ❌ **Not Converted** (1045)
+- 🚧 **Converted - Not Tested** (6)
+- ❌ **Not Converted** (1044)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -1585,7 +1585,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Extra Turns](modules/extraturns.md) | Hunter's Lodge item: players spend donation points on "vials" of 10 extra forest fights, stored and used from the forest whenever they like. |
 | ❌ | 🔴 | ❌ | [Fairy Dust](modules/fairydust.md) | Hunter's Lodge item: buy bottles of fairy dust for donation points plus a gem, then use them in the forest for the same random rewards as the Forest Fairy event, optionally with a small defense buff. |
 | ❌ | 🟡 | 🚧 | [Golinda](modules/golinda.md) | A Hunter's Lodge perk: for a daily donation-point fee, players can use Golinda, a healer charging a fraction of the normal healer's price, from the Lodge and (once paid) from the forest. |
-| ❌ | 🟡 | ❌ | [Healer Discount](modules/healerdiscount.md) | A Hunter's Lodge item: spend donation points for a wooden token that gives a percentage discount at the healer for a number of game days. |
+| ❌ | 🟡 | 🚧 | [Healer Discount](modules/healerdiscount.md) | A Hunter's Lodge item: spend donation points for a wooden token that gives a percentage discount at the healer for a number of game days. |
 | ❌ | 🟡 | ❌ | [Inn Coupons](modules/inncoupons.md) | A Hunter's Lodge perk: spend donation points for ten free inn stays, then use them from the inn's room menu. |
 | ❌ | 🔴 | ❌ | [Kekkei Genkai Reset](modules/kg_reset.md) | A Hunter's Lodge (donation points) option that lets players redistribute the reset points they have put into Kekkei Genkai bloodline abilities of the Shinobi Legends `circulum` system. |
 | ❌ | 🔴 | ❌ | [Lodge - Account Never Expires](modules/lodgeneverexpire.md) | Lets players buy a "never expire" flag with Lodge (donation) points, and awards it automatically to big spenders and veteran dragon slayers. |
