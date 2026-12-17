@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (3)
-- ❌ **Not Converted** (1027)
+- 🚧 **Converted - Not Tested** (4)
+- ❌ **Not Converted** (1026)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2489,7 +2489,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Ghost Town](modules/ghosttown.md) | A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. |
 | ❌ | 🔴 | ❌ | [Ghost Town Villager's Hut](modules/ghosthut.md) | A Halloween "trick or treat" hut in a village. |
 | ❌ | 🔴 | ❌ | [Gladiator Arena's](modules/arena.md) | A "Battlegrounds" in the village where registered players challenge each other to turn-based, real-time duels that do not affect their real hitpoints or kill them. |
-| ❌ | 🟡 | ❌ | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. |
+| ❌ | 🟡 | 🚧 | [Goblin Hotel](modules/goblinhotel.md) | A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff. |
 | ❌ | 🔴 | ❌ | [Goody Shop](modules/goodyshop.md) | A village bakery ("Gizmo's Goodies") with a shop cat. |
 | ❌ | 🔴 | ❌ | [Great Library](modules/greatlibrary.md) | A village library where players write books, read other players' books and "check out" copies they can read from the stats panel. Licensed CC BY-NC-SA 2.0 UK. The write/revise forms are open to SQL injection. |
 | ❌ | 🟡 | ➖ | [Grog House](modules/groghouse.md) | A pirate-themed tavern in one village that sells two drinks which heal a little, give a short attack buff and raise drunkenness (tracked by the core `drinks` module). **Not planned:** A pirate-text copy of `holidayhotel`, which has the same two-drink bar with every name as a setting. |
