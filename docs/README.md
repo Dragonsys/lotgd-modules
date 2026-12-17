@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (4)
-- ❌ **Not Converted** (1026)
+- 🚧 **Converted - Not Tested** (5)
+- ❌ **Not Converted** (1025)
 - 📋 **Planned** (0)
 - ➖ **Not planned** (340)
 
@@ -2568,7 +2568,7 @@ Some modules with other grades are also marked ➖ Not planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [The Falls of Truth](modules/falls_of_truth.md) | A once-a-day village location where the player fights their "true self" and their alignment shifts by one point, good or evil at random. |
 | ❌ | 🔴 | ❌ | [The Gauntlet](modules/gauntlet.md) | A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. |
 | ❌ | 🔴 | ❌ | [The Haunted Library](modules/hauntedlibrary.md) | A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect. |
-| ❌ | 🟡 | ❌ | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |
+| ❌ | 🟡 | 🚧 | [The Ice Castle](modules/icecastle.md) | A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. |
 | ❌ | 🔴 | ❌ | [The Kissing Booth](modules/kissingbooth.md) | A once-per-day booth (in a village or the gardens) where players pay a small level-based donation to kiss a named NPC for a random small bonus or mishap. |
 | ❌ | 🔴 | ❌ | [The Lost Ruins](modules/lostruins.md) | A village location where players spend forest turns exploring ancient ruins, drawing one of 25 random events (gold, gems, buffs, fights, jokes, and a few player-versus-player pranks). |
 | ❌ | 🔴 | ❌ | [The Marauder's Map](modules/maraudersmap.md) | A single, server-wide magic map (based on the Harry Potter one) that one player at a time can own. |
