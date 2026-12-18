@@ -12,7 +12,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function applebob_getmoduleinfo(){
     $info = array(
         "name"=>"Sichae's Apple Bobbing",
-        "version"=>"5.0.1",
+        "version"=>"5.1.0",
         "author"=>"Chris Vorndran & Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/applebob/applebob.zip",
@@ -34,6 +34,7 @@ function applebob_install(){
 	module_addhook("changesetting");
 	module_addhook("newday");
 	module_addhook("village");
+	module_addhook("scene");
     return true;
 }
 
@@ -44,6 +45,12 @@ function applebob_uninstall(){
 function applebob_dohook($hookname,$args){
     global $session;
     switch($hookname){
+   	case "scene":
+   		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'applebob') {
+   			$args['file'] = 'assets/applebob/scene.webp';
+   			$args['alt'] = translate_inline("Village: Sichae's Apple Bobbing");
+   		}
+   		break;
    	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("applebobloc", "applebob")) {
