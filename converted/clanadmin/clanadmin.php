@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function clanadmin_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clan Admin Functions",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Clan",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanadmin/clanadmin.zip",
@@ -15,6 +15,7 @@ function clanadmin_getmoduleinfo(){
 function clanadmin_install(){
 	module_addhook("header-clan");
 	module_addhook("clanhall");	
+	module_addhook("scene");
 	return true;
 }
 
@@ -26,6 +27,12 @@ function clanadmin_dohook($hookname,$args){
 	global $session;
 	$op=httpget('op');
 	switch ($hookname) {
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'clanadmin') {
+				$args['file'] = 'assets/clanadmin/scene.webp';
+				$args['alt'] = translate_inline("Clan: Clan Admin Functions");
+			}
+			break;
 		case "header-clan":
 			if ($op!='apply') break;
 			$closed=(int)get_module_objpref('clanadmin',(int)httpget('to'),'clanclosed');
