@@ -5,7 +5,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function skillshop_getmoduleinfo(){
     $info = array(
         "name"=>"Minzer's Skill Shop",
-        "version"=>"3.0.1",
+        "version"=>"3.1.0",
         "author"=>"Reznarth, updated by Chris Vorndran<br>Converted by Eric Baugh",
         "category"=>"Village",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/skillshop/skillshop.zip",
@@ -33,6 +33,7 @@ function skillshop_install(){
     module_addhook("village");
     module_addhook("newday");
 	module_addhook("changesetting");
+	module_addhook("scene");
     return true;
 }
 
@@ -43,6 +44,12 @@ function skillshop_uninstall(){
 function skillshop_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'skillshop') {
+			$args['file'] = 'assets/skillshop/scene.webp';
+			$args['alt'] = translate_inline("Training: Minzer's Skill Shop");
+		}
+		break;
 	case "newday":
 		set_module_pref("refresh",0,"skillshop");
 		break;
