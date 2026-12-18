@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (7)
-- ➖ **Not Started** (969)
+- 🚧 **Converted - Not Tested** (8)
+- ➖ **Not Started** (968)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1225,7 +1225,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
 | ❌ | 🟡 | ❌ | [Template Module](modules/TemplateModule.md) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. **Not planned:** A developer template that is not a working module and does not even load (syntax error). |
 | ❌ | 🔴 | ➖ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
-| ❌ | 🟡 | ➖ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
+| ❌ | 🟡 | 🚧 | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
 | ❌ | 🔴 | ➖ | [The Mystic's Den](modules/mysticden.md) | A hidden shop for Mystical Powers users. |
 | ❌ | 🟡 | ✅ | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
 | ❌ | 🟡 | ✅ | [Time Played Counter](modules/timeplayed.md) | Estimates how long each character has been played and shows it on their bio. |
