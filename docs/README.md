@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (967)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (966)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1863,7 +1863,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ➖ | [Admin PvP Immunity](modules/adminpvp.md) | Makes listed admin accounts immune to PvP: they cannot be attacked and are shown sleeping among roses. |
+| ❌ | 🟡 | 🚧 | [Admin PvP Immunity](modules/adminpvp.md) | Makes listed admin accounts immune to PvP: they cannot be attacked and are shown sleeping among roses. |
 | ❌ | 🔴 | ➖ | [Horcrux](modules/horcrux.md) | Evil players who win enough PvP fights gain horcruxes, each of which automatically brings them back to life once when they die. |
 | ❌ | 🟡 | ➖ | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
 | ❌ | 🔴 | ➖ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
