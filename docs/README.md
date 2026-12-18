@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (428)
-- 🚧 **Converted - Not Tested** (5)
-- ➖ **Not Started** (993)
+- 🚧 **Converted - Not Tested** (6)
+- ➖ **Not Started** (992)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1199,7 +1199,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
 | ❌ | ⚪ | ❌ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. **Incompatible:** Admin-defined specialty classes with their own codes; any non-bundled specialty stops the player's new day. |
 | ❌ | 🔴 | ➖ | [Musik](modules/sutitles.md) | Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded. |
-| ❌ | 🟡 | ➖ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
+| ❌ | 🟡 | 🚧 | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
 | ❌ | 🔴 | ➖ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
 | ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. **Not planned:** Opens a pop-up window (optionally of another site's page) with inline JavaScript, which Resurrection refuses. |
 | ❌ | 🔴 | ➖ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
