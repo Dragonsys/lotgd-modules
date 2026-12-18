@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (992)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (991)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -100,7 +100,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Banner Exchange](modules/banner_exchange.md) | Manages a list of partner sites for a link exchange: a public page with their banners and descriptions, optional nav links and a random banner on the login page, and a "Link To Us" page with your own site's details. |
 | ❌ | 🟡 | ➖ | [Bear HoF](modules/bearhof.md) | Adds a "Bear Slayers" ranking to the Hall of Fame. |
 | ❌ | 🔴 | ➖ | [Bio Alt](modules/bioalt.md) | Staff tool that adds "possible alts" lookups to character bios, matching other accounts by IP address or by unique (cookie) ID. |
-| ❌ | 🟡 | ➖ | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
+| ❌ | 🟡 | 🚧 | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
 | ❌ | 🟡 | ✅ | [Bio Viewing](modules/bioviewing.md) | Shows extra character details (gold, bank, gems, experience, stats, hitpoints, turns, PvP fights, favor, last on) in player bios. |
 | ❌ | 🟢 | ✅ | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ➖ | [Block Forgotten Passwords when Maxon reached](modules/forgottenpasswordblocker.md) | Enforces the "max players online" limit in places core does not: it blocks logins and account e-mail validation while the server is full, and blocks self-referral sign-ups. Contains an SQL injection on the account-creation page. |
