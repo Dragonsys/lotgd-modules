@@ -3,9 +3,9 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (420)
+- ✅ **Converted** (428)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (1006)
+- ➖ **Not Started** (998)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -90,7 +90,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Alternate Character Listing](modules/alt_char_list.md) | A staff tool for spotting alternate characters (multi-accounts) by matching last IP, unique ID (cookie) and email address. |
 | ❌ | 🔴 | ➖ | [Alternative Creatures Editor](modules/alternative_creatures_editor.md) | A replacement creature editor for the grotto. |
 | ❌ | 🔴 | ➖ | [Alternative Mounts Editor](modules/alternative_mounts_editor.md) | A replacement for the core mount editor (mounts.php) with category browsing, sorting, search, an owners list, and editing of other modules' per-mount settings (`prefs-mounts`) on the same form. |
-| ❌ | 🟡 | ➖ | [Alternative Sorting](modules/onlinelist.md) | Replaces the "who is online" list (login page sidebar) with two groups: online staff first, then online players, each sorted by level. |
+| ❌ | 🟡 | ✅ | [Alternative Sorting](modules/onlinelist.md) | Replaces the "who is online" list (login page sidebar) with two groups: online staff first, then online players, each sorted by level. |
 | ❌ | 🔴 | ➖ | [Analytics](modules/analytics.md) | A simple player-retention report for admins: for each registration date, how many characters were created, how many still exist, and how much they donated. |
 | ❌ | 🔴 | ➖ | [Antispam](modules/antispam.md) | Lets staff "mail mute" players: a muted player can still use the mail window, but everything they send is silently redirected to a dummy account and deleted. |
 | ❌ | 🔴 | ➖ | [API](modules/api.md) | A small JSON endpoint framework from Legend of the Blue Dragon: other modules register functions through an `api` hook and JavaScript can call them at `runmodule.php?module=api&mod=<module>&act=<action>`. On its own it does nothing useful; in this repo `jQueryCommentary` and `ngchat` register API functions. |
@@ -168,9 +168,9 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Grotto Logout](modules/grotto_logout.md) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. |
 | ❌ | 🔴 | ➖ | [Grotto Warriors Online](modules/grotto_warriorsonline.md) | Adds Grotto links that open popups listing who is online and the newest registered players, with a short bio view, so staff do not have to leave the Grotto. |
 | ❌ | 🟢 | ✅ | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
-| ❌ | 🟡 | ➖ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
+| ❌ | 🟡 | ✅ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
 | ❌ | 🔴 | ➖ | [Homepage Cookie Note](modules/homepagecookies.md) | Shows a cookie-consent bar on the login page using an external script, with the privacy-policy link hard-coded to shinobilegends.com. Needs editing before use on any other server. |
-| ❌ | 🟡 | ➖ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
+| ❌ | 🟡 | ✅ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
 | ❌ | 🟡 | ➖ | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
 | ❌ | 🔴 | ➖ | [Inactive Moderators](modules/inactivemods.md) | A superuser grotto page listing staff accounts that have not logged in for a set number of days. |
 | ❌ | 🔴 | ➖ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
@@ -1155,13 +1155,13 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
 | ❌ | 🟢 | ✅ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
 | ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
-| ❌ | 🟡 | ➖ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
-| ❌ | 🟡 | ➖ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
+| ❌ | 🟡 | ✅ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
+| ❌ | 🟡 | ✅ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
 | ❌ | 🔴 | ➖ | [Easter Egg Hunt](modules/easteregghunt.md) | An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. |
 | ❌ | 🟡 | ➖ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
 | ❌ | 🔴 | ➖ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
 | ❌ | 🟢 | ❌ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
-| ❌ | 🟡 | ➖ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
+| ❌ | 🟡 | ✅ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
 | ❌ | 🟡 | ❌ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). **Not planned:** Its drop-down menu is inline JavaScript, which Resurrection refuses; `extlinks` gives the same links as plain navs. |
 | ❌ | 🔴 | ➖ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
 | ❌ | 🟡 | ❌ | [FAQ for the Naruto Theme Server](modules/faq_naruto.md) | Two extra FAQ pages written for Shinobi Legends: a server rules ("customs") page and a Naruto-specific FAQ. The text is entirely about that server and would need rewriting for any other game. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its FAQ and rules pages are entirely about that server. |
@@ -1183,7 +1183,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [LoGD Store](modules/store.md) | lotgd.net's old merchandise page: a "LoGD Merchandise" link that shows a table of CafePress T-shirts, mugs and similar items. The hardcoded items are lotgd.net's own old CafePress links, so it has little use on another server. |
 | ❌ | 🔴 | ➖ | [LotGD Forum](modules/forum.md) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. |
 | ❌ | 🔴 | ➖ | [Magic Mirror](modules/magicmirror.md) | A small AJAX "chat room" that opens in a popup window from the character stats panel. |
-| ❌ | 🟡 | ➖ | [Map](modules/mapmodule.md) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
+| ❌ | 🟡 | ✅ | [Map](modules/mapmodule.md) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
 | ❌ | 🔴 | ➖ | [Market Place](modules/marketplace.md) | A German-language cross-server chat area ("Marktplatz von Renais"): several chat rooms whose comments are stored on a central remote server shared by multiple LotGD games. |
 | ❌ | 🔴 | ➖ | [Marriage](modules/marriage.md) | The original CortalUX marriage system: players propose, marry, divorce and (optionally) flirt in a "Loveshack" before they may propose. |
 | ❌ | 🔴 | ➖ | [Messenger Contacts](modules/messengercontacts.md) | Lets players enter AIM, Yahoo, MSN, ICQ and web page contacts in their preferences and shows them as icons or text in their bio. |
@@ -1205,7 +1205,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
 | ❌ | 🟢 | ✅ | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🔴 | ➖ | [NPC Chat](modules/npcchat.md) | Adds chat commands that let players speak or emote as their squire (Dycedarg's Academy), their pet (Pet Shop), or any named NPC. Generic NPC speech is off by default. |
-| ❌ | 🟡 | ➖ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
+| ❌ | 🟡 | ✅ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
 | ❌ | 🟡 | ➖ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🔴 | ➖ | [Privacy Policy](modules/privacy.md) | Adds a "Privacy Policy" popup linked from the login page, the About page and the character creation form. The text is the original lotgd.net / logd.dragoncat.net policy, so any other server must rewrite it before using the module. |
 | ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. **Not planned:** Rewards real-money donations in $5 steps; the game takes no payment. |
