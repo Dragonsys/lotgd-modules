@@ -396,6 +396,14 @@
     ],
     "backdoor": [
       {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/backdoor.php": "5c7c3a6a6a21347469ad31b06c4109b7966854738eed323911c081e5c60b81e7"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
         "min_game": "1.5.0",
@@ -521,6 +529,14 @@
       }
     ],
     "bcave": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/bcave.php": "bf7eded2b48ba4dc21b69f3c4cb852d984aa01e82aab1c42d685215efbdc4f24"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -2747,6 +2763,14 @@
     ],
     "goblinhotel": [
       {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/goblinhotel.php": "63e5cf81866da212578ba81315f6b86e8923adc52ba8c05a8ea8c9e450b3ae60"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
         "min_game": "1.5.0",
@@ -2931,6 +2955,14 @@
     ],
     "gravespeak": [
       {
+        "version": "1.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravespeak.php": "a8f9a5ecf2bff70ab2d8cfa044eedc5a95c4885d116dffd7b3df6e400f6d6a54"
+        }
+      },
+      {
         "version": "1.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
         "min_game": "1.5.0",
@@ -2940,6 +2972,14 @@
       }
     ],
     "gravestones": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravestones.php": "ae60bddf2b76ceaa95522e6134c962fc4bd2b5e36e69bfb519a5626a9f52fd71"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -2958,6 +2998,14 @@
       }
     ],
     "gravestoneshh": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravestoneshh.php": "9c9b6eef92ec43d344eb740058ec62819d889e87398acc3530c1f1167c12ec42"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
@@ -3700,6 +3748,14 @@
       }
     ],
     "lowspirits": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lowspirits.php": "af721e17987883c25658f8bcfbb30a9e75f6d8fc18ffb831605fa868ff23a32a"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
@@ -4934,6 +4990,14 @@
     ],
     "rewardtheshadows": [
       {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rewardtheshadows.php": "efd777c67456e27c605cae4d3df1847f8c061980d1b5c79ad9007af2179aeb7d"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
         "min_game": "1.5.0",
@@ -5143,6 +5207,14 @@
       }
     ],
     "shadestalk": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/shadestalk.php": "4945ce1e25fecb15228271e43ec27ae6a4c12fdbecace307d25856f395533e82"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
@@ -5812,6 +5884,14 @@
     ],
     "thiefden": [
       {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/thiefden.php": "d5049634a19984aade67dbb9d6c824be93d421cb200b9afa283653d005194347"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
         "min_game": "1.5.0",
@@ -6005,6 +6085,14 @@
       }
     ],
     "tucker": [
+      {
+        "version": "2.1.0",
+        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/tucker.php": "c55a60b6cdff1bb3fa85f499463bab9934b72b7921ae40b50dd8ece803625f8c"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "fcafec3adbe3c3711203bc5ad58dfaae762f3912",
