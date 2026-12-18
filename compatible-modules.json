@@ -4903,6 +4903,26 @@
         }
       }
     ],
+    "petition_antispam": [
+      {
+        "version": "1.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/petition_antispam.php": "75681f0ac96701a6a94ffc5388b96109b3211e49c239684990884bd8c0a9a919"
+        }
+      }
+    ],
+    "petitionspam_blocker": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/petitionspam_blocker.php": "667431475765beb550e3257a21511e1f3a5f459816c39b36e6f8c150ecf74350"
+        }
+      }
+    ],
     "petlink": [
       {
         "version": "2.0.1",
@@ -5143,6 +5163,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/pray.php": "7a286f6a776cc0870309f247d25377746d1f56321f96139e10fe7b03fa033ca6"
+        }
+      }
+    ],
+    "pref_remove": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pref_remove.php": "ea38ea0e624704774704164d96eb8004dbac65a7d7415535348ce6def44e3be8"
         }
       }
     ],
@@ -5514,6 +5544,16 @@
         }
       }
     ],
+    "rmvnews": [
+      {
+        "version": "1.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rmvnews.php": "0e0a30bdd6bb06be9909fb2e9ed1962c1e3dc41ea10ae94c9108aa2f8762c31b"
+        }
+      }
+    ],
     "rndbounty": [
       {
         "version": "2.0.1",
@@ -5712,6 +5752,16 @@
         }
       }
     ],
+    "serversuspend": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/serversuspend.php": "d82283a4198749f68d98e732e4c7df396936c60257a11a4a878d196014390bf8"
+        }
+      }
+    ],
     "shadestalk": [
       {
         "version": "2.1.0",
@@ -5755,6 +5805,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/showfavors.php": "dca7f9a31759093fc16d14ba37e3a77ce5e36264714a3ccfe770a10a7e4184b2"
+        }
+      }
+    ],
+    "showlastregistered": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/showlastregistered.php": "cadefb0947090f3bf3874ccf71a1383d182f9c32d7b8f10585f9abf00a4ba51e"
         }
       }
     ],
@@ -6043,6 +6103,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/staffrules.php": "6dad167763bde4a76f30d5f473ae877877160ad42dcd9a70f07c110016b00233"
+        }
+      }
+    ],
+    "staffyomblock": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/staffyomblock.php": "4aca5924ca420076c3fc8f127bee5b48c9145667864b621b961a3169e254a729"
         }
       }
     ],
@@ -6875,6 +6945,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/violetpond.php": "59fb95b702e2a90db52e078ce00a1006bae00346cba38c5ca9b85fdcddec0a43"
+        }
+      }
+    ],
+    "vmodswitch": [
+      {
+        "version": "2.0.1",
+        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/vmodswitch.php": "165d8abab201a5d3f5a1f904673b007dc403aa6fd96f19c57e2bc5b1cd222ce5"
         }
       }
     ],
