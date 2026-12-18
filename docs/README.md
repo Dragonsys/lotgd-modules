@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (990)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (989)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -109,7 +109,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Brendan Blocker](modules/bblock.md) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. |
 | ❌ | 🔴 | ➖ | [Captcha](modules/captcha.md) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. |
 | ❌ | 🟡 | 🚧 | [Changelog](modules/changelog.md) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. |
-| ❌ | 🟡 | ➖ | [Character Cleanup](modules/charclean.md) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. |
+| ❌ | 🟡 | 🚧 | [Character Cleanup](modules/charclean.md) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. |
 | ❌ | 🔴 | ➖ | [Character Restorer](modules/charrestore.md) | Saves a snapshot file of a character (account row plus all module prefs) when it is deleted, and gives staff a grotto tool to search those snapshots and restore a deleted character. |
 | ❌ | 🔴 | ➖ | [Check Superuser Flags](modules/check_flags.md) | A small admin tool that lists every account holding a chosen superuser flag. |
 | ❌ | 🔴 | ➖ | [City Themed Creatures Editor](modules/citythemedcreatures_editor.md) | A replacement creature editor for the superuser grotto that understands City Themed Creatures: it lists creatures by level and by city location, and edits creature fields and all modules' creature prefs on one form. |
