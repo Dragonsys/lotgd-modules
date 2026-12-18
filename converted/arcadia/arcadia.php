@@ -8,7 +8,7 @@ require_once("lib/villagenav.php");
 function arcadia_getmoduleinfo(){
         $info = array(
                 "name"=>"Arcadia Village",
-                "version"=>"3.0.1",
+                "version"=>"3.1.0",
                 "author"=>"`4D`)hampir `4K`)ampf`0<br>Converted by Eric Baugh",
                 "category"=>"Village",
                 "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/arcadia/arcadia.zip",
@@ -52,6 +52,7 @@ function arcadia_getmoduleinfo(){
 function arcadia_install(){
         module_addhook("village");
         module_addhook("moderate");
+        module_addhook("scene");
         return true;
 }
 
@@ -62,6 +63,12 @@ function arcadia_uninstall(){
 function arcadia_dohook($hookname,$args){
         global $session;
         switch($hookname){
+        case "scene":
+        	if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'arcadia') {
+        		$args['file'] = 'assets/arcadia/scene.webp';
+        		$args['alt'] = translate_inline("Otherworld: Arcadia Village");
+        	}
+        	break;
         case "village":
                 // A player who is not banned and has enough dragon kills, or a player who is allowed (a banned
                 // player who is allowed still gets in, as in the original), gets the nav once.
