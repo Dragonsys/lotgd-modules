@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function oldhouse_getmoduleinfo(){
     $info = array(
         "name"=>"The Old House",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oldhouse/oldhouse.zip",
@@ -33,6 +33,7 @@ function oldhouse_install(){
 	module_addhook("changesetting");
 	module_addhook("newday");
 	module_addhook("village");
+	module_addhook("scene");
     return true;
 }
 
@@ -43,6 +44,12 @@ function oldhouse_uninstall(){
 function oldhouse_dohook($hookname,$args){
     global $session;
     switch($hookname){
+   	case "scene":
+   		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'oldhouse') {
+   			$args['file'] = 'assets/oldhouse/scene.webp';
+   			$args['alt'] = translate_inline("Haunted House: The Old House");
+   		}
+   		break;
    	case "newday":
 		set_module_pref("scaretoday",0,"oldhouse");
 		set_module_pref("visitstoday",0,"oldhouse");
