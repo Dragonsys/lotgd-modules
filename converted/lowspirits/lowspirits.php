@@ -10,7 +10,7 @@ require_once("lib/http.php");
 function lowspirits_getmoduleinfo() {
 	$info = array(
 		"name"=>"Low Spirits",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Deedee and Mentaloid<br>Converted by Eric Baugh",
 		"category"=>"Inn",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lowspirits/lowspirits.zip",
@@ -33,6 +33,7 @@ function lowspirits_getmoduleinfo() {
 function lowspirits_install() {
 	module_addhook("inn");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -61,6 +62,12 @@ function lowspirits_names(): array {
 function lowspirits_dohook($hookname,$args) {
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'lowspirits') {
+			$args['file'] = 'assets/lowspirits/scene.webp';
+			$args['alt'] = translate_inline("Inn: Low Spirits");
+		}
+		break;
 	case "inn":
 		addnav("Things to do");
 		$victims = lowspirits_names();

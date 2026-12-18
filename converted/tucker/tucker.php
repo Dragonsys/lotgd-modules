@@ -13,7 +13,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function tucker_getmoduleinfo(){
     $info = array(
 		"name"=>"The Tucker Prince",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Shannon Brown, based on code by Markus Wienhoefer<br>Converted by Eric Baugh",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tucker/tucker.zip",
@@ -35,6 +35,7 @@ function tucker_install(){
 	module_addhook("changesetting");
 	module_addhook("newday");
 	module_addhook("village");
+	module_addhook("scene");
     return true;
 }
 
@@ -45,6 +46,12 @@ function tucker_uninstall(){
 function tucker_dohook($hookname,$args){
     global $session;
     switch($hookname){
+   	case "scene":
+   		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'tucker') {
+   			$args['file'] = 'assets/tucker/scene.webp';
+   			$args['alt'] = translate_inline("Inn: The Tucker Prince");
+   		}
+   		break;
    	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("tuckerloc", "tucker")) {

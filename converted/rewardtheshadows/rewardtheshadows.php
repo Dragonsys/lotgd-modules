@@ -6,7 +6,7 @@ require_once("lib/villagenav.php");
 function rewardtheshadows_getmoduleinfo(){
 	$info = array(
 		"name"=>"Reward the Shadows",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Night<br>Converted by Eric Baugh",
 		"category"=>"Made By Night",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rewardtheshadows/rewardtheshadows.zip",
@@ -31,6 +31,7 @@ function rewardtheshadows_getmoduleinfo(){
 function rewardtheshadows_install(){
 		module_addhook("footer-shades");
         module_addhook("newday");
+        module_addhook("scene");
  return true;
 }
 
@@ -41,6 +42,12 @@ function rewardtheshadows_uninstall(){
 function rewardtheshadows_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'rewardtheshadows') {
+				$args['file'] = 'assets/rewardtheshadows/scene.webp';
+				$args['alt'] = translate_inline("Shades: Reward the Shadows");
+			}
+			break;
 		case "footer-shades":
 			addnav("Things to do");
 			addnav("Flourishing Spirits","runmodule.php?module=rewardtheshadows");
