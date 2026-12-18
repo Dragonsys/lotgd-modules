@@ -1060,6 +1060,16 @@
         }
       }
     ],
+    "clanlog": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/clanlog.php": "c7b7546d26c7044befeb5f789283c149cc9ecec88aeb21f2b1010a68901d20ef"
+        }
+      }
+    ],
     "clannews": [
       {
         "version": "1.0.1",
@@ -1494,6 +1504,16 @@
         }
       }
     ],
+    "defaultcolor": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/defaultcolor.php": "ccad1cbf0332e789989502ee4fb5e69e86fdfef47d36bd2c73a27b7d55d1feee"
+        }
+      }
+    ],
     "dieabuse": [
       {
         "version": "2.0.1",
@@ -1583,6 +1603,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/dkreguser.php": "442ccaa99ab8134f8d2a62155235a8fe3af98ba7e768e01f08215864a2d32007"
+        }
+      }
+    ],
+    "dkreq4gldldrs": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dkreq4gldldrs.php": "5bccf0d49b88c5005215a949e441ad54422851b501234b1d5fdc615ba0edc699"
         }
       }
     ],
@@ -3684,6 +3714,16 @@
         }
       }
     ],
+    "inclandesc": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/inclandesc.php": "7f8e6ca970fb1e9c63a3e6e9b0e023b890df39bb68ab1e31f4f0c87739a4e511"
+        }
+      }
+    ],
     "innchat": [
       {
         "version": "2.0.1",
@@ -4298,6 +4338,16 @@
         }
       }
     ],
+    "meaninglesscode": [
+      {
+        "version": "1.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/meaninglesscode.php": "3e358faa18d5681e93953649436f3274af04f0e10789732254c318830bce7ad8"
+        }
+      }
+    ],
     "mephisto": [
       {
         "version": "2.1.0",
@@ -4753,6 +4803,17 @@
         }
       }
     ],
+    "nicecomments": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/nicecomments.php": "d890e5a12b04777f47c510564769adbce56f55e784636102ee9c4b664a68a923",
+          "modules/nicecomments/dohook.php": "f5c4ee46dd5aa81ef7a3461bbf84a16d1fc6f130939ad184eb2b76737434ccec"
+        }
+      }
+    ],
     "nocreate": [
       {
         "version": "2.0.1",
@@ -4862,6 +4923,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/oneline.php": "8139e7f47fc537ca61f30e20098dc074a61f6f3218906d2569957ad547a6cb15"
+        }
+      }
+    ],
+    "onlinechaticon": [
+      {
+        "version": "1.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/onlinechaticon.php": "3968ee9b4b46a63a150df9eddc5cf1bb3b6f56c2cb873145e37a5d10b7ab81f1"
         }
       }
     ],
@@ -5010,6 +5081,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/pointswage.php": "ba266892faf9bfd8cf30411a4147f1971ca567bffaede2bd2212d57d1815d5e4"
+        }
+      }
+    ],
+    "poke": [
+      {
+        "version": "1.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/poke.php": "7f3103fb389cc9a0825dbca2ff9f5b72936d23f0519d5bd8a446e1301b7077b9"
         }
       }
     ],
@@ -6467,6 +6548,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/taxation.php": "7987b292064a1c38af2f17a7b07527f08a9eee59a7aeea8bf063a53f51a9f3ea"
+        }
+      }
+    ],
+    "text_talk": [
+      {
+        "version": "2.0.1",
+        "commit": "10cc0d3519756e876416a02d3de922fe6875245f",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/text_talk.php": "a967700d469731ba7e0de129b6df29b0adcbc7b6f10c67b42a9a1d04016df4f0"
         }
       }
     ],
