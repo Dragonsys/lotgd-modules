@@ -984,6 +984,16 @@
         }
       }
     ],
+    "citynews": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/citynews.php": "a6c5e940996af0f650e3386c9884bcd7c73fcc71d196ad5035c8bf27c9be2ea7"
+        }
+      }
+    ],
     "clanadmin": [
       {
         "version": "2.1.0",
@@ -3798,6 +3808,16 @@
         }
       }
     ],
+    "landsky": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/landsky.php": "715105ebf24357f8e6ecdac8aa87817ac7583dea6577d9f7b5dc6cb7284a591e"
+        }
+      }
+    ],
     "lep": [
       {
         "version": "2.0.1",
@@ -4512,6 +4532,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/nationflag.php": "5ef59873793ae814c128e941470a7a5b9a415b4e378b013d90cce9c930e15347"
+        }
+      }
+    ],
+    "navigationdemon": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/navigationdemon.php": "adc50e9cfb680204c7dc25416f1bb54b7b379a84ef4f969bdab25463531f97e0"
         }
       }
     ],
@@ -5908,6 +5938,16 @@
         }
       }
     ],
+    "stafflist": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/stafflist.php": "b1192cbe85262b615e41eba101d660cbcf4b35732d18c5f658a4426432ac4e9b"
+        }
+      }
+    ],
     "staffrules": [
       {
         "version": "2.0.1",
@@ -6614,6 +6654,16 @@
         }
       }
     ],
+    "tutor": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/tutor.php": "75f04fda7c39b2f4061e383a12219434cb40d8d3051293a694fe6c546aa83981"
+        }
+      }
+    ],
     "twowarriors": [
       {
         "version": "2.0.1",
@@ -6697,6 +6747,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/villageidiot.php": "2885293a8d14239b85dafc3871f848d87be32bb7741a0c1a5b2350741c45fb90"
+        }
+      }
+    ],
+    "villagenews": [
+      {
+        "version": "2.0.1",
+        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/villagenews.php": "5eaf9aceef26c11a47f5c4a1eddc0e010cf68dd1c81e840b303456d138911427"
         }
       }
     ],
