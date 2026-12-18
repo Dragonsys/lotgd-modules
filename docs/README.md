@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (973)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (972)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -520,7 +520,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Call for Moderator](modules/callformod.md) | Adds a "Call for moderator" link to every commentary box. |
 | ❌ | 🔴 | ➖ | [GM Comments for Players](modules/gm_rp_talk.md) | Lets players use "game master" style comments in role-play fight chat sections. It only works with Shinobi Legends' modified commentary code, which fires the `gmcommentarea` hook. |
-| ❌ | 🟡 | ➖ | [Hide Meaningless Appo Codes](modules/meaninglesscode.md) | Strips backtick ("appo") formatting codes from commentary posts when they don't mean anything, so stray codes don't clutter chat. |
+| ❌ | 🟡 | 🚧 | [Hide Meaningless Appo Codes](modules/meaninglesscode.md) | Strips backtick ("appo") formatting codes from commentary posts when they don't mean anything, so stray codes don't clutter chat. |
 | ❌ | 🔴 | ➖ | [Mail Downloader 1.1.1nb](modules/commentary_download.md) | Adds a "Grab commentlines as PDF" form under commentary areas so players can download the last 100–1000 lines of a chat area as a PDF. Despite the name, it exports commentary, not mail. It has a serious SQL injection and lets any player read any commentary section. |
 | ❌ | 🟡 | ➖ | [Nice Comments Comment Sanitizer](modules/nicecomments.md) | Rewrites chat shorthand and shouting in commentary into more in-character text (for example "lol" becomes an emote, "u" becomes "you", ALL CAPS gets lowered). |
 | ❌ | 🟡 | ➖ | [Online Chat Icon](modules/onlinechaticon.md) | Puts a small status icon in front of every commentary line showing whether the poster is offline, online elsewhere, or online in the same chat area. |
