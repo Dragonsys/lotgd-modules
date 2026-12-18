@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (1006)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (1005)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -90,7 +90,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Alternate Character Listing](modules/alt_char_list.md) | A staff tool for spotting alternate characters (multi-accounts) by matching last IP, unique ID (cookie) and email address. |
 | ❌ | 🔴 | ➖ | [Alternative Creatures Editor](modules/alternative_creatures_editor.md) | A replacement creature editor for the grotto. |
 | ❌ | 🔴 | ➖ | [Alternative Mounts Editor](modules/alternative_mounts_editor.md) | A replacement for the core mount editor (mounts.php) with category browsing, sorting, search, an owners list, and editing of other modules' per-mount settings (`prefs-mounts`) on the same form. |
-| ❌ | 🟡 | ➖ | [Alternative Sorting](modules/onlinelist.md) | Replaces the "who is online" list (login page sidebar) with two groups: online staff first, then online players, each sorted by level. |
+| ❌ | 🟡 | 🚧 | [Alternative Sorting](modules/onlinelist.md) | Replaces the "who is online" list (login page sidebar) with two groups: online staff first, then online players, each sorted by level. |
 | ❌ | 🔴 | ➖ | [Analytics](modules/analytics.md) | A simple player-retention report for admins: for each registration date, how many characters were created, how many still exist, and how much they donated. |
 | ❌ | 🔴 | ➖ | [Antispam](modules/antispam.md) | Lets staff "mail mute" players: a muted player can still use the mail window, but everything they send is silently redirected to a dummy account and deleted. |
 | ❌ | 🔴 | ➖ | [API](modules/api.md) | A small JSON endpoint framework from Legend of the Blue Dragon: other modules register functions through an `api` hook and JavaScript can call them at `runmodule.php?module=api&mod=<module>&act=<action>`. On its own it does nothing useful; in this repo `jQueryCommentary` and `ngchat` register API functions. |
