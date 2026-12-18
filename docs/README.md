@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (1004)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (1003)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -170,7 +170,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Hidden Players](modules/hiddenplayers.md) | Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. |
 | ❌ | 🟡 | 🚧 | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
 | ❌ | 🔴 | ➖ | [Homepage Cookie Note](modules/homepagecookies.md) | Shows a cookie-consent bar on the login page using an external script, with the privacy-policy link hard-coded to shinobilegends.com. Needs editing before use on any other server. |
-| ❌ | 🟡 | ➖ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
+| ❌ | 🟡 | 🚧 | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
 | ❌ | 🟡 | ➖ | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
 | ❌ | 🔴 | ➖ | [Inactive Moderators](modules/inactivemods.md) | A superuser grotto page listing staff accounts that have not logged in for a set number of days. |
 | ❌ | 🔴 | ➖ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
