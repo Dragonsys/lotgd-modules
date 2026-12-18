@@ -5,7 +5,7 @@ function robertconf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Confections Shop",
 		"author"=>"Chris Vorndran, idea: Robert<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/robertconf/robertconf.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
@@ -36,6 +36,7 @@ function robertconf_install(){
 	module_addhook("newday-runonce");
 	module_addhook("newday");
 	module_addhook("changesetting");
+	module_addhook("scene");
 	return true;
 }
 function robertconf_uninstall(){
@@ -44,6 +45,12 @@ function robertconf_uninstall(){
 function robertconf_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'robertconf') {
+				$args['file'] = 'assets/robertconf/scene.webp';
+				$args['alt'] = translate_inline("Village: Confections Shop");
+			}
+			break;
 		case "village":
 			if ($session['user']['location'] == get_module_setting("shoploc", "robertconf")){
 				tlschema($args['schemas']['marketnav'] ?? 'village');
