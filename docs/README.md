@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (964)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (963)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1132,7 +1132,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
 | ❌ | 🔴 | ➖ | [Alternate Currencies](modules/altcurrency.md) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ➖ | [Alternate Titles](modules/atitles.md) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. |
-| ❌ | 🟡 | ➖ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
+| ❌ | 🟡 | 🚧 | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
 | ❌ | 🔴 | ➖ | [Avatars](modules/avatars.md) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
 | ❌ | 🔴 | ➖ | [Background Music](modules/background_music.md) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. |
 | ❌ | 🟡 | ✅ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
