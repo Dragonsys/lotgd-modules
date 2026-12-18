@@ -7,7 +7,7 @@ function funkwagnalls_getmoduleinfo(){
 	$info = array(
 		"name"=>"Funk & Wagnalls",
 		"author"=>"Deedee & Mentaloid<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/funkwagnalls/funkwagnalls.zip",
 		"description"=>"Allows a user to be able to spend a configurable amount of gems & gold to buy an enchanted mayo jar.  Fan tribute to Johnny Carson.",
@@ -28,6 +28,7 @@ function funkwagnalls_getmoduleinfo(){
 }
 function funkwagnalls_install(){
 	module_addhook("village");
+	module_addhook("scene");
 	return true;
 }
 function funkwagnalls_uninstall(){
@@ -36,6 +37,12 @@ function funkwagnalls_uninstall(){
 function funkwagnalls_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'funkwagnalls') {
+				$args['file'] = 'assets/funkwagnalls/scene.webp';
+				$args['alt'] = translate_inline("Village: Funk & Wagnalls");
+			}
+			break;
 		case "village":
 			tlschema($args['schemas']['marketnav'] ?? 'village');
 			addnav($args['marketnav'] ?? 'Market Street');
