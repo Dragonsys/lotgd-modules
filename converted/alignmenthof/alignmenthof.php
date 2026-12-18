@@ -4,7 +4,7 @@ function alignmenthof_getmoduleinfo(){
 	$info = array(
 		"name"=>"Alignment for HoF",
 		"author"=>"danbi<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"General",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/alignmenthof/alignmenthof.zip",
 //		"vertxtloc">"",
@@ -21,6 +21,7 @@ function alignmenthof_getmoduleinfo(){
 
 function alignmenthof_install(){
 	module_addhook("footer-hof");
+	module_addhook("scene");
     return true;
 }
 
@@ -31,6 +32,12 @@ function alignmenthof_uninstall(){
 function alignmenthof_dohook($hookname,$args){
 
     switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'alignmenthof') {
+				$args['file'] = 'assets/alignmenthof/scene.webp';
+				$args['alt'] = translate_inline("Hall of Fame: Alignment for HoF");
+			}
+			break;
 		case "footer-hof":
 			addnav("Warrior Rankings");
 			addnav("Warriors Alignment", "runmodule.php?module=alignmenthof");
