@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function hauntedhouse_getmoduleinfo(){
 	$info = array(
 		"name" =>"Haunted House",
-		"version" =>"1.0.1",
+		"version" =>"1.1.0",
 		"download" =>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/hauntedhouse/hauntedhouse.zip",
 		"author" =>"KainStrider<br>Converted by Eric Baugh",
 		"category" =>"Holidays|Halloween",
@@ -13,6 +13,7 @@ function hauntedhouse_getmoduleinfo(){
 
 function hauntedhouse_install(){
 	module_addhook("village");
+	module_addhook("scene");
 	return true;
 }
 
@@ -25,6 +26,12 @@ function hauntedhouse_uninstall(){
 function hauntedhouse_dohook($hook,$args){
 	global $session;
 	switch($hook){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'hauntedhouse') {
+				$args['file'] = 'assets/hauntedhouse/scene.webp';
+				$args['alt'] = translate_inline("Haunted House: The Mansion");
+			}
+			break;
 		case "village":
 			tlschema($args['schemas']['othernav'] ?? false);
 			addnav("Village Gates");
