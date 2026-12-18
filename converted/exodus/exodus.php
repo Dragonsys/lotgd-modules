@@ -15,7 +15,7 @@ function exodus_getmoduleinfo(){
 	$info = array(
 		"name"=>"Exodus Specialty",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/exodus/exodus.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
@@ -37,6 +37,7 @@ function exodus_install(){
 	module_addhook("changesetting");
 	module_addhook("village");
 	module_addhook("dragonkilltext");
+	module_addhook("scene");
 	return true;
 }
 function exodus_uninstall(){
@@ -45,6 +46,12 @@ function exodus_uninstall(){
 function exodus_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'exodus') {
+			$args['file'] = 'assets/exodus/scene.webp';
+			$args['alt'] = translate_inline("Training: Exodus Specialty");
+		}
+		break;
 	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("exodusloc", "exodus")) {
