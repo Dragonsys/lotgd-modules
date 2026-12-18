@@ -5,9 +5,9 @@
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (467)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (959)
+- ➖ **Not Started** (958)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (340)
+- ❌ **Not Planned** (341)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -769,7 +769,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
 | ❌ | 🟡 | ✅ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ➖ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
-| ❌ | 🟡 | ➖ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
+| ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. **Not planned:** The game's own Healer's Hut already heals companions with the same price formula and texts, so the module would only add a second copy of the same offer. |
 | ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ➖ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
 | ❌ | 🟡 | ➖ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. |
