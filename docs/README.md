@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (6)
-- ➖ **Not Started** (970)
+- 🚧 **Converted - Not Tested** (7)
+- ➖ **Not Started** (969)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1151,7 +1151,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (such as a head or a battery) that the player can aim for in combat, each with its own hit points. **Incompatible:** Resurrection's combat refuses its extra enemy fields and its AI script, so the fight would stop. |
 | ❌ | 🔴 | ➖ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
 | ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
-| ❌ | 🟡 | ➖ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
+| ❌ | 🟡 | 🚧 | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
 | ❌ | 🔴 | ➖ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
 | ❌ | 🟢 | ✅ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
 | ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
