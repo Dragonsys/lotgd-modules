@@ -11,7 +11,7 @@ function mephisto_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mischief and Mayhem, Attorneys-at-Law",
 		"author"=>"Silverfox<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mephisto/mephisto.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/ladymari/",
@@ -29,6 +29,7 @@ function mephisto_install(){
 	debug("Installing Mischief and Mayhem, Attorneys-at-Law.`n");
 	module_addhook("village");
 	module_addhook("changesetting");
+	module_addhook("scene");
 	return true;
 }
 
@@ -41,6 +42,12 @@ function mephisto_dohook($hookname,$args){
 	global $session;
 
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'mephisto') {
+			$args['file'] = 'assets/mephisto/scene.webp';
+			$args['alt'] = translate_inline("Village: Mischief and Mayhem, Attorneys-at-Law");
+		}
+		break;
 	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("mephistoloc", "mephisto")) {

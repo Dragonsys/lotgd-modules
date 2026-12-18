@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function trading_getmoduleinfo(){
 	$info = array(
 		"name"=>"Trading",
-		"version"=>"3.0.1",
+		"version"=>"3.1.0",
 		"author"=>"Lonny Luberts<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trading/trading.zip",
@@ -52,6 +52,7 @@ function trading_install(){
 	module_addhook("battle-victory");
 	module_addhook("battle-defeat");
 	module_addhook("alter-gemchance");
+	module_addhook("scene");
 	return true;
 }
 
@@ -125,6 +126,12 @@ function trading_inventory(): int {
 function trading_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'trading') {
+				$args['file'] = 'assets/trading/scene.webp';
+				$args['alt'] = translate_inline("Village: Trading");
+			}
+			break;
 		case "charstats":
 			if ($session['user']['alive'] == 1){
 				if (is_module_active('backpack')){

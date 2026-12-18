@@ -13,7 +13,7 @@ require_once("lib/http.php");
 function mayor_getmoduleinfo(){
 	$info = array(
 	"name"=>"Mayors House",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Village",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mayor/mayor.zip",
@@ -41,6 +41,7 @@ function mayor_install(){
 	}
 	module_addhook("village");
 	module_addhook("moderate");
+	module_addhook("scene");
     return true;
 }
 function mayor_uninstall(){
@@ -50,6 +51,12 @@ function mayor_uninstall(){
 
 function mayor_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'mayor') {
+			$args['file'] = 'assets/mayor/scene.webp';
+			$args['alt'] = translate_inline("Village: Mayors House");
+		}
+		break;
 	case "village":
 		tlschema($args['schemas']['marketnav'] ?? 'village');
 		addnav($args['marketnav'] ?? 'Market Street');

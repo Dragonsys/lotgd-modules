@@ -19,7 +19,7 @@ function quizload_getmoduleinfo() {
 	$info = array(
 		"name"=>"Quiz Loader",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
-		"version"=>"4.0.1",
+		"version"=>"4.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/quizload/quizload.zip",
 		"vertxtloc"=>"",
@@ -415,6 +415,7 @@ function quizload_install() {
 	module_addhook("bioinfo");
 	// The key that orders the answers of a riddle. Only the server knows it, so a page does not give the right one away.
 	if ((string)get_module_setting("secret", "quizload") === "") set_module_setting("secret", bin2hex(random_bytes(16)), "quizload");
+	module_addhook("scene");
 	return true;
 }
 function quizload_uninstall() {
@@ -429,6 +430,13 @@ function quizload_resetprefs(): array {
 function quizload_dohook($hookname,$args) {
 	global $session;
 	switch($hookname) {
+		case "scene":
+			// Not on its 'quizbook' page: it happens in another place and keeps that place's scene.
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'quizload' && ($_GET['op'] ?? '') !== 'quizbook') {
+				$args['file'] = 'assets/quizload/scene.webp';
+				$args['alt'] = translate_inline("Village: Quiz Loader");
+			}
+			break;
 		case "changesetting":
 			if (($args['setting'] ?? '') == "villagename") {
 				if (($args['old'] ?? '') == get_module_setting("quizloadloc", "quizload")) set_module_setting("quizloadloc", $args['new'] ?? '', "quizload");

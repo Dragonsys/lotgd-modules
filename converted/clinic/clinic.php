@@ -5,7 +5,7 @@ require_once("lib/villagenav.php");
 function clinic_getmoduleinfo(){
         $info = array(
                 "name"=>"Apothecary/Clinic",
-                "version"=>"1.0.1",
+                "version"=>"1.1.0",
                 "author"=>"ShadowRaven<br>Converted by Eric Baugh",
                 "category"=>"Village",
                 "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clinic/clinic.zip",
@@ -64,6 +64,7 @@ function clinic_install(){
         module_addhook("charstats");
         module_addhook("newday");
         module_addhook("dragonkill");
+        module_addhook("scene");
 return true;
 }
 
@@ -145,6 +146,12 @@ function clinic_curedone(){
 function clinic_dohook($hookname,$args){
         global $session;
         switch($hookname){
+                case "scene":
+                	if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'clinic') {
+                		$args['file'] = 'assets/clinic/scene.webp';
+                		$args['alt'] = translate_inline("Village: Apothecary/Clinic");
+                	}
+                	break;
                 case "battle-victory":
                 $cure = (int)get_module_setting("cure", "clinic");
                 $sick = (int)get_module_pref("sick", "clinic");

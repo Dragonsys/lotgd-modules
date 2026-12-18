@@ -7,7 +7,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function strategyhut_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Strategy Hut",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Atrus<br>Converted by Eric Baugh",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/strategyhut/strategyhut.zip",
@@ -22,6 +22,7 @@ function strategyhut_getmoduleinfo(){
 function strategyhut_install(){
 	module_addhook("changesetting");
 	module_addhook("village");
+	module_addhook("scene");
 	return true;
 }
 
@@ -32,6 +33,12 @@ function strategyhut_uninstall(){
 function strategyhut_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'strategyhut') {
+			$args['file'] = 'assets/strategyhut/scene.webp';
+			$args['alt'] = translate_inline("Village: The Strategy Hut");
+		}
+		break;
 	case "village":
 		if(($session['user']['location'] == get_module_setting("hutloc", "strategyhut")) &&
 				(!(int)$session['user']['dragonkills'] ||

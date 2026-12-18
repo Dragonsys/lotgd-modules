@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pqcasino_getmoduleinfo(){
 	$info = array(
 		"name"=>"Casino",
-		"version"=>"3.0.1",
+		"version"=>"3.1.0",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqcasino/pqcasino.zip",
@@ -27,6 +27,7 @@ function pqcasino_install(){
 		output("`4Updating Casino Module.`n");
 	}
 	module_addhook("village");
+	module_addhook("scene");
 	return true;
 }
 
@@ -36,6 +37,13 @@ function pqcasino_uninstall(){
 }
 
 function pqcasino_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'pqcasino') {
+			$args['file'] = 'assets/pqcasino/scene.webp';
+			$args['alt'] = translate_inline("Village: Casino");
+		}
+		return $args;
+	}
 	global $session;
 	$town=$session['user']['location'];
 			if ($session['user']['location'] == get_module_setting("casinoloc")){
