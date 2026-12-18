@@ -18,7 +18,7 @@ function buyattack_getmoduleinfo(){
 	$info = array(
 		"name"=>"Buy Attack",
 		"author"=>"Shannon Brown<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/buyattack/buyattack.zip",
 		"settings"=>array(
@@ -38,6 +38,7 @@ function buyattack_install(){
 	module_addhook("lodge");
 	module_addhook("pointsdesc");
 	module_addhook("dragonkill");
+	module_addhook("scene");
 	return true;
 }
 function buyattack_uninstall(){
@@ -64,6 +65,12 @@ function buyattack_dohook($hookname,$args){
 	global $session;
 	$attcost = buyattack_cost();
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'buyattack') {
+			$args['file'] = 'assets/buyattack/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Buy Attack");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];
