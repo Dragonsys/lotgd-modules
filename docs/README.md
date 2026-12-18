@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (974)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (973)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -480,7 +480,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
 | ❌ | 🔴 | ➖ | [Clans HoF](modules/clanhof.md) | Hall of Fame pages for the Clan Pyramid module: clan points per clan, pyramid kills per player and clan points earned per player, both server-wide and for the player's own clan. |
 | ❌ | 🟡 | 🚧 | [Dragon kill requirement for guild leaders](modules/dkreq4gldldrs.md) | Prevents players with too few dragon kills from founding a new clan. |
-| ❌ | 🟡 | ➖ | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
+| ❌ | 🟡 | 🚧 | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
 | ❌ | 🔴 | ➖ | [Upgrade Pyramids](modules/pyramidupgrade.md) | A one-time database migration for upgrading an older Clan Pyramid install, moving clan kill/point data to the separate Clan HoF module and deleting obsolete data. |
 | ❌ | 🔴 | ➖ | [Vault Guardian](modules/vaultguardian.md) | Lets players break into other clans' vaults (from the clanvault module) to steal gold and gems, and lets clan leaders hire a demon guardian from a sorcerer to protect their own vault. |
 | ❌ | 🔴 | ➖ | [Vessa's Clan Gem Shop](modules/vessaclan.md) | A clan-hall version of Vessa's gem exchange. |
