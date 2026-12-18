@@ -12,7 +12,7 @@ function bankeagle_getmoduleinfo() {
 	$info = array(
 		"name"=>"Banking Eagle",
 		"author"=>"`^CortalUX`& - `@Based on Instabank by `^Arune`@.`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Forest",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bankeagle/bankeagle.zip",
@@ -37,6 +37,7 @@ function bankeagle_install(){
 	module_addhook("forest");
 	module_addhook("forest-desc");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -79,6 +80,12 @@ function bankeagle_context($gold){
 function bankeagle_dohook($hookname, $args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'bankeagle') {
+				$args['file'] = 'assets/bankeagle/scene.webp';
+				$args['alt'] = translate_inline("Forest: Banking Eagle");
+			}
+			break;
 		case "forest":
 			if (bankeagle_allowed()) {
 				addnav("I?Instant Bank","runmodule.php?module=bankeagle&op=bank");

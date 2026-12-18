@@ -6,7 +6,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function poveas_getmoduleinfo(){
 	$info = array(
 	"name"=>"Poveas's Pheasant Hunt",
-	"version"=>"4.0.1",
+	"version"=>"4.1.0",
 	"author"=>"Reznarth, `3Updates by Lonny Luberts`0<br>Converted by Eric Baugh",
 	"category"=>"Forest",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/poveas/poveas.zip",
@@ -34,6 +34,7 @@ function poveas_install(){
 	module_addhook("forest");
 	module_addhook("newday");
 	module_addhook("dragonkill");
+	module_addhook("scene");
 	return true;
 }
 
@@ -44,6 +45,12 @@ function poveas_uninstall(){
 function poveas_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'poveas') {
+				$args['file'] = 'assets/poveas/scene.webp';
+				$args['alt'] = translate_inline("Forest: Poveas's Pheasant Hunt");
+			}
+			break;
 		case "newday":
 			if ($args['resurrection'] != 'true') {
 				set_module_pref("usedhuntingturns",0);

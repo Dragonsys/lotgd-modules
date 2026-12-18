@@ -16,7 +16,7 @@ function ramiuspleased_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ramius is Pleased",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Graveyard",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramiuspleased/ramiuspleased.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
@@ -43,6 +43,7 @@ function ramiuspleased_install(){
 	module_addhook("battle-victory");
 	module_addhook("battle-defeat");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 function ramiuspleased_uninstall(){
@@ -60,6 +61,12 @@ function ramiuspleased_ready(){
 function ramiuspleased_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'ramiuspleased') {
+				$args['file'] = 'assets/ramiuspleased/scene.webp';
+				$args['alt'] = translate_inline("Graveyard: Ramius is Pleased");
+			}
+			break;
 		case "mausoleum":
 			// 1.1.2 sent the next visitor straight to the resurrection with a redirect, which locked every dead player out of
 			// the Mausoleum until someone took it. It is offered here instead.
