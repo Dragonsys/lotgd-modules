@@ -17,7 +17,7 @@ require_once("lib/villagenav.php");
 function otherwayresurrect_getmoduleinfo(){
 	$info = array(
 	"name"=>"Other Way Resurrection",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/otherwayresurrect/otherwayresurrect.zip",
 	"author"=>"Seekey - based on Alternative Resurrection by Maeher<br>Converted by Eric Baugh",
 	"category"=>"Shades",
@@ -50,6 +50,7 @@ function otherwayresurrect_install(){
 	module_addhook("village");
 	module_addhook ("newday");
 
+	module_addhook("scene");
 	return true;
 }
 
@@ -66,6 +67,12 @@ function otherwayresurrect_dohook($hookname,$args) {
 	global $session;
 
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'otherwayresurrect') {
+				$args['file'] = 'assets/otherwayresurrect/scene.webp';
+				$args['alt'] = translate_inline("Graveyard: Other Way Resurrection");
+			}
+			break;
 		case "mausoleum":
 			if(empty($session['user']['alive']) && (int)$session['user']['deathpower']>=otherwayresurrect_cost()){
 				addnav("Ramius Favors");
