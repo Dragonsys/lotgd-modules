@@ -6,7 +6,7 @@ require_once("lib/villagenav.php");
 function restoresoul_getmoduleinfo(){
     $info = array(
         "name"=>"Restore Soul from Graveyard",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"SexyCook<br>Converted by Eric Baugh",
         "category"=>"Shades",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/restoresoul/restoresoul.zip",
@@ -17,6 +17,7 @@ function restoresoul_getmoduleinfo(){
 
 function restoresoul_install(){
   	module_addhook("footer-graveyard");
+  	module_addhook("scene");
     return true;
     }
 
@@ -33,6 +34,13 @@ function restoresoul_price(){
 }
 
 function restoresoul_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'restoresoul') {
+			$args['file'] = 'assets/restoresoul/scene.webp';
+			$args['alt'] = translate_inline("Graveyard: Restore Soul from Graveyard");
+		}
+		return $args;
+	}
 		global $session;
 		list($max, $favortoheal) = restoresoul_price();
 
