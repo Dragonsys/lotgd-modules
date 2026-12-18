@@ -7,7 +7,7 @@ require_once("lib/http.php");
 function thiefden_getmoduleinfo() {
     $info = array(
         "name"=>"The Thieves Den and Upstairs",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"Sneakabout<br>Converted by Eric Baugh",
         "category"=>"Inn",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/thiefden/thiefden.zip",
@@ -53,6 +53,7 @@ function thiefden_install(){
 	module_addhook("battle-victory");
 	module_addhook("battle-defeat");
 	module_addhook("alter-gemchance");
+	module_addhook("scene");
 	return true;
 }
 
@@ -98,6 +99,13 @@ function thiefden_won(?bool $set = null): bool {
 function thiefden_dohook($hookname,$args){
     global $session;
     switch($hookname){
+		case "scene":
+			// Not on its 'goods' and 'use' pages: they happen in another place and keep that place's scene.
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'thiefden' && !in_array(($_GET['op'] ?? ''), array('goods', 'use'), true)) {
+				$args['file'] = 'assets/thiefden/scene.webp';
+				$args['alt'] = translate_inline("Inn: The Thieves Den and Upstairs");
+			}
+			break;
 		case "newday":
 		set_module_pref("hastrained",0,"thiefden");
 		set_module_pref("truegem",0,"thiefden");
