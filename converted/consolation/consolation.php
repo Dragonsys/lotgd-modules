@@ -15,7 +15,7 @@ function consolation_getmoduleinfo()
 		"name"=>"Consolation Prize",
 		"category"=>"Graveyard",
 		"author"=>"dying<br>Converted by Eric Baugh",
-		"version"=>"1.0.1",
+		"version"=>"1.1.0",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/consolation/consolation.zip",
 		"settings"=>array(
 			"Consolation Prize Settings,title",
@@ -31,6 +31,7 @@ function consolation_install()
 	// hook, so the offer is on the Mausoleum page, which does ("mausoleum").
 	module_addhook("mausoleum");
 
+	module_addhook("scene");
 	return true;
 }
 
@@ -51,6 +52,12 @@ function consolation_dohook($hookname, $args)
 	global $session;
 
 	switch ($hookname) {
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'consolation') {
+			$args['file'] = 'assets/consolation/scene.webp';
+			$args['alt'] = translate_inline("Graveyard: Consolation Prize");
+		}
+		break;
 	case "mausoleum":
 		if (consolation_eligible()) {
 			addnav("Ramius Favors");
