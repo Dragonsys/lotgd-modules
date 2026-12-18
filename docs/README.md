@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (7)
-- ➖ **Not Started** (960)
+- 🚧 **Converted - Not Tested** (8)
+- ➖ **Not Started** (959)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1822,7 +1822,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. **Not planned:** An elven copy of the PQ gift shop; the converted `pqgiftshop3` 3.1.0 has its gifts as its "Elven Treasures" shelf. |
 | ❌ | 🔴 | ➖ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
-| ❌ | 🟡 | ➖ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
+| ❌ | 🟡 | 🚧 | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
 | ❌ | 🟢 | ✅ | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
 | ❌ | 🟡 | ➖ | [Huts](modules/huts.md) | Three villager huts (Abby, Blayze, Hopper by default) that players can search for loot when the owner is out, or chat with when the owner is home. |
 | ❌ | 🔴 | ➖ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
