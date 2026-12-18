@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (6)
-- ➖ **Not Started** (961)
+- 🚧 **Converted - Not Tested** (7)
+- ➖ **Not Started** (960)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1707,7 +1707,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Aging Mounts](modules/dragonstable.md) | Installs a set of dragon mounts in ten age stages (egg, hatchling, baby, young, juvenile, adolescent, adult, mature, immortal, celestial) and ages the player's dragon after each dragon kill, eventually retiring it. |
 | ❌ | 🟢 | ✅ | [Mount DK and ID Display for Mount Editor](modules/mountdkdisplay.md) | Adds a mount's dragon-kill requirement and database ID to the list of mount features. |
 | ❌ | 🔴 | ➖ | [Mount Prerequisites and Bestiary](modules/mountprereq.md) | Adds per-mount purchase requirements (alignment, favor, charm, donation points, race, gender, plus optional favor/point costs) and a "Bestiary" book in the stables describing each mount's stats and requirements. |
-| ❌ | 🟡 | ➖ | [Mount Rarity](modules/mountrarity.md) | Gives each mount a daily percentage chance of being in stock at the stables. |
+| ❌ | 🟡 | 🚧 | [Mount Rarity](modules/mountrarity.md) | Gives each mount a daily percentage chance of being in stock at the stables. |
 | ❌ | 🔴 | ➖ | [Mount Stable Spots](modules/mountstables.md) | Lets players keep several mounts by parking them in stable spots and swapping between them, with a daily swap limit. |
 | ❌ | 🔴 | ➖ | [Mount Upgrade](modules/mountupgrade.md) | Lets a mount turn into another mount (or disappear) once the player has met configured requirements: dragon kills, levels, game days and forest fights while owning it. |
 
