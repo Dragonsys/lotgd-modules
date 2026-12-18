@@ -5,7 +5,7 @@ function pktrack_getmoduleinfo(){
 	$info = array(
 		"name"=>"PK Tracking",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Stat Display",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pktrack/pktrack.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
@@ -37,6 +37,7 @@ function pktrack_install(){
 	module_addhook("pvploss");
 	module_addhook("footer-hof");
 	module_addhook("biostat");
+	module_addhook("scene");
 	return true;
 	}
 function pktrack_uninstall(){
@@ -45,6 +46,12 @@ function pktrack_uninstall(){
 function pktrack_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'pktrack') {
+				$args['file'] = 'assets/pktrack/scene.webp';
+				$args['alt'] = translate_inline("Hall of Fame: PK Tracking");
+			}
+			break;
 		case "charstats":
 			if (get_module_pref("user_showpk") == 1){
 				$wo = (int)get_module_setting("wo");
