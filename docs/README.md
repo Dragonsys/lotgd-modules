@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (442)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (982)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (981)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -217,7 +217,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Proxy Blocker](modules/proxyblock.md) | Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. |
 | ❌ | ⚪ | ❌ | [Race Editor](modules/race.md) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. **Incompatible:** Race Editor exists to create new database races; any player of one cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. **Incompatible:** Adds history/favourites to the Raw SQL page, which Resurrection removed. |
-| ❌ | 🟡 | ➖ | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
+| ❌ | 🟡 | 🚧 | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
 | ❌ | 🔴 | ➖ | [Rules Accept](modules/rulesaccept.md) | Forces every player to click "Accept rules" before they can use the village. |
 | ❌ | 🟢 | ❌ | [Rules of this Server](modules/rulesofthisgame.md) | A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its rules text is that server's own and hard-coded. `siterules` gives a rules page whose text is set in its settings. |
 | ❌ | 🔴 | ➖ | [Schafweide](modules/schafweide.md) | German-language admin tool against players with unsuitable names. |
