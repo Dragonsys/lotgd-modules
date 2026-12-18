@@ -8,7 +8,7 @@ function streets_getmoduleinfo(){
 		$info = array(
 				"name"=>"Streets",
 				"author"=>"Radioactivebloke<br>Converted by Eric Baugh",
-				"version"=>"2.0.1",
+				"version"=>"2.1.0",
 				"category"=>"Village",
 				"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/streets/streets.zip",
 				"description"=>"A street add-on to reduce the crowding in the village.",
@@ -140,6 +140,7 @@ function streets_getmoduleinfo(){
 function streets_install(){
 		module_addhook("header-village");
 		module_addhook("superuser");
+		module_addhook("scene");
 		return true;
 }
 
@@ -150,6 +151,12 @@ function streets_uninstall(){
 function streets_dohook($hookname, $args){
 		global $session;
 		switch($hookname){
+				case "scene":
+					if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'streets') {
+						$args['file'] = 'assets/streets/scene.webp';
+						$args['alt'] = translate_inline("Village: Streets");
+					}
+					break;
 				case "header-village":
 						for ($i = 1; $i <= 40; $i++) {
 								switch(true){
