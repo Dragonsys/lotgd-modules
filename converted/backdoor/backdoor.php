@@ -5,7 +5,7 @@ function backdoor_getmoduleinfo(){
 	$info = array(
 	"name"=>"Inn Backdoor",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"category"=>"Inn",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/backdoor/backdoor.zip",
 	"settings"=>array(
@@ -20,6 +20,7 @@ function backdoor_getmoduleinfo(){
 
 function backdoor_install(){
 	module_addhook("inn");
+	module_addhook("scene");
 	return true;
 }
 
@@ -29,6 +30,12 @@ function backdoor_uninstall(){
 
 function backdoor_dohook($hookname, $args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'backdoor') {
+			$args['file'] = 'assets/backdoor/scene.webp';
+			$args['alt'] = translate_inline("Inn: Inn Backdoor");
+		}
+		break;
 	case "inn":
 	addnav("Things to do");
 	addnav("O? Open the Backdoor","runmodule.php?module=backdoor");
