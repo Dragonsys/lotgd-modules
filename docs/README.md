@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (428)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (996)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (995)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1842,7 +1842,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ➖ | [Uploadavatars](modules/uploadavatars.md) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. |
 | ❌ | 🔴 | ➖ | [Use Chow](modules/usechow.md) | Adds hunger and a small food pack. |
-| ❌ | 🟡 | ➖ | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
+| ❌ | 🟡 | 🚧 | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
 | ❌ | 🔴 | ➖ | [Voodoo Priestess](modules/voodoopriestess.md) | A village hut where players pay gold to put a curse or a blessing on another player. |
 | ❌ | 🔴 | ➖ | [Who's Here](modules/whoshere.md) | Shows a "Who Else is here:" line listing other logged-in players who are on the same page (village, forest, inn, etc.) in the same city. |
 
