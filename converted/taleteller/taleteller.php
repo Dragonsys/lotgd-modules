@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function taleteller_getmoduleinfo(){
 	$info = array(
 	"name"=>"Tale Teller",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/taleteller/taleteller.zip",
@@ -18,6 +18,7 @@ function taleteller_getmoduleinfo(){
 
 function taleteller_install(){
 	module_addhook("gardens");
+	module_addhook("scene");
 	return true;
 }
 function taleteller_uninstall(){
@@ -26,6 +27,12 @@ function taleteller_uninstall(){
 
 function taleteller_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'taleteller') {
+			$args['file'] = 'assets/taleteller/scene.webp';
+			$args['alt'] = translate_inline("Gardens: Tale Teller");
+		}
+		break;
 	case "gardens":
 	addnav("View");
 	addnav("Tale Teller","runmodule.php?module=taleteller");
