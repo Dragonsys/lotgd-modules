@@ -9,7 +9,7 @@ function aelia_getmoduleinfo() {
 	$info = array(
 		"name" => "Aelia's Gem Shop",
 		"author" => "Aelia, minor update by Iori<br>Converted by Eric Baugh",
-		"version" => "2.0.1",
+		"version" => "2.1.0",
 		"category" => "Village",
 		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/aelia/aelia.zip",
 		"settings" => array(
@@ -29,6 +29,7 @@ function aelia_install()
 {
 	module_addhook("village");
 	module_addhook("dragonkill");
+	module_addhook("scene");
 	return true;
 }
 
@@ -39,6 +40,13 @@ function aelia_uninstall()
 
 function aelia_dohook($hookname, $args)
 {
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'aelia') {
+			$args['file'] = 'assets/aelia/scene.webp';
+			$args['alt'] = translate_inline("Village: Aelia's Gem Shop");
+		}
+		return $args;
+	}
 	global $session;
 	if ($hookname == "village")
 	{

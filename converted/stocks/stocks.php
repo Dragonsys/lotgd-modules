@@ -10,7 +10,7 @@ function stocks_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village Stocks",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stocks/stocks.zip",
 		"settings"=>array(
@@ -25,6 +25,7 @@ function stocks_install(){
 	module_addhook("village-desc");
 	module_addhook("dragonkill");
 	module_addhook("namechange");
+	module_addhook("scene");
 	return true;
 }
 
@@ -61,6 +62,12 @@ function stocks_dohook($hookname, $args) {
 	$capital = getsetting("villagename", LOCATION_FIELDS);
 
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'stocks') {
+			$args['file'] = 'assets/stocks/scene.webp';
+			$args['alt'] = translate_inline("Village: Village Stocks");
+		}
+		break;
 	case "village-desc":
 		if ($session['user']['location']!=$capital) break;
 		if ($stocks == 0) {

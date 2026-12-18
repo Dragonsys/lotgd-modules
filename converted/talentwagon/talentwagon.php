@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function talentwagon_getmoduleinfo(){
 	$info = array(
 		"name"=>"TalentWagon",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"matt@mattmullen.net<br>Converted by Eric Baugh",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/talentwagon/talentwagon.zip",
@@ -27,6 +27,7 @@ function talentwagon_install(){
 	module_addhook("changesetting");
 	module_addhook("village");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -37,6 +38,12 @@ function talentwagon_uninstall(){
 function talentwagon_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'talentwagon') {
+			$args['file'] = 'assets/talentwagon/scene.webp';
+			$args['alt'] = translate_inline("Village: TalentWagon");
+		}
+		break;
 	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("talentwagonloc", "talentwagon")) {

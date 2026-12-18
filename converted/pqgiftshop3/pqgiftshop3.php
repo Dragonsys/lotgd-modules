@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pqgiftshop3_getmoduleinfo(){
 	$info = array(
 		"name"=>"PQ Gift Shop 3",
-		"version"=>"3.1.0",
+		"version"=>"3.2.0",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pqgiftshop3/pqgiftshop3.zip",
@@ -136,6 +136,7 @@ function pqgiftshop3_install(){
 		output("`4Updating Gift Shop (3) Module.`n");
 	}
 	module_addhook("village");
+	module_addhook("scene");
 	return true;
 }
 
@@ -147,6 +148,12 @@ function pqgiftshop3_uninstall(){
 function pqgiftshop3_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'pqgiftshop3') {
+				$args['file'] = 'assets/pqgiftshop3/scene.webp';
+				$args['alt'] = translate_inline("Village: PQ Gift Shop 3");
+			}
+			break;
 		case "village":
 			if ($session['user']['location'] == get_module_setting("gsloc")){
 				tlschema($args['schemas']['marketnav']);
