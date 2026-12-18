@@ -16,7 +16,7 @@ require_once("lib/http.php");
 function generalstore_getmoduleinfo(){
     $info = array(
         "name"=>"General Store",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"Billie Kennedy<br>Converted by Eric Baugh",
         "category"=>"Bkobjects",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/generalstore/generalstore.zip",
@@ -37,6 +37,7 @@ function generalstore_getmoduleinfo(){
 function generalstore_install(){
 	module_addhook("village");
 	module_addhook("changesetting");
+	module_addhook("scene");
     return true;
 }
 
@@ -48,6 +49,12 @@ function generalstore_dohook($hookname,$args){
     global $session;
 	
     switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'generalstore') {
+				$args['file'] = 'assets/generalstore/scene.webp';
+				$args['alt'] = translate_inline("Village: General Store");
+			}
+			break;
 		case "changesetting":
 			if (($args['setting'] ?? '') == "villagename") {
 				if (($args['old'] ?? '') == get_module_setting("storelocation")) {
