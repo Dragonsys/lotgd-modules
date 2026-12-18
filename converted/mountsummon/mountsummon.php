@@ -9,7 +9,7 @@ function mountsummon_getmoduleinfo()
 	$info = array
 		(
 		"name"=>"Mount Summoning",
-		"version"=>"2.1.0",
+		"version"=>"2.1.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"description"=>"This module grants the user the power to switch his mount buff on/off at the healer",
 		"category"=>"Forest",
@@ -73,6 +73,7 @@ function mountsummon_run()
 	addnav("Back to the Healer","healer.php");
 	output("`#`b`cHealer's Hut`c`b`n");
 	require_once("lib/battle-skills.php");
+	require_once("lib/player_mutation.php");
 	if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'POST') {
 		// The switch is offered as a form on the healer's page; a GET changes nothing.
 		output("`3The small bizzare creature points you back to its potions.");
@@ -89,6 +90,8 @@ function mountsummon_run()
 		resurrection_player_mutation(function () use ($op) {
 			global $session;
 			if (!has_buff('mount')) throw new DomainException();
+			// A mount buff straight from the stables has no `suspended` key until it is first suspended; the game's suspend_buff_by_name() reads it.
+			if (!array_key_exists('suspended', $session['bufflist']['mount'])) $session['bufflist']['mount']['suspended'] = 0;
 			$suspended = !empty($session['bufflist']['mount']['suspended']);
 			switch ($op) {
 			case '1':
