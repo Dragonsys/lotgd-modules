@@ -9,7 +9,7 @@ function mountsummon_getmoduleinfo()
 	$info = array
 		(
 		"name"=>"Mount Summoning",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"description"=>"This module grants the user the power to switch his mount buff on/off at the healer",
 		"category"=>"Forest",
@@ -20,6 +20,7 @@ function mountsummon_getmoduleinfo()
 
 function mountsummon_install(){
 	module_addhook("potion");
+	module_addhook("scene");
 	return true;
 }
 
@@ -31,6 +32,12 @@ function mountsummon_dohook($hookname,$args){
 	global $session;
 	switch ($hookname)
 	{
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'mountsummon') {
+			$args['file'] = 'assets/mountsummon/scene.webp';
+			$args['alt'] = translate_inline("Healer: Mount Summoning");
+		}
+		break;
 	case "potion":
 		output("`n`n`3You can also let me summon or unsummon your mount for you... this is a free service.");
 		if (has_buff('mount')) {

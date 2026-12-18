@@ -5,7 +5,7 @@ function clanleadersecretroom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clanleader Secret Room (Chatroom)",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Gypsy",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanleadersecretroom/clanleadersecretroom.zip",
 	);
@@ -14,6 +14,7 @@ function clanleadersecretroom_getmoduleinfo(){
 
 function clanleadersecretroom_install(){
 	module_addhook_priority("gypsy",50);
+	module_addhook("scene");
 	return true;
 }
 function clanleadersecretroom_uninstall(){
@@ -23,6 +24,12 @@ function clanleadersecretroom_uninstall(){
 function clanleadersecretroom_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'clanleadersecretroom') {
+			$args['file'] = 'assets/clanleadersecretroom/scene.webp';
+			$args['alt'] = translate_inline("Gypsy: Clanleader Secret Room");
+		}
+		break;
 	case "gypsy":
 		if ($session['user']['clanrank']<30 || $session['user']['clanid']==0) break;
 		addnav("Clanleader Rooms");

@@ -6,7 +6,7 @@ function golinda_getmoduleinfo(){
 	$info = array(
 		"name"=>"Golinda",
 		"author"=>"JT Traub, slightly modified by Christian Rutsch<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/golinda/golinda.zip",
 		"settings"=>array(
@@ -28,6 +28,7 @@ function golinda_install(){
 	module_addhook("newday");
 	module_addhook("pointsdesc");
 	module_addhook("forest");
+	module_addhook("scene");
 	return true;
 }
 function golinda_uninstall(){
@@ -68,6 +69,12 @@ function golinda_refund(){
 function golinda_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'golinda') {
+			$args['file'] = 'assets/golinda/scene.webp';
+			$args['alt'] = translate_inline("Healer: Golinda");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];

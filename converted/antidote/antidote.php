@@ -11,7 +11,7 @@ Translation Ready
 function antidote_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gypsy Addon - Poison Healing",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Seekey - Name Settings Idea by Iori<br>Converted by Eric Baugh",
 		"category"=>"Gypsy",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/antidote/antidote.zip",
@@ -27,6 +27,7 @@ function antidote_getmoduleinfo(){
 
 function antidote_install(){
 	module_addhook("gypsy");
+	module_addhook("scene");
 	return true;
 }
 
@@ -52,6 +53,13 @@ function antidote_poisoned(): array {
 }
 
 function antidote_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'antidote') {
+			$args['file'] = 'assets/antidote/scene.webp';
+			$args['alt'] = translate_inline("Gypsy: Antidote");
+		}
+		return $args;
+	}
 	global $session;
 	if ($hookname == "gypsy" && antidote_poisoned() !== array()) {
 		addnav("Healing");

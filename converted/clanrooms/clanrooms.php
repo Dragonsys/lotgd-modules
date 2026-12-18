@@ -5,7 +5,7 @@ function clanrooms_getmoduleinfo(){
 	$info = array(
 		"name"=>"Clan Rooms (Chatroom)",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Clan",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanrooms/clanrooms.zip",
 	);
@@ -14,6 +14,7 @@ function clanrooms_getmoduleinfo(){
 
 function clanrooms_install(){
 	module_addhook_priority("clanhall",50);
+	module_addhook("scene");
 	return true;
 }
 function clanrooms_uninstall(){
@@ -23,6 +24,12 @@ function clanrooms_uninstall(){
 function clanrooms_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'clanrooms') {
+			$args['file'] = 'assets/clanrooms/scene.webp';
+			$args['alt'] = translate_inline("Clan: Clan Rooms");
+		}
+		break;
 	case "clanhall":
 		if (!defined("CLAN_ADMINISTRATIVE")) $rank=25; //legacy support to DP
 			else $rank=CLAN_ADMINISTRATIVE;

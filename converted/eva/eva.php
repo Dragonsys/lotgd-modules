@@ -5,7 +5,7 @@ function eva_getmoduleinfo(){
 	$info = array(
 		"name"=>"Eva's House",
 		"author"=>"Spider<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Alley",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/eva/eva.zip",
 		"requires"=>array(
@@ -23,6 +23,7 @@ function eva_install(){
 	else {
 		module_addhook("village");
 		module_addhook("darkalley");
+		module_addhook("scene");
 		return true;
 	}
 }
@@ -34,6 +35,12 @@ function eva_uninstall(){
 function eva_dohook($hookname, $args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'eva') {
+			$args['file'] = 'assets/eva/scene.webp';
+			$args['alt'] = translate_inline("Dark Alley: Eva's House");
+		}
+		break;
 	case "village":
 		if ($session['user']['location'] == get_module_setting("alleyloc", "darkalley")){
 			blocknav("gypsy.php");

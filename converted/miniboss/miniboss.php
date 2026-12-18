@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function miniboss_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mini Bosses",
-		"version"=>"6.0.2",
+		"version"=>"6.1.0",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Forest",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/miniboss/miniboss.zip",
@@ -103,6 +103,7 @@ function miniboss_install(){
 	module_addhook("battle-defeat");
 	module_addhook("alter-gemchance");
 	module_addhook("creatureportrait");
+	module_addhook("scene");
 	return true;
 }
 function miniboss_uninstall(){
@@ -170,6 +171,12 @@ function miniboss_justwon(bool $set = false): bool {
 function miniboss_dohook($hookname,$args){
 	global $session;
 	switch ($hookname) {
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'miniboss') {
+				$args['file'] = 'assets/miniboss/scene.webp';
+				$args['alt'] = translate_inline("Training: Mini Bosses");
+			}
+			break;
 		case "village":
 			$level = (int)$session['user']['level'];
 			$dks = (int)$session['user']['dragonkills'];

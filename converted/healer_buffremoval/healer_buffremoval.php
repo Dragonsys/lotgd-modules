@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function healer_buffremoval_getmoduleinfo(){
 	$info = array(
 			"name"=>"Healer removes bad buffs",
-			"version"=>"2.0.1",
+			"version"=>"2.1.0",
 			"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 			"category"=>"Forest",
 			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/healer_buffremoval/healer_buffremoval.zip",
@@ -22,6 +22,7 @@ function healer_buffremoval_getmoduleinfo(){
 
 function healer_buffremoval_install(){
 	module_addhook("footer-healer");
+	module_addhook("scene");
 	return true;
 }
 
@@ -61,6 +62,12 @@ function healer_buffremoval_dohook($hookname,$args){
 	static $healer_buffremoval_did_i_run_yet = 0;
 //	if ($session['user']['acctid']!=7) return $args; //me
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'healer_buffremoval') {
+				$args['file'] = 'assets/healer_buffremoval/scene.webp';
+				$args['alt'] = translate_inline("Healer: Healer removes bad buffs");
+			}
+			break;
 		case "footer-healer":
 			$goldcost = healer_buffremoval_cost();
 			$badbuffs=healer_buffremoval_getbadbuffs();
