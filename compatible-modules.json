@@ -690,6 +690,16 @@
         }
       }
     ],
+    "biocomment": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/biocomment.php": "1b0c54d3c3de84398de435e3710d60b8dd82cab4cb53d3dcf7031c0b7f0a7678"
+        }
+      }
+    ],
     "bioequip": [
       {
         "version": "1.0.1",
@@ -915,6 +925,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/chains.php": "4c230c003de993f4f645de93279e6855c493566f453d5c5089b9b874cbaf606d"
+        }
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/changelog.php": "0d8ab41597ee807f0ebdfa31ab0bc97fc1948c5f342d6169e2cfa41cbf0c61ed"
+        }
+      }
+    ],
+    "charclean": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/charclean.php": "76e059bb19c405231a81a74308737607fadb365702960679f284f1c5f56437c6"
         }
       }
     ],
@@ -1584,6 +1614,16 @@
         }
       }
     ],
+    "domain_move": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/domain_move.php": "ca439959456b2d7c33851acb43a8f67a287ef7eea6b056834b7d75f0d7e25c19"
+        }
+      }
+    ],
     "donationday": [
       {
         "version": "2.0.1",
@@ -1995,6 +2035,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/entwoods.php": "90f930c03462010326678c253450868cc62adb99f8ce133d4aea01c8a8d3ea1e"
+        }
+      }
+    ],
+    "esc": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/esc.php": "c66f102490b389277fc17d8226b5b97190641df93f3f3d75dd67a886b9d6f46b"
         }
       }
     ],
@@ -2548,6 +2598,16 @@
         }
       }
     ],
+    "forestprefs": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forestprefs.php": "78fcc78a19379370ebe87c7a1db64ee957ca2e14c5ca5e027f1035a25c2cfd8b"
+        }
+      }
+    ],
     "forestspook": [
       {
         "version": "2.0.1",
@@ -2923,6 +2983,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/gforadate.php": "d72ada049d22b311f7608f5ffb0f0532c19fd87d90392374cda608079b18be77"
+        }
+      }
+    ],
+    "globalhp": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/globalhp.php": "2f429983fce37a684dc92717c361ea044c25a0261757712d004690e08db9c976"
         }
       }
     ],
@@ -4179,6 +4249,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/maskedbandit.php": "fa7c263270cd39dfbc12d1ec3d0a311b4f62f8dc6f5a26c30018a5cb9d461bd4"
+        }
+      }
+    ],
+    "massmodule": [
+      {
+        "version": "2.0.1",
+        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/massmodule.php": "a80e205c3765501ea533c3d97735b2df8fd050ccce446af687c4aaeaa0aae67b"
         }
       }
     ],
