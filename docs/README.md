@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (965)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (964)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1868,7 +1868,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
 | ❌ | 🔴 | ➖ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
 | ❌ | 🟢 | ✅ | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
-| ❌ | 🟡 | ➖ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
+| ❌ | 🟡 | 🚧 | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
 | ❌ | 🟢 | ✅ | [PvP Quotes](modules/pvpquotes.md) | Lets players set taunts that an attacker sees after losing a PvP fight to them. |
 | ❌ | 🟡 | ❌ | [War](modules/villagewar.md) | A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a war between that server's ninja villages, and only its scoreboard works. |
 

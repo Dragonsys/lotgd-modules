@@ -1,0 +1,48 @@
+# PvP NoCheat
+
+`pvpnocheat.php` · **Category:** PVP · **Version:** 2.0 · **Author:** Daniel Kalchev
+
+**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+
+## What it does
+Hides PvP targets that share the attacker's browser ID (the `uniqueid` cookie) or last IP address, so players cannot farm
+their own second characters. When such "clones" sleep in the attacker's town, a line tells how many ("You see 2 clones of
+yourself sleeping here, sharing your ID."), and the count is written to the debug log.
+
+## Installing on Resurrection
+1. Copy `pvpnocheat.php` into the game's `modules/` folder.
+2. Resurrection only installs modules on its bundled list. Add `'pvpnocheat'` to `resurrection_bundled_modules()` and
+   `'pvpnocheat' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
+   A Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page, install the module, then activate it.
+
+## Settings
+| Setting | Description | Default |
+|---|---|---|
+| sameid | Hide players with the same ID | 1 |
+| sameidmsg | The line shown for same-ID players (`%s` is the count) | `You see %s clones of yourself sleeping here, sharing your ID.` |
+| showsameidmsg | Show that line | 1 |
+| sameip | Hide players with the same IP address | 1 |
+| sameipmsg | The line shown for same-IP players (`%s` is the count) | `You see %s clones of yourself sleeping here, sharing your IP.` |
+| showsameipmsg | Show that line | 1 |
+
+## Changes from the original
+- Version raised from 1.3 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Added the entry guard.
+- One database query (with bound values) finds the matches for all targets; the original asked once per target. The query
+  only answers "same ID" and "same address" for each target, so no ID or address is ever shown to a player.
+- An empty ID or address never counts as "the same", so players whose cookie or address is not recorded are not hidden by accident.
+- The module also answers the game's `pvpadjust` hook, which the game asks when an attack starts. A clone is refused even
+  from a PvP page or form made earlier, and nothing is changed.
+- Fixed misspelled count variables and the missing braces around the IP debug log line, so the two counts and their log lines are right (the original wrote the IP line on every visit).
+- The line is built with a plain replacement of `%s` by the count, so a stray `%` in the setting text cannot cause an error.
+- Replaced `each()` (removed in PHP 8) with `foreach`.
+
+## Limits on Resurrection
+- Players on a shared network (a school, a family, a mobile network) share an IP address and are hidden from each other while
+  "Hide same IP players" is on; switch that setting off for such a game. The count line is shown to them too (`showsameipmsg` turns it off).
+- Only the game's PvP page uses the hooks.
+
+## Original
+The unconverted module and its documentation: [`modules/pvpnocheat.php`](../../modules/pvpnocheat.php),
+[`docs/modules/pvpnocheat.md`](../../docs/modules/pvpnocheat.md).
