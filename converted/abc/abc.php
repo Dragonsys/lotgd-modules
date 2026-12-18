@@ -5,7 +5,7 @@ function abc_getmoduleinfo(){
 	$info = array(
 		"name"=>"Aravis' Talismans",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"description"=>"A shoppe that sells Talismans. A Talisman will revive a character upon death.",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/abc/abc.zip",
@@ -30,6 +30,7 @@ function abc_install(){
 	module_addhook("changesetting");
 	module_addhook("village");
 	module_addhook("battle-defeat");
+	module_addhook("scene");
 	return true;
 }
 function abc_uninstall(){
@@ -38,6 +39,13 @@ function abc_uninstall(){
 function abc_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			// Not on its 'res' page: it happens in another place and keeps that place's scene.
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'abc' && ($_GET['op'] ?? '') !== 'res') {
+				$args['file'] = 'assets/abc/scene.webp';
+				$args['alt'] = translate_inline("Village: Aravis' Talismans");
+			}
+			break;
 		case "changesetting":
 			if (($args['setting'] ?? '') == "villagename"){
 				if (($args['old'] ?? '') == get_module_setting("abcloc", "abc")){
