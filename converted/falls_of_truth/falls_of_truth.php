@@ -5,7 +5,7 @@ function falls_of_truth_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Falls of Truth",
 		"author"=>"`LKurt Mills`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/falls_of_truth/falls_of_truth.zip",
 		"settings"=>array(
@@ -26,6 +26,7 @@ function falls_of_truth_install(){
 	module_addhook("village");
 	module_addhook("newday");
 	module_addhook("changesetting");
+	module_addhook("scene");
 	return true;
 }
 function falls_of_truth_uninstall(){
@@ -35,6 +36,12 @@ function falls_of_truth_uninstall(){
 function falls_of_truth_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'falls_of_truth') {
+			$args['file'] = 'assets/falls_of_truth/scene.webp';
+			$args['alt'] = translate_inline("Gardens: The Falls of Truth");
+		}
+		break;
 	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("falls_of_truthloc")) {
