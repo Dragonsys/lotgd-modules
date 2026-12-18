@@ -7,7 +7,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function secretlab_getmoduleinfo(){
 	$info = array(
 		"name"=>"Secret Laboratory",
-		"version"=>"3.0.1",
+		"version"=>"3.1.0",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/secretlab/secretlab.zip",
@@ -23,6 +23,7 @@ function secretlab_install(){
 		output("`4Updating Secret Laboratory Module.`n");
 	}
 	module_addeventhook("forest", "return 100;");
+	module_addhook("scene");
 	return true;
 }
 
@@ -32,6 +33,13 @@ function secretlab_uninstall(){
 }
 
 function secretlab_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'secretlab') {
+			$args['file'] = 'assets/secretlab/scene.webp';
+			$args['alt'] = translate_inline("Forest: Secret Laboratory");
+		}
+		return $args;
+	}
 	//just left this here for no good reason
 	return $args;
 }
