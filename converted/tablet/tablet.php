@@ -9,7 +9,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function tablet_getmoduleinfo(){
 	$info = array(
 	"name"=>"the Tablet",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tablet/tablet.zip",
@@ -23,6 +23,7 @@ function tablet_getmoduleinfo(){
 
 function tablet_install(){
 	module_addhook("gardens");
+	module_addhook("scene");
 	return true;
 }
 function tablet_uninstall(){
@@ -31,6 +32,12 @@ function tablet_uninstall(){
 
 function tablet_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'tablet') {
+			$args['file'] = 'assets/tablet/scene.webp';
+			$args['alt'] = translate_inline("Gardens: the Tablet");
+		}
+		break;
 	case "gardens":
 	addnav("View");
 	addnav("the Tablet","runmodule.php?module=tablet");

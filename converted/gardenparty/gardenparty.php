@@ -11,7 +11,7 @@ function gardenparty_getmoduleinfo(){
 		"name"=>"Garden Party",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Gardens",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardenparty/gardenparty.zip",
 		"settings"=>array(
 			"Garden Party Settings,title",
@@ -41,6 +41,7 @@ function gardenparty_getmoduleinfo(){
 function gardenparty_install(){
 	module_addhook("gardens");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -83,6 +84,12 @@ function gardenparty_dohook($hookname, $args) {
 	global $session;
 
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'gardenparty') {
+			$args['file'] = 'assets/gardenparty/scene.webp';
+			$args['alt'] = translate_inline("Gardens: Garden Party");
+		}
+		break;
 	case "newday":
 		set_module_pref("caketoday",0,"gardenparty");
 		set_module_pref("drinkstoday",0,"gardenparty");

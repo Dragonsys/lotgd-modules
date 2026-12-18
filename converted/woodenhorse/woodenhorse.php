@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function woodenhorse_getmoduleinfo(){
 	$info = array(
 	"name"=>"Wooden Horse",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/woodenhorse/woodenhorse.zip",
@@ -18,6 +18,7 @@ function woodenhorse_getmoduleinfo(){
 
 function woodenhorse_install(){
 	module_addhook("gardens");
+	module_addhook("scene");
 	return true;
 }
 function woodenhorse_uninstall(){
@@ -26,6 +27,12 @@ function woodenhorse_uninstall(){
 
 function woodenhorse_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'woodenhorse') {
+			$args['file'] = 'assets/woodenhorse/scene.webp';
+			$args['alt'] = translate_inline("Gardens: Wooden Horse");
+		}
+		break;
 	case "gardens":
 	addnav("View");
 	addnav("Wooden Horse","runmodule.php?module=woodenhorse");

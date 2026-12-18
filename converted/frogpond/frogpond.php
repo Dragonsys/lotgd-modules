@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function frogpond_getmoduleinfo(){
 	$info = array(
 	"name"=>"Frog Pond",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/frogpond/frogpond.zip",
@@ -18,6 +18,7 @@ function frogpond_getmoduleinfo(){
 
 function frogpond_install(){
 	module_addhook("gardens");
+	module_addhook("scene");
 	return true;
 }
 function frogpond_uninstall(){
@@ -26,6 +27,12 @@ function frogpond_uninstall(){
 
 function frogpond_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'frogpond') {
+			$args['file'] = 'assets/frogpond/scene.webp';
+			$args['alt'] = translate_inline("Gardens: Frog Pond");
+		}
+		break;
 	case "gardens":
 	addnav("View");
 	addnav("Frog Pond","runmodule.php?module=frogpond");
