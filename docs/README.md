@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (459)
-- 🚧 **Converted - Not Tested** (5)
-- ➖ **Not Started** (962)
+- 🚧 **Converted - Not Tested** (6)
+- ➖ **Not Started** (961)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -531,7 +531,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | 🚧 | [Companions Rarity](modules/comprarity.md) | Makes each mercenary-camp companion available only on some days, by a per-companion percentage chance, modelled on the Mount Rarity module. |
-| ❌ | 🟡 | ➖ | [Mass Companion Healing](modules/mch.md) | Adds a "Heal all companions" option to the mercenary camp so players with several injured companions can heal them in one step. |
+| ❌ | 🟡 | 🚧 | [Mass Companion Healing](modules/mch.md) | Adds a "Heal all companions" option to the mercenary camp so players with several injured companions can heal them in one step. |
 | ❌ | 🔴 | ➖ | [Subordinates by rank](modules/companions_rank_bleach.md) | Written for a Bleach-themed server: at each new day, players are given free companion "subordinates" (fighters, healers and kidou/magic casters) according to their dragon-kill rank, up to a cap based on dragon kills. |
 
 ## Converter
