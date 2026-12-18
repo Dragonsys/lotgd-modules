@@ -5,7 +5,7 @@ function dragonpoints_getmoduleinfo(){
 	$info = array(
 		"name"=>"Dragon points reset",
 		"author"=>"ShadowRaven<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dragonpoints/dragonpoints.zip",
 		"description"=>"Players can spend Donation points to reset their Dragon points and redistribute them..",
@@ -24,6 +24,7 @@ function dragonpoints_getmoduleinfo(){
 function dragonpoints_install(){
 	module_addhook("lodge");
 	module_addhook("pointsdesc");
+	module_addhook("scene");
 	return true;
 }
 function dragonpoints_uninstall(){
@@ -71,6 +72,12 @@ function dragonpoints_tallytext(array $tally): string {
 function dragonpoints_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'dragonpoints') {
+			$args['file'] = 'assets/dragonpoints/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Dragon points reset");
+		}
+		break;
 	case "lodge":
 		if (dragonpoints_points() >= dragonpoints_cost()) {
 			addnav("Reset Dragon points","runmodule.php?module=dragonpoints&op=reset");

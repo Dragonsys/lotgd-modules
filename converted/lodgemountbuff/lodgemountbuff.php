@@ -4,7 +4,7 @@ function lodgemountbuff_getmoduleinfo(){
 	$info = array(
 		"name" => "Extended Mount Buff Rounds",
 		"author" => "Iori, using Extra Forest Fights as a template<br>Converted by Eric Baugh",
-		"version" => "2.0.1",
+		"version" => "2.1.0",
 		"category" => "Lodge",
 		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lodgemountbuff/lodgemountbuff.zip",
 		"settings" => array(
@@ -25,6 +25,7 @@ function lodgemountbuff_install(){
 	module_addhook("pointsdesc");
 	module_addhook("modify-buff");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 function lodgemountbuff_uninstall(){
@@ -60,6 +61,12 @@ function lodgemountbuff_points(): int {
 function lodgemountbuff_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'lodgemountbuff') {
+			$args['file'] = 'assets/lodgemountbuff/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Extended Mount Buff Rounds");
+		}
+		break;
 	case "modify-buff":
 		// Only the mount's own buff (its key is "mount") and only a buff of a set number of rounds (-1 is permanent).
 		if (($args['name'] ?? '') !== "mount") break;

@@ -7,7 +7,7 @@ function inncoupons_getmoduleinfo(){
 	$info = array(
 		"name"=>"Inn Coupons",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/inncoupons/inncoupons.zip",
 		"settings"=>array(
@@ -26,6 +26,7 @@ function inncoupons_install(){
 	module_addhook("lodge");
 	module_addhook("pointsdesc");
 	module_addhook("innrooms");
+	module_addhook("scene");
 	return true;
 }
 function inncoupons_uninstall(){
@@ -73,6 +74,13 @@ function inncoupons_fold(): int {
 function inncoupons_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		// Not on its 'room' page: it happens in another place and keeps that place's scene.
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'inncoupons' && ($_GET['op'] ?? '') !== 'room') {
+			$args['file'] = 'assets/inncoupons/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Inn Coupons");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];

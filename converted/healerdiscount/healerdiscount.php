@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function healerdiscount_getmoduleinfo(){
 	$info = array(
 			"name"=>"Healer Discount",
-			"version"=>"2.0.1",
+			"version"=>"2.1.0",
 			"author"=>"Billie Kennedy<br>Converted by Eric Baugh",
 			"category"=>"Lodge",
 			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/healerdiscount/healerdiscount.zip",
@@ -30,6 +30,7 @@ function healerdiscount_install(){
 	module_addhook("newday");
 	// Resurrection never fires the backpack hook; the registration is kept as the original had it.
 	module_addhook("backpack");
+	module_addhook("scene");
 	return true;
 }
 
@@ -63,6 +64,12 @@ function healerdiscount_dohook($hookname,$args){
 	static $noticed = false;
 
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'healerdiscount') {
+				$args['file'] = 'assets/healerdiscount/scene.webp';
+				$args['alt'] = translate_inline("Hunter's Lodge: Healer Discount");
+			}
+			break;
 		case "backpack":
 			if((int)get_module_pref("daysleft", "healerdiscount") > 0){
 				output("A small wooden nickle`n");

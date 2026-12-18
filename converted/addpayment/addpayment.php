@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addpayment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Additional Payment Methods",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`!`bRolland`b`0<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"allowanonymous"=>true,
@@ -22,6 +22,7 @@ function addpayment_getmoduleinfo(){
 }
 function addpayment_install(){
 	module_addhook("footer-lodge");
+	module_addhook("scene");
 	return true;
 }
 function addpayment_uninstall(){
@@ -29,6 +30,12 @@ function addpayment_uninstall(){
 }
 function addpayment_dohook($hookname,$args){
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'addpayment') {
+				$args['file'] = 'assets/addpayment/scene.webp';
+				$args['alt'] = translate_inline("Hunter's Lodge: Additional Payment Methods");
+			}
+			break;
 		case "footer-lodge":
 			addnav("Other Info");
 			addnav("Additional Payment Methods","runmodule.php?module=addpayment");

@@ -7,7 +7,7 @@ function extraturns_getmoduleinfo(){
 	$info = array(
 		"name"=>"Extra Turns",
 		"author"=>"Turock<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extraturns/extraturns.zip",
 		"settings"=>array(
@@ -26,6 +26,7 @@ function extraturns_install(){
 	module_addhook("lodge");
 	module_addhook("pointsdesc");
 	module_addhook("forest");
+	module_addhook("scene");
 	return true;
 }
 function extraturns_uninstall(){
@@ -51,6 +52,13 @@ function extraturns_stored(): int {
 function extraturns_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		// Not on its 'use' page: it happens in another place and keeps that place's scene.
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'extraturns' && ($_GET['op'] ?? '') !== 'use') {
+			$args['file'] = 'assets/extraturns/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Extra Turns");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];

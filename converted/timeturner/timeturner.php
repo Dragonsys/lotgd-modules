@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function timeturner_getmoduleinfo() {
 	$info = array(
 		"name"=>"Time Turner",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/timeturner/timeturner.zip",
@@ -29,6 +29,7 @@ function timeturner_install() {
 	module_addhook("newday");
 	module_addhook("pointsdesc");
 	module_addhook("lodge");
+	module_addhook("scene");
 	return true;
 }
 
@@ -70,6 +71,13 @@ function timeturner_points(): int {
 function timeturner_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		// Not on its 'use' page: it happens in another place and keeps that place's scene.
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'timeturner' && ($_GET['op'] ?? '') !== 'use') {
+			$args['file'] = 'assets/timeturner/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Time Turner");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];

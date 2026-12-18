@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function lodgedkpointreset_getmoduleinfo(){
 	$info = array(
 		"name"=>"Lodge DK Point Reset",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/lodgedkpointreset/lodgedkpointreset.zip",
@@ -23,6 +23,7 @@ function lodgedkpointreset_getmoduleinfo(){
 function lodgedkpointreset_install(){
 	module_addhook("lodge");
 	// The original left its pointsdesc hook out (commented out); so does this version.
+	module_addhook("scene");
 	return true;
 }
 
@@ -62,6 +63,12 @@ function lodgedkpointreset_dohook($hookname,$args){
 	global $session;
 	$cost = lodgedkpointreset_cost();
 	switch ($hookname) {
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'lodgedkpointreset') {
+				$args['file'] = 'assets/lodgedkpointreset/scene.webp';
+				$args['alt'] = translate_inline("Hunter's Lodge: Lodge DK Point Reset");
+			}
+			break;
 		case "pointsdesc":
 			$args['count']++;
 			$format = $args['format'];
