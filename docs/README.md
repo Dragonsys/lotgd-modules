@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (428)
-- 🚧 **Converted - Not Tested** (1)
-- ➖ **Not Started** (997)
+- 🚧 **Converted - Not Tested** (2)
+- ➖ **Not Started** (996)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -2455,7 +2455,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Christmas Lottery](modules/xmas_lottery.md) | An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable. **Not planned:** An empty placeholder ("It's a lottery, yeah.") that can leave players stuck in an event. |
 | ❌ | 🔴 | ➖ | [Christmas Ornament Contest](modules/ornament.md) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ➖ | [City Events](modules/cityevents.md) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
-| ❌ | 🟡 | ➖ | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
+| ❌ | 🟡 | 🚧 | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
 | ❌ | 🔴 | ➖ | [Coffee Shop](modules/coffeeshop.md) | A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. |
 | ❌ | 🔴 | ➖ | [Color World Store](modules/colorworld.md) | A village shop where veteran players can recolour their name and, later, their title, once per dragon kill by default, with a fee that grows with dragon kills. |
 | ❌ | 🔴 | ➖ | [Community Brothel](modules/brothel.md) | An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. |
