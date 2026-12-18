@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (8)
-- ➖ **Not Started** (968)
+- 🚧 **Converted - Not Tested** (9)
+- ➖ **Not Started** (967)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1206,7 +1206,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🔴 | ➖ | [NPC Chat](modules/npcchat.md) | Adds chat commands that let players speak or emote as their squire (Dycedarg's Academy), their pet (Pet Shop), or any named NPC. Generic NPC speech is off by default. |
 | ❌ | 🟡 | ✅ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
-| ❌ | 🟡 | ➖ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
+| ❌ | 🟡 | 🚧 | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🔴 | ➖ | [Privacy Policy](modules/privacy.md) | Adds a "Privacy Policy" popup linked from the login page, the About page and the character creation form. The text is the original lotgd.net / logd.dragoncat.net policy, so any other server must rewrite it before using the module. |
 | ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. **Not planned:** Rewards real-money donations in $5 steps; the game takes no payment. |
 | ❌ | 🔴 | ➖ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
