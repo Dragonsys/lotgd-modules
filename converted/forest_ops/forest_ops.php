@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forest_ops_getmoduleinfo(){
 $info = array(
 	"name"=>"Forest Special Ops(=call events)",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 	"category"=>"Forest",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forest_ops/forest_ops.zip",
@@ -30,6 +30,7 @@ $info = array(
 function forest_ops_install(){
 	module_addhook("forest");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -79,6 +80,12 @@ function forest_ops_roll(){
 function forest_ops_dohook($hookname, $args){
 	global $session;
 	switch ($hookname) {
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'forest_ops') {
+				$args['file'] = 'assets/forest_ops/scene.webp';
+				$args['alt'] = translate_inline("Forest: Forest Special Ops");
+			}
+			break;
 		case "newday":
 			set_module_pref("used",0,"forest_ops");
 			set_module_pref("event_today",forest_ops_roll(),"forest_ops");
