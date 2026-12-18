@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function smokescreen_getmoduleinfo(){
 	$info = array(
 		"name"=>"Smoke Screen",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"category"=>"Lodge",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/smokescreen/smokescreen.zip",
@@ -25,6 +25,7 @@ function smokescreen_install(){
 	module_addhook("lodge");
 	module_addhook("forest");
 	module_addhook("footer-forest");
+	module_addhook("scene");
 	return true;
 }
 
@@ -70,6 +71,13 @@ function smokescreen_dohook($hookname,$args){
 	global $session;
 
 	switch($hookname){
+	case "scene":
+		// Not on its 'use' and 'throw' pages: they happen in another place and keep that place's scene.
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'smokescreen' && !in_array(($_GET['op'] ?? ''), array('use', 'throw'), true)) {
+			$args['file'] = 'assets/smokescreen/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Smoke Screen");
+		}
+		break;
 	case "pointsdesc":
 		$args['count']++;
 		$format = $args['format'];
