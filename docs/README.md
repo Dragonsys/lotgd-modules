@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (442)
-- 🚧 **Converted - Not Tested** (4)
-- ➖ **Not Started** (980)
+- 🚧 **Converted - Not Tested** (5)
+- ➖ **Not Started** (979)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -227,7 +227,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | 🚧 | [Server Maintenance Suspension](modules/serversuspend.md) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
 | ❌ | 🔴 | ➖ | [Serverbalance](modules/serverbalance.md) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. |
 | ❌ | 🔴 | ➖ | [Serverdisclaimer](modules/serverdisclaimer.md) | A static disclaimer page linked from the login page and the village. The text is Shinobi Legends' own, including the original server holder's name and postal address, so it must be rewritten before use anywhere else. |
-| ❌ | 🟡 | ➖ | [Show Last Regs for Grotto](modules/showlastregistered.md) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
+| ❌ | 🟡 | 🚧 | [Show Last Regs for Grotto](modules/showlastregistered.md) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
 | ❌ | 🔴 | ➖ | [Show Muted for Grotto](modules/showmuted.md) | A grotto overview of currently temp-muted players and who muted them, plus a private discussion chat for the moderators who handle mutes. |
 | ❌ | 🔴 | ➖ | [Signature Server Stats Image](modules/sigsstats.md) | Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. |
 | ❌ | 🔴 | ➖ | [Site FaQs](modules/sitefaq.md) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. |
