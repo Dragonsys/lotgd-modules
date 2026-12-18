@@ -1,0 +1,8 @@
+.tutor {
+	background: var(--panel);
+	border: 3px double var(--accent);
+	border-radius: var(--radius-panel);
+	color: var(--text);
+	margin: 8px 0;
+	padding: 8px 12px;
+}
