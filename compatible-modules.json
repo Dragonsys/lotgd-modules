@@ -1536,6 +1536,16 @@
         }
       }
     ],
+    "dkreguser": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dkreguser.php": "442ccaa99ab8134f8d2a62155235a8fe3af98ba7e768e01f08215864a2d32007"
+        }
+      }
+    ],
     "dkstatreset": [
       {
         "version": "1.0.1",
@@ -1551,6 +1561,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/dkstatreset.php": "88e8a947582743a6f91cd3c1b8a879caca61334670da9d6a165b65f7629c2aa8"
+        }
+      }
+    ],
+    "dksum": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dksum.php": "838dc24fed5ff9506aa3582d543a23215f1978f61a195c1452b003acf217ca7f"
         }
       }
     ],
@@ -2011,6 +2031,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/expbar.php": "7b4c23ddff85055b2049369ecb3199f2baf7e2d3950261ccae6f7c952000876d"
+        }
+      }
+    ],
+    "extlinks": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/extlinks.php": "578c26712120f577dd9750b733ad9fa1be4a1bb4acce980d2fa9934235c410b8"
         }
       }
     ],
@@ -3490,6 +3520,16 @@
         }
       }
     ],
+    "homecounter": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/homecounter.php": "736f7046b921b86c83db911b98ebd49b2c5ed0b43c7d2af64a0bbb7f20a08c93"
+        }
+      }
+    ],
     "homenavs": [
       {
         "version": "2.0.1",
@@ -3505,6 +3545,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/homenavs.php": "50f59d284db0b43ac6aed63e04c0d4400cf6c9c72eb104fe29133ffb7c793b9e"
+        }
+      }
+    ],
+    "homepagenotifier": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/homepagenotifier.php": "e5c86d06f6ae6849bd07278e2d688720e9b5c4a7f2079d3211f2311ee157f2ef"
         }
       }
     ],
@@ -4066,6 +4116,16 @@
         }
       }
     ],
+    "mapmodule": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mapmodule.php": "5865febec510eaba3d0ec10b7aa459e9fdf3d44c054f931ecccd537b7f6d1afa"
+        }
+      }
+    ],
     "market": [
       {
         "version": "2.1.0",
@@ -4322,6 +4382,14 @@
       }
     ],
     "mountsummon": [
+      {
+        "version": "2.1.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mountsummon.php": "58167f5980533eb17227df1013fcbc85c73bb0ec76616391f9f8f52f608412b3"
+        }
+      },
       {
         "version": "2.1.0",
         "commit": "a2a8bc77ebf42e9d80337410a8b454954f556822",
@@ -4674,6 +4742,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/olibear.php": "04875270d483dbb136472b4171321f98df4e44d8d74a39c58154ee7f4dc5b853"
+        }
+      }
+    ],
+    "oneline": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/oneline.php": "8139e7f47fc537ca61f30e20098dc074a61f6f3218906d2569957ad547a6cb15"
+        }
+      }
+    ],
+    "onlinelist": [
+      {
+        "version": "2.0.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/onlinelist.php": "56dcdfebd676a6fd3f7193eb5536688e4d54a3cc05bc311ef09af7db0330170e"
         }
       }
     ],
@@ -6429,6 +6517,14 @@
       }
     ],
     "trickortreathh": [
+      {
+        "version": "2.1.1",
+        "commit": "5de4253aa1a03bf94e501d5610ab21b3ec4aa348",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/trickortreathh.php": "773d20ba4ce15c7e89f5bc31995dba7dfc5fa52f81fc03c515930ac995e09b23"
+        }
+      },
       {
         "version": "2.1.0",
         "commit": "a2a8bc77ebf42e9d80337410a8b454954f556822",
