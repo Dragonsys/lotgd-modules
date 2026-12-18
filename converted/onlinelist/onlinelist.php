@@ -5,9 +5,9 @@ function onlinelist_getmoduleinfo(){
     $info = array(
         "name"=>"Alternative Sorting",
         "author"=>"Christian Rutsch<br>Converted by Eric Baugh",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "category"=>"Administrative",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/onlinelist/onlinelist.zip",
         "allowanonymous" => 1,
     );
     return $info;

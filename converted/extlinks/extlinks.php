@@ -17,11 +17,11 @@ function extlinks_locations(): string {
 function extlinks_getmoduleinfo(){
 	$info = array(
 		"name"=>"External Links",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
 		"allowanonymous"=>true,
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/extlinks/extlinks.zip",
 		"settings"=>array(
 			"External Links Settings,title",
 			"Link 1,title",

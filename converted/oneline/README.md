@@ -1,8 +1,8 @@
 # Oneliners
 
-`oneline.php` · **Category:** General · **Version:** 2.0 · **Author:** Lurch
+`oneline.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Lurch
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows a random one-liner on the login (home) page, as "Oneliner: ...", on every view of it. The lines are in the text
@@ -12,16 +12,20 @@ file has 19 lines.
 ## Installing on Resurrection
 1. Copy `oneline.php` and the `oneline/` folder into the game's `modules/` folder. The text file is read from there,
    beside the module (it is not in the game's root folder as in the original).
-2. Resurrection only installs modules on its bundled list. Add `'oneline'` to `resurrection_bundled_modules()` and
-   `'oneline' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oneline` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'oneline'` to `resurrection_bundled_modules()` and
+   `'oneline' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None. The lines are edited in `modules/oneline/oneline.txt`.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/oneline/oneline.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - **Fatal on PHP 8:** `getmoduleinfo` contained a stray `cccc` before its closing bracket (an undefined constant); removed.
 - Removed `define("ALLOWANONYMOUS", true)` from the hook: it did nothing useful there.

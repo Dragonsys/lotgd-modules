@@ -5,11 +5,11 @@ function homepagenotifier_getmoduleinfo(){
 $info = array(
 	"name"=>"Homepagenotifier",
 	"description"=>"You can enter text that is displayed on your homepage with stats",
-	"version"=>"2.0",
+	"version"=>"2.0.1",
 	"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 	"override_forced_nav"=>true,
 	"category"=>"Administrative",
-	"download"=>"",
+	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/homepagenotifier/homepagenotifier.zip",
 	"settings"=>array(
 		"Homepage notifier Module - Settings,title",
 		"If you leave this empty there won't be a text,note",

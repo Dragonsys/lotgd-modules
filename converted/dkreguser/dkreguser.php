@@ -13,9 +13,9 @@ function dkreguser_getmoduleinfo(){
 	$info = array(
 		"name"=>"DragonKills & Reg Users",
 		"author"=>"Dragon89<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dkreguser/dkreguser.zip",
 		"settings"=>array(
 			"DragonKills & Reg Users Settings,title",
 			"showdks"=>"Show dragonkills on index,bool|1",

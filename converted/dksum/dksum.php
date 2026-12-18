@@ -6,8 +6,8 @@ function dksum_getmoduleinfo(){
 		"name"=>"Dragonkill Sum Display",
 		"author"=>"Chris Vorndran<br>Idea by: Robert<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dksum/dksum.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Shows the sum of the Dragonkills in a realm, and displays them on the Index Page.",
 		"settings"=>array(

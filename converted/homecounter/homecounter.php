@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function homecounter_getmoduleinfo(){
 	$info = array(
 	    "name"=>"Homecounter",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/homecounter/homecounter.zip",
 		"settings"=>array(
 		"Homecounter - Preferences,title",
 		"year"=>"Year of the event,int,2005,3000|2006",

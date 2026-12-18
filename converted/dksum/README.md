@@ -1,8 +1,8 @@
 # Dragonkill Sum Display
 
-`dksum.php` · **Category:** General · **Version:** 2.0 · **Author:** Chris Vorndran, idea by Robert
+`dksum.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Chris Vorndran, idea by Robert
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Prints one line on the login (home) page with the total number of dragon kills of every account on the server, worded
@@ -11,10 +11,13 @@ text, the word used for the kills (banners, skulls, teeth...) and its colour are
 
 ## Installing on Resurrection
 1. Copy `dksum.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'dksum'` to `resurrection_bundled_modules()` and
-   `'dksum' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dksum` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'dksum'` to `resurrection_bundled_modules()` and
+   `'dksum' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -25,6 +28,7 @@ text, the word used for the kills (banners, skulls, teeth...) and its colour are
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dksum/dksum.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The colour setting is now a choice of the code letters themselves (for example `3`, not a backtick and the letter),
   so the choice list holds plain letters (as the converted `timeindex` does). A value saved by the original still works.

@@ -5,7 +5,8 @@ require_once("lib/http.php");
 function mapmodule_getmoduleinfo(){
 	$info=array(
 		"name"=>"Map",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mapmodule/mapmodule.zip",
 		"author"=>"Matthew Crouse<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"allowanonymous"=>1,

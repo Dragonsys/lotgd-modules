@@ -1,8 +1,8 @@
 # Map
 
-`mapmodule.php` · **Category:** General · **Version:** 2.0 · **Author:** Matthew Crouse
+`mapmodule.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Matthew Crouse
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Shows a map of the game world, supplied by the admin as an image, on a page of its own. A link (by default "View the
@@ -12,10 +12,13 @@ Until the admin sets the image's path the page says that the map is not set up y
 
 ## Installing on Resurrection
 1. Copy `mapmodule.php` into the game's `modules/` folder, and the `assets/mapmodule` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'mapmodule'` to `resurrection_bundled_modules()` and
-   `'mapmodule' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. Upload your map image to your game's
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mapmodule` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'mapmodule'` to `resurrection_bundled_modules()` and
+   `'mapmodule' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Upload your map image to your game's
    folder (for example `assets/maps/world.png`) and enter that path in the module's `mapimage` setting.
 
 ## Settings
@@ -27,6 +30,7 @@ Until the admin sets the image's path the page says that the map is not set up y
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mapmodule/mapmodule.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - **Anonymous visitors:** the original did `define("ALLOW_ANONYMOUS",true)` when the file loaded, which does nothing for
   `runmodule.php` and raises a "constant already defined" error where the constant already exists. The module now declares
