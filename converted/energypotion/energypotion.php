@@ -7,7 +7,7 @@ function energypotion_getmoduleinfo()
 		"name"=>"Energy Potion",
 		"category"=>"Lodge",
 		"author"=>"JT Traub<br>Converted by Eric Baugh",
-		"version"=> "2.0.1",
+		"version"=> "2.1.0",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/energypotion/energypotion.zip",
 		"requires"=>array(
 		),
@@ -30,6 +30,7 @@ function energypotion_install()
 {
    module_addhook("lodge");
    module_addhook("pointsdesc");
+   module_addhook("scene");
    return true;
 }
 
@@ -56,6 +57,12 @@ function energypotion_dohook($hookname, $args)
 	global $session;
 
 	switch ($hookname) {
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'energypotion') {
+			$args['file'] = 'assets/energypotion/scene.webp';
+			$args['alt'] = translate_inline("Hunter's Lodge: Energy Potion");
+		}
+		break;
 	case "pointsdesc":
 		$format = $args['format'];
 		$args['count']++;
