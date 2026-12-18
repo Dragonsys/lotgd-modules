@@ -8,7 +8,7 @@ function ramcry_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ramius' Crystals",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Graveyard",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramcry/ramcry.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
@@ -37,6 +37,7 @@ function ramcry_install(){
 	module_addhook("newday");
 	module_addhook("village");
 	module_addhook("changesetting");
+	module_addhook("scene");
 	return true;
 }
 function ramcry_uninstall(){
@@ -45,6 +46,12 @@ function ramcry_uninstall(){
 function ramcry_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'ramcry') {
+				$args['file'] = 'assets/ramcry/scene.webp';
+				$args['alt'] = translate_inline("Graveyard: Ramius' Crystals");
+			}
+			break;
 		case "village":
 			if (get_module_setting("living","ramcry")){
 				if ($session['user']['location'] == get_module_setting("where","ramcry")){
