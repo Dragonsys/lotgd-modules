@@ -3,6 +3,14 @@
   "modules": {
     "abc": [
       {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/abc.php": "fcae8b432d32ded6acd385156445e94ab46e62cc2008ad1b55c77ef25535819c"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "63c92d775c6114038cf0a4a17891139f0f0388aa",
         "min_game": "1.5.0",
@@ -223,6 +231,14 @@
     ],
     "aelia": [
       {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/aelia.php": "14b1088e489cc2e9d0b8e73e0bd9e69d6c484a147adbc5974a16de3a8750ace0"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "63c92d775c6114038cf0a4a17891139f0f0388aa",
         "min_game": "1.5.0",
@@ -329,6 +345,14 @@
       }
     ],
     "applebob": [
+      {
+        "version": "5.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/applebob.php": "5f22e8924cdb7ceee8abb78c83e3ef0eb2e2a75191d017fac7d851241f372fa7"
+        }
+      },
       {
         "version": "5.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
@@ -2483,6 +2507,14 @@
     ],
     "funkwagnalls": [
       {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/funkwagnalls.php": "f894854d4264e4677b3326aa29899fca395f7cb32f55c0669d00315526388b67"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "63c92d775c6114038cf0a4a17891139f0f0388aa",
         "min_game": "1.5.0",
@@ -2662,6 +2694,14 @@
       }
     ],
     "generalstore": [
+      {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/generalstore.php": "bafffdd70dec55d1099418655999b7950b6127d7195bb48231b4670306b5b606"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -3875,6 +3915,14 @@
     ],
     "market": [
       {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/market.php": "241c1b6e86de218ceb52fd6b3f04fec6d7bd0a077c22ef1739a01736dbc24553"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "0a7aa05296bf1b4f0b149713686ae23d90152159",
         "min_game": "1.5.0",
@@ -4635,6 +4683,15 @@
       }
     ],
     "pqgiftshop3": [
+      {
+        "version": "3.2.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/pqgiftshop.php": "abbb697747f2c8c84dfc5b35b73f3369f519e91fbb93842ba00592bb4fa86656",
+          "modules/pqgiftshop3.php": "b8e3d0ea4b8f17fafcc36262685ba10759e83ffc8c7744b46af1d6b4b65670a9"
+        }
+      },
       {
         "version": "3.1.0",
         "commit": "af35c6649e6296a88befaee067eeaaf2f5ce20c4",
@@ -5570,6 +5627,14 @@
     ],
     "stocks": [
       {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/stocks.php": "5fbd01bf7c809035dc8883480dabd80771673bbdad1ed78954de44c57defbe25"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "0a7aa05296bf1b4f0b149713686ae23d90152159",
         "min_game": "1.5.0",
@@ -5637,6 +5702,14 @@
       }
     ],
     "streets": [
+      {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/streets.php": "b86fce228772a6e35206d1419f80baea7468c11b7fab58ef737166175a962195"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -5773,6 +5846,14 @@
       }
     ],
     "talentwagon": [
+      {
+        "version": "2.1.0",
+        "commit": "cb69e010022f39f04c07d89105b8403a4e31510e",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/talentwagon.php": "24bf6b84f10852c7df23fbe9ca512a995b916ebba1b9c4877b5e959e957ca6c8"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
