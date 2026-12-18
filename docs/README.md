@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (428)
-- 🚧 **Converted - Not Tested** (6)
+- ✅ **Converted** (434)
+- 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (992)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
@@ -171,7 +171,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Homecounter](modules/homecounter.md) | Shows a live JavaScript countdown to a configured date and time on the login (index) page, e.g. |
 | ❌ | 🔴 | ➖ | [Homepage Cookie Note](modules/homepagecookies.md) | Shows a cookie-consent bar on the login page using an external script, with the privacy-policy link hard-coded to shinobilegends.com. Needs editing before use on any other server. |
 | ❌ | 🟡 | ✅ | [Homepagenotifier](modules/homepagenotifier.md) | Adds an admin-written announcement and optional "top player" lines to the login (index) page. |
-| ❌ | 🟡 | 🚧 | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
+| ❌ | 🟡 | ✅ | [In-game tutor](modules/tutor.md) | Eibwen the imp, a help system for brand-new characters. |
 | ❌ | 🔴 | ➖ | [Inactive Moderators](modules/inactivemods.md) | A superuser grotto page listing staff accounts that have not logged in for a set number of days. |
 | ❌ | 🔴 | ➖ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
 | ❌ | 🔴 | ➖ | [Inventory Viewer for Admins](modules/inventoryviewer.md) | Shows a player's item inventory inside the Grotto user editor and lets the admin add or delete items. |
@@ -235,7 +235,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Spam blocker - list.php](modules/listspam_blocker.md) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
 | ❌ | 🟡 | ➖ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
 | ❌ | 🟢 | ✅ | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
-| ❌ | 🟡 | 🚧 | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
+| ❌ | 🟡 | ✅ | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
 | ❌ | 🔴 | ➖ | [Staff MotD/To-Do List](modules/gmotd.md) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. |
 | ❌ | 🔴 | ➖ | [Staff Notes](modules/staffnote.md) | Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only. |
 | ❌ | 🟢 | ✅ | [Starting HP](modules/starting_hp.md) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
@@ -1199,7 +1199,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Mouse Over Script](modules/mouseover.md) | Adds tooltip pop-ups to the weapon and armor lines in the character stats showing their attack/defense and value, using the bundled domTT JavaScript library. |
 | ❌ | ⚪ | ❌ | [Multiklassen (german)](modules/multispeciality.md) | A database-driven specialty ("class") system: instead of one module per specialty, admins create any number of classes with up to `anw` combat skills each in an in-game editor. **Incompatible:** Admin-defined specialty classes with their own codes; any non-bundled specialty stops the player's new day. |
 | ❌ | 🔴 | ➖ | [Musik](modules/sutitles.md) | Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded. |
-| ❌ | 🟡 | 🚧 | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
+| ❌ | 🟡 | ✅ | [Navigation Demon](modules/navigationdemon.md) | A self-service "fix my navs" tool. |
 | ❌ | 🔴 | ➖ | [Navigation Demon - Test](modules/navdemon_test.md) | A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear. |
 | ❌ | 🟡 | ❌ | [New Day Pop-Up](modules/newdaypopup.md) | Opens a pop-up window at each player's new day, showing either an admin-chosen URL or an admin-written text (MotD style) with an optional image. **Not planned:** Opens a pop-up window (optionally of another site's page) with inline JavaScript, which Resurrection refuses. |
 | ❌ | 🔴 | ➖ | [Newbie Island](modules/newbieisland.md) | Puts new characters in a separate, simplified starting village ("Isle of Wen") with extra turns, healing and no death until they choose to leave. |
@@ -1227,7 +1227,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
 | ❌ | 🟡 | ➖ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
 | ❌ | 🔴 | ➖ | [The Mystic's Den](modules/mysticden.md) | A hidden shop for Mystical Powers users. |
-| ❌ | 🟡 | 🚧 | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
+| ❌ | 🟡 | ✅ | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
 | ❌ | 🟡 | ✅ | [Time Played Counter](modules/timeplayed.md) | Estimates how long each character has been played and shows it on their bio. |
 | ❌ | 🔴 | ➖ | [Total Inventory Module](modules/totalinventory.md) | Adds a "View Contents" link to the character stats that opens a popup showing everything the player carries, gathered from the core and many popular add-on modules. |
 | ❌ | 🔴 | ➖ | [Tournaments](modules/tournaments.md) | A simple notice board page: a "Tournaments" link in the village shows a fixed intro and an admin-written description of this week's tournament. |
@@ -1842,7 +1842,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Trading](modules/trading.md) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ➖ | [Uploadavatars](modules/uploadavatars.md) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. |
 | ❌ | 🔴 | ➖ | [Use Chow](modules/usechow.md) | Adds hunger and a small food pack. |
-| ❌ | 🟡 | 🚧 | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
+| ❌ | 🟡 | ✅ | [Village News](modules/villagenews.md) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
 | ❌ | 🔴 | ➖ | [Voodoo Priestess](modules/voodoopriestess.md) | A village hut where players pay gold to put a curse or a blessing on another player. |
 | ❌ | 🔴 | ➖ | [Who's Here](modules/whoshere.md) | Shows a "Who Else is here:" line listing other logged-in players who are on the same page (village, forest, inn, etc.) in the same city. |
 
@@ -2455,7 +2455,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Christmas Lottery](modules/xmas_lottery.md) | An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable. **Not planned:** An empty placeholder ("It's a lottery, yeah.") that can leave players stuck in an event. |
 | ❌ | 🔴 | ➖ | [Christmas Ornament Contest](modules/ornament.md) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ➖ | [City Events](modules/cityevents.md) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
-| ❌ | 🟡 | 🚧 | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
+| ❌ | 🟡 | ✅ | [City News](modules/citynews.md) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
 | ❌ | 🔴 | ➖ | [Coffee Shop](modules/coffeeshop.md) | A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. |
 | ❌ | 🔴 | ➖ | [Color World Store](modules/colorworld.md) | A village shop where veteran players can recolour their name and, later, their title, once per dragon kill by default, with a fee that grows with dragon kills. |
 | ❌ | 🔴 | ➖ | [Community Brothel](modules/brothel.md) | An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. |

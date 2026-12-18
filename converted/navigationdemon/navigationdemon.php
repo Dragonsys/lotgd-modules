@@ -15,11 +15,11 @@ require_once('lib/villagenav.php');
 function navigationdemon_getmoduleinfo(){
 	$info = array(
 		"name"=>"Navigation Demon",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/navigationdemon/navigationdemon.zip",
 		"settings"=>array(
 			"Navigation Demon - Settings,title",
 			"price"=>"Price to fix navigation?,int|1500",

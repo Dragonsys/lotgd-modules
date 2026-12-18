@@ -29,11 +29,11 @@ require_once("lib/villagenav.php");
 function stafflist_getmoduleinfo(){
 	$info = array(
 		"name"=>"Staff List",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`\$Red Yates`0<br>Converted by Eric Baugh",
 		"allowanonymous"=>true,
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/stafflist/stafflist.zip",
 		"settings"=>array(
 			"Staff List Settings, title",
 			"biolink"=>"Link staff names to their bios,bool|1",

@@ -1,8 +1,8 @@
 # The Sky
 
-`landsky.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX, with modifications by Lonnyl
+`landsky.php` · **Category:** General · **Version:** 2.0.1 · **Author:** CortalUX, with modifications by Lonnyl
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A decoration: a small window (50 pixels wide) onto a wide sky picture, moved along by the game's time of day, with a label
@@ -14,10 +14,13 @@ bright to make out the moon(s).
 ## Installing on Resurrection
 1. Copy `landsky.php` into the game's `modules/` folder, and the `images/landsky` folder (four PNG files) into the game's
    own `images/` folder. Without `images/landsky/sky.png` the module shows nothing.
-2. Resurrection only installs modules on its bundled list. Add `'landsky'` to `resurrection_bundled_modules()` and
-   `'landsky' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `landsky` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'landsky'` to `resurrection_bundled_modules()` and
+   `'landsky' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -31,6 +34,7 @@ bright to make out the moon(s).
 
 ## Changes from the original
 - Version raised from 1.5 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/landsky/landsky.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - **The picture's markup.** 1.1.2 cut the sky out with a `<div>` and an `<img>` that both carried `style` attributes, and
   the game's Content Security Policy refuses inline style. The same 50 pixel window is now an inline SVG: its view box is

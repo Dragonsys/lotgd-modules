@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function villagenews_getmoduleinfo(){
 	$info = array(
 		"name"=>"Village News",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`#Lonny Luberts, `&modified by Oliver Brendel`ntlschema set at news for better translating`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/villagenews/villagenews.zip",
 		"prefs"=>array(
 			"Village News Module User Preferences,title",
 			"user_villnews"=>"Display Latest News in the Village,bool|1",

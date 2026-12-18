@@ -8,9 +8,9 @@ function tutor_getmoduleinfo(){
 	$info = array(
 		"name"=>"In-game tutor",
 		"author"=>"Booger & Shannon Brown & JT Traub<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/tutor/tutor.zip",
 		"prefs"=>array(
 			"In-Game tutor User Preferences,title",
 			"user_ignore"=>"Turn off the tutor help?,bool|0",

@@ -1,8 +1,8 @@
 # Navigation Demon
 
-`navigationdemon.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
+`navigationdemon.php` · **Category:** General · **Version:** 2.0.1 · **Author:** CortalUX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A self-service way out of a stuck page. When a page of a signed-in player ends with no navigation at all, a "Summon the
@@ -13,10 +13,13 @@ button. Each use is counted in a preference.
 
 ## Installing on Resurrection
 1. Copy `navigationdemon.php` into the game's `modules/` folder, and the `assets/navigationdemon` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'navigationdemon'` to `resurrection_bundled_modules()` and
-   `'navigationdemon' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `navigationdemon` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'navigationdemon'` to `resurrection_bundled_modules()` and
+   `'navigationdemon' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -29,6 +32,7 @@ button. Each use is counted in a preference.
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/navigationdemon/navigationdemon.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - **POST and tokens.** The demon changes the player's state (and the paid one takes gold), which Resurrection only allows
   from a POST with the game's tokens. The footer link and the character panel link are now small forms with a button; a

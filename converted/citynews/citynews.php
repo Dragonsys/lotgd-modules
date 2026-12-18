@@ -8,8 +8,8 @@ function citynews_getmoduleinfo(){
 		"name"=>"City News",
 		"category"=>"Village",
 		"author"=>"`2Robert `7based on`ndying Clan News`0<br>Converted by Eric Baugh",
-		"version"=> "2.0",
-		"download"=>"",
+		"version"=> "2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/citynews/citynews.zip",
 		"settings"=> array(
 			"City News Settings, title",
 			"maxevents"=>"Maximum number of news events to display,range,1,5,1|1",

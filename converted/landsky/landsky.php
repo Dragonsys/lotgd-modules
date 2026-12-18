@@ -4,11 +4,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function landsky_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Sky",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`@CortalUX`&, with modifications by `#Lonnyl`0<br>Converted by Eric Baugh",
 		"category"=>"General",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/landsky/landsky.zip",
 		"settings"=>array(
 			"The Sky - General,title",
 			"moonBlock"=>"Should the Moons module be blocked during the day?,bool|1",
