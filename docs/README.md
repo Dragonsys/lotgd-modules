@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (5)
-- ➖ **Not Started** (1001)
+- 🚧 **Converted - Not Tested** (6)
+- ➖ **Not Started** (1000)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1161,7 +1161,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ➖ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
 | ❌ | 🔴 | ➖ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
 | ❌ | 🟢 | ❌ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
-| ❌ | 🟡 | ➖ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
+| ❌ | 🟡 | 🚧 | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
 | ❌ | 🟡 | ❌ | [External Links v2](modules/extlinks2.md) | Adds a JavaScript drop-down menu bar of up to 20 admin-defined external links, grouped by heading, to every page of the game (including the login page). **Not planned:** Its drop-down menu is inline JavaScript, which Resurrection refuses; `extlinks` gives the same links as plain navs. |
 | ❌ | 🔴 | ➖ | [FAQ for Classic Server](modules/faq_central_server.md) | Example module from the lotgd.net Classic Server that adds a "Customs on this Server" page to the FAQ. |
 | ❌ | 🟡 | ❌ | [FAQ for the Naruto Theme Server](modules/faq_naruto.md) | Two extra FAQ pages written for Shinobi Legends: a server rules ("customs") page and a Naruto-specific FAQ. The text is entirely about that server and would need rewriting for any other game. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its FAQ and rules pages are entirely about that server. |
