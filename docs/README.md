@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (420)
-- 🚧 **Converted - Not Tested** (7)
-- ➖ **Not Started** (999)
+- 🚧 **Converted - Not Tested** (8)
+- ➖ **Not Started** (998)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1183,7 +1183,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [LoGD Store](modules/store.md) | lotgd.net's old merchandise page: a "LoGD Merchandise" link that shows a table of CafePress T-shirts, mugs and similar items. The hardcoded items are lotgd.net's own old CafePress links, so it has little use on another server. |
 | ❌ | 🔴 | ➖ | [LotGD Forum](modules/forum.md) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. |
 | ❌ | 🔴 | ➖ | [Magic Mirror](modules/magicmirror.md) | A small AJAX "chat room" that opens in a popup window from the character stats panel. |
-| ❌ | 🟡 | ➖ | [Map](modules/mapmodule.md) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
+| ❌ | 🟡 | 🚧 | [Map](modules/mapmodule.md) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
 | ❌ | 🔴 | ➖ | [Market Place](modules/marketplace.md) | A German-language cross-server chat area ("Marktplatz von Renais"): several chat rooms whose comments are stored on a central remote server shared by multiple LotGD games. |
 | ❌ | 🔴 | ➖ | [Marriage](modules/marriage.md) | The original CortalUX marriage system: players propose, marry, divorce and (optionally) flirt in a "Loveshack" before they may propose. |
 | ❌ | 🔴 | ➖ | [Messenger Contacts](modules/messengercontacts.md) | Lets players enter AIM, Yahoo, MSN, ICQ and web page contacts in their preferences and shows them as icons or text in their bio. |
