@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (989)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (988)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -135,7 +135,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Disable Commentary](modules/commdisable.md) | A one-switch "mute everyone" for the whole game: comment moderators can turn off posting in all commentary areas for non-staff players. |
 | ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
 | ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
-| ❌ | 🟡 | ➖ | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
+| ❌ | 🟡 | 🚧 | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
 | ❌ | ⚪ | ❌ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟢 | ❌ | [Donation Bar](modules/donationBar.md) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. **Not planned:** Its bar goes into the `{paypal}` footer area, which Resurrection always empties because payments are removed, and it needs the `css` module, which is not planned. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. **Not planned:** A page asking players to donate; the game takes no payment, and contributor points are granted by staff. |
