@@ -1,8 +1,8 @@
 # Mass Companion Healing
 
-`mch.php` · **Category:** Companions · **Version:** 2.0 · **Author:** Iori
+`mch.php` · **Category:** Companions · **Version:** 2.0.1 · **Author:** Iori
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds "Heal all companions" to the mercenary camp, so a player with several injured companions heals them in one step. The camp
@@ -11,10 +11,13 @@ a small page that names the price and has a confirming button; the button heals 
 
 ## Installing on Resurrection
 1. Copy `mch.php` into the game's `modules/` folder. Copy the `assets/mch` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'mch'` to `resurrection_bundled_modules()` and
-   `'mch' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mch` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'mch'` to `resurrection_bundled_modules()` and
+   `'mch' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -26,6 +29,7 @@ a small page that names the price and has a confirming button; the button heals 
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mch/mch.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard. The price is the game's own formula for one companion, `round(ln(level + 1) x (missing hit points + 10) x 1.33)`,
   taken over all the injured companions together. The original used variables it never set (`$hp`, `$inc`, a misspelled nav text), kept the price in a preference the module never declared,
   and took it from the gold when the page was opened, with no check that the player could still pay.

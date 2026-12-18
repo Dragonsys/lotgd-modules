@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function mch_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mass Companion Healing",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Iori<br>Converted by Eric Baugh",
 		"category"=>"Companions",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mch/mch.zip",
 		"settings"=>array(
 			"Mass Companion Healing,title",
 			"all"=>"Is mass healing available everywhere?,bool|1",

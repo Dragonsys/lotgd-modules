@@ -10,10 +10,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pvpnocheat_getmoduleinfo(){
 	$info = array(
 		"name"=>"PvP NoCheat",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Daniel Kalchev<br>Converted by Eric Baugh",
 		"category"=>"PVP",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pvpnocheat/pvpnocheat.zip",
 		"settings"=>array(
 			"PvP No Cheat Settings,title",
 			"sameid"=>"Hide same ID players?,bool|1",

@@ -14,10 +14,10 @@ v1.05 optionally have a percentage as a minimum limit, not only a hard number.
 function pvpbalance_getmoduleinfo(){
 	$info = array(
 		"name"=>"PvP Balancing based on DKs",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0, idea from XChrisX`0<br>Converted by Eric Baugh",
 		"category"=>"PVP",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pvpbalance/pvpbalance.zip",
 		 "settings"=>array(
 							"PvP Balance - Preferences,title",
 							"adjustment"=>"1. Attacked Player can be how many Dks lower than attacker,floatrange,1,100,1|5",

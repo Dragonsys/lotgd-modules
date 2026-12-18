@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function adminpvp_getmoduleinfo(){
 	$info = array(
 		"name"=>"Admin PvP Immunity",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"PVP",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/adminpvp/adminpvp.zip",
 		 "settings"=>array(
 					"PvP Admin Immunity - Preferences,title",
 					"who"=>"Account IDs of the protected admins (separated by commas),text|",

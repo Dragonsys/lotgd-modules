@@ -8,9 +8,9 @@ function autoresurrection_getmoduleinfo(){
 	$info = array(
 		"name"=>"AutoResurrection",
 		"author"=>"Damien<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/autoresurrection/autoresurrection.zip",
 		"settings"=>array(
 			"Resurrection settings,title",
 			"deadtime_nodks"=>"How many days a player has to be dead until automatic resurrection (DKs=0),range,1,30,1|4",

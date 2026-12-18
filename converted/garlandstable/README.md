@@ -1,8 +1,8 @@
 # Garland's Stables
 
-`garlandstable.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`garlandstable.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds Garland's Stables to the village you choose. Garland sells an ostrich egg as a mount. Over many game days the egg
@@ -12,10 +12,13 @@ the five ostrich mounts to the game, switched off, so the normal stables do not 
 
 ## Installing on Resurrection
 1. Copy `garlandstable.php` into the game's `modules/` folder. Copy the `assets/garlandstable` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'garlandstable'` to `resurrection_bundled_modules()` and
-   `'garlandstable' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `garlandstable` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'garlandstable'` to `resurrection_bundled_modules()` and
+   `'garlandstable' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -35,6 +38,7 @@ Player preferences, kept by the module: `eggage` (days of age of the egg or ostr
 
 ## Changes from the original
 - Version raised from 2.12 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/garlandstable/garlandstable.zip>). Nothing else changed from the tested 3.0.
 - The original kept its pages in a `modules/lib/garlandstable*.php` support folder started by `<?`. Everything is now in the one module file, so there is no support folder to copy.
 - The installer used `mysql_query()`, which PHP 8 does not have, so the mounts were never made. It now looks each mount up by name with a bound query and adds the missing ones
   (so installing again or upgrading never makes a second set), and stores their ids in the settings.

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function garlandstable_getmoduleinfo(){
 	$info = array(
 		"name"=>"Garland's Stables",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/garlandstable/garlandstable.zip",
 		"prefs"=>array(
 			"Garland's Stables Module User Preferences,title",
 			"garlandstable"=>"Admin/Moderator Access,bool|0",

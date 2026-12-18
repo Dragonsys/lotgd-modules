@@ -1,8 +1,8 @@
 # AutoResurrection
 
-`autoresurrection.php` · **Category:** General · **Version:** 2.0 · **Author:** Damien
+`autoresurrection.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Damien
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Marks dead characters as alive again after a number of real-time days, whether or not the player signs in, so they come
@@ -13,10 +13,13 @@ in the book of the living." to the news. A player's own new day clears the recor
 
 ## Installing on Resurrection
 1. Copy `autoresurrection.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'autoresurrection'` to `resurrection_bundled_modules()` and
-   `'autoresurrection' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `autoresurrection` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'autoresurrection'` to `resurrection_bundled_modules()` and
+   `'autoresurrection' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -28,6 +31,7 @@ Player preferences, kept by the module: `deadflag` (has died), `timeofdead` (the
 
 ## Changes from the original
 - Version raised from 1.3 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/autoresurrection/autoresurrection.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard.
 - The PvP victim is taken from the `battle-victory` hook's own arguments (`type` is `pvp`, `acctid` is the loser). The original read the
   global `$badguy`, which the game's PvP code does not set for this hook.

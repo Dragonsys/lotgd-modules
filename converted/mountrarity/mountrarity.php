@@ -28,10 +28,10 @@ Flipped the available/unavailable pref for more sensible boolean operating.
 function mountrarity_getmoduleinfo(){
 	$info=array(
 		"name"=>"Mount Rarity",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"`\$Red Yates`0<br>Converted by Eric Baugh",
 		"category"=>"Mounts",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/mountrarity/mountrarity.zip",
 		"settings"=>array(
 			"Mount Rarity settings,title",
 			"showout"=>"Show missing mounts list,bool|0",

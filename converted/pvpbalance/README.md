@@ -1,8 +1,8 @@
 # PvP Balancing based on DKs
 
-`pvpbalance.php` · **Category:** PVP · **Version:** 2.0 · **Author:** Oliver Brendel, idea from XChrisX
+`pvpbalance.php` · **Category:** PVP · **Version:** 2.0.1 · **Author:** Oliver Brendel, idea from XChrisX
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Keeps veterans from attacking much newer players, and optionally the other way round, by comparing dragon kills. A target
@@ -11,10 +11,13 @@ outside the allowed range is left off the PvP list, and a line names the ones sl
 
 ## Installing on Resurrection
 1. Copy `pvpbalance.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'pvpbalance'` to `resurrection_bundled_modules()` and
-   `'pvpbalance' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pvpbalance` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'pvpbalance'` to `resurrection_bundled_modules()` and
+   `'pvpbalance' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -30,6 +33,7 @@ outside the allowed range is left off the PvP list, and a line names the ones sl
 
 ## Changes from the original
 - Version raised from 1.04 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pvpbalance/pvpbalance.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; replaced `each()` (removed in PHP 8) with `foreach`.
 - The module also answers the game's `pvpadjust` hook, which the game asks when an attack starts. A target who is out of
   range is refused even from a PvP page or form made earlier (or after the attacker's dragon kills changed), and nothing is changed.
