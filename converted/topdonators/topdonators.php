@@ -3,7 +3,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function topdonators_getmoduleinfo(){
 	$info = array(
 		"name"=>"Top Donators",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`#Lonny Luberts`0<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/topdonators/topdonators.zip",
@@ -19,6 +19,7 @@ function topdonators_install(){
 		output("`4Updating Top Donators Module.`n");
 	}
 	module_addhook("footer-hof");
+	module_addhook("scene");
 	return true;
 }
 
@@ -30,6 +31,12 @@ function topdonators_uninstall(){
 function topdonators_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'topdonators') {
+			$args['file'] = 'assets/topdonators/scene.webp';
+			$args['alt'] = translate_inline("Hall of Fame: Top Donators");
+		}
+		break;
 	case "footer-hof":
 		addnav("Donators");
 		addnav("Top Donators","runmodule.php?module=topdonators");

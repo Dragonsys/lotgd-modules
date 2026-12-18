@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function icecastle_getmoduleinfo(){
     $info = array(
         "name"=>"The Ice Castle",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/icecastle/icecastle.zip",
@@ -31,6 +31,7 @@ function icecastle_install(){
 	module_addhook("changesetting");
 	module_addhook("newday");
 	module_addhook("village");
+	module_addhook("scene");
     return true;
 }
 
@@ -41,6 +42,12 @@ function icecastle_uninstall(){
 function icecastle_dohook($hookname,$args){
     global $session;
     switch($hookname){
+   	case "scene":
+   		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'icecastle') {
+   			$args['file'] = 'assets/icecastle/scene.webp';
+   			$args['alt'] = translate_inline("Village: The Ice Castle");
+   		}
+   		break;
    	case "newday":
 		set_module_pref("scaretoday",0,"icecastle");
 		break;

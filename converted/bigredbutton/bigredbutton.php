@@ -7,7 +7,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bigredbutton_getmoduleinfo(){
 	$info = array(
 		"name"=>"Big Red Button",
-		"version"=>"1.0.1",
+		"version"=>"1.1.0",
 		"author"=>"dying<br>Converted by Eric Baugh",
 		"category"=>"Joke",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bigredbutton/bigredbutton.zip"
@@ -21,6 +21,7 @@ function bigredbutton_install(){
 	// have to hit one of these hooks in order to do anything constructive
 	module_addhook("village");
 	module_addhook("forest");
+	module_addhook("scene");
 	return true;
 }
 
@@ -30,6 +31,12 @@ function bigredbutton_uninstall(){
 
 function bigredbutton_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'bigredbutton') {
+			$args['file'] = 'assets/bigredbutton/scene.webp';
+			$args['alt'] = translate_inline("Village: Big Red Button");
+		}
+		break;
 	case "village":
 	case "forest":
 		output("`b`c`%OMGWTFBBQ, its teh `@GREEN DRAGON!!I1li`c`b");

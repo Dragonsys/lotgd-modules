@@ -5,7 +5,7 @@ function yggdrasil_getmoduleinfo(){
 	$info = array(
 		"name"=>"Yggdrasil - The Tree Of Life",
 		"author"=>"`6Chris Vorndran,(Ramius Crystals) `%K`1alisiin `6Modifications`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Valhalla Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/yggdrasil/yggdrasil.zip",
 		"description"=>"Gem Dump. Gem is traded for favor.",
@@ -29,6 +29,7 @@ function yggdrasil_install(){
 	module_addhook("newday");
 	module_addhook("village");
 	module_addhook("changesetting");
+	module_addhook("scene");
 	return true;
 }
 function yggdrasil_uninstall(){
@@ -37,6 +38,12 @@ function yggdrasil_uninstall(){
 function yggdrasil_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'yggdrasil') {
+				$args['file'] = 'assets/yggdrasil/scene.webp';
+				$args['alt'] = translate_inline("Otherworld: Yggdrasil - The Tree Of Life");
+			}
+			break;
 		case "village":
 			if ($session['user']['location'] == get_module_setting("where","yggdrasil")){
 				tlschema($args['schemas']['marketnav'] ?? 'village');

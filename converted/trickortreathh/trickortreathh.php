@@ -4,7 +4,7 @@ function trickortreathh_getmoduleinfo(){
 	$info = array(
 			"name" => "Trick or Treat - Haunted House",
 			"author" => "`b`&Ka`6laza`&ar`b Incorporated, Edited, and Cloned by KainStrider`0<br>Converted by Eric Baugh",
-			"version" => "2.0.1",
+			"version" => "2.1.0",
 			"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trickortreathh/trickortreathh.zip",
 			"category" => "Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
@@ -36,6 +36,7 @@ function trickortreathh_getmoduleinfo(){
 function trickortreathh_install(){
 	module_addhook("newday");
 	module_addhook("battle-victory");
+	module_addhook("scene");
 	return true;
 }
 function trickortreathh_uninstall(){
@@ -46,6 +47,12 @@ function trickortreathh_dohook($hookname,$args){
 	$op=httpget('op');
 	$u=&$session['user'];
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'trickortreathh') {
+				$args['file'] = 'assets/trickortreathh/scene.webp';
+				$args['alt'] = translate_inline("Haunted House: Trick or Treat");
+			}
+			break;
 		case "newday":
 			set_module_pref("knocks",0);
 			break;

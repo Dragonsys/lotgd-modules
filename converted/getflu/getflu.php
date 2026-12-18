@@ -21,7 +21,7 @@ function getflu_getmoduleinfo()
 	$info = array(
 		"name"=>"Get Flu",
 		"description"=>"Catch the flu in the forest which then can get passed on to clan members. Negative buff that lasts several newdays.",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"MR Zone, modified by MarcTheSlayer.<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/getflu/getflu.zip",
@@ -58,6 +58,7 @@ function getflu_install()
 	module_addhook('pvpwin');
 	module_addhook('pvploss');
 	module_addhook('footer-hof');
+	module_addhook("scene");
 	return TRUE;
 }
 
@@ -87,6 +88,12 @@ function getflu_dohook($hookname,$args)
 
 	switch($hookname)
 	{
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'getflu') {
+				$args['file'] = 'assets/getflu/scene.webp';
+				$args['alt'] = translate_inline("Hall of Fame: Get Flu");
+			}
+			break;
 		case 'newday':
 			$hasflu = (int)get_module_pref('hasflu','getflu');
 			$fludays = (int)get_module_pref('fludays','getflu');

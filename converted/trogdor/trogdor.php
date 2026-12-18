@@ -5,7 +5,7 @@ function trogdor_getmoduleinfo(){
 	$info = array(
 		"name"=>"Trogdor the Burninator",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trogdor/trogdor.zip",
 		"prefs"=>array(
@@ -18,6 +18,7 @@ function trogdor_getmoduleinfo(){
 function trogdor_install(){
 	module_addeventhook("forest","return 100;");
 	module_addhook("footer-hof");
+	module_addhook("scene");
 	return true;
 }
 function trogdor_uninstall(){
@@ -26,6 +27,12 @@ function trogdor_uninstall(){
 function trogdor_dohook($hookname,$args){
 	global $session;
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'trogdor') {
+				$args['file'] = 'assets/trogdor/scene.webp';
+				$args['alt'] = translate_inline("Hall of Fame: Trogdor the Burninator");
+			}
+			break;
 		case "footer-hof":
 			addnav("Warrior Rankings");
 			addnav("BURNiNATiON Ranks","runmodule.php?module=trogdor&op=hof");

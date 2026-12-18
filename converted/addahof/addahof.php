@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function addahof_getmoduleinfo(){
 	$info = array(
 		"name"=>"Add-A-HoF",
-		"version"=>"4.0.1",
+		"version"=>"4.1.0",
 		"author"=>"DaveS<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/addahof/addahof.zip",
@@ -60,6 +60,7 @@ function addahof_getmoduleinfo(){
 }
 function addahof_install(){
 	module_addhook("footer-hof");
+	module_addhook("scene");
 	return true;
 }
 function addahof_uninstall(){
@@ -89,6 +90,12 @@ function addahof_slot($type){
 function addahof_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'addahof') {
+				$args['file'] = 'assets/addahof/scene.webp';
+				$args['alt'] = translate_inline("Hall of Fame: Add-A-HoF");
+			}
+			break;
 		case "footer-hof":
 			addnav("Warrior Rankings");
 			for ($i=0;$i<=7;$i++) {
