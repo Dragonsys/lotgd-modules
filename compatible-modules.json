@@ -988,6 +988,15 @@
     ],
     "clinic": [
       {
+        "version": "1.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/clinic.php": "6ec7504baa54d1cb50402172276c7e3052ecf045bb440971b1f209c520ae28c8",
+          "modules/clinic/clinic.php": "102287a9116a6d189960ac72c6b65295cc40dbf830a90dc6e77a3d45c3f15978"
+        }
+      },
+      {
         "version": "1.0.1",
         "commit": "63c92d775c6114038cf0a4a17891139f0f0388aa",
         "min_game": "1.5.0",
@@ -1258,6 +1267,14 @@
       }
     ],
     "darkalley": [
+      {
+        "version": "2.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/darkalley.php": "883844d55580feee6da7006a8873aaf21243f98011e1b0d19b0bcd008d332ff1"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "0a7aa05296bf1b4f0b149713686ae23d90152159",
@@ -3969,6 +3986,14 @@
     ],
     "mayor": [
       {
+        "version": "2.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mayor.php": "aa6ec585692164107b3c59e888a6e4c2fd4c12829c0745b82047f2ca44158549"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "0a7aa05296bf1b4f0b149713686ae23d90152159",
         "min_game": "1.5.0",
@@ -3978,6 +4003,14 @@
       }
     ],
     "mephisto": [
+      {
+        "version": "2.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mephisto.php": "391812ba8df93f7285ac8cdeb93d085982d7ffac1d3bc390b951fd93b88b29c7"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
@@ -4664,6 +4697,15 @@
     ],
     "pqcasino": [
       {
+        "version": "3.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/pqcasino.php": "f5756144c0bd26da603e4c2e9a4e38bd5d9eec0e04c0eb3eff4154797000a5d8",
+          "modules/pqcasino.php": "710b59850c237aa79423957d675b1d261d08e6e8363cf68d64ed1e39d1f8c9a3"
+        }
+      },
+      {
         "version": "3.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -4789,6 +4831,14 @@
     ],
     "quizgame1": [
       {
+        "version": "4.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/quizgame1.php": "35ae30ebb0738c794597844c45568454a99dad84da841363340c13edd10cec47"
+        }
+      },
+      {
         "version": "4.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
         "min_game": "1.5.0",
@@ -4798,6 +4848,14 @@
       }
     ],
     "quizload": [
+      {
+        "version": "4.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/quizload.php": "8a38cbf5c4c5050287b496e0d02afb3904afd4e5bf054edd66fd1f38d01e06be"
+        }
+      },
       {
         "version": "4.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
@@ -5084,6 +5142,14 @@
       }
     ],
     "robertconf": [
+      {
+        "version": "2.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/robertconf.php": "42476e138a97ca21c078e0d57d684d463236bd42f28a96c34be1154797578277"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "63c92d775c6114038cf0a4a17891139f0f0388aa",
@@ -5693,6 +5759,14 @@
     ],
     "strategyhut": [
       {
+        "version": "2.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/strategyhut.php": "e90f4679a4d82b60d10868c7138e217f54455044edc4e3e6dac741a4600aa7aa"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
         "min_game": "1.5.0",
@@ -6118,6 +6192,14 @@
       }
     ],
     "trading": [
+      {
+        "version": "3.1.0",
+        "commit": "1f40375f9e9472500a4c5ddc04edd00db9c32a23",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/trading.php": "dd66c29e9207e906ac4437985c42a0241f82271488cf23f9db80f5ec4ee77bf8"
+        }
+      },
       {
         "version": "3.0.1",
         "commit": "5226ed5bccf30b1850696c6b8bd2b4bbba3ed344",
