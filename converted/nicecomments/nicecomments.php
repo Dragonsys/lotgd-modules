@@ -7,8 +7,8 @@ function nicecomments_getmoduleinfo(){
 	$info = array(
 		"name"=>"Nice Comments Comment Sanitizer",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
-		"download"=>"",
-		"version"=>"2.0",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/nicecomments/nicecomments.zip",
+		"version"=>"2.0.1",
 		"category"=>"Commentary",
 		"settings"=>array(
 			"do_emotes"=>"Perform common emote replacements (such as hehe => /me chuckles),bool|1",

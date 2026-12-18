@@ -11,10 +11,10 @@ function poke_getmoduleinfo()
 	$info = array(
 		"name" => "Poke",
 		"author" => "`QJosh Elwell`0 - `i`&S`7anctum`i `@from an idea by `#Eragonlive.com`0<br>Converted by Eric Baugh",
-		"version" => "1.0",
+		"version" => "1.0.1",
 		"category" => "General",
 		"description" => "Poke Players, will send mail saying You've Been Poked",
-		"download" => "",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/poke/poke.zip",
 		"settings"=>array(
 			"Poking Settings,title",
 				"maxpokes"=>"Max Pokes a Day,int,0,50|5",

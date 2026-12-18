@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (9)
+- ✅ **Converted** (459)
+- 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (967)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
@@ -460,7 +460,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Clan Christmas Trees](modules/clantrees.md) | A seasonal clan event: clans buy a Christmas tree for their hall and members decorate it with turns, gold and gems. |
 | ❌ | 🔴 | ➖ | [Clan Colliseum](modules/colliseum.md) | A turn-based clan cooperative fight: officers register a battle, 3–10 clan members sign up, and they take turns (one hit each, passed along by mail) against a huge arena monster. |
 | ❌ | 🔴 | ➖ | [Clan Forge](modules/clanforge.md) | Clan members can forge custom-named weapons and armour for gems, equip them or put them in a clan shop for other members to buy, and compete in forge-level Hall of Fame lists. |
-| ❌ | 🟡 | 🚧 | [Clan Log (Who Did What)](modules/clanlog.md) | Keeps a per-clan log of rank changes and removals, viewable by clan leaders, who can also add notes. |
+| ❌ | 🟡 | ✅ | [Clan Log (Who Did What)](modules/clanlog.md) | Keeps a per-clan log of rank changes and removals, viewable by clan leaders, who can also add notes. |
 | ❌ | 🔴 | ➖ | [Clan Mail](modules/clanmail.md) | Lets a clan leader send one mail to every clan member for a gold fee. |
 | ❌ | 🔴 | ➖ | [Clan Member Cap](modules/clanmembercap.md) | Puts a ceiling on how many players a clan can hold. |
 | ❌ | 🔴 | ➖ | [Clan Moderation](modules/clanmoderate.md) | Lets clan leaders (and officers, if Clan Options allows) delete comments from their own clan hall chat, using a copy of the core moderation screen. |
@@ -479,8 +479,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Clan War Vault](modules/clanwarvault.md) | A clan gold pool for the Clan Pyramid game: members donate gold, and the leader (or officers, if allowed) spend it on clan attack and defense points, which Clan Pyramid uses for wall-breaking and wall strength. |
 | ❌ | 🟡 | ➖ | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
 | ❌ | 🔴 | ➖ | [Clans HoF](modules/clanhof.md) | Hall of Fame pages for the Clan Pyramid module: clan points per clan, pyramid kills per player and clan points earned per player, both server-wide and for the player's own clan. |
-| ❌ | 🟡 | 🚧 | [Dragon kill requirement for guild leaders](modules/dkreq4gldldrs.md) | Prevents players with too few dragon kills from founding a new clan. |
-| ❌ | 🟡 | 🚧 | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
+| ❌ | 🟡 | ✅ | [Dragon kill requirement for guild leaders](modules/dkreq4gldldrs.md) | Prevents players with too few dragon kills from founding a new clan. |
+| ❌ | 🟡 | ✅ | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
 | ❌ | 🔴 | ➖ | [Upgrade Pyramids](modules/pyramidupgrade.md) | A one-time database migration for upgrading an older Clan Pyramid install, moving clan kill/point data to the separate Clan HoF module and deleting obsolete data. |
 | ❌ | 🔴 | ➖ | [Vault Guardian](modules/vaultguardian.md) | Lets players break into other clans' vaults (from the clanvault module) to steal gold and gems, and lets clan leaders hire a demon guardian from a sorcerer to protect their own vault. |
 | ❌ | 🔴 | ➖ | [Vessa's Clan Gem Shop](modules/vessaclan.md) | A clan-hall version of Vessa's gem exchange. |
@@ -520,10 +520,10 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Call for Moderator](modules/callformod.md) | Adds a "Call for moderator" link to every commentary box. |
 | ❌ | 🔴 | ➖ | [GM Comments for Players](modules/gm_rp_talk.md) | Lets players use "game master" style comments in role-play fight chat sections. It only works with Shinobi Legends' modified commentary code, which fires the `gmcommentarea` hook. |
-| ❌ | 🟡 | 🚧 | [Hide Meaningless Appo Codes](modules/meaninglesscode.md) | Strips backtick ("appo") formatting codes from commentary posts when they don't mean anything, so stray codes don't clutter chat. |
+| ❌ | 🟡 | ✅ | [Hide Meaningless Appo Codes](modules/meaninglesscode.md) | Strips backtick ("appo") formatting codes from commentary posts when they don't mean anything, so stray codes don't clutter chat. |
 | ❌ | 🔴 | ➖ | [Mail Downloader 1.1.1nb](modules/commentary_download.md) | Adds a "Grab commentlines as PDF" form under commentary areas so players can download the last 100–1000 lines of a chat area as a PDF. Despite the name, it exports commentary, not mail. It has a serious SQL injection and lets any player read any commentary section. |
-| ❌ | 🟡 | 🚧 | [Nice Comments Comment Sanitizer](modules/nicecomments.md) | Rewrites chat shorthand and shouting in commentary into more in-character text (for example "lol" becomes an emote, "u" becomes "you", ALL CAPS gets lowered). |
-| ❌ | 🟡 | 🚧 | [Online Chat Icon](modules/onlinechaticon.md) | Puts a small status icon in front of every commentary line showing whether the poster is offline, online elsewhere, or online in the same chat area. |
+| ❌ | 🟡 | ✅ | [Nice Comments Comment Sanitizer](modules/nicecomments.md) | Rewrites chat shorthand and shouting in commentary into more in-character text (for example "lol" becomes an emote, "u" becomes "you", ALL CAPS gets lowered). |
+| ❌ | 🟡 | ✅ | [Online Chat Icon](modules/onlinechaticon.md) | Puts a small status icon in front of every commentary line showing whether the poster is offline, online elsewhere, or online in the same chat area. |
 | ❌ | 🔴 | ➖ | [Sectioned Chats](modules/sectionedchats.md) | Splits the village, superuser grotto and clan chats into two tabs each: a roleplay chat and an out-of-character (OOC) chat. A tab turns blue when it has unread posts. |
 
 ## Companions
@@ -1151,7 +1151,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Creature Targets](modules/creaturetargets.md) | Lets admins give a creature up to six "hit areas" (such as a head or a battery) that the player can aim for in combat, each with its own hit points. **Incompatible:** Resurrection's combat refuses its extra enemy fields and its AI script, so the fight would stop. |
 | ❌ | 🔴 | ➖ | [Credits](modules/credits.md) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. |
 | ❌ | 🟢 | ✅ | [Date Display on Index](modules/timeindex.md) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. |
-| ❌ | 🟡 | 🚧 | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
+| ❌ | 🟡 | ✅ | [Default Commentary Color Selection](modules/defaultcolor.md) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
 | ❌ | 🔴 | ➖ | [Disaster Strikes](modules/disaster.md) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. |
 | ❌ | 🟢 | ✅ | [DK DonationPoints](modules/dpafterdk.md) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
 | ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) | Hands out free donation points: a few every new day and more for each dragon kill. |
@@ -1206,7 +1206,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Newbie Turns](modules/newbieturns.md) | Gives players extra forest turns during their first days (since the last dragon kill), tapering off each day. |
 | ❌ | 🔴 | ➖ | [NPC Chat](modules/npcchat.md) | Adds chat commands that let players speak or emote as their squire (Dycedarg's Academy), their pet (Pet Shop), or any named NPC. Generic NPC speech is off by default. |
 | ❌ | 🟡 | ✅ | [Oneliners](modules/oneline.md) | Shows a random joke one-liner on the login (index) page. |
-| ❌ | 🟡 | 🚧 | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
+| ❌ | 🟡 | ✅ | [Poke](modules/poke.md) | Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. |
 | ❌ | 🔴 | ➖ | [Privacy Policy](modules/privacy.md) | Adds a "Privacy Policy" popup linked from the login page, the About page and the character creation form. The text is the original lotgd.net / logd.dragoncat.net policy, so any other server must rewrite it before using the module. |
 | ❌ | 🟡 | ❌ | [Prize Mount](modules/prizemount.md) | Rewards donations with temporary use of a special mount: each $5 donated gives a number of game days with the prize mount, after which the player's old mount comes back. **Not planned:** Rewards real-money donations in $5 steps; the game takes no payment. |
 | ❌ | 🔴 | ➖ | [Rainy Weather Addon](modules/rainyweather.md) | Adds a falling-rain JavaScript animation to every village page. |
@@ -1225,7 +1225,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Taxation System](modules/taxation.md) | Taxes players' bank balances on each new day (tax-free allowance, low and high bands, optional "redistribution" cap) and adds a forest event at the tax office where players can steal gold, read the tax rules, or be caught for tax avoidance. |
 | ❌ | 🟡 | ❌ | [Template Module](modules/TemplateModule.md) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. **Not planned:** A developer template that is not a working module and does not even load (syntax error). |
 | ❌ | 🔴 | ➖ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
-| ❌ | 🟡 | 🚧 | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
+| ❌ | 🟡 | ✅ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
 | ❌ | 🔴 | ➖ | [The Mystic's Den](modules/mysticden.md) | A hidden shop for Mystical Powers users. |
 | ❌ | 🟡 | ✅ | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
 | ❌ | 🟡 | ✅ | [Time Played Counter](modules/timeplayed.md) | Estimates how long each character has been played and shows it on their bio. |

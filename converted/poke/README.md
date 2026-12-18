@@ -1,8 +1,8 @@
 # Poke
 
-`poke.php` · **Category:** General · **Version:** 1.0 · **Author:** Josh Elwell - Sanctum, from an idea by Eragonlive.com
+`poke.php` · **Category:** General · **Version:** 1.0.1 · **Author:** Josh Elwell - Sanctum, from an idea by Eragonlive.com
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds a "Poke User" link to other players' bios. It opens a page that asks "Do you want to poke ...?"; confirming sends the
@@ -11,10 +11,13 @@ again while they are among the last ones poked, and the bio can show how many ti
 
 ## Installing on Resurrection
 1. Copy `poke.php` into the game's `modules/` folder. Copy the `assets/poke` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'poke'` to `resurrection_bundled_modules()` and
-   `'poke' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `poke` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'poke'` to `resurrection_bundled_modules()` and
+   `'poke' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -26,6 +29,7 @@ Player preferences, kept by the module: `poked` (pokes made today), `pokinghisto
 
 ## Changes from the original
 - Version raised from 0.10 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/poke/poke.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard and removed the closing `?>`.
 - The poke is a POST form with the game's tokens; opening the link only shows the question. A form sent twice or made by hand
   is refused, and the checks are made again inside the one transaction that sends the mail and updates the counts.

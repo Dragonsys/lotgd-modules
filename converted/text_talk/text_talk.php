@@ -15,11 +15,11 @@ History Log:
 function text_talk_getmoduleinfo() {
 	$info = array(
 		"name"=>"Text Transformation",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"vertxtloc"=>"http://dragonprime.net/users/CortalUX/",
 		"author"=>"`@CortalUX`0<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/text_talk/text_talk.zip",
 		"prefs"=>array(
 			"Text Transformation,title",
 			"user_type"=>"How do you want your commentary to appear?,enum,0,Don't change it!,1,Elflike,2,Trollike|0",

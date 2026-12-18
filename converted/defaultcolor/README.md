@@ -1,8 +1,8 @@
 # Default Commentary Color Selection
 
-`defaultcolor.php` · **Category:** General · **Version:** 2.0 · **Author:** Joshua Ecklund
+`defaultcolor.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Joshua Ecklund
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets each player choose a default colour for their chat lines and another for their emotes. The colour code is put in front
@@ -10,10 +10,13 @@ of every line they post (after the colon, `::` or `/me` for an emote), so they d
 
 ## Installing on Resurrection
 1. Copy `defaultcolor.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'defaultcolor'` to `resurrection_bundled_modules()` and
-   `'defaultcolor' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `defaultcolor` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'defaultcolor'` to `resurrection_bundled_modules()` and
+   `'defaultcolor' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 Player preferences (on the Preferences page):
@@ -25,6 +28,7 @@ Player preferences (on the Preferences page):
 
 ## Changes from the original
 - Version raised from 1.11 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/defaultcolor/defaultcolor.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - `$string{$i}` curly-brace string offsets (removed in PHP 8) are gone.
 - The two preferences were untyped; they are `string,12|`. A stored value is used only when it is one to six codes, each a grave

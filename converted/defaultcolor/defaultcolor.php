@@ -30,10 +30,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function defaultcolor_getmoduleinfo() {
 	$info = array(
 		"name"=>"Default Commentary Color Selection",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Joshua Ecklund<br>Converted by Eric Baugh",
 		"category"=>"General",
-                "download"=>"",
+                "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/defaultcolor/defaultcolor.zip",
 		"prefs"=>array(
 			"Default Commentary Color Preferences,title",
                         "user_color"=>"Default color code to use for commentary,string,12|",

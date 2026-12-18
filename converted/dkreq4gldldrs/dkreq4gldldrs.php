@@ -3,11 +3,11 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function dkreq4gldldrs_getmoduleinfo(){
 	$info = array(
 		"name" => "Dragon kill requirement for guild leaders",
-		"version" => "2.0",
+		"version" => "2.0.1",
 		"vertxtloc"=>"http://www.legendofsix.com/",
 		"author" => "Sixf00t4<br>Converted by Eric Baugh",
 		"category" => "Clan",
-		"download" => "",
+		"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dkreq4gldldrs/dkreq4gldldrs.zip",
 
 		"settings"=>array(
 			"Dragon Kill for Guild Creation Settings,title",

@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function meaninglesscode_getmoduleinfo() {
 	$info = array(
 		"name"=>"Hide Meaningless Appo Codes",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"author"=>"dying<br>Converted by Eric Baugh",
 		"category"=>"Commentary",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/meaninglesscode/meaninglesscode.zip",
 		"description"=>"Hides any apostrophe codes which aren't valid.",
 		"settings"=>array(
 			"Hide Meaningless Appo Code Settings, title",

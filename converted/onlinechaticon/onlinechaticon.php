@@ -11,10 +11,10 @@ function onlinechaticon_getmoduleinfo()
 	$info = array(
 		"name"=>"Online Chat Icon",
 		"description"=>"Display online/offline icons for commentary posters.",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"`@MarcTheSlayer`2, idea (and images) from CavemanJoe`0<br>Converted by Eric Baugh",
 		"category"=>"Commentary",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/onlinechaticon/onlinechaticon.zip",
 		"settings"=>array(
 			"README,title",
 			"The 4 status icons must be in the game's images/icons/onlinestatus/ folder (see the module's README).,note",

@@ -1,8 +1,8 @@
 # Nice Comments Comment Sanitizer
 
-`nicecomments.php` · **Category:** Commentary · **Version:** 2.0 · **Author:** Eric Stevens
+`nicecomments.php` · **Category:** Commentary · **Version:** 2.0.1 · **Author:** Eric Stevens
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Rewrites chat lines as they are posted. Short chat words become emotes or full words ("hehe" alone becomes "/me chuckles.",
@@ -11,10 +11,13 @@ lowered, keeping the first letter of each word. Each of the three groups can be 
 
 ## Installing on Resurrection
 1. Copy `nicecomments.php` and the `nicecomments/` folder (it holds `dohook.php`) into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'nicecomments'` to `resurrection_bundled_modules()` and
-   `'nicecomments' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `nicecomments` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'nicecomments'` to `resurrection_bundled_modules()` and
+   `'nicecomments' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -25,6 +28,7 @@ lowered, keeping the first letter of each word. Each of the three groups can be 
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/nicecomments/nicecomments.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard to `nicecomments.php` and to `nicecomments/dohook.php`, and removed the closing `?>`.
 - The `/e` modifier of `preg_replace` (removed in PHP 7) is replaced by `preg_replace_callback`; the replacement text is
   escaped, so a dollar sign or a backslash in the replacement cannot be read as a back-reference. A pattern that cannot run leaves the text as it was.

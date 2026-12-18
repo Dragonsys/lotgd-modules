@@ -6,8 +6,8 @@ function inclandesc_getmoduleinfo(){
 		"name"=>"Internal Clan Description",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Clan",
-		"version"=>"2.0",
-		"download"=>"",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/inclandesc/inclandesc.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows a clan to set an internal description for their clan, only viewable by their clan.",
 		"prefs-clans"=>array(

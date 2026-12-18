@@ -1,8 +1,8 @@
 # Online Chat Icon
 
-`onlinechaticon.php` · **Category:** Commentary · **Version:** 1.0.0 · **Author:** MarcTheSlayer, idea (and images) from CavemanJoe
+`onlinechaticon.php` · **Category:** Commentary · **Version:** 1.0.1 · **Author:** MarcTheSlayer, idea (and images) from CavemanJoe
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Puts a small status icon in front of every chat line showing whether the poster is online. "Nearby" is for the poster who is
@@ -11,10 +11,13 @@ else; lines with no player (the game master's `/game` lines) get a blank icon so
 
 ## Installing on Resurrection
 1. Copy `onlinechaticon.php` into the game's `modules/` folder. Copy the four pictures in the `images/icons/onlinestatus` folder into the game's `images/icons/onlinestatus/` folder (create it).
-2. Resurrection only installs modules on its bundled list. Add `'onlinechaticon'` to `resurrection_bundled_modules()` and
-   `'onlinechaticon' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `onlinechaticon` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'onlinechaticon'` to `resurrection_bundled_modules()` and
+   `'onlinechaticon' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None. The settings page shows a note about the four icon files. The module keeps one preference per player, the chat area
@@ -22,6 +25,7 @@ they last viewed (`section`, shown only), which it sets itself.
 
 ## Changes from the original
 - Version raised from 0.0.3 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/onlinechaticon/onlinechaticon.zip>). Nothing else changed from the tested 1.0.0.
 - Added the entry guard and removed the closing `?>`.
 - The note in the settings had colour codes and commas that the settings page does not allow; the text is rewritten.
 - The preference was a text field that players could edit; it is now shown only.

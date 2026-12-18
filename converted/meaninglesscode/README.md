@@ -1,8 +1,8 @@
 # Hide Meaningless Appo Codes
 
-`meaninglesscode.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** dying
+`meaninglesscode.php` · **Category:** Commentary · **Version:** 1.0.1 · **Author:** dying
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Takes stray colour-code pairs out of chat lines when they are posted. A grave accent followed by a character that is not a
@@ -11,10 +11,13 @@ only the colour codes and the grave accent itself.
 
 ## Installing on Resurrection
 1. Copy `meaninglesscode.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'meaninglesscode'` to `resurrection_bundled_modules()` and
-   `'meaninglesscode' => '1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `meaninglesscode` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'meaninglesscode'` to `resurrection_bundled_modules()` and
+   `'meaninglesscode' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -23,6 +26,7 @@ only the colour codes and the grave accent itself.
 
 ## Changes from the original
 - Version raised from 0.1 to 1.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/meaninglesscode/meaninglesscode.zip>). Nothing else changed from the tested 1.0.
 - Added the entry guard and removed the closing `?>`.
 - `$string{$i}` (curly-brace string offsets, removed in PHP 8) is gone. A single pattern now walks the line: a grave accent
   and the character after it stay when the pair is a code; otherwise both go. A grave accent at the very end, or before a
