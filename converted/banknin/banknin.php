@@ -4,7 +4,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function banknin_getmoduleinfo(){
 	$info = array(
 			"name"=>"Bank Ninja",
-			"version"=>"2.0.1",
+			"version"=>"2.1.0",
 			"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 			"category"=>"Forest",
 			"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/banknin/banknin.zip",
@@ -23,6 +23,7 @@ function banknin_getmoduleinfo(){
 function banknin_install(){
 	module_addhook("forest");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 
@@ -54,6 +55,12 @@ function banknin_dohook($hookname,$args){
 	global $session;
 	//if ($session['user']['acctid']!=7) return $args;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'banknin') {
+				$args['file'] = 'assets/banknin/scene.webp';
+				$args['alt'] = translate_inline("Forest: Bank Ninja");
+			}
+			break;
 		case "newday":
 			set_module_pref("used",0);
 		break;
