@@ -6,7 +6,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gravestones_getmoduleinfo(){
         $info = array(
         "name"=>"GraveStones",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"`)ShadowRaven`0<br>Converted by Eric Baugh",
         "category"=>"Shades",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gravestones/gravestones.zip",
@@ -21,6 +21,7 @@ function gravestones_install(){
                 output("`^Updating Gravestones`n`0");
 }
         module_addhook("shades");
+        module_addhook("scene");
 return true;
 }
 function gravestones_uninstall(){
@@ -28,6 +29,12 @@ return true;
 }
 function gravestones_dohook($hookname,$args){
         switch($hookname){
+                case "scene":
+                	if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'gravestones') {
+                		$args['file'] = 'assets/gravestones/scene.webp';
+                		$args['alt'] = translate_inline("Shades: GraveStones");
+                	}
+                	break;
                 case "shades":
                         addnav("Places");
                         addnav("Read Gravestones","runmodule.php?module=gravestones");
