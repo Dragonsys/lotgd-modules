@@ -11,7 +11,7 @@ function gardenareas_getmoduleinfo(){
 	$info = array(
 		"name"=>"Garden Areas",
 		"author"=>"`)Arvex`0<br>Converted by Eric Baugh",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"category"=>"Gardens",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardenareas/gardenareas.zip",
 	);
@@ -21,6 +21,7 @@ function gardenareas_getmoduleinfo(){
 function gardenareas_install(){
 	module_addhook("gardens");
 	module_addhook("moderate");
+	module_addhook("scene");
 	return true;
 }
 
@@ -41,6 +42,12 @@ function gardenareas_areas(): array {
 function gardenareas_dohook($hookname,$args){
 	require_once("lib/http.php");
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'gardenareas') {
+				$args['file'] = 'assets/gardenareas/scene.webp';
+				$args['alt'] = translate_inline("Gardens: Garden Areas");
+			}
+			break;
 		case "gardens":
 		// Formerly modules/arvex/gartenareale/gardenareas_gardens.php
 		addnav("Wander");
