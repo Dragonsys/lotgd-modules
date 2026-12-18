@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (4)
-- ➖ **Not Started** (988)
+- 🚧 **Converted - Not Tested** (5)
+- ➖ **Not Started** (987)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -147,7 +147,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Dwellings Moderate](modules/dwellings_moderate.md) | An admin helper that lists every dwelling's chat and coffers log in the commentary moderation screen, so moderators can jump straight to them. |
 | ❌ | 🔴 | ➖ | [Elite Hindrance](modules/elitehindrance.md) | Difficulty scaling for veteran players: once a player passes a dragon-kill threshold, every enemy they fight gets a percentage boost to attack and defence that grows with further dragon kills. |
 | ❌ | 🔴 | ➖ | [Email from petitions](modules/mailfrompetition.md) | Lets staff answer a petition by real email from the petition viewer. It also logs petition status changes and sent emails as comments on the petition. |
-| ❌ | 🟡 | ➖ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
+| ❌ | 🟡 | 🚧 | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
 | ❌ | 🔴 | ➖ | [Faq Addon](modules/faqaddon.md) | A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. |
 | ❌ | 🟢 | ✅ | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
 | ❌ | 🟡 | ❌ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. **Not planned:** Does nothing on this game: it only has checksums for LotGD 1.0.0–1.0.6. |
