@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bcave_getmoduleinfo(){
 	$info = array(
 	"name"=>"Brimstone Cave",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`7/`4Talisman`0<br>Converted by Eric Baugh",
 	"category"=>"Graveyard",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bcave/bcave.zip",
@@ -29,6 +29,7 @@ function bcave_install(){
 		output("`^ Up Dating Brimstone Cave `n`0");
 	}
 	module_addhook("shades");
+	module_addhook("scene");
 	return true;
 }
 function bcave_uninstall(){
@@ -37,6 +38,12 @@ function bcave_uninstall(){
 
 function bcave_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'bcave') {
+			$args['file'] = 'assets/bcave/scene.webp';
+			$args['alt'] = translate_inline("Shades: Brimstone Cave");
+		}
+		break;
 	case "shades":
 		addnav("Places");
 		addnav("Brimstone Cave","runmodule.php?module=bcave");
