@@ -3,11 +3,11 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (459)
+- ✅ **Converted** (467)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (967)
+- ➖ **Not Started** (958)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (340)
+- ❌ **Not Planned** (341)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -530,8 +530,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ➖ | [Companions Rarity](modules/comprarity.md) | Makes each mercenary-camp companion available only on some days, by a per-companion percentage chance, modelled on the Mount Rarity module. |
-| ❌ | 🟡 | ➖ | [Mass Companion Healing](modules/mch.md) | Adds a "Heal all companions" option to the mercenary camp so players with several injured companions can heal them in one step. |
+| ❌ | 🟡 | ✅ | [Companions Rarity](modules/comprarity.md) | Makes each mercenary-camp companion available only on some days, by a per-companion percentage chance, modelled on the Mount Rarity module. |
+| ❌ | 🟡 | ✅ | [Mass Companion Healing](modules/mch.md) | Adds a "Heal all companions" option to the mercenary camp so players with several injured companions can heal them in one step. |
 | ❌ | 🔴 | ➖ | [Subordinates by rank](modules/companions_rank_bleach.md) | Written for a Bleach-themed server: at each new day, players are given free companion "subordinates" (fighters, healers and kidou/magic casters) according to their dragon-kill rank, up to a cap based on dragon kills. |
 
 ## Converter
@@ -769,7 +769,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
 | ❌ | 🟡 | ✅ | [Banking Eagle](modules/bankeagle.md) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
 | ❌ | 🔴 | ➖ | [City Themed Creatures](modules/citythemedcreatures.md) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. |
-| ❌ | 🟡 | ➖ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. |
+| ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. **Not planned:** The game's own Healer's Hut already heals companions with the same price formula and texts, so the module would only add a second copy of the same offer. |
 | ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ➖ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
 | ❌ | 🟡 | ➖ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. |
@@ -1132,7 +1132,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Alignment for HoF](modules/alignmenthof.md) | Adds a Hall of Fame page that ranks players by their Alignment Core value, most good first. |
 | ❌ | 🔴 | ➖ | [Alternate Currencies](modules/altcurrency.md) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ➖ | [Alternate Titles](modules/atitles.md) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. |
-| ❌ | 🟡 | ➖ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
+| ❌ | 🟡 | ✅ | [AutoResurrection](modules/autoresurrection.md) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
 | ❌ | 🔴 | ➖ | [Avatars](modules/avatars.md) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
 | ❌ | 🔴 | ➖ | [Background Music](modules/background_music.md) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. |
 | ❌ | 🟡 | ✅ | [Battlepics](modules/battlepics.md) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
@@ -1707,7 +1707,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Aging Mounts](modules/dragonstable.md) | Installs a set of dragon mounts in ten age stages (egg, hatchling, baby, young, juvenile, adolescent, adult, mature, immortal, celestial) and ages the player's dragon after each dragon kill, eventually retiring it. |
 | ❌ | 🟢 | ✅ | [Mount DK and ID Display for Mount Editor](modules/mountdkdisplay.md) | Adds a mount's dragon-kill requirement and database ID to the list of mount features. |
 | ❌ | 🔴 | ➖ | [Mount Prerequisites and Bestiary](modules/mountprereq.md) | Adds per-mount purchase requirements (alignment, favor, charm, donation points, race, gender, plus optional favor/point costs) and a "Bestiary" book in the stables describing each mount's stats and requirements. |
-| ❌ | 🟡 | ➖ | [Mount Rarity](modules/mountrarity.md) | Gives each mount a daily percentage chance of being in stock at the stables. |
+| ❌ | 🟡 | ✅ | [Mount Rarity](modules/mountrarity.md) | Gives each mount a daily percentage chance of being in stock at the stables. |
 | ❌ | 🔴 | ➖ | [Mount Stable Spots](modules/mountstables.md) | Lets players keep several mounts by parking them in stable spots and swapping between them, with a daily swap limit. |
 | ❌ | 🔴 | ➖ | [Mount Upgrade](modules/mountupgrade.md) | Lets a mount turn into another mount (or disappear) once the player has met configured requirements: dragon kills, levels, game days and forest fights while owning it. |
 
@@ -1822,7 +1822,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. **Not planned:** An elven copy of the PQ gift shop; the converted `pqgiftshop3` 3.1.0 has its gifts as its "Elven Treasures" shelf. |
 | ❌ | 🔴 | ➖ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
-| ❌ | 🟡 | ➖ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
+| ❌ | 🟡 | ✅ | [Garland's Stables](modules/garlandstable.md) | A village stable that sells an ostrich egg mount. |
 | ❌ | 🟢 | ✅ | [Home Navs](modules/homenavs.md) | Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki. |
 | ❌ | 🟡 | ➖ | [Huts](modules/huts.md) | Three villager huts (Abby, Blayze, Hopper by default) that players can search for loot when the owner is out, or chat with when the owner is home. |
 | ❌ | 🔴 | ➖ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
@@ -1863,12 +1863,12 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ➖ | [Admin PvP Immunity](modules/adminpvp.md) | Makes listed admin accounts immune to PvP: they cannot be attacked and are shown sleeping among roses. |
+| ❌ | 🟡 | ✅ | [Admin PvP Immunity](modules/adminpvp.md) | Makes listed admin accounts immune to PvP: they cannot be attacked and are shown sleeping among roses. |
 | ❌ | 🔴 | ➖ | [Horcrux](modules/horcrux.md) | Evil players who win enough PvP fights gain horcruxes, each of which automatically brings them back to life once when they die. |
-| ❌ | 🟡 | ➖ | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
+| ❌ | 🟡 | ✅ | [PvP Balancing based on DKs](modules/pvpbalance.md) | Restricts PvP targets by dragon kills, so veterans cannot attack much newer players (and optionally the reverse). |
 | ❌ | 🔴 | ➖ | [PvP Block](modules/pvpblock.md) | Restricts player-vs-player attacks by dragon-kill band and by clan, and punishes players who try to break the rules. |
 | ❌ | 🟢 | ✅ | [PVP Immunity](modules/pvpimmunity.md) | Lets players opt out of PvP entirely: they can't attack or be attacked, and lose any PvP-related benefit. |
-| ❌ | 🟡 | ➖ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
+| ❌ | 🟡 | ✅ | [PvP NoCheat](modules/pvpnocheat.md) | Hides PvP targets that share the attacker's browser ID (uniqueid cookie) or last IP address, to stop players farming their own alternate characters. |
 | ❌ | 🟢 | ✅ | [PvP Quotes](modules/pvpquotes.md) | Lets players set taunts that an attacker sees after losing a PvP fight to them. |
 | ❌ | 🟡 | ❌ | [War](modules/villagewar.md) | A Shinobi Legends "village war" event between factions (Sand and Leaf against Mist) meant to mark same-faction PvP targets as allies and count cross-faction PvP kills. As shipped, only the scoreboard in the village is active and the counter never changes. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a war between that server's ninja villages, and only its scoreboard works. |
 
