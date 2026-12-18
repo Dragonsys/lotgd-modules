@@ -4,7 +4,7 @@ function trickortreathh_getmoduleinfo(){
 	$info = array(
 			"name" => "Trick or Treat - Haunted House",
 			"author" => "`b`&Ka`6laza`&ar`b Incorporated, Edited, and Cloned by KainStrider`0<br>Converted by Eric Baugh",
-			"version" => "2.1.0",
+			"version" => "2.1.1",
 			"download" => "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/trickortreathh/trickortreathh.zip",
 			"category" => "Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
@@ -193,7 +193,7 @@ function trickortreathh_run(){
 					output("%s`0 drags you back to the door you came in through, just as he tosses you bodily through it, he rips your pants down around your ankles.. To your dismay the entire village see.",$staff7);
 					addnews("%s`^ Had their Pants pulled down by %s`^ in the Village",$u['name'],$staff7);
 					output("  You feel somewhat less charming");
-					$u['charm']-=5;
+					$u['charm']=max(0,(int)$u['charm']-5);
 					break;
 				case 8:
 					output("%s reaches over and gives you the biggest HUGGLE of your life... That wasn't so bad you think.. until you notice how weak and trembly you feel",$staff8);
