@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (428)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (995)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (994)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1227,7 +1227,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Text Talk - Test](modules/text_talk_demo.md) | An example module showing how to add a speech style to Text Transformation (`text_talk`). |
 | ❌ | 🟡 | ➖ | [Text Transformation](modules/text_talk.md) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
 | ❌ | 🔴 | ➖ | [The Mystic's Den](modules/mysticden.md) | A hidden shop for Mystical Powers users. |
-| ❌ | 🟡 | ➖ | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
+| ❌ | 🟡 | 🚧 | [The Sky](modules/landsky.md) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
 | ❌ | 🟡 | ✅ | [Time Played Counter](modules/timeplayed.md) | Estimates how long each character has been played and shows it on their bio. |
 | ❌ | 🔴 | ➖ | [Total Inventory Module](modules/totalinventory.md) | Adds a "View Contents" link to the character stats that opens a popup showing everything the player carries, gathered from the core and many popular add-on modules. |
 | ❌ | 🔴 | ➖ | [Tournaments](modules/tournaments.md) | A simple notice board page: a "Tournaments" link in the village shows a fixed intro and an admin-written description of this week's tournament. |
