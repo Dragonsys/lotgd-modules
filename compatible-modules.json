@@ -179,6 +179,14 @@
     ],
     "addpayment": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/addpayment.php": "520eeeb30ada1af729729d46d8a171814a0c3e7d64d0d8d88b9228bf63c25faa"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -424,6 +432,14 @@
     ],
     "bankeagle": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/bankeagle.php": "c37c11cfbf00d2bcdbaa03e421b944ab7ede26652746cc6d830bb0fb7348b68f"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
         "min_game": "1.5.0",
@@ -459,6 +475,14 @@
       }
     ],
     "banknin": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/banknin.php": "0464a1f55f71dbc2ed93f51c65df0da37d6105fbf7124eef8c6e816c38c9b3b1"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
@@ -744,6 +768,14 @@
     ],
     "buyattack": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/buyattack.php": "8f72cf6753c1b5aef0ccbdbc331ac2976aaf379aa29f07d9f101e2eebcf82d6d"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "501879f15b5210254f90535613348000faa20be1",
         "min_game": "1.5.0",
@@ -1008,6 +1040,14 @@
       }
     ],
     "consolation": [
+      {
+        "version": "1.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/consolation.php": "01f18442aba09d78fde6dab68025f8b3ea649642aa564ed5cb07c412f450e226"
+        }
+      },
       {
         "version": "1.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
@@ -1499,6 +1539,14 @@
     ],
     "dragonpoints": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/dragonpoints.php": "a1fe0e89a78206ed25eb1a7bb428cb3fb243e94de4999716c2de817493887643"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
         "min_game": "1.5.0",
@@ -1741,6 +1789,14 @@
     ],
     "energypotion": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/energypotion.php": "83512b3c863df7f774bd81e63ea03204b62ac8828aa553041618229a847f41c5"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "501879f15b5210254f90535613348000faa20be1",
         "min_game": "1.5.0",
@@ -1817,6 +1873,14 @@
     ],
     "extraturns": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/extraturns.php": "6a2a1467be982af2c92eae98c6a1948a2d0ede3cb2484fe2e4afd01f6859b558"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "501879f15b5210254f90535613348000faa20be1",
         "min_game": "1.5.0",
@@ -1872,6 +1936,14 @@
       }
     ],
     "falls_of_truth": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/falls_of_truth.php": "d1c43414d91cac36ca41ce3a8c24500f4d390406c2a97592b57cfbc4aa32b694"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "5747a68a7f49a7abbc1c29595f7253aad26a9399",
@@ -2109,6 +2181,14 @@
     ],
     "fingol": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/fingol.php": "1c937fe3ea86d7451e24cf126fd22da521c6b711a32f4c485f4a407368a3f70d"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "501879f15b5210254f90535613348000faa20be1",
         "min_game": "1.5.0",
@@ -2177,6 +2257,14 @@
     ],
     "forest_ops": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forest_ops.php": "af4a63b66a43cbdcad3197ba875088a4e17685769d8cd61a592019a7175d9348"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
         "min_game": "1.5.0",
@@ -2186,6 +2274,14 @@
       }
     ],
     "forestbankvulture": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forestbankvulture.php": "168c55c0b1007437d585ba60190a3e843a23ad73473dfa2978d942887e8e8e43"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
@@ -2242,6 +2338,14 @@
       }
     ],
     "forestmod_new": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/forestmod_new.php": "47d186f50e8e8caf23201bf9ced45a005aa6825bf57b12d031368d3762e850d4"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
@@ -2309,6 +2413,14 @@
     ],
     "frogpond": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/frogpond.php": "4633d13145492076d5ef02095c56417df66c3c04e15848d989dadbababd58f25"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -2365,6 +2477,14 @@
     ],
     "gardenareas": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gardenareas.php": "fd69c946e996d4d2345eb7b36f3cd5a8b50b1bf3b6d6d8cbf5277bde593345b1"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
         "min_game": "1.5.0",
@@ -2374,6 +2494,14 @@
       }
     ],
     "gardenbench": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gardenbench.php": "7e86ffb07b9f87355f7a91f6301d2ebdac236dcac6018b62016d069f75aa46d7"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -2392,6 +2520,14 @@
       }
     ],
     "gardenparty": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gardenparty.php": "d8d5233c23d7c5c23a11609cd7c12bad53b621555d4902a05363c32690c8c186"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "0a7aa05296bf1b4f0b149713686ae23d90152159",
@@ -2953,6 +3089,14 @@
     ],
     "healerdiscount": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/healerdiscount.php": "a6511a5a6c7fc53e3d97bc9eeecb76659e66dc730a7af385704534e89a8ed88f"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "501879f15b5210254f90535613348000faa20be1",
         "min_game": "1.5.0",
@@ -3180,6 +3324,14 @@
       }
     ],
     "inncoupons": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/inncoupons.php": "70a1a7c20f1711dd64c6ae1beef38be7676f18cf5667ff3294f0b48a9a248a97"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
@@ -3449,6 +3601,14 @@
     ],
     "lodgedkpointreset": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lodgedkpointreset.php": "89182b4200e2d6e9f9eb8b8e5eec8c52d8ff6a28d08bc9073b69551dc79d516f"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
         "min_game": "1.5.0",
@@ -3458,6 +3618,14 @@
       }
     ],
     "lodgemountbuff": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lodgemountbuff.php": "1c6ef49e90c826a6a18ddbaef16f870f25d2c836030f3fe0ac4e19497d63c8bb"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
@@ -3736,6 +3904,14 @@
       }
     ],
     "midgargarden": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/midgargarden.php": "0a72ccd359120f7d5f475b34b1ee168f342210d83bf04cea27a03d22a663f663"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -4197,6 +4373,14 @@
     ],
     "otherwayresurrect": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/otherwayresurrect.php": "5317dd52fb9295bd64d0a39a6761441dfa0c4c5bf89f1e0f9bca84621aecf719"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
         "min_game": "1.5.0",
@@ -4336,6 +4520,15 @@
       }
     ],
     "poveas": [
+      {
+        "version": "4.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/poveas.php": "8d277d663e8194ce2e28545314b438151c5a96f421fded05881920dd6a640715",
+          "modules/poveas.php": "00c503b41216218a0308f6b2f8c852fdbcd327ee4d699e5fddc3c406e928ff4b"
+        }
+      },
       {
         "version": "4.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -4547,6 +4740,14 @@
     ],
     "ramcry": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ramcry.php": "f33cc1e16e24f7c533cf8f5b928f5d7409cf25a1c15f81cc3f77cc552472179b"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
         "min_game": "1.5.0",
@@ -4574,6 +4775,14 @@
       }
     ],
     "ramiuspleased": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ramiuspleased.php": "d5896440ebfe1c56cfb89e20ad993f50bf006bdfff3f0f8ddfd1e605a931e5da"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
@@ -4688,6 +4897,14 @@
       }
     ],
     "restoresoul": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/restoresoul.php": "9d9168ea2636ac4e0aae9a2e09f1dea099c42766c8f93914da01f7d72114da52"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "74300de6d708d8e9e6ba6719e8f2cf32ada8dcd0",
@@ -4876,6 +5093,16 @@
       }
     ],
     "secretlab": [
+      {
+        "version": "3.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/secretlab.php": "f4c5633eacb780d61bd1d49d201b51e3327064c5e8aa180239766e7449d43782",
+          "modules/lib/secretlab_func.php": "09988f2ab5f40934da7e8ff97814fe60b839783dcc8912f3181692f5a40e4d67",
+          "modules/secretlab.php": "1a911c07474453e01639060851278b1f34943d40c4585f930edc78809f842e6d"
+        }
+      },
       {
         "version": "3.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -5084,6 +5311,14 @@
       }
     ],
     "smokescreen": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/smokescreen.php": "7402e315c9f2106a33629c67bd3955c7ebc5ecada10c9e7b354e2793184c399b"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
@@ -5441,6 +5676,14 @@
     ],
     "tablet": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/tablet.php": "3d98f248221b22a4b413b0e6f047764c9458ba89e58ce611cb466c455061a0e1"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -5468,6 +5711,14 @@
       }
     ],
     "taleteller": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/taleteller.php": "446d31cc91311b11e04dda128b4c394d54d3e1037681390c01e9cbdcca4cecd0"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -5617,6 +5868,14 @@
     ],
     "timeturner": [
       {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/timeturner.php": "f851cbc14e62100f0c261079de834f7e374da5181f6f4c1fe0e56db3c6ba1569"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "2b8fc876ac6d3927f0fde89b5cb8d2144f0b7f88",
         "min_game": "1.5.0",
@@ -5654,6 +5913,14 @@
       }
     ],
     "topiary": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/topiary.php": "27cef692c8c362c86d305cb7d0a7be5a45f4d978916409de0295e649ad26ec95"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
@@ -6072,6 +6339,14 @@
       }
     ],
     "woodenhorse": [
+      {
+        "version": "2.1.0",
+        "commit": "5a28889f700396112a161fe10f1f32462a872408",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/woodenhorse.php": "2e11ef4b7c8fc40e642dc0936f5ebe8a012f06a48b6ee5da251a518861c006db"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
