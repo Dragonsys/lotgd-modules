@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (442)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (981)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (980)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -224,7 +224,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Server Cost Log](modules/servercostlog.md) | A grotto tool for the server owner to record hosting payments and compare them month by month against PayPal donations in the core `paylog`. Admin-only bookkeeping; no player impact. |
 | ❌ | 🔴 | ➖ | [Server FAQ](modules/faq.md) | Replaces the core FAQ link with a popup FAQ whose articles are supplied by other modules (in this repo `superuserList` adds a "Superusers" article). **It lets anyone, including logged-out visitors, call any PHP function on the server; do not enable it.** |
 | ❌ | 🔴 | ➖ | [Server Mail](modules/servermail.md) | An admin tool for sending a system mail to groups of players (everyone, admins, non-admins, clanless, a clan, or one account), from System, yourself or any account id. |
-| ❌ | 🟡 | ➖ | [Server Maintenance Suspension](modules/serversuspend.md) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
+| ❌ | 🟡 | 🚧 | [Server Maintenance Suspension](modules/serversuspend.md) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
 | ❌ | 🔴 | ➖ | [Serverbalance](modules/serverbalance.md) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. |
 | ❌ | 🔴 | ➖ | [Serverdisclaimer](modules/serverdisclaimer.md) | A static disclaimer page linked from the login page and the village. The text is Shinobi Legends' own, including the original server holder's name and postal address, so it must be rewritten before use anywhere else. |
 | ❌ | 🟡 | ➖ | [Show Last Regs for Grotto](modules/showlastregistered.md) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
