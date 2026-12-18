@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function staffyomblock_getmoduleinfo(){
 	$info = array(
 		"name"=>"Staff YOM Block",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Mail",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/staffyomblock/staffyomblock.zip",
 		"settings"=>array(
 			"Staff YOM Block - Settings,title",
 			"staff"=>"Staff Acctids of persons who will not get ANY yom from a non-admin user seperated by comma (empty = nobody is protected),text|",		),

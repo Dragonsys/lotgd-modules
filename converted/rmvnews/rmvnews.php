@@ -5,9 +5,9 @@ function rmvnews_getmoduleinfo(){
 	$info = array(
 		"name"=>"Remove News",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0",
+		"version"=>"1.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rmvnews/rmvnews.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Places a link in a person's bio, that will allow a user to be able to remove all associated News entries for that user.",
 		);

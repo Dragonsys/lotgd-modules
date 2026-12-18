@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (442)
-- 🚧 **Converted - Not Tested** (8)
+- ✅ **Converted** (450)
+- 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (976)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
@@ -204,7 +204,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [No New Account Creation](modules/nocreate.md) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
 | ❌ | ⚪ | ❌ | [Paypal Area Ad](modules/ppad.md) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. **Incompatible:** Resurrection always empties the template's PayPal area, so the ad has nowhere to show. |
 | ❌ | ⚪ | ❌ | [Personal Petition Categories](modules/personalpetitions.md) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. **Incompatible:** Adds custom petition statuses; core's status list is fixed, it never fires petition-status and it refuses unknown statuses. |
-| ❌ | 🟡 | 🚧 | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
+| ❌ | 🟡 | ✅ | [Petition Antispam](modules/petition_antispam.md) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
 | ❌ | 🟢 | ✅ | [Petition Link](modules/petlink.md) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
 | ❌ | 🔴 | ➖ | [Player Buff Manager](modules/buffmanage.md) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ➖ | [Player Companion Manager](modules/companionmanage.md) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
@@ -217,23 +217,23 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Proxy Blocker](modules/proxyblock.md) | Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. |
 | ❌ | ⚪ | ❌ | [Race Editor](modules/race.md) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. **Incompatible:** Race Editor exists to create new database races; any player of one cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Recent SQL/PHP history](modules/recentsql.md) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. **Incompatible:** Adds history/favourites to the Raw SQL page, which Resurrection removed. |
-| ❌ | 🟡 | 🚧 | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
+| ❌ | 🟡 | ✅ | [Remove News](modules/rmvnews.md) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
 | ❌ | 🔴 | ➖ | [Rules Accept](modules/rulesaccept.md) | Forces every player to click "Accept rules" before they can use the village. |
 | ❌ | 🟢 | ❌ | [Rules of this Server](modules/rulesofthisgame.md) | A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its rules text is that server's own and hard-coded. `siterules` gives a rules page whose text is set in its settings. |
 | ❌ | 🔴 | ➖ | [Schafweide](modules/schafweide.md) | German-language admin tool against players with unsuitable names. |
 | ❌ | 🔴 | ➖ | [Server Cost Log](modules/servercostlog.md) | A grotto tool for the server owner to record hosting payments and compare them month by month against PayPal donations in the core `paylog`. Admin-only bookkeeping; no player impact. |
 | ❌ | 🔴 | ➖ | [Server FAQ](modules/faq.md) | Replaces the core FAQ link with a popup FAQ whose articles are supplied by other modules (in this repo `superuserList` adds a "Superusers" article). **It lets anyone, including logged-out visitors, call any PHP function on the server; do not enable it.** |
 | ❌ | 🔴 | ➖ | [Server Mail](modules/servermail.md) | An admin tool for sending a system mail to groups of players (everyone, admins, non-admins, clanless, a clan, or one account), from System, yourself or any account id. |
-| ❌ | 🟡 | 🚧 | [Server Maintenance Suspension](modules/serversuspend.md) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
+| ❌ | 🟡 | ✅ | [Server Maintenance Suspension](modules/serversuspend.md) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
 | ❌ | 🔴 | ➖ | [Serverbalance](modules/serverbalance.md) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. |
 | ❌ | 🔴 | ➖ | [Serverdisclaimer](modules/serverdisclaimer.md) | A static disclaimer page linked from the login page and the village. The text is Shinobi Legends' own, including the original server holder's name and postal address, so it must be rewritten before use anywhere else. |
-| ❌ | 🟡 | 🚧 | [Show Last Regs for Grotto](modules/showlastregistered.md) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
+| ❌ | 🟡 | ✅ | [Show Last Regs for Grotto](modules/showlastregistered.md) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
 | ❌ | 🔴 | ➖ | [Show Muted for Grotto](modules/showmuted.md) | A grotto overview of currently temp-muted players and who muted them, plus a private discussion chat for the moderators who handle mutes. |
 | ❌ | 🔴 | ➖ | [Signature Server Stats Image](modules/sigsstats.md) | Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. |
 | ❌ | 🔴 | ➖ | [Site FaQs](modules/sitefaq.md) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. |
 | ❌ | 🔴 | ➖ | [Small Petition Captcha](modules/smallcaptcha_111.md) | Adds a simple 4-digit captcha to the petition (help request) form to stop spam bots. This version is written for PHP 7.4+; the check can be bypassed trivially. |
 | ❌ | 🟢 | ✅ | [Spam blocker - list.php](modules/listspam_blocker.md) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
-| ❌ | 🟡 | 🚧 | [Spam blocker - petition.php](modules/petitionspam_blocker.md) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
+| ❌ | 🟡 | ✅ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
 | ❌ | 🟢 | ✅ | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. |
 | ❌ | 🟡 | ✅ | [Staff List](modules/stafflist.md) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. |
 | ❌ | 🔴 | ➖ | [Staff MotD/To-Do List](modules/gmotd.md) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. |
@@ -257,7 +257,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Tourney Lock Module](modules/tourneylock.md) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
 | ❌ | 🟡 | ❌ | [Twitter Display](modules/twitter.md) | Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): it embeds that server's Twitter timeline, and the embed loads a script from another site, which Resurrection refuses. |
 | ❌ | 🟢 | ✅ | [Unclean Commentary Tracker](modules/unclean.md) | A moderation aid that records text caught by the bad-word filter. |
-| ❌ | 🟡 | 🚧 | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
+| ❌ | 🟡 | ✅ | [Useless Pref Removal](modules/pref_remove.md) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. |
 | ❌ | 🟢 | ✅ | [User](modules/user.md) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. |
 | ❌ | 🔴 | ➖ | [Varied Villages](modules/variedvillage.md) | Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. |
 | ❌ | 🔴 | ➖ | [View Last Page Hit](modules/su_viewlastpage.md) | Replaces the User Editor's "last page hit" link with one that opens the player's last rendered page in a new window, with iframes and focus scripts disabled. |
@@ -1642,7 +1642,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. **Not planned:** An unfinished JavaScript experiment that only works for account 7. |
 | ❌ | 🔴 | ➖ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ➖ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
-| ❌ | 🟡 | 🚧 | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
+| ❌ | 🟡 | ✅ | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
 | ❌ | 🟢 | ✅ | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
 
 ## Map
@@ -2593,7 +2593,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Velle's Flower Shop](modules/velleshop.md) | A village flower shop. |
 | ❌ | 🔴 | ➖ | [Vessa's Gem Shop](modules/vessa.md) | A village gem exchange where players buy gems for gold and sell gems back, with daily limits, a level range and a shared stock of gems. |
 | ❌ | 🔴 | ➖ | [Village Events](modules/villageevents.md) | Posts random atmospheric lines (a dragon flying over, an imp scuttling past, a goat nibbling a player's clothes) into village chat, posted by an NPC account the module creates. |
-| ❌ | 🟡 | 🚧 | [Village module switcher](modules/vmodswitch.md) | Adds variety to the village by picking a few random village modules each server day and either hiding them (so they are "closed" that day) or showing only them. |
+| ❌ | 🟡 | ✅ | [Village module switcher](modules/vmodswitch.md) | Adds variety to the village by picking a few random village modules each server day and either hiding them (so they are "closed" that day) or showing only them. |
 | ❌ | 🟡 | ✅ | [Village Statue](modules/statue.md) | Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page. |
 | ❌ | 🟡 | ✅ | [Village Stocks](modules/stocks.md) | A flavor item in the capital: a set of stocks that one player at a time can get stuck in by examining them, freeing whoever was there before. |
 | ❌ | 🔴 | ➖ | [Villager's Hut](modules/villhut.md) | A small seasonal village stop (trick-or-treat style): take bags of sweets from an unattended porch for a little healing, but greed is punished. |

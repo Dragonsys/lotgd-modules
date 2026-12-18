@@ -9,10 +9,10 @@ function petitionspam_blocker_getmoduleinfo(){
 	// and keeps it (a default made at random here would be a new one on every call).
 	$info = array(
 		"name"=>"Spam blocker - petition.php",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/petitionspam_blocker/petitionspam_blocker.zip",
 		"settings"=>array(
 			'hidden_reqname'=>"Name of hidden field which must be populated (letters and digits; empty = a new random one),string,64|",
 			'hidden_reqvalue'=>"Value of hidden field which must be populated (letters and digits; empty = a new random one),string,64|",

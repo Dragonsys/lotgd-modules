@@ -5,10 +5,10 @@ function petition_antispam_getmoduleinfo()
 	$info = array(
 		"name"=>"Petition Antispam",
 		"description"=>"Stop spam petitions from people not logged in.",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"MarcTheSlayer<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/petition_antispam/petition_antispam.zip",
 		"settings"=>array(
 			"Settings,title",
 				"length"=>"Length of antispam code string (4 to 64):,int,4,64|20",

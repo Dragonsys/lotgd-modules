@@ -1,8 +1,8 @@
 # Village module switcher
 
-`vmodswitch.php` · **Category:** Village · **Version:** 2.0.0 · **Author:** Simon Welsh
+`vmodswitch.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Simon Welsh
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Each game day the module picks a few of the active modules that add something to the village, at random. Depending on
@@ -13,10 +13,13 @@ page.
 
 ## Installing on Resurrection
 1. Copy `vmodswitch.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'vmodswitch'` to `resurrection_bundled_modules()` and
-   `'vmodswitch' => '2.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `vmodswitch` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'vmodswitch'` to `resurrection_bundled_modules()` and
+   `'vmodswitch' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -28,6 +31,7 @@ page.
 
 ## Changes from the original
 - Version raised from 1.1.1 to 2.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/vmodswitch/vmodswitch.zip>). Nothing else changed from the tested 2.0.0.
 - The module is named `vmodswitch` in lower case (the original file is `Vmodswitch.php`; function names are not case
   sensitive in PHP). The game's settings page accepts only module names that start with a lower-case letter and hold
   lower-case letters, digits and underscores, so a capital V would have made the settings (amount, mode, ignore list)

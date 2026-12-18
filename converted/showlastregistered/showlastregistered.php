@@ -3,10 +3,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function showlastregistered_getmoduleinfo(){
 	$info = array(
 		"name"=>"Show Last Regs for Grotto",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Brendel<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/showlastregistered/showlastregistered.zip",
 
 	);
 	return $info;

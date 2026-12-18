@@ -1,8 +1,8 @@
 # Spam blocker - petition.php
 
-`petitionspam_blocker.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Eric Stevens
+`petitionspam_blocker.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Eric Stevens
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds two hidden fields to the Petition for Help form. One must come back with the value it was given, and the other must
@@ -11,10 +11,13 @@ petition is cancelled with a message that tells a real person to try another bro
 
 ## Installing on Resurrection
 1. Copy `petitionspam_blocker.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'petitionspam_blocker'` to `resurrection_bundled_modules()` and
-   `'petitionspam_blocker' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `petitionspam_blocker` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'petitionspam_blocker'` to `resurrection_bundled_modules()` and
+   `'petitionspam_blocker' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -27,6 +30,7 @@ petition is cancelled with a message that tells a real person to try another bro
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/petitionspam_blocker/petitionspam_blocker.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard.
 - The four field settings had a default drawn with `rand()` each time the module information was read, so the form and the
   check could disagree. They now start empty; the first time the form is shown the module makes a value from

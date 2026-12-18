@@ -6,10 +6,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function serversuspend_getmoduleinfo(){
 	$info = array(
 		"name"=>"Server Maintenance Suspension",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/serversuspend/serversuspend.zip",
 		"settings"=>array(
 			"Server Maintenance Suspension,title",
 			"maxhours"=>"Hours after which the suspension ends by itself (0 = only when the module is deactivated),int,0,720|24",

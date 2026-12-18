@@ -1,8 +1,8 @@
 # Server Maintenance Suspension
 
-`serversuspend.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Eric Stevens
+`serversuspend.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Eric Stevens
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 While the module is active, the server is closed for everyone but staff. A visitor or player who opens a page of the
@@ -12,10 +12,13 @@ on. It is meant for the time of an upgrade: do the upgrade, then deactivate the 
 
 ## Installing on Resurrection
 1. Copy `serversuspend.php` into the game's `modules/` folder. Copy the `assets/serversuspend` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'serversuspend'` to `resurrection_bundled_modules()` and
-   `'serversuspend' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `serversuspend` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'serversuspend'` to `resurrection_bundled_modules()` and
+   `'serversuspend' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -25,6 +28,7 @@ on. It is meant for the time of an upgrade: do the upgrade, then deactivate the 
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/serversuspend/serversuspend.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The link back was the request address pasted into the page unescaped, so a crafted address could put markup into the
   page. The address is now used only if the game accepts it as one of its own pages (otherwise the link goes to the home

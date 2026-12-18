@@ -6,7 +6,8 @@ function pref_remove_getmoduleinfo(){
 		"name"=>"Useless Pref Removal",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pref_remove/pref_remove.zip",
 	);
 	return $info;
 }

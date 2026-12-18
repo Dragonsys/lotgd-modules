@@ -10,8 +10,8 @@ function vmodswitch_getmoduleinfo(){
 		"name"=>"Village module switcher",
 		"author"=>"Simon Welsh<br>Converted by Eric Baugh",
 		"vertxtloc"=>"http://simon.geek.nz/",
-		"download"=>"",
-		"version"=>"2.0.0",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/vmodswitch/vmodswitch.zip",
+		"version"=>"2.0.1",
 		"category"=>"Village",
 		"settings"=>array(
 			"Village module switcher,title",
