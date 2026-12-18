@@ -11,7 +11,7 @@ Also a proof of concept for "secret" navs. I'm almost completely certain this wo
 function forestbankvulture_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Banking Vulture",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"Catscradler<br>Converted by Eric Baugh",
 		"category"=>"Forest",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestbankvulture/forestbankvulture.zip",
@@ -21,6 +21,7 @@ function forestbankvulture_getmoduleinfo(){
 
 function forestbankvulture_install(){
 	module_addhook("forest");
+	module_addhook("scene");
 	return true;
 }
 
@@ -29,6 +30,13 @@ function forestbankvulture_uninstall(){
 }
 
 function forestbankvulture_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'forestbankvulture') {
+			$args['file'] = 'assets/forestbankvulture/scene.webp';
+			$args['alt'] = translate_inline("Forest: Forest Banking Vulture");
+		}
+		return $args;
+	}
 	global $session;
 	if ((int)$session['user']['gold']<=0) return $args;
 
