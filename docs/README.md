@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (6)
-- ➖ **Not Started** (986)
+- 🚧 **Converted - Not Tested** (7)
+- ➖ **Not Started** (985)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -160,7 +160,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Fund Drive Rewards](modules/funddriverewards.md) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. **Incompatible:** Rewards depend on funddrive's donation percentage, which can never rise without payments. |
 | ❌ | 🔴 | ➖ | [Game Events](modules/gameevents.md) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🔴 | ➖ | [Git Management](modules/git.md) | For servers whose game folder is a git checkout: adds a "Pull LotGD Source" button to the Superuser Grotto and posts the latest core and modules commit messages to the changelog. Hard-wired to the author's GitHub repositories. |
-| ❌ | 🟡 | ➖ | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
+| ❌ | 🟡 | 🚧 | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ➖ | [GM Log (ban-based)](modules/gmlog.md) | Keeps a permanent per-account log of bans, so staff can see a character's ban history from its bio even after the ban itself has expired. |
 | ❌ | 🔴 | ➖ | [Google ReCaptcha Plugin](modules/recaptcha.md) | Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys. |
 | ❌ | 🔴 | ➖ | [Greet the n00bs](modules/newbiegreeting.md) | Shows a one-time Shinobi Legends welcome page to brand-new characters before their first new day and gives them a starter pack of items. |
