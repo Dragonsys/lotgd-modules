@@ -1,8 +1,8 @@
 # Email String Creator
 
-`esc.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Chris Vorndran
+`esc.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A tool for megausers that makes one string of all players' e-mail addresses, separated by commas, to paste into a
@@ -11,10 +11,13 @@ all). Each address appears once, even when several accounts share it, and blank 
 
 ## Installing on Resurrection
 1. Copy `esc.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'esc'` to `resurrection_bundled_modules()` and
-   `'esc' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. The tool appears as Email String Creator
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `esc` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'esc'` to `resurrection_bundled_modules()` and
+   `'esc' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. The tool appears as Email String Creator
    in the staff navigation for megausers.
 
 ## Settings
@@ -22,6 +25,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/esc/esc.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The players' addresses are private. Only a megauser opens either page (a staff member with only some flags is
   refused). The list is made by a form (POST with a one-use token), never by a link, and the order and the limit are

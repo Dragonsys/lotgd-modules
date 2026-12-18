@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (8)
+- ✅ **Converted** (442)
+- 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (984)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
@@ -100,7 +100,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Banner Exchange](modules/banner_exchange.md) | Manages a list of partner sites for a link exchange: a public page with their banners and descriptions, optional nav links and a random banner on the login page, and a "Link To Us" page with your own site's details. |
 | ❌ | 🟡 | ➖ | [Bear HoF](modules/bearhof.md) | Adds a "Bear Slayers" ranking to the Hall of Fame. |
 | ❌ | 🔴 | ➖ | [Bio Alt](modules/bioalt.md) | Staff tool that adds "possible alts" lookups to character bios, matching other accounts by IP address or by unique (cookie) ID. |
-| ❌ | 🟡 | 🚧 | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
+| ❌ | 🟡 | ✅ | [Bio Commentary](modules/biocomment.md) | Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. |
 | ❌ | 🟡 | ✅ | [Bio Viewing](modules/bioviewing.md) | Shows extra character details (gold, bank, gems, experience, stats, hitpoints, turns, PvP fights, favor, last on) in player bios. |
 | ❌ | 🟢 | ✅ | [Block Core Programs](modules/coreblocker.md) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ➖ | [Block Forgotten Passwords when Maxon reached](modules/forgottenpasswordblocker.md) | Enforces the "max players online" limit in places core does not: it blocks logins and account e-mail validation while the server is full, and blocks self-referral sign-ups. Contains an SQL injection on the account-creation page. |
@@ -108,8 +108,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Bonus Interest](modules/interest.md) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
 | ❌ | 🔴 | ➖ | [Brendan Blocker](modules/bblock.md) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. |
 | ❌ | 🔴 | ➖ | [Captcha](modules/captcha.md) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. |
-| ❌ | 🟡 | 🚧 | [Changelog](modules/changelog.md) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. |
-| ❌ | 🟡 | 🚧 | [Character Cleanup](modules/charclean.md) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. |
+| ❌ | 🟡 | ✅ | [Changelog](modules/changelog.md) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. |
+| ❌ | 🟡 | ✅ | [Character Cleanup](modules/charclean.md) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. |
 | ❌ | 🔴 | ➖ | [Character Restorer](modules/charrestore.md) | Saves a snapshot file of a character (account row plus all module prefs) when it is deleted, and gives staff a grotto tool to search those snapshots and restore a deleted character. |
 | ❌ | 🔴 | ➖ | [Check Superuser Flags](modules/check_flags.md) | A small admin tool that lists every account holding a chosen superuser flag. |
 | ❌ | 🔴 | ➖ | [City Themed Creatures Editor](modules/citythemedcreatures_editor.md) | A replacement creature editor for the superuser grotto that understands City Themed Creatures: it lists creatures by level and by city location, and edits creature fields and all modules' creature prefs on one form. |
@@ -135,7 +135,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Disable Commentary](modules/commdisable.md) | A one-switch "mute everyone" for the whole game: comment moderators can turn off posting in all commentary areas for non-staff players. |
 | ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
 | ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
-| ❌ | 🟡 | 🚧 | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
+| ❌ | 🟡 | ✅ | [Domain Has Moved Notifier](modules/domain_move.md) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. |
 | ❌ | ⚪ | ❌ | [Donation Bar](modules/donation.md) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟢 | ❌ | [Donation Bar](modules/donationBar.md) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. **Not planned:** Its bar goes into the `{paypal}` footer area, which Resurrection always empties because payments are removed, and it needs the `css` module, which is not planned. |
 | ❌ | 🟡 | ❌ | [Donation Incentives](modules/incentives.md) | Shows an admin-written "donation incentives" text page, linked from any of: character stats (popup), villages, the login page, the Lodge and the Shades. **Not planned:** A page asking players to donate; the game takes no payment, and contributor points are granted by staff. |
@@ -147,20 +147,20 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Dwellings Moderate](modules/dwellings_moderate.md) | An admin helper that lists every dwelling's chat and coffers log in the commentary moderation screen, so moderators can jump straight to them. |
 | ❌ | 🔴 | ➖ | [Elite Hindrance](modules/elitehindrance.md) | Difficulty scaling for veteran players: once a player passes a dragon-kill threshold, every enemy they fight gets a percentage boost to attack and defence that grows with further dragon kills. |
 | ❌ | 🔴 | ➖ | [Email from petitions](modules/mailfrompetition.md) | Lets staff answer a petition by real email from the petition viewer. It also logs petition status changes and sent emails as comments on the petition. |
-| ❌ | 🟡 | 🚧 | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
+| ❌ | 🟡 | ✅ | [Email String Creator](modules/esc.md) | Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail. |
 | ❌ | 🔴 | ➖ | [Faq Addon](modules/faqaddon.md) | A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. |
 | ❌ | 🟢 | ✅ | [Farmie Help](modules/farmiehelp.md) | Makes the game a little easier for new players: characters with few or no dragon kills get a hidden buff that weakens every enemy they fight. |
 | ❌ | 🟡 | ❌ | [File Check](modules/filecheck.md) | Admin tool that MD5-checksums the core LotGD files (and core modules) and lists which ones are missing or changed from the original release. **Not planned:** Does nothing on this game: it only has checksums for LotGD 1.0.0–1.0.6. |
 | ❌ | 🔴 | ➖ | [Finding Commentary](modules/findcomm.md) | Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts. |
 | ❌ | 🔴 | ➖ | [First YOM](modules/firstyom.md) | Sends a welcome in-game mail (Ye Olde Mail) to every newly created character. |
 | ❌ | 🔴 | ➖ | [Fixnavs in petitions](modules/petitionfixnavs.md) | Adds one-click "fix navs" buttons to the petition viewer for the common "I'm stuck on a page" petition, plus "close and next" shortcuts. |
-| ❌ | 🟡 | 🚧 | [Forest Preferences](modules/forestprefs.md) | Server-wide tuning of forest creatures and turns: multipliers for creature gold, experience, HP, attack and defense, creature bonuses scaled to the player's own stats, extra daily turns, weaker creatures for players with no dragon kills, and an optional "auto-train" that levels players up without fighting their master. |
+| ❌ | 🟡 | ✅ | [Forest Preferences](modules/forestprefs.md) | Server-wide tuning of forest creatures and turns: multipliers for creature gold, experience, HP, attack and defense, creature bonuses scaled to the player's own stats, extra daily turns, weaker creatures for players with no dragon kills, and an optional "auto-train" that levels players up without fighting their master. |
 | ❌ | 🔴 | ➖ | [Forgotten Password Recovery by Mail Input](modules/forgottenmail.md) | Lets a logged-out user request the forgotten-password email by entering their email address instead of their character name. |
 | ❌ | ⚪ | ❌ | [Fund Drive Indicator](modules/funddrive.md) | Shows a monthly donation-goal indicator (text, bar or medallion graphic) next to the PayPal donation button in the page footer, based on donations recorded in the payment log. **Incompatible:** Shows donation-goal progress from PayPal payments; payments are removed, so nothing is ever recorded. |
 | ❌ | ⚪ | ❌ | [Fund Drive Rewards](modules/funddriverewards.md) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. **Incompatible:** Rewards depend on funddrive's donation percentage, which can never rise without payments. |
 | ❌ | 🔴 | ➖ | [Game Events](modules/gameevents.md) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🔴 | ➖ | [Git Management](modules/git.md) | For servers whose game folder is a git checkout: adds a "Pull LotGD Source" button to the Superuser Grotto and posts the latest core and modules commit messages to the changelog. Hard-wired to the author's GitHub repositories. |
-| ❌ | 🟡 | 🚧 | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
+| ❌ | 🟡 | ✅ | [Global Hitpoint Limits](modules/globalhp.md) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ➖ | [GM Log (ban-based)](modules/gmlog.md) | Keeps a permanent per-account log of bans, so staff can see a character's ban history from its bio even after the ban itself has expired. |
 | ❌ | 🔴 | ➖ | [Google ReCaptcha Plugin](modules/recaptcha.md) | Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys. |
 | ❌ | 🔴 | ➖ | [Greet the n00bs](modules/newbiegreeting.md) | Shows a one-time Shinobi Legends welcome page to brand-new characters before their first new day and gives them a starter pack of items. |
@@ -185,7 +185,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
 | ❌ | 🔴 | ➖ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
 | ❌ | 🔴 | ➖ | [Mass Commentary Post](modules/mass_commentary_post.md) | A superuser tool that posts one comment, as the admin, into every commentary section that has ever been used. Useful for server-wide announcements in chat areas. |
-| ❌ | 🟡 | 🚧 | [Mass Module Things](modules/massmodule.md) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
+| ❌ | 🟡 | ✅ | [Mass Module Things](modules/massmodule.md) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
 | ❌ | 🔴 | ➖ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🟢 | ✅ | [Modify Creature Stats](modules/creaturestats.md) | Adds per-creature fields to the creature editor so an admin can add or subtract hit points, attack, defence, gold and gem chance for individual forest creatures without editing the base creature formula. |
 | ❌ | 🔴 | ➖ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |

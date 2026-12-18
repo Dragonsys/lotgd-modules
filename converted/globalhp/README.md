@@ -1,8 +1,8 @@
 # Global Hitpoint Limits
 
-`globalhp.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** JT Traub
+`globalhp.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** JT Traub
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Controls whether the extra maximum hit points a player has gained (from potions and similar) survive a dragon kill:
@@ -13,10 +13,13 @@ player a new day to spend them again. The tool is destructive.
 
 ## Installing on Resurrection
 1. Copy `globalhp.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'globalhp'` to `resurrection_bundled_modules()` and
-   `'globalhp' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. The tool appears as Reset Hitpoints in
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `globalhp` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'globalhp'` to `resurrection_bundled_modules()` and
+   `'globalhp' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. The tool appears as Reset Hitpoints in
    the staff navigation for megausers.
 
 ## Settings
@@ -27,6 +30,7 @@ player a new day to spend them again. The tool is destructive.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/globalhp/globalhp.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The reset tool now asks twice: a preview lists every refund, a button opens a question on a page from the server,
   and only its answer runs the reset. Both are POST forms with one-use tokens, and only a megauser opens them. If an

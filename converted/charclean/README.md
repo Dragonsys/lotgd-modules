@@ -1,8 +1,8 @@
 # Character Cleanup
 
-`charclean.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Chris Vorndran
+`charclean.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Chris Vorndran
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A tool for megausers that runs the game's character expiry by hand. You give a number of days; every account that has
@@ -12,10 +12,13 @@ deleted the page tells you how many accounts it found and names the first fiftee
 
 ## Installing on Resurrection
 1. Copy `charclean.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'charclean'` to `resurrection_bundled_modules()` and
-   `'charclean' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. The tool appears as Character Cleanup in
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `charclean` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'charclean'` to `resurrection_bundled_modules()` and
+   `'charclean' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. The tool appears as Character Cleanup in
    the staff navigation for megausers.
 
 ## Settings
@@ -23,6 +26,7 @@ None.
 
 ## Changes from the original
 - Version raised from 1.0 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/charclean/charclean.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The original called `char_cleanup()` for each account. In Resurrection that function only works inside an open
   transaction and does not remove the account's own row, so the module now uses the game's expiry service

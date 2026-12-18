@@ -1,8 +1,8 @@
 # Forest Preferences
 
-`forestprefs.php` · **Category:** Administrative · **Version:** 2.0 · **Author:** Thanatos
+`forestprefs.php` · **Category:** Administrative · **Version:** 2.0.1 · **Author:** Thanatos
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Server-wide tuning of the forest. It can multiply the gold, experience, hit points, attack and defense of forest
@@ -12,10 +12,13 @@ experience alone ("AutoTrain") so they never have to fight their master.
 
 ## Installing on Resurrection
 1. Copy `forestprefs.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'forestprefs'` to `resurrection_bundled_modules()` and
-   `'forestprefs' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it. Then open the module's settings.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forestprefs` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'forestprefs'` to `resurrection_bundled_modules()` and
+   `'forestprefs' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Then open the module's settings.
 
 ## Settings
 | Setting | Description | Default |
@@ -35,6 +38,7 @@ experience alone ("AutoTrain") so they never have to fight their master.
 
 ## Changes from the original
 - Version raised from 1.1 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestprefs/forestprefs.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The decimal settings used the `float` setting type, which Resurrection does not offer; they are now ranges with a
   step of 0.01 so a bad value cannot be saved. The count settings are whole numbers with limits.

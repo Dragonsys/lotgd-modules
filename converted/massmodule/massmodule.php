@@ -4,9 +4,9 @@ function massmodule_getmoduleinfo(){
 	$info = array(
 		"name"=>"Mass Module Things",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/massmodule/massmodule.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows for Megauser's to be able to Deactivate, Activate, Reinstall all modules, or based on Category.",
 		);

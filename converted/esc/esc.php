@@ -5,9 +5,9 @@ function esc_getmoduleinfo(){
 	$info = array(
 		"name"=>"Email String Creator",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/esc/esc.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
 		"description"=>"Allows Megausers to create a string of Emails from everyone on the site, seperated by Commas, so that an Email Provider would allow for a Mass Messaging.",
 		);

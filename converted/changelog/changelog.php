@@ -6,7 +6,8 @@ function changelog_getmoduleinfo()
     return [
         'name' => 'Changelog',
         'author' => 'Stephen Kise<br>Converted by Eric Baugh',
-        'version' => '1.0.0',
+        'version' => '1.0.1',
+        'download' => 'https://github.com/Dragonsys/lotgd-modules/raw/master/converted/changelog/changelog.zip',
         'category' => 'Administrative',
         'description' => 'Display all changes made on the server.',
         'allowanonymous' => true,

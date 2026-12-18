@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function domain_move_getmoduleinfo(){
 	$info = array(
 		"name"=>"Domain Has Moved Notifier",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eric Stevens<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/domain_move/domain_move.zip",
 		"settings"=>array(
 			"Domain Has Moved Notifier Settings,title",
 			"The moved page shows only while one of the two lists below is filled in and the address a visitor used fails it. A regular expression is matched against http://HOST/ followed by the request path.,note",

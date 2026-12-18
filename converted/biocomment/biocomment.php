@@ -7,10 +7,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function biocomment_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bio Commentary",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Sneakabout<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/biocomment/biocomment.zip",
 		"prefs"=>array(
 			"Bio Commentary Preferences,title",
 			"canaddcomments"=>"Can this person add comments?,bool|0",

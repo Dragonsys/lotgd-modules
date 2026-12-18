@@ -3,7 +3,8 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forestprefs_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forest Preferences",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestprefs/forestprefs.zip",
 		"author"=>"Thanatos<br>Converted by Eric Baugh",
 		"category"=>"Administrative",
 		"settings"=>array(
