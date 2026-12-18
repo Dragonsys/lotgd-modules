@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (5)
-- ➖ **Not Started** (987)
+- 🚧 **Converted - Not Tested** (6)
+- ➖ **Not Started** (986)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -154,7 +154,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Finding Commentary](modules/findcomm.md) | Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts. |
 | ❌ | 🔴 | ➖ | [First YOM](modules/firstyom.md) | Sends a welcome in-game mail (Ye Olde Mail) to every newly created character. |
 | ❌ | 🔴 | ➖ | [Fixnavs in petitions](modules/petitionfixnavs.md) | Adds one-click "fix navs" buttons to the petition viewer for the common "I'm stuck on a page" petition, plus "close and next" shortcuts. |
-| ❌ | 🟡 | ➖ | [Forest Preferences](modules/forestprefs.md) | Server-wide tuning of forest creatures and turns: multipliers for creature gold, experience, HP, attack and defense, creature bonuses scaled to the player's own stats, extra daily turns, weaker creatures for players with no dragon kills, and an optional "auto-train" that levels players up without fighting their master. |
+| ❌ | 🟡 | 🚧 | [Forest Preferences](modules/forestprefs.md) | Server-wide tuning of forest creatures and turns: multipliers for creature gold, experience, HP, attack and defense, creature bonuses scaled to the player's own stats, extra daily turns, weaker creatures for players with no dragon kills, and an optional "auto-train" that levels players up without fighting their master. |
 | ❌ | 🔴 | ➖ | [Forgotten Password Recovery by Mail Input](modules/forgottenmail.md) | Lets a logged-out user request the forgotten-password email by entering their email address instead of their character name. |
 | ❌ | ⚪ | ❌ | [Fund Drive Indicator](modules/funddrive.md) | Shows a monthly donation-goal indicator (text, bar or medallion graphic) next to the PayPal donation button in the page footer, based on donations recorded in the payment log. **Incompatible:** Shows donation-goal progress from PayPal payments; payments are removed, so nothing is ever recorded. |
 | ❌ | ⚪ | ❌ | [Fund Drive Rewards](modules/funddriverewards.md) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. **Incompatible:** Rewards depend on funddrive's donation percentage, which can never rise without payments. |
