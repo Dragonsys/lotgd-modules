@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function casperhh_getmoduleinfo(){
 	$info = array(
 	"name"=>"Casper RPS Game - Haunted House",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert - Incorporated and Edited by `7KainStrider`0<br>Converted by Eric Baugh",
 	"category"=>"Haunted House",
 		"requires"=>array("hauntedhouse"=>"0.1|KainStrider, Haunted House"),
@@ -22,6 +22,7 @@ function casperhh_getmoduleinfo(){
 
 function casperhh_install(){
     // Casper is reached from the Haunted House cellar (hauntedhouse); the original Shades link was commented out.
+    module_addhook("scene");
     return true;
 }
 function casperhh_uninstall(){
@@ -29,6 +30,13 @@ function casperhh_uninstall(){
 }
 
 function casperhh_dohook($hookname,$args){
+	if ($hookname === "scene") {
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'casperhh') {
+			$args['file'] = 'assets/casperhh/scene.webp';
+			$args['alt'] = translate_inline("Haunted House: Casper RPS Game");
+		}
+		return $args;
+	}
 	return $args;
 }
 
