@@ -11,7 +11,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function goblinhotel_getmoduleinfo(){
     $info = array(
         "name"=>"Goblin Hotel",
-        "version"=>"2.0.1",
+        "version"=>"2.1.0",
         "author"=>"Shannon Brown<br>Converted by Eric Baugh",
         "category"=>"Village",
         "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/goblinhotel/goblinhotel.zip",
@@ -31,6 +31,7 @@ function goblinhotel_getmoduleinfo(){
 function goblinhotel_install(){
 	module_addhook("changesetting");
 	module_addhook("village");
+	module_addhook("scene");
     return true;
 }
 
@@ -41,6 +42,12 @@ function goblinhotel_uninstall(){
 function goblinhotel_dohook($hookname,$args){
     global $session;
     switch($hookname){
+   	case "scene":
+   		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'goblinhotel') {
+   			$args['file'] = 'assets/goblinhotel/scene.webp';
+   			$args['alt'] = translate_inline("Inn: Goblin Hotel");
+   		}
+   		break;
    	case "changesetting":
 		if (($args['setting'] ?? '') == "villagename") {
 			if (($args['old'] ?? '') == get_module_setting("goblinhotelloc", "goblinhotel")) {
