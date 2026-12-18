@@ -153,7 +153,7 @@ function tutor_dohook($hookname,$args){
 /** One boxed line of the imp's talk: the format and its values, as sprintf takes them. */
 function tutor_talk() {
 	static $styled = false;
-	// 1.1.2 printed a <style> element here; the game's Content Security Policy refuses it, so the box is drawn by
+	// 1.1.2 printed an inline style element here; the game's Content Security Policy refuses it, so the box is drawn by
 	// a stylesheet of its own in assets/tutor/, loaded once a page.
 	if (!$styled) {
 		rawoutput("<link rel='stylesheet' href='assets/tutor/tutor.css'>");

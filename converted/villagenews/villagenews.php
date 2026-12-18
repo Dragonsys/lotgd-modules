@@ -44,7 +44,7 @@ function villagenews_lines(){
 	$rows = db_query("SELECT newstext,arguments FROM ".db_prefix("news")." ORDER BY newsid DESC LIMIT ?", true, [max(0, (int)get_module_setting('newslines'))]);
 	while ($row = db_fetch_assoc($rows)) {
 		// The stored arguments are read as news.php reads them; a line whose arguments fail the game's check is skipped.
-		// (1.1.2 walked them with each(), which PHP 8 no longer has.)
+		// (1.1.2 walked them with the old each function, which PHP 8 no longer has.)
 		try {
 			$arguments = \Resurrection\Security\NewsArguments::read($row['arguments']);
 		} catch (DomainException $error) {
