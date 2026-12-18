@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (434)
-- 🚧 **Converted - Not Tested** (7)
-- ➖ **Not Started** (985)
+- 🚧 **Converted - Not Tested** (8)
+- ➖ **Not Started** (984)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -185,7 +185,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Lockdown](modules/lockdown.md) | A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. |
 | ❌ | 🔴 | ➖ | [Manual Payment Entry](modules/manualpayment.md) | Admin tool for recording donations received outside PayPal (cash, bank transfer) in the payment log, so donation points can be credited the normal way. |
 | ❌ | 🔴 | ➖ | [Mass Commentary Post](modules/mass_commentary_post.md) | A superuser tool that posts one comment, as the admin, into every commentary section that has ever been used. Useful for server-wide announcements in chat areas. |
-| ❌ | 🟡 | ➖ | [Mass Module Things](modules/massmodule.md) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
+| ❌ | 🟡 | 🚧 | [Mass Module Things](modules/massmodule.md) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
 | ❌ | 🔴 | ➖ | [Mod Hack](modules/index.md) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. |
 | ❌ | 🟢 | ✅ | [Modify Creature Stats](modules/creaturestats.md) | Adds per-creature fields to the creature editor so an admin can add or subtract hit points, attack, defence, gold and gem chance for individual forest creatures without editing the base creature formula. |
 | ❌ | 🔴 | ➖ | [Module Locations](modules/modloc.md) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. |
