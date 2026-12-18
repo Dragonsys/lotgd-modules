@@ -9,7 +9,7 @@ function gravespeak_getmoduleinfo(){
 	$info = array(
 		"name"=>"Grave Speak",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"1.0.1",
+		"version"=>"1.1.0",
 		"category"=>"Graveyard",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gravespeak/gravespeak.zip",
 		"vertxtloc"=>"http://dragonprime.net/users/Sichae/",
@@ -34,6 +34,7 @@ function gravespeak_install(){
 	module_addhook("shades");
 	module_addhook("graveyard");
 	module_addhook("newday");
+	module_addhook("scene");
 	return true;
 }
 function gravespeak_uninstall(){
@@ -43,6 +44,12 @@ function gravespeak_dohook($hookname,$args){
 	global $session;
 	$cost = max(0, (int)get_module_setting("cost","gravespeak"));
 	switch ($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'gravespeak') {
+				$args['file'] = 'assets/gravespeak/scene.webp';
+				$args['alt'] = translate_inline("Shades: Grave Speak");
+			}
+			break;
 		case "mausoleum":
 			if (empty($session['user']['alive']) && (int)$session['user']['deathpower'] >= $cost){
 				addnav("Ramius Favors");
