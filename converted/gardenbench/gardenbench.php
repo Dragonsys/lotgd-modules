@@ -8,7 +8,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gardenbench_getmoduleinfo(){
 	$info = array(
 	"name"=>"Garden Bench",
-	"version"=>"2.0.1",
+	"version"=>"2.1.0",
 	"author"=>"`2Robert`0<br>Converted by Eric Baugh",
 	"category"=>"Gardens",
 	"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gardenbench/gardenbench.zip",
@@ -18,6 +18,7 @@ function gardenbench_getmoduleinfo(){
 
 function gardenbench_install(){
 	module_addhook("gardens");
+	module_addhook("scene");
 	return true;
 }
 function gardenbench_uninstall(){
@@ -26,6 +27,12 @@ function gardenbench_uninstall(){
 
 function gardenbench_dohook($hookname,$args){
 	switch($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'gardenbench') {
+			$args['file'] = 'assets/gardenbench/scene.webp';
+			$args['alt'] = translate_inline("Gardens: Garden Bench");
+		}
+		break;
 	case "gardens":
 	addnav("View");
 	addnav("Sit on a bench","runmodule.php?module=gardenbench");
