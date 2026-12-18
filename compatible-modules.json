@@ -219,6 +219,16 @@
         }
       }
     ],
+    "adminpvp": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/adminpvp.php": "a93cd2442de28d287eb7225ebdc1605a3e5ded89f6b65ce7d63007febf984121"
+        }
+      }
+    ],
     "adminsbday": [
       {
         "version": "2.0.1",
@@ -419,6 +429,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/autolevel.php": "81d010044211fa6f8b53f3267561b076ccfc13b8f8bdefc6faf05e0df55153b3"
+        }
+      }
+    ],
+    "autoresurrection": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/autoresurrection.php": "751d4c0bce779367360698c9b7f39a24f847729399e8e93fccf0c17bf8f2eeba"
         }
       }
     ],
@@ -1187,6 +1207,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/commentblock.php": "091931e73db7e1528faee225d2d0cdd257f53e6593b80b1e0763176fe060556b"
+        }
+      }
+    ],
+    "comprarity": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/comprarity.php": "adf9db294602dc16c3007358f0148128347e5d5b70dbf85618df2148727579c6"
         }
       }
     ],
@@ -2864,6 +2894,16 @@
         }
       }
     ],
+    "garlandstable": [
+      {
+        "version": "3.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/garlandstable.php": "7ab20db61a2d696e5faefd890d3d91b22d7c7a37a0d814e3b6f7e4be0395da92"
+        }
+      }
+    ],
     "geisha": [
       {
         "version": "2.0.1",
@@ -4338,6 +4378,16 @@
         }
       }
     ],
+    "mch": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mch.php": "e96ddf27c370fc707bdc249c1e18ca88cd9157c639e6954b7a6210e6161c8442"
+        }
+      }
+    ],
     "meaninglesscode": [
       {
         "version": "1.0.1",
@@ -4528,6 +4578,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/mountdkdisplay.php": "9247d9f2f5e289e58515a83810ea0118f1e0a32b1a3f4a196ebc0da4197c1289"
+        }
+      }
+    ],
+    "mountrarity": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/mountrarity.php": "f21dc9cc4989f790122da749892f6ac0886725574316f55d8571efcf27b6fe54"
         }
       }
     ],
@@ -5285,6 +5345,16 @@
         }
       }
     ],
+    "pvpbalance": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pvpbalance.php": "4a3996bdb1e4bc15b7439813248d3eac00e94b57fca834a757d3829aaf229698"
+        }
+      }
+    ],
     "pvpimmunity": [
       {
         "version": "2.0.1",
@@ -5300,6 +5370,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/pvpimmunity.php": "e139bcc1eb0a6f6e2408059a0b396e3cc2c736e2683a67d4bdca695400d56a37"
+        }
+      }
+    ],
+    "pvpnocheat": [
+      {
+        "version": "2.0.1",
+        "commit": "a1235b0ec2dc1744d0464c09ddc1e47187de9719",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pvpnocheat.php": "b7b431b928a84b0498df516b09a2c4d2b27af6516c608e52d7ad71337011c94a"
         }
       }
     ],
