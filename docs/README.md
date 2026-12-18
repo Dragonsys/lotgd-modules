@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (442)
-- 🚧 **Converted - Not Tested** (6)
-- ➖ **Not Started** (978)
+- 🚧 **Converted - Not Tested** (7)
+- ➖ **Not Started** (977)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -1642,7 +1642,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. **Not planned:** An unfinished JavaScript experiment that only works for account 7. |
 | ❌ | 🔴 | ➖ | [Mass Mail](modules/massmail.md) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
 | ❌ | 🔴 | ➖ | [Outbox](modules/outbox.md) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
-| ❌ | 🟡 | ➖ | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
+| ❌ | 🟡 | 🚧 | [Staff YOM Blcok](modules/staffyomblock.md) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
 | ❌ | 🟢 | ✅ | [Welcome Mail](modules/welcomemail.md) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
 
 ## Map
