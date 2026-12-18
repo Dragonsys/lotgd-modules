@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (450)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (976)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (975)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (340)
 
@@ -460,7 +460,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Clan Christmas Trees](modules/clantrees.md) | A seasonal clan event: clans buy a Christmas tree for their hall and members decorate it with turns, gold and gems. |
 | ❌ | 🔴 | ➖ | [Clan Colliseum](modules/colliseum.md) | A turn-based clan cooperative fight: officers register a battle, 3–10 clan members sign up, and they take turns (one hit each, passed along by mail) against a huge arena monster. |
 | ❌ | 🔴 | ➖ | [Clan Forge](modules/clanforge.md) | Clan members can forge custom-named weapons and armour for gems, equip them or put them in a clan shop for other members to buy, and compete in forge-level Hall of Fame lists. |
-| ❌ | 🟡 | ➖ | [Clan Log (Who Did What)](modules/clanlog.md) | Keeps a per-clan log of rank changes and removals, viewable by clan leaders, who can also add notes. |
+| ❌ | 🟡 | 🚧 | [Clan Log (Who Did What)](modules/clanlog.md) | Keeps a per-clan log of rank changes and removals, viewable by clan leaders, who can also add notes. |
 | ❌ | 🔴 | ➖ | [Clan Mail](modules/clanmail.md) | Lets a clan leader send one mail to every clan member for a gold fee. |
 | ❌ | 🔴 | ➖ | [Clan Member Cap](modules/clanmembercap.md) | Puts a ceiling on how many players a clan can hold. |
 | ❌ | 🔴 | ➖ | [Clan Moderation](modules/clanmoderate.md) | Lets clan leaders (and officers, if Clan Options allows) delete comments from their own clan hall chat, using a copy of the core moderation screen. |
