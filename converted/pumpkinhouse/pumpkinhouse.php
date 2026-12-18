@@ -22,7 +22,7 @@ and getting a small, Audrey-like buff, and  winning 5 times the price.
 function pumpkinhouse_getmoduleinfo(){
 	$info = array(
 		"name"=>"Pumpkin Carving - Haunted Castle",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`\$Red Yates, Edits by KainStrider for Haunted House`0<br>Converted by Eric Baugh",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pumpkinhouse/pumpkinhouse.zip",
 		"category"=>"Haunted House",
@@ -46,6 +46,7 @@ function pumpkinhouse_install(){
 	module_addhook("newday");
 	module_addhook("changesetting");
 	module_addhook("village-desc");
+	module_addhook("scene");
 	return true;
 }
 
@@ -56,6 +57,12 @@ function pumpkinhouse_uninstall(){
 function pumpkinhouse_dohook($hookname, $args){
 	global $session;
 	switch ($hookname){
+	case "scene":
+		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'pumpkinhouse') {
+			$args['file'] = 'assets/pumpkinhouse/scene.webp';
+			$args['alt'] = translate_inline("Haunted House: Pumpkin Carving");
+		}
+		break;
 	case "newday":
 		set_module_pref("tries",0);
 		break;
