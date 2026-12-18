@@ -9,7 +9,7 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function forestmod_new_getmoduleinfo(){
 	$info = array(
 		"name"=>"Forst Modification inspired by XChrisX for 1.1.1 DP Version",
-		"version"=>"2.0.1",
+		"version"=>"2.1.0",
 		"author"=>"`2Oliver Brendel`0<br>Converted by Eric Baugh",
 		"category"=>"Forest",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/forestmod_new/forestmod_new.zip",
@@ -20,6 +20,7 @@ function forestmod_new_getmoduleinfo(){
 
 function forestmod_new_install(){
 	module_addhook("forest");
+	module_addhook("scene");
 	return true;
 }
 
@@ -55,6 +56,12 @@ function forestmod_new_context($cost){
 function forestmod_new_dohook($hookname,$args){
 	global $session;
 	switch($hookname){
+		case "scene":
+			if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'forestmod_new') {
+				$args['file'] = 'assets/forestmod_new/scene.webp';
+				$args['alt'] = translate_inline("Forest: Forest Modification");
+			}
+			break;
 		case "forest":
 			$cost = forestmod_new_cost();
 			if ((int)$session['user']['gold'] >= $cost && (int)$session['user']['maxhitpoints']-(int)$session['user']['hitpoints']>0) {
