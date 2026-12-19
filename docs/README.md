@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (941)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (940)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (344)
 
@@ -1936,7 +1936,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Race - Demonic Angel](modules/racedemonangel.md) | A donator-only race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Deryni](modules/racederyni.md) | A Human-style race (one extra forest fight a day) with its own forest village, Cor Culdi, whose stables are rebranded as "Pandora's Ranch". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Donator only Dragon Rider](modules/racedragonr.md) | A donator race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ➖ | [Race - Drachen](modules/racedrachen.md) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. |
+| ❌ | 🟡 | 🚧 | [Race - Drachen](modules/racedrachen.md) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. |
 | ❌ | ⚪ | ❌ | [Race - Draconis (city)](modules/racedraconis.md) | A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Draconus](modules/racedraconus.md) | A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Dragon Rider](modules/racedrider.md) | The original, free version of the Dragon Rider race (living in the Elf village). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
