@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
-- 🚧 **Converted - Not Tested** (2)
-- ➖ **Not Started** (942)
+- 🚧 **Converted - Not Tested** (3)
+- ➖ **Not Started** (941)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (344)
 
@@ -477,7 +477,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Clan Vault for gems and gold](modules/clanvault.md) | A shared clan treasury for gold and gems. |
 | ❌ | 🔴 | ➖ | [Clan War System](modules/clanwar.md) | An admin-run war between two named factions. |
 | ❌ | 🔴 | ➖ | [Clan War Vault](modules/clanwarvault.md) | A clan gold pool for the Clan Pyramid game: members donate gold, and the leader (or officers, if allowed) spend it on clan attack and defense points, which Clan Pyramid uses for wall-breaking and wall strength. |
-| ❌ | 🟡 | ➖ | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
+| ❌ | 🟡 | 🚧 | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
 | ❌ | 🔴 | ➖ | [Clans HoF](modules/clanhof.md) | Hall of Fame pages for the Clan Pyramid module: clan points per clan, pyramid kills per player and clan points earned per player, both server-wide and for the player's own clan. |
 | ❌ | 🟡 | ✅ | [Dragon kill requirement for guild leaders](modules/dkreq4gldldrs.md) | Prevents players with too few dragon kills from founding a new clan. |
 | ❌ | 🟡 | ✅ | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
