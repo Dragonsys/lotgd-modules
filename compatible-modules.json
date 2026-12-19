@@ -1054,6 +1054,16 @@
         }
       }
     ],
+    "clanabteilungen": [
+      {
+        "version": "2.0.1",
+        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/clanabteilungen.php": "490808c1542374590867a22ad7c4f73d3e50d00447c6463834ba2609ff27ba8d"
+        }
+      }
+    ],
     "clanadmin": [
       {
         "version": "2.1.0",
@@ -5573,6 +5583,26 @@
         }
       }
     ],
+    "racedrachen": [
+      {
+        "version": "2.0.1",
+        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/racedrachen.php": "1f31b98e11b46de498c92c05fc12e48c49f05083004a395a87928ebb368e158a"
+        }
+      }
+    ],
+    "racedunkelelf": [
+      {
+        "version": "2.0.1",
+        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/racedunkelelf.php": "134191624354346fdcd798681840362900aecd4f22f158f6808fdc585d68186c"
+        }
+      }
+    ],
     "ramcry": [
       {
         "version": "2.1.0",
@@ -5606,6 +5636,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/ramiusaltar.php": "f7d0b59d0746b504e8da4720d5c3550f4a47afbe68b3f54c033049c51e10caa0"
+        }
+      }
+    ],
+    "ramiusdarling": [
+      {
+        "version": "2.0.1",
+        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/ramiusdarling.php": "c4d62423c4e8ac7e649880f2ec8609868f0b7d2bc3c5088913d9977b4c75b9ab"
         }
       }
     ],
@@ -6568,6 +6608,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/stumble.php": "c2545681654b319d7382c45cf32ec7b6c550ac37e015ab61bee97dc7f28192ee"
+        }
+      }
+    ],
+    "styx": [
+      {
+        "version": "2.0.1",
+        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/styx.php": "933ddae7a4f20e2d2db380c86f7c211b5ed23a5f8a888f3cf445e0c20d0a03f9"
         }
       }
     ],
