@@ -7,6 +7,9 @@
 ## Summary
 A simple fist-fighting specialty from the Avanae server with three direct-damage attacks. It uses the namespaced `Database` class, so it needs Avanae's newer core, and it has a bug that interferes with every other specialty.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's specialty list is fixed to its three bundled specialties (Dark Arts, Mystic Powers and Thieving Skills), so a Melee specialty could never be chosen. Its uninstall would also reset players of the other specialties.
+
 ## What it does
 - **Choosing**: "Training to be one of the greatest warriors (Melee)" on the specialty selection page, followed by a backstory text.
 - **New day**: Melee players get 1 + floor(dragonkills / 2) + floor(level / 5) + the core `specialtybonus` setting uses for the day.

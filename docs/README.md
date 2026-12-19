@@ -5,9 +5,9 @@
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (472)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (953)
+- ➖ **Not Started** (952)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (341)
+- ❌ **Not Planned** (342)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -39,9 +39,9 @@ The conversions are made for Resurrection Enhanced only, not for newer versions 
 The Port effort column estimates how much work it would take to make each non-bundled module run on Resurrection v1.1.0 (— for the 24 it already ships). It comes from an automated scan of each module's code against Resurrection's rules, plus the PHP 8 problems noted on each module's page, so treat it as a guide, not a promise.
 
 - 🟢 **Easy** (297): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
-- 🟡 **Medium** (302): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
+- 🟡 **Medium** (301): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
 - 🔴 **Hard** (954): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
-- ⚪ **Incompatible** (213): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
+- ⚪ **Incompatible** (214): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
 
@@ -2180,7 +2180,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Specialty - Lunarian Powers](modules/specialtylunarianpowers.md) | A moon-magic specialty (code `LP`) built with Lonny's Module Builder template. **Incompatible:** Adds a new specialty (code LP); core accepts only DA/MP/TS from the bundled modules. |
 | ❌ | ⚪ | ❌ | [Specialty - Magician](modules/specialtymagician.md) | A stage-magician specialty (code `MA`) with rabbit-themed skills. **Incompatible:** Adds a new specialty; core offers and runs only the three bundled specialty modules. |
 | ❌ | 🔴 | ➖ | [Specialty - Medical Ninjutsu](modules/specialtyMedNinjutsu.md) | A healing-focused specialty (code `MN`) in the classic one-module-per-specialty style. On Shinobi Legends it was retired: players can no longer pick it at the new day, but existing characters keep its skills. |
-| ❌ | 🟡 | ➖ | [Specialty - Melee](modules/specialtymelee.md) | A simple fist-fighting specialty from the Avanae server with three direct-damage attacks. It uses the namespaced `Database` class, so it needs Avanae's newer core, and it has a bug that interferes with every other specialty. |
+| ❌ | ⚪ | ❌ | [Specialty - Melee](modules/specialtymelee.md) | A simple fist-fighting specialty from the Avanae server with three direct-damage attacks. It uses the namespaced `Database` class, so it needs Avanae's newer core, and it has a bug that interferes with every other specialty. **Not planned:** The game's specialty list is fixed to its three bundled specialties (Dark Arts, Mystic Powers and Thieving Skills), so a Melee specialty could never be chosen. |
 | ❌ | ⚪ | ❌ | [Specialty - Merchant Skills](modules/specialtymerchantskills.md) | A wealthy-merchant specialty (code `ME`) whose skills are themed on money (flashing wealth, bribes, hired help). **Incompatible:** Adds a new specialty (code ME); core accepts only DA/MP/TS from the bundled modules. |
 | ❌ | ⚪ | ❌ | [Specialty - Monk Skills](modules/specialtymonkskills.md) | An unarmed Monk specialty (code `MN`). **Incompatible:** Adds a new specialty (code MN); core accepts only DA/MP/TS from the bundled modules. |
 | ❌ | ⚪ | ❌ | [Specialty - Mystical Powers](modules/specialtymysticalpowers.md) | A mana-based specialty (code `MP`) for Thanatos's Mana Core. **Incompatible:** Adds a new specialty; core offers and runs only the three bundled specialty modules. |
