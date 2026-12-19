@@ -3,11 +3,11 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (478)
+- ✅ **Converted** (483)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (945)
+- ➖ **Not Started** (939)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (343)
+- ❌ **Not Planned** (344)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -175,7 +175,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Inactive Moderators](modules/inactivemods.md) | A superuser grotto page listing staff accounts that have not logged in for a set number of days. |
 | ❌ | 🔴 | ➖ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
 | ❌ | 🔴 | ➖ | [Inventory Viewer for Admins](modules/inventoryviewer.md) | Shows a player's item inventory inside the Grotto user editor and lets the admin add or delete items. |
-| ❌ | 🟡 | ➖ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. |
+| ❌ | 🟡 | ❌ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. **Not planned:** The game's own staff tools already do this with proper permission checks: the ban setup lists accounts sharing a browser ID or a similar last IP, and the account search finds accounts by IP, email or browser ID. The original also looped over every account with unescaped SQL. |
 | ❌ | 🟢 | ✅ | [Itemdat Editor](modules/itemdat_editor.md) | A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. |
 | ❌ | 🔴 | ➖ | [Junior Moderator](modules/juniormoderator.md) | Lets staff give selected players a "delete stick" for public chat areas without full superuser access. Each deletion is kept for review, and staff can validate it (move it to the moderated comments log) or restore the comment. Derived from the deputy moderator module. |
 | ❌ | 🟢 | ✅ | [Kick Player](modules/kick.md) | Adds a "Kick Player" link to player bios for staff with user-editing rights, to log a disruptive player out (and optionally lock the account). |
@@ -477,7 +477,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Clan Vault for gems and gold](modules/clanvault.md) | A shared clan treasury for gold and gems. |
 | ❌ | 🔴 | ➖ | [Clan War System](modules/clanwar.md) | An admin-run war between two named factions. |
 | ❌ | 🔴 | ➖ | [Clan War Vault](modules/clanwarvault.md) | A clan gold pool for the Clan Pyramid game: members donate gold, and the leader (or officers, if allowed) spend it on clan attack and defense points, which Clan Pyramid uses for wall-breaking and wall strength. |
-| ❌ | 🟡 | ➖ | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
+| ❌ | 🟡 | ✅ | [Clanabteilungen (Clan Departments)](modules/clanabteilungen.md) | A German-language module that adds two rooms to the clan hall: a suggestion room (a chat board) and a vaulted cellar where a dwarf treasurer lets players lock away gold permanently in exchange for permanent attack/defence bonuses, plus a once-a-day random "recess in the wall" with mostly bad effects. |
 | ❌ | 🔴 | ➖ | [Clans HoF](modules/clanhof.md) | Hall of Fame pages for the Clan Pyramid module: clan points per clan, pyramid kills per player and clan points earned per player, both server-wide and for the player's own clan. |
 | ❌ | 🟡 | ✅ | [Dragon kill requirement for guild leaders](modules/dkreq4gldldrs.md) | Prevents players with too few dragon kills from founding a new clan. |
 | ❌ | 🟡 | ✅ | [Internal Clan Description](modules/inclandesc.md) | Lets a clan leader (and optionally officers) write a description that only clan members see at the top of the clan hall. |
@@ -1255,7 +1255,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
 | ❌ | 🔴 | ➖ | [Graveyard Haunting](modules/graveyard_haunt.md) | The core "Haunt a foe" graveyard favour pulled out into a module for Shinobi Legends' graveyard. It is unfinished: its hooks only run for account id 7 and the haunting itself is buggy. |
 | ❌ | 🟡 | ✅ | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
-| ❌ | 🟡 | ➖ | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
+| ❌ | 🟡 | ✅ | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
 | ❌ | 🔴 | ➖ | [Ramius' Blessing](modules/gravebless.md) | A favor sink in the graveyard: for a large amount of favor (default 500), the death overlord blesses the player's armor or weapon for the rest of the dragon kill, with a small chance of a curse instead. |
 | ❌ | 🟡 | ✅ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ➖ | [Soul Doodads](modules/souldoodad.md) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
@@ -1277,7 +1277,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Lich Encounter](modules/lichencounter.md) | A graveyard event for dead players: a lich asks for a gem and gives a random favor in return. |
 | ❌ | 🟢 | ✅ | [oasis](modules/oasis.md) | A graveyard (death realm) event: a sprite at an oasis offers gold, gems or wisdom. |
 | ❌ | 🟢 | ✅ | [Praying to Ramius](modules/pray.md) | A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead. |
-| ❌ | 🟡 | ➖ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
+| ❌ | 🟡 | ✅ | [River of Souls](modules/styx.md) | A graveyard (shades) special in which dead players may try to escape death, trade with an old soul, or "haunt" a random chat area of the living world. |
 | ❌ | 🟡 | ✅ | [Scavenger](modules/scavenge.md) | A graveyard special where a dead player can loot a pit of bodies, with a follow-up village event in which a wraith comes back to reward or punish them. |
 | ❌ | 🟢 | ✅ | [Soul Gems](modules/soulgem.md) | A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor. |
 | ❌ | 🟢 | ✅ | [Talk Ramius](modules/talktoram.md) | A graveyard event where the dead player chats with Ramius and gains grave fights and favor. |
@@ -1936,14 +1936,14 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Race - Demonic Angel](modules/racedemonangel.md) | A donator-only race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Deryni](modules/racederyni.md) | A Human-style race (one extra forest fight a day) with its own forest village, Cor Culdi, whose stables are rebranded as "Pandora's Ranch". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Donator only Dragon Rider](modules/racedragonr.md) | A donator race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ➖ | [Race - Drachen](modules/raceDrachen.md) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. |
+| ❌ | 🟡 | ✅ | [Race - Drachen](modules/racedrachen.md) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. |
 | ❌ | ⚪ | ❌ | [Race - Draconis (city)](modules/racedraconis.md) | A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Draconus](modules/racedraconus.md) | A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Dragon Rider](modules/racedrider.md) | The original, free version of the Dragon Rider race (living in the Elf village). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Dragoon](modules/racedragoon.md) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drakling](modules/racedrakling.md) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drow](modules/racedrow.md) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ➖ | [Race - Dunkelelf](modules/raceDunkelelf.md) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. |
+| ❌ | 🟡 | ✅ | [Race - Dunkelelf](modules/racedunkelelf.md) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. |
 | ✅ | — | 📦 | [Race - Dwarf](modules/racedwarf.md) | The core Dwarf player race. |
 | ❌ | ⚪ | ❌ | [Race - Elemental](modules/raceelemental.md) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | 📦 | [Race - Elf](modules/raceelf.md) | The core Elf player race. |

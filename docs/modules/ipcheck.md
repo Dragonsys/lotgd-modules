@@ -7,6 +7,9 @@
 ## Summary
 A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's own staff tools already do this with proper permission checks: the ban setup lists accounts sharing a browser ID or a similar last IP, and the account search finds accounts by IP, email or browser ID. The original also looped over every account with unescaped SQL.
+
 ## What it does
 - **Grotto nav** "Nach Multiaccounts suchen" (search for multi-accounts), shown only to superusers whose `allowed` pref is 1 (set for the admin who installs the module).
 - The page loops over account ids 1 to `maxid` and prints id, name, last IP and, if any, the name of one other account with the same last IP.
