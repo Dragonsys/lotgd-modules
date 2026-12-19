@@ -740,6 +740,16 @@
         }
       }
     ],
+    "bladder": [
+      {
+        "version": "3.0.1",
+        "commit": "512218b2415f81b99c487d422d9b5fa56677e8a7",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/bladder.php": "10108038722897c3446036f21836219bac813bdab328757c755eac1ce1cb768e"
+        }
+      }
+    ],
     "blockcorenavs": [
       {
         "version": "2.0.1",
@@ -1235,6 +1245,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/configstartingeq.php": "66e158cf320444ab7cae114e1e1d725b2fb208817b441e6da531814a5e11f849"
+        }
+      }
+    ],
+    "confirmrs": [
+      {
+        "version": "2.0.1",
+        "commit": "512218b2415f81b99c487d422d9b5fa56677e8a7",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/confirmrs.php": "e808e9f6950b5f8af6d133775906bb2174c5398c45c37439a2229235477a5643"
         }
       }
     ],
@@ -3202,6 +3222,16 @@
         }
       }
     ],
+    "gpprof1": [
+      {
+        "version": "1.0.1",
+        "commit": "512218b2415f81b99c487d422d9b5fa56677e8a7",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gpprof1.php": "3424cc98cec44cf4542b95fea6ac5492c6af8b1565571eff563cdca09a366b04"
+        }
+      }
+    ],
     "grassyfield": [
       {
         "version": "2.0.1",
@@ -3379,6 +3409,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/grotto_logout.php": "b895ebafc858c4016a6dd14bd436aface8dfceb2207fa528b72e51f9e0464df3"
+        }
+      }
+    ],
+    "guido": [
+      {
+        "version": "2.0.1",
+        "commit": "512218b2415f81b99c487d422d9b5fa56677e8a7",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/guido.php": "ca98084197f3af7418a16f418a98ab40ade132a2a74352c8cfd6356257a47433"
         }
       }
     ],
@@ -5572,6 +5612,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/ravenswoop.php": "bc92045a5c3c41aebdee01eda80b636bad07718d258a34f6ae17a6afb8599256"
+        }
+      }
+    ],
+    "rbuffdwarf": [
+      {
+        "version": "2.0.1",
+        "commit": "512218b2415f81b99c487d422d9b5fa56677e8a7",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rbuffdwarf.php": "b0e9a089d94431c3b58a19e60f00e5a27bbb15befcf7b747ff0faa4d71b9eb23"
         }
       }
     ],
