@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (475)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (949)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (948)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (342)
 
@@ -1828,7 +1828,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
 | ❌ | 🔴 | ➖ | [Lonny's Castle](modules/lonnycastle.md) | A large explorable castle reached from one village. |
 | ❌ | 🔴 | ➖ | [Medallion Contest](modules/medcontest.md) | A server-wide scavenger hunt: players pay 2 gems to join, then randomly "find" medallions while clicking around the game and turn them in for points. |
-| ❌ | 🟡 | ➖ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
+| ❌ | 🟡 | 🚧 | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
 | ❌ | 🔴 | ➖ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ➖ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf. |
