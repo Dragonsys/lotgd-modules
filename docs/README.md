@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
-- 🚧 **Converted - Not Tested** (4)
-- ➖ **Not Started** (940)
+- 🚧 **Converted - Not Tested** (5)
+- ➖ **Not Started** (939)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (344)
 
@@ -1943,7 +1943,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Race - Dragoon](modules/racedragoon.md) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drakling](modules/racedrakling.md) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drow](modules/racedrow.md) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ➖ | [Race - Dunkelelf](modules/racedunkelelf.md) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. |
+| ❌ | 🟡 | 🚧 | [Race - Dunkelelf](modules/racedunkelelf.md) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. |
 | ✅ | — | 📦 | [Race - Dwarf](modules/racedwarf.md) | The core Dwarf player race. |
 | ❌ | ⚪ | ❌ | [Race - Elemental](modules/raceelemental.md) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | 📦 | [Race - Elf](modules/raceelf.md) | The core Elf player race. |
