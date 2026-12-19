@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (467)
-- 🚧 **Converted - Not Tested** (4)
-- ➖ **Not Started** (954)
+- 🚧 **Converted - Not Tested** (5)
+- ➖ **Not Started** (953)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (341)
 
@@ -1170,7 +1170,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Game Setting (special)](modules/gameset.md) | For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. **Incompatible:** Resurrection's new day refuses races and specialties outside the bundled ones, so its forced values would block every new day. |
 | ❌ | 🟢 | ✅ | [Gift for a Date](modules/gforadate.md) | Gives every player a gem gift at their first new day on an admin-chosen date, with an admin-written reason. |
 | ❌ | 🟡 | ❌ | [Gravatar](modules/gravatar.md) | Shows each player's Gravatar (looked up by their registered email address) on their bio page. **Not planned:** Loads each player's picture from gravatar.com, and Resurrection loads nothing from other sites. |
-| ❌ | 🟡 | ➖ | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
+| ❌ | 🟡 | 🚧 | [Guido the Goblin](modules/guido.md) | Stops players with a negative bank balance (bank debt) from fighting the Green Dragon until they pay the debt from gold on hand. |
 | ❌ | 🔴 | ➖ | [Hall of Fame: Clan Dragon Kills](modules/hofclandk.md) | Adds a Hall of Fame page ranking clans by the total dragon kills of their members. |
 | ❌ | 🔴 | ➖ | [Hall of Fame: Clan Player Kills](modules/hofclanpk.md) | A Hall of Fame list ranking clans by the total player kills of their members, using the `pktrack` module's counts. |
 | ❌ | 🔴 | ➖ | [Helping Options for Core Edits](modules/gameoptions.md) | A storage module for the German dragonprime_lotgd.de server's core edits: it only defines player preferences those edits read and restores a saved chat input. On a stock 1.1.x core it does nothing useful. |
