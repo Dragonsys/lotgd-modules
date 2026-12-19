@@ -5,9 +5,9 @@
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (945)
+- ➖ **Not Started** (944)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (343)
+- ❌ **Not Planned** (344)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -175,7 +175,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Inactive Moderators](modules/inactivemods.md) | A superuser grotto page listing staff accounts that have not logged in for a set number of days. |
 | ❌ | 🔴 | ➖ | [Insert into tables from CSV](modules/tableinsertfromcsv.md) | A staff tool that fetches a semicolon-separated file from a URL and inserts every line as a row into any database table. Powerful and unsafe; only enable it for fully trusted admins, and preferably not at all. |
 | ❌ | 🔴 | ➖ | [Inventory Viewer for Admins](modules/inventoryviewer.md) | Shows a player's item inventory inside the Grotto user editor and lets the admin add or delete items. |
-| ❌ | 🟡 | ➖ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. |
+| ❌ | 🟡 | ❌ | [ipcheck](modules/ipcheck.md) | A simple German-language multi-account finder for the Superuser Grotto: lists accounts by id with their last IP and another account sharing that IP. **Not planned:** The game's own staff tools already do this with proper permission checks: the ban setup lists accounts sharing a browser ID or a similar last IP, and the account search finds accounts by IP, email or browser ID. The original also looped over every account with unescaped SQL. |
 | ❌ | 🟢 | ✅ | [Itemdat Editor](modules/itemdat_editor.md) | A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. |
 | ❌ | 🔴 | ➖ | [Junior Moderator](modules/juniormoderator.md) | Lets staff give selected players a "delete stick" for public chat areas without full superuser access. Each deletion is kept for review, and staff can validate it (move it to the moderated comments log) or restore the comment. Derived from the deputy moderator module. |
 | ❌ | 🟢 | ✅ | [Kick Player](modules/kick.md) | Adds a "Kick Player" link to player bios for staff with user-editing rights, to log a disruptive player out (and optionally lock the account). |
