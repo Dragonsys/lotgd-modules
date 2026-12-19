@@ -6,10 +6,14 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function pitofdoom_getmoduleinfo(){
 	$info = array(
 		"name"=>"Pit Of Doom?",
-		"version"=>"2.0.1",
+		"version"=>"2.0.2",
 		"author"=>"Peter Corcoran - Spell Check by Lee Thomas<br>Converted by Eric Baugh",
 		"category"=>"Forest Specials",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/pitofdoom/pitofdoom.zip",
+		"settings"=>array(
+			"Pit Of Doom - Settings,title",
+			"lodgepoints"=>"Hunters Lodge points the lodge prize gives (0 removes the prize),int|0",
+		),
 	);
 	return $info;
 }
@@ -77,7 +81,11 @@ function pitofdoom_runevent($type,$link) {
 					case 4:
 						break;
 				}
-				$possable = array("gems","gold","potion","forestf","lodge");
+				$possable = array("gems","gold","potion","forestf");
+				$lodgepts = max(0, (int)get_module_setting("lodgepoints"));
+				if($lodgepts > 0){
+					$possable[] = "lodge";
+				}
 				if(is_module_active("coins")){
 					$possable[] = "magicalcoin";
 				}
@@ -87,8 +95,8 @@ function pitofdoom_runevent($type,$link) {
 					$rand1 = e_rand(1,10);
 					$rand2 = e_rand(1,10);
 					if($rand1 == $rand2){
-						$rand3 = e_rand(1,$len);
-						$got[] = $possable[$rand3] ?? '';
+						$rand3 = e_rand(0,$len-1);
+						$got[] = $possable[$rand3];
 					}
 				}
 				output("`^You think it would be wise to search the dead body for valuables. You find...`n");
@@ -118,8 +126,8 @@ function pitofdoom_runevent($type,$link) {
 								$session['user']['turns']+=2;
 								break;	
 							case "lodge":
-								output("`^...A membership card for the Hunters Lodge. With 50 points on it!`n");			
-								$session['user']['donation'] += 50;
+								output("`^...A membership card for the Hunters Lodge. With %s points on it!`n", $lodgepts);
+								$session['user']['donation'] += $lodgepts;
 								break;
 							case "magicalcoin":
 								output("`^...A weird looking magical coin`n");
