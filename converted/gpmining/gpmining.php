@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gpmining_getmoduleinfo(){
 $info = array(
 "name"=>"GP Profession Module -- Mining",
-"version"=>"1.0.0",
+"version"=>"1.0.1",
 "author"=>"Derek<br>Converted by Eric Baugh",
 "category"=>"Profession",
-"download"=>"",
+"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gpmining/gpmining.zip",
 "settings"=>array(
 
 "General,title",
