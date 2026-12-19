@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (467)
-- 🚧 **Converted - Not Tested** (3)
-- ➖ **Not Started** (955)
+- 🚧 **Converted - Not Tested** (4)
+- ➖ **Not Started** (954)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (341)
 
@@ -1818,7 +1818,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Battle Arena](modules/battlearena.md) | A village arena where players pay gold and a turn to fight a ladder of ten fixed gladiators, earning "battle points", gold and a spot on a ranking list. |
 | ❌ | 🔴 | ➖ | [Battle Potions](modules/battlepotions.md) | A village shop that sells up to 20 admin-defined potions, paid for in alternate currencies, which players can drink during forest fights for one-round attack, defence or healing effects. |
 | ❌ | 🔴 | ➖ | [BlackJack](modules/blackjack.md) | A blackjack table for the PQcomp casino. |
-| ❌ | 🟡 | ➖ | [Bladder](modules/bladder.md) | A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. |
+| ❌ | 🟡 | 🚧 | [Bladder](modules/bladder.md) | A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. |
 | ❌ | 🟢 | ✅ | [Casino](modules/pqcasino.md) | A village casino with a chat area and a simple "High Card" game against the dealer. |
 | ❌ | 🔴 | ❌ | [Elvin gift Shop](modules/elvingiftshop.md) | A village gift shop (elven-themed copy of Lonny Luberts' PQ gift shop) where players pay gold to send another player a named gift with an optional note. **Not planned:** An elven copy of the PQ gift shop; the converted `pqgiftshop3` 3.1.0 has its gifts as its "Elven Treasures" shelf. |
 | ❌ | 🔴 | ➖ | [Emoticons](modules/emoticons.md) | Replaces `*keyword*` codes in commentary with small smiley images and shows a row of clickable smilies under the chat box, with a popup tool for adding, renaming and deleting emoticons. |
