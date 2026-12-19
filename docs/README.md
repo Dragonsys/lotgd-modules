@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (944)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (943)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (344)
 
@@ -1255,7 +1255,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Grave Speak](modules/gravespeak.md) | Lets dead players buy, for favor, the ability to read and post in a living village's chat from the Shades ("speaks from beyond"). |
 | ❌ | 🔴 | ➖ | [Graveyard Haunting](modules/graveyard_haunt.md) | The core "Haunt a foe" graveyard favour pulled out into a module for Shinobi Legends' graveyard. It is unfinished: its hooks only run for account id 7 and the haunting itself is buggy. |
 | ❌ | 🟡 | ✅ | [Ramius is Pleased](modules/ramiuspleased.md) | An admin-switchable "Ramius is pleased" mode. |
-| ❌ | 🟡 | ➖ | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
+| ❌ | 🟡 | 🚧 | [Ramius liebling](modules/ramiusdarling.md) | A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German. |
 | ❌ | 🔴 | ➖ | [Ramius' Blessing](modules/gravebless.md) | A favor sink in the graveyard: for a large amount of favor (default 500), the death overlord blesses the player's armor or weapon for the rest of the dragon kill, with a small chance of a curse instead. |
 | ❌ | 🟡 | ✅ | [Ramius' Crystals](modules/ramcry.md) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ➖ | [Soul Doodads](modules/souldoodad.md) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
