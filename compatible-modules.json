@@ -2996,6 +2996,16 @@
         }
       }
     ],
+    "gemverkauf": [
+      {
+        "version": "2.0.1",
+        "commit": "cb603557577e4f4c48712b36d95ba06e3c8d14bd",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gemverkauf.php": "12ec66742d8657486575801f5d161b0b53e955fceb40c4caf5033aa12047a05b"
+        }
+      }
+    ],
     "generalstore": [
       {
         "version": "2.1.0",
@@ -4597,6 +4607,16 @@
         }
       }
     ],
+    "morgue": [
+      {
+        "version": "2.0.1",
+        "commit": "cb603557577e4f4c48712b36d95ba06e3c8d14bd",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/morgue.php": "ea0de62ca1244f47741a83e12f8e5f2ee31a3cd3440c11ed9c1b24f3d880e34c"
+        }
+      }
+    ],
     "morna": [
       {
         "version": "2.0.1",
@@ -5624,6 +5644,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/randop.php": "bef9f50502e48426d98240257c571483c53821f7812fb92cb02d54d5b3fe76ac"
+        }
+      }
+    ],
+    "rassengaerten": [
+      {
+        "version": "2.0.1",
+        "commit": "cb603557577e4f4c48712b36d95ba06e3c8d14bd",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/rassengaerten.php": "8682938a64948c9d545a8256b05ca88e91989fb5536573b4e6f6e4d94ac7ed7a"
         }
       }
     ],
