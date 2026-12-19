@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rassengaerten_getmoduleinfo(){
     $info = array(
         "name"=>"Gardens of the Races",
-        "version"=>"2.0",
+        "version"=>"2.0.1",
         "author"=>"Apollon<br>Converted by Eric Baugh",
         "category"=>"gardens",
-        "download"=>"",
+        "download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rassengaerten/rassengaerten.zip",
         "settings"=>array(
 			"The Garden of the Elves,title",
 			"garten1"=>"What should the elf garden be called?,string,50|Garden of the Singing Forests",

@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gemverkauf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gem Trading (Buying and Selling)",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Oliver Wellinghoff<br>Converted by Eric Baugh",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gemverkauf/gemverkauf.zip",
 		"settings"=>array(
 			"Gem Trading (Buying and Selling) - Settings,title",
 			"menge"=>"How many gems are in stock?,int,0,100|10",

@@ -3,8 +3,8 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (475)
-- 🚧 **Converted - Not Tested** (3)
+- ✅ **Converted** (478)
+- 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (946)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (342)
@@ -1093,7 +1093,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Diancecht's Waterfall](modules/dianfall.md) | A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. |
 | ❌ | 🟢 | ✅ | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
-| ❌ | 🟡 | 🚧 | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
+| ❌ | 🟡 | ✅ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
 | ❌ | 🟢 | ✅ | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
 | ❌ | 🟡 | ✅ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ➖ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
@@ -1158,7 +1158,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
 | ❌ | 🟡 | ✅ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
 | ❌ | 🔴 | ➖ | [Easter Egg Hunt](modules/easteregghunt.md) | An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. |
-| ❌ | 🟡 | 🚧 | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
+| ❌ | 🟡 | ✅ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
 | ❌ | 🔴 | ➖ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
 | ❌ | 🟢 | ❌ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
 | ❌ | 🟡 | ✅ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
@@ -1828,7 +1828,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
 | ❌ | 🔴 | ➖ | [Lonny's Castle](modules/lonnycastle.md) | A large explorable castle reached from one village. |
 | ❌ | 🔴 | ➖ | [Medallion Contest](modules/medcontest.md) | A server-wide scavenger hunt: players pay 2 gems to join, then randomly "find" medallions while clicking around the game and turn them in for points. |
-| ❌ | 🟡 | 🚧 | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
+| ❌ | 🟡 | ✅ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
 | ❌ | 🔴 | ➖ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ➖ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf. |

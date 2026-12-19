@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function morgue_getmoduleinfo(){
 	$info = array(
 		"name"=>"Morgue",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Lonny Luberts, translated and enriched by LandFloh<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/morgue/morgue.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"prefs"=>array(
 			"Morgue Module User Prefs,title",

@@ -1,8 +1,8 @@
 # Gem Trading (Buying and Selling)
 
-`gemverkauf.php` · **Category:** General · **Version:** 2.0 · **Author:** Oliver Wellinghoff
+`gemverkauf.php` · **Category:** General · **Version:** 2.0.1 · **Author:** Oliver Wellinghoff
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 The gypsy in the village buys and sells gems for gold from one stock shared by every player. In her tent she says how many gems she has and whether she is buying. A player can buy 1, 2 or 3 gems
@@ -11,10 +11,13 @@ Buying lowers the stock and selling raises it, so prices follow it. The module w
 
 ## Installing on Resurrection
 1. Copy `gemverkauf.php` into the game's `modules/` folder. Copy the `assets/gemverkauf` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'gemverkauf'` to `resurrection_bundled_modules()` and
-   `'gemverkauf' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gemverkauf` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'gemverkauf'` to `resurrection_bundled_modules()` and
+   `'gemverkauf' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -29,6 +32,7 @@ Buying lowers the stock and selling raises it, so prices follow it. The module w
 
 ## Changes from the original
 - Version raised from 1.01 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gemverkauf/gemverkauf.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard; dropped the closing `?>`. The support folder `modules/gemverkauf/` (a hook dispatcher, one file for each hook and one for each trade) is merged into `gemverkauf.php`.
 - **Translated from German into English:** the module name, the setting and preference labels, the gypsy's talk, the nav links and both trade pages. The file is saved as UTF-8 (the original was Latin-1).
 - **PHP 8 fatal error fixed.** `$_GET[op]`, `$_GET[menge]` and `$_GET[subop]` were bare words; buying and selling never ran. The page now reads `op` (`buy` or `sell`) and the amount (`n`, 1 to 3) through the game's input
