@@ -1,8 +1,8 @@
 # River of Souls
 
-`styx.php` · **Category:** Graveyard Specials · **Version:** 2.0 · **Author:** A. Rauch (anpera)
+`styx.php` · **Category:** Graveyard Specials · **Version:** 2.0.1 · **Author:** A. Rauch (anpera)
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A special event in the Land of the Shades. While searching the graveyard a dead player can find the River of Souls and:
@@ -15,16 +15,20 @@ The module was translated from German. The original's German support notes carry
 
 ## Installing on Resurrection
 1. Copy `styx.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'styx'` to `resurrection_bundled_modules()` and
-   `'styx' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `styx` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'styx'` to `resurrection_bundled_modules()` and
+   `'styx' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None. The event appears only while the game's graveyard special chance setting ("gravechance") is above 0, as for every graveyard event.
 
 ## Changes from the original
 - Version raised from 25082004 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/styx/styx.zip>). Nothing else changed from the tested 2.0.
 - Version raised from 25082004 (the original "25082004ger" is one character too long for the game's module table, which keeps 10) to 2.0 when it is shipped, the download link blanked, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`; removed the debug message and the install step that wrote English translations into the translation table (it used `each()`, which PHP no longer has), and the uninstall step that deleted them.
 - **Translated from German into English:** all text, the links and the news line, now written in English in the code (no translation rows are needed). The module keeps its name. The file is saved as UTF-8 (the original was Latin-1).

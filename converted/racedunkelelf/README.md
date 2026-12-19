@@ -1,8 +1,8 @@
 # Race - Dark Elf
 
-`racedunkelelf.php` · **Category:** Races · **Version:** 2.0 · **Author:** Eliwood
+`racedunkelelf.php` · **Category:** Races · **Version:** 2.0.1 · **Author:** Eliwood
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Adds the race **Dark Elf** to the game's race choice. A Dark Elf gets the buff "Dark Elf Abilities" on every new day: extra attack and extra defense of 1 plus a seventh of the player's level (rounded down), for the whole day, also in PvP and with the master.
@@ -11,10 +11,13 @@ The module was translated from German. The original's German support notes carry
 
 ## Installing on Resurrection
 1. Copy `racedunkelelf.php` into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'racedunkelelf'` to `resurrection_bundled_modules()` and
-   `'racedunkelelf' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `racedunkelelf` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'racedunkelelf'` to `resurrection_bundled_modules()` and
+   `'racedunkelelf' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -23,6 +26,7 @@ The module was translated from German. The original's German support notes carry
 
 ## Changes from the original
 - Version raised from 1.5 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/racedunkelelf/racedunkelelf.zip>). Nothing else changed from the tested 2.0.
 - **Renamed from `raceDunkelelf` to `racedunkelelf`:** the game wants module names in lower case. The race is called "Dark Elf" (the original "Dunkelelf") and the module "Race - Dark Elf".
 - Version raised from 1.5 to 2.0 when it is shipped, the download link blanked, and "Converted by Eric Baugh" added to the author.
 - Added the entry guard; dropped the closing `?>`.

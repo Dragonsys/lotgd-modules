@@ -4,10 +4,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function ramiusdarling_getmoduleinfo(){
 	$info = array(
 		"name"=>"Ramius' Darling",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Twilight<br>Converted by Eric Baugh",
 		"category"=>"Graveyard",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/ramiusdarling/ramiusdarling.zip",
 		"settings"=>array(
 			),
 		"prefs"=>array(

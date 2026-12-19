@@ -13,10 +13,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function racedrachen_getmoduleinfo(){
 	$info = array(
 		"name"=>"Race - Dragon",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Lord Eliwood<br>Converted by Eric Baugh",
 		"category"=>"Races",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/racedrachen/racedrachen.zip",
 		"settings"=>array(
 		"Dragon Race Settings,title",
 		"minedeathchance"=>"Chance for Dragons to die in the mine,range,0,100,1|90",

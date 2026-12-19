@@ -12,10 +12,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function racedunkelelf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Race - Dark Elf",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Eliwood<br>Converted by Eric Baugh",
 		"category"=>"Races",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/racedunkelelf/racedunkelelf.zip",
 		"settings"=>array(
 		"Dark Elf Race Settings,title",
 		"minedeathchance"=>"Chance for Dark Elves to die in the mine,range,0,100,1|90",

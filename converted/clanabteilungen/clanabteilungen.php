@@ -6,9 +6,9 @@ function clanabteilungen_getmoduleinfo() {
 	$info = array(
 		"name"=>"Clan Departments",
 		"author"=>"Arvex<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Clan",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/clanabteilungen/clanabteilungen.zip",
 		"settings"=>array(
 			"Vault Cellar,title",
 				"schatzmeister"=>"Name of the treasurer,string,40|Wiggl",

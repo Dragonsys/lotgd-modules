@@ -16,9 +16,9 @@ function styx_getmoduleinfo(){
 	$info = array(
 		"name"=>"River of Souls",
 		"author"=>"A. Rauch (anpera)<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"Graveyard Specials",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/styx/styx.zip",
 	);
 	return $info;
 }
