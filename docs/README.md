@@ -5,9 +5,9 @@
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (478)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (946)
+- ➖ **Not Started** (945)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (342)
+- ❌ **Not Planned** (343)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -568,7 +568,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Anglernpc](modules/Anglernpc.md) | A fake "player" NPC, Der kleine Angler ("the little angler"), who is kept permanently online and randomly posts rude or teasing comments in the village chat, often insulting the player who is viewing the page. Part of the German "Der kleine Angler" set (with duell, news and a stones event) and adapted from Lonny Luberts' Violet NPC. |
-| ❌ | 🟡 | ➖ | [Duel](modules/duell.md) | A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat. |
+| ❌ | 🟡 | ➖ | [Duel](modules/duell.md) | A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat. **Needs game core changes:** The village fight cannot be run here: the game hands module fights only to travel encounters, so this duel needs a game change first. It stays Not Started until the game supports it. |
 | ❌ | 🔴 | ➖ | [news](modules/news.md) | Part of the German "Der kleine Angler" set: on random village page views it adds a made-up news item about Der kleine Angler to the daily news, often naming (and insulting) the player who triggered it. |
 
 ## Der Platz der Voelker
@@ -772,7 +772,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. **Not planned:** The game's own Healer's Hut already heals companions with the same price formula and texts, so the module would only add a second copy of the same offer. |
 | ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ➖ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
-| ❌ | 🟡 | ➖ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. |
+| ❌ | 🟡 | ❌ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. **Not planned:** It is a near copy of the converted `bankeagle` (send the gold you carry to the bank from the forest), adding only a flat fee. |
 | ❌ | 🟢 | ✅ | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
 | ❌ | 🔴 | ➖ | [Door Arena](modules/doorarena.md) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | ⚪ | ❌ | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. **Incompatible:** Resurrection runs no custom creature AI scripts, so a dragon script would break the dragon fight. |
