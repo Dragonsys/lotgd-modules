@@ -3348,6 +3348,14 @@
     ],
     "gravegold": [
       {
+        "version": "2.0.2",
+        "commit": "92b9b15ab0e7bd1d251b48f6fa2cffb07a7d4905",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gravegold.php": "87ed3127365191deedf66d6fb7e60258eb4b69b5717e02c071154c11eec10241"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -5174,6 +5182,14 @@
     ],
     "pitofdoom": [
       {
+        "version": "2.0.2",
+        "commit": "92b9b15ab0e7bd1d251b48f6fa2cffb07a7d4905",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/pitofdoom.php": "874683a683a8250fec038a926a52a8f076d59880051909ac4ec1bea97d90ece4"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
@@ -5958,6 +5974,14 @@
       }
     ],
     "samurai": [
+      {
+        "version": "2.0.2",
+        "commit": "92b9b15ab0e7bd1d251b48f6fa2cffb07a7d4905",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/samurai.php": "a3f5a925fc9de1fa95afdaefe183e85b68184cb1fb2307ec66f749919bc19b8a"
+        }
+      },
       {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
