@@ -3222,6 +3222,16 @@
         }
       }
     ],
+    "gpmining": [
+      {
+        "version": "1.0.1",
+        "commit": "3c277ee42c0ee6514f57623132fb97792a0d8386",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gpmining.php": "6a7049986abbbe74b25e8cbeeae66e13906b41412ca73aacc48a828ebf0012f5"
+        }
+      }
+    ],
     "gpprof1": [
       {
         "version": "1.0.1",
@@ -3229,6 +3239,26 @@
         "min_game": "1.5.0",
         "files": {
           "modules/gpprof1.php": "3424cc98cec44cf4542b95fea6ac5492c6af8b1565571eff563cdca09a366b04"
+        }
+      }
+    ],
+    "gpskinning": [
+      {
+        "version": "1.0.1",
+        "commit": "3c277ee42c0ee6514f57623132fb97792a0d8386",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gpskinning.php": "4b07bbc0a4f7ee9828cc72dca90227dd9f42f442c13d3529e54d252feee75a72"
+        }
+      }
+    ],
+    "gpwoodcutting": [
+      {
+        "version": "1.0.1",
+        "commit": "3c277ee42c0ee6514f57623132fb97792a0d8386",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/gpwoodcutting.php": "b0bbfb6173c58e91ade1f8ab861f43d05d1fad5300ebf06e62d1217595217ff1"
         }
       }
     ],
