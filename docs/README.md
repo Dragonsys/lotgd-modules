@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (472)
-- 🚧 **Converted - Not Tested** (1)
-- ➖ **Not Started** (951)
+- 🚧 **Converted - Not Tested** (2)
+- ➖ **Not Started** (950)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (342)
 
@@ -1856,7 +1856,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [GP Profession Module -- Prof. 3](modules/gpprof3.md) | A blank, fully admin-configured "gathering and production" profession: players gather raw materials, refine them, and craft weapons or armor (1–15 attack/defense) they can wear or sell. **Not planned:** Identical to `gpprof1` apart from its name (a third profession slot); only `gpprof1` will be converted. |
 | ❌ | 🟡 | ❌ | [GP Profession Module -- Prof. 4](modules/gpprof4.md) | A blank, fully admin-configured "gathering and production" profession: players gather raw materials, refine them, and craft weapons or armor (1–15 attack/defense) they can wear or sell. **Not planned:** Identical to `gpprof1` apart from its name (a fourth profession slot); only `gpprof1` will be converted. |
 | ❌ | 🟡 | ❌ | [GP Profession Module -- Prof. 5](modules/gpprof5.md) | A blank, fully admin-configured "gathering and production" profession: players gather raw materials, refine them, and craft weapons or armor (1–15 attack/defense) they can wear or sell. **Not planned:** Identical to `gpprof1` apart from its name (a fifth profession slot); only `gpprof1` will be converted. |
-| ❌ | 🟡 | ➖ | [GP Profession Module -- Skinning](modules/gpskinning.md) | A preset of the GP gathering and production profession: players skin hides at "The Slaughterhouse", tan them into leather and craft leather armor (1–15 defense) to wear or sell. |
+| ❌ | 🟡 | 🚧 | [GP Profession Module -- Skinning](modules/gpskinning.md) | A preset of the GP gathering and production profession: players skin hides at "The Slaughterhouse", tan them into leather and craft leather armor (1–15 defense) to wear or sell. |
 | ❌ | 🟡 | ➖ | [GP Profession Module -- Woodcutting](modules/gpwoodcutting.md) | A preset of the GP gathering and production profession: players chop tree trunks at "The Lumberyard", saw them into logs and fletch bows (1–15 attack) to wear or sell. |
 
 ## PVP
