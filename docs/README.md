@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (475)
-- 🚧 **Converted - Not Tested** (1)
-- ➖ **Not Started** (948)
+- 🚧 **Converted - Not Tested** (2)
+- ➖ **Not Started** (947)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (342)
 
@@ -1093,7 +1093,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Diancecht's Waterfall](modules/dianfall.md) | A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. |
 | ❌ | 🟢 | ✅ | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
-| ❌ | 🟡 | ➖ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
+| ❌ | 🟡 | 🚧 | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
 | ❌ | 🟢 | ✅ | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
 | ❌ | 🟡 | ✅ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ➖ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
