@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function bladder_getmoduleinfo(){
 	$info = array(
 		"name"=>"Bladder",
-		"version"=>"3.0",
+		"version"=>"3.0.1",
 		"author"=>"Lonny Luberts<br>Converted by Eric Baugh",
 		"category"=>"PQcomp",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bladder/bladder.zip",
 		"vertxtloc"=>"http://www.pqcomp.com/",
 		"prefs"=>array(
 			"Bladder Module User Preferences,title",

@@ -1,8 +1,8 @@
 # GP Profession Module -- Prof. 1
 
-`gpprof1.php` · **Category:** Profession · **Version:** 1.0.0 · **Author:** Derek
+`gpprof1.php` · **Category:** Profession · **Version:** 1.0.1 · **Author:** Derek
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 A blank gather-and-craft profession that the admin fills in with names. Players gather raw materials (up to a set number a day), refine them into bars, and craft weapons or armor
@@ -12,10 +12,13 @@ The original needed three shared files from `modules/lib/`; their code is now in
 
 ## Installing on Resurrection
 1. Copy `gpprof1.php` into the game's `modules/` folder. Copy the `assets/gpprof1` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'gpprof1'` to `resurrection_bundled_modules()` and
-   `'gpprof1' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gpprof1` 1.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'gpprof1'` to `resurrection_bundled_modules()` and
+   `'gpprof1' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 About 330 settings in groups, as in the original. Leave a name blank to hide that part.
@@ -34,6 +37,7 @@ waiting to be worn or sold.
 
 ## Changes from the original
 - Version raised from v0.9.8 to 1.0.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 1.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gpprof1/gpprof1.zip>). Nothing else changed from the tested 1.0.0.
 - Added the entry guard, and merged the three shared files (`gphook.php`, `gprun.php`, `gpfunc.php`) into the module as `gpprof1_*` functions. The `superuser` hook that only listed the module was left out.
 - Every step that changes something (gather, refine, craft, wear, sell, buy) is a POST button with the game's tokens, worked out again on the locked account. A link, a form sent twice, made by hand
   or sent after anything it depends on changed is refused and changes nothing.

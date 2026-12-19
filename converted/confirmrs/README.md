@@ -1,8 +1,8 @@
 # Confirm Race and Specialty
 
-`confirmrs.php` · **Category:** RPGSL · **Version:** 2.0 · **Author:** RPGSL
+`confirmrs.php` · **Category:** RPGSL · **Version:** 2.0.1 · **Author:** RPGSL
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Lets a character change their mind about the race or the specialty they just picked. At the first new day of a life (a new character,
@@ -11,10 +11,13 @@ A button takes the choice back and sends the player to the matching choice page 
 
 ## Installing on Resurrection
 1. Copy `confirmrs.php` (and the `confirmrs/` folder, which holds the original read-me) into the game's `modules/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'confirmrs'` to `resurrection_bundled_modules()` and
-   `'confirmrs' => '2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `confirmrs` 2.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'confirmrs'` to `resurrection_bundled_modules()` and
+   `'confirmrs' => '2.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -30,6 +33,7 @@ A button takes the choice back and sends the player to the matching choice page 
 
 ## Changes from the original
 - Version raised from 1.11 to 2.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/confirmrs/confirmrs.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard. The take-back is a POST button with the game's tokens: a link, a reload, a form sent twice, a form from an old page or a form sent after
   the choice changed is refused and changes nothing. The choice is checked again inside the one transaction that takes it back.
 - The buttons moved to the new day page (the `newday` hook). In this game the `setrace` and `set-specialty` hooks are told only to the module that owns the chosen race or specialty,

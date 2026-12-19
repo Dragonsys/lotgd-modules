@@ -5,10 +5,10 @@ function confirmrs_getmoduleinfo()
     $info = array
     (
         "name" 			=> "Confirm Race and Specialty",
-        "version" 		=> "2.0",
+        "version" 		=> "2.0.1",
         "author"		=> "RPGSL<br>Converted by Eric Baugh",
         "category" 		=> "RPGSL",
-        "download" 		=> "",
+        "download" 		=> "https://github.com/Dragonsys/lotgd-modules/raw/master/converted/confirmrs/confirmrs.zip",
         "vertxtloc" 	=> "http://www.rpdragon.com/",
         "description"	=> "Allows characters to change their minds when choosing race and specialty.",
         "settings" 		=> array

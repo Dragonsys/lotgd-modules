@@ -5,9 +5,9 @@ function guido_getmoduleinfo(){
 	$info = array(
 		"name"=>"Guido the Goblin",
 		"author"=>"Chris Vorndran<br>Converted by Eric Baugh",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"category"=>"General",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/guido/guido.zip",
 	);
 	return $info;
 }

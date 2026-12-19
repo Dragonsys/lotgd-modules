@@ -1,8 +1,8 @@
 # Bladder
 
-`bladder.php` · **Category:** PQcomp · **Version:** 3.0 · **Author:** Lonny Luberts
+`bladder.php` · **Category:** PQcomp · **Version:** 3.0.1 · **Author:** Lonny Luberts
 
-**Conversion status:** 🚧 Converted - Not Tested (Resurrection Enhanced)
+**Conversion status:** ✅ Converted (Resurrection Enhanced)
 
 ## What it does
 Gives every character a bladder that fills with each new day and shows as a percentage in the "Vital Info" stats. From 20 it warns the player in the village
@@ -12,10 +12,13 @@ With the inn toilet setting on, the inn has "The Head", where a player can use t
 
 ## Installing on Resurrection
 1. Copy `bladder.php` into the game's `modules/` folder. Copy the `assets/bladder` folder into the game's `assets/` folder.
-2. Resurrection only installs modules on its bundled list. Add `'bladder'` to `resurrection_bundled_modules()` and
-   `'bladder' => '3.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php`.
-   A Resurrection update replaces that file, so add them again after each update.
-3. In the game, open the Modules page, install the module, then activate it.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bladder` 3.0.1 is on the game's
+   compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
+   ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
+   itself, which installs only its bundled modules, add `'bladder'` to `resurrection_bundled_modules()` and
+   `'bladder' => '3.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Default |
@@ -32,6 +35,7 @@ With the inn toilet setting on, the inn has "The Head", where a player can use t
 
 ## Changes from the original
 - Version raised from 2.01 to 3.0, the download link left blank, and "Converted by Eric Baugh" added to the author.
+- Version 3.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/bladder/bladder.zip>). Nothing else changed from the tested 3.0.
 - Added the entry guard, and the author's colour codes were taken out of the author line.
 - The setting for how much the bladder fills at a new day was never read (the original always added 2). It is now used, and its default is 2, so the game plays as the original did.
 - The inn toilet is a page with a POST button and the game's tokens, usable once a day; a form sent twice, made by hand or sent after the bladder changed is refused. The "used today" flag is cleared at the new day

@@ -5,10 +5,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function gpprof1_getmoduleinfo(){
 $info = array(
 "name"=>"GP Profession Module -- Prof. 1",
-"version"=>"1.0.0",
+"version"=>"1.0.1",
 "author"=>"Derek<br>Converted by Eric Baugh",
 "category"=>"Profession",
-"download"=>"",
+"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/gpprof1/gpprof1.zip",
 "settings"=>array(
 
 "General,title",

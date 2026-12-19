@@ -8,10 +8,10 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 function rbuffdwarf_getmoduleinfo(){
 	$info = array(
 		"name"=>"Gold Fever",
-		"version"=>"2.0",
+		"version"=>"2.0.1",
 		"author"=>"Jason Tomlinson<br>Converted by Eric Baugh",
 		"category"=>"Racial Buff",
-		"download"=>"",
+		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/converted/rbuffdwarf/rbuffdwarf.zip",
 		"settings"=>array(
 			"Gold Fever,title",
 			//The amount of max hp's and xp loss on death is adjustable by the user
