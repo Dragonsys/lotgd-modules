@@ -4,8 +4,8 @@
 
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (467)
-- 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (958)
+- 🚧 **Converted - Not Tested** (1)
+- ➖ **Not Started** (957)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (341)
 
@@ -2028,7 +2028,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Bloodlust](modules/rbufftroll.md) | A racial bonus (intended for Trolls) that adds attack based on the player's number of PvP kills. |
-| ❌ | 🟡 | ➖ | [Gold Fever](modules/rbuffdwarf.md) | A racial bonus (intended for Dwarves) that raises the player's maximum hit points according to the gold they carry. |
+| ❌ | 🟡 | 🚧 | [Gold Fever](modules/rbuffdwarf.md) | A racial bonus (intended for Dwarves) that raises the player's maximum hit points according to the gold they carry. |
 
 ## Rassen
 
