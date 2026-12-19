@@ -3,11 +3,11 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (24)
-- ✅ **Converted** (475)
+- ✅ **Converted** (478)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (949)
+- ➖ **Not Started** (945)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (342)
+- ❌ **Not Planned** (343)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -568,7 +568,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Anglernpc](modules/Anglernpc.md) | A fake "player" NPC, Der kleine Angler ("the little angler"), who is kept permanently online and randomly posts rude or teasing comments in the village chat, often insulting the player who is viewing the page. Part of the German "Der kleine Angler" set (with duell, news and a stones event) and adapted from Lonny Luberts' Violet NPC. |
-| ❌ | 🟡 | ➖ | [Duel](modules/duell.md) | A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat. |
+| ❌ | 🟡 | ➖ | [Duel](modules/duell.md) | A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat. **Needs game core changes:** The village fight cannot be run here: the game hands module fights only to travel encounters, so this duel needs a game change first. It stays Not Started until the game supports it. |
 | ❌ | 🔴 | ➖ | [news](modules/news.md) | Part of the German "Der kleine Angler" set: on random village page views it adds a made-up news item about Der kleine Angler to the daily news, often naming (and insulting) the player who triggered it. |
 
 ## Der Platz der Voelker
@@ -772,7 +772,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. **Not planned:** The game's own Healer's Hut already heals companions with the same price formula and texts, so the module would only add a second copy of the same offer. |
 | ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ➖ | [Crying Fairy](modules/cryingfairy.md) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. |
-| ❌ | 🟡 | ➖ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. |
+| ❌ | 🟡 | ❌ | [Der Adlerfelsen](modules/adlerfelsen.md) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. **Not planned:** It is a near copy of the converted `bankeagle` (send the gold you carry to the bank from the forest), adding only a flat fee. |
 | ❌ | 🟢 | ✅ | [Donator Kills](modules/donatorkills.md) | Gives players donation points for every fight they win. |
 | ❌ | 🔴 | ➖ | [Door Arena](modules/doorarena.md) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | ⚪ | ❌ | [Dragon AI Script](modules/dragon_aiscript.md) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. **Incompatible:** Resurrection runs no custom creature AI scripts, so a dragon script would break the dragon fight. |
@@ -1093,7 +1093,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Diancecht's Waterfall](modules/dianfall.md) | A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. |
 | ❌ | 🟢 | ✅ | [Frog Pond](modules/frogpond.md) | Flavour-only location in the gardens: a "Frog Pond" link shows one of five short random scenes. |
-| ❌ | 🟡 | ➖ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
+| ❌ | 🟡 | ✅ | [Gaerten der Rassen](modules/rassengaerten.md) | A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. |
 | ❌ | 🟢 | ✅ | [Garden Bench](modules/gardenbench.md) | Flavour-only gardens location: "Sit on a bench" shows one of six short random scenes. |
 | ❌ | 🟡 | ✅ | [Garden Party](modules/gardenparty.md) | A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. |
 | ❌ | 🔴 | ➖ | [Garden Pond](modules/gardenpond.md) | A pond in the gardens where players can relax or swim once a day each for random small rewards or mishaps (turns, healing, gold, gems, short buffs, hitpoint and charm losses). |
@@ -1158,7 +1158,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Dragonkill Sum Display](modules/dksum.md) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
 | ❌ | 🟡 | ✅ | [DragonKills & Reg Users](modules/dkreguser.md) | Shows two lines on the login (index) page: the total number of dragon kills on the server and the number of registered players. |
 | ❌ | 🔴 | ➖ | [Easter Egg Hunt](modules/easteregghunt.md) | An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. |
-| ❌ | 🟡 | ➖ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
+| ❌ | 🟡 | ✅ | [Edelsteine (An- und Verkauf) (Gem Trading)](modules/gemverkauf.md) | German-language module that lets the gypsy in the village buy and sell gems for gold from a shared server-wide stock. |
 | ❌ | 🔴 | ➖ | [Election System](modules/election.md) | Mayoral elections run from the Town Finance City Hall. |
 | ❌ | 🟢 | ❌ | [Estates Refund](modules/refund.md) | A one-off migration helper for servers that removed an Estates/housing district: every player who owns a house gets a fixed gold and gem refund once, on their next new day, with a system mail explaining why. **Not planned:** Only refunds players who own a house in the `house` module, which is not planned. |
 | ❌ | 🟡 | ✅ | [External Links](modules/extlinks.md) | Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades. |
@@ -1828,7 +1828,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Jobs](modules/jobs.md) | A job system: players apply for work at five village workplaces (farm, mill, textile mill, brewery, foundry), staff approve applications, and employees trade forest turns for gold and job experience. |
 | ❌ | 🔴 | ➖ | [Lonny's Castle](modules/lonnycastle.md) | A large explorable castle reached from one village. |
 | ❌ | 🔴 | ➖ | [Medallion Contest](modules/medcontest.md) | A server-wide scavenger hunt: players pay 2 gems to join, then randomly "find" medallions while clicking around the game and turn them in for points. |
-| ❌ | 🟡 | ➖ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
+| ❌ | 🟡 | ✅ | [Morgue](modules/morgue.md) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
 | ❌ | 🔴 | ➖ | [Odor](modules/odor.md) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
 | ❌ | 🔴 | ➖ | [Portable Potions](modules/potions.md) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf. |
