@@ -4755,6 +4755,15 @@
     ],
     "questhall": [
       {
+        "version": "1.1.0",
+        "commit": "dbbf61a5e8090906ce79dd020eaf576690918c8b",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/questhall.php": "938e7727502bb3e93eeeebf23abcbda7e69ecc7226a0b101662793b1633ae4c0",
+          "modules/questhall.php": "9ec4c9e8ab10b09382c224c098f3f2a0e8cec2487fa8d2beff218c01b38f4c04"
+        }
+      },
+      {
         "version": "1.0.0",
         "commit": "c3fce8eb7ae5e02bfbf0ea781d8e6f01a552e634",
         "min_game": "1.5.0",
