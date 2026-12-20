@@ -8,7 +8,7 @@
 A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. The default rewards are extremely large and the final fight can be skipped, so review before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs the quest system (`questbasics`), which is not in this archive and could not be found, and also needs Cities. Its rewards are too big.
+**Not started.** Needs the quest system (`questbasics`), which is Not Started (see [questbasics](questbasics.md)), and a rewrite to work with the bundled Villages module. Its rewards are too big.
 
 ## What it does
 Steps (quest stations):
@@ -52,7 +52,7 @@ Steps (quest stations):
 - Event hooks `village` and `forest` via `quest_gemtears_chance()`.
 
 ## Database & files
-Deletes and re-inserts this quest's rows in the unprefixed `quests` table (questbasics). Needs `lib/quests.php` from the questbasics pack (not in this repo).
+Deletes and re-inserts this quest's rows in the unprefixed `quests` table (questbasics). Needs `lib/quests.php` from the questbasics pack (`classic-lotgd/lib/quests.php`).
 
 ## Notes
 - **Bug (skippable fight):** the "Return the Phantasm Core" nav is shown at station 4, i.e. before the Phantasm is fought, and nothing is offered at station 5. A player can claim the full reward at the bank without fighting; a player who wins the fight never gets a return link.

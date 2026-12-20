@@ -17,7 +17,7 @@ A superuser tool that generates PHP source for simple new modules (library books
   - Book for Library (`modules/lib/bookbuilder.php`) – a book for the library module from pasted HTML.
   - Race (`racebuilder.php`), City (`townbuilder.php`), Specialty (`specialtybuilder.php`).
   - Special Event (`eventbuilder.php`) – forest/travel/village event with a yes/no choice and a good/bad outcome (gold, gems, charm, attack, regeneration, hitpoints, max HP, defense / sickness, etc.).
-  - Quest for Questpack (`questbuilder.php`).
+  - Quest for Questpack (`questbuilder.php`): generates a quest for the [questbasics](questbasics.md) system.
 - "Saved Modules" and "Dag Quest" are placeholders with no code.
 
 ## Settings

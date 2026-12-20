@@ -77,7 +77,7 @@ These run when someone requests them directly, with no login. Do not copy this r
 | smallcaptcha_111 | The answer is not kept on the server; the check only compares two posted fields, so a bot can always pass. |
 | Anglernpc (NB-Core snapshot) | Puts the viewing player's name and weapon into its comment SQL inside double quotes, unescaped: injectable wherever players can set a custom weapon name. |
 
-Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
+Staff-only code execution: buffmanage, inventory and race_creator `eval()` values that staff with Edit Users can set; questbasics (`lib/quests.php`) `eval()`s a quest's `reward_code` setting when a quest ends (no module in the pack sets one); newday_sql runs PHP and SQL stored in module settings; translationwizard runs SQL files downloaded from a translation server, checking only that the first line says "Verified".
 
 ## 4. Economy exploits (unlimited gold, gems, points or stats)
 
