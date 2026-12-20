@@ -56,7 +56,7 @@ Fired for other modules: `questhall-reward` (change the amounts of a quest's rew
 - `modules/questhall.php`, `modules/lib/questhall.php` and the banner `assets/questhall/scene.webp`.
 
 ## Replaces
-- [Quest Basic Installation](questbasics.md) (`questbasics`), the base of the XChrisX quest pack. The quests that need it (`questbook`, `quest_littlegirl`, `quest_beanquest`, `quest_gemtears`, `quest_lostson` and `qpconversion`) stay Not Started; converting one would switch it to Quest Hall.
+- [Quest Basic Installation](questbasics.md) (`questbasics`), the base of the XChrisX quest pack. The quests that need it (`questbook`, `quest_littlegirl`, `quest_gemtears`, `quest_lostson` and `qpconversion`) stay Not Started; converting one would switch it to Quest Hall. The beginner quest `quest_beanquest` is replaced by [The Lost Bean](lostbean.md) (`lostbean`), a clean-room rewrite that runs on Quest Hall.
 
 ## Credits
 Quest Hall is a clean-room rewrite. Its ideas come from the quest pack by XChrisX (Christian Rutsch), 2004: the questbasics quest system with its quest points and Mysterious Hut, the quest log, and the plan to trade quest points for rewards. No code or text from it is used. The quest functions were also shaped by what the quests written for that system need, among them Christopher Phillips's Gemtears and Lost Son quests. The original module is described on its own page, [Quest Basic Installation](questbasics.md).

@@ -3,7 +3,7 @@
 This folder holds the modules I write only for
 [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced): new
 modules, and clean-room rewrites of old ones. It is for work that is not a conversion. A module converted from an
-original in `classic-lotgd/` goes in [converted/](../converted/README.md) instead. [Quest Hall](questhall/README.md), a rewrite of `questbasics`, is the first.
+original in `classic-lotgd/` goes in [converted/](../converted/README.md) instead. [Quest Hall](questhall/README.md), a rewrite of `questbasics`, is the first. [The Lost Bean](lostbean/README.md), a rewrite of `quest_beanquest`, is a quest that runs on it.
 
 Each module has its own folder and the same layout as in `converted/`:
 
