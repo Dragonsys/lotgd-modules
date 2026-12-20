@@ -2,7 +2,7 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: Quest Hall
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.1.0
 About: A shared base for quest modules, and a hall in the village where players spend the quest points they earn.
 A clean-room rewrite of the quest pack's questbasics module: no code or text is taken from it.
 Translation Ready
@@ -10,7 +10,7 @@ Translation Ready
 function questhall_getmoduleinfo(){
 	$info = array(
 		"name"=>"Quest Hall",
-		"version"=>"1.0.0",
+		"version"=>"1.1.0",
 		"author"=>"Eric Baugh",
 		"category"=>"Village",
 		"description"=>"A clean-room rewrite of the quest pack's questbasics. The ideas come from the quest pack by XChrisX (Christian Rutsch); no code or text from it is used.",
@@ -437,11 +437,19 @@ function questhall_page_log(){
 	$i = 0;
 	foreach ($rows as $row) {
 		$step = (int)$row['step'];
-		if ($step === -1) $event = translate_inline("Completed");
+		$points = ($row['quest'] === QUESTHALL_POINTS_EVENT);
+		if ($points) {
+			$count = number_format(abs($step));
+			$reason = (string)$row['title'];
+			if ($step < 0) $event = abs($step) === 1 ? sprintf_translate("Spent %s quest point: %s", $count, $reason) : sprintf_translate("Spent %s quest points: %s", $count, $reason);
+			else $event = abs($step) === 1 ? sprintf_translate("Received %s quest point: %s", $count, $reason) : sprintf_translate("Received %s quest points: %s", $count, $reason);
+		}
+		elseif ($step === -1) $event = translate_inline("Completed");
 		elseif ($step === -2) $event = translate_inline("Failed");
 		elseif ($step === 1) $event = translate_inline("Started");
 		else $event = sprintf_translate("Reached step %s", $step);
 		$title = (string)$row['title'] !== '' ? (string)$row['title'] : (string)$row['quest'];
+		if ($points) $title = translate_inline("Quest points");
 		rawoutput('<tr class="' . ($i % 2 ? 'trdark' : 'trlight') . '"><td>');
 		output_notl("`7%s`0", (string)$row['happened']);
 		rawoutput('</td><td>');

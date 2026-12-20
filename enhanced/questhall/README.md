@@ -1,6 +1,6 @@
 # Quest Hall
 
-`questhall.php` · **Category:** Village · **Version:** 1.0.0 · **Author:** Eric Baugh
+`questhall.php` · **Category:** Village · **Version:** 1.1.0 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -32,12 +32,12 @@ Quest Hall is a shared base that quest modules build on, plus a place where play
 - **Every purchase** is a POST with the game's one-use action token, checks the price and the player's points again on the server, and writes a debuglog line. A link, a stale form or a repeated form buys nothing.
 - **"What are quest points?"** explains the points and lists what is on sale, or says that nothing is on sale yet.
 - **Bio:** "Quests completed: N" for every player, and "On a quest: title" while a quest is in progress.
-- **Quest log:** the player's last 20 quest events (started, step reached, completed, failed), with dates. At most 50 events are kept for each player.
+- **Quest log:** the player's last 20 quest events (started, step reached, completed, failed, and quest points spent or received), with dates. At most 50 events are kept for each player.
 - **Dragon kills:** quest progress, points and the completed count are kept. The extra fight can be bought again at each new day.
 
 ## Installing on Resurrection
 1. Copy `questhall.php` into the game's `modules/` folder, `lib/questhall.php` into the game's `modules/lib/` folder, and the `assets/questhall` folder into the game's `assets/` folder.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `questhall` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'questhall'` to `resurrection_bundled_modules()` and `'questhall' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `questhall` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'questhall'` to `resurrection_bundled_modules()` and `'questhall' => '1.1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Install the quest modules after it.
 
 The banner picture is shown by the game's `scene` hook (Resurrection Enhanced 1.8.0 or later); older versions ignore it and show their usual scene.
@@ -68,7 +68,7 @@ Kept by the module (administrators can see them on the Accounts page; the counts
 Each quest module keeps its own step in a preference named `queststep`.
 
 ## Table
-`questhall_log` (id, acctid, quest, title, step, happened): the quest log. Uninstalling the module drops only this table. A character's rows go when the character is deleted, and all of them at a game reset.
+`questhall_log` (id, acctid, quest, title, step, happened): the quest log. Uninstalling the module drops only this table. A character's rows go when the character is deleted, and all of them at a game reset. A row whose quest is `*points` is a change of quest points made by `questhall_add()` or `questhall_spend()`: `step` is the change (negative when points were spent) and `title` is the reason.
 
 ## The API for quest authors
 A quest module is an ordinary module. It loads the functions and calls them. Declare the module as a requirement in its `getmoduleinfo()`, and give it the optional settings below and a `queststep` preference.
@@ -88,8 +88,56 @@ require_once("modules/lib/questhall.php");
 | `questhall_reward($quest)` | Gives the quest's reward settings: `reward_exp` plus `reward_explevel` times the level, `reward_gold` plus `reward_goldlevel` times the level, `reward_gems` and `reward_quest` (quest points). All are optional; a missing one is 0. It prints one line for each reward above 0, writes one debuglog line and returns the amounts given as `array('exp'=>, 'gold'=>, 'gems'=>, 'points'=>)`. `questhall_complete()` calls it; call it yourself only with `$reward = false`. |
 | `questhall_in_progress()` | The module name of the quest in progress, or "". A quest whose module is switched off does not count, so a removed quest never keeps a player from starting another. |
 | `questhall_points()` | The quest points available: earned minus spent, never below 0. |
+| `questhall_spend($amount, $reason, $acctid = null)` | Takes quest points, only when enough are available. See "Spending and giving quest points" below. |
+| `questhall_add($amount, $reason, $acctid = null)` | Gives quest points that count as earned. See the same section. |
 
-There is no way to run code from a setting. Every function begins with `questhall_`, and the file defines the constants `QUESTHALL_MAX_AMOUNT` and `QUESTHALL_MAX_POINTS`.
+There is no way to run code from a setting. Every function begins with `questhall_`, and the file defines the constants `QUESTHALL_MAX_AMOUNT`, `QUESTHALL_MAX_POINTS` and `QUESTHALL_POINTS_EVENT`.
+
+### Spending and giving quest points
+Two more functions let a module take points from a player, for example to sell something, or give points as a prize. They need Quest Hall 1.1.0 or later.
+
+| Function | What it does |
+|---|---|
+| `questhall_spend($amount, $reason, $acctid = null)` | Takes `$amount` quest points, but only when the player has that many available (earned minus spent), so the points never go below 0. Returns `true` when they were taken and `false` when nothing was changed. |
+| `questhall_add($amount, $reason, $acctid = null)` | Gives `$amount` quest points that count as earned. Returns `true` or `false`. |
+
+- `$amount` must be an `int` from 1 to `QUESTHALL_MAX_POINTS` (1,000,000). A float, a string (even `"3"`), 0, a negative number, a bool or a larger number is refused with `false`.
+- `$reason` is a short text, trimmed and cut to 100 characters, with control characters turned into spaces. A text that is empty afterwards, or that is not a string, is refused.
+- `$acctid` is the account to change. Leave it out (or `null`) for the player of this request. Any other value must be an `int` of 1 or more, and an account that does not exist is refused.
+- The points are read again from the database under a lock on the account, never taken from a copy kept earlier in the request, so two requests cannot spend the same points. Your module still has to make sure that a reloaded page does not call the function twice: check the game's one-use action token (a POST form made with `resurrection_content_form()` and checked with `resurrection_consume_action()`) before you call `questhall_spend()`.
+- Each change writes a debuglog line that names the calling module (the module that is running when you call) and the reason, adds a line to the player's quest log ("Spent 3 quest points: reason" or "Received 3 quest points: reason"; these lines count toward the 50 kept) and fires the hook `questhall-points`.
+
+An example: a module that sells a charm for 4 quest points, behind its own token-checked POST.
+
+```php
+require_once("modules/lib/questhall.php");
+
+function charmshop_run(){
+	global $session;
+	require_once("lib/http.php");
+	require_once("lib/villagenav.php");
+	require_once("lib/content_editor.php");
+	$price = 4;
+	page_header("The Charm Shop");
+	if (httpget('op') === 'buy' && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
+		// A reloaded or forged form stops here, before any point is taken.
+		resurrection_consume_action("charmshop-buy", (string)$session['user']['acctid']);
+		if (questhall_spend($price, "Bought a lucky charm")) {
+			// give the charm here
+			output("`7The seller hands you a lucky charm.`n");
+		} else {
+			output("`7You do not have %s quest points.`n", $price);
+		}
+	} else {
+		output("`7A lucky charm costs `^%s`7 quest points. You have `^%s`7.`n", $price, questhall_points());
+		rawoutput(resurrection_content_form("runmodule.php?module=charmshop&op=buy", "charmshop-buy", (string)$session['user']['acctid'])
+			. '<button>Buy</button></form>');
+	}
+	villagenav();
+	page_footer();
+}
+```
+Declare `"requires"=>array("questhall"=>"1.1.0|Eric Baugh, https://github.com/Dragonsys/lotgd-modules/tree/master/enhanced/questhall")` in the module's `getmoduleinfo()`.
 
 ### Hooks
 Fired by the hall, for other modules to answer. Each hook answers only for its own module and returns `$args`.
@@ -99,6 +147,7 @@ Fired by the hall, for other modules to answer. Each hook answers only for its o
 | `questhall-reward` | `quest`, `exp`, `gold`, `gems`, `points` | Changes the amounts a finished quest gives. They are cleaned up afterwards (whole numbers, never below 0, within the limits of the columns). |
 | `questhall-steptext` | `quest`, `step`, `text` | Sets `text` to the description of the player's current step when `quest` is its own quest. The hall shows it. Without it the hall says "Step N". |
 | `questhall-rewards` | `rewards` (a list) | Adds entries `array('module'=>'mymodule', 'id'=>'mycharm', 'label'=>'...', 'cost'=>4)`: its own module name, an id of letters, digits and underscores (up to 30), a label and a price in points (1 or more). |
+| `questhall-points` | `acctid`, `change`, `reason`, `available`, `module` | Fired after `questhall_add()` or `questhall_spend()` changed a player's points. `change` is positive for points given and negative for points taken, `available` is the player's points afterwards and `module` is the module that made the change. Nothing the hook returns is used. |
 | `questhall-deliver` | `module`, `id`, `cost`, `label`, `delivered`, `message` | Called after the player presses Buy for an entry. The module whose name is in `module` gives the reward and sets `delivered` to `true` (and may set `message`). If nobody sets it, the whole purchase is undone: the points are not taken. |
 
 ### An example quest
@@ -172,6 +221,12 @@ function quest_lamp_run(){
 }
 ```
 A quest that fails calls `questhall_fail("quest_lamp")`. A quest that is offered by an event (`module_addeventhook`) calls the same functions from its `_runevent()`.
+
+## Changes in 1.1.0
+- New functions `questhall_spend()` and `questhall_add()`: a module can take quest points from a player, only when enough are available, or give points that count as earned.
+- Both write a debuglog line that names the calling module, add a line to the quest log and fire the new hook `questhall-points`.
+- `questhall_log_event()` takes an optional fourth argument, the account to log for. The quest log page shows the new lines, for example "Spent 3 quest points: Bought a lucky charm".
+- Nothing to do when upgrading from 1.0.0: no hook is added and the table is the same. Copy the two PHP files; Reinstall is not needed.
 
 ## Limits on Resurrection
 - A player on a quest keeps it through dragon kills. The module does nothing at a dragon kill, because the game keeps module preferences.

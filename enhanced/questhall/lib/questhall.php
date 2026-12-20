@@ -11,6 +11,8 @@ preference queststep of the quest module. The notes in README.md describe each c
 const QUESTHALL_MAX_AMOUNT = 2147483647;
 /** The most quest points a single reward may give. */
 const QUESTHALL_MAX_POINTS = 1000000;
+/** The quest of a quest log line that records a change of quest points made by questhall_add() or questhall_spend(). */
+const QUESTHALL_POINTS_EVENT = '*points';
 
 /** True for a name a module can have: a letter, then letters, digits or underscores. */
 function questhall_valid_name($name): bool {
@@ -105,10 +107,13 @@ function questhall_can_start($quest): bool {
 	return true;
 }
 
-/** Writes one line of the player's quest log and keeps only the newest 50. */
-function questhall_log_event(string $quest, int $step, string $title): void {
+/**
+ * Writes one line of a quest log and keeps only the newest 50. The player is the one of this request, or the account
+ * $acctid. A line of the quest QUESTHALL_POINTS_EVENT records quest points: the step is the change, the title the reason.
+ */
+function questhall_log_event(string $quest, int $step, string $title, ?int $acctid = null): void {
 	global $session;
-	$acctid = (int)$session['user']['acctid'];
+	if ($acctid === null) $acctid = (int)$session['user']['acctid'];
 	$table = db_prefix('questhall_log');
 	db_query('INSERT INTO ' . $table . ' (acctid,quest,title,step,happened) VALUES (?,?,?,?,?)', true,
 		array($acctid, $quest, mb_substr($title, 0, 100), $step, date('Y-m-d H:i:s')));
@@ -233,4 +238,88 @@ function questhall_reward($quest): array {
 	debuglog(sprintf('received the rewards of the quest %s: %d experience, %d gold, %d gems, %d quest points',
 		$quest, $given['exp'], $given['gold'], $given['gems'], $given['points']));
 	return $given;
+}
+
+/**
+ * Changes a player's quest points by $sign times $amount, all or nothing, and returns the points available afterwards,
+ * or false when nothing was changed. The player's points are read again from the database, under a lock on the
+ * account, so a stale copy from earlier in the request (or a second request) can never be spent twice. Called by
+ * questhall_add() and questhall_spend(); call those instead.
+ */
+function questhall_change_points(int $sign, $amount, $reason, $acctid) {
+	global $session, $dbinfo, $mostrecentmodule, $module_prefs;
+	// The module that is running now. Read it before any other call can change it.
+	$caller = questhall_valid_name($mostrecentmodule) ? (string)$mostrecentmodule : 'unknown';
+	if (!is_int($amount) || $amount < 1 || $amount > QUESTHALL_MAX_POINTS) return false;
+	if (!is_string($reason)) return false;
+	$reason = preg_replace('/[\x00-\x1F\x7F]+/u', ' ', $reason);
+	if (!is_string($reason)) return false;
+	$reason = trim(mb_substr(trim($reason), 0, 100));
+	if ($reason === '') return false;
+	$mine = (int)($session['user']['acctid'] ?? 0);
+	if ($acctid === null || $acctid === false) $target = $mine;
+	elseif (is_int($acctid) && $acctid >= 1) $target = $acctid;
+	else return false;
+	if ($target < 1 || !is_module_active('questhall')) return false;
+	$self = ($target === $mine);
+	if ($self && empty($session['user']['loggedin'])) return false;
+
+	$connection = $dbinfo['connection'];
+	$own = !$connection->inTransaction();
+	if ($own) $connection->beginTransaction();
+	try {
+		$available = false;
+		$found = db_query('SELECT acctid FROM ' . db_prefix('accounts') . ' WHERE acctid=? FOR UPDATE', true, array($target));
+		if (is_array($found) && count($found) === 1) {
+			$rows = db_query('SELECT setting,value FROM ' . db_prefix('module_userprefs') . ' WHERE modulename=? AND userid=? AND setting IN (?,?) FOR UPDATE',
+				true, array('questhall', $target, 'earned', 'spent'));
+			$now = array('earned' => 0, 'spent' => 0);
+			foreach ($rows as $row) $now[$row['setting']] = max(0, (int)$row['value']);
+			$available = max(0, $now['earned'] - $now['spent']);
+			if ($sign < 0 && $amount > $available) {
+				$available = false;
+			} elseif ($sign > 0 && $now['earned'] + $amount > QUESTHALL_MAX_AMOUNT) {
+				$available = false;
+			} else {
+				if ($sign < 0) {
+					$now['spent'] += $amount;
+					set_module_pref('spent', $now['spent'], 'questhall', $self ? false : $target);
+				} else {
+					$now['earned'] += $amount;
+					set_module_pref('earned', $now['earned'], 'questhall', $self ? false : $target);
+				}
+				$available = max(0, $now['earned'] - $now['spent']);
+				questhall_log_event(QUESTHALL_POINTS_EVENT, $sign * $amount, $reason, $target);
+				debuglog(sprintf('%s %d quest points through the module %s: %s', $sign < 0 ? 'spent' : 'received', $amount, $caller, $reason), false, $target);
+				// Drop the copy kept for this request: it may hold older numbers than the ones just written.
+				unset($module_prefs[$target]['questhall']);
+			}
+		}
+		if ($own) $connection->commit();
+	} catch (Throwable $error) {
+		if ($own && $connection->inTransaction()) $connection->rollBack();
+		throw $error;
+	}
+	if ($available === false) return false;
+	modulehook('questhall-points', array('acctid' => $target, 'change' => $sign * $amount, 'reason' => $reason, 'available' => $available, 'module' => $caller));
+	return $available;
+}
+
+/**
+ * Takes quest points from the player of this request, or from the account $acctid. $amount must be a whole number of
+ * 1 to QUESTHALL_MAX_POINTS (an int: a float, a string, 0, a negative or a bool is refused). $reason is a short text
+ * for the debuglog and the quest log (trimmed, 100 characters at most, not empty). The points are taken only when the
+ * player has that many available (earned minus spent), so they never go below 0. Returns true when they were taken,
+ * false when nothing was changed. The debuglog line names the calling module. The hook questhall-points follows.
+ */
+function questhall_spend($amount, $reason, $acctid = null): bool {
+	return questhall_change_points(-1, $amount, $reason, $acctid) !== false;
+}
+
+/**
+ * Gives quest points that count as earned, to the player of this request or to the account $acctid. The same rules for
+ * $amount and $reason as questhall_spend(). Returns true when they were given, false when nothing was changed.
+ */
+function questhall_add($amount, $reason, $acctid = null): bool {
+	return questhall_change_points(1, $amount, $reason, $acctid) !== false;
 }
