@@ -8,7 +8,7 @@
 A Hunter's Lodge purchase that gives one extra city-to-city travel per game day for a set number of days, modelled on the core Extra Forest Fights lodge item.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+**Not started.** Needs a rewrite to work with the bundled Villages module.
 
 ## What it does
 - Lodge link "Travels (100 points)". The shopkeeper lists current purchases and days left.

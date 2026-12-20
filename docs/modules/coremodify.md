@@ -7,6 +7,9 @@
 ## Summary
 Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already has an About license page.
+
 ## What it does
 - On `about.php?op=listmodules` it prints the `wording` text followed by the `coremodify` list (centered, green) at the top of the page.
 - Nothing else; no player interaction.

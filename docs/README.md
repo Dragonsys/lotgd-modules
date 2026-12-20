@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (439)
+- ✅ **Converted** (418)
 - ✨ **New or Rewritten** (0)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (756)
+- ➖ **Not Started** (758)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (571)
+- ❌ **Not Planned** (590)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -51,7 +51,7 @@ The Port effort column estimates how much work it would take to make each non-bu
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
 
-Some modules with other grades are also marked ❌ Not Planned: unfinished stubs, modules that only work with another module that is not planned, and a few that are not worth converting. Their Summary gives the reason after **Not planned:**, and their page's "Resurrection compatibility" section says the same. Modules whose Summary says **Needs game core changes:** stay ➖ Not Started until the game itself supports what they need. A few ➖ Not Started modules carry a **Not started:** note instead: they would need a complete rewrite, and that is not planned yet.
+Some modules with other grades are also marked ❌ Not Planned: unfinished stubs, modules that only work with another module that is not planned, and a few that are not worth converting. Their Summary gives the reason after **Not planned:**, and their page's "Resurrection compatibility" section says the same. Modules whose Summary says **Needs game core changes:** stay ➖ Not Started until the game itself supports what they need. A few ➖ Not Started modules carry a **Not started:** note instead: they would need a complete rewrite, or a rewrite to work with the bundled Villages module, and that is not planned yet.
 
 
 ## About
@@ -113,9 +113,9 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Blocker](modules/blocker.md) (`blocker`) | Blocks new account registrations whose email address matches a block list, optionally only warning the admin. |
 | ❌ | 🟡 | ✅ | [Bonus Interest](modules/interest.md) (`interest`) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
 | ❌ | 🔴 | ❌ | [Brendan Blocker](modules/bblock.md) (`bblock`) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. **Not planned:** It blocks one person by a hard-coded IP address. |
-| ❌ | 🔴 | ➖ | [Captcha](modules/captcha.md) (`captcha`) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. |
-| ❌ | 🟡 | ✅ | [Changelog](modules/changelog.md) (`changelog`) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. |
-| ❌ | 🟡 | ✅ | [Character Cleanup](modules/charclean.md) (`charclean`) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. |
+| ❌ | 🔴 | ❌ | [Captcha](modules/captcha.md) (`captcha`) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. **Not planned:** I decided not to add captcha modules. |
+| ❌ | 🟡 | ❌ | [Changelog](modules/changelog.md) (`changelog`) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. **Not planned:** The game log and the staff home page already show recent changes. |
+| ❌ | 🟡 | ❌ | [Character Cleanup](modules/charclean.md) (`charclean`) | A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup. **Not planned:** The game already deletes expired accounts in its daily maintenance. |
 | ❌ | 🔴 | ➖ | [Character Restorer](modules/charrestore.md) (`charrestore`) | Saves a snapshot file of a character (account row plus all module prefs) when it is deleted, and gives staff a grotto tool to search those snapshots and restore a deleted character. |
 | ❌ | 🔴 | ➖ | [Check Superuser Flags](modules/check_flags.md) (`check_flags`) | A small admin tool that lists every account holding a chosen superuser flag. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures Editor](modules/citythemedcreatures_editor.md) (`citythemedcreatures_editor`) | A replacement creature editor for the superuser grotto that understands City Themed Creatures: it lists creatures by level and by city location, and edits creature fields and all modules' creature prefs on one form. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
@@ -125,7 +125,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Color Picker](modules/colorpicker.md) (`colorpicker`) | An unfinished Legend of the Blue Dragon tool for defining new colour codes from the Superuser Grotto. It relies on a `color-codes` hook that stock 1.1.x does not have, and the CSS it writes is invalid, so it has no effect on 1.1.x. **Not planned:** Unfinished, with invalid CSS. |
 | ❌ | 🟢 | ✅ | [commentblock Module](modules/commentblock.md) (`commentblock`) | Cuts down moderation work on small servers (originally for tournament play) by hiding some social areas: the Curious Rock and clan halls in the village, the inn's conversation area, and the Grassy Field and Dark Horse Tavern chats. |
 | ❌ | 🟢 | ✅ | [Core Blocknavs](modules/blockcorenavs.md) (`blockcorenavs`) | Lets the admin hide any core nav link on every page by listing its URL in a setting. Works on stock 1.1.x. Converted as `blockcorenavs` (lower case, so its settings page opens on Resurrection). |
-| ❌ | 🟢 | ✅ | [Core Modification](modules/coremodify.md) (`coremodify`) | Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes. |
+| ❌ | 🟢 | ❌ | [Core Modification](modules/coremodify.md) (`coremodify`) | Adds a notice to the "About" page's module list stating which core files the server has modified, as a courtesy to the GPL/licence requirement of disclosing changes. **Not planned:** The game already has an About license page. |
 | ❌ | 🔴 | ❌ | [Core Names: 2 Cities](modules/namemod.md) (`namemod`) | Lets the admin rename the village links for core buildings (forest, mercenary camp, lodge, weapons, armor, bank, gypsy, gardens, rock, clan halls) in up to two chosen cities. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
 | ❌ | 🟢 | ✅ | [Core Program Nav Mover](modules/coremove.md) (`coremove`) | Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street). |
 | ❌ | 🔴 | ➖ | [Creation Addon](modules/creationaddon.md) (`creationaddon`) | Adds checks to the character creation page: minimum-age, terms and privacy-policy checkboxes, an optional birthday, and a "bad names" word filter with its own admin editor. |
@@ -168,7 +168,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Git Management](modules/git.md) (`git`) | For servers whose game folder is a git checkout: adds a "Pull LotGD Source" button to the Superuser Grotto and posts the latest core and modules commit messages to the changelog. Hard-wired to the author's GitHub repositories. **Not planned:** The game's own update check and compatible module list already cover it. |
 | ❌ | 🟡 | ✅ | [Global Hitpoint Limits](modules/globalhp.md) (`globalhp`) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
 | ❌ | 🔴 | ➖ | [GM Log (ban-based)](modules/gmlog.md) (`gmlog`) | Keeps a permanent per-account log of bans, so staff can see a character's ban history from its bio even after the ban itself has expired. |
-| ❌ | 🔴 | ➖ | [Google ReCaptcha Plugin](modules/recaptcha.md) (`recaptcha`) | Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys. |
+| ❌ | 🔴 | ❌ | [Google ReCaptcha Plugin](modules/recaptcha.md) (`recaptcha`) | Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys. **Not planned:** I decided not to add captcha modules. |
 | ❌ | 🔴 | ➖ | [Greet the n00bs](modules/newbiegreeting.md) (`newbiegreeting`) | Shows a one-time Shinobi Legends welcome page to brand-new characters before their first new day and gives them a starter pack of items. **Not started:** Would need a complete rewrite: it is a Shinobi Legends welcome page with starter items. |
 | ❌ | 🔴 | ❌ | [Grotto Links](modules/grotlink.md) (`grotlink`) | A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access. **Not planned:** The core already shows Superuser links on every game page. |
 | ❌ | 🟢 | ❌ | [Grotto Logout](modules/grotto_logout.md) (`grotto_logout`) | Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login. **Not planned:** A staff helper that is a single link. |
@@ -194,7 +194,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Mass Module Things](modules/massmodule.md) (`massmodule`) | A megauser tool in the Grotto to activate, deactivate or force-reinstall all modules at once, or all modules in one category. |
 | ❌ | 🔴 | ❌ | [Mod Hack](modules/index.md) (`index`) | A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. **Not planned:** A decoy file with an SQL injection. |
 | ❌ | 🟢 | ✅ | [Modify Creature Stats](modules/creaturestats.md) (`creaturestats`) | Adds per-creature fields to the creature editor so an admin can add or subtract hit points, attack, defence, gold and gem chance for individual forest creatures without editing the base creature formula. |
-| ❌ | 🔴 | ❌ | [Module Locations](modules/modloc.md) (`modloc`) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
+| ❌ | 🔴 | ➖ | [Module Locations](modules/modloc.md) (`modloc`) | An admin tool that lists every installed module's "location" setting and which village it points to, and flags modules pointing at villages that no longer exist. **Not started:** Needs a rewrite to work with the bundled Villages module. |
 | ❌ | ⚪ | ❌ | [Most Donators Ranking](modules/mostdonators.md) (`mostdonators`) | Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire. **Incompatible:** Ranks donors by PayPal payment totals; payments are disabled, so the core records none. |
 | ❌ | 🔴 | ❌ | [MPDF Content Downloader (Mails/Chats)](modules/mpdf_downloader.md) (`mpdf_downloader`) | Lets players download a chat section as a PDF or text file, and download selected mails as a PDF. Useful for roleplay logs, but it needs mPDF and a modernised core, and as written it lets any player download any chat section and any player's mail. **Not planned:** Any player can download any chat or mail. |
 | ❌ | 🔴 | ❌ | [Mundane Module Manager Links](modules/mngmods.md) (`mngmods`) | A tiny admin convenience module: adds a "Manage Modules" shortcut to the village, forest and shades for superusers who can manage modules. **Not planned:** The core's staff links already do the same. |
@@ -207,11 +207,11 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Newday Log](modules/newdaylog.md) (`newdaylog`) | Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs. **Not planned:** A developer helper that only writes stats to the debug log. |
 | ❌ | 🔴 | ❌ | [Newday Sql](modules/newday_sql.md) (`newday_sql`) | Lets admins enter raw SQL and raw PHP in the module settings to be run at each game day (once) and/or at every player's new day. **Not planned:** It runs raw SQL and PHP from its settings. |
 | ❌ | ⚪ | ❌ | [NewDAY! Module](modules/newdayfun.md) (`newdayfun`) | An admin switch that, when turned on, gives every non-staff player a "New Day" link in the village, Shades, graveyard and news, for events like "free new days" weekends. **Incompatible:** Resurrection allows one new day per game day, so the extra "New Day" link only reaches a refusal. |
-| ❌ | 🟢 | ✅ | [No New Account Creation](modules/nocreate.md) (`nocreate`) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. |
+| ❌ | 🟢 | ❌ | [No New Account Creation](modules/nocreate.md) (`nocreate`) | Closes new account registration: hides the "Create a character" link on the login page and blocks the creation form for visitors who are not logged in. **Not planned:** The game already has a setting that closes new sign-ups. |
 | ❌ | ⚪ | ❌ | [Paypal Area Ad](modules/ppad.md) (`ppad`) | Shows an admin-supplied ad snippet (for example AdSense) inside the template's PayPal/donation area on every page. **Incompatible:** Resurrection always empties the template's PayPal area, so the ad has nowhere to show. |
 | ❌ | ⚪ | ❌ | [Personal Petition Categories](modules/personalpetitions.md) (`personalpetitions`) | Lets admins add their own petition status categories (for example per staff member) to the petition viewer. **Incompatible:** Adds custom petition statuses; core's status list is fixed, it never fires petition-status and it refuses unknown statuses. |
 | ❌ | 🟡 | ✅ | [Petition Antispam](modules/petition_antispam.md) (`petition_antispam`) | Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words. |
-| ❌ | 🟢 | ✅ | [Petition Link](modules/petlink.md) (`petlink`) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. |
+| ❌ | 🟢 | ❌ | [Petition Link](modules/petlink.md) (`petlink`) | Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto. **Not planned:** The game already puts a Petition link on every page. |
 | ❌ | 🔴 | ➖ | [Player Buff Manager](modules/buffmanage.md) (`buffmanage`) | Staff tool to view, remove and edit any player's active buffs. |
 | ❌ | 🔴 | ➖ | [Player Companion Manager](modules/companionmanage.md) (`companionmanage`) | An admin tool, based on the "buffmanage" module, for viewing, giving, editing and removing a player's companions. |
 | ❌ | 🟢 | ✅ | [Points Wage](modules/pointswage.md) (`pointswage`) | Pays staff (or anyone) a regular wage in donator points every set number of game days. |
@@ -233,11 +233,11 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Server Maintenance Suspension](modules/serversuspend.md) (`serversuspend`) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
 | ❌ | 🔴 | ➖ | [Serverbalance](modules/serverbalance.md) (`serverbalance`) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. |
 | ❌ | 🔴 | ❌ | [Serverdisclaimer](modules/serverdisclaimer.md) (`serverdisclaimer`) | A static disclaimer page linked from the login page and the village. The text is Shinobi Legends' own, including the original server holder's name and postal address, so it must be rewritten before use anywhere else. **Not planned:** It uses another server's operator address. |
-| ❌ | 🟡 | ✅ | [Show Last Regs for Grotto](modules/showlastregistered.md) (`showlastregistered`) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. |
+| ❌ | 🟡 | ❌ | [Show Last Regs for Grotto](modules/showlastregistered.md) (`showlastregistered`) | A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups. **Not planned:** The game's account list already shows each account's last IP and browser ID. |
 | ❌ | 🔴 | ➖ | [Show Muted for Grotto](modules/showmuted.md) (`showmuted`) | A grotto overview of currently temp-muted players and who muted them, plus a private discussion chat for the moderators who handle mutes. |
 | ❌ | 🔴 | ❌ | [Signature Server Stats Image](modules/sigsstats.md) (`sigsstats`) | Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. **Not planned:** A forum signature banner. |
 | ❌ | 🔴 | ➖ | [Site FaQs](modules/sitefaq.md) (`sitefaq`) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. |
-| ❌ | 🔴 | ➖ | [Small Petition Captcha](modules/smallcaptcha_111.md) (`smallcaptcha_111`) | Adds a simple 4-digit captcha to the petition (help request) form to stop spam bots. This version is written for PHP 7.4+; the check can be bypassed trivially. |
+| ❌ | 🔴 | ❌ | [Small Petition Captcha](modules/smallcaptcha_111.md) (`smallcaptcha_111`) | Adds a simple 4-digit captcha to the petition (help request) form to stop spam bots. This version is written for PHP 7.4+; the check can be bypassed trivially. **Not planned:** I decided not to add captcha modules. |
 | ❌ | 🟢 | ✅ | [Spam blocker - list.php](modules/listspam_blocker.md) (`listspam_blocker`) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
 | ❌ | 🟡 | ✅ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) (`petitionspam_blocker`) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. |
 | ❌ | 🟢 | ❌ | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) (`specialtyinclusion`) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. **Not planned:** A small staff helper for the user editor. |
@@ -247,7 +247,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Starting HP](modules/starting_hp.md) (`starting_hp`) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
 | ❌ | 🔴 | ❌ | [SU-Priv Module](modules/supriv.md) (`supriv`) | Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day. **Not planned:** It resets hunger and hygiene for staff. |
 | ❌ | 🔴 | ➖ | [Superuser IP Access Control](modules/suipcontrol.md) (`suipcontrol`) | Restricts each superuser's admin powers to a list of IP addresses or subnets they set in their module prefs. |
-| ❌ | 🟢 | ✅ | [Superuser Link](modules/sulink.md) (`sulink`) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. |
+| ❌ | 🟢 | ❌ | [Superuser Link](modules/sulink.md) (`sulink`) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. **Not planned:** The game already shows staff links on every page. |
 | ❌ | 🔴 | ❌ | [Superuser List](modules/superuserList.md) (`superuserList`) | Adds a "Superusers" article to the modular FAQ from Legend of the Blue Dragon, listing chosen staff members with their names and email addresses. It does nothing without the `faq` module. **Not planned:** The converted `stafflist` already does the same. |
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) (`sulogin`) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. **Not planned:** An older version of `visalogin`, the same staff login page with a visa preference and a hook added. |
 | ❌ | 🔴 | ➖ | [Superuser Messaging](modules/supermessage.md) (`supermessage`) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
@@ -350,7 +350,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Backpack](modules/backpack.md) (`backpack`) | A backpack sold in the General Store that gives a "Backpack" inventory page in the village. |
-| ❌ | 🟢 | ✅ | [General Store](modules/generalstore.md) (`generalstore`) | An empty village shop framework. |
+| ❌ | 🟢 | ❌ | [General Store](modules/generalstore.md) (`generalstore`) | An empty village shop framework. **Not planned:** A shell module whose add-ons are not converted, so it does nothing alone. |
 
 ## Boosts
 
@@ -783,7 +783,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Door Arena](modules/doorarena.md) (`doorarena`) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | ⚪ | ❌ | [Dragon AI Script](modules/dragon_aiscript.md) (`dragon_aiscript`) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. **Incompatible:** Resurrection runs no custom creature AI scripts, so a dragon script would break the dragon fight. |
 | ❌ | ⚪ | ❌ | [Dragon Any Level](modules/dragonanylevel.md) (`dragonanylevel`) | Lets players seek out the Green Dragon before level 15. **Incompatible:** Resurrection refuses the dragon fight below level 15, so the early link only reaches a refusal. |
-| ❌ | 🔴 | ❌ | [Dragon Place](modules/dragonplace.md) (`dragonplace`) | Makes the Green Dragon live in a different forest each day (per player), so level 15 players have to find the right village's forest. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
+| ❌ | 🔴 | ➖ | [Dragon Place](modules/dragonplace.md) (`dragonplace`) | Makes the Green Dragon live in a different forest each day (per player), so level 15 players have to find the right village's forest. **Not started:** Needs a rewrite to work with the bundled Villages module. |
 | ❌ | 🔴 | ❌ | [Elite Forest](modules/eliteforest.md) (`eliteforest`) | A separate high-level forest ("Elite Forest Arena") with a daily fight limit, built as a copy of core `forest.php`. As shipped it offers two boss fights against the Kyuubi (Nine-Tailed Fox) and logs every result to a table. **Not planned:** Naruto or Bleach content for a system that is not converted or not planned. |
 | ❌ | 🔴 | ❌ | [Ero Sennin - Rasengan Extension](modules/erosennin_rasengan.md) (`erosennin_rasengan`) | Extends the Ero Sennin (Jiraiya) forest encounter with a three-stage training quest that teaches the Rasengan jutsu from the Shinobi Legends specialty system. Naruto-themed, with comic and mildly suggestive text. **Not planned:** Naruto or Bleach content for a system that is not converted or not planned. |
 | ❌ | 🟢 | ✅ | [Flawless Enemy Boost](modules/flawlessboost.md) (`flawlessboost`) | Makes forest enemies stronger the more flawless (no damage taken) fights a player wins in a row, to slow down "perfect fight" farming. |
@@ -1126,7 +1126,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ✅ | [About Page Server Info](modules/aboutinfo.md) (`aboutinfo`) | Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`. |
+| ❌ | 🟢 | ❌ | [About Page Server Info](modules/aboutinfo.md) (`aboutinfo`) | Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`. **Not planned:** The game's About page already has a text for the server operator. |
 | ❌ | 🟢 | ❌ | [Activity Core](modules/activity.md) (`activity`) | A small core module that keeps a per-player pool of "activity turns" for other modules to spend. **Not planned:** A framework or shell module whose users are not converted, so it does nothing alone. |
 | ❌ | 🟢 | ✅ | [Add HOF](modules/addhof.md) (`addhof`) | Adds a "Hall of Fame" link to the village, the shades and the graveyard so players can reach the Hall of Fame from more places, including while dead. |
 | ❌ | 🟢 | ✅ | [Additional Bioinfos](modules/additionalbioinfos.md) (`additionalbioinfos`) | Lets players add extra free text and simple physical details (age, height, eye and hair colour) to their bio, set from their preferences page. |
@@ -1158,7 +1158,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Credits](modules/credits.md) (`credits`) | Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. **Not planned:** The footer Credits link and the About page already cover it. |
 | ❌ | 🟢 | ❌ | [Date Display on Index](modules/timeindex.md) (`timeindex`) | Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page. **Not planned:** A single line of text on the login page. |
 | ❌ | 🟡 | ✅ | [Default Commentary Color Selection](modules/defaultcolor.md) (`defaultcolor`) | Lets each player choose a default colour code that is automatically put in front of their chat lines, and a separate one for emotes. |
-| ❌ | 🔴 | ❌ | [Disaster Strikes](modules/disaster.md) (`disaster`) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
+| ❌ | 🔴 | ➖ | [Disaster Strikes](modules/disaster.md) (`disaster`) | Lets a volcano or tornado strike one of the villages, either started by an admin or at random. **Not started:** Needs a rewrite to work with the bundled Villages module. |
 | ❌ | 🟢 | ✅ | [DK DonationPoints](modules/dpafterdk.md) (`dpafterdk`) | A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans. |
 | ❌ | 🟢 | ✅ | [Donation Day](modules/donationday.md) (`donationday`) | Hands out free donation points: a few every new day and more for each dragon kill. |
 | ❌ | 🟡 | ✅ | [Dragonkill Sum Display](modules/dksum.md) (`dksum`) | Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind." |
@@ -1197,7 +1197,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [MightyE Blogs Public Release](modules/mightyblogs.md) (`mightyblogs`) | A simple staff/news blog inside the game. |
 | ❌ | 🔴 | ➖ | [Moderate Roleplay](modules/mod_rp.md) (`mod_rp`) | Tools for roleplay moderators: they can post "system" narration lines into any commentary area under a blank NPC account, and add a custom description text to each village. |
 | ❌ | 🟢 | ✅ | [Moons](modules/moons.md) (`moons`) | Flavour module that tracks up to three moons with their own lunar cycles and shows their phases. |
-| ❌ | 🔴 | ❌ | [Most Populated Cities](modules/popcities.md) (`popcities`) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
+| ❌ | 🔴 | ➖ | [Most Populated Cities](modules/popcities.md) (`popcities`) | Adds a Hall of Fame page ranking the villages by how many players have them as home city. **Not started:** Needs a rewrite to work with the bundled Villages module. |
 | ❌ | 🔴 | ➖ | [Most Recent Accounts](modules/recentaccounts.md) (`recentaccounts`) | Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. |
 | ❌ | 🟡 | ❌ | [MotD JS Popup](modules/motd_js_popup.md) (`motd_js_popup`) | Opens the Message of the Day in a modal popup on the village page when there is a MoTD the player has not read yet. **Not planned:** Inline JavaScript that needs jQuery and scripts from a CDN, which Resurrection refuses. |
 | ❌ | 🔴 | ❌ | [MotD on News Page](modules/newsmotd.md) (`newsmotd`) | Shows the most recent Message of the Day at the top of the Daily News page. **Not planned:** One line: the newest MOTD on the news page. |
@@ -1266,7 +1266,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Ramius' Crystals](modules/ramcry.md) (`ramcry`) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ➖ | [Soul Doodads](modules/souldoodad.md) (`souldoodad`) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
 | ❌ | 🔴 | ➖ | [The Dark Den](modules/darkden.md) (`darkden`) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. |
-| ❌ | 🟢 | ✅ | [The Graveyard Clock](modules/graveclock.md) (`graveclock`) | Meant to show dead players, in the graveyard description, how long until the next game day. |
+| ❌ | 🟢 | ❌ | [The Graveyard Clock](modules/graveclock.md) (`graveclock`) | Meant to show dead players, in the graveyard description, how long until the next game day. **Not planned:** The game already shows the time to the next new day in the page footer. |
 | ❌ | 🔴 | ➖ | [Tunnel](modules/tunnel.md) (`tunnel`) | Gives dead players another way out of the Shades: pay torments to climb Hades' tunnel, with a random outcome that may resurrect them, send them back, cost them favor, or make them fight a monster for their freedom. |
 
 ## Graveyard Specials
@@ -1403,7 +1403,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ✅ | [Impressum](modules/impressum.md) (`impressum`) | Adds a German-style legal notice ("Impressum") page linked from the login page, showing the server operator's name, address and contact details as required by German law (TDG/MDStV) at the time. |
+| ❌ | 🟢 | ❌ | [Impressum](modules/impressum.md) (`impressum`) | Adds a German-style legal notice ("Impressum") page linked from the login page, showing the server operator's name, address and contact details as required by German law (TDG/MDStV) at the time. **Not planned:** The game's About page already has a text for the server operator. |
 
 ## Inn
 
@@ -1588,7 +1588,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Energy Potion](modules/energypotion.md) (`energypotion`) | A Hunter's Lodge item: spend donation points on a potion that usually gives one extra forest fight, sometimes none and sometimes several. |
 | ❌ | 🟡 | ✅ | [Extended Mount Buff Rounds](modules/lodgemountbuff.md) (`lodgemountbuff`) | A Hunter's Lodge purchase: for donator points, the player's mount buff lasts longer (by a percentage) for a number of game days. |
 | ❌ | 🔴 | ➖ | [Extra Forest Fights](modules/extrafights.md) (`extrafights`) | Hunter's Lodge (donation points) item: spend points for one extra forest fight per game day for a set number of days. |
-| ❌ | 🔴 | ❌ | [Extra Travels](modules/extratravels.md) (`extratravels`) | A Hunter's Lodge purchase that gives one extra city-to-city travel per game day for a set number of days, modelled on the core Extra Forest Fights lodge item. **Not planned:** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
+| ❌ | 🔴 | ➖ | [Extra Travels](modules/extratravels.md) (`extratravels`) | A Hunter's Lodge purchase that gives one extra city-to-city travel per game day for a set number of days, modelled on the core Extra Forest Fights lodge item. **Not started:** Needs a rewrite to work with the bundled Villages module. |
 | ❌ | 🟡 | ✅ | [Extra Turns](modules/extraturns.md) (`extraturns`) | Hunter's Lodge item: players spend donation points on "vials" of 10 extra forest fights, stored and used from the forest whenever they like. |
 | ❌ | 🔴 | ➖ | [Fairy Dust](modules/fairydust.md) (`fairydust`) | Hunter's Lodge item: buy bottles of fairy dust for donation points plus a gem, then use them in the forest for the same random rewards as the Forest Fairy event, optionally with a small defense buff. |
 | ❌ | 🟡 | ✅ | [Golinda](modules/golinda.md) (`golinda`) | A Hunter's Lodge perk: for a daily donation-point fee, players can use Golinda, a healer charging a fraction of the normal healer's price, from the Lodge and (once paid) from the forest. |
@@ -1882,7 +1882,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ✅ | [New Day Indicator](modules/newDayIndicator.md) (`newDayIndicator`) | Adds a countdown to the next game day after the clock line in village descriptions. Small and harmless; works on stock 1.1.x as long as the village passes a `clock` entry to `villagetext`. |
+| ❌ | 🟢 | ❌ | [New Day Indicator](modules/newDayIndicator.md) (`newDayIndicator`) | Adds a countdown to the next game day after the clock line in village descriptions. Small and harmless; works on stock 1.1.x as long as the village passes a `clock` entry to `villagetext`. **Not planned:** The game already shows the time to the next new day in the page footer. |
 
 ## Quest
 
@@ -1898,9 +1898,9 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Kirin Hunt](modules/dagkirin.md) (`dagkirin`) | A seasonal quest offered by Dag Durnick in the inn during the Lunar New Year: hunt a Kirin in the forest for gold, gems, experience and Dag quest reputation. Written for the ninja-themed Shinobi Legends game. |
 | ❌ | 🔴 | ➖ | [Manticore Quest](modules/dagmanticore.md) (`dagmanticore`) | A Dag Durnick quest for high-level players: search the trails for a manticore that destroyed a wagon, kill it, and keep the loot found at the wreck. |
 | ❌ | 🔴 | ➖ | [Minotaur Quest](modules/dagminotaur.md) (`dagminotaur`) | A Dag Durnick quest for mid-level players: search the caves for a minotaur, kill it, and bring its head back to Dag for gold and gems. |
-| ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not planned:** Needs the quest system (`questbasics`), which is not converted, and also needs Cities. Its rewards are too big. |
-| ❌ | 🔴 | ❌ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not planned:** A re-texted copy of `quest_gemtears` with the same rewards and bugs, and leftover names from the original. |
-| ❌ | 🔴 | ❌ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not planned:** Needs the quest system (`questbasics`), which is not converted. |
+| ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found, and also needs Cities. Its rewards are too big. |
+| ❌ | 🔴 | ❌ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs. |
+| ❌ | 🔴 | ❌ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. |
 | ❌ | 🔴 | ➖ | [Quester](modules/quester.md) (`quester`) | Cedrik the bartender hands out randomly generated multi-stage quests: find named items or kill named monsters in the forest of a given city, ending with a boss. |
 | ❌ | 🔴 | ➖ | [roc Quest](modules/dagroc.md) (`dagroc`) | A short Dag Durnick quest for high-level players: lie in wait at a village near the forest and kill a giant Roc bird. |
 | ❌ | 🔴 | ➖ | [Shad0w Quest](modules/dagshad0w.md) (`dagshad0w`) | A Dag Durnick quest to hunt a "Shad0w" monster in the village sewers. |
@@ -1909,7 +1909,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not planned:** Needs the quest system (`questbasics`), which is not converted. |
+| ❌ | 🔴 | ❌ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. |
 
 ## Race Specialities
 
@@ -2104,7 +2104,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Kill a Foe](modules/killfoe.md) (`killfoe`) | Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player. **Not planned:** It needs a core file edit and is easily abused. |
 | ❌ | 🟡 | ✅ | [Other Way Resurrection](modules/otherwayresurrect.md) (`otherwayresurrect`) | Adds a cheaper alternative resurrection from Ramius in exchange for a weakened, smelly body: low hitpoints, lost turns and charm, a combat debuff, and (optionally) no forest or PvP for the rest of the day. |
 | ❌ | 🔴 | ➖ | [PvP in Shades](modules/pvpshades.md) (`pvpshades`) | Lets dead players attack other dead, logged-out players in the Shades, fighting with soul points for favor. |
-| ❌ | 🟡 | ✅ | [Restore Soul from Graveyard](modules/restoresoul.md) (`restoresoul`) | Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full. |
+| ❌ | 🟡 | ❌ | [Restore Soul from Graveyard](modules/restoresoul.md) (`restoresoul`) | Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full. **Not planned:** The Mausoleum already restores souls for favor. |
 
 ## Shadowblack
 
@@ -2142,8 +2142,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | ⚪ | ❌ | [Black Knight](modules/blackknight.md) (`blackknight`) | A specialty ("Black Knight", code `BK`) with four necromantic combat skills, plus a broken "Necromancer Hall" shop that cannot be reached. **Incompatible:** Adds a new specialty (BK); a player who picks it can no longer get a new day. |
 | ❌ | ⚪ | ❌ | [Gunsmanship](modules/gunsmanship.md) (`gunsmanship`) | A gun-themed player specialty (code `GS`) with four combat skills. **Incompatible:** Adds a new specialty (GS); any player who picks it can no longer get a new day. |
-| ❌ | 🟢 | ✅ | [Mana Core](modules/mana.md) (`mana`) | A base "mana" resource for other skill/spell modules to use. |
-| ❌ | 🔴 | ❌ | [Skill Editor](modules/skilleditor.md) (`skilleditor`) | A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies). **Not planned:** An editor for the skills table of the converted `mana`, which is itself a shell. |
+| ❌ | 🟢 | ❌ | [Mana Core](modules/mana.md) (`mana`) | A base "mana" resource for other skill/spell modules to use. **Not planned:** A shell module whose add-ons are not converted, so it does nothing alone. |
+| ❌ | 🔴 | ❌ | [Skill Editor](modules/skilleditor.md) (`skilleditor`) | A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies). **Not planned:** An editor for the skills table of `mana`, which is itself a shell. |
 | ❌ | ⚪ | ❌ | [Specialty - Alchemist](modules/specialtyalchemist.md) (`specialtyalchemist`) | An alchemy specialty (code `XX`) with four combat skills. **Incompatible:** Adds a new specialty (code XX); core accepts only DA/MP/TS from the bundled modules. |
 | ❌ | ⚪ | ❌ | [Specialty - Arcane Runes](modules/specialtyarcanerunes.md) (`specialtyarcanerunes`) | A rune-magic specialty (code `AR`) with four combat skills. **Incompatible:** Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. |
 | ❌ | ⚪ | ❌ | [Specialty - Arcanist Skills](modules/specialtyarcanistskills.md) (`specialtyarcanistskills`) | A spellcaster specialty (code `AS`) with four combat skills, including dragon-form transformations, plus a book in Lonny's Castle library that raises the skill. **Incompatible:** Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. |
@@ -2281,17 +2281,17 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Drunk Display](modules/drunkdisp.md) (`drunkdisp`) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
 | ❌ | 🟢 | ✅ | [Drunkness Bar](modules/drnknsbar.md) (`drnknsbar`) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
 | ❌ | 🔴 | ➖ | [Dwelling Stats Display](modules/dwellingstats.md) (`dwellingstats`) | Adds a "Dwellings" block to the character stats showing how many finished dwellings the player owns, the gold and gems in their coffers and their guards. |
-| ❌ | 🟡 | ✅ | [Experience Bar](modules/expbar.md) (`expbar`) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. |
+| ❌ | 🟡 | ❌ | [Experience Bar](modules/expbar.md) (`expbar`) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. **Not planned:** The game's character panel already has hitpoint and experience bars. |
 | ❌ | 🔴 | ➖ | [Fertigkeiten-Anzeige (Skill Display)](modules/statsfert.md) (`statsfert`) | Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. |
 | ❌ | 🔴 | ➖ | [Gems Inbank](modules/gembank.md) (`gembank`) | Tiny display add-on for Spider's bank module: shows the number of gems the player has stored in the bank next to their gems in the character stats. |
-| ❌ | 🟡 | ✅ | [Health Bar](modules/healthbar.md) (`healthbar`) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. |
+| ❌ | 🟡 | ❌ | [Health Bar](modules/healthbar.md) (`healthbar`) | Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. **Not planned:** The game's character panel already has hitpoint and experience bars. |
 | ❌ | 🔴 | ❌ | [Kampfspezialisierung Stat-display](modules/fightspeccharstats.md) (`fightspeccharstats`) | Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. **Not planned:** It does not work as written. |
 | ❌ | 🟢 | ✅ | [National Flags](modules/nationflag.md) (`nationflag`) | Players pick their nationality in their preferences, and a flag image is shown on their bio page. |
-| ❌ | 🟡 | ✅ | [New Day Bar](modules/newdaybar.md) (`newdaybar`) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. |
-| ❌ | 🟢 | ✅ | [New Day Info in Stats](modules/newdaystats.md) (`newdaystats`) | Shows the real time remaining until the next game day in the stat panel. |
+| ❌ | 🟡 | ❌ | [New Day Bar](modules/newdaybar.md) (`newdaybar`) | Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both. **Not planned:** The game already shows the time to the next new day in the page footer. |
+| ❌ | 🟢 | ❌ | [New Day Info in Stats](modules/newdaystats.md) (`newdaystats`) | Shows the real time remaining until the next game day in the stat panel. **Not planned:** The game already shows the time to the next new day in the page footer. |
 | ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) (`pktrack`) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ✅ | [Skill Bar](modules/skillbar.md) (`skillbar`) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
-| ❌ | 🟢 | ✅ | [Specialty Display](modules/specdisplay.md) (`specdisplay`) | Shows the player's specialty name in the character stats panel. |
+| ❌ | 🟢 | ❌ | [Specialty Display](modules/specdisplay.md) (`specdisplay`) | Shows the player's specialty name in the character stats panel. **Not planned:** The game's character panel already shows level, race and specialty. |
 | ❌ | 🟡 | ✅ | [Stat Display Control Panel](modules/displaycp.md) (`displaycp`) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
 | ❌ | 🔴 | ➖ | [Stat Tracker](modules/stattracker.md) (`stattracker`) | Records per-dragon-kill statistics for each player (fights, flawless rate, PvP results, base stats, days to kill) and shows them as a table from the player's bio. |
 
@@ -2306,7 +2306,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [BattleArenaRankings in HOF](modules/hofbattlearena.md) (`hofbattlearena`) | Hall of Fame pages for the Shinobi Legends Battle Arena: current month, archived months and overall battle-point rankings, per city. |
-| ❌ | 🟢 | ✅ | [Show Favours](modules/showfavors.md) (`showfavors`) | Tells the player how many favours they have with the death overlord when they visit the gypsy (the seer who lets you talk to the dead). |
+| ❌ | 🟢 | ❌ | [Show Favours](modules/showfavors.md) (`showfavors`) | Tells the player how many favours they have with the death overlord when they visit the gypsy (the seer who lets you talk to the dead). **Not planned:** The game's character panel already shows a favor bar for dead players. |
 
 ## Stores
 
@@ -2461,7 +2461,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ❌ | [Christmas Lottery](modules/xmas_lottery.md) (`xmas_lottery`) | An empty placeholder for a Christmas lottery. It adds an "XMAS!" village link to a page that only says "It's a lottery, yeah." with the player's name, and it can leave players stuck in an event state. Do not enable. **Not planned:** An empty placeholder ("It's a lottery, yeah.") that can leave players stuck in an event. |
 | ❌ | 🔴 | ➖ | [Christmas Ornament Contest](modules/ornament.md) (`ornament`) | A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. |
 | ❌ | 🔴 | ➖ | [City Events](modules/cityevents.md) (`cityevents`) | Atmosphere module that occasionally posts a random "/game" line (a dragon flies overhead, an imp scuttles past...) into the village chat. |
-| ❌ | 🟡 | ✅ | [City News](modules/citynews.md) (`citynews`) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. |
+| ❌ | 🟡 | ❌ | [City News](modules/citynews.md) (`citynews`) | Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades. **Not planned:** The game already shows the time to the next new day in the page footer. |
 | ❌ | 🔴 | ➖ | [Coffee Shop](modules/coffeeshop.md) (`coffeeshop`) | A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. |
 | ❌ | 🔴 | ➖ | [Color World Store](modules/colorworld.md) (`colorworld`) | A village shop where veteran players can recolour their name and, later, their title, once per dragon kill by default, with a fee that grows with dragon kills. |
 | ❌ | 🔴 | ➖ | [Community Brothel](modules/brothel.md) (`brothel`) | An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. |

@@ -7,6 +7,9 @@
 ## Summary
 Tells the player how many favours they have with the death overlord when they visit the gypsy (the seer who lets you talk to the dead).
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's character panel already shows a favor bar for dead players.
+
 ## What it does
 - **Gypsy tent**: adds the line "You also have N favours with Ramius" (the `deathoverlord` game setting is used for the name).
 

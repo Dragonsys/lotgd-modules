@@ -7,6 +7,9 @@
 ## Summary
 Adds a countdown to the next game day after the clock line in village descriptions. Small and harmless; works on stock 1.1.x as long as the village passes a `clock` entry to `villagetext`.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already shows the time to the next new day in the page footer.
+
 ## What it does
 In every village, the clock text gets " That means a new day is in HHh MMm SSs!" appended, using `secondstonextgameday()`. Line breaks in the original clock text are replaced by spaces.
 

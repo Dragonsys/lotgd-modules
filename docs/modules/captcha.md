@@ -7,6 +7,9 @@
 ## Summary
 Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to add captcha modules.
+
 ## What it does
 - Every logged-in page view (except form submissions) counts down the player's `hitsleft`. The count is set to `pagehits` ± 25%.
 - When it reaches 0 the page is intercepted with a "Bot detection" page: intro story, a PNG of `length` random characters drawn in random TrueType fonts, sizes and rotations, and an answer box. The original destination is remembered.

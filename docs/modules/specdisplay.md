@@ -7,6 +7,9 @@
 ## Summary
 Shows the player's specialty name in the character stats panel.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's character panel already shows level, race and specialty.
+
 ## What it does
 - Adds a "Specialty" line under "Vital Info" (both names configurable) showing the name of the player's current specialty, as reported by the specialty modules.
 - Players can turn it off with the `user_showspec` preference.

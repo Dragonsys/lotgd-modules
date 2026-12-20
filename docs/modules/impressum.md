@@ -7,6 +7,9 @@
 ## Summary
 Adds a German-style legal notice ("Impressum") page linked from the login page, showing the server operator's name, address and contact details as required by German law (TDG/MDStV) at the time.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's About page already has a text for the server operator.
+
 ## What it does
 - **Login page nav** "Impressum" opens a page reachable without logging in (`allowanonymous`).
 - The page lists the operator's name and address, optional phone (shown as +49 …), e-mail, optional ICQ number, pseudonym, an optional co-responsible person with address and e-mail, the "responsible for content" line and an optional liability disclaimer.

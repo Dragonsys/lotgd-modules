@@ -7,6 +7,9 @@
 ## Summary
 Shows the real time remaining until the next game day in the stat panel.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already shows the time to the next new day in the page footer.
+
 ## What it does
 - Adds "Next New Day" under "Vital Info" in the character stats, formatted like "5h, 12m, 03s (real time)".
 

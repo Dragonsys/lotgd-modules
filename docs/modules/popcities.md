@@ -8,7 +8,7 @@
 Adds a Hall of Fame page ranking the villages by how many players have them as home city.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+**Not started.** Needs a rewrite to work with the bundled Villages module.
 
 ## What it does
 - **Hall of Fame** nav "Cities > Most Populated": table of rank, city and number of players (from the cities module's `homecity` pref).

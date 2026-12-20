@@ -7,6 +7,9 @@
 ## Summary
 Shows the most recent game news item(s) and the time until the next game day in the village description, and the new-day timer in the Shades.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already shows the time to the next new day in the page footer.
+
 ## What it does
 - **Village description**: if `newdaytime` is on, "Next new game day in: Xh, Ym, Zs (real time)". Then "Recent News:" with the latest `maxevents` news entries (default 1, max 5).
 - **Shades**: the same new-day timer if `newdaytime2` is on.

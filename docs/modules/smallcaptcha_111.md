@@ -7,6 +7,9 @@
 ## Summary
 Adds a simple 4-digit captcha to the petition (help request) form to stop spam bots. This version is written for PHP 7.4+; the check can be bypassed trivially.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to add captcha modules.
+
 ## What it does
 - **Petition form**: shows a random 4-digit number drawn as a block-pixel picture (white/black table cells) and a "Captcha Code" box. A hidden field carries sha1(number) plus today's date code.
 - **Petition submit**: if the typed code's sha1 plus the date code does not match the hidden field, the petition is cancelled with "Sorry, but you entered the wrong captcha code, try again".

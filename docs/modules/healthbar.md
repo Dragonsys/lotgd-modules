@@ -6,6 +6,9 @@
 ## Summary
 Replaces the Hitpoints line in the character stats panel with a coloured health bar and/or numbers. Shows soul points instead while dead.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's character panel already has hitpoint and experience bars.
+
 ## What it does
 - In "Vital Info", shows current HP (with temporary stat adjustments), optionally "/max", and optionally a 70px bar.
 - Bar colour: green above 60%, yellow above 25%, red otherwise (greys/dark red when dead).

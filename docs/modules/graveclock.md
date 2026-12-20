@@ -7,6 +7,9 @@
 ## Summary
 Meant to show dead players, in the graveyard description, how long until the next game day. As written it never displays anything because of a pref-name mismatch.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already shows the time to the next new day in the page footer.
+
 ## What it does
 - Intended: in the graveyard description, show `newDayStr` with the real time remaining to the next new day (e.g. "5h, 12m, 03s (real time)").
 - Actual: the hook checks pref `showTime`, but the declared pref is `user_showTime`, so the condition is never true and nothing is shown.

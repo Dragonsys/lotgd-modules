@@ -7,6 +7,9 @@
 ## Summary
 Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to add captcha modules.
+
 ## What it does
 - **Create form / petition form**: loads `https://www.google.com/recaptcha/api.js` and shows the reCAPTCHA widget (dark theme) using the `sitekey` setting.
 - **On submit** (account creation check and petition add): posts the `g-recaptcha-response` field and `sitesecret` to Google's `siteverify` endpoint. If Google does not answer `success`, the petition is cancelled and account creation is blocked with "Sorry, but you entered the wrong captcha code".
