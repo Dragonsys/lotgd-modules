@@ -7,6 +7,9 @@
 ## Summary
 A forest encounter for veteran players that sells a map to the hidden village of the `hokagevillage` module for 100 gems. Shinobi Legends content (Hokage, Kazekage, Orochimaru).
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - Forest event, weight 20, only for players with 50+ dragon kills who do not yet have the `hasmap` pref of `hokagevillage`.
 - A dark figure asks "Whom do you serve?":

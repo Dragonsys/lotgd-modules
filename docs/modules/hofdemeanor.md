@@ -7,6 +7,9 @@
 ## Summary
 Adds two Hall of Fame lists, most lawful and most chaotic players, using the demeanor value of the Shinobi Legends version of the `alignment` module.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `addahof` already does the same.
+
 ## What it does
 - Adds "Most Lawful Guys" and "Most Chaotic Guys" under "Alignment" in the Hall of Fame.
 - **Lawful** lists players whose `demeanor` pref is at least alignment's `lawfulalign` setting, highest first; **Chaotic** lists those at or below `chaosalign`, lowest first.

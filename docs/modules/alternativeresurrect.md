@@ -7,6 +7,9 @@
 ## Summary
 Replaces the death overlord's normal resurrection with one that does not grant a new day. The player comes back weakened: partial hitpoints, lost turns, lost charm and a short combat debuff.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `otherwayresurrect` already does the same.
+
 ## What it does
 - In the graveyard's favor menu the core "Resurrection" link is hidden. Players with at least 100 favor get a replacement "Resurrection (100 favor)" link.
 - Resurrecting costs 100 favor, increments the resurrection counter and:

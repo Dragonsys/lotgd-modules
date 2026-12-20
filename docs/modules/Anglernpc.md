@@ -7,6 +7,9 @@
 ## Summary
 A fake "player" NPC, Der kleine Angler ("the little angler"), who is kept permanently online and randomly posts rude or teasing comments in the village chat, often insulting the player who is viewing the page. Part of the German "Der kleine Angler" set (with duell, news and a stones event) and adapted from Lonny Luberts' Violet NPC.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German insult NPC that always shows as online.
+
 ## What it does
 - **Install**: creates a real account in `accounts` with login "Der kleine Angler" (level 15, 1000 attack/defense/HP, 10 gems). The first install attempt shows a form asking for the NPC account's password; submitting it re-runs the install, inserts the account and stores its id in `npcid`. If the account already exists, no form is shown. If the `whoshere` module is active, the NPC's location pref is set to the village.
 - **Every village page view** (any player, any village):

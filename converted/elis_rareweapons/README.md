@@ -55,8 +55,6 @@ No player preferences.
   day. Without scheduled maintenance the day's roll never runs and `hasrare` keeps its last value.
 - The rare day is server-wide and changes only at the maintenance run; if it changes between a player's shop listing
   and the purchase, the purchase uses the new row (as in 1.1.2).
-- With `customweapons_troll` also active, which hook runs first decides whether a Troll sees the rare name or the
-  Troll name (as in 1.1.2).
 - Rare names longer than 50 characters (with colour codes) do not fit the player's weapon column; keep the names short.
 - As in 1.1.2, an item bought on a rare day keeps its high value, so the normal trade-in returns a large part of the
   price later.

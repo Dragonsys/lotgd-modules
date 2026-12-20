@@ -7,6 +7,9 @@
 ## Summary
 "Consumption data collection": counts per day how often weapons, armour, drinks and kitchen items are bought, and shows the counts to megausers. A simple economy-tracking tool; its interface is in German.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it only has German purchase counts.
+
 ## What it does
 - Each time the weapon or armour shop page is shown with an `id` in the URL, it adds 1 to that day's count for item level `id % 15` (0 counted as 15). The same happens for the `wayofthehero` forge pages (`op2=forgeweapon` counts as weapon, otherwise armour; item id from `op3`).
 - Drinks: counts `id` on drinks pages with `act=buy`. Kitchen: counts the `op` value on kitchen pages (except empty and `food`).

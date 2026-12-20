@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. No choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Forest event (chance 100). Shows a short text naming `who` of `where` admiring the player's armor and gives +1 charm. No cost, no daily limit.
 

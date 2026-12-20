@@ -7,6 +7,9 @@
 ## Summary
 An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios.
 
+## Resurrection compatibility
+**Not planned for conversion.** Opt-in stats of search types.
+
 ## What it does
 - "Tactical Studio" in the fight section of the village set in `tloc`.
 - **Sign Up** (one-time, cannot be undone): sets `active`.

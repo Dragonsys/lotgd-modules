@@ -7,6 +7,9 @@
 ## Summary
 A repair tool for corrupted databases: on each player's next new day it rewrites their specialty skill points from their level, once per player.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-off repair tool.
+
 ## What it does
 On the first new day after activation, for each player who has not been processed (`hasuser` = 0):
 - Finds the module that owns the player's current specialty (via the `specialtymodules` hook).

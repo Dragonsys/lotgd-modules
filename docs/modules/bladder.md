@@ -7,6 +7,9 @@
 ## Summary
 A "needs" stat: the player's bladder fills up (mostly through other modules such as food and drink), and if it gets too full they wet themselves and lose charm. An optional inn toilet empties it.
 
+## Resurrection compatibility
+**Not planned for conversion.** A framework or shell module whose users are not converted, so it does nothing alone.
+
 ## What it does
 - **Character stats** ("Vital Info"): a red Bladder bar, full at 20.
 - **New day**: +2 bladder. If above 20, the player wet the bed (−2 charm, news line, level reset).

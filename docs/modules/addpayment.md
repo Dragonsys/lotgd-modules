@@ -7,6 +7,9 @@
 ## Summary
 Adds a Lodge page telling players how to donate by post (cheque or cash) to an address the admin enters.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its text was written for one other server.
+
 ## What it does
 - Adds "Additional Payment Methods" under "Other Info" in the Hunter's Lodge.
 - The page shows the configured name and address and asks donors to include their username. Points are then credited by hand by the admin.

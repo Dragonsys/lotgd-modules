@@ -7,6 +7,9 @@
 ## Summary
 A one-time admin tool that migrates player data from the old Trading module (separate prefs per good) to DaveS's modified Trading 5.x, which stores everything in a single serialized `allprefs` pref. Uninstall it after use.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 - **On install**: for every account, reads the 37 old `trading` prefs (goods, prices, availability, daily trades, last shop) and stores them as one serialized array in this module's `allprefs` pref. It then tells the admin to uninstall the old trading module and install the new one.
 - **Grotto → Converters → Convert trading**: copies each account's `allprefs` into the new `trading` module's `allprefs` pref, then says the converter can be uninstalled.

@@ -7,6 +7,9 @@
 ## Summary
 Example code from an unfinished module-writing tutorial ("Developing a LotGD Module", 2nd draft). It does not work: the file contains a syntax error and will break any page that loads it. Do not install it; keep it only as tutorial material.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has a PHP parse error and is an unfinished example.
+
 ## What it does
 Intended behaviour (as written in the code and the tutorial):
 - A forest event where a "quest master" elf offers a quest ("Ask about a Quest") or lets the player run away.

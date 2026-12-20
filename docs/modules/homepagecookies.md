@@ -7,6 +7,9 @@
 ## Summary
 Shows a cookie-consent bar on the login page using an external script, with the privacy-policy link hard-coded to shinobilegends.com. Needs editing before use on any other server.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it uses an external script and a hard-coded privacy link.
+
 ## What it does
 - **Login page:** loads `cookiebar-latest.min.js` from cdn.jsdelivr.net (blocking bar, remembered 360 days) and adds a large red "Click here to revoke the Cookie consent" link.
 - **Every hit / login page:** if the `cookiebar` cookie is not `CookieAllowed`, it unsets `lgi`, `template` and `language` from PHP's `$_COOKIE` for that request.

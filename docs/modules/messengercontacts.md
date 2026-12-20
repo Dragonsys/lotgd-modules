@@ -7,6 +7,9 @@
 ## Summary
 Lets players enter AIM, Yahoo, MSN, ICQ and web page contacts in their preferences and shows them as icons or text in their bio. Most of these messenger services no longer exist.
 
+## Resurrection compatibility
+**Not planned for conversion.** AIM, ICQ and MSN links, which are dead services.
+
 ## What it does
 - Players fill in the five fields under "Messenger Contacts" in their preferences.
 - In a player's bio a "Contact Wizardry:" row shows each filled-in contact that the admin enabled, as an icon (`show_images`) or text. With `use_links` on, AIM, ICQ, Yahoo and web icons link to `aim:goim`, the ICQ web search, `ymsgr:sendIM` and `http://<url>` respectively; MSN is never linked.

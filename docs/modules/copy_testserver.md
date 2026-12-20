@@ -7,6 +7,9 @@
 ## Summary
 Lets a player copy their live character into a test server's database (same MySQL host, different database), optionally with all prefs and inventory and with free boosts. Meant for Shinobi Legends' beta server; any player can use it, and it needs DB credentials stored in module settings.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer helper with no superuser check.
+
 ## What it does
 - **Preferences page**: "Copy Char to Testserver" nav (for every player).
 - The module page links to the test server URL and offers:

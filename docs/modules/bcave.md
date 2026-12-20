@@ -7,6 +7,9 @@
 ## Summary
 A flavour location in the Shades with nine pointless activities to pass the time while dead. No rewards or costs.
 
+## Resurrection compatibility
+**Not planned for conversion.** Filler text with nine pointless activities.
+
 ## What it does
 - **Shades nav** ("Places"): Brimstone Cave.
 - Options: finger wrestle, grab shovel, flip a coin, hum a tune, pick up rocks, read etchings, read another etching, sit down, walk around. Each prints a short text.

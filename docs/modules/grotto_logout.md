@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login.
 
+## Resurrection compatibility
+**Not planned for conversion.** A staff helper that is a single link.
+
 ## What it does
 - For megausers and for accounts whose `allow` pref is set, the Grotto gets "Log Out" under Navigation (`login.php?op=logout&grotto=1`).
 - On that logout the player's current location is saved, their location is set to `logoutloc` (default "The Grotto", shown in the online list), and the restore page is set to `superuser.php`.

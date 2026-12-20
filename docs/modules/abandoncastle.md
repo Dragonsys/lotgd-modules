@@ -7,6 +7,9 @@
 ## Summary
 Meant to be a dangerous maze dungeon reached from the village or a forest event. The copy in this repo does not have the maze game itself: entering the castle only prints a list of maze numbers. Do not enable it as it is.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: the maze is missing, so it is only a stub.
+
 ## What it does
 - **Way in:** either a village nav "Abandoned Castle" (under the tavern nav heading, only in the `castleloc` village) when `forestvil` is No, or a forest event when `forestvil` is Yes. The event describes finding a path to the castle, adds a news line, and offers "Enter the Castle" / "Back to the Forest".
 - **Entry requirement:** the `dkenter` setting (default 9 DKs) is declared but never checked.

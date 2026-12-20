@@ -7,6 +7,9 @@
 ## Summary
 A Shinobi Legends add-on for Uchiha bloodline players: a risky eye transplant (the Eternal Mangekyō Sharingan) offered at the Vampire Lord, then levelled up by sparring with a trainer in the forest. The seal level unlocks the Susanoo forms in `specialtysystem_kekkei_genkai_uchiha` and gives extra daily chakra.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - **Getting it**: at the Vampire Lord's offering screen, players with at least `reset_uchiha` (default 2) Uchiha bloodline levels (`circulum_uchiha` stack), at least `dk` (default 12) dragon kills and no seal yet see "Offer N hitpoints for contact to <gyururu>". The trainer explains the procedure; "Do I?" then rolls:
   - 1 in `survival` (default 12): success. Max HP is reduced by the Vampire Lord's `lifecost` setting, HP is set to 1, seal level becomes 1.

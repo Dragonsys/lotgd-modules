@@ -7,6 +7,9 @@
 ## Summary
 A beta admin toolkit: grotto links for adding news items and emptying "trash" petitions, plus an automatic spam-petition purge. Its page files are missing from the archive, so only the automatic purge works.
 
+## Resurrection compatibility
+**Not planned for conversion.** A beta grab-bag where each piece belongs somewhere else.
+
 ## What it does
 - **Grotto** (megausers): "Admin Utilities" section with "Add Daily News Item", "Empty Trash" and, if the `larpchar` module is active, "LARP Utilities".
 - **News page** (megausers): "Add Daily News Item" under "Superuser".

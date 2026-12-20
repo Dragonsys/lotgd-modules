@@ -7,6 +7,9 @@
 ## Summary
 A superuser tool that posts one comment, as the admin, into every commentary section that has ever been used. Useful for server-wide announcements in chat areas.
 
+## Resurrection compatibility
+**Not planned for conversion.** It posts into every chat room without asking for confirmation.
+
 ## What it does
 - **Superuser grotto** (players with `SU_EDIT_USERS`): "Mass Commentary Post" under Actions.
 - The page shows a single text field (max 255 characters) and a Post button. On submit it selects every distinct `section` from the `commentary` table and inserts the text into each one as a raw comment authored by the current admin.

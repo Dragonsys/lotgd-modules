@@ -7,6 +7,9 @@
 ## Summary
 A one-time migration tool for servers upgrading the Signet Series dungeons from a pre-5.0 release. It copies the old per-player prefs (327 separate prefs) into the 5.0 "allprefs" serialized format (19 prefs) and carries over module settings. Not needed on a fresh install; uninstall it after use.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 - **On install** (while the OLD signet modules are still installed): for every account, reads the old individual prefs of signetsale and signetd1-d5 and stores them, packed into serialized arrays, in this module's own prefs (`allprefssale`, `allprefsd1`..`d5`, `mazedN`, `pqtempdN`, `frhofnum`). It also copies every old module setting into its own settings.
 - Admin then uninstalls the old modules, installs the 5.x ones, and uses **Converters > Convert Signet Series** in the grotto. That writes the stored data into the new modules' `allprefs`, `maze`, `pqtemp` and `frhofnum` prefs for every account and copies the settings over.

@@ -7,6 +7,9 @@
 ## Summary
 A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Install**: inserts the quest item "Crimson Leaf Clover" into the inventory `item` table (unique for server and player).
 - **Gypsy**: "Ask about the Crimson Leaf Clover" – the Gypsy names the current holder (or "YOU!"). If nobody holds it, the asking player receives it. Also shows time left when in the final week.

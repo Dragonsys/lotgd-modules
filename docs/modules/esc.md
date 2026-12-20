@@ -7,6 +7,9 @@
 ## Summary
 Megauser tool that lists every player's e-mail address as one comma-separated string, for pasting into a mail client to send a mass e-mail.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small staff helper that only lists e-mail addresses.
+
 ## What it does
 - Superuser Grotto, "Actions" section: "Email String Creator" (only for SU_MEGAUSER).
 - Form: order by account id or random, and a limit (default 200; blank or 0 = all).

@@ -7,6 +7,9 @@
 ## Summary
 Lets players use "game master" style comments in role-play fight chat sections. It only works with Shinobi Legends' modified commentary code, which fires the `gmcommentarea` hook.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs Shinobi Legends commentary code.
+
 ## What it does
 - When the commentary system asks whether GM comments are allowed in a section, it answers yes for any section whose name starts with `fzone-`.
 - Everything else (an older rule for `fightingzone-` sections and a tooltip script under a `noclueyet` case) is commented out or dead.

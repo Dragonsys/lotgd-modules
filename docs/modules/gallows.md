@@ -7,6 +7,9 @@
 ## Summary
 A village decoration that publicly lists "condemned" (banned or troublesome) players with a reason, maintained by staff through a small Grotto editor. The author notes it was written to embarrass problem players and is not suitable for every server.
 
+## Resurrection compatibility
+**Not planned for conversion.** A public shame list for troublemakers.
+
 ## What it does
 - In the village set by `gallowsloc`, the village description gets a line about gallows with a **[take a closer look]** link.
 - The page lists up to `gallowslimit` entries (name and reason) from the gallows table, or says nobody is hanging today. Then back to the village.

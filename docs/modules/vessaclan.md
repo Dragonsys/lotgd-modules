@@ -7,6 +7,9 @@
 ## Summary
 A clan-hall version of Vessa's gem exchange. Each clan has its own gem stock, and gold from purchases can go into (and payments for sales come out of) the clan vault. It has a negative-amount bug that lets players get gems cheaply and inflate their clan's vault.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clan copy of a gem shop with a negative-amount bug.
+
 ## What it does
 - Clan members see **Vessa's Clan Gem Exchange** on the clan hall main page.
 - Level limits as in vessa: `enterlevel` (8) to `maxlevel` (14).

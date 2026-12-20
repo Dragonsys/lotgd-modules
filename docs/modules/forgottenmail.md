@@ -8,6 +8,8 @@
 Lets a logged-out user request the forgotten-password email by entering their email address instead of their character name. It has a pre-login SQL injection hole (see notes) and should not be enabled as is.
 
 ## Resurrection compatibility
+**Not planned for conversion.** The core already recovers passwords by mail.
+
 **Works on Resurrection v1.1.0, with one part lost.** Its reset link (create.php?op=val) is refused, but core already does password recovery by email address. Details: The module mails a link to create.php?op=val and replaces create.php?op=forgot (forgottenmail.php:38-71). Core: op=forgot removed and op=val answers 410 (create.php:27-32). Core's own recovery accepts an email address (lib/account_recovery.php:82-96), so the module's purpose is already covered; a port would just link to it. (Core file paths are in the Resurrection v1.1.0 source.)
 
 ## What it does

@@ -7,6 +7,9 @@
 ## Summary
 A dueling-glove PvP challenge: a player who finds a glove can "slap" others from their bio page, which mails them a challenge; if accepted, the challenged player logs out and the challenger can attack them from the PvP list regardless of level. The module is very buggy (much of the challenge bookkeeping never works) and has a PHP 8 fatal error in a forest hook.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core PvP already covers it.
+
 ## What it does
 - **Finding the glove:** players with at least `mindk` DKs have a 1 in `chance` chance (default 1 in 100) after each forest victory to find a "`glove` Glove".
 - **Slapping:** on another player's bio a glove owner gets **Slap User**. This adds news, mails the target ("go to their bio and slap them back, then log out to the fields"), stores the slapper's login in the target's `beenslapped` pref, and remembers the target in a short history so the same person cannot be slapped twice in a row.

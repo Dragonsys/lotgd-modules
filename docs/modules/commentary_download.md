@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Grab commentlines as PDF" form under commentary areas so players can download the last 100–1000 lines of a chat area as a PDF. Despite the name, it exports commentary, not mail. It has a serious SQL injection and lets any player read any commentary section.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has an SQL injection and needs FPDF, which is not shipped.
+
 ## What it does
 - Under the first commentary box on a page, shows a line-count dropdown (100 to 1000 in steps of 100) and a submit button.
 - Submitting posts `section` and `lines` to `runmodule.php?module=commentary_download&op=grab`, which selects that many recent comments from the section, converts colour codes, emotes (`:`, `::`, `/me`, `/game`) to plain text and streams `ShinobiCommentary.pdf`. The header text links to shinobilegends.com.

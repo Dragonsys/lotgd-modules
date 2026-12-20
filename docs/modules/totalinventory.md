@@ -7,6 +7,9 @@
 ## Summary
 Adds a "View Contents" link to the character stats that opens a popup showing everything the player carries, gathered from the core and many popular add-on modules. It also hides those modules' own separate stat blocks.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - In the stats panel adds an "Equipment Info" section with a **View Contents** popup link.
 - While the stats are drawn it blocks the `charstats` output of `trading`, `clinic`, `lumberyard`, `quarry`, `metalmine`, `oceanquest` and `runes`, then unblocks them, so their separate stat entries disappear.

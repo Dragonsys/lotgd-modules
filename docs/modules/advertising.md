@@ -7,6 +7,8 @@
 Framework for showing banner ads on every page, with an approval queue for user-submitted banners and a Hunter's Lodge option for players to pay donator points to opt out of ads. The user ad-purchasing part is unfinished and has serious security problems; most sites should use it only as the host for the provider modules, if at all.
 
 ## Resurrection compatibility
+**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+
 **Works on Resurrection v1.1.0, with one part lost.** Framework works; external ad provider codes and remote banners are blocked by the page policy. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Ad slots, approval queue and Lodge opt-out can be ported; any remote banner image/script it shows is refused by `src/Http/SecurityHeaders.php:19` unless the host turns CSP off. (Core file paths are in the Resurrection v1.1.0 source.)
 
 ## What it does

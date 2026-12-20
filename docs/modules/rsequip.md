@@ -7,6 +7,9 @@
 ## Summary
 German-language backpack popup for Antic's item system: lists the player's items and lets them drop or give items to other players. It has serious security holes and should not be enabled as is.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - Character stats get "Rucksack: Öffnen", a popup window.
 - The popup lists active items owned by the player (`itemdat` joined with `itemclass`) with actions:

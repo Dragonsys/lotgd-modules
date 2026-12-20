@@ -7,6 +7,9 @@
 ## Summary
 An admin helper for the module manager. It adds quick lists of the most recently installed, most recently updated and deactivated modules (with activate/deactivate/uninstall/reinstall buttons), and records every module operation in the game log.
 
+## Resurrection compatibility
+**Not planned for conversion.** It lists recent installs, but the game installs a fixed list.
+
 ## What it does
 - **Module manager / Game settings pages**: adds "Module Extras" navs: Last Installed Modules, Last Updated Modules (file changed since install) and Deactivated Modules. Each list shows up to `maxlimit` modules with status, category, name/version, author, and when/by whom installed. Each row has per-module links and checkboxes for mass actions, plus a Settings link for users with `SU_EDIT_CONFIG`.
 - **Game log**: every install/uninstall/reinstall/activate/deactivate done through `modules.php` or these pages is written to `gamelog` (categories "modules installed" etc.) with the acting user. It does this by running the operation itself in the `header-modules` hook and then clearing the `op` so core does not repeat it.

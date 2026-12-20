@@ -7,6 +7,9 @@
 ## Summary
 A bundle of admin utilities (MySQL process killer, admin notices, log cleanup, code search, nav fixer, module version checker, letter opener, developer test area, character reset). Most of the tools live in helper files that are not present in this repo, and the always-on process killer uses `mysql_*` functions that do not exist on PHP 7+, so this module should not be enabled as-is.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs helper files that were never published.
+
 ## What it does
 - **Admin notices:** shows `villagenote` in the village, `indexnote` on the login page and `everyhitnote` on every page (HTML allowed).
 - **Dead process killer (every page hit):** if `dokill` is on (default), runs `SHOW FULL PROCESSLIST` and `KILL`s sleeping connections idle longer than `timeout` seconds — on the game's database only, or on any database if `killall` is on.

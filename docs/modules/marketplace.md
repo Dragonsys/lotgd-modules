@@ -7,6 +7,9 @@
 ## Summary
 A German-language cross-server chat area ("Marktplatz von Renais"): several chat rooms whose comments are stored on a central remote server shared by multiple LotGD games. Depends on an external host that almost certainly no longer exists.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its chat rooms are on a remote server that no longer exists.
+
 ## What it does
 - Adds "Marketplace" to the village nav.
 - The page has seven rooms, each with German flavour text and its own verb: Marktplatz (market, default), Waldrand (forest edge), Taverne, Garten, Spielwiese (playground), Erholungszone (rest area) and Verfallener Tempel (ruined temple), plus a link back to the village.

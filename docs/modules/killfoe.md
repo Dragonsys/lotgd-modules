@@ -7,6 +7,9 @@
 ## Summary
 Adds a Ramius favor in the graveyard: for `favor` points (default 500) a dead player can have Ramius kill any other player.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs a core file edit and is easily abused.
+
 ## What it does
 - When the player asks Ramius about the worth of their soul and has at least `favor` favor, a "Kill a foe" nav appears.
 - The player searches by name (fuzzy match, up to 100 results) and picks a target. The target is set dead with 0 HP, the cost is deducted, a news line is added and the target gets a system mail naming who asked.

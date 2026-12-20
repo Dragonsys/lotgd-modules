@@ -7,6 +7,9 @@
 ## Summary
 Shows the most recent Message of the Day at the top of the Daily News page.
 
+## Resurrection compatibility
+**Not planned for conversion.** One line: the newest MOTD on the news page.
+
 ## What it does
 - At the top of news.php shows "Most Recent MotD" with title, author and date, then the MotD body.
 - If the latest MotD is a poll, it says so and optionally links to motd.php as a pop-up or full page (`link`).

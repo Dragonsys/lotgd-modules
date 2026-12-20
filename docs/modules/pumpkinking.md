@@ -7,6 +7,9 @@
 ## Summary
 A Halloween forest event where the "Pumpkin King" demands candy. Players who give candy items receive random Halloween-class items in return.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Forest event**: weight 100 for players who have not had it yet, 50 afterwards.
 - **First meeting**: something holds a cane to your throat ("Trick or treat!"). Choices:

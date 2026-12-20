@@ -7,6 +7,9 @@
 ## Summary
 One-line forest event: wading through a flock of geese, the player finds some gold.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Forest special event (chance 100). No choices.
 - The player gains a random amount between level x `mingold` and level x `maxgold` gold (defaults give 10–50 per level). Logged in the debug log.

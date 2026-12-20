@@ -7,6 +7,9 @@
 ## Summary
 A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. As written, the event weights are wrong and the quest cannot start or finish (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** Needs the quest system (`questbasics`), which is not converted.
+
 ## What it does
 Intended flow (quest stations):
 - 0 → 1: a village event where a man asks the player to find his lost bean (only if no other quest is in progress).

@@ -7,6 +7,9 @@
 ## Summary
 A small superuser report that counts how many translation rows each current translator has written, per language or in total.
 
+## Resurrection compatibility
+**Not planned for conversion.** Translation counts per translator.
+
 ## What it does
 - In the superuser grotto, megausers (`SU_MEGAUSER`) get a "Translatorguys Performance" link under "Mechanics".
 - The page lists each author from the `translations` table who is still an account with the `SU_IS_TRANSLATOR` flag, with language and row count.

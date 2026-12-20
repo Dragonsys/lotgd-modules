@@ -7,6 +7,9 @@
 ## Summary
 In the spirit of LoRD, counts how many times each player has "got laid" with their lover. It shows the count in the stats bar, a Hall of Fame ranking, a "Top Pimp" line on the login page, and a title for prolific players.
 
+## Resurrection compatibility
+**Not planned for conversion.** A joke counter.
+
 ## What it does
 - Each time the custom `loverlay` hook fires (from Hex's patched `lovers.php`, not the stock one), the player's `lays` count goes up.
 - If `allowpimp` is on and the player has at least `bepimped` × DKs lays (and at least one DK), they get the title `guytitle`/`femtitle` (default Pimp / Vixen) once per DK, with a news line.

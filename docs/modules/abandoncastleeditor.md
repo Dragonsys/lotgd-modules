@@ -7,6 +7,9 @@
 ## Summary
 A browser-based editor for drawing Abandoned Castle maze layouts and saving them as text files on the server. It only works alongside the newer Shinobi Legends Abandoned Castle module, whose support files are not in this repo.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is the editor for the unfinished `abandoncastle` maze stub.
+
 ## What it does
 - **Grotto:** staff with the Edit Users flag *and* the module's `allowed` preference set see "Abandoned Castle Maze Editor" under "Editors". Anyone else who opens the module page is redirected to the Grotto.
 - **Main page:** a short text, a "New Maze" link, and a "Maze Grid Template" link to `modules/abandoncastle/mazegrid.xls` for designing on paper/spreadsheet.

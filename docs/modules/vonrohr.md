@@ -7,6 +7,9 @@
 ## Summary
 A German joke forest event: the player meets two Swiss TV personalities (Roman Kilchsperger and Chris von Rohr) who insist on performing their show. Sitting through it has one of ten random, mostly bad, outcomes, including death.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German joke about two TV personalities.
+
 ## What it does
 Forest event, chance 100, single screen with no choices. Outcomes by a 1-100 roll:
 - 1-10: all gold on hand lost (dropped while fleeing).

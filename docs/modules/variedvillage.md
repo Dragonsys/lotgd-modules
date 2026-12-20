@@ -7,6 +7,9 @@
 ## Summary
 Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. Only the forest description and creature swapping actually run, and the default (blank) settings make every creature an "Avenging Angel".
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is mostly broken.
+
 ## What it does
 - Players with at least `dk` dragon kills (first tier) or at least `dk2` (second tier):
   - **Forest description**: the forest page gets the tier's forest name as title and `fordesc1`/`fordesc2` as text.

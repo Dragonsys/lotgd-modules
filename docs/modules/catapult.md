@@ -7,6 +7,9 @@
 ## Summary
 A comic travel agency (from Improbable Island) that catapults the player to any other village for gold. Budget tickets leave the player at 1% of their hitpoints.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - Village nav "Visit the Travel Agents" in every village (fight section).
 - Prices: budget = `basecost` + `cost` × level (default 500 + 50 × level); first class = twice that. Text calls the currency "Requisition", but gold is charged.

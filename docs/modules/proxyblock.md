@@ -7,6 +7,9 @@
 ## Summary
 Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. On a modern server it mostly does only the header check, which is easy to bypass and can lock everyone out if the game sits behind a reverse proxy or CDN.
 
+## Resurrection compatibility
+**Not planned for conversion.** Weak, outdated proxy detection.
+
 ## What it does
 - Runs at login (`check-login`).
 - If the remote IP or the `X-Forwarded-For` value matches an entry in `whitelist` (full IP or the first 3, 2 or 1 octets), the login is allowed.

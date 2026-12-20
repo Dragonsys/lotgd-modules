@@ -7,6 +7,9 @@
 ## Summary
 A random event that simply kills the player (drinking a strange vial, or a bucket of acid falling on them) with no choice and no way to avoid it. Fires in the forest, village, gardens and while travelling.
 
+## Resurrection compatibility
+**Not planned for conversion.** It kills the player and takes 15 percent of experience, with no choice.
+
 ## What it does
 - Event hooks `forest`, `village`, `gardens` and `travel`, each at chance 50.
 - One of two texts is shown; either way the player's hit points are set to 0, they lose 15% of their experience, a news line describes the death, and a "The Graveyard" link is added.

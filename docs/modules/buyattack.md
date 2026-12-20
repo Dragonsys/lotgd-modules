@@ -7,6 +7,9 @@
 ## Summary
 Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it.
 
+## Resurrection compatibility
+**Not planned for conversion.** The author warns it is unbalancing, and the bonus is lost at the next dragon kill.
+
 ## What it does
 - Lodge nav **Attack Booster Potion (N points)**, N = `attcost` (default 500).
 - Confirming spends N donation points and adds 1 to attack. The lodge points list describes the offer.

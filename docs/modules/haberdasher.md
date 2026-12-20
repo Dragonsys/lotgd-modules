@@ -6,6 +6,9 @@
 ## Summary
 A pure-luxury gold sink: players buy and upgrade a hat whose "size" grows with the gold spent, and can compare hats on a public customer list. Hats have no game effect.
 
+## Resurrection compatibility
+**Not planned for conversion.** Hats with no effect.
+
 ## What it does
 - "Deimos' Haberdashery" appears in the market section of the capital village only.
 - **Buy:** enter an amount of gold; at least `lowesthat` (1000). Hat size = floor((ln(gold) − ln(1000)) / ln(1.1)) + 1, so each size costs 10% more than the last.

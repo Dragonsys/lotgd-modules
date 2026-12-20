@@ -7,6 +7,9 @@
 ## Summary
 A grotto tool for the server owner to record hosting payments and compare them month by month against PayPal donations in the core `paylog`. Admin-only bookkeeping; no player impact.
 
+## Resurrection compatibility
+**Not planned for conversion.** Owner bookkeeping.
+
 ## What it does
 - **Grotto**: megausers get "Servercost Log" under Actions.
 - **View** (default): table of entries for the selected month (date, type, amount, details). Month navs list every month with its total cost.

@@ -7,6 +7,9 @@
 ## Summary
 A clanwar add-on for the Grassy Field forest event: during a clan war, the player can attack a member of an opposing side there for Sneak Points. As written, the attack link never appears and would point to a wrong module.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: its attack link never appears.
+
 ## What it does
 - Meant to add **Attack the infidel!** in the Grassy Field during a clan war, once per day.
 - The fight is against "An evil clanmember" (one level below the player, about the player's stats, up to 999 gold, experience = 10% of the player's).

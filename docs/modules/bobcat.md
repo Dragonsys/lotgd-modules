@@ -7,6 +7,9 @@
 ## Summary
 A one-line event: a bobcat stalks the player, who drops a gem while running away.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Forest event (weight 100) and travel event (weight 20).
 - The player loses 1 gem. Logged with `debuglog`.

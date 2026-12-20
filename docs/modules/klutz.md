@@ -6,6 +6,9 @@
 ## Summary
 A tiny village event: a clumsy lady bumps into the player, who helps her pick up her things and may be rewarded with a gem.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 When the event fires, there's a 1-in-4 chance of receiving 1 gem, at most once per day. No choices.
 

@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: a bandit steals a random amount of gold. No choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small penalty or joke screen with almost no text.
+
 ## What it does
 - Forest special event (weight 100).
 - Picks a random amount between `mingold` and `maxgold` (defaults 50–200). If the player carries more gold than that, the bandit takes it (logged in the debug log). Otherwise a shadow passes and nothing happens.

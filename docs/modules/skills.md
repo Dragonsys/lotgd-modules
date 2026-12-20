@@ -7,6 +7,9 @@
 ## Summary
 Core of the Avanae server's RuneScape-style skill system: 14 gathering/crafting skills, each trainable to level 99, stored in a `skills` table and shown in the character stats. It also adds "Artisan Square" and "Guild Halls" sections to the village. It is written for a newer namespaced core and will not run on stock 1.1.x.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Character stats**: a "Skills" block listing each enabled skill as "Level N (X XP)". Skill modules can replace the label or value through the `skilldisplay` hook.
 - **Skills**: Construction, Cooking, Crafting, Farming, Firemaking, Fishing, Fletching, Herblore, Hunter, Mining, Runecrafting, Smithing, Summoning, Woodcutting. Levels are clamped to 0–99 and experience to 0–13,034,431 (the RuneScape level-99 cap). Every skill starts at level 1, 0 XP.

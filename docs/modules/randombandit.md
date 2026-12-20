@@ -7,6 +7,9 @@
 ## Summary
 A village event where a bandit attacks the player once a day. The player can fight, bribe or try to run. Winning gives gold and experience; losing does not kill but takes half the gold and some forest fights.
 
+## Resurrection compatibility
+**Not planned for conversion.** A thin random bandit attack that adds little.
+
 ## What it does
 - Village event with chance `banditchance` (default 50), in every village if `allcities` is on, otherwise only in `banditloc`. Not shown again the same day once `beenmugged` is set.
 - **Choices:**

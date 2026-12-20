@@ -7,6 +7,9 @@
 ## Summary
 A flavour-only location for the Dark Alley module: an empty abandoned house with nothing to do.
 
+## Resurrection compatibility
+**Not planned for conversion.** An empty house with one line of text.
+
 ## What it does
 - Adds "Abandoned House" under a "Shady Houses" heading in the Dark Alley.
 - The page says the house is empty and offers "Return to the Alley". No rewards, costs or choices.

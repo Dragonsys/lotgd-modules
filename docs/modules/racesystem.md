@@ -7,6 +7,9 @@
 ## Summary
 Shinobi Legends' all-in-one race and city module. Six Naruto-style "races" (Leaf, Mist, Sand, Rock, Lightning, Sound), each with its own village, village texts, racial buff and travel links, are defined in one data file instead of separate race modules. It is meant to be the only race module on the server.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - **Race choice**: lists each race with its description. Races can have DK, gem and alignment requirements; those not met appear under "Not Available" with the reason. The six bundled races have no requirements.
 - **On choosing**: shows the race text, sets the cities module home city, and moves a brand-new character to that city. A new character also becomes the city's "newest resident".

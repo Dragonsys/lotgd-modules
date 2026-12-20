@@ -7,6 +7,9 @@
 ## Summary
 A village-shop copy of the Ninja Merchant, placed in Shinobi Legends' Sunagakure village. It always sells Loot items, plus one rotating "special offer" item per day in limited quantity.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Sunagakure village**, market section: "Ninja Merchant's Items".
 - **Shop front**: a nav per item class. "Loot" is always listed, followed by the other classes not in `forbiddencategories`.

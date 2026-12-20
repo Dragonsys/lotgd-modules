@@ -7,6 +7,9 @@
 ## Summary
 A replacement healer for the EarthGoneWrong setting: a chain of shaman tents that heals hit points for gold. It hides the core healer's hut and charges a flat price per hit point based on level.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core healer already does this.
+
 ## What it does
 - **Village** (market/fight nav section) and **forest** ("Other"): adds "Shaman Shawn's" and hides the core `healer.php` link. Also adds a link on the `broakland_eastend` page of the Broakland module.
 - Each new day a random employee is picked to serve the player (bored teenage elf, talkative fairy, retired witch, rusty robot or drooling half-ogre).

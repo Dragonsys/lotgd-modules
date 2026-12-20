@@ -7,6 +7,9 @@
 ## Summary
 An unfinished village add-on (the readme marks it UNSTABLE): a "Starshrine" that lifts the player into a 20x20 starry sky grid with an alignment-based title while inside. As shipped, the run page is broken and none of the actions work.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is marked unstable and its run page is broken.
+
 ## What it does (intended)
 - **Village:** a "Starshrine" link in the market nav section, in every village (or only in `hl` if `ht` is on), for players with at least `dkLimit` dragon kills. Others see "you cannot enter it".
 - **Entering:** sets the player's custom title to `good`, `neut` or `evil` depending on alignment (neutral if the alignment module is not active), saving the old title, and places them at square 1,1.

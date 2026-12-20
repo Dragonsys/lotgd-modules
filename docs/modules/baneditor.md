@@ -7,6 +7,9 @@
 ## Summary
 A replacement ban manager for the superuser grotto: lists bans by how soon they expire, and adds, edits and deletes IP or unique-ID bans. Several parts are broken (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** The core already sets up, lists and removes bans.
+
 ## What it does
 - **Grotto** (`SU_EDIT_USERS`): "Editors > Ban Editor"; any link to `baneditor.php` is blocked.
 - **List Bans**: first deletes expired bans, then shows bans expiring within 2 weeks (navs for 1 week … 4 years, or Forever for all). Columns: banner, reason, IP/ID, affected accounts (matching IP prefix or unique id), and time to expiry.

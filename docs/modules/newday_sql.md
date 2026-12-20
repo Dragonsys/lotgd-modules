@@ -7,6 +7,9 @@
 ## Summary
 Lets admins enter raw SQL and raw PHP in the module settings to be run at each game day (once) and/or at every player's new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It runs raw SQL and PHP from its settings.
+
 ## What it does
 - `sql1` / `php1` run on `newday-runonce` (once per game day); `sql2` / `php2` run in the `newday` hook for each player's new day (with `$args` and the player's session in scope).
 - PHP output is captured and printed to the page.

@@ -7,6 +7,9 @@
 ## Summary
 Plays a looping music file on the login (home) page via an HTML `<embed>` tag.
 
+## Resurrection compatibility
+**Not planned for conversion.** It plays music automatically on the login page.
+
 ## What it does
 On the home page it outputs a centred embedded player for `http://` + `trackurl`, looping, with the caption "Login Page Background Music:" and the track name.
 

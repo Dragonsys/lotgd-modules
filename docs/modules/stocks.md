@@ -6,6 +6,9 @@
 ## Summary
 A flavor item in the capital: a set of stocks that one player at a time can get stuck in by examining them, freeing whoever was there before.
 
+## Resurrection compatibility
+**Not planned for conversion.** A flavour item with no real effect.
+
 ## What it does
 - In the capital's village description, shows the stocks with an "Examine Stocks" link: empty, or with the current victim's name.
 - Clicking it frees the current victim and traps the clicking player (stored as `victim`). The trapped player sees a description of being mocked by children.

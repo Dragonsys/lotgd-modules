@@ -7,6 +7,9 @@
 ## Summary
 Shows an admin-written text on the character creation form, used on Shinobi Legends to warn about mail providers that reject the game's mails.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its text was written for Shinobi Legends, one other server.
+
 ## What it does
 - When the `create-form` hook fires, it outputs the `text` setting, turning line breaks into LotGD line breaks.
 - Nothing else; there is no player interaction.

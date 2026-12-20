@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed rework of the core Tattoo Monster event: the food-obsessed brothers Fuujin and Raijin ambush the player. The player can flee, bribe them with food from the inventory, or fight both at once; tattoos from Petra make the fight easier.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - Forest event, weight 1 (rare). If `petra` is inactive it only shows a rustling-bushes message.
 - **Run:** a stray cat appears; the player loses 2x(`mincharmloss`–`maxcharmloss`) charm (default 2–20).

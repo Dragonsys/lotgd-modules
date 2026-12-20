@@ -6,6 +6,9 @@
 ## Summary
 A cheap village stand where players pay a few gold for a random prize. Small, harmless gold sink with a few tries per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has almost no content.
+
 ## What it does
 Adds "Lucky Dip" under the tavern section of the village nav in the configured village. The player picks the small box (`cost`, default 2 gold) or the large box (`lcost`, default 5 gold). Each play counts against `tryallowed` (default 3 per day).
 

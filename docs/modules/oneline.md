@@ -7,6 +7,9 @@
 ## Summary
 Shows a random joke one-liner on the login (index) page. As shipped the module file contains a stray bare word that breaks it on PHP 8.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only flavour or a joke, with no gameplay.
+
 ## What it does
 - On every view of the index page it reads `oneline.txt` from the game's root folder, picks a random line and prints it as "Oneliner: ...".
 - To add or change lines, edit `oneline.txt`, one line per entry.

@@ -7,6 +7,9 @@
 ## Summary
 The core "Haunt a foe" graveyard favour pulled out into a module for Shinobi Legends' graveyard. It is unfinished: its hooks only run for account id 7 and the haunting itself is buggy.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core already has Haunt a Foe.
+
 ## What it does
 - Intended: in the Mausoleum, Ramius (the death overlord) offers "Haunt a foe" for `hauntcost` favour (default 25). The dead player searches by name (letters in order, max 100 results), picks a target, and a level roll (`e_rand(0, your level)` > `e_rand(0, their level)`) decides success. On success the target gets a news line and a system mail, and at their next new day loses `turnloss` forest fights (default 1).
 - Actual: `dohook` returns immediately for everyone except account 7, so the menu option and the new-day penalty never appear for normal players.

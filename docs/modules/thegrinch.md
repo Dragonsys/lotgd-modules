@@ -7,6 +7,9 @@
 ## Summary
 A Christmas "Winter Challenge" arena reached from the forest, with 12 difficulty tiers of level-19 boss creatures plus minions, item loot, and a per-tier hall of fame shown in the village. Built on a copy of Shinobi Legends' "Elite Forest" and needs specially prepared creatures and inventory items.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - **Forest**: a "Winter Challenge" nav section with a link named after the Grinch (setting `grinch`). It is shown all the time while the module is active, so enable it only for the season.
 - **Arena page**: 12 challenge links from "Tiny Challenge" (tier 0) up to "Please don't click" (tier 11), grouped as Fight / More Fights / Hardcore. Forest special events can fire here (module event type `thegrinch`, chance `specialchance`).

@@ -7,6 +7,9 @@
 ## Summary
 Lets players download a chat section as a PDF or text file, and download selected mails as a PDF. Useful for roleplay logs, but it needs mPDF and a modernised core, and as written it lets any player download any chat section and any player's mail.
 
+## Resurrection compatibility
+**Not planned for conversion.** Any player can download any chat or mail.
+
 ## What it does
 - **Commentary:** below every comment box a small form "Lines: [100] Format: [PDF/Text] Download". It fetches the last N comments of the section, renders each line with the core commentary renderer, strips HTML and colour codes, and sends `Commentary.txt` or a PDF named `<date>CommentaryDownload.pdf` with header "Chat: <section>".
 - **Mail:** adds a "Grab checked as PDF" button to the mail form and the mail archive form (the archive hooks come from a mail archive module). When pressed, the checked message ids are loaded and written one mail per page (subject, from, to, date, body) to `MailDownload.pdf`.

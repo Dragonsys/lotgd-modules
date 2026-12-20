@@ -7,6 +7,9 @@
 ## Summary
 An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. The bundled readme marks it UNSTABLE, and the code is broken in several core places; not recommended.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is unfinished and marked unstable.
+
 ## What it does (as intended)
 - Players get letter eggs from: training victory/defeat (letter from "trainingwin"/"trainingdefeat"), PvP wins (two "P" eggs), and 1 in 10 forest victories. PvP losses and 1 in 10 forest defeats drop all eggs of one letter.
 - A random village event (chance 50) brings one of two vendors, Abigail or Markun, selling the letters in the `abigail` / `markun` settings for `abigail-gems` / `markun-gems` gems each (default 10). A player gets up to 3 vendor visits (`vchance`).

@@ -8,7 +8,7 @@
 A harmless village gag for a city named "Port Royal": a nautical display with a fishnet. Whoever examines it frees the previous victim and gets stuck in the net themselves. A reskin of the core "stocks" module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A copy of `stocks` that only shows in a village named "Port Royal"; `stocks` covers it.
+**Not planned for conversion.** A copy of `stocks`, which is not planned either, that only shows in a village named "Port Royal".
 
 ## What it does
 - Only in the village description of the location "Port Royal" (hard-coded).

@@ -7,6 +7,9 @@
 ## Summary
 Monsters drop metal nuggets that a village smith is supposed to turn into an improved weapon or armor. The crafting code does not work and contains a gold exploit; do not enable it as is.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: its crafting does not work and it has a gold exploit.
+
 ## What it does
 - **Drops:** after every won battle, a roll against the drop chances may give a normal, silver, gold, attack or defense nugget (defaults 15/15/10/5/5, 50% nothing).
 - **Smith** ("Market Street > Seaendithas the Smithe" in every village): shows the nuggets owned and offers weapon and armour order forms with dropdowns for how many nuggets to use, plus gold (default 10000) and gems (default 10) fields.

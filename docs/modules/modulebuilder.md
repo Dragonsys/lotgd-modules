@@ -7,6 +7,9 @@
 ## Summary
 A superuser tool that generates PHP source for simple new modules (library books, races, cities, specialties, special events, questpack quests) from web forms. It only displays code for the admin to copy into a file; it does not install anything. Unfinished in places.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished developer helper.
+
 ## What it does
 - Players whose `suaccess` pref is on get "Module Builder" under "Editors" in the grotto.
 - **Set your info**: author name, version-file use and location, download folder; used in the generated `getmoduleinfo`.

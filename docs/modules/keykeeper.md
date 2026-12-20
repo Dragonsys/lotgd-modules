@@ -7,6 +7,9 @@
 ## Summary
 A forest event in castle ruins where the player can fight the Keeper of the Keys to win one of seven coloured key items, or explore a side room for small rewards or a curse. Needs the inventory module and key items set up.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 Forest event, weight 20. Choices:
 - **Climb the Stairs** – fight the Keeper (level +1; attack and defence = level + 2×DK; HP 50 + 20×level).

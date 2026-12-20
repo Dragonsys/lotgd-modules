@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge item: players spend donation points on smoke bombs, which let them escape Lonestrider's thieves forest event instead of paying or fighting.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `smokescreen` already does the same.
+
 ## What it does
 - **Lodge:** "Buy a Smoke Bomb (`cost` points)" (default 100). Players with enough unspent donation points can buy one; they can hold any number. Also listed in the lodge points description.
 - **Thieves event:** when the core thieves event is running (and the player is not an Elf protected by the thieves `elffriend` setting), a player holding bombs gets **Throw a Smoke Bomb**. One bomb is used; with probability 100 - `chancefail`% (default 80%) the player escapes back to the forest, otherwise they must **Stand and Fight**.

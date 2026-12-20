@@ -7,6 +7,9 @@
 ## Summary
 A staff convenience: a show/hide drop-down of shortcut links (village, grotto, editors, moderation, etc.) shown in the charstats, page header or footer for users who have been granted access.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core already shows Superuser links on every game page.
+
 ## What it does
 - Only shown to accounts whose `grotlink` pref is 1 (set automatically for the installing superuser on first install; grant others in the user editor).
 - Each such user chooses in Preferences where the list appears (charstats, footer or header), whether it starts hidden, and which groups to include:

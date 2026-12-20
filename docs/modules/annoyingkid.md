@@ -7,6 +7,9 @@
 ## Summary
 A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Forest event (weight 100) and travel event (weight 20).
 - With `gemsgain`% chance (default 45) the player gains 1 gem; otherwise they lose 1 forest turn (if they have any).

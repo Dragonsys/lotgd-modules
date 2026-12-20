@@ -7,6 +7,9 @@
 ## Summary
 Adds Grotto links that open popups listing who is online and the newest registered players, with a short bio view, so staff do not have to leave the Grotto. The popup page itself has no permission check and contains an SQL injection.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core online list and account list already cover it.
+
 ## What it does
 - **Grotto, Actions**: "Warriors Online (N)" opens a popup table of players logged in within the login timeout: alive, level, name (mail and bio links), location, race, sex, last on.
 - For staff with SU_EDIT_USERS also "Warriors New (N)": the `shownew` most recently registered accounts, with "Days Since" registration; N counts registrations within `newplayers`.

@@ -7,6 +7,9 @@
 ## Summary
 For servers whose game folder is a git checkout: adds a "Pull LotGD Source" button to the Superuser Grotto and posts the latest core and modules commit messages to the changelog. Hard-wired to the author's GitHub repositories.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's own update check and compatible module list already cover it.
+
 ## What it does
 - Grotto (module managers only): "Pull LotGD Source" under Mechanics, which reloads the Grotto with `git=pull` and runs `git pull` in the game directory.
 - On every Grotto visit by a module manager it runs `git log -1` in the game folder and in `modules/`, and if the latest commit differs from the stored one, saves it and writes the commit body plus a link to `github.com/stephenKise/Legend-of-the-Green-Dragon` (core) or `github.com/stephenKise/xythen-modules` (modules) to the game log under the changelog category.

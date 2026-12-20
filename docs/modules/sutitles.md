@@ -7,6 +7,9 @@
 ## Summary
 Meant to play a background music file on the login (index) page. Despite the file name `sutitles`, it is a renamed copy of a "music.php" module from logd-diablo.at. As shipped the file has a syntax error and cannot be loaded.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has a PHP parse error.
+
 ## What it does
 - On the index page (no `op`), it would output a hidden `<embed>` tag pointing at the `url` setting, looping if `loop` is on.
 

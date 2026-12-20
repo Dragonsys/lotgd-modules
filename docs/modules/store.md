@@ -7,6 +7,9 @@
 ## Summary
 lotgd.net's old merchandise page: a "LoGD Merchandise" link that shows a table of CafePress T-shirts, mugs and similar items. The hardcoded items are lotgd.net's own old CafePress links, so it has little use on another server.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has old lotgd.net merchandise links.
+
 ## What it does
 - Adds "$?LoGD Merchandise" to the login page (Other), the Shades footer (Other) and the village (other nav section).
 - The page shows items by category (Staff Favorites, Apparel, Baby Wear, Housewares, Hats, Bags, Misc) as image links with prices.

@@ -7,6 +7,9 @@
 ## Summary
 A simple notice board page: a "Tournaments" link in the village shows a fixed intro and an admin-written description of this week's tournament. No game mechanics.
 
+## Resurrection compatibility
+**Not planned for conversion.** A link to one text page.
+
 ## What it does
 - Adds **Tournaments** under "Other" in every village.
 - The page shows a hard-coded intro ("TFR Tournaments will be posted here...") followed by the `tourneyinfo` text, and a link back to the village.

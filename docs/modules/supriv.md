@@ -7,6 +7,9 @@
 ## Summary
 Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It resets hunger and hygiene for staff.
+
 ## What it does
 - On every new day it sets the `bladder` pref of the bladder module and the `odor` pref of the odor module to 0.
 - For users whose `noincrement` pref is on (set by an admin in the User Editor), a low-priority (75) new-day handler also sets usechow's `chow` to 12367 and `hunger` to 0, running after bladder, odor and usechow.

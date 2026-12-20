@@ -7,6 +7,9 @@
 ## Summary
 An "emergency call" page in the superuser grotto that emails (and on Shinobi Legends, texted) the head admin "Neji". The default address is the original author's private email, so it must be changed before use.
 
+## Resurrection compatibility
+**Not planned for conversion.** It mails a hard-coded private address.
+
 ## What it does
 - In the grotto, any user with a non-zero superuser value sees **Call Neji** under "Emergencies".
 - The page shows who called last and when, an explanation of when to call (e.g. ad spam or harassment that banning cannot stop), a subject/body form, and a staff commentary area "blocker_emails" for notes.

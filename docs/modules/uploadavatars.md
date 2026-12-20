@@ -7,6 +7,9 @@
 ## Summary
 Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. The upload scripts have no protection and allow anyone to upload arbitrary files, including PHP code; do not deploy them as shipped.
 
+## Resurrection compatibility
+**Not planned for conversion.** Anyone can upload PHP.
+
 ## What it does
 - When `avatarloc` is set, the preferences page gets two popup navs: **Upload Avatar (gif)** and **Upload Avatar (jpg)**, pointing to `<avatarloc>/uploadgif.php` and `<avatarloc>/uploadjpg.php`.
 - Each script shows a file upload form. The file is saved in the same folder under the name the browser sent, and the page prints the resulting URL for the player to paste into their avatar preference (from an avatar module).

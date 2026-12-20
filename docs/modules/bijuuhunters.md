@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed forest event where the Akatsuki pair Kakuzu and Hidan hunt players who have a tailed-beast (Bijuu) mount or a large bounty. Losing as a Bijuu holder seals the mount's power for several days.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - Forest event, chance 100. While the player's Bijuu is sealed it only shows a harmless "old men playing chess" scene.
 - The pair argue; the player can **State your opinion**, **Attack them** or **Run**.
