@@ -1974,6 +1974,14 @@
     ],
     "finddp": [
       {
+        "version": "2.1.0",
+        "commit": "029c2e21507a350080e6cd31ac94a483a07939e6",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/finddp.php": "8f93fcdc069b819a06255ea1bc077d6edb7e0fabd70b1cbf7715369fe45755b2"
+        }
+      },
+      {
         "version": "2.0.1",
         "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
         "min_game": "1.5.0",
