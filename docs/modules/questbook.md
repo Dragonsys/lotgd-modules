@@ -8,7 +8,7 @@
 Part of the XChrisX quest pack. It gives each player a "Questbook" page that lists the quest they are on, step by step, and the quests they have finished. Other players can read a player's finished quests from that player's bio. It only shows what the quest modules wrote into the `quests` and `questlog` tables, so it needs [questbasics](questbasics.md).
 
 ## Resurrection compatibility
-**Not started.** Needs `questbasics` first (also Not Started), then a rewrite: its SQL is built from plain strings and it uses PHP 8-fatal syntax.
+**Not started.** Needs `questbasics` first, which is replaced by [Quest Hall](questhall.md) (`questhall`) (a conversion would switch it to Quest Hall), then a rewrite: its SQL is built from plain strings and it uses PHP 8-fatal syntax.
 
 ## What it does
 - **Preferences page:** the `footer-prefs` hook adds a "Quests" nav heading with a "Questbook" link for the player's own book.

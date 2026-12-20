@@ -8,7 +8,7 @@
 The example quest of the XChrisX quest pack: a crying elven girl in the human village has lost her favourite toy. Petra the tattoo artist has it, but wants the buds of a rare flower from the forest first. Bringing her the flowers gets the toy, and returning it to the girl pays gold, gems, experience and quest points. It is a good small template for a quest on the [questbasics](questbasics.md) system.
 
 ## Resurrection compatibility
-**Not started.** Needs `questbasics` first (also Not Started), and a rewrite to work with the bundled Villages module, since it relies on the Multiple Cities `cities` module and its village settings.
+**Not started.** Needs `questbasics` first, which is replaced by [Quest Hall](questhall.md) (`questhall`) (a conversion would switch it to Quest Hall), and a rewrite to work with the bundled Villages module, since it relies on the Multiple Cities `cities` module and its village settings.
 
 ## What it does
 Steps (quest stations; `lib/quests.php` does the bookkeeping):

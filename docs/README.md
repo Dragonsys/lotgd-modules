@@ -4,15 +4,15 @@
 
 - 📦 **Resurrection Enhanced** (26)
 - ✅ **Converted** (418)
-- ✨ **New or Rewritten** (0)
+- ✨ **New or Rewritten** (1)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (765)
+- ➖ **Not Started** (764)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (586)
+- ❌ **Not Planned** (587)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -1899,12 +1899,13 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Kirin Hunt](modules/dagkirin.md) (`dagkirin`) | A seasonal quest offered by Dag Durnick in the inn during the Lunar New Year: hunt a Kirin in the forest for gold, gems, experience and Dag quest reputation. Written for the ninja-themed Shinobi Legends game. |
 | ❌ | 🔴 | ➖ | [Manticore Quest](modules/dagmanticore.md) (`dagmanticore`) | A Dag Durnick quest for high-level players: search the trails for a manticore that destroyed a wagon, kill it, and keep the loot found at the wreck. |
 | ❌ | 🔴 | ➖ | [Minotaur Quest](modules/dagminotaur.md) (`dagminotaur`) | A Dag Durnick quest for mid-level players: search the caves for a minotaur, kill it, and bring its head back to Dag for gold and gems. |
-| ❌ | 🔴 | ➖ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not started:** Needs the quest system (`questbasics`), which is Not Started, and a rewrite to work with the bundled Villages module. Its rewards are too big. |
-| ❌ | 🔴 | ➖ | [Quest - Little Girl](modules/quest_littlegirl.md) (`quest_littlegirl`) | Part of the quest pack: a small quest in which a crying girl has lost her toy, Petra the tattoo artist needs a forest flower for it, and the reward is gold, gems, experience and quest points. **Not started:** Part of the quest pack; needs `questbasics`, and a rewrite to work with the bundled Villages module. |
-| ❌ | 🔴 | ➖ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not started:** Needs the quest system (`questbasics`), which is Not Started. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs. |
-| ❌ | 🔴 | ➖ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not started:** Needs the quest system (`questbasics`), which is Not Started. |
-| ❌ | 🔴 | ➖ | [Quest Basic Installation](modules/questbasics.md) (`questbasics`) | The base of XChrisX's quest pack: it creates the quest tables, keeps each player's quest points and quest counts, adds a "Mysterious Hut" to every village and shows the current quest in a player's bio. The shared quest functions are in `lib/quests.php`. **Not started:** The quest system the quest modules need; the original was found on the Wayback Machine and is archived here. |
-| ❌ | 🔴 | ➖ | [Quest Book](modules/questbook.md) (`questbook`) | Part of the quest pack: a "Questbook" page listing a player's current quest step by step and the quests they have finished, with a link from other players' bios. **Not started:** Part of the quest pack; needs `questbasics`. |
+| ❌ | 🔴 | ➖ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not started:** Needs the quest system (`questbasics`), which is replaced by [Quest Hall](modules/questhall.md) (`questhall`) (a conversion would switch it to Quest Hall), and a rewrite to work with the bundled Villages module. Its rewards are too big. |
+| ❌ | 🔴 | ➖ | [Quest - Little Girl](modules/quest_littlegirl.md) (`quest_littlegirl`) | Part of the quest pack: a small quest in which a crying girl has lost her toy, Petra the tattoo artist needs a forest flower for it, and the reward is gold, gems, experience and quest points. **Not started:** Part of the quest pack; needs `questbasics`, which is replaced by [Quest Hall](modules/questhall.md) (`questhall`) (a conversion would switch it to Quest Hall), and a rewrite to work with the bundled Villages module. |
+| ❌ | 🔴 | ➖ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not started:** Needs the quest system (`questbasics`), which is replaced by [Quest Hall](modules/questhall.md) (`questhall`); a conversion would switch it to Quest Hall. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs. |
+| ❌ | 🔴 | ➖ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not started:** Needs the quest system (`questbasics`), which is replaced by [Quest Hall](modules/questhall.md) (`questhall`); a conversion would switch it to Quest Hall. |
+| ❌ | 🔴 | ❌ | [Quest Basic Installation](modules/questbasics.md) (`questbasics`) | The base of XChrisX's quest pack: it creates the quest tables, keeps each player's quest points and quest counts, adds a "Mysterious Hut" to every village and shows the current quest in a player's bio. The shared quest functions are in `lib/quests.php`. **Not planned:** Replaced by [Quest Hall](modules/questhall.md) (`questhall`), a clean-room rewrite. |
+| ❌ | 🔴 | ➖ | [Quest Book](modules/questbook.md) (`questbook`) | Part of the quest pack: a "Questbook" page listing a player's current quest step by step and the quests they have finished, with a link from other players' bios. **Not started:** Part of the quest pack; needs `questbasics`, which is replaced by [Quest Hall](modules/questhall.md) (`questhall`) (a conversion would switch it to Quest Hall). |
+| ❌ | — | ✨ | [Quest Hall](modules/questhall.md) (`questhall`) | A shared base for quest modules, and a hall in the village where players spend the quest points they earn on gold, gems, experience or an extra forest fight. A player is on one quest at a time; quest modules call a small set of functions to start, advance, complete or fail a quest and give its rewards. A clean-room rewrite of `questbasics`, in [enhanced/](../enhanced/questhall/README.md). |
 | ❌ | 🔴 | ➖ | [Quester](modules/quester.md) (`quester`) | Cedrik the bartender hands out randomly generated multi-stage quests: find named items or kill named monsters in the forest of a given city, ending with a boss. |
 | ❌ | 🔴 | ➖ | [roc Quest](modules/dagroc.md) (`dagroc`) | A short Dag Durnick quest for high-level players: lie in wait at a village near the forest and kill a giant Roc bird. |
 | ❌ | 🔴 | ➖ | [Shad0w Quest](modules/dagshad0w.md) (`dagshad0w`) | A Dag Durnick quest to hunt a "Shad0w" monster in the village sewers. |
@@ -1913,7 +1914,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not started:** Needs the quest system (`questbasics`), which is Not Started. |
+| ❌ | 🔴 | ➖ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not started:** Needs the quest system (`questbasics`), which is replaced by [Quest Hall](modules/questhall.md) (`questhall`); a conversion would switch it to Quest Hall. |
 
 ## Race Specialities
 

@@ -8,7 +8,7 @@
 The base of the XChrisX quest pack. It creates the two quest tables, keeps each player's quest points and quest counts, adds a "Mysterious Hut" to every village where quest points are meant to be spent, and shows a player's current quest and completed quests in their bio. The functions every quest module calls (start, advance and end a quest, pay the reward, check who may take it) are in `lib/quests.php`. The pack has no quest-hut shop of its own, so the hut has nothing to buy until another module adds it.
 
 ## Resurrection compatibility
-**Not started.** Would need a complete rewrite: the shared code runs `eval()` on a setting, builds SQL from plain strings, uses tables without the table prefix and uses PHP 8-fatal syntax.
+**Not planned:** Replaced by [Quest Hall](questhall.md) (`questhall`), a clean-room rewrite.
 
 ## What it does
 - **Pack contents:** `questbasics.php`, `questbook.php` and `quest_littlegirl.php` (modules folder) and `lib/quests.php` (game `lib` folder). The readme says to copy `quests.php` to the lib folder, the other files to the modules folder, and to activate `questbasics` first because it creates the tables.

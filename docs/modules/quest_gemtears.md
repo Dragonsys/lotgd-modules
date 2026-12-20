@@ -8,7 +8,7 @@
 A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. The default rewards are extremely large and the final fight can be skipped, so review before enabling.
 
 ## Resurrection compatibility
-**Not started.** Needs the quest system (`questbasics`), which is Not Started (see [questbasics](questbasics.md)), and a rewrite to work with the bundled Villages module. Its rewards are too big.
+**Not started.** Needs the quest system (`questbasics`), which is replaced by [Quest Hall](questhall.md) (`questhall`); a conversion would switch it to Quest Hall, and a rewrite to work with the bundled Villages module. Its rewards are too big.
 
 ## What it does
 Steps (quest stations):
