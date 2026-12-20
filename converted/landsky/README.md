@@ -12,8 +12,9 @@ page above or below the login form. If the Moons module is active, the sky can b
 bright to make out the moon(s).
 
 ## Installing on Resurrection
-1. Copy `landsky.php` into the game's `modules/` folder, and the `images/landsky` folder (four PNG files) into the game's
-   own `images/` folder. Without `images/landsky/sky.png` the module shows nothing.
+1. Unzip `landsky.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `landsky.php`
+   in `modules/`, its pictures in `images/landsky/` and this README in `docs/landsky/`. Without
+   `images/landsky/sky.png` the module shows nothing.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `landsky` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

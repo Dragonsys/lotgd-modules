@@ -12,7 +12,8 @@ default) each player with a non-zero wage gets that many points added to their d
 preferences for this module.
 
 ## Installing on Resurrection
-1. Copy `pointswage.php` into the game's `modules/` folder.
+1. Unzip `pointswage.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `pointswage.php` in `modules/` and this README in `docs/pointswage/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pointswage` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

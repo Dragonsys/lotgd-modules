@@ -12,7 +12,8 @@ setting, Berta by default) takes the gold to the bank. With no gold, or no uses 
 in the navigation. A new day resets the count.
 
 ## Installing on Resurrection
-1. Copy `banknin.php` into the game's `modules/` folder, and the `assets/banknin` folder into the game's `assets/` folder.
+1. Unzip `banknin.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `banknin.php`
+   in `modules/`, its banner and `LICENSE` in `assets/banknin/` and this README in `docs/banknin/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `banknin` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

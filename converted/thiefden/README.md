@@ -13,7 +13,8 @@ specialty, a storeroom key, potions of concealment, vials of poison, a Truesight
 day) and, for gems and gold, extra player fights with a hard morning after.
 
 ## Installing on Resurrection
-1. Copy `thiefden.php` into the game's `modules/` folder, and the `assets/thiefden` folder into the game's `assets/` folder.
+1. Unzip `thiefden.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `thiefden.php` in `modules/`, its banner and `LICENSE` in `assets/thiefden/` and this README in `docs/thiefden/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `thiefden` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

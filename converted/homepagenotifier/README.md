@@ -11,7 +11,8 @@ the most gems in hand; locked accounts and staff hidden from the leaderboard are
 the admin's own text, if one is set. Colour codes and HTML are allowed in the text.
 
 ## Installing on Resurrection
-1. Copy `homepagenotifier.php` into the game's `modules/` folder.
+1. Unzip `homepagenotifier.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `homepagenotifier.php` in `modules/` and this README in `docs/homepagenotifier/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `homepagenotifier` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

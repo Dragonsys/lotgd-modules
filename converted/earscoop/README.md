@@ -10,7 +10,8 @@ more than 10 gems pays and then either gains 250 forest fights (60%) or sells th
 without enough gems escorts her home instead and loses a forest fight. Giving her nothing costs a charm point.
 
 ## Installing on Resurrection
-1. Copy `earscoop.php` into the game's `modules/` folder.
+1. Unzip `earscoop.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `earscoop.php` in `modules/` and this README in `docs/earscoop/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `earscoop` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

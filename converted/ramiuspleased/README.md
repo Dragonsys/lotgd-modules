@@ -12,8 +12,10 @@ leads to the game's own resurrection ritual, with the favour short of the 100 it
 same favour a second time, and the extra favour is taken back at the next new day.
 
 ## Installing on Resurrection
-1. Copy `ramiuspleased.php` (and the `ramiuspleased/` folder, which holds only the original `readme.txt`) into the game's `modules/` folder.
-   Also copy the `assets/ramiuspleased` folder into the game's `assets/` folder.
+1. Unzip `ramiuspleased.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `ramiuspleased.php` in `modules/`, the `ramiuspleased/` folder in `modules/`, its banner and `LICENSE` in
+   `assets/ramiuspleased/` and this README in `docs/ramiuspleased/`. The `ramiuspleased/` folder holds only the
+   original `readme.txt`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `ramiuspleased` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

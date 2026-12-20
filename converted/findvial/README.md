@@ -10,7 +10,8 @@ examine it or leave it. Each choice has small random rewards or penalties (hitpo
 gem, experience); examining it depends on the player's race (Dwarf, Elf, Human or Troll).
 
 ## Installing on Resurrection
-1. Copy `findvial.php` into the game's `modules/` folder.
+1. Unzip `findvial.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `findvial.php` in `modules/` and this README in `docs/findvial/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `findvial` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

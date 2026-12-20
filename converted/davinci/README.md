@@ -10,7 +10,8 @@ forest fights (never below 0) and pays `level × random(charm + 40 … charm + 5
 Refusing does nothing.
 
 ## Installing on Resurrection
-1. Copy `davinci.php` into the game's `modules/` folder.
+1. Unzip `davinci.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `davinci.php`
+   in `modules/` and this README in `docs/davinci/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `davinci` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

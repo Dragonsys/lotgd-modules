@@ -11,9 +11,10 @@ anagram of those letters (the name "Durnick", the bounty man). Winning pays gold
 itself in the Quiz Loader's HQ when that module is active, and otherwise has its own link in the village.
 
 ## Installing on Resurrection
-1. Copy `quizgame1.php` into the game's `modules/` folder. (The original is `quizgame1.php` plus a support file
-   `quizgame1/quizgame1.php`; they are merged into this one file, so there is no support folder.)
-   Also copy the `assets/quizgame1` folder into the game's `assets/` folder.
+1. Unzip `quizgame1.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `quizgame1.php` in `modules/`, its banner and `LICENSE` in `assets/quizgame1/` and this README in
+   `docs/quizgame1/`. The original is `quizgame1.php` plus a support file `quizgame1/quizgame1.php`; they are merged
+   into this one file, so there is no support folder.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `quizgame1` 4.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

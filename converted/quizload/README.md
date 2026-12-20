@@ -11,9 +11,10 @@ optional title, is entered in a personal "Quiz Book" shown on their biography, a
 of winners or the days it stays open. Other quiz modules (such as Quiz Game 1) list themselves in the HQ.
 
 ## Installing on Resurrection
-1. Copy `quizload.php` into the game's `modules/` folder. (The original is `quizload.php` plus a support file
-   `quizload/quizload.php`; they are merged into this one file, so there is no support folder.)
-   Also copy the `assets/quizload` folder into the game's `assets/` folder.
+1. Unzip `quizload.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `quizload.php` in `modules/`, its banner and `LICENSE` in `assets/quizload/` and this README in `docs/quizload/`.
+   The original is `quizload.php` plus a support file `quizload/quizload.php`; they are merged into this one file, so
+   there is no support folder.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `quizload` 4.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

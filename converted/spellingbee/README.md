@@ -12,7 +12,8 @@ forest fight. Instead, the player may walk away or attack the bee: beating it gi
 attack buff and costs a forest fight; losing kills the player. Every ending tells one of four animal jokes.
 
 ## Installing on Resurrection
-1. Copy `spellingbee.php` and the `spellingbee/` folder into the game's `modules/` folder.
+1. Unzip `spellingbee.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `spellingbee.php` in `modules/`, the `spellingbee/` folder in `modules/` and this README in `docs/spellingbee/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `spellingbee` 4.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

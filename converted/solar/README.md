@@ -10,7 +10,8 @@ A small forest event: a solar eclipse darkens the sky. Watching it, with at leas
 makes the player stumble and lose 5 hitpoints.
 
 ## Installing on Resurrection
-1. Copy `solar.php` into the game's `modules/` folder.
+1. Unzip `solar.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `solar.php` in
+   `modules/` and this README in `docs/solar/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `solar` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

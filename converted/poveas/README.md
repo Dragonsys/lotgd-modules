@@ -11,9 +11,10 @@ hunt uses one arrow and rolls 1-200; some rolls make the dog want a bone (it wil
 away. A new day resets the hunting turns; a dragon kill takes away the dog, bow, arrows and the bone need.
 
 ## Installing on Resurrection
-1. Copy `poveas.php` into the game's `modules/` folder, and `lib/poveas.php` into `modules/lib/` (the original keeps
-   its page code in `modules/lib/poveas.php`, not in a `poveas/` folder; the layout is kept).
-   Also copy the `assets/poveas` folder into the game's `assets/` folder.
+1. Unzip `poveas.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `poveas.php` in
+   `modules/`, `lib/poveas.php` in `modules/lib/`, its banner and `LICENSE` in `assets/poveas/` and this README in
+   `docs/poveas/`. The original keeps its page code in `modules/lib/poveas.php`, not in a `poveas/` folder; the layout
+   is kept.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `poveas` 4.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

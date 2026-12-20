@@ -12,7 +12,8 @@ player escapes (losing a forest fight); the player challenges him and presses th
 player has no charm); or Balufac succeeds and the player dies (all gold on hand and 10% experience lost).
 
 ## Installing on Resurrection
-1. Copy `villain.php` into the game's `modules/` folder.
+1. Unzip `villain.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `villain.php`
+   in `modules/` and this README in `docs/villain/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `villain` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -14,7 +14,8 @@ Other modules can add links to Hatetepe's stall through the `styx` hook.
 The module was translated from German. The original's German support notes carry personal e-mail addresses, so they are not staged.
 
 ## Installing on Resurrection
-1. Copy `styx.php` into the game's `modules/` folder.
+1. Unzip `styx.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `styx.php` in
+   `modules/` and this README in `docs/styx/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `styx` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

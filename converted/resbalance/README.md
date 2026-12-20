@@ -12,7 +12,8 @@ loss (see Limits). With `masterlimit` on, a player with at least `dkmaster` drag
 day. The preference `seenmaster` follows the master flag when the player is in the Shades.
 
 ## Installing on Resurrection
-1. Copy `resbalance.php` into the game's `modules/` folder.
+1. Unzip `resbalance.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `resbalance.php` in `modules/` and this README in `docs/resbalance/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `resbalance` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

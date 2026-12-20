@@ -11,7 +11,8 @@ Hall of Fame link. A page lists the players whose stored value is above 0, highe
 page with page links.
 
 ## Installing on Resurrection
-1. Copy `addahof.php` into the game's `modules/` folder, and the `assets/addahof` folder into the game's `assets/` folder.
+1. Unzip `addahof.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `addahof.php`
+   in `modules/`, its banner and `LICENSE` in `assets/addahof/` and this README in `docs/addahof/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `addahof` 4.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

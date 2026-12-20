@@ -10,7 +10,8 @@ debt collector's dark room instead, where he names the debt. A player who carrie
 the bank and the debt is cleared, and the way to the dragon opens. A player without the gold is told to come back with it.
 
 ## Installing on Resurrection
-1. Copy `guido.php` into the game's `modules/` folder. Copy the `assets/guido` folder into the game's `assets/` folder.
+1. Unzip `guido.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `guido.php` in
+   `modules/`, its banner and `LICENSE` in `assets/guido/` and this README in `docs/guido/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `guido` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

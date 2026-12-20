@@ -11,7 +11,8 @@ count goes up and a news line is posted), otherwise it is his birthday and he gi
 **BURNiNATiON Ranks**, lists the 25 most-burninated players.
 
 ## Installing on Resurrection
-1. Copy `trogdor.php` into the game's `modules/` folder, and the `assets/trogdor` folder into the game's `assets/` folder.
+1. Unzip `trogdor.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `trogdor.php`
+   in `modules/`, its banner and `LICENSE` in `assets/trogdor/` and this README in `docs/trogdor/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `trogdor` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

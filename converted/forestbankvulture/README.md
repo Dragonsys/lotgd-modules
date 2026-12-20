@@ -10,7 +10,9 @@ in the navigation. Pressing it lets the player throw their gold pouch into the a
 puts all the gold on hand into the bank. Players have to know about it to use it.
 
 ## Installing on Resurrection
-1. Copy `forestbankvulture.php` into the game's `modules/` folder, and the `assets/forestbankvulture` folder into the game's `assets/` folder.
+1. Unzip `forestbankvulture.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `forestbankvulture.php` in `modules/`, its banner and `LICENSE` in `assets/forestbankvulture/` and this README in
+   `docs/forestbankvulture/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forestbankvulture` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

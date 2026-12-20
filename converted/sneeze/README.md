@@ -10,7 +10,8 @@ lowers defence to 85% for 200 rounds. Players are protected from the event while
 the last sneeze, while they have many forest fights left, and (optionally) while they have few dragon kills.
 
 ## Installing on Resurrection
-1. Copy `sneeze.php` into the game's `modules/` folder.
+1. Unzip `sneeze.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `sneeze.php` in
+   `modules/` and this README in `docs/sneeze/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `sneeze` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

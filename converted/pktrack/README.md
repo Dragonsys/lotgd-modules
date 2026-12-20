@@ -12,7 +12,8 @@ range. It can also count a defender's win when an attacker loses.
 Other modules read the count: **Bloodlust** (`rbufftroll`) turns it into an attack bonus.
 
 ## Installing on Resurrection
-1. Copy `pktrack.php` into the game's `modules/` folder, and the `assets/pktrack` folder into the game's `assets/` folder.
+1. Unzip `pktrack.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `pktrack.php`
+   in `modules/`, its banner and `LICENSE` in `assets/pktrack/` and this README in `docs/pktrack/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pktrack` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

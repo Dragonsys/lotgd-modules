@@ -11,7 +11,7 @@ A village casino with a chat area and a simple "High Card" game against the deal
 - Adds "<town> Casino" to the tavern nav section in the village set by `casinoloc` only.
 - The lobby shows a scrolling welcome marquee, a commentary area (section `casino`) and the "High Card Table".
 - **High Card**: the player picks one of four fixed bets (`bet1`–`bet4`, default 25/50/75/100 gold; a bet of 0 hides that option). Player and dealer each draw a random card (2–ace); higher card wins the bet, lower loses it, equal values are a push. The game is even odds with no house edge. Bets larger than the player's gold are refused.
-- Card images are shown from `images/<card>of<suit>.gif`. Install step: copy the 53 GIFs in `modules/pqcasino/images/` into the game's `images/` folder.
+- Card images are shown from `images/<card>of<suit>.gif`. The download puts the 53 GIFs in the game's `images/` folder.
 - Every page shows a credit link to pqcomp.com.
 
 ## Settings
@@ -32,7 +32,7 @@ None.
 Provides hook `pqcasino` (called on the lobby page) so other games can add navs.
 
 ## Database & files
-No tables. Commentary section `casino`. Page logic in `modules/lib/pqcasino.php`. Card images in `modules/pqcasino/images/`. External link `http://www.pqcomp.com`.
+No tables. Commentary section `casino`. Page logic in `modules/lib/pqcasino.php`. Card images in `images/`. External link `http://www.pqcomp.com`.
 
 ## Notes
 - The bet amount is a query-string value; it is safe only because forced navigation limits it to the offered bet links.

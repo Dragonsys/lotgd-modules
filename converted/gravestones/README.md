@@ -9,7 +9,9 @@ Adds **Places > Read Gravestones** in the Shades. The page shows one of 53 joke 
 gravestone" rolls again and "Return to Shades" goes back. No rewards or costs.
 
 ## Installing on Resurrection
-1. Copy `gravestones.php` into the game's `modules/` folder, and the `assets/gravestones` folder into the game's `assets/` folder.
+1. Unzip `gravestones.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gravestones.php` in `modules/`, its banner and `LICENSE` in `assets/gravestones/` and this README in
+   `docs/gravestones/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravestones` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

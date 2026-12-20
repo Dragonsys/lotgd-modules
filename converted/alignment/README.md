@@ -11,7 +11,8 @@ an `al` value change it, and a mount with an `al` value changes it each new day.
 `modules/alignment/func.php`: `align()`, `get_align()` and `set_align()`.
 
 ## Installing on Resurrection
-1. Copy `alignment.php` and the `alignment/` folder into the game's `modules/` folder.
+1. Unzip `alignment.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `alignment.php` in `modules/`, the `alignment/` folder in `modules/` and this README in `docs/alignment/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `alignment` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

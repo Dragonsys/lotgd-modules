@@ -10,7 +10,8 @@ A shop in the village where a player pays gems for donation (Lodge) points: 10 o
 dragon kill. The points are added to the player's donation total and are spent in the Hunter's Lodge like any other.
 
 ## Installing on Resurrection
-1. Copy `aelia.php` into the game's `modules/` folder, and the `assets/aelia` folder into the game's `assets/` folder.
+1. Unzip `aelia.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `aelia.php` in
+   `modules/`, its banner and `LICENSE` in `assets/aelia/` and this README in `docs/aelia/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `aelia` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

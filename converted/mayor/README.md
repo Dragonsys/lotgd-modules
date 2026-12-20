@@ -11,7 +11,8 @@ settings), the address of the game's forum, two town notices, and a chat area ti
 only.
 
 ## Installing on Resurrection
-1. Copy `mayor.php` into the game's `modules/` folder, and the `assets/mayor` folder into the game's `assets/` folder.
+1. Unzip `mayor.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `mayor.php` in
+   `modules/`, its banner and `LICENSE` in `assets/mayor/` and this README in `docs/mayor/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mayor` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

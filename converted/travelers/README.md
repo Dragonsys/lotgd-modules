@@ -9,7 +9,8 @@ A short forest event with no choices: the player kneels to drink at a sparkling 
 tales of the thieves of Dwarf Village with another traveler, and walks away with 1 more charm point.
 
 ## Installing on Resurrection
-1. Copy `travelers.php` into the game's `modules/` folder.
+1. Unzip `travelers.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `travelers.php` in `modules/` and this README in `docs/travelers/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `travelers` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

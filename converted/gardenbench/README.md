@@ -11,7 +11,9 @@ monsters still roam the forest (10%) or because of bird droppings (10%). "Contin
 rewards or limits.
 
 ## Installing on Resurrection
-1. Copy `gardenbench.php` into the game's `modules/` folder, and the `assets/gardenbench` folder into the game's `assets/` folder.
+1. Unzip `gardenbench.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gardenbench.php` in `modules/`, its banner and `LICENSE` in `assets/gardenbench/` and this README in
+   `docs/gardenbench/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gardenbench` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

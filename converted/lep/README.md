@@ -10,7 +10,8 @@ unattended pot. The amount is random, between `mingold` and `maxgold` gold per p
 default), and is written to the debug log. There are no choices and no daily limit.
 
 ## Installing on Resurrection
-1. Copy `lep.php` into the game's `modules/` folder.
+1. Unzip `lep.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `lep.php` in
+   `modules/` and this README in `docs/lep/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lep` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

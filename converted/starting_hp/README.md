@@ -10,7 +10,8 @@ player's dragon kills; with `overall` above 0, it is capped at `overall`. It the
 max HP from the result and fully heals the player.
 
 ## Installing on Resurrection
-1. Copy `starting_hp.php` and the `starting_hp/` folder into the game's `modules/` folder.
+1. Unzip `starting_hp.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `starting_hp.php` in `modules/`, the `starting_hp/` folder in `modules/` and this README in `docs/starting_hp/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `starting_hp` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,9 @@ counts down one day per new day; once it reaches `maxdays` (default 5) a Feeble 
 damage to a quarter, and the buff stays until the feebleness has run out.
 
 ## Installing on Resurrection
-1. Copy `timeturner.php` into the game's `modules/` folder, and the `assets/timeturner` folder into the game's `assets/` folder.
+1. Unzip `timeturner.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `timeturner.php` in `modules/`, its banner and `LICENSE` in `assets/timeturner/` and this README in
+   `docs/timeturner/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `timeturner` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

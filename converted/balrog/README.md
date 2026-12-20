@@ -12,7 +12,8 @@ experience reward, a full heal, gold, charm and possibly gems; a loss is death. 
 lines in the news.
 
 ## Installing on Resurrection
-1. Copy `balrog.php` into the game's `modules/` folder.
+1. Unzip `balrog.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `balrog.php` in
+   `modules/` and this README in `docs/balrog/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `balrog` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

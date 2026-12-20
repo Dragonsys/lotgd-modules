@@ -11,7 +11,9 @@ buys more than `max` in a day gets a tummy ache: a news line, a ban from the sho
 gained that day are lost again at each new day of the ban.
 
 ## Installing on Resurrection
-1. Copy `robertconf.php` into the game's `modules/` folder, and the `assets/robertconf` folder into the game's `assets/` folder.
+1. Unzip `robertconf.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `robertconf.php` in `modules/`, its banner and `LICENSE` in `assets/robertconf/` and this README in
+   `docs/robertconf/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `robertconf` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

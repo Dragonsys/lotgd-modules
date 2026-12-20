@@ -10,7 +10,8 @@ random, with its own name, weapon and changed stats (more or fewer hitpoints, le
 told "It's not the Green Dragon... it is the X", and the choice is written to the debug log.
 
 ## Installing on Resurrection
-1. Copy `dragonup.php` into the game's `modules/` folder.
+1. Unzip `dragonup.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dragonup.php` in `modules/` and this README in `docs/dragonup/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dragonup` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

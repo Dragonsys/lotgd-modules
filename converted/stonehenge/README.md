@@ -11,7 +11,8 @@ rolls: death (3, one of which also takes all gold), +10% experience (3), 1-4 gem
 kept across dragon kills when `carrydk` is on and the globalhp module (if active) does not turn carrying off.
 
 ## Installing on Resurrection
-1. Copy `stonehenge.php` into the game's `modules/` folder.
+1. Unzip `stonehenge.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `stonehenge.php` in `modules/` and this README in `docs/stonehenge/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `stonehenge` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

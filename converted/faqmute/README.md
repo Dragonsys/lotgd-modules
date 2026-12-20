@@ -11,7 +11,8 @@ biography, staff with the comment-editing flag get "FAQmute player" (under "Mute
 have seen the FAQ, which resets the flag so they must read it again.
 
 ## Installing on Resurrection
-1. Copy `faqmute.php` into the game's `modules/` folder.
+1. Unzip `faqmute.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `faqmute.php`
+   in `modules/` and this README in `docs/faqmute/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `faqmute` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

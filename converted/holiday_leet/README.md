@@ -8,7 +8,8 @@
 On April 28 (JCP's birthday, configurable) the game text is rewritten into l33t speak with deliberate typos. Known words are swapped ("dragon" becomes "hax0r", "the" becomes "teh" or "da"), punctuation gets "OMG!!1!1" and "LOL.", other words sometimes get number substitutions or capitals, and about one character in five is replaced by a neighbouring keyboard key (colour codes are skipped). Players can opt out with a preference.
 
 ## Installing on Resurrection
-1. Copy `holiday_leet.php` into the game's `modules/` folder.
+1. Unzip `holiday_leet.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `holiday_leet.php` in `modules/` and this README in `docs/holiday_leet/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_leet` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

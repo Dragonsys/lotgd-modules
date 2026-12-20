@@ -13,7 +13,8 @@ account's owner when viewing (shown in red, so it is clear it is not a game sett
 weapon and armour instead, so the two never print the same row twice.
 
 ## Installing on Resurrection
-1. Copy `bioviewing.php` into the game's `modules/` folder.
+1. Unzip `bioviewing.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bioviewing.php` in `modules/` and this README in `docs/bioviewing/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bioviewing` 4.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

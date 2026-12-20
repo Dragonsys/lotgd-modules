@@ -13,7 +13,8 @@ free "Superuser seance" link.
 ## Installing on Resurrection
 The Dark Alley (`darkalley`) must be converted, installed and active first.
 
-1. Copy `eva.php` into the game's `modules/` folder, and the `assets/eva` folder into the game's `assets/` folder.
+1. Unzip `eva.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `eva.php` in
+   `modules/`, its banner and `LICENSE` in `assets/eva/` and this README in `docs/eva/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `eva` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

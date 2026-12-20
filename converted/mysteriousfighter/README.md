@@ -12,7 +12,8 @@ black belt gives a 10-round buff ("Protect" or "Counter"), the player gets lost 
 runs past and nothing happens.
 
 ## Installing on Resurrection
-1. Copy `mysteriousfighter.php` into the game's `modules/` folder.
+1. Unzip `mysteriousfighter.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `mysteriousfighter.php` in `modules/` and this README in `docs/mysteriousfighter/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mysteriousfighter` 1.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

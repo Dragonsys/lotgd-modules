@@ -8,7 +8,9 @@
 A winter attraction (shown as "The Ice Palace") in the tavern section of the village menu in the configured village. The player picks a route through coloured ice rooms. Every route ends in the same ten-sided roll: a gem, 100 gold, meeting a staff member in a snowman costume (hitpoints x1.05), mints (+1 charm), a dancing queen (-1 charm), a staff member jumping out (hitpoints x0.9), a candy cane (+1 forest fight, or +2 for players with 5 or fewer dragon kills), a slip near a polar bear (-1 forest fight and hitpoints x0.7) or an icy hand (hitpoints x0.9). A scare ends visits until the next new day.
 
 ## Installing on Resurrection
-1. Copy `icecastle.php` into the game's `modules/` folder, and the `assets/icecastle` folder into the game's `assets/` folder.
+1. Unzip `icecastle.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `icecastle.php` in `modules/`, its banner and `LICENSE` in `assets/icecastle/` and this README in
+   `docs/icecastle/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `icecastle` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

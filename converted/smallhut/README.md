@@ -10,7 +10,8 @@ hut; inside is an empty hut, bones, a hunter's gear, a sick woman, or a peasant 
 heals `minhp`, a random `minhp`-`maxhp`, all hitpoints, or nothing. A player at full hitpoints just walks on.
 
 ## Installing on Resurrection
-1. Copy `smallhut.php` into the game's `modules/` folder.
+1. Unzip `smallhut.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `smallhut.php` in `modules/` and this README in `docs/smallhut/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `smallhut` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

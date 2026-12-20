@@ -13,7 +13,9 @@ dragon kills (ten configurable monsters with their own weapon and hitpoint, atta
 colour with the last digit of the dragon kills. Beating it gives experience and a news line; losing kills the player.
 
 ## Installing on Resurrection
-1. Copy `miniboss.php` and the `miniboss/` folder into the game's `modules/` folder, and the `assets/miniboss` folder into the game's `assets/` folder.
+1. Unzip `miniboss.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `miniboss.php` in `modules/`, the `miniboss/` folder in `modules/`, its banner and `LICENSE` in `assets/miniboss/`
+   and this README in `docs/miniboss/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `miniboss` 6.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

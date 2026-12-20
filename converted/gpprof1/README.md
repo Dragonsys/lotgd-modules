@@ -11,7 +11,8 @@ a small shop where crafted items that were sold can be bought, and the Hall of F
 The original needed three shared files from `modules/lib/`; their code is now inside `gpprof1.php`, so this module has no support folder.
 
 ## Installing on Resurrection
-1. Copy `gpprof1.php` into the game's `modules/` folder. Copy the `assets/gpprof1` folder into the game's `assets/` folder.
+1. Unzip `gpprof1.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `gpprof1.php`
+   in `modules/`, its banner and `LICENSE` in `assets/gpprof1/` and this README in `docs/gpprof1/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gpprof1` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

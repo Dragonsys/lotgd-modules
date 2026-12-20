@@ -10,9 +10,10 @@ player can bank without walking back to the village. A daily maximum can cap how
 past a dragon-kill limit can be refused, and an eagle picture can be shown. Players in debt at the bank cannot use it.
 
 ## Installing on Resurrection
-1. Copy `bankeagle.php` and the `bankeagle/` folder into the game's `modules/` folder, and copy `images/eagle.gif` into the
-   game's own `images/` folder (only needed when the "Show the Eagle image?" setting is on).
-   Also copy the `assets/bankeagle` folder into the game's `assets/` folder.
+1. Unzip `bankeagle.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bankeagle.php` in `modules/`, the `bankeagle/` folder in `modules/`, its banner and `LICENSE` in
+   `assets/bankeagle/`, `eagle.gif` in `images/` and this README in `docs/bankeagle/`. `images/eagle.gif` is only
+   needed when the "Show the Eagle image?" setting is on.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bankeagle` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
@@ -66,8 +67,8 @@ past a dragon-kill limit can be refused, and an eagle picture can be shown. Play
 - The "(this sets a maximum...)" note now says it is a daily maximum.
 
 ## Limits on Resurrection
-- The eagle picture `images/eagle.gif` must be copied into the game's `images/` folder (the original's readme said the
-  same). Resurrection's sample server rules refuse every request under `modules/`.
+- The eagle picture `images/eagle.gif` must be in the game's `images/` folder (the zip puts it there; the original's
+  readme said to copy it). Resurrection's sample server rules refuse every request under `modules/`.
 - Banking from the forest lets players keep gold safe from death and PvP without going to the village, as in the
   original. `forestbankvulture` and `banknin` do the same; they work side by side.
 

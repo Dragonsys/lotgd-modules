@@ -10,7 +10,8 @@ A short forest event: the player meets the grave digger's corpse cart. With `cha
 defense × 0.9). Otherwise the player steps out of the way and nothing happens.
 
 ## Installing on Resurrection
-1. Copy `gravedigger.php` into the game's `modules/` folder.
+1. Unzip `gravedigger.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gravedigger.php` in `modules/` and this README in `docs/gravedigger/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravedigger` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

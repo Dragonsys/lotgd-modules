@@ -13,7 +13,8 @@ gems or hitpoints), carry them across the Styx to the dead (with favor), strike 
 a fight to the death.
 
 ## Installing on Resurrection
-1. Copy `ferryman.php` into the game's `modules/` folder.
+1. Unzip `ferryman.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `ferryman.php` in `modules/` and this README in `docs/ferryman/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `ferryman` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

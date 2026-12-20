@@ -10,7 +10,9 @@ defense or forest fights takes all of them back and spends them again on the gam
 marks it "Limited time only" while the `limited` setting is on.
 
 ## Installing on Resurrection
-1. Copy `dragonpoints.php` into the game's `modules/` folder, and the `assets/dragonpoints` folder into the game's `assets/` folder.
+1. Unzip `dragonpoints.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dragonpoints.php` in `modules/`, its banner and `LICENSE` in `assets/dragonpoints/` and this README in
+   `docs/dragonpoints/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dragonpoints` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

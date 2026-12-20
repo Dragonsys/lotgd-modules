@@ -8,7 +8,9 @@
 On September 19 (configurable) the game text is rewritten into troll speak: you/your become 'oo/oor, "the" becomes "t'", "-ing" becomes "-'ng", "and" becomes "ahn", numbers one to ten become "eeny" and "miney" counting, gold and money become "spahkewes", gems become "Shi'nies", Forest becomes Grash, "new day" becomes "Nu dah". Players can opt out with a preference. The module comes with a small readme in its own folder.
 
 ## Installing on Resurrection
-1. Copy `holiday_troll.php` and the `holiday_troll/` folder into the game's `modules/` folder.
+1. Unzip `holiday_troll.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `holiday_troll.php` in `modules/`, the `holiday_troll/` folder in `modules/` and this README in
+   `docs/holiday_troll/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_troll` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

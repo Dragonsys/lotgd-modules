@@ -8,7 +8,8 @@
 A Halloween trick-or-treat random event in the configured village: a child in a sheet asks for a treat. Paying 1 gold gives the "Feelgood Vibes" attack buff (x1.03 for 60 rounds, kept over the new day). A trick is a roll of 1 to 5: a stench that costs 2 charm but gives the "Trickery Stench" defence buff (x1.03, 60 rounds), a paralysis and robbery of 3 gold per level and a few gems, or a "BOO!" that costs 1 charm. Ignoring the child costs 1 charm and 20% of the current hitpoints.
 
 ## Installing on Resurrection
-1. Copy `azrael.php` into the game's `modules/` folder.
+1. Unzip `azrael.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `azrael.php` in
+   `modules/` and this README in `docs/azrael/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `azrael` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

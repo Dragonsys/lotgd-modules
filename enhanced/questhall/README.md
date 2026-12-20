@@ -36,7 +36,9 @@ Quest Hall is a shared base that quest modules build on, plus a place where play
 - **Dragon kills:** quest progress, points and the completed count are kept. The extra fight can be bought again at each new day.
 
 ## Installing on Resurrection
-1. Copy `questhall.php` into the game's `modules/` folder, `lib/questhall.php` into the game's `modules/lib/` folder, and the `assets/questhall` folder into the game's `assets/` folder.
+1. Unzip `questhall.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `questhall.php` in `modules/`, `lib/questhall.php` in `modules/lib/`, its banner and `LICENSE` in
+   `assets/questhall/` and this README in `docs/questhall/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `questhall` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'questhall'` to `resurrection_bundled_modules()` and `'questhall' => '1.1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Install the quest modules after it.
 

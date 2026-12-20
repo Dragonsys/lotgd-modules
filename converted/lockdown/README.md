@@ -10,7 +10,8 @@ player in Accounts; while either is on, the player is killed and sent to the Sha
 open a staff page or reach the end of a bio. `templock` is cleared at the player's next new day.
 
 ## Installing on Resurrection
-1. Copy `lockdown.php` into the game's `modules/` folder.
+1. Unzip `lockdown.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `lockdown.php` in `modules/` and this README in `docs/lockdown/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lockdown` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -10,7 +10,8 @@ settings; the defaults are neutral and fit any server: they welcome the new play
 about game errors or other problems, and point them to the FAQ.
 
 ## Installing on Resurrection
-1. Copy `welcomemail.php` into the game's `modules/` folder.
+1. Unzip `welcomemail.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `welcomemail.php` in `modules/` and this README in `docs/welcomemail/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `welcomemail` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

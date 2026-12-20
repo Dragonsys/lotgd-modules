@@ -11,7 +11,8 @@ defense 1 to 15 is replaced by a named rare item with defense 16 to 30, at a fix
 page announces it. The texts were translated from German; it is a companion to `elis_rareweapons`.
 
 ## Installing on Resurrection
-1. Copy `elis_rarearmors.php` into the game's `modules/` folder.
+1. Unzip `elis_rarearmors.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `elis_rarearmors.php` in `modules/` and this README in `docs/elis_rarearmors/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `elis_rarearmors` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ and on the home page; if the unique climate is turned on, the village named in `
 weather instead. The Shades show the Shades condition.
 
 ## Installing on Resurrection
-1. Copy `weather.php` into the game's `modules/` folder.
+1. Unzip `weather.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `weather.php`
+   in `modules/` and this README in `docs/weather/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `weather` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

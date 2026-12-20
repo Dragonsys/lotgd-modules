@@ -11,7 +11,8 @@ a divider, the bottom blurb and a "Last Updated" line, all typed into the module
 to refresh. It fires its own `staffrules` hook on the page.
 
 ## Installing on Resurrection
-1. Copy `staffrules.php` into the game's `modules/` folder.
+1. Unzip `staffrules.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `staffrules.php` in `modules/` and this README in `docs/staffrules/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `staffrules` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

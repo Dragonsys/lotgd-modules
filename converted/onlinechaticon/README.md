@@ -10,7 +10,9 @@ you, or who is online and last viewed the same chat area; "Online" is for someon
 else; lines with no player (the game master's `/game` lines) get a blank icon so the lines stay aligned.
 
 ## Installing on Resurrection
-1. Copy `onlinechaticon.php` into the game's `modules/` folder. Copy the four pictures in the `images/icons/onlinestatus` folder into the game's `images/icons/onlinestatus/` folder (create it).
+1. Unzip `onlinechaticon.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `onlinechaticon.php` in `modules/`, its pictures in `images/icons/onlinestatus/` and this README in
+   `docs/onlinechaticon/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `onlinechaticon` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -10,7 +10,9 @@ From the forest the player can use a stored vial whenever they like to add 10 fi
 limit on using vials. The Lodge's points list shows the price.
 
 ## Installing on Resurrection
-1. Copy `extraturns.php` into the game's `modules/` folder, and the `assets/extraturns` folder into the game's `assets/` folder.
+1. Unzip `extraturns.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `extraturns.php` in `modules/`, its banner and `LICENSE` in `assets/extraturns/` and this README in
+   `docs/extraturns/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `extraturns` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

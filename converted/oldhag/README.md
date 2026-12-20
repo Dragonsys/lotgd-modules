@@ -10,7 +10,8 @@ is healed to full, or, if already at full health, gains one maximum hitpoint. Wi
 and their hitpoints drop to 1. Refusing makes her vanish.
 
 ## Installing on Resurrection
-1. Copy `oldhag.php` into the game's `modules/` folder.
+1. Unzip `oldhag.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `oldhag.php` in
+   `modules/` and this README in `docs/oldhag/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oldhag` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

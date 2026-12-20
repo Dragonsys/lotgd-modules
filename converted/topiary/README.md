@@ -9,7 +9,8 @@ Flavour only: adds "the Topiary" under "View" in the Gardens. The page describes
 shapes and two people who wave hello, with a Continue link back to the Gardens. No game effects.
 
 ## Installing on Resurrection
-1. Copy `topiary.php` into the game's `modules/` folder, and the `assets/topiary` folder into the game's `assets/` folder.
+1. Unzip `topiary.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `topiary.php`
+   in `modules/`, its banner and `LICENSE` in `assets/topiary/` and this README in `docs/topiary/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `topiary` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

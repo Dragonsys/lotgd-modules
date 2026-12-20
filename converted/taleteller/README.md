@@ -9,7 +9,9 @@ Flavour only: adds "Tale Teller" under "View" in the Gardens. Each visit tells o
 summaries at random, with a link back to the Gardens. No game effects. Some tales contain mildly adult jokes.
 
 ## Installing on Resurrection
-1. Copy `taleteller.php` into the game's `modules/` folder, and the `assets/taleteller` folder into the game's `assets/` folder.
+1. Unzip `taleteller.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `taleteller.php` in `modules/`, its banner and `LICENSE` in `assets/taleteller/` and this README in
+   `docs/taleteller/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `taleteller` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

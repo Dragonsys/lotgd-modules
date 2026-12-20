@@ -10,7 +10,8 @@ one in ten is the rare blue apple, which gives a small defense bonus for 20 roun
 defense penalty for 20 rounds and ends the day's bobbing.
 
 ## Installing on Resurrection
-1. Copy `applebob.php` into the game's `modules/` folder, and the `assets/applebob` folder into the game's `assets/` folder.
+1. Unzip `applebob.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `applebob.php` in `modules/`, its banner and `LICENSE` in `assets/applebob/` and this README in `docs/applebob/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `applebob` 5.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ can turn on an override that shows the equipment whatever the player chose. When
 (`bioviewing`) leaves its own weapon and armour rows out, so the bio shows each of them once.
 
 ## Installing on Resurrection
-1. Copy `bioequip.php` into the game's `modules/` folder.
+1. Unzip `bioequip.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bioequip.php` in `modules/` and this README in `docs/bioequip/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bioequip` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

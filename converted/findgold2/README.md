@@ -10,7 +10,8 @@ gold, shown with one of ten random flavour texts (a corpse, an old chest, gratef
 on). Logged in the debug log.
 
 ## Installing on Resurrection
-1. Copy `findgold2.php` into the game's `modules/` folder.
+1. Unzip `findgold2.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `findgold2.php` in `modules/` and this README in `docs/findgold2/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `findgold2` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

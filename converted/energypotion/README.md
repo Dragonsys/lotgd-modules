@@ -11,7 +11,9 @@ gets 2 fights and a further `echance`% chance for each remaining slot up to `fco
 There is no daily limit.
 
 ## Installing on Resurrection
-1. Copy `energypotion.php` into the game's `modules/` folder, and the `assets/energypotion` folder into the game's `assets/` folder.
+1. Unzip `energypotion.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `energypotion.php` in `modules/`, its banner and `LICENSE` in `assets/energypotion/` and this README in
+   `docs/energypotion/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `energypotion` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

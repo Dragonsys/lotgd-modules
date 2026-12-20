@@ -12,7 +12,8 @@ The page has a welcome text, a chat area (section `arcadia`, 25 lines), links to
 Armor, the bank, the stables and the inn).
 
 ## Installing on Resurrection
-1. Copy `arcadia.php` into the game's `modules/` folder, and the `assets/arcadia` folder into the game's `assets/` folder.
+1. Unzip `arcadia.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `arcadia.php`
+   in `modules/`, its banner and `LICENSE` in `assets/arcadia/` and this README in `docs/arcadia/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `arcadia` 3.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

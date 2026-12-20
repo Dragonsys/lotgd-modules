@@ -9,7 +9,8 @@ A graveyard event: the dead player sits on a bench with Ramius, chats about poli
 5 grave fights and 20 to 75 favor. There are no choices, no daily limit and no cost.
 
 ## Installing on Resurrection
-1. Copy `talktoram.php` into the game's `modules/` folder.
+1. Unzip `talktoram.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `talktoram.php` in `modules/` and this README in `docs/talktoram/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `talktoram` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

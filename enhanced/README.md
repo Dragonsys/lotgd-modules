@@ -12,7 +12,8 @@ Each module has its own folder and the same layout as in `converted/`:
 - an optional `<module>/` folder, for files that go into the game's `modules/<module>/`;
 - `README.md`, which covers what the module does, how to install it, its settings and what does not work on
   Resurrection;
-- `<module>.zip`, the download: everything in `enhanced/<module>/`, rebuilt whenever the module changes.
+- `<module>.zip`, the download: everything in `enhanced/<module>/`, laid out like the game's folder (see
+  [Downloading one](#downloading-one)), rebuilt whenever the module changes.
 
 ## Rules for a module here
 
@@ -55,5 +56,12 @@ Each module's zip is at
 
 `https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/<module>/<module>.zip`
 
-and its README links to it. Copy its files into the game's folders as that README says and leave them exactly as they
-are; the game checks them against the compatible module list, and refuses a module whose files have been edited.
+and its README links to it. Unzip it into the game's folder (the folder that holds `modules/` and `assets/`) and leave
+the files exactly as they are; the game checks them against the compatible module list, and refuses a module whose
+files have been edited. The zip is laid out like the game's folder:
+
+- `<module>.php` is `modules/<module>.php`;
+- `lib/<file>` is `modules/lib/<file>`;
+- `<module>/...` is `modules/<module>/...`;
+- `assets/...` and `images/...` stay where they are;
+- `README.md` is `docs/<module>/README.md`, so it never replaces the game's own README.

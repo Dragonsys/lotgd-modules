@@ -10,7 +10,8 @@ protects them, and they fight him off until he runs away. The player gains 2% of
 (Wannabe Knight II is the follow-up event.)
 
 ## Installing on Resurrection
-1. Copy `wannabe1.php` into the game's `modules/` folder.
+1. Unzip `wannabe1.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `wannabe1.php` in `modules/` and this README in `docs/wannabe1/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `wannabe1` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

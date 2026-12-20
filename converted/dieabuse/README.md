@@ -10,7 +10,8 @@ village or meets a forest creature, their current forest fights are remembered. 
 their forest fights are set to that remembered number minus a penalty (default 6), never below 0.
 
 ## Installing on Resurrection
-1. Copy `dieabuse.php` into the game's `modules/` folder.
+1. Unzip `dieabuse.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dieabuse.php` in `modules/` and this README in `docs/dieabuse/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dieabuse` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

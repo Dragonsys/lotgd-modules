@@ -12,7 +12,8 @@ link appears only when both its text and its address are set. Slot 1 starts as "
 "LoGD Main Forums" (lotgd.net/forum) in all three places: change or clear it for your own server.
 
 ## Installing on Resurrection
-1. Copy `extlinks.php` into the game's `modules/` folder.
+1. Unzip `extlinks.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `extlinks.php` in `modules/` and this README in `docs/extlinks/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `extlinks` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

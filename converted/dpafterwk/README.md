@@ -12,7 +12,8 @@ Waldkampf (forest fight). It is the sister of `dpafterdk` (donation points for a
 from German.
 
 ## Installing on Resurrection
-1. Copy `dpafterwk.php` into the game's `modules/` folder.
+1. Unzip `dpafterwk.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dpafterwk.php` in `modules/` and this README in `docs/dpafterwk/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dpafterwk` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

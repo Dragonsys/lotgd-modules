@@ -9,7 +9,8 @@ Lets each player choose a default colour for their chat lines and another for th
 of every line they post (after the colon, `::` or `/me` for an emote), so they do not have to type it each time.
 
 ## Installing on Resurrection
-1. Copy `defaultcolor.php` into the game's `modules/` folder.
+1. Unzip `defaultcolor.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `defaultcolor.php` in `modules/` and this README in `docs/defaultcolor/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `defaultcolor` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

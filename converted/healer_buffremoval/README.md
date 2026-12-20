@@ -11,7 +11,9 @@ the healer offers a cure for `price` × the player's level gold. If the player c
 out in the navigation.
 
 ## Installing on Resurrection
-1. Copy `healer_buffremoval.php` into the game's `modules/` folder, and the `assets/healer_buffremoval` folder into the game's `assets/` folder.
+1. Unzip `healer_buffremoval.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `healer_buffremoval.php` in `modules/`, its banner and `LICENSE` in `assets/healer_buffremoval/` and this README in
+   `docs/healer_buffremoval/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `healer_buffremoval` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

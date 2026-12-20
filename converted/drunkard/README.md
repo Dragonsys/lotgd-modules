@@ -10,7 +10,8 @@ a chair, the player's love interest smiles at the kindness, and the player gains
 spills over the player, who loses a point of charm. The drunk shows up a limited number of times each day.
 
 ## Installing on Resurrection
-1. Copy `drunkard.php` into the game's `modules/` folder.
+1. Unzip `drunkard.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `drunkard.php` in `modules/` and this README in `docs/drunkard/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `drunkard` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

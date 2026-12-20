@@ -9,7 +9,8 @@ Adds a "Banked Gold" line under Personal Info in the character stats, showing th
 rounded down; a negative value shows debt.
 
 ## Installing on Resurrection
-1. Copy `bankedgold.php` into the game's `modules/` folder.
+1. Unzip `bankedgold.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bankedgold.php` in `modules/` and this README in `docs/bankedgold/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bankedgold` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

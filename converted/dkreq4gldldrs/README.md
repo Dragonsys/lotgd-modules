@@ -10,7 +10,9 @@ not in a clan does not get the game's "Apply for a New Clan" link; a replacement
 them away because they are still a farmboy. Players with enough kills, and players who are already in a clan, see no change.
 
 ## Installing on Resurrection
-1. Copy `dkreq4gldldrs.php` into the game's `modules/` folder. Copy the `assets/dkreq4gldldrs` folder into the game's `assets/` folder.
+1. Unzip `dkreq4gldldrs.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dkreq4gldldrs.php` in `modules/`, its banner and `LICENSE` in `assets/dkreq4gldldrs/` and this README in
+   `docs/dkreq4gldldrs/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dkreq4gldldrs` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

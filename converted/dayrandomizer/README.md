@@ -11,7 +11,8 @@ back to `standardday`. Players see "A strange power causes the length of a day t
 length differs from the usual one.
 
 ## Installing on Resurrection
-1. Copy `dayrandomizer.php` into the game's `modules/` folder.
+1. Unzip `dayrandomizer.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dayrandomizer.php` in `modules/` and this README in `docs/dayrandomizer/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dayrandomizer` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

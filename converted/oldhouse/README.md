@@ -8,7 +8,8 @@
 A Halloween haunted house in the tavern section of the village menu in the configured village. The player walks in and picks a room: the parlor, the kitchen, the corridor, or upstairs to the chamber's bureau or bed, or the study's chest or desk. Searching a room is a ten-sided roll: a gem, 100 gold (three chances in ten), meeting a staff member in a costume (hitpoints x1.05), chocolates (+1 charm), a dancing queen (-1 charm), a staff member jumping out (hitpoints x0.9), a decaying head (hitpoints x0.95) or an icy hand (hitpoints x0.9). A scare ends visits until the next new day.
 
 ## Installing on Resurrection
-1. Copy `oldhouse.php` into the game's `modules/` folder, and the `assets/oldhouse` folder into the game's `assets/` folder.
+1. Unzip `oldhouse.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `oldhouse.php` in `modules/`, its banner and `LICENSE` in `assets/oldhouse/` and this README in `docs/oldhouse/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oldhouse` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

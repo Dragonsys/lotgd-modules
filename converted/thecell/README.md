@@ -12,8 +12,9 @@ cell on every page that is not a module page; mail, petitions and the MoTD show 
 popup instead. The player's location is saved and blanked while in the room and restored on leaving.
 
 ## Installing on Resurrection
-1. Copy `thecell.php` into the game's `modules/` folder, and `lib/thecell.php` into `modules/lib/` (the original keeps
-   its page code there; the layout is kept).
+1. Unzip `thecell.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `thecell.php`
+   in `modules/`, `lib/thecell.php` in `modules/lib/` and this README in `docs/thecell/`. The original keeps its page
+   code in `modules/lib/thecell.php`; the layout is kept.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `thecell` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

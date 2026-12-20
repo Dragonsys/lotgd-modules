@@ -12,17 +12,17 @@ hitpoints and attack or defence buffs, up to an explosion that leaves the player
 jar strengths are shared module settings re-rolled on each visit.
 
 ## Installing on Resurrection
-1. Copy `secretlab.php` into the game's `modules/` folder, and `lib/secretlab.php` and `lib/secretlab_func.php` into
-   `modules/lib/` (the original keeps its page code there; the layout is kept).
-   Also copy the `assets/secretlab` folder into the game's `assets/` folder.
-2. Copy the 21 images from `secretlab/images/` into the game's own `images/` folder.
-3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `secretlab` 3.1.0 is on the game's
+1. Unzip `secretlab.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `secretlab.php` in `modules/`, `lib/secretlab.php` and `lib/secretlab_func.php` in `modules/lib/`, the 21
+   images in `images/`, its banner and `LICENSE` in `assets/secretlab/` and this README in `docs/secretlab/`. The
+   original keeps its page code in `modules/lib/`; the layout is kept.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `secretlab` 3.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'secretlab'` to `resurrection_bundled_modules()` and
    `'secretlab' => '3.1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 None declared. Undeclared settings `jar1`-`jar6` hold the current jar strengths (shared by all players); undeclared

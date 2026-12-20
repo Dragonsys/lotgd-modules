@@ -13,7 +13,8 @@ event finds an illegible spell scroll with three choices: cast it (+1 turn, or l
 it (lose 1 charm with a news line, +1 gem, or +1 alignment) or throw it away.
 
 ## Installing on Resurrection
-1. Copy `cityevents2b.php` into the game's `modules/` folder.
+1. Unzip `cityevents2b.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `cityevents2b.php` in `modules/` and this README in `docs/cityevents2b/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `cityevents2b` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -10,7 +10,8 @@ scaled by level: one time in five a random amount between `mingold` and `maxgold
 `mingold`, one time in five exactly `maxgold`. The gain is written to the debug log. No choices.
 
 ## Installing on Resurrection
-1. Copy `stuckdwarf.php` into the game's `modules/` folder.
+1. Unzip `stuckdwarf.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `stuckdwarf.php` in `modules/` and this README in `docs/stuckdwarf/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `stuckdwarf` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

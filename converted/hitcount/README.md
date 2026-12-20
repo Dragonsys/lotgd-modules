@@ -9,7 +9,8 @@ Shows a simple hit counter, "Current Hit Count: N", on the game's front (login) 
 every view. It can show above the login form or at the foot of the page.
 
 ## Installing on Resurrection
-1. Copy `hitcount.php` into the game's `modules/` folder.
+1. Unzip `hitcount.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `hitcount.php` in `modules/` and this README in `docs/hitcount/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `hitcount` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

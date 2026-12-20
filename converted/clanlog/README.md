@@ -11,7 +11,8 @@ or "BnLeader removed BnMember from the clan.", and the leader can add notes belo
 log, and each clan has its own.
 
 ## Installing on Resurrection
-1. Copy `clanlog.php` into the game's `modules/` folder. Copy the `assets/clanlog` folder into the game's `assets/` folder.
+1. Unzip `clanlog.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `clanlog.php`
+   in `modules/`, its banner and `LICENSE` in `assets/clanlog/` and this README in `docs/clanlog/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clanlog` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

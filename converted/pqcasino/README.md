@@ -11,18 +11,17 @@ higher card wins the bet, the lower loses it, and equal values are a push. It al
 lobby page so other casino game modules can add links there.
 
 ## Installing on Resurrection
-1. Copy `pqcasino.php` into the game's `modules/` folder, and `lib/pqcasino.php` into `modules/lib/` (the original keeps
-   its page code in `modules/lib/pqcasino.php`; the layout is kept).
-   Also copy the `assets/pqcasino` folder into the game's `assets/` folder.
-2. Copy the 53 card images from `pqcasino/images/` into the game's own `images/` folder (the page shows
-   `images/<card>of<suit>.gif`).
-3. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqcasino` 3.1.0 is on the game's
+1. Unzip `pqcasino.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `pqcasino.php` in `modules/`, `lib/pqcasino.php` in `modules/lib/`, the 53 card images in `images/`, its
+   banner and `LICENSE` in `assets/pqcasino/` and this README in `docs/pqcasino/`. The original keeps its page code in
+   `modules/lib/pqcasino.php`; the layout is kept.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqcasino` 3.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
    itself, which installs only its bundled modules, add `'pqcasino'` to `resurrection_bundled_modules()` and
    `'pqcasino' => '3.1.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
+3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 ## Settings
 | Setting | Description | Type | Default |

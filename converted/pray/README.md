@@ -10,7 +10,8 @@ favor (10 by default) and a 1 in 3 chance to lose that much, or all favor if the
 Choosing to move on does nothing.
 
 ## Installing on Resurrection
-1. Copy `pray.php` into the game's `modules/` folder.
+1. Unzip `pray.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `pray.php` in
+   `modules/` and this README in `docs/pray/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pray` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

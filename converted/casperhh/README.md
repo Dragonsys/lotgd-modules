@@ -11,7 +11,8 @@ There are no stakes; wins and draws are announced in the news. Casper also expla
 ## Installing on Resurrection
 Install and activate **Haunted House** (`hauntedhouse`) first.
 
-1. Copy `casperhh.php` into the game's `modules/` folder, and the `assets/casperhh` folder into the game's `assets/` folder.
+1. Unzip `casperhh.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `casperhh.php` in `modules/`, its banner and `LICENSE` in `assets/casperhh/` and this README in `docs/casperhh/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `casperhh` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ gold. Paying gives favor with the overlord (15, or 10 for a player with more tha
 enough gold is sent away, and "Walk away" does nothing. The event can show up to 6 times a day.
 
 ## Installing on Resurrection
-1. Copy `offering.php` into the game's `modules/` folder.
+1. Unzip `offering.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `offering.php` in `modules/` and this README in `docs/offering/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `offering` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

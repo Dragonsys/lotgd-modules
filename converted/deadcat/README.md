@@ -10,7 +10,8 @@ Two times in five it was a cat, and Ramius is pleased: +1 torment (grave fight) 
 (3-8 by default). Otherwise there was nothing there, or it was only a big hairy bug.
 
 ## Installing on Resurrection
-1. Copy `deadcat.php` into the game's `modules/` folder.
+1. Unzip `deadcat.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `deadcat.php`
+   in `modules/` and this README in `docs/deadcat/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `deadcat` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

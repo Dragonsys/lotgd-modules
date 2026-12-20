@@ -10,7 +10,8 @@ A tiny forest event: a "Power Bee" stings the player and raises their current hi
 exceed the maximum until the next heal or new day. There are no choices; the gain is written to the debug log.
 
 ## Installing on Resurrection
-1. Copy `powerbee.php` into the game's `modules/` folder.
+1. Unzip `powerbee.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `powerbee.php` in `modules/` and this README in `docs/powerbee/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `powerbee` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

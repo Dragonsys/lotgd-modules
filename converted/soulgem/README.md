@@ -9,7 +9,8 @@ A small graveyard event for dead players: they find a glowing red gem, which giv
 and 1 to 5 favor with the death overlord. There are no choices and the event is one page.
 
 ## Installing on Resurrection
-1. Copy `soulgem.php` into the game's `modules/` folder.
+1. Unzip `soulgem.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `soulgem.php`
+   in `modules/` and this README in `docs/soulgem/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `soulgem` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -8,7 +8,8 @@
 A holiday version of the rock-paper-scissors gnome. "Tucker Prince" is added to the tavern section of the village menu in the configured village. The player plays "candy cane, latke, rasgulla" against a dwarf prince; the first to two points wins and ties score nothing. A win pays one gem and the "Tucker Triumph!" attack buff (x1.05 for 30 rounds, or 20 above 10 dragon kills) and ends play for the day. A loss costs 20% of the current hitpoints but gives the "Tucker Feast" attack buff (x1.02 for 15 rounds, or 10 above 10 dragon kills); the player may try again.
 
 ## Installing on Resurrection
-1. Copy `tucker.php` into the game's `modules/` folder, and the `assets/tucker` folder into the game's `assets/` folder.
+1. Unzip `tucker.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `tucker.php` in
+   `modules/`, its banner and `LICENSE` in `assets/tucker/` and this README in `docs/tucker/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `tucker` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

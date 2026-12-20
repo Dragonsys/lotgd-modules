@@ -12,7 +12,8 @@ prices, times `mult`, is paid to you or taken from you (never below 0). Departin
 mark the tradeable mounts in the mount editor ("Exhausted Traveller Mount Prefs").
 
 ## Installing on Resurrection
-1. Copy `extrav.php` into the game's `modules/` folder.
+1. Unzip `extrav.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `extrav.php` in
+   `modules/` and this README in `docs/extrav/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `extrav` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

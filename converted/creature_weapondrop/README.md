@@ -11,7 +11,8 @@ replaces the player's weapon or armour: its name, its attack or defence (the pla
 difference) and, if set, its value. Drops only happen for players with at least a set number of dragon kills.
 
 ## Installing on Resurrection
-1. Copy `creature_weapondrop.php` into the game's `modules/` folder.
+1. Unzip `creature_weapondrop.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `creature_weapondrop.php` in `modules/` and this README in `docs/creature_weapondrop/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `creature_weapondrop` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -9,7 +9,9 @@ Adds a "Top Donators" link under a "Donators" heading in the Hall of Fame. Its p
 to ten players with donation points, highest first, with links back to the Hall of Fame and the village.
 
 ## Installing on Resurrection
-1. Copy `topdonators.php` into the game's `modules/` folder, and the `assets/topdonators` folder into the game's `assets/` folder.
+1. Unzip `topdonators.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `topdonators.php` in `modules/`, its banner and `LICENSE` in `assets/topdonators/` and this README in
+   `docs/topdonators/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `topdonators` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

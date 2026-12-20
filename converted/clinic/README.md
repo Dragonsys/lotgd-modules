@@ -14,7 +14,9 @@ up one of each. An untreated itch wears off after `days` game days. A dragon kil
 still sick.
 
 ## Installing on Resurrection
-1. Copy `clinic.php` and the `clinic/` folder into the game's `modules/` folder, and the `assets/clinic` folder into the game's `assets/` folder.
+1. Unzip `clinic.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `clinic.php` in
+   `modules/`, the `clinic/` folder in `modules/`, its banner and `LICENSE` in `assets/clinic/` and this README in
+   `docs/clinic/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clinic` 1.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

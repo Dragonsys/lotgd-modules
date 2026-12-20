@@ -12,7 +12,8 @@ or simply back to the forest. Looking for another way out costs 1 charm and a mo
 Mummie gives 12% of current experience; losing kills the player and cuts their graveyard fights by a quarter.
 
 ## Installing on Resurrection
-1. Copy `haunted.php` into the game's `modules/` folder.
+1. Unzip `haunted.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `haunted.php`
+   in `modules/` and this README in `docs/haunted/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `haunted` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

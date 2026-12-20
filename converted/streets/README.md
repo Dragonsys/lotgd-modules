@@ -12,7 +12,8 @@ admin-defined links. Links configured for the four streets are hidden from the v
 Configuration" link to the module settings.
 
 ## Installing on Resurrection
-1. Copy `streets.php` into the game's `modules/` folder, and the `assets/streets` folder into the game's `assets/` folder.
+1. Unzip `streets.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `streets.php`
+   in `modules/`, its banner and `LICENSE` in `assets/streets/` and this README in `docs/streets/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `streets` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
