@@ -4753,6 +4753,17 @@
         }
       }
     ],
+    "questhall": [
+      {
+        "version": "1.0.0",
+        "commit": "c3fce8eb7ae5e02bfbf0ea781d8e6f01a552e634",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/lib/questhall.php": "1389eab84136adde97eb96c86d385cac07d0fbbbb799e9135f0d0e1c8c4c2549",
+          "modules/questhall.php": "5f7cd5bede83bfa0a750d5b024ca59508df49d3556cea704da6acd03b11c0dd3"
+        }
+      }
+    ],
     "quicksand": [
       {
         "version": "2.0.1",
