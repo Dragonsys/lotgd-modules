@@ -7,6 +7,9 @@
 ## Summary
 Adds a falling-rain JavaScript animation to every village page. The script is written for Netscape 4 / Internet Explorer 4 and contains JavaScript syntax errors, so it will not show anything in a modern browser.
 
+## Resurrection compatibility
+**Not planned for conversion.** It has syntax errors and uses an old Netscape script.
+
 ## What it does
 - On every village page view, outputs a `<script>` block that is meant to draw 50 blue commas as raindrops and move them down the screen in a timer loop.
 - It is shown regardless of actual weather (it does not check the core `weather` module).

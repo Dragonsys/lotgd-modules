@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Privacy Policy" popup linked from the login page, the About page and the character creation form. The text is the original lotgd.net / logd.dragoncat.net policy, so any other server must rewrite it before using the module.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core already has a privacy page.
+
 ## What it does
 - Adds a "Privacy Policy" popup nav on the home page (`index`) and the About page, and on the account creation form both the nav and a "please read our privacy policy" link.
 - The popup shows a table of contents and sections: commitment to privacy, information collected (username, password, email, session cookie, IP logs, mail and commentary), how it is used, data security, children's privacy, access/correction, and contact via petition. It names LotGD.net, MightyE.org and LoGD.DragonCat.net as the covered sites and refers to the U.S. PATRIOT Act.

@@ -7,6 +7,9 @@
 ## Summary
 Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. As shipped, the image script uses the removed `mysql_*` functions and will not run on PHP 7+.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forum signature banner.
+
 ## What it does
 - The module itself only stores settings. When an admin sets **Refresh data** to Yes and saves, it gathers counts (active modules, races, specialties, villages, cities travel allowance, PvP/turn/day settings) plus all its settings and saves them as one serialized setting `allprefs`. This must be redone after any settings change.
 - The standalone script `modules/sigsstats/sigsstats.php` is linked as an image (`<img src="http://yoursite/modules/sigsstats/sigsstats.php">`). It connects to the database directly using `dbconnect.php`, reads the saved data, counts players/online/total dragon kills, and draws the banner with GD (optional background image with a semi-transparent layer).

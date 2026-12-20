@@ -7,6 +7,9 @@
 ## Summary
 A Shades link where a spirit offers dead players a random gift box: favor, extra torments, or (intended) a new weapon or armor name.
 
+## Resurrection compatibility
+**Not planned for conversion.** A thin gift box of favor, torments or an equipment rename.
+
 ## What it does
 - "Flourishing Spirits" appears in the Shades. The player can accept a gift or leave.
 - On accepting, one of five results (equal odds):

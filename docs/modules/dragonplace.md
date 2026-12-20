@@ -6,6 +6,9 @@
 ## Summary
 Makes the Green Dragon live in a different forest each day (per player), so level 15 players have to find the right village's forest. Optional extras: small rewards in empty caves, a search limit, an easier second cave for low-DK players, and paid scrying at the gypsy.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - **Forest:** hides the core "Seek out the Green Dragon" nav and adds its own for players at level 15 or above, as long as they have searches left (`maxsearch`, 0 = unlimited). If the dragon has no location yet (still the capital), one is chosen.
 - **Approaching the cave:** same cave description as the core, with "Enter the cave" or "Run away like a baby" (to the inn). If `sdrag` is on, this counts as seeing the dragon and uses one search.

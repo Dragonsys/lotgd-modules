@@ -7,6 +7,9 @@
 ## Summary
 Shows an admin-written "Current Events" box with a day countdown in the village until a set end date.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core MOTD and village text already cover it.
+
 ## What it does
 - In the village, if `text` is set and `enddate` has not passed, a dashed red box shows "Current Events (Days left: N)" and the text.
 - After the end date the box disappears automatically.

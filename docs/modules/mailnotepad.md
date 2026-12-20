@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Mail Notepad" tab to the mail popup with two free-text notepads the player can save.
 
+## Resurrection compatibility
+**Not planned for conversion.** Notepads that have nothing to do with mail.
+
 ## What it does
 - The mail window gets a "Mail Notepad" tab, with links back to the post office.
 - The page shows two resizable text areas (Notes 1, Notes 2). Saving stores them in the player's prefs and shows "Saved!".

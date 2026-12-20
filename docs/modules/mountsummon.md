@@ -7,6 +7,9 @@
 ## Summary
 Lets players switch their mount's combat buff off and on for free at the healer, for those who want to fight without their mount's help.
 
+## Resurrection compatibility
+**Not planned for conversion.** A free toggle that few players would want.
+
 ## What it does
 - On the healer's page (only reached when the player is wounded, which the author says is deliberate), adds "Special Services > Unsummon your mount" or "Summon your mount" if the player has a mount buff, plus a line saying the service is free.
 - Unsummon suspends the `mount` buff; Summon unsuspends it. Remaining buff rounds are kept.

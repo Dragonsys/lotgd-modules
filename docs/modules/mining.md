@@ -7,6 +7,9 @@
 ## Summary
 A RuneScape-style Mining skill for the Avanae server: players mine ores at a village mine for skill experience (levels 1–99), with a chance of gems, mine collapses, a members-only Mining Guild at level 60 and a buyable skillcape at 99. Ores go into the `inventory` module as items. It needs the `skills` module and is written for a modernised core (`Lotgd\…` classes), so it will not run on stock 1.1.x without porting.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Village:** "Mine Entrance" in the City Gates nav section.
 - **The Mine:** lists a "Mine <ore>" nav for every ore the player's level allows: Copper and Tin (level 1), Iron (15), Silver (20), Coal (30), Gold (40). Shows current level and experience.

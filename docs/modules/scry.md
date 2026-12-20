@@ -6,6 +6,9 @@
 ## Summary
 Lets players pay the Gypsy Seer to view and talk in another village's chat. Only useful on servers running multiple villages.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - In the Gypsy Seer's tent, adds a "Scrying" nav section with one "Scry <village>" link per known village (from `validlocation` and `scrylocation` hooks), excluding the player's current location.
 - Cost is `cost * level` gold. Paying resets the player's talk counter and opens the chosen village's commentary (25 lines) where the player can read and post.

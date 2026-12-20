@@ -7,6 +7,9 @@
 ## Summary
 A replacement for the core Preferences page from Legend of the Blue Dragon, grouping account, display and game options plus every module's `user_` prefs into categories. It has a serious SQL injection and lets players write any module pref, so it should not be enabled as is.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core preferences page already saves module preferences.
+
 ## What it does
 - **Village and news footer**: adds "*Settings*" (to `runmodule.php?module=settings`) and hides the core `prefs.php` link.
 - **Settings page**: category navs (Account, Display, Game Behavior, plus one per module that has `user_` prefs). Each category shows a form:

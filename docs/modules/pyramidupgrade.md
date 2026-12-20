@@ -7,6 +7,9 @@
 ## Summary
 A one-time database migration for upgrading an older Clan Pyramid install, moving clan kill/point data to the separate Clan HoF module and deleting obsolete data. It has no gameplay of its own.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 All work happens when the module is installed:
 - Renames `module_userprefs` rows of `clanpyramid` with setting `kills` and `cp` to module `clanhof`.

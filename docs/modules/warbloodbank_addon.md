@@ -7,6 +7,9 @@
 ## Summary
 A clanwar add-on for the bloodbank module: during a clan war, players can give "war blood" to Vladimir to earn Sneak Points for their clan's side, with a growing risk of dying. As written, the entry link never appears.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it needs the unconverted Blood Bank, and its link never appears.
+
 ## What it does
 - Meant to add **Give Blood for the War** to the blood bank's main page while a clan war is running (clanwar `warstat` = 2).
 - Each donation:

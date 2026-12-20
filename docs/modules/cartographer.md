@@ -7,6 +7,9 @@
 ## Summary
 An empty village shop that other map modules plug into. On its own it only shows a description and a "Back to the Village" link.
 
+## Resurrection compatibility
+**Not planned for conversion.** No map module plugs into it, so it is not planned as a conversion. A clean-room rewrite that lets players draw maps of the game world is an idea for later.
+
 ## What it does
 - Market nav "Cartographer" in `cartographerloc`.
 - The page describes the map maker (`cartographername`) and calls the `maps-cartographer` hook under an "Ask for a map to" heading, where map modules add their own navs.

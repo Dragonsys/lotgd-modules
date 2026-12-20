@@ -7,6 +7,9 @@
 ## Summary
 An add-on to the Orchard XL and Lumberyard modules that lets players protect their orchard fruit tree from being chopped down by lumberjacks, by building a fence and/or hiring a guard. Both wear out after a set number of days.
 
+## Resurrection compatibility
+**Not planned for conversion.** Needs the unconverted orchard and lumberyard.
+
 ## What it does
 - In the orchard (Orchard XL version setting 1, player owns a tree) a **Fruit Tree Protection** link leads to Elendir.
 - **Fence** (if `makefence`): paid in instalments of gold (`fencegold`, 300), Lumberyard wood squares (`fencewood`, 4) and forest fights (`fenceturn`, 3). When all three are paid the player confirms it and the fence lasts `fencetime` days (100). The text says a fence makes the tree about 2 times less likely to be cut.

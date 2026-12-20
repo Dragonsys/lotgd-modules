@@ -7,6 +7,9 @@
 ## Summary
 An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small staff helper for the user editor.
+
 ## What it does
 - In the superuser user editor (`modifyuserview`), adds a "Specialty points" section. For each specialty reported by the `specialtymodules` hook it shows two integer fields: "Skill points in <name>" and "Uses in <name>", filled from that module's `skill` and `uses` prefs for the edited account.
 - When the editor form is submitted, any POST field named `specialty-<module>-<pref>` whose value differs from the stored pref is written with `set_module_pref(<pref>, value, <module>, acctid)`.

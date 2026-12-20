@@ -7,6 +7,9 @@
 ## Summary
 A forest event with a travelling merchant who buys and sells inventory items. His stock is re-rolled every game day.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **Forest event**: chance from `ninjamerchant_chances()`, which is 100 − min(70, leftover HP) where leftover HP = max HP − level×10 − 3×DK. Players with few bought hitpoints meet him more often (weight 30–100+).
 - **See what he wants** opens the shop:

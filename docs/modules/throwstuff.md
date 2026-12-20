@@ -7,6 +7,9 @@
 ## Summary
 Adds a produce peddler next to the core Village Stocks: players pay gems to throw rotten vegetables at whoever is in the stocks, which costs the victim a point of charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A few lines added to `stocks`, which is not planned.
+
 ## What it does
 - In the capital's village description, when someone (other than the player) is in the stocks and the player has not thrown anything today, a "take a look?" link appears.
 - The peddler offers tomato, cabbage, squash or onion for `throwcost` gems (default 1), or dumping a whole bucket for `bucketcost` gems (default 3; only offered if the player can afford it).

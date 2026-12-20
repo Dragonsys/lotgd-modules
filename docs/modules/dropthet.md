@@ -7,6 +7,9 @@
 ## Summary
 A joke text filter from lotgd.net: it wraps every letter "t" in game text in the `` `t `` colour code so it can be greyed out ("drop the T"). Enable it only as a deliberate gag.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only flavour or a joke, with no gameplay.
+
 ## What it does
 - Through the core `holiday` text hook (used for holiday text effects), every `t` and `T` in output text, except titles, is surrounded by `` `t `` colour codes.
 - Adds a style rule to every page and popup making `<em>` elements grey (#999999) and non-italic.

@@ -7,6 +7,9 @@
 ## Summary
 Adds the old Google Analytics `ga.js` tracking code to every page. The tracking ID is hard-coded to Shinobi Legends' account, and `ga.js` is no longer supported by Google, so the module does nothing useful today.
 
+## Resurrection compatibility
+**Not planned for conversion.** It uses another site's ID and a retired script.
+
 ## What it does
 - On every hit and on the index page, outputs a script that loads `google-analytics.com/ga.js` and records a page view for tracker `UA-4795356-1`.
 

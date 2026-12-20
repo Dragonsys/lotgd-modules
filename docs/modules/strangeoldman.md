@@ -7,6 +7,9 @@
 ## Summary
 A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 Forest special event (weight 100). One of three outcomes at random:
 1. He hits the player with an ugly stick: −1 charm (if the player has any charm; otherwise only a joke that the stick lost a charm point).

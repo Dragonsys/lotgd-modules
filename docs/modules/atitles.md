@@ -7,6 +7,9 @@
 ## Summary
 Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. Comes with three grotto editors. The weapon part does not work and the armour part ignores alignment and race.
 
+## Resurrection compatibility
+**Not planned for conversion.** The weapon part does not work and the armor part ignores its conditions.
+
 ## What it does
 - **Grotto** (needs `SU_EDIT_USERS` to see the navs): Alternate Titles Editor, Alternate Weapon Editor, Alternate Armor Editor.
   - **Titles editor** (`SU_EDIT_USERS`): list/add/edit/delete titles with DK rank, alignment (Evil/Neutral/Good), race, male and female title. "Reset Users Titles" recalculates every account's title and name.

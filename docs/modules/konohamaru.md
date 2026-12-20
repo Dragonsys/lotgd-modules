@@ -7,6 +7,9 @@
 ## Summary
 A village event where Konohamaru's gang offers to prank a random player from your bingo book for gems. The victim suffers a random penalty at their next new day and both sides get a mail. Once he has been seen often enough, he starts throwing rocks at players in Konohagakure.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - **Village event** (weight 25): a figure asks if you want to get rid of somebody.
   - **Yes → Ask for a Prank:** picks a random entry from the player's bingo book (`bingobook` module) and asks for `e_rand(2, √DK + 1)` gems. Paying queues the prank on the target.

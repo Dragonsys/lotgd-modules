@@ -7,6 +7,9 @@
 ## Summary
 A once-per-dragon-kill quest given at Lightbringer's Shrine (lament module): explore the dungeons near the old cemetery, beat a flesh golem and claim a named artifact plus gold and gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** Dead without the unconverted `lament` shrine.
+
 ## What it does
 - **Shrine** (lament module page): "Enquire about the <artifact>" while the quest has not been taken. Players between `artminlevel` and `artmaxlevel` (default 5–9) can accept ("Sally forth!"), which gives them the map.
 - **Village** (capital only): "Explore the Dungeons (1 turn)" while the quest is active and the player has a turn. Each visit costs 1 turn and rolls 1–10:

@@ -7,6 +7,9 @@
 ## Summary
 An unfinished Polish module for admin-awarded custom titles ("Tytuły"): admins give players named titles with a reason, the titles appear on the bio page, and players can pick one as their name prefix. Adding and removing titles call functions that do not exist, so it does not work.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished Polish module.
+
 ## What it does
 - **Bio page**: "Tytuly:" followed by the player's titles; hovering a title shows its reason. Megausers also see [x] (remove) and [e] (edit) links next to each title, and a "Dodaj tytul" (add title) nav under "Ciuf Titles".
 - **Add** (megauser): a form with title name and reason; submitting calls `add_title()`.

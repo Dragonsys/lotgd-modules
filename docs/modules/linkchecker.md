@@ -7,6 +7,9 @@
 ## Summary
 An admin tool that checks whether the "download" URL of every installed module still works, and lists the results in a table.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's fixed compatible module list already covers it.
+
 ## What it does
 - Adds "Check Moduledownloadlinks" to the module manager for users with `SU_MANAGE_MODULES`.
 - After a warning that it can take minutes, "Execute" goes through all rows of the `modules` table. For each `http...` download link (except ones that end in "download" or start with "modules/") it tries to open the URL with `fopen()` and reports "Ok" or "Not ok!". Other links are labelled Core Module, Not publicly released (empty), Autodownloading (`modules/...?op=download`) or No Http Link.

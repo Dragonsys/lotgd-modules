@@ -7,6 +7,9 @@
 ## Summary
 A one-screen forest event: the player catches Violet (or Seth, for female players) skinny dipping in a pond, is caught watching, and loses 1 charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small penalty or joke screen with almost no text.
+
 ## What it does
 - Forest event, chance 100.
 - Male players see the `female` name, female players the `male` name, and lose 1 charm either way. Charm can go negative.

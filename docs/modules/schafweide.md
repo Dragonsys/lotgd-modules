@@ -7,6 +7,9 @@
 ## Summary
 German-language admin tool against players with unsuitable names. Players whose name an admin has forcibly changed (with the changename module) are confined to a "sheep pasture" chat until they petition for a new name, and their chat lines get sheep noises. It does not run on PHP 8.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is German-only and broken on PHP 8.
+
 ## What it does
 - Adds a "Schafweide" (sheep pasture) link in the forest and village, a commentary area also listed for moderation.
 - On forest/village pages, if the player's base name is the changename module's `basename` followed by a number between 1 and `alertnum`, `alerthit` is set: a German warning tells them to petition for a new name, all navigation except the pasture is blocked and the page ends there.

@@ -8,6 +8,8 @@
 Adds a "Credits" link to every page footer that opens a popup listing the authors of the server's active modules, with a per-author view of their modules. Usable without logging in, and it has an unauthenticated SQL injection (see Notes).
 
 ## Resurrection compatibility
+**Not planned for conversion.** The footer Credits link and the About page already cover it.
+
 **Works on Resurrection v1.1.0, with one part lost.** Its footer "Credits" link is put in the {paypal} footer slot, which core always empties. Details: credits.php:44-50 pushes the link into `$args['paypal']` on everyfooter. Core: lib/pageparts.php:302-304 replaces {paypal} with '' on every page. The popup list itself works; the port should use another slot (the template has {source}, {credits}, {copyright}) or a nav link. (Core file paths are in the Resurrection v1.1.0 source.)
 
 ## What it does

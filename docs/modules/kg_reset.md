@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge (donation points) option that lets players redistribute the reset points they have put into Kekkei Genkai bloodline abilities of the Shinobi Legends `circulum` system.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - **Lodge:** players with at least one `circulum` reset point see "Kekkei Genkai Reset (N points)", clickable if they have enough unspent donation points.
 - **Cost:** `initialpoints` + (1 − discount) × times bought × `extrapoints`. The discount grows by 10% steps with `dayssincelastchange` up to 100% after `discount` × times days.

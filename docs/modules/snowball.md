@@ -7,6 +7,9 @@
 ## Summary
 A winter toy in the Gardens: throw a snowball at another player, who gets a system mail about it. The daily limit is never enforced, so it can be used to spam mail.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its daily limit is never enforced, so it is a mail-spam toy.
+
 ## What it does
 - **Gardens**: "Snowy Banks" nav.
 - "Throw a snowball" looks at the players currently logged in:

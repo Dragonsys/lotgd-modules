@@ -7,6 +7,9 @@
 ## Summary
 A one-time Christmas event for Shinobi Legends where "Santa Neji" lets each player pick one large present (gold, gems, turns, PvP fights, donation points and more). The rewards are very generous and several options depend on other Shinobi Legends modules; enable it only for a holiday and review the amounts first.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - Appears as a forest and village event with weight 100 until the player has taken a present (`seen`). The forest also gets a "Neji, give me Santa!" nav that starts the event directly (shown greyed out once taken).
 - Story path: investigate the rocks (leap → knocked to 1 HP by Sakura or Gaara → wake up), or throw rocks/run (ends without a present). Santa asks whether you were good or nasty; "nasty" gives a comic beating and, if alignment is active, `align(50)`. Then you sit on his lap and choose.

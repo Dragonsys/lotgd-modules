@@ -7,6 +7,9 @@
 ## Summary
 An April Fools' joke event: on 1 April players "find" a huge random amount of gold and gems, then learn it was a prank. Nothing is actually awarded.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only flavour or a joke, with no gameplay.
+
 ## What it does
 - Only on 1 April (server date): forest event weight 100, village event weight 20; 0 on all other days.
 - The player is told they found 10,000 to INT_MAX gold and 100 to INT_MAX/1000 gems.

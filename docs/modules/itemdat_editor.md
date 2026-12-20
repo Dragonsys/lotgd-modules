@@ -7,6 +7,9 @@
 ## Summary
 A German-language item database ("itemdat") with class-based rules: admins define item prototypes and per-class rules, and the module handles monster drops, PvP looting, loss on death and dragon kill, daily buffs and expiring items. Other modules (shops, backpack `rsequip`, houses) use the `itemdat` table for actual item use.
 
+## Resurrection compatibility
+**Not planned for conversion.** A framework or shell module whose users are not converted, so it does nothing alone.
+
 ## What it does
 - **Grotto nav** "Item Editor" (Module Configurations, needs Edit Mounts permission). The editor lists item classes with total/active counts and lets the admin activate/deactivate or delete whole classes, list items in a class (paged), edit/create items (name, class, owner id, description, active flag, three free values, three prices and a full buff definition), and edit each class's rule.
 - **Class rule fields:** delete on DK, reactivate buff on new day, monster drop rate, PvP drop rate, death loss rate, tradeable, where it drops (e.g. forest, travel), location (village), target monsters (comma list matched against the creature name), min/max DK and level, "new class" (the dropped copy is created in this class, so prototypes are kept as e.g. `xxx.Prot`), sell value factors, day counter (`itemv3`), what to do with items of deleted accounts/expired counters (delete or return to pool), random daily activation.

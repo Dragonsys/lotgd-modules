@@ -7,6 +7,9 @@
 ## Summary
 A recurring server-wide "Cluedo"-style mystery. Every few days one of the king's aides is assaulted; players gather clues at shops around the game to deduce the assailant, weapon and location, submit one answer, and a random correct solver wins gold and gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** A mystery that needs six other unconverted shops.
+
 ## What it does
 - **Cycle** (server new day): a mystery runs for `days` game days (default 20). When it ends, a winner is drawn at random from players with the correct answer: they get `gold` gold (to the bank) and `gems` gems; other correct players get `token` gold in the bank. Everyone correct gets a mail, and there is a news line. After a gap of `between` days a new mystery starts, picking a random victim plus assailant, weapon and location from the first `involved` (6–10) entries of each list, and resetting player progress. It can be announced by news, a mail to every player (respecting `user_yom`), and/or a scrolling banner in the village (`announce`).
 - **Hoan's Detective Agency** (market nav in `cluesloc` while a mystery is open or just solved): first visit explains the case and the rules; later visits show a form to submit one solution (one chance only). After the mystery closes, the office shows the answer and the list of correct detectives.

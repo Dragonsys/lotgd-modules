@@ -7,6 +7,9 @@
 ## Summary
 Adds a language dropdown to the home (login) page and to the character creation form, using the server's configured language list.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game is English only.
+
 ## What it does
 - **Home page**: unless `hide` is on, shows "Choose a different language" with the languages from the core `serverlanguages` setting. Choosing one sets a `language` cookie for 45 days and reloads the home page.
 - **Character creation**: adds a language select to the form, preselected from the cookie or the default language. On account creation it writes the choice into the new account's `prefs`.

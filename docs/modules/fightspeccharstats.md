@@ -7,6 +7,9 @@
 ## Summary
 Meant to show the player's fighting specialisation (from elis_fightspec) as "Kampfspezialität" in the "Vital Info" section of the character stats. As written it does not work (see notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** It does not work as written.
+
 ## What it does
 - Intended: adds a "Kampfspezialität" line under "Vital Info" in the stats bar with the value of elis_fightspec's `fightspec` pref (e.g. Schwertkampf).
 

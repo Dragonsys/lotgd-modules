@@ -7,6 +7,9 @@
 ## Summary
 Sends a welcome in-game mail (Ye Olde Mail) to every newly created character.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `welcomemail` already does the same.
+
 ## What it does
 - When a character is created, it sends a mail with the configured subject and body, from the configured account id (0 = system message).
 

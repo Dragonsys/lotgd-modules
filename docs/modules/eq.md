@@ -7,6 +7,9 @@
 ## Summary
 An unfinished Polish equipment system: item slots in the character stats, a smith's shop, random item drops, upgrade stones and a player market for stones. It cannot equip items, depends on constants and files it does not include, and has SQL injection and item-duplication holes. Not usable as-is.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is an unfinished Polish module that cannot equip anything.
+
 ## What it does
 - **Village:** "Itemkowe Centrum" (item centre) nav, leading to a smith page with commentary (section `EQ`) and three areas:
   - **Sklep (shop):** lists items with `inshop = 1` (attack, defence, max HP, forest fights, travel effects, buy/sell price) and the player's unequipped items. Buying costs gold (free for SU_MEGAUSER). Selling gives the item's sell price; upgraded items are also deleted from the item table.

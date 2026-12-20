@@ -7,6 +7,9 @@
 ## Summary
 A superuser editor for the `skills` table used by the mana skill system: list, add, edit and delete skills (name, specialty type, level requirement, mana cost and the buff fields the skill applies).
 
+## Resurrection compatibility
+**Not planned for conversion.** An editor for the skills table of the converted `mana`, which is itself a shell.
+
 ## What it does
 - Superusers with Edit Users get **Editors > Skill Editor** in the grotto.
 - **Examine Skills** lists all skills ordered by type, level requirement and mana cost, with Edit and Delete (JavaScript confirm) links.

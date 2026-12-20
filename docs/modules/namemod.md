@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin rename the village links for core buildings (forest, mercenary camp, lodge, weapons, armor, bank, gypsy, gardens, rock, clan halls) in up to two chosen cities.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - For each of two cities (`loc1`, `loc2`), every building with its `...mod` flag set has its normal village nav blocked and replaced by a link with the custom name from `...new`.
 - In the capital city the forest entry is skipped.

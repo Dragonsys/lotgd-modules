@@ -7,6 +7,9 @@
 ## Summary
 A short, always-negative forest event: a raven swoops at the player with one of four small penalties.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small penalty or joke screen with almost no text.
+
 ## What it does
 - Forest event, weight 100. No choices. Equal chance (2 in 8 each) of:
   - −1 charm (bird droppings on armour)

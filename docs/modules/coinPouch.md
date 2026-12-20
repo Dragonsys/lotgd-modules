@@ -7,6 +7,9 @@
 ## Summary
 Caps how much gold a player can carry at their "pouch" size (100 gold by default), with pouch upgrades meant to be bought at the bank. The upgrade shop does not work and the cap silently destroys gold, so this is not ready to use. Written for Legend of the Blue Dragon.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: its shop does not work and its cap destroys gold.
+
 ## What it does
 - **Character stats:** moves Gold from Personal Info to Equipment Info. If the player has at least their pouch size in gold, gold is set to exactly the pouch size (anything above is lost) and shown in green.
 - **Bank:** intended to offer "Upgrade Pouch (X gems)" for the next size listed in the `costs` setting (lines of `amount, gemcost, dpcost`). Following that link sets the pouch size to the amount.

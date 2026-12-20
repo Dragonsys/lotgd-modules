@@ -7,6 +7,9 @@
 ## Summary
 A one-time migration tool that moves pre-5.0 Music Shop data (about 40 separate prefs per player) into the single serialized `allprefs` pref that musicshop 5.x uses.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 1. **Install** (while the old musicshop is still installed): for every account it reads the old individual musicshop prefs and stores them, serialized, as this module's `allprefs`. It also copies the shop settings. It then tells the admin to uninstall the old musicshop and install the new one.
 2. **Grotto "Converters > Convert musicshop"** (after the new musicshop is installed): copies each account's stored `allprefs` and the settings into musicshop, and says the converter can now be uninstalled.

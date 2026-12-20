@@ -7,6 +7,9 @@
 ## Summary
 A template for writing map add-ons for the Cartographer module, not a finished module. An admin copies it, replaces the placeholders `TEMPLATEPLACE` and `TEMPLATEFILE`, and gets a map that unlocks a village nav once bought.
 
+## Resurrection compatibility
+**Not planned for conversion.** A coding template for `cartographer` add-ons, which are not planned.
+
 ## What it does
 - In the village, blocks the nav `runmodule.php?module=TEMPLATEFILE` unless the player owns this map.
 - At the Cartographer (hook `maps-cartographer`), players with at least `dksneeded` DKs see a "TEMPLATEPLACE" entry. They can buy the map for `gemcost` gems and `goldcost` gold; owning it unblocks the village nav.

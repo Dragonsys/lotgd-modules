@@ -7,6 +7,9 @@
 ## Summary
 A trap placed as `modules/index.php`: anyone browsing the `/modules/` folder URL is shown a warning and their IP is logged. Mega-users can view the log from the Grotto.
 
+## Resurrection compatibility
+**Not planned for conversion.** A decoy file with an SQL injection.
+
 ## What it does
 - When the file is requested directly with the URI exactly `/modules/`, it connects to the database using `../dbconnect.php`, records the visitor's IP and time in the `modhack` table and prints "What do you think you are doing in here?".
 - **Superuser Grotto** (mega-users only): "/modules/ Trespass" nav lists all logged dates and IPs, newest first.

@@ -7,6 +7,9 @@
 ## Summary
 A one-off village event the Shinobi Legends owner used to hand out compensation items after server outages. It gives specific inventory item IDs from that server, so it is not usable elsewhere without editing.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - Village event, weight 100, while the player has not seen it.
 - A "poor looking nin" approaches. **Walk away** ends it (and it can come back). **See what he wants**: "Neji, the server owner" apologises for outages and gives:

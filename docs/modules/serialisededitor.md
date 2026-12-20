@@ -7,6 +7,9 @@
 ## Summary
 A superuser tool for viewing and editing serialized arrays stored in other modules' player prefs, for modules that have no editor of their own. Useful in principle, but the "put back" step is broken, so edits cannot be written back to the player as shipped.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: its write-back is broken.
+
 ## What it does
 - Superusers with Edit Users get **Editors > Edit Serialised Arrays** in the grotto.
 - **Find Array To Edit**: search players by name (fuzzy LIKE), pick a player and a module, and see each of that player's prefs for the module whose value unserializes to an array. **Edit This Array** copies it into the editor's working storage (module settings `array` and `data`).

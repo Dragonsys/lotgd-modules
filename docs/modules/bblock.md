@@ -7,6 +7,9 @@
 ## Summary
 Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. The IP/ID check does not work, and the ban check may block everyone; not recommended.
 
+## Resurrection compatibility
+**Not planned for conversion.** It blocks one person by a hard-coded IP address.
+
 ## What it does
 - On the login page (`index` hook) it compares the visitor's last IP and unique ID with the `brendan_ip` / `brendan_id` lists and redirects matches to a "Brendan, GET A LIFE!!!" page.
 - If `permabans` is on, it counts rows in the `bans` table with the visitor's unique ID or exact IP and `banexpire = '0000-00-00 00:00'`, and redirects matches to a "You have been permanently banned" page.

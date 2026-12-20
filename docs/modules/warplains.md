@@ -7,6 +7,9 @@
 ## Summary
 An unfinished skeleton for a clan castle-war map ("The War Plains"). The bundled readme marks it UNSTABLE and in development; most of the game logic is missing and, as written, it breaks pages when enabled. Do not enable on a live server.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is unfinished and breaks pages when enabled.
+
 ## What it does
 - Adds "The War Plains" as a travel destination (via the `cities` module) when `warplains_test()` passes: if the `clanwar` module is active its `warstat` setting must be 2, otherwise `cities` or `worldmap` must be installed; players with the `warban` pref are excluded. Superusers with SU_EDIT_USERS get an extra free-travel link.
 - Entering the village while located on the War Plains redirects to `runmodule.php?module=warplains&op=enter`, which shows an empty page titled "The Plains of War" with no navs.

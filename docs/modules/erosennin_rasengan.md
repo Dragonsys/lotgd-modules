@@ -7,6 +7,9 @@
 ## Summary
 Extends the Ero Sennin (Jiraiya) forest encounter with a three-stage training quest that teaches the Rasengan jutsu from the Shinobi Legends specialty system. Naruto-themed, with comic and mildly suggestive text.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - When the Ero Sennin event shows its favour options (`erosennin_favours` hook), players with at least 1 DK see either:
   - "Fall to your knees before Ero-Sennin" if their favour is above `needed` (default 100) and they have not started, or

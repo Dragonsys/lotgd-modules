@@ -7,6 +7,9 @@
 ## Summary
 A testing page for developers that other modules can hook into, plus cheat tools for privileged testers to add or remove gold and gems. Access is controlled per player by a pref.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer cheat page.
+
 ## What it does
 - Access is set per player with the `developer` pref (edited in the user editor): No Access, Non Privileged, or Privileged.
 - Non Privileged and Privileged players get a "Developer Test-Mod" nav in the Grotto and the village. Privileged players also get a "Testing Area" link in their character stats.

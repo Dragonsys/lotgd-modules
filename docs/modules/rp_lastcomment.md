@@ -7,6 +7,9 @@
 ## Summary
 Shows, at the bottom of every village page, who last posted in each village's chat and how long ago. Helps roleplayers find active villages.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - **Village footer** (not during a village event): lists "Name posted a comment in Village X ago" for each village, with the time broken into days/hours/minutes/seconds.
 - The village list comes from the `validlocation` and `scrylocation` hooks plus the core village name (section `village`).

@@ -7,6 +7,9 @@
 ## Summary
 An unfinished Polish replacement for the dragon kill: at level 15 the player must first find a "pokeball" (crystal) in a forest fight, then fight a boss in a specific city; winning counts as a dragon kill and resets the character. Text is Polish with many `[FIXME]` placeholders, and it depends on a database table and city names from the original "smok" server.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished Polish module.
+
 ## What it does
 - **Finding the pokeball:** after any won battle, a player of level 15+ without the pokeball, standing in the right city, has `pokeball_chance`% (default 5) to find it. If `pokeball_walker` is on, the pokeball is global: the city is in the `pokeball_location` setting, and after someone finds it, it moves to a random city from a hard-coded list (Dendralium, Deus Nocturnem, Glorfindal, Glukmoore, Kumrum, Nautileum, Qexelcrag, Romar) and a news line is posted. Otherwise it is found in the boss's city.
 - **Boss nav:** in the forest of the player's `bosslocation` city, a level 15+ player who has not seen the dragon today and has the pokeball gets "Walcz z bossem!" (Fight the boss).

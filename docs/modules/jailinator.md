@@ -7,6 +7,9 @@
 ## Summary
 A joke forest event: a retired sheriff offers to jail any player for a day, but if the player names someone, the sheriff only reports the attempt in the news and the player loses alignment. Walking away gains alignment.
 
+## Resurrection compatibility
+**Not planned for conversion.** Needs the `jail` system, which is not converted.
+
 ## What it does
 - Forest special event with weight 25, at most once per game day (the `jailtried` pref blocks it after it has fired).
 - The sheriff (name from `staffname`) offers to jail someone. Choices:

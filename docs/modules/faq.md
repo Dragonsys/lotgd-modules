@@ -7,6 +7,9 @@
 ## Summary
 Replaces the core FAQ link with a popup FAQ whose articles are supplied by other modules (in this repo `superuserList` adds a "Superusers" article). **It lets anyone, including logged-out visitors, call any PHP function on the server; do not enable it.**
 
+## Resurrection compatibility
+**Not planned for conversion.** It lets anyone run any PHP function. The core may get its own FAQ hook that modules can use instead.
+
 ## What it does
 - In the village and the shades it hides the core `petition.php?op=faq` link and adds "Read the FAQ!" (opens a popup).
 - The popup shows an "Articles" list on the left (Overview plus anything added through the `faq-list` hook) and, on the right, either the `default_message` setting or the output of the article's function.

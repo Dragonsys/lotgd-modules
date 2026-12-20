@@ -7,6 +7,9 @@
 ## Summary
 Adds two Hall of Fame lists: the most good and the most evil players by the `alignment` module's alignment value.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `alignmenthof` already does the same.
+
 ## What it does
 - Adds "Most Good Guys" and "Most Evil Guys" under an "Alignment" heading in the Hall of Fame.
 - **Good** lists players whose alignment is at least the alignment module's `goodalign` setting, highest first; **Evil** lists those at or below `evilalign`, lowest first.

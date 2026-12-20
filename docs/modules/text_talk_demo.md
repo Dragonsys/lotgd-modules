@@ -7,6 +7,9 @@
 ## Summary
 An example module showing how to add a speech style to Text Transformation (`text_talk`). Not meant for live games.
 
+## Resurrection compatibility
+**Not planned for conversion.** An example for developers.
+
 ## What it does
 - Registers a "Demo" style: verb "testspeaks", a no-op string replacement (Test to Test) and a no-op regex entry, plus a preference label "Like a Test Character".
 - Because `text_talk` numbers added styles from 3 upward and its `texttalk-prefs` call is commented out, the style never appears as a choice in player preferences.

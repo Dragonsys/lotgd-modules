@@ -7,6 +7,9 @@
 ## Summary
 A village shop that sells up to 20 admin-defined potions, paid for in alternate currencies, which players can drink during forest fights for one-round attack, defence or healing effects.
 
+## Resurrection compatibility
+**Not planned for conversion.** Needs Alternate Currencies (`altcurrency`), which is not converted.
+
 ## What it does
 - **Shop** (village market nav "<owner>'s Battle Potions"): only in `shoploc` and only when `shopopen` is on (off by default). Lists every potion whose name is not "unset", with its type and price in its currency.
 - **Buying**: the player types a quantity; the cost (price × quantity) is taken from the chosen `altcurrency` balance.

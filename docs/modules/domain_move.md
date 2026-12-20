@@ -6,6 +6,9 @@
 ## Summary
 Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. Useful after moving a server to a new domain.
 
+## Resurrection compatibility
+**Not planned for conversion.** It was written for one other server's domain move.
+
 ## What it does
 - On the home page, builds the requested URL from the HTTP host and request URI. If it does not match `valid_list` (when set) or does match `invalid_list` (when set), the home page is replaced with a popup-style page: "This website has moved", the admin `message`, and a link to `dest_url`.
 - When an admin saves the settings, checks that `dest_url` matches `valid_list`; if not, all four settings are restored to their previous values and an error is shown.

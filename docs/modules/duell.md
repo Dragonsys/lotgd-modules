@@ -8,7 +8,7 @@
 A village random event from the German "Der kleine Angler" set: the Angler challenges the player to a duel. The player can fight a mirror-strength opponent, bribe him, or (supposedly) run. Losing halves gold and turns and replaces the player's title with "Fisch". Several bugs, including a PHP 8 crash on defeat.
 
 ## Resurrection compatibility
-**Needs changes to the game core.** The village fight cannot be run here: the game hands module fights only to travel encounters, so this duel needs a game change first. It stays Not Started until the game supports it.
+**Not planned for conversion.** The game cannot run this village duel, and it is German and buggy.
 
 ## What it does
 - Village special event, chance 25 on every village page (in all villages; the location settings are not used to restrict it).

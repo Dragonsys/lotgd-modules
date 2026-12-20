@@ -7,6 +7,9 @@
 ## Summary
 Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. The amount field is not validated, so negative numbers can be used to create points; do not enable without fixing.
 
+## Resurrection compatibility
+**Not planned for conversion.** Needs the quest system (`questbasics`), which is not converted.
+
 ## What it does
 - **Quest hut** (`qpallow`, default on): "Convert to Donation Points" asks how many quest points to spend; the player gets `amount / ratio` donation points (default ratio 5). The quest-hut point list shows the offer.
 - **Lodge** (`dpallow`, default off): "Convert to Quest Points" asks how many donation points to spend and gives `amount × ratio` quest points. The lodge points list shows the offer.

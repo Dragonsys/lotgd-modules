@@ -6,6 +6,9 @@
 ## Summary
 Ad provider for the `advertising` module that serves Google AdSense text/image ads, plus optional Google conversion tracking on the signup page. The AdSense publisher ID is hard-coded to the original author's account, so it is not usable as-is.
 
+## Resurrection compatibility
+**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+
 ## What it does
 - For any banner size the advertising module requests, returns an AdSense script block for that width/height. Ad colours come from the player's chosen colour theme (25 presets such as LotGD, Mother Earth, Black Knight).
 - When a new character is created, if `tracking_do` is on, outputs Google AdWords conversion tracking code using `tracking_id`, `tracking_format` and `tracking_color`.

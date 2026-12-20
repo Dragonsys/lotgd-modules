@@ -7,6 +7,9 @@
 ## Summary
 A tiny admin convenience module: adds a "Manage Modules" shortcut to the village, forest and shades for superusers who can manage modules.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core's staff links already do the same.
+
 ## What it does
 For users with the `SU_MANAGE_MODULES` flag, adds "Manage Modules" (hotkey 1) under a "Superuser" nav heading in the village, the forest and the shades, linking to `modules.php`.
 

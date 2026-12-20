@@ -7,6 +7,9 @@
 ## Summary
 Adds a `::start_rp` chat command that replaces the player's comment with a randomly generated roleplay prompt. Depends on a commentary hook that only the Shinobi Legends core provides.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs a hook that only Shinobi Legends has.
+
 ## What it does
 - **Commentary**: if a comment is exactly `::start_rp` (or contains `"/start_rp"`), it is replaced with "RP Start: ..." followed by a generated sentence, e.g. who approaches/lures/threatens whom (a random player active in the last 10 days, or "Obi Wan Kenobi" if none), where they were last seen (a random village), and a rumour that a Naruto character plans an assassination/seduction/fight etc.
 - **Dark Horse Tavern bartender**: adds "Learn about RP Chatcommands"; choosing it lists the available command.

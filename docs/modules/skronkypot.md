@@ -7,6 +7,9 @@
 ## Summary
 A crude-humour village gag (from Improbable Island): players cough phlegm into a bucket kept by two midgets for a little gold each time. Whoever overfills the shared bucket knocks it over and loses all charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A crude gag.
+
 ## What it does
 - **Skronky Pot** link in the fight section of the village set by `skronkylair`. The first visit shows a long introduction.
 - **Hack your phlegm** pays `reward` gold (default 25; the text calls it "Req") and adds 1 to the shared pot contents. Up to about `maxdailyhacks` times per day (default 10), reset at new day.

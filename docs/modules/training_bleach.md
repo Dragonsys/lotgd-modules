@@ -7,6 +7,9 @@
 ## Summary
 A Bleach-themed "Training Grounds" page off the training master's yard where players pay gold to raise attack or defense, switch their active specialty-system specialty, and suspend or restore their mount buff. Meant for Shinobi Legends' specialty system.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - **Training yard** (`train.php`, main view or after a question): a "Training Grounds" nav.
 - The grounds page (with an `addimages` header image if that module is active) offers:

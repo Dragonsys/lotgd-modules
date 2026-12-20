@@ -7,6 +7,9 @@
 ## Summary
 A joke forest event in which a bully, the "Wedgie Man", pranks the player. Outcomes are meant to depend on attribute checks (dexterity, constitution, intelligence, strength), but a bug makes every check fail.
 
+## Resurrection compatibility
+**Not planned for conversion.** A bug makes every check fail.
+
 ## What it does
 Forest event (weight 100). **Check out the Noise** or **Continue on**. Checking it out picks one of four outcomes, different for male and female characters. Each was meant to have a "pass" and "fail" result from a d20 attribute test (`attribute − 10 + d20 + (3 − turns left) > difficulty`):
 

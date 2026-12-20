@@ -7,6 +7,9 @@
 ## Summary
 Writes a snapshot of each player's key stats to the debug log at every new day, to help admins trace cheating or bugs.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer helper that only writes stats to the debug log.
+
 ## What it does
 - At each new day (hook priority INT_MAX, so after other new-day modules) adds a debuglog line: name, level, DKs, gold, gems, max HP, weapon damage, armor defense, favor and mount id.
 

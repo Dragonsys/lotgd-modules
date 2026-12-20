@@ -7,6 +7,9 @@
 ## Summary
 Sends an HTML "thank you" e-mail receipt to a PayPal donor. The server name, admin name and e-mail address are hard-coded for Shinobi Legends, so the file must be edited before use.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is hard-coded for one server.
+
 ## What it does
 - Runs when the core PayPal handler fires `donation-processed` or `donation-error`.
 - Reads the PayPal IPN POST fields (`mc_gross`, `mc_currency`, `payer_email`, `payment_date`, `payment_status`, `first_name`, `last_name`, `txn_id`, `txn_type`).

@@ -7,6 +7,9 @@
 ## Summary
 An admin tool that searches the PHP files of the modules folder (and optionally the core) for a text string and shows syntax-highlighted source with the matches marked. Useful for developers, but it does not restrict the search page to superusers.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer source search that any player could use to read core files.
+
 ## What it does
 - **Grotto**: "Code Search" under "LotGD Utils" (if `block` is on, it hides PQ LotGD Utils' duplicate code-search link).
 - **Search form**: a case-insensitive string, an optional second string to narrow results, "only active modules", and "include core files". Results list matching files in four tables (core/module files containing both strings or only the first), with installed/active status for modules. Stats show directories and files read.

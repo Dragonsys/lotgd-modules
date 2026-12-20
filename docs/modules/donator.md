@@ -7,6 +7,9 @@
 ## Summary
 An unfinished Polish module that sells a timed "Donator" status in the Hunter's Lodge for donation points, giving a title. The benefits text is a placeholder and the expiry is still set to a 3-minute test value.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished Polish module.
+
 ## What it does
 - Hunter's Lodge: "Status Donatora (5000 Pkt)" for players without the status.
 - Opening that page buys the status immediately (no confirmation) if the player has at least `price` unspent donation points: points are spent, `isdonator` and `since` are set, and the title "DETonator" (coloured) is added with `add_title()`. Otherwise "Nie stac cie!" (you can't afford it).

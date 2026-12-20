@@ -7,6 +7,9 @@
 ## Summary
 A one-time migration tool for upgrading the Doppleganger module from a version before 5.0 to 5.x, which packs most per-player prefs into one serialized `allprefs` value. Uninstall it after use.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 Follow the steps in `modules/doppleganger/readme.txt`:
 1. Install and activate the converter while the **old** doppleganger module is still installed. Install copies every account's old doppleganger prefs (encounter, last opponent, copied name/armour/weapon/sex, three phrases and approval states) into this module's packed `allprefs` pref, and copies `dopplename`, `user_stat`, `super` and all settings.

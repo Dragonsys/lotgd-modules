@@ -7,6 +7,9 @@
 ## Summary
 On some days a magic deck of cards appears in the forest and lets the player draw a random inventory item, with weighted Common/Uncommon/Rare item categories. The author line says it was AI-generated, and as shipped the draw itself fails on a normal install (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - **New day:** with `daily_chance`% (default 25) the deck is available to the player that day; the draw counter and offer flag are reset.
 - **Forest:** on each forest page (when no other special event is running) where the deck is available, there is a `forest_chance`% (default 20) roll; once it succeeds an "Investigate the Deck" link appears and stays until used. It is a nav link, not a real forest event.

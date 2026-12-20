@@ -7,6 +7,9 @@
 ## Summary
 A read-only JSON API that tells outside tools (for example Discord bots) which mounts and Ninja Merchant items are available today. Each player can create a personal API token in their preferences. It is written for the NB-Core 2.x core (Doctrine DBAL) and will not run on a DragonPrime 1.1.x core.
 
+## Resurrection compatibility
+**Not planned for conversion.** It was written for another core and needs Ninja Merchant items.
+
 ## What it does
 - **Preferences:** logged-in players get "Manage API token" under "Availability API" on the preferences page. The page explains the API, lists the endpoint URLs and shows curl examples, and offers Generate, Rotate and Revoke buttons (POST forms with a session-bound CSRF token).
   - Generate/Rotate create a random 256-bit URL-safe token, show it once, and store only its SHA-256 hash in the player's hidden `api_token_hash` pref. Revoke clears it.

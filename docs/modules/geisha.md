@@ -7,6 +7,9 @@
 ## Summary
 One-screen forest event: the player chases off a bandit and receives a gold reward. No choices or risk.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Forest special event (chance 100).
 - The player rescues a Geisha from a Forest Bandit (who escapes) and is given a random amount of gold between level x `mingold` and level x `maxgold`. Logged in the debug log.

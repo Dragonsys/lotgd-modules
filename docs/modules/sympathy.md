@@ -7,6 +7,9 @@
 ## Summary
 A joke shop in the Shinobi Legends village Konohagakure where a shopkeeper sells the player "sympathy" once a day for gold, with a small chance of a gem or a charm point.
 
+## Resurrection compatibility
+**Not planned for conversion.** A joke shop.
+
 ## What it does
 - Adds "<name>'s Sympathy Shop" to the market section of the village nav, only in the village named **Konohagakure**.
 - The shop costs 10 × level gold, once per real calendar day. Without enough gold the option is shown greyed out; if already used today she asks you to come back tomorrow.

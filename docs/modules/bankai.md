@@ -7,6 +7,9 @@
 ## Summary
 A one-time flavour forest event: a Bleach-style swordsman shouts the player's name and "Ban Kai!", and the player wakes up thinking it was a dream. Almost no game effect.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time shout with almost no effect.
+
 ## What it does
 - Forest event with chance 10, once per character (never again after the player has seen the swordsman).
 - Choices:

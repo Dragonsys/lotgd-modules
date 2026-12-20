@@ -6,6 +6,9 @@
 ## Summary
 A one-off giveaway: every player gets 2 gems once, on their next new day. Written for a November 2004 Child's Play charity thank-you.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-off giveaway written for one other server.
+
 ## What it does
 On a player's first new day after the module is active, they receive 2 gems and a boxed message thanking players for Child's Play donations made "during November". The player is then flagged and never receives the bonus again.
 

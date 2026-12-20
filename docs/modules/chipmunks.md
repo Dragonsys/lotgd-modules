@@ -7,6 +7,9 @@
 ## Summary
 A one-screen joke event in which a chipmunk steals a small amount of gold from the player. The closing text ("Lirpa Loof", April Fool backwards) suggests it was meant to be switched on for April 1st.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+
 ## What it does
 - Random event in the forest and in the village (event weight 100 each, no conditions).
 - If the player carries gold, a chipmunk takes `min(rand(94–104), rand(1–gold on hand))` gold, so at most 104 gold. The amount is added to the player's `goldstolen` pref.

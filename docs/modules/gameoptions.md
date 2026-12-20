@@ -7,6 +7,9 @@
 ## Summary
 A storage module for the German dragonprime_lotgd.de server's core edits: it only defines player preferences those edits read and restores a saved chat input. On a stock 1.1.x core it does nothing useful.
 
+## Resurrection compatibility
+**Not planned for conversion.** It stores preferences that another server's core edits read.
+
 ## What it does
 - Adds preferences (German labels) for a mail display layout and the colour picker style, which the original server's modified core read.
 - On the `modifypreviewfield` hook (a core edit, not in stock 1.1.x) it fills a chat/preview input field with a value saved in `lastpostvalues` and then clears it, so text survives a page reload.

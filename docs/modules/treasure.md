@@ -7,6 +7,9 @@
 ## Summary
 Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - Forest event (weight 1). The player can **Climb the Cliff** or **Keep Going**.
 - Climbing takes `steps` steps (default 3). The first step always succeeds; each later step has a 1 in 5 chance to fall, which ends the event (see Notes on damage).

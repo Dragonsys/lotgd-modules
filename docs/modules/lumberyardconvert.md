@@ -7,6 +7,9 @@
 ## Summary
 A one-time migration tool for upgrading the Lumber Yard from a pre-5.0 version (separate prefs) to 5.x (a single serialized `allprefs` pref). Only needed on servers that ran an old Lumber Yard; uninstall it afterwards.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+
 ## What it does
 - **On install:** for every account it reads the old `lumberyard` prefs `firstl`, `usedlts`, `phase`, `squares`, `squareshof`, `ccspiel`, `fruitname` and `fruitid` into its own serialized `allprefs` pref, and copies the old module's settings into its own. It then prints instructions to uninstall the old module, install the new one, and run the conversion.
 - **Grotto:** adds "Convert Lumberyard" under "Converters" on the superuser page. Running it copies each account's `allprefs` and the saved settings into the new `lumberyard`, then says the converter can be uninstalled.

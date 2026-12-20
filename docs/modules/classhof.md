@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Class HoF" page to the Hall of Fame listing the highest-ranked players of each class specialty. Specialty modules supply the data; in this repo only `specialtydrunkenmaster` does.
 
+## Resurrection compatibility
+**Not planned for conversion.** The converted `addahof` already does this and ranks any numeric preference.
+
 ## What it does
 - Hall of Fame: "Class HoF" nav under "Warrior Rankings".
 - The Class HoF page lists a nav for each specialty that registers via the `classhof` hook, or says no modules offer one.

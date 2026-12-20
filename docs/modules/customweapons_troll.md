@@ -7,6 +7,9 @@
 ## Summary
 Gives Troll characters their own list of weapon names (sticks, clubs, flails, morningstars) and keeps them out of the normal weapon shop except in the Dwarf city.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its Troll weapon names were written for one other server.
+
 ## What it does
 - Whenever a weapon is named through the core `modify-weapon` hook (weapon shop listings, etc.), a Troll's weapon of damage N gets the Nth name from the `weapons` list. If the list is too short, the last name is used.
 - In the village, Trolls lose the weapon shop link (`weapons.php`) unless they are in the racedwarf module's city (`villagename` setting of `racedwarf`).

@@ -7,6 +7,9 @@
 ## Summary
 Lets a volcano or tornado strike one of the villages, either started by an admin or at random. While it lasts, the village is replaced by a disaster page where players can spend turns helping to rebuild, and they are paid gold and gems when the disaster ends.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+
 ## What it does
 - **Starting a disaster**
   - Manually: players with the `disasterm` pref (set automatically for the admin who installs the module) get a "Disaster!" nav in the village and in the Grotto. There they pick the town, disaster type, max helping turns per day, gold and gems paid per turn.

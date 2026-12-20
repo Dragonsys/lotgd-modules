@@ -7,6 +7,9 @@
 ## Summary
 Replaces the User Editor's "last page hit" link with one that opens the player's last rendered page in a new window, with iframes and focus scripts disabled. Has no permission check; see Notes.
 
+## Resurrection compatibility
+**Not planned for conversion.** The user editor already has a last-page view.
+
 ## What it does
 - On the User Editor (any op except search), hides the core `user.php?op=lasthit` nav and adds "View last page hit" under Operations, opening in a new window.
 - The module page prints the stored HTML of the player's last page from `accounts_output`, with `<iframe src=` neutralised and `.focus();` replaced by `.blur();`.

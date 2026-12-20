@@ -7,6 +7,9 @@
 ## Summary
 Caps the number of messages a player's mailbox can hold. Mail to a full inbox is refused, and the owner is warned when the inbox is nearly or completely full.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core already has an inbox limit and mail expiry.
+
 ## What it does
 - **Sending** (`mail.php?op=send`): counts all mail (read and unread) of the recipient, looked up by the posted login name. If the count is at or above `maxmails` (default 200), the sender sees "This user cannot receive any more mail…" with a link back to the inbox, and the page ends, so the mail is not sent. Superusers bypass the limit when `su_sent` is on (default) and are told their mail went through anyway.
 - **Inbox view** (no `op`): if the player's own mail count reaches 90% of the limit, a warning shows how many more mails can arrive; at or over the limit, it says how many must be deleted first.

@@ -7,6 +7,9 @@
 ## Summary
 A small core module that keeps a per-player pool of "activity turns" for other modules to spend. On its own it does nothing visible.
 
+## Resurrection compatibility
+**Not planned for conversion.** A framework or shell module whose users are not converted, so it does nothing alone.
+
 ## What it does
 - Stores the `activity` pref and refills it to `daily` (default 20) each day.
 - With `systemnewday` on (default), the refill happens in the `newday-runonce` hook; otherwise it happens on each player's new day.

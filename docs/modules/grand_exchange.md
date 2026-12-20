@@ -7,6 +7,9 @@
 ## Summary
 A player-to-player marketplace in the village where players post buy offers (gold/gems held in escrow) and sell offers (items removed from inventory and held) for items of the `inventory` module, and other players fill them. Well structured, with transactions and escrow, but it is written for a modernised core (`Lotgd\Http`, `Lotgd\MySQL\Database`, `Lotgd\Nav`, Doctrine) and will not load on stock 1.1.x.
 
+## Resurrection compatibility
+**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+
 ## What it does
 - Adds "Grand Exchange" to the village Market nav section.
 - **Overview:** two boards, active sell offers and active buy offers, with item image (if found), price per item in gold/gems, remaining/total quantity, owner and date. Players can buy from a sell offer or fill a buy offer with a quantity field.

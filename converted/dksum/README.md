@@ -31,7 +31,7 @@ text, the word used for the kills (banners, skulls, teeth...) and its colour are
 - Version 2.0.1 sets the download link to this module's zip on GitHub (<https://github.com/Dragonsys/lotgd-modules/raw/master/converted/dksum/dksum.zip>). Nothing else changed from the tested 2.0.
 - Added the entry guard and removed the closing `?>`.
 - The colour setting is now a choice of the code letters themselves (for example `3`, not a backtick and the letter),
-  so the choice list holds plain letters (as the converted `timeindex` does). A value saved by the original still works.
+  so the choice list holds plain letters. A value saved by the original still works.
 - **Bug fix:** "Bright Cyan" had the same code as "Dark Cyan" (`3`); it is now the bright cyan code `#`.
 - The total is cast to a whole number (an empty accounts table gave `NULL` to `number_format()`, a PHP 8.1
   deprecation) and the accounts table name goes through `db_prefix()`.

@@ -7,6 +7,9 @@
 ## Summary
 A small flavour shop in the village ("senseless mod" per its own description): players can rob it once a day for a few gold at the cost of the same amount of charm, or donate gold to gain charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A self-described senseless shop.
+
 ## What it does
 - **Soup Kitchen** link in the tavern section of `storeloc`.
 - **Rob the Place** (once per day): gain `minch`-`maxch` gold (default 1-3) and lose the same amount of charm; adds a news line naming the player and race.

@@ -7,6 +7,9 @@
 ## Summary
 A small AJAX "chat room" that opens in a popup window from the character stats panel. Players buy a mirror at the Gypsy Seer's tent (or everyone gets one), and clans can optionally buy a private clan mirror. Messages are not kept; it is a live, polling chat with no history.
 
+## Resurrection compatibility
+**Not planned for conversion.** The core chat areas already cover it.
+
 ## What it does
 - **Buying a mirror:** if `MirrorBuy` is on, the Gypsy Seer's tent shows "Ask about Funny Mirror" to players who don't own one. Buying costs `GoldCost` gold (default 1800). If `MirrorBuy` is off, every player has a mirror. Superusers with comment-editing rights also have one when `suHave` is on.
 - **Using it:** mirror owners get a "Search your Mirror..." link under "Extra Info" in their character stats. It opens a popup with a text box. Typed lines are sent by JavaScript to `op=comms`, and the window polls `op=buffer` every `seconds` seconds (default 1) for new lines. Lines starting with `:`, `::` or `/me` are shown as emotes. After 150 polls with no keystroke the window pauses with a "Click Here" to reconnect.

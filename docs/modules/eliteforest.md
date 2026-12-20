@@ -7,6 +7,9 @@
 ## Summary
 A separate high-level forest ("Elite Forest Arena") with a daily fight limit, built as a copy of core `forest.php`. As shipped it offers two boss fights against the Kyuubi (Nine-Tailed Fox) and logs every result to a table.
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 - An "Elite Forest Arena" link is added under "Nearby Forest" wherever the `eliteforest` hook is fired (in this repo only by `hokagevillage`).
 - Entry requires level 15 or at least 40 dragon kills; otherwise thorns block the way.

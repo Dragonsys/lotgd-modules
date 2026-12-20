@@ -7,6 +7,9 @@
 ## Summary
 A test helper for the Navigation Demon module: gives staff a page with no navigation links so they can see the demon's recovery link appear.
 
+## Resurrection compatibility
+**Not planned for conversion.** A developer test page.
+
 ## What it does
 - Players with SU_EDIT_USERS see "Test out the Navigation Demon" in the village.
 - The page has a header and footer only, no navs, so `navigationdemon` shows its "Summon the Navigation Demon!" link.

@@ -7,6 +7,9 @@
 ## Summary
 Shows the current real-world date ("Today is: Monday the 1st of January, 2007") on the login page.
 
+## Resurrection compatibility
+**Not planned for conversion.** A single line of text on the login page.
+
 ## What it does
 - Prints the server date in large text on the index (home) page, either above the login form or below the template selector (centered), in a selectable colour.
 

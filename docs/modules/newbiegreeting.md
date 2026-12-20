@@ -7,6 +7,9 @@
 ## Summary
 Shows a one-time Shinobi Legends welcome page to brand-new characters before their first new day and gives them a starter pack of items.
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is a Shinobi Legends welcome page with starter items.
+
 ## What it does
 - On the first new day of a character with 0 dragon kills that has not seen it yet, it shows a full page, "Welcome new shinobis!". The page has a long introduction to the Naruto-themed setting (villages, ranks, Orochimaru, shops, healing, role-play, rules) and lists the server's turns per day, game-day length, PvP fights per day, start gold and the new-account expiry.
 - Gives the items `Kunai` ×2, `Apple`, `Explosive Tag` and `Shuriken` ×2 (by name, via the inventory module), then shows a link to continue to `newday.php`.

@@ -7,6 +7,9 @@
 ## Summary
 Lets players spend donation points in the Hunter's Lodge on an Ostrich Egg mount from Garland's Stables. Several parts are unfinished copy-paste (quest hut purchase does nothing).
 
+## Resurrection compatibility
+**Not started.** Would need a complete rewrite: it is an unfinished copy-paste whose link does nothing.
+
 ## What it does
 - **Lodge** nav "Ostrich Egg (N points" (missing closing bracket) where N = `cost` (default 1000).
 - Confirm page: if the player has enough unspent donation points and at least one gem, the player's mount is replaced with the "Egg" mount (by `eggid`), its mount buff is applied, `eggage` is set to a random 1-10, and `cost` points are spent. The gem is required but not taken. An existing mount is replaced without refund.

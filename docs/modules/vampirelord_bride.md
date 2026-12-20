@@ -7,6 +7,9 @@
 ## Summary
 A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names).
 
+## Resurrection compatibility
+**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+
 ## What it does
 Forest event (weight 50). Images from the module folder are shown if the `addimages` module is active and the player has its `user_addimages` pref on.
 - **Eat the cake** – the bride appears angry and attacks (fight with difficulty factor 3).
