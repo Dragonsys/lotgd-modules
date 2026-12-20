@@ -8,7 +8,7 @@
 Intended to let players spend Lodge points on extra daily travels between cities. As written it does not actually give any extra travel.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+**Not planned for conversion.** It never gives the extra travels it sells (see "What it does" below). `extratravels` does the same job and works, so only `extratravels` is kept (it is Not Started: it needs a rewrite to work with Villages).
 
 ## What it does
 - Adds "Extra travel (N points)" to the Hunter's Lodge. After confirming, `cost` points (default 10) are deducted and the player's `bought` count goes up by 1.
