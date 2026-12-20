@@ -7,6 +7,9 @@
 ## Summary
 A base "mana" resource for other skill/spell modules to use. On its own it only shows a mana stat, refills it daily and slowly raises the maximum; nothing in this module spends mana.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shell module whose add-ons are not converted, so it does nothing alone.
+
 ## What it does
 - **Character stats:** adds a line under "Vital Info" named after the `mananame` setting, showing current/maximum mana.
 - **New day:** current mana is refilled to maximum.

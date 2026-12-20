@@ -7,6 +7,9 @@
 ## Summary
 Puts a "Petition Viewer" link on every page for staff with petition rights, so they can jump to petitions without going through the Grotto.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already puts a Petition link on every page.
+
 ## What it does
 - On every page except the Grotto and the petition viewer, staff with the `SU_EDIT_PETITIONS` flag get a "Superuser > Petition Viewer" nav.
 - Each staff member can turn it off in their preferences ("Show petition link?"); the preference is only offered to users with petition rights.

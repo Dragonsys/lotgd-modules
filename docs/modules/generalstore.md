@@ -7,6 +7,9 @@
 ## Summary
 An empty village shop framework. On its own it shows only a name and description; item modules (for example `backpack` and `longbeach` in this repo) hook into it to add their buy/sell links.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shell module whose add-ons are not converted, so it does nothing alone.
+
 ## What it does
 - Adds **The General Store** to the market nav of the village `storelocation`.
 - The store page shows the store name and the admin-written description, a "Return to Village" link, and empty "Buy Items" / "Sell Items" nav headings, then fires the `generalstore` hook so other modules can add items.

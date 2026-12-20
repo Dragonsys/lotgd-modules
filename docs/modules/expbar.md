@@ -6,6 +6,9 @@
 ## Summary
 Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's character panel already has hitpoint and experience bars.
+
 ## What it does
 - In the stats sidebar ("Personal Info" > "Experience"), shows any combination of:
   - the current experience number (`showexpnumber`);

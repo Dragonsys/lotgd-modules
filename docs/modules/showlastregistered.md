@@ -7,6 +7,9 @@
 ## Summary
 A grotto page listing the 30 most recently registered accounts with their last IP and unique ID, to help moderators spot multi-accounts and spam sign-ups.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's account list already shows each account's last IP and browser ID.
+
 ## What it does
 - **Grotto**: staff with comment-editing or petition-editing rights get "Show Last Registered Players" under Mechanics.
 - The page shows a table of the 30 newest accounts: name, registration date, last IP and last unique ID (cookie). Megausers also get an "Edit" link to the user editor for each row. A "Refresh" nav reloads it.

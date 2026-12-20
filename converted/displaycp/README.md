@@ -53,8 +53,8 @@ the same section and label is one row; rows under different labels or sections a
 - Every `get_module_pref()`/`get_module_setting()` call names this module, because the hook calls another module's hook first.
 
 ## Limits on Resurrection
-- **specdisplay and charmdisplay** (both on a Resurrection game) show the Specialty and Charm rows under the same
-  labels, so the rows are shared, not doubled; **goldbank** appends the bank balance in brackets to the Gold tile, and
+- **charmdisplay** (on a Resurrection game) shows the Charm row under the same label, so the row is shared, not
+  doubled; **goldbank** appends the bank balance in brackets to the Gold tile, and
   this module's own Gold in Bank row shows it separately (both can be on); **drnknsbar** shows a text "Drunkeness" row
   under Personal Info and this module's bar a "Drunkeness" row under Extra Info (both can be on).
 - The drunkenness reads the `drinks` module's preference; without that module the bar always reads "Sober".

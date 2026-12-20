@@ -7,6 +7,9 @@
 ## Summary
 A superuser tool to run character expiration by hand: every account not logged in for a chosen number of days is passed to the core character cleanup.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already deletes expired accounts in its daily maintenance.
+
 ## What it does
 - Grotto: "Character Cleanup" under Actions, for megausers (`SU_MEGAUSER`) only.
 - A form asks for "Days since laston" (default 60) and asks for confirmation. On submit, every account with `laston` older than that and without the `NO_ACCOUNT_EXPIRATION` flag is passed to `char_cleanup($acctid, CHAR_DELETE_AUTO)`.

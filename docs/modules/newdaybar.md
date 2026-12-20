@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Next day" countdown to the Personal Info stat panel, as text, as a small progress bar, or both.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already shows the time to the next new day in the page footer.
+
 ## What it does
 - Shows the time until the next game day as "Hh MMm SSs" and/or a 70px bar showing how much of the current game day remains. If both are off it shows "hidden".
 

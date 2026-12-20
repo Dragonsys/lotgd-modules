@@ -8,7 +8,7 @@
 A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. As written, the event weights are wrong and the quest cannot start or finish (see Notes).
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs the quest system (`questbasics`), which is not converted.
+**Not planned for conversion.** Needs the quest system (`questbasics`), which is not in this archive and could not be found.
 
 ## What it does
 Intended flow (quest stations):

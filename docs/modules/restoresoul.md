@@ -7,6 +7,9 @@
 ## Summary
 Adds a graveyard link that lets a dead player pay favor to Ramius to restore their soul points to full.
 
+## Resurrection compatibility
+**Not planned for conversion.** The Mausoleum already restores souls for favor.
+
 ## What it does
 - On the graveyard main page (not during a fight), if soul points are below maximum, a "Restore Your Soul (N favor)" link appears under Ramius.
 - Maximum soul points are `level * 5 + 50`. The cost is `round(10 * missing / max)` favor, so at most 10 favor.
