@@ -1,6 +1,6 @@
 # Specialty - Druide
 
-`modules/specialtydruid.php` · **Category:** Specialties · **Version:** 0.95 · **Author:** Michael Jandke
+`classic-lotgd/specialtydruid.php` · **Category:** Specialties · **Version:** 0.95 · **Author:** Michael Jandke
 **Requires:** fertigkeiten 1.0, alignment 1.13
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

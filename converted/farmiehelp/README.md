@@ -40,5 +40,5 @@ by a set percentage (10% each by default). It works in training fights, and in P
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/farmiehelp.php`](../../modules/farmiehelp.php),
+The unconverted module and its documentation: [`classic-lotgd/farmiehelp.php`](../../classic-lotgd/farmiehelp.php),
 [`docs/modules/farmiehelp.md`](../../docs/modules/farmiehelp.md).

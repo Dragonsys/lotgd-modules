@@ -1,6 +1,6 @@
 # Liver Cirrhosis
 
-`modules/cirrhosis.php` · **Category:** General · **Version:** 1.12 · **Author:** SexyCook
+`classic-lotgd/cirrhosis.php` · **Category:** General · **Version:** 1.12 · **Author:** SexyCook
 **Requires:** drinks 1.1
 **Source:** cirrhosis.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Staff MotD/To-Do List
 
-`modules/gmotd.php` · **Category:** Administrative · **Version:** 0.21 · **Author:** Chris Vorndran
+`classic-lotgd/gmotd.php` · **Category:** Administrative · **Version:** 0.21 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** gmotd0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # PdV - Missionar
 
-`modules/pdvmissionar.php` · **Category:** Der Platz der Voelker · **Version:** 1.2 · **Author:** Oliver Wellinghoff
+`classic-lotgd/pdvmissionar.php` · **Category:** Der Platz der Voelker · **Version:** 1.2 · **Author:** Oliver Wellinghoff
 **Requires:** wettkampf (Platz der Voelker), racevanthira
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

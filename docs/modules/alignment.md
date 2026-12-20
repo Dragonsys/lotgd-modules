@@ -1,6 +1,6 @@
 # Alignment Core
 
-`modules/alignment.php` · **Category:** Stat Display · **Version:** 1.82 · **Author:** Chris Vorndran (original script by WebPixie)
+`classic-lotgd/alignment.php` · **Category:** Stat Display · **Version:** 1.82 · **Author:** Chris Vorndran (original script by WebPixie)
 **Requires:** None
 **Source:** alignment.zip from dragonprime-reborn.ca
 

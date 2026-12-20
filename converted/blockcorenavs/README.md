@@ -43,5 +43,5 @@ exactly those addresses are left out of the nav menu.
 - Test in a live game: set `block` to `lodge.php`, open the village; the Hunter's Lodge link is gone.
 
 ## Original
-The unconverted module and its documentation: [`modules/blockCoreNavs.php`](../../modules/blockCoreNavs.php),
+The unconverted module and its documentation: [`classic-lotgd/blockCoreNavs.php`](../../classic-lotgd/blockCoreNavs.php),
 [`docs/modules/blockcorenavs.md`](../../docs/modules/blockcorenavs.md).

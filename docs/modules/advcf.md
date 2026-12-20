@@ -1,6 +1,6 @@
 # Advanced Commentary Functions
 
-`modules/advcf.php` · **Category:** Administrative · **Version:** 0.12 · **Author:** Chris Vorndran
+`classic-lotgd/advcf.php` · **Category:** Administrative · **Version:** 0.12 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** advcf.zip from dragonprime-reborn.ca
 

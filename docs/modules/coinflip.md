@@ -1,6 +1,6 @@
 # Coin Flip
 
-`modules/coinflip.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle
+`classic-lotgd/coinflip.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle
 **Requires:** None
 **Source:** coinflip.zip from dragonprime-reborn.ca
 

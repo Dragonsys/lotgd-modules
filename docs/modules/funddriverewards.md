@@ -1,6 +1,6 @@
 # Fund Drive Rewards
 
-`modules/funddriverewards.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/funddriverewards.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** funddrive 1.1
 
 ## Summary

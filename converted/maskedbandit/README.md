@@ -37,5 +37,5 @@ No player preferences.
 - None known. Gold is only taken when the player has more than the amount rolled, so it never goes below 0.
 
 ## Original
-The unconverted module and its documentation: [`modules/maskedbandit.php`](../../modules/maskedbandit.php),
+The unconverted module and its documentation: [`classic-lotgd/maskedbandit.php`](../../classic-lotgd/maskedbandit.php),
 [`docs/modules/maskedbandit.md`](../../docs/modules/maskedbandit.md).

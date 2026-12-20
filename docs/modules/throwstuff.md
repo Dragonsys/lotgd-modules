@@ -1,6 +1,6 @@
 # Throw Produce
 
-`modules/throwstuff.php` · **Category:** Village · **Version:** 1.1 · **Author:** Eth
+`classic-lotgd/throwstuff.php` · **Category:** Village · **Version:** 1.1 · **Author:** Eth
 **Requires:** stocks (Village Stocks, core)
 **Source:** throwstuff.zip from dragonprime-reborn.ca
 

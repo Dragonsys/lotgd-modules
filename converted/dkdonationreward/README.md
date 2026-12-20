@@ -43,5 +43,5 @@ multiple of `dks` (default every 10th kill), `numpoints` (default 100) is added 
 - With an empty `message`, blank lines are still printed (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/dkdonationreward.php`](../../modules/dkdonationreward.php),
+The unconverted module and its documentation: [`classic-lotgd/dkdonationreward.php`](../../classic-lotgd/dkdonationreward.php),
 [`docs/modules/dkdonationreward.md`](../../docs/modules/dkdonationreward.md).

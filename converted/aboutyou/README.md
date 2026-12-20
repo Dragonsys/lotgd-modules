@@ -38,5 +38,5 @@ header and text (colour codes allowed) with a "Login Page" link back. Logged-out
 None known. The pages change nothing, so they need no POST form.
 
 ## Original
-The unconverted module and its documentation: [`modules/aboutyou.php`](../../modules/aboutyou.php),
+The unconverted module and its documentation: [`classic-lotgd/aboutyou.php`](../../classic-lotgd/aboutyou.php),
 [`docs/modules/aboutyou.md`](../../docs/modules/aboutyou.md).

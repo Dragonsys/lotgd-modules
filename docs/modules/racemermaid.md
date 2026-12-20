@@ -1,6 +1,6 @@
 # Race - Mermaid
 
-`modules/racemermaid.php` · **Category:** Races · **Version:** 1.1 · **Author:** Adam Churchill
+`classic-lotgd/racemermaid.php` · **Category:** Races · **Version:** 1.1 · **Author:** Adam Churchill
 **Requires:** None (the village needs `cities`; see Notes about `racehuman`)
 **Source:** Races__racemermaid1.1.zip from dragonprime-reborn.ca
 

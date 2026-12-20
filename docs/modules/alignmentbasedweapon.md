@@ -1,6 +1,6 @@
 # Weapons based on alignment
 
-`modules/alignmentbasedweapon.php` · **Category:** Forest Specials · **Version:** not set · **Author:** Christian Rutsch for shinobilegends.com
+`classic-lotgd/alignmentbasedweapon.php` · **Category:** Forest Specials · **Version:** not set · **Author:** Christian Rutsch for shinobilegends.com
 **Requires:** None declared (needs the Shinobi Legends `alignment` module and its `modules/alignment/func.php`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

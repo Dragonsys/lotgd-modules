@@ -1,6 +1,6 @@
 # Garland's Stables
 
-`modules/garlandstable.php` · **Category:** PQcomp · **Version:** 2.12 · **Author:** Lonny Luberts
+`classic-lotgd/garlandstable.php` · **Category:** PQcomp · **Version:** 2.12 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** garlandstable98.zip from dragonprime-reborn.ca
 

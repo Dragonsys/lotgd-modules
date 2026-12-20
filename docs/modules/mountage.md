@@ -1,6 +1,6 @@
 # Mount Age
 
-`modules/mountage.php` · **Category:** General · **Version:** 1.06 · **Author:** Enhas
+`classic-lotgd/mountage.php` · **Category:** General · **Version:** 1.06 · **Author:** Enhas
 **Requires:** None (optional: prizemount)
 **Source:** mountage.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Riddling Gnome (Evil Riddles)
 
-`modules/Evilriddles.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Joe Naylor Edited by Zachary Bridges
+`classic-lotgd/Evilriddles.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Joe Naylor Edited by Zachary Bridges
 **Requires:** None
 **Source:** TR.zip from dragonprime-reborn.ca
 

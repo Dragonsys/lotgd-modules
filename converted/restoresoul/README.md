@@ -50,5 +50,5 @@ None.
   page is a second way to the same thing.
 
 ## Original
-The unconverted module and its documentation: [`modules/restoresoul.php`](../../modules/restoresoul.php),
+The unconverted module and its documentation: [`classic-lotgd/restoresoul.php`](../../classic-lotgd/restoresoul.php),
 [`docs/modules/restoresoul.md`](../../docs/modules/restoresoul.md).

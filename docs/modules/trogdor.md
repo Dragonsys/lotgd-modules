@@ -1,6 +1,6 @@
 # Trogdor the Burninator
 
-`modules/trogdor.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/trogdor.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** trogdor.zip from dragonprime-reborn.ca
 

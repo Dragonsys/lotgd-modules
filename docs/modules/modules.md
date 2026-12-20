@@ -1,6 +1,6 @@
 # Show Modules link on Home page
 
-`modules/modules.php` · **Category:** General · **Version:** 1.0.1 · **Author:** Kickme
+`classic-lotgd/modules.php` · **Category:** General · **Version:** 1.0.1 · **Author:** Kickme
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

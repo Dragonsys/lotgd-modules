@@ -1,6 +1,6 @@
 # Spooky Gold
 
-`modules/spookygold.php` · **Category:** Village Specials · **Version:** 0.7 · **Author:** Dan Norton
+`classic-lotgd/spookygold.php` · **Category:** Village Specials · **Version:** 0.7 · **Author:** Dan Norton
 **Requires:** None
 
 ## Summary

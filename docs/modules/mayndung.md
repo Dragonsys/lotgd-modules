@@ -1,6 +1,6 @@
 # Maynerd's Dungeon
 
-`modules/mayndung.php` · **Category:** Forest Specials · **Version:** 0.3 · **Author:** Alan Thomson
+`classic-lotgd/mayndung.php` · **Category:** Forest Specials · **Version:** 0.3 · **Author:** Alan Thomson
 **Requires:** None
 **Source:** mayndung.zip from dragonprime-reborn.ca
 

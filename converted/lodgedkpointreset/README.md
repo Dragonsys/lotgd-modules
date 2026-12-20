@@ -53,5 +53,5 @@ The original's `pointsdesc` hook was commented out and stays unregistered, so th
 code for it is kept). Points spent on something other than hitpoints, attack, defense or forest fights are kept.
 
 ## Original
-The unconverted module and its documentation: [`modules/lodgedkpointreset.php`](../../modules/lodgedkpointreset.php),
+The unconverted module and its documentation: [`classic-lotgd/lodgedkpointreset.php`](../../classic-lotgd/lodgedkpointreset.php),
 [`docs/modules/lodgedkpointreset.md`](../../docs/modules/lodgedkpointreset.md).

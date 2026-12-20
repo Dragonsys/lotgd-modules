@@ -1,6 +1,6 @@
 # PQ LotGD Utils
 
-`modules/lotgdutil.php` · **Category:** Administrative · **Version:** 1.47 · **Author:** Lonny Luberts; SU Priv and Dev Test by Kevin Hatfield - Arune; Letter Opener by Sixf00t4
+`classic-lotgd/lotgdutil.php` · **Category:** Administrative · **Version:** 1.47 · **Author:** Lonny Luberts; SU Priv and Dev Test by Kevin Hatfield - Arune; Letter Opener by Sixf00t4
 **Requires:** None
 **Source:** lotgdutil0.zip from dragonprime-reborn.ca
 

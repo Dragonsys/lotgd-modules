@@ -37,5 +37,5 @@ maximum; a player already at full health loses a forest fight instead.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestheal.php`](../../modules/forestheal.php),
+The unconverted module and its documentation: [`classic-lotgd/forestheal.php`](../../classic-lotgd/forestheal.php),
 [`docs/modules/forestheal.md`](../../docs/modules/forestheal.md).

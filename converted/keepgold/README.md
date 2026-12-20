@@ -48,5 +48,5 @@ clears them. Both options are off by default, so nothing is kept until an admin 
   off), replacing any starting gold the game or another module set before it.
 
 ## Original
-The unconverted module and its documentation: [`modules/keepgold.php`](../../modules/keepgold.php),
+The unconverted module and its documentation: [`classic-lotgd/keepgold.php`](../../classic-lotgd/keepgold.php),
 [`docs/modules/keepgold.md`](../../docs/modules/keepgold.md).

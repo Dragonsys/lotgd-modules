@@ -1,6 +1,6 @@
 # Module Builder
 
-`modules/modulebuilder.php` · **Category:** PQ · **Version:** 0.57 · **Author:** Lonny Luberts
+`classic-lotgd/modulebuilder.php` · **Category:** PQ · **Version:** 0.57 · **Author:** Lonny Luberts
 **Requires:** None (generated code targets other modules such as library, questpack, cities)
 **Source:** modulebuilder.zip from dragonprime-reborn.ca
 

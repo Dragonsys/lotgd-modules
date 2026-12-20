@@ -41,5 +41,5 @@ On Thanksgiving (default November 24, configurable) the game words are swapped f
 - `kill` is replaced as plain text, so words such as "skill" change as well, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_thanksgiving.php`](../../modules/holiday_thanksgiving.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_thanksgiving.php`](../../classic-lotgd/holiday_thanksgiving.php),
 [`docs/modules/holiday_thanksgiving.md`](../../docs/modules/holiday_thanksgiving.md).

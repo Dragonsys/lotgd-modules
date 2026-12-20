@@ -35,5 +35,5 @@ None.
   which Resurrection does not have. It is harmless.
 
 ## Original
-The unconverted module and its documentation: [`modules/bobcat.php`](../../modules/bobcat.php),
+The unconverted module and its documentation: [`classic-lotgd/bobcat.php`](../../classic-lotgd/bobcat.php),
 [`docs/modules/bobcat.md`](../../docs/modules/bobcat.md).

@@ -1,6 +1,6 @@
 # Battlepics
 
-`modules/battlepics.php` · **Category:** General · **Version:** 1.1 · **Author:** Melisande, mod. by Dorian and eph
+`classic-lotgd/battlepics.php` · **Category:** General · **Version:** 1.1 · **Author:** Melisande, mod. by Dorian and eph
 **Requires:** None
 **Source:** battlepics0.zip from dragonprime-reborn.ca
 

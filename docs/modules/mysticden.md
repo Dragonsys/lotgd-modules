@@ -1,6 +1,6 @@
 # The Mystic's Den
 
-`modules/mysticden.php` · **Category:** General · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/mysticden.php` · **Category:** General · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** None (designed around `specialtymysticpower`; also touches `darkden` and `thiefden` if active)
 **Source:** mysticden.zip from dragonprime-reborn.ca
 

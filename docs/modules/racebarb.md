@@ -1,6 +1,6 @@
 # Race - Barbarian
 
-`modules/racebarb.php` · **Category:** Races · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/racebarb.php` · **Category:** Races · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None (village needs `cities`; the bar needs `drinks`)
 **Source:** Races__racebarb.zip from dragonprime-reborn.ca
 

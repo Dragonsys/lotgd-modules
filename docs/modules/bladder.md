@@ -1,6 +1,6 @@
 # Bladder
 
-`modules/bladder.php` · **Category:** PQcomp · **Version:** 2.01 · **Author:** Lonny Luberts
+`classic-lotgd/bladder.php` · **Category:** PQcomp · **Version:** 2.01 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** bladder98.zip from dragonprime-reborn.ca
 

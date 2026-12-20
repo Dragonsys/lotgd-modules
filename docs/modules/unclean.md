@@ -1,6 +1,6 @@
 # Unclean Commentary Tracker
 
-`modules/unclean.php` · **Category:** Administrative · **Version:** 0.23 · **Author:** dying
+`classic-lotgd/unclean.php` · **Category:** Administrative · **Version:** 0.23 · **Author:** dying
 **Requires:** None
 
 ## Summary

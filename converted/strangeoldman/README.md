@@ -43,5 +43,5 @@ None. No player preferences.
 - Like the original, the first page's charm results happen at once; only the "lost old man" result asks a question.
 
 ## Original
-The unconverted module and its documentation: [`modules/strangeoldman.php`](../../modules/strangeoldman.php),
+The unconverted module and its documentation: [`classic-lotgd/strangeoldman.php`](../../classic-lotgd/strangeoldman.php),
 [`docs/modules/strangeoldman.md`](../../docs/modules/strangeoldman.md).

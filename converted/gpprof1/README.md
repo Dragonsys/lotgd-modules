@@ -57,5 +57,5 @@ waiting to be worn or sold.
 - Crafted armor and weapons are set directly on the player (as the original did); the game's own armor and weapon shops do not know the module's items.
 
 ## Original
-The unconverted module and its documentation: [`modules/gpprof1.php`](../../modules/gpprof1.php),
-[`docs/modules/gpprof1.md`](../../docs/modules/gpprof1.md). The shared files it used are in [`modules/lib/`](../../modules/lib/) (`gphook.php`, `gprun.php`, `gpfunc.php`).
+The unconverted module and its documentation: [`classic-lotgd/gpprof1.php`](../../classic-lotgd/gpprof1.php),
+[`docs/modules/gpprof1.md`](../../docs/modules/gpprof1.md). The shared files it used are in [`classic-lotgd/lib/`](../../classic-lotgd/lib/) (`gphook.php`, `gprun.php`, `gpfunc.php`).

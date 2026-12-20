@@ -1,6 +1,6 @@
 # Wolf Den
 
-`modules/den.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Lord Wolfen (J F LEIGH)
+`classic-lotgd/den.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Lord Wolfen (J F LEIGH)
 **Requires:** None
 **Source:** den.zip from dragonprime-reborn.ca
 

@@ -48,5 +48,5 @@ friend (`meangiant` off), losing only turns.
   backtick in a colour code); kept.
 
 ## Original
-The unconverted module and its documentation: [`modules/gemgiant.php`](../../modules/gemgiant.php),
+The unconverted module and its documentation: [`classic-lotgd/gemgiant.php`](../../classic-lotgd/gemgiant.php),
 [`docs/modules/gemgiant.md`](../../docs/modules/gemgiant.md).

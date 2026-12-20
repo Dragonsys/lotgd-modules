@@ -1,6 +1,6 @@
 # Sichae's Apple Bobbing
 
-`modules/applebob.php` · **Category:** Village · **Version:** 4.1 · **Author:** Chris Vorndran & Shannon Brown
+`classic-lotgd/applebob.php` · **Category:** Village · **Version:** 4.1 · **Author:** Chris Vorndran & Shannon Brown
 **Requires:** None
 
 ## Summary

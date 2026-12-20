@@ -1,6 +1,6 @@
 # Old Man
 
-`modules/oldman.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eric Stevens, Necromancer by Colin Harvie
+`classic-lotgd/oldman.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eric Stevens, Necromancer by Colin Harvie
 **Requires:** None (optional `specialtydarkarts`, `globalhp`)
 
 ## Summary

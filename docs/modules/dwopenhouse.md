@@ -1,6 +1,6 @@
 # Dwelling Open House Policy
 
-`modules/dwopenhouse.php` · **Category:** Dwellings · **Version:** 0.0.4 · **Author:** MarcTheSlayer, idea from Contessa
+`classic-lotgd/dwopenhouse.php` · **Category:** Dwellings · **Version:** 0.0.4 · **Author:** MarcTheSlayer, idea from Contessa
 **Requires:** dwellings 1.0
 **Source:** Dwellings__dwopenhouse_v0.0.4.zip from dragonprime-reborn.ca
 

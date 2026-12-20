@@ -1,6 +1,6 @@
 # Village module switcher
 
-`modules/Vmodswitch.php` · **Category:** Village · **Version:** 1.1.1 · **Author:** Simon Welsh
+`classic-lotgd/Vmodswitch.php` · **Category:** Village · **Version:** 1.1.1 · **Author:** Simon Welsh
 **Requires:** None
 **Source:** Vmodswitch.tar.gz from dragonprime-reborn.ca
 

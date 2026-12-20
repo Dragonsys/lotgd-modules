@@ -1,6 +1,6 @@
 # The Gauntlet
 
-`modules/gauntlet.php` · **Category:** Village · **Version:** 1.1 · **Author:** Red Yates
+`classic-lotgd/gauntlet.php` · **Category:** Village · **Version:** 1.1 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

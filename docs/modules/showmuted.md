@@ -1,6 +1,6 @@
 # Show Muted for Grotto
 
-`modules/showmuted.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/showmuted.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** mutemod 1.0 (Mute Moderation, "Core with Extensions by Oliver Brendel")
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

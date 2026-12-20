@@ -42,5 +42,5 @@ No player preferences.
   author wrote it.
 
 ## Original
-The unconverted module and its documentation: [`modules/gypsycamp.php`](../../modules/gypsycamp.php),
+The unconverted module and its documentation: [`classic-lotgd/gypsycamp.php`](../../classic-lotgd/gypsycamp.php),
 [`docs/modules/gypsycamp.md`](../../docs/modules/gypsycamp.md).

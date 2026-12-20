@@ -1,6 +1,6 @@
 # Dwarven Gem Shop
 
-`modules/dwarvengemshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** modified by eph from Dwarven Hold by Strider
+`classic-lotgd/dwarvengemshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** modified by eph from Dwarven Hold by Strider
 **Requires:** None
 **Source:** dwarvengemshop.zip from dragonprime-reborn.ca
 

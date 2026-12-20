@@ -41,5 +41,5 @@ No player preferences.
   registration is kept because it is harmless; only the forest event runs.
 
 ## Original
-The unconverted module and its documentation: [`modules/findgold2.php`](../../modules/findgold2.php),
+The unconverted module and its documentation: [`classic-lotgd/findgold2.php`](../../classic-lotgd/findgold2.php),
 [`docs/modules/findgold2.md`](../../docs/modules/findgold2.md).

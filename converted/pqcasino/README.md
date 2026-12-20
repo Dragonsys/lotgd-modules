@@ -62,6 +62,6 @@ lobby page so other casino game modules can add links there.
 - No daily play limit, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/pqcasino.php`](../../modules/pqcasino.php),
-[`modules/lib/pqcasino.php`](../../modules/lib/pqcasino.php), [`modules/pqcasino/`](../../modules/pqcasino/),
+The unconverted module and its documentation: [`classic-lotgd/pqcasino.php`](../../classic-lotgd/pqcasino.php),
+[`classic-lotgd/lib/pqcasino.php`](../../classic-lotgd/lib/pqcasino.php), [`classic-lotgd/pqcasino/`](../../classic-lotgd/pqcasino/),
 [`docs/modules/pqcasino.md`](../../docs/modules/pqcasino.md).

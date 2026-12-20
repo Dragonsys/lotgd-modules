@@ -1,6 +1,6 @@
 # Clanleader Secret Room (Chatroom)
 
-`modules/clanleadersecretroom.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/clanleadersecretroom.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

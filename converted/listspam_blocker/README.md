@@ -49,5 +49,5 @@ subnet => add time and access count).
   text of its own.
 
 ## Original
-The unconverted module and its documentation: [`modules/listspam_blocker.php`](../../modules/listspam_blocker.php),
+The unconverted module and its documentation: [`classic-lotgd/listspam_blocker.php`](../../classic-lotgd/listspam_blocker.php),
 [`docs/modules/listspam_blocker.md`](../../docs/modules/listspam_blocker.md).

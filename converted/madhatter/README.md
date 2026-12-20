@@ -93,5 +93,5 @@ choice is simply not offered.
   the event chances back.
 
 ## Original
-The unconverted module and its documentation: [`modules/madhatter.php`](../../modules/madhatter.php),
-[`modules/madhatter/`](../../modules/madhatter/), [`docs/modules/madhatter.md`](../../docs/modules/madhatter.md).
+The unconverted module and its documentation: [`classic-lotgd/madhatter.php`](../../classic-lotgd/madhatter.php),
+[`classic-lotgd/madhatter/`](../../classic-lotgd/madhatter/), [`docs/modules/madhatter.md`](../../docs/modules/madhatter.md).

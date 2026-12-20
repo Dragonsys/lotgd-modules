@@ -1,6 +1,6 @@
 # Kitchen of DOOM
 
-`modules/kitchen.php` · **Category:** Village · **Version:** 1.42 · **Author:** Shannon Brown
+`classic-lotgd/kitchen.php` · **Category:** Village · **Version:** 1.42 · **Author:** Shannon Brown
 **Requires:** None (optionally interacts with `matthias` and the Petra tattoo module via the feather pref)
 
 ## Summary

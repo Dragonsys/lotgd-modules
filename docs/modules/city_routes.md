@@ -1,6 +1,6 @@
 # City Routes
 
-`modules/city_routes.php` · **Category:** Cities · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/city_routes.php` · **Category:** Cities · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** city_creator 1.0.1
 **Source:** Cities__city_creator_v1.0.1beta.zip from dragonprime-reborn.ca
 

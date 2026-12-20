@@ -1,6 +1,6 @@
 # Race - Giant
 
-`modules/racegiant.php` · **Category:** Races · **Version:** 1.0 · **Author:** Nevhiliel
+`classic-lotgd/racegiant.php` · **Category:** Races · **Version:** 1.0 · **Author:** Nevhiliel
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racegiant.zip from dragonprime-reborn.ca
 

@@ -49,5 +49,5 @@ None.
 - Banking from the forest keeps gold safe from death and PvP without a trip to the village, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestbankvulture.php`](../../modules/forestbankvulture.php),
+The unconverted module and its documentation: [`classic-lotgd/forestbankvulture.php`](../../classic-lotgd/forestbankvulture.php),
 [`docs/modules/forestbankvulture.md`](../../docs/modules/forestbankvulture.md).

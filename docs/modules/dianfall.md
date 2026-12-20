@@ -1,6 +1,6 @@
 # Diancecht's Waterfall
 
-`modules/dianfall.php` · **Category:** Gardens · **Version:** 1.41 · **Author:** Chris Vorndran, idea by Josh Elwell
+`classic-lotgd/dianfall.php` · **Category:** Gardens · **Version:** 1.41 · **Author:** Chris Vorndran, idea by Josh Elwell
 **Requires:** None
 **Source:** dianfall.zip from dragonprime-reborn.ca
 

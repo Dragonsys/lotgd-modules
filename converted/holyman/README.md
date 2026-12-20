@@ -35,5 +35,5 @@ not below 0. Players with no dragon kills run away unharmed.
 - None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/holyman.php`](../../modules/holyman.php),
+The unconverted module and its documentation: [`classic-lotgd/holyman.php`](../../classic-lotgd/holyman.php),
 [`docs/modules/holyman.md`](../../docs/modules/holyman.md).

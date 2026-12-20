@@ -1,6 +1,6 @@
 # Remove News
 
-`modules/rmvnews.php` · **Category:** Administrative · **Version:** 0.11 · **Author:** Chris Vorndran
+`classic-lotgd/rmvnews.php` · **Category:** Administrative · **Version:** 0.11 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** rmvnews.zip from dragonprime-reborn.ca
 

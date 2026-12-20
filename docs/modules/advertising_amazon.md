@@ -1,6 +1,6 @@
 # Advertising -- Amazon
 
-`modules/advertising_amazon.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/advertising_amazon.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None declared (only useful with the `advertising` module)
 
 ## Summary

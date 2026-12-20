@@ -1,6 +1,6 @@
 # Other Way Resurrection
 
-`modules/otherwayresurrect.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Seekey - based on Alternative Resurrection by Maeher
+`classic-lotgd/otherwayresurrect.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Seekey - based on Alternative Resurrection by Maeher
 **Requires:** None
 **Source:** otherwayresurrect.zip from dragonprime-reborn.ca
 

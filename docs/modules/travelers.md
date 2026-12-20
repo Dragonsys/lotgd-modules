@@ -1,6 +1,6 @@
 # Travelers
 
-`modules/travelers.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert - Converted by: Arune
+`classic-lotgd/travelers.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert - Converted by: Arune
 **Requires:** None
 **Source:** travelers098.zip from dragonprime-reborn.ca
 

@@ -39,5 +39,5 @@ None.
 - The experience loss happens on village and gardens visits too, with chance 50; consider lowering the event chances.
 
 ## Original
-The unconverted module and its documentation: [`modules/death.php`](../../modules/death.php),
+The unconverted module and its documentation: [`classic-lotgd/death.php`](../../classic-lotgd/death.php),
 [`docs/modules/death.md`](../../docs/modules/death.md).

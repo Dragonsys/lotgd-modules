@@ -1,6 +1,6 @@
 # FAQ for the Naruto Theme Server
 
-`modules/faq_naruto.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel, based on FAQ Central Server
+`classic-lotgd/faq_naruto.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel, based on FAQ Central Server
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

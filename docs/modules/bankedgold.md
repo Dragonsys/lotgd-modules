@@ -1,6 +1,6 @@
 # Banked Gold Display
 
-`modules/bankedgold.php` · **Category:** Stat Display · **Version:** 1.3 · **Author:** Kurt P., fixes by SexyCook
+`classic-lotgd/bankedgold.php` · **Category:** Stat Display · **Version:** 1.3 · **Author:** Kurt P., fixes by SexyCook
 **Requires:** None
 **Source:** bankedgold0.zip from dragonprime-reborn.ca
 

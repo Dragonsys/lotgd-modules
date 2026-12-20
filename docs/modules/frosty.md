@@ -1,6 +1,6 @@
 # Frosty the Snowman
 
-`modules/frosty.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Talisman
+`classic-lotgd/frosty.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Talisman
 **Requires:** None
 
 ## Summary

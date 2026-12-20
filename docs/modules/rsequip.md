@@ -1,6 +1,6 @@
 # Rucksack und Equipment (german)
 
-`modules/rsequip.php` · **Category:** General · **Version:** 0.2 · **Author:** Antic
+`classic-lotgd/rsequip.php` · **Category:** General · **Version:** 0.2 · **Author:** Antic
 **Requires:** itemdat_editor 0.55
 **Source:** rsequip.zip from dragonprime-reborn.ca
 

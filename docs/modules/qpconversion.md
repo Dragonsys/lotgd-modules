@@ -1,6 +1,6 @@
 # Quest to Points Conversion
 
-`modules/qpconversion.php` · **Category:** Questhut · **Version:** 1.1 · **Author:** Billie Kennedy
+`classic-lotgd/qpconversion.php` · **Category:** Questhut · **Version:** 1.1 · **Author:** Billie Kennedy
 **Requires:** questbasics 1.0 (XChrisX quest pack)
 **Source:** qpconversion.zip from dragonprime-reborn.ca
 

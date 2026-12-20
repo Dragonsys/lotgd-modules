@@ -1,6 +1,6 @@
 # Race - Draconis (city)
 
-`modules/racedraconis.php` · **Category:** Races · **Version:** 1.31 · **Author:** T. J. Brumfield - Enderandrew
+`classic-lotgd/racedraconis.php` · **Category:** Races · **Version:** 1.31 · **Author:** T. J. Brumfield - Enderandrew
 **Requires:** alignment 1.71
 **Source:** Races__racedraconis.zip from dragonprime-reborn.ca
 

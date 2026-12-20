@@ -1,6 +1,6 @@
 # Dwellings Moderate
 
-`modules/dwellings_moderate.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/dwellings_moderate.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
 **Requires:** dwellings 1.0
 **Source:** Dwellings__dwellings_moderate_v0.0.2.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Creature Addon
 
-`modules/creatureaddon.php` · **Category:** General · **Version:** 1.1 · **Author:** Billie Kennedy
+`classic-lotgd/creatureaddon.php` · **Category:** General · **Version:** 1.1 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** creatureaddon.zip from dragonprime-reborn.ca
 

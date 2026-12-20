@@ -54,5 +54,5 @@ None. Creature preferences (creature editor, "Modify Creature Stats"):
   forest at level 1 until you meet it; its hit points on the foe card should be about 100 higher.
 
 ## Original
-The unconverted module and its documentation: [`modules/creaturestats.php`](../../modules/creaturestats.php),
+The unconverted module and its documentation: [`classic-lotgd/creaturestats.php`](../../classic-lotgd/creaturestats.php),
 [`docs/modules/creaturestats.md`](../../docs/modules/creaturestats.md).

@@ -1,6 +1,6 @@
 # Streets
 
-`modules/streets.php` · **Category:** Village · **Version:** 1.0 · **Author:** Radioactivebloke
+`classic-lotgd/streets.php` · **Category:** Village · **Version:** 1.0 · **Author:** Radioactivebloke
 **Requires:** None
 **Source:** streets.zip from dragonprime-reborn.ca
 

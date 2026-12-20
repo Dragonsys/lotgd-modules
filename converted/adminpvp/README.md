@@ -39,5 +39,5 @@ that they sleep in a bed of crimson roses and cannot be attacked.
 - The module protects the accounts you list, not "all staff"; add the IDs by hand.
 
 ## Original
-The unconverted module and its documentation: [`modules/adminpvp.php`](../../modules/adminpvp.php),
+The unconverted module and its documentation: [`classic-lotgd/adminpvp.php`](../../classic-lotgd/adminpvp.php),
 [`docs/modules/adminpvp.md`](../../docs/modules/adminpvp.md).

@@ -45,5 +45,5 @@ None.
   with no stray backticks or broken links.
 
 ## Original
-The unconverted module and its documentation: [`modules/dropthet.php`](../../modules/dropthet.php),
+The unconverted module and its documentation: [`classic-lotgd/dropthet.php`](../../classic-lotgd/dropthet.php),
 [`docs/modules/dropthet.md`](../../docs/modules/dropthet.md).

@@ -1,6 +1,6 @@
 # Race - God
 
-`modules/racegod.php` · **Category:** Races · **Version:** 1.1 · **Author:** Kyle Spence based off on Chris Vorndran imp
+`classic-lotgd/racegod.php` · **Category:** Races · **Version:** 1.1 · **Author:** Kyle Spence based off on Chris Vorndran imp
 **Requires:** `raceelf` must be installed (install refuses otherwise)
 **Source:** godandgoddess race.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Desert
 
-`modules/desert.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/desert.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None (description says it needs game version 1.1.1 and the translation engine enabled; uses `oasis` for the default location if active)
 **Source:** desert0.zip from dragonprime-reborn.ca
 

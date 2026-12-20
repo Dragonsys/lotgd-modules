@@ -1,6 +1,6 @@
 # Taxation System
 
-`modules/taxation.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout
+`classic-lotgd/taxation.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout
 **Requires:** None declared; uses settings of the townfinance and cities modules if present
 **Source:** taxelectfin98.zip from dragonprime-reborn.ca
 

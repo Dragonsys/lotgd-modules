@@ -1,6 +1,6 @@
 # UNO
 
-`modules/uno.php` · **Category:** Games · **Version:** 1.4.4 · **Author:** Simon Welsh, loosely based on the unobot in #uno and wordpython by Oliver Brendel
+`classic-lotgd/uno.php` · **Category:** Games · **Version:** 1.4.4 · **Author:** Simon Welsh, loosely based on the unobot in #uno and wordpython by Oliver Brendel
 **Requires:** playergames 1.0
 **Source:** uno.tar.gz from dragonprime-reborn.ca
 

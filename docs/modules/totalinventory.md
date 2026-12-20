@@ -1,6 +1,6 @@
 # Total Inventory Module
 
-`modules/totalinventory.php` · **Category:** General · **Version:** 1.00 · **Author:** BWatford
+`classic-lotgd/totalinventory.php` · **Category:** General · **Version:** 1.00 · **Author:** BWatford
 **Requires:** None
 **Source:** totalinventory00.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Find Lodge Coupons
 
-`modules/findlodgecoupons.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
+`classic-lotgd/findlodgecoupons.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
 **Requires:** None
 **Source:** findlodgecoupons.zip from dragonprime-reborn.ca
 

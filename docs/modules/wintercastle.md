@@ -1,6 +1,6 @@
 # Winter Castle, copy of Haunted House
 
-`modules/wintercastle.php` · **Category:** Winter · **Version:** 0.1 · **Author:** Based on work by KainStrider
+`classic-lotgd/wintercastle.php` · **Category:** Winter · **Version:** 0.1 · **Author:** Based on work by KainStrider
 **Requires:** None declared (uses `wc_trickortreat` and `wc_casper`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

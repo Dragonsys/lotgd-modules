@@ -1,6 +1,6 @@
 # Annoying Kid
 
-`modules/annoyingkid.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eric, edited by Zach
+`classic-lotgd/annoyingkid.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eric, edited by Zach
 **Requires:** None
 **Source:** annoyingkid.zip from dragonprime-reborn.ca
 

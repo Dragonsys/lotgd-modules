@@ -36,5 +36,5 @@ None.
 - After a bite the event adds no links, so the forest ends the event and shows its normal page (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/mushstrength.php`](../../modules/mushstrength.php),
+The unconverted module and its documentation: [`classic-lotgd/mushstrength.php`](../../classic-lotgd/mushstrength.php),
 [`docs/modules/mushstrength.md`](../../docs/modules/mushstrength.md).

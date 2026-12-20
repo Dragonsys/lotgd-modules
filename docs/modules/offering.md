@@ -1,6 +1,6 @@
 # Offering Special
 
-`modules/offering.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/offering.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

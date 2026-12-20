@@ -1,6 +1,6 @@
 # MightyE Blogs Public Release
 
-`modules/mightyblogs.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
+`classic-lotgd/mightyblogs.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None (uses core `lib/spell.php`, `lib/nltoappon.php`, `lib/datetime.php`)
 
 ## Summary

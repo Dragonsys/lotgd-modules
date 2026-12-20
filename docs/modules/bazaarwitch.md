@@ -1,6 +1,6 @@
 # Bazaar Witch Garden
 
-`modules/bazaarwitch.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
+`classic-lotgd/bazaarwitch.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
 **Requires:** bazaar 0.9.3, witchgarden 1.1
 **Source:** BazaarPack0.zip from dragonprime-reborn.ca
 

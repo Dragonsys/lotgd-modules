@@ -1,6 +1,6 @@
 # River Sword
 
-`modules/riversword.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kara Abbott
+`classic-lotgd/riversword.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kara Abbott
 **Requires:** None
 **Source:** riversword0.zip from dragonprime-reborn.ca
 

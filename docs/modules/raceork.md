@@ -1,6 +1,6 @@
 # Race - Ork
 
-`modules/raceork.php` · **Category:** Races · **Version:** 1.03 · **Author:** Arvex
+`classic-lotgd/raceork.php` · **Category:** Races · **Version:** 1.03 · **Author:** Arvex
 **Requires:** racetroll 1.0; `alignment` recommended
 **Source:** Races__raceork.zip from dragonprime-reborn.ca
 

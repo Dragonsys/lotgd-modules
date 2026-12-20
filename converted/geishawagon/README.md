@@ -32,5 +32,5 @@ None.
 - The text is suggestive; consider whether it suits your server (as the original's documentation notes).
 
 ## Original
-The unconverted module and its documentation: [`modules/geishawagon.php`](../../modules/geishawagon.php),
+The unconverted module and its documentation: [`classic-lotgd/geishawagon.php`](../../classic-lotgd/geishawagon.php),
 [`docs/modules/geishawagon.md`](../../docs/modules/geishawagon.md).

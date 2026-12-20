@@ -95,5 +95,5 @@ lower). While the fight goes on it may steal forest fights. Winning pays experie
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/whitesod.php`](../../modules/whitesod.php),
+The unconverted module and its documentation: [`classic-lotgd/whitesod.php`](../../classic-lotgd/whitesod.php),
 [`docs/modules/whitesod.md`](../../docs/modules/whitesod.md).

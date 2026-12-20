@@ -1,6 +1,6 @@
 # Specialty - Vengeance
 
-`modules/specialtyvengeance.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Alan Thomson
+`classic-lotgd/specialtyvengeance.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Alan Thomson
 **Requires:** None
 **Source:** Specialties__specialtyvengeance.zip from dragonprime-reborn.ca
 

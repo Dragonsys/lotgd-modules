@@ -1,6 +1,6 @@
 # Additional Module Operations
 
-`modules/last_installed.php` · **Category:** Administrative · **Version:** 0.0.6 · **Author:** MarcTheSlayer
+`classic-lotgd/last_installed.php` · **Category:** Administrative · **Version:** 0.0.6 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** last_installed_v0.0.6.zip from dragonprime-reborn.ca
 

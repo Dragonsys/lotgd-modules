@@ -1,6 +1,6 @@
 # Specialty - Ninjutsu
 
-`modules/specialtyNinjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Dark Arts by Eric Stevens
+`classic-lotgd/specialtyNinjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Dark Arts by Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

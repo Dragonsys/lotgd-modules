@@ -37,5 +37,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/theflower.php`](../../modules/theflower.php),
+The unconverted module and its documentation: [`classic-lotgd/theflower.php`](../../classic-lotgd/theflower.php),
 [`docs/modules/theflower.md`](../../docs/modules/theflower.md).

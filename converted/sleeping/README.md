@@ -39,5 +39,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/sleeping.php`](../../modules/sleeping.php),
+The unconverted module and its documentation: [`classic-lotgd/sleeping.php`](../../classic-lotgd/sleeping.php),
 [`docs/modules/sleeping.md`](../../docs/modules/sleeping.md).

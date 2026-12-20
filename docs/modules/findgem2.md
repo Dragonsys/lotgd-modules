@@ -1,6 +1,6 @@
 # Find Gems II
 
-`modules/findgem2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens' Findgem
+`classic-lotgd/findgem2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens' Findgem
 **Requires:** None
 **Source:** findgem2.zip from dragonprime-reborn.ca
 

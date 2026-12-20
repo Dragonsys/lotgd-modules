@@ -55,5 +55,5 @@ No player preferences.
 - The heading keeps the original's spelling ("Best Alligned").
 
 ## Original
-The unconverted module and its documentation: [`modules/alignmenthof.php`](../../modules/alignmenthof.php),
+The unconverted module and its documentation: [`classic-lotgd/alignmenthof.php`](../../classic-lotgd/alignmenthof.php),
 [`docs/modules/alignmenthof.md`](../../docs/modules/alignmenthof.md).

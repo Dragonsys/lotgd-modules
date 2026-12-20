@@ -1,6 +1,6 @@
 # Staff Notes
 
-`modules/staffnote.php` · **Category:** Administrative · **Version:** 3.03 · **Author:** DaveS
+`classic-lotgd/staffnote.php` · **Category:** Administrative · **Version:** 3.03 · **Author:** DaveS
 **Requires:** None
 **Source:** staffnote0.zip from dragonprime-reborn.ca
 

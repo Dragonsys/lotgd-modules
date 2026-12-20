@@ -1,6 +1,6 @@
 # Goody Shop
 
-`modules/goodyshop.php` · **Category:** Village · **Version:** 1.3 · **Author:** Qwyxzl
+`classic-lotgd/goodyshop.php` · **Category:** Village · **Version:** 1.3 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** goodyshop.zip from dragonprime-reborn.ca
 

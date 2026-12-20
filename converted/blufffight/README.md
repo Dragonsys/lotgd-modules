@@ -96,5 +96,5 @@ One player preference, shown only (not editable):
 - Not translation ready, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/blufffight.php`](../../modules/blufffight.php),
+The unconverted module and its documentation: [`classic-lotgd/blufffight.php`](../../classic-lotgd/blufffight.php),
 [`docs/modules/blufffight.md`](../../docs/modules/blufffight.md).

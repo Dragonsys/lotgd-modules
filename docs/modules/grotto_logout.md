@@ -1,6 +1,6 @@
 # Grotto Logout
 
-`modules/grotto_logout.php` · **Category:** Administrative · **Version:** 0.0.5 · **Author:** MarcTheSlayer
+`classic-lotgd/grotto_logout.php` · **Category:** Administrative · **Version:** 0.0.5 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** grotto_logout_v0.0.5.zip from dragonprime-reborn.ca
 

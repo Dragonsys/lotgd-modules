@@ -1,6 +1,6 @@
 # Village Klutz
 
-`modules/klutz.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/klutz.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

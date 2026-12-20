@@ -1,6 +1,6 @@
 # Donation Bar
 
-`modules/donation.php` · **Category:** Administrative · **Version:** 1.82 · **Author:** Billie Kennedy, Danilo Stern-Sapad, Nicholas Moline, Excalibur
+`classic-lotgd/donation.php` · **Category:** Administrative · **Version:** 1.82 · **Author:** Billie Kennedy, Danilo Stern-Sapad, Nicholas Moline, Excalibur
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

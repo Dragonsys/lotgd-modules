@@ -1,6 +1,6 @@
 # Specialty - Archer
 
-`modules/specialtyarcher.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Tizen
+`classic-lotgd/specialtyarcher.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Tizen
 **Requires:** None
 **Source:** Specialties__specialtyarcher.zip from dragonprime-reborn.ca
 

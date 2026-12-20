@@ -1,6 +1,6 @@
 # Hide Meaningless Appo Codes
 
-`modules/meaninglesscode.php` · **Category:** Commentary · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/meaninglesscode.php` · **Category:** Commentary · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 
 ## Summary

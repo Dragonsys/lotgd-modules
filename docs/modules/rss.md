@@ -1,6 +1,6 @@
 # RSS News Feeds
 
-`modules/rss.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
+`classic-lotgd/rss.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

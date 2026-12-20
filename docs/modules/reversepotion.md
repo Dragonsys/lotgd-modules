@@ -1,6 +1,6 @@
 # Reverse Potions
 
-`modules/reversepotion.php` · **Category:** Potions · **Version:** 1.3 · **Author:** CortalUX
+`classic-lotgd/reversepotion.php` · **Category:** Potions · **Version:** 1.3 · **Author:** CortalUX
 **Requires:** potionshop 1.0
 **Source:** potionpack.zip from dragonprime-reborn.ca
 

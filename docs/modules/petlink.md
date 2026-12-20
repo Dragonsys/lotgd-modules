@@ -1,6 +1,6 @@
 # Petition Link
 
-`modules/petlink.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/petlink.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** None
 **Source:** petlink.zip from dragonprime-reborn.ca
 

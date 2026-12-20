@@ -1,6 +1,6 @@
 # Apothecary/Clinic
 
-`modules/clinic.php` · **Category:** Village · **Version:** 0.8 · **Author:** ShadowRaven
+`classic-lotgd/clinic.php` · **Category:** Village · **Version:** 0.8 · **Author:** ShadowRaven
 **Requires:** None
 **Source:** Clinic.zip from dragonprime-reborn.ca
 

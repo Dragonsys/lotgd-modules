@@ -1,6 +1,6 @@
 # Specialty - Psionic Skills
 
-`modules/specialtypsionicskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** dvd871
+`classic-lotgd/specialtypsionicskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** dvd871
 **Requires:** None
 **Source:** Specialties__specialtypsionicskills.zip from dragonprime-reborn.ca
 

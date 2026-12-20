@@ -1,6 +1,6 @@
 # Race - Byrd
 
-`modules/racebyrd.php` · **Category:** Races · **Version:** 1.05 · **Author:** Enhas, based on racecat and racestorm by Shannon Brown and Chris Vorndran
+`classic-lotgd/racebyrd.php` · **Category:** Races · **Version:** 1.05 · **Author:** Enhas, based on racecat and racestorm by Shannon Brown and Chris Vorndran
 **Requires:** raceelf 1.0
 **Source:** Races__racebyrd.zip from dragonprime-reborn.ca
 

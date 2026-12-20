@@ -1,6 +1,6 @@
 # City Themed Creatures
 
-`modules/citythemedcreatures.php` · **Category:** Forest · **Version:** 20160312 · **Author:** Sixf00t4, modified by MarcTheSlayer
+`classic-lotgd/citythemedcreatures.php` · **Category:** Forest · **Version:** 20160312 · **Author:** Sixf00t4, modified by MarcTheSlayer
 **Requires:** None
 **Source:** Cities__citythemedcreatures.zip from dragonprime-reborn.ca
 

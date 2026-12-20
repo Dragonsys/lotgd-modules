@@ -52,5 +52,5 @@ Player preferences: `check_show` (show registration dates in bios, Yes by defaul
 - Characters that exist when the module is installed are always shown as "Unknown", whatever they log in with later.
 
 ## Original
-The unconverted module and its documentation: [`modules/regdate.php`](../../modules/regdate.php),
-[`modules/regdate/`](../../modules/regdate/), [`docs/modules/regdate.md`](../../docs/modules/regdate.md).
+The unconverted module and its documentation: [`classic-lotgd/regdate.php`](../../classic-lotgd/regdate.php),
+[`classic-lotgd/regdate/`](../../classic-lotgd/regdate/), [`docs/modules/regdate.md`](../../docs/modules/regdate.md).

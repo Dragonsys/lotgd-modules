@@ -1,6 +1,6 @@
 # City News
 
-`modules/citynews.php` · **Category:** Village · **Version:** 1.1 · **Author:** Robert, based on dying Clan News
+`classic-lotgd/citynews.php` · **Category:** Village · **Version:** 1.1 · **Author:** Robert, based on dying Clan News
 **Requires:** None
 **Source:** Cities__citynews0.zip from dragonprime-reborn.ca
 

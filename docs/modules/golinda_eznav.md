@@ -1,6 +1,6 @@
 # Forest Nav for Golinda
 
-`modules/golinda_eznav.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/golinda_eznav.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Eth
 **Requires:** golinda (core module by JT Traub)
 **Source:** golinda_eznav.zip from dragonprime-reborn.ca
 

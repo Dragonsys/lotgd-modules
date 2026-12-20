@@ -1,6 +1,6 @@
 # Chains from the Shades
 
-`modules/chains.php` · **Category:** General · **Version:** 1.0 · **Author:** Gary Hartzell
+`classic-lotgd/chains.php` · **Category:** General · **Version:** 1.0 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** chains.zip from dragonprime-reborn.ca
 

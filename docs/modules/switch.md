@@ -1,6 +1,6 @@
 # Switch Accounts
 
-`modules/switch.php` · **Category:** Miscellaneous · **Version:** 0.1 · **Author:** Stephen Kise
+`classic-lotgd/switch.php` · **Category:** Miscellaneous · **Version:** 0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

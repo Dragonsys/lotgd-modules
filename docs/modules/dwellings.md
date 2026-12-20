@@ -1,6 +1,6 @@
 # Dwellings Core
 
-`modules/dwellings.php` · **Category:** Dwellings · **Version:** 20071026 · **Author:** Sixf00t4, Christian Rutsch, Chris Vorndran, Talisman, Oliver Brendel
+`classic-lotgd/dwellings.php` · **Category:** Dwellings · **Version:** 20071026 · **Author:** Sixf00t4, Christian Rutsch, Chris Vorndran, Talisman, Oliver Brendel
 **Requires:** cityprefs 20051110
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

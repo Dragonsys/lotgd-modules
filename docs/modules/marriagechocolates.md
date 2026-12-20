@@ -1,6 +1,6 @@
 # Chocolates for Marriage
 
-`modules/marriagechocolates.php` · **Category:** Marriage · **Version:** 1.0 · **Author:** CortalUX, overhauled by Oliver Brendel
+`classic-lotgd/marriagechocolates.php` · **Category:** Marriage · **Version:** 1.0 · **Author:** CortalUX, overhauled by Oliver Brendel
 **Requires:** marriage 1.0 (the "overhauled by Oliver Brendel" version)
 **Source:** marriage0.zip from dragonprime-reborn.ca
 

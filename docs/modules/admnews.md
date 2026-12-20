@@ -1,6 +1,6 @@
 # Add News
 
-`modules/admnews.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Arune - Kevin Hatfield
+`classic-lotgd/admnews.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Arune - Kevin Hatfield
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

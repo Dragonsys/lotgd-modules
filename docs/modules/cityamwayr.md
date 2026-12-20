@@ -1,6 +1,6 @@
 # City - Amwayr
 
-`modules/cityamwayr.php` · **Category:** Cities · **Version:** 1.6 · **Author:** Billie Kennedy
+`classic-lotgd/cityamwayr.php` · **Category:** Cities · **Version:** 1.6 · **Author:** Billie Kennedy
 **Requires:** cities 1.0
 **Source:** Cities__cityamwayr.zip from dragonprime-reborn.ca
 

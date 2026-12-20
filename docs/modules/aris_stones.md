@@ -1,6 +1,6 @@
 # Aris' Stones
 
-`modules/aris_stones.php` · **Category:** Forest Specials · **Version:** 1.3.2 · **Author:** Excalibur converted by Dragon89, modified by MarcTheSlayer
+`classic-lotgd/aris_stones.php` · **Category:** Forest Specials · **Version:** 1.3.2 · **Author:** Excalibur converted by Dragon89, modified by MarcTheSlayer
 **Requires:** None (Cedrik Stone uses drinks if active)
 **Source:** aris_stones_v1.3.2.zip from dragonprime-reborn.ca
 

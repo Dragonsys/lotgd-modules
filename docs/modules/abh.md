@@ -1,6 +1,6 @@
 # Abandoned House
 
-`modules/abh.php` · **Category:** Alley · **Version:** 1.0 · **Author:** Spider
+`classic-lotgd/abh.php` · **Category:** Alley · **Version:** 1.0 · **Author:** Spider
 **Requires:** Dark Alley (`darkalley`) installed (checked at install, not declared in `requires`)
 **Source:** darkalley.zip from dragonprime-reborn.ca
 

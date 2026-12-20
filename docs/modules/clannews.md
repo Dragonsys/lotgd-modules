@@ -1,6 +1,6 @@
 # Clan News
 
-`modules/clannews.php` · **Category:** Clan · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/clannews.php` · **Category:** Clan · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 
 ## Summary

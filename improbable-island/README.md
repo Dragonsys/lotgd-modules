@@ -9,7 +9,7 @@ Improbable Island is a heavily changed LotGD 1.x fork with its own core. Most of
 - `modules/` holds the module files, with the same paths as in the Improbable-Island repo. Each module's helper folder sits beside it (`modules/<name>/`). `modules/rail/` is a shared helper for the `rail_*` modules.
 - `modules/backup/` has the 2 modules that only existed as older copies in the repo's backup folder (mountaccessories, mountaccessoriesstamina).
 - `lib/staminacorecombat.php` was in the repo's `lib/` folder. It only works as a module once it is moved to `modules/`.
-- `modules/cityprefs.php` and `modules/worldmapen.php` (with their folders) are Improbable Island's own versions of two modules the main collection already has in `../modules/`. They are included because many of these modules use them. Do not install both versions on one server.
+- `modules/cityprefs.php` and `modules/worldmapen.php` (with their folders) are Improbable Island's own versions of two modules the main collection already has in `../classic-lotgd/`. They are included because many of these modules use them. Do not install both versions on one server.
 - `modules/worldmapwn/` contains about 3,500 map tile images.
 - `docs/modules/<name>.md` has one page per module: what it does, settings, prefs, hooks, tables, what it needs beyond stock core, and bugs found in the source.
 - [docs/SECURITY.md](docs/SECURITY.md) lists the most serious security and data-damage problems. Read it before you install anything from here.

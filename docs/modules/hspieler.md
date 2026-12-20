@@ -1,6 +1,6 @@
 # PdV - Hütchenspieler (Shell Game Hustler)
 
-`modules/hspieler.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/hspieler.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** wettkampf 1.0 (Platz der Völker by Oliver Wellinghoff)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

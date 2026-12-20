@@ -1,6 +1,6 @@
 # Tome of Destruction
 
-`modules/tomeofdestruction.php` · **Category:** Library Specials · **Version:** 1.0 · **Author:** shadowblack
+`classic-lotgd/tomeofdestruction.php` · **Category:** Library Specials · **Version:** 1.0 · **Author:** shadowblack
 **Requires:** library 2.73 (Chris Vorndran's library pack)
 **Source:** tomeofdestruction.zip from dragonprime-reborn.ca
 

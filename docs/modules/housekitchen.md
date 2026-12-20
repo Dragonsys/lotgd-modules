@@ -1,6 +1,6 @@
 # House Rooms - Kitchen
 
-`modules/housekitchen.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
+`classic-lotgd/housekitchen.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
 **Requires:** usechow 1.3, houserooms 2.5
 **Source:** housepack-098.zip from dragonprime-reborn.ca
 

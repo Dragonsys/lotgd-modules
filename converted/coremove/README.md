@@ -59,5 +59,5 @@ Each location has an on/off setting (`bool`, default 0) and a destination (`enum
 - Moved links carry `?1` (for example `forest.php?1`), as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/coremove.php`](../../modules/coremove.php),
+The unconverted module and its documentation: [`classic-lotgd/coremove.php`](../../classic-lotgd/coremove.php),
 [`docs/modules/coremove.md`](../../docs/modules/coremove.md).

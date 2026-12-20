@@ -31,5 +31,5 @@ None.
 None known. (Weight 100 with a sure charm point makes charm easy to farm; consider a lower event weight.)
 
 ## Original
-The unconverted module and its documentation: [`modules/savefairy.php`](../../modules/savefairy.php),
+The unconverted module and its documentation: [`classic-lotgd/savefairy.php`](../../classic-lotgd/savefairy.php),
 [`docs/modules/savefairy.md`](../../docs/modules/savefairy.md).

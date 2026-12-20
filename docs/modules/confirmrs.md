@@ -1,6 +1,6 @@
 # Confirm Race and Specialty
 
-`modules/confirmrs.php` · **Category:** RPGSL · **Version:** 1.11 · **Author:** RPGSL
+`classic-lotgd/confirmrs.php` · **Category:** RPGSL · **Version:** 1.11 · **Author:** RPGSL
 **Requires:** None
 **Source:** confirmrs.zip from dragonprime-reborn.ca
 

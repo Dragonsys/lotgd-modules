@@ -1,6 +1,6 @@
 # Deimos' Haberdashery
 
-`modules/haberdasher.php` · **Category:** Village · **Version:** 2.6 · **Author:** Red Yates
+`classic-lotgd/haberdasher.php` · **Category:** Village · **Version:** 2.6 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

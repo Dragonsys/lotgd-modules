@@ -1,6 +1,6 @@
 # Paypal Area Ad
 
-`modules/ppad.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/ppad.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** ppad.zip from dragonprime-reborn.ca
 

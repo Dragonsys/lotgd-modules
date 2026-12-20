@@ -1,6 +1,6 @@
 # Points Wage
 
-`modules/pointswage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Red Yates
+`classic-lotgd/pointswage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

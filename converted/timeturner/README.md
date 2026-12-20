@@ -57,5 +57,5 @@ As in the original, the Feeble buff is suspended in training and PvP fights (it 
 and the "Your muscles ache" warning after a use is shown whenever the feebleness is above `maxdays` - `daysperuse` - 1.
 
 ## Original
-The unconverted module and its documentation: [`modules/timeturner.php`](../../modules/timeturner.php),
+The unconverted module and its documentation: [`classic-lotgd/timeturner.php`](../../classic-lotgd/timeturner.php),
 [`docs/modules/timeturner.md`](../../docs/modules/timeturner.md).

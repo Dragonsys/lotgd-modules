@@ -1,6 +1,6 @@
 # Stables addon
 
-`modules/stablesaddon.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4, with help from XChrisX
+`classic-lotgd/stablesaddon.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4, with help from XChrisX
 **Requires:** cityprefs 20051110
 **Source:** stablesaddon0.zip from dragonprime-reborn.ca
 

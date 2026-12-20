@@ -1,6 +1,6 @@
 # Name Change Alert
 
-`modules/changenamealert.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/changenamealert.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
 **Requires:** changename 1.13
 
 ## Summary

@@ -1,6 +1,6 @@
 # Holiday Gift Shop
 
-`modules/giftshoppe.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/giftshoppe.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** stocking 1.0
 
 ## Summary

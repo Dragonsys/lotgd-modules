@@ -1,6 +1,6 @@
 # House System
 
-`modules/house.php` · **Category:** House System · **Version:** 2.0 · **Author:** Kujaku - Chris Vorndran; updates by Kevin Hatfield/Arune & Lonny Luberts
+`classic-lotgd/house.php` · **Category:** House System · **Version:** 2.0 · **Author:** Kujaku - Chris Vorndran; updates by Kevin Hatfield/Arune & Lonny Luberts
 **Requires:** None
 **Source:** house.zip from dragonprime-reborn.ca
 

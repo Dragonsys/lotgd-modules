@@ -1,6 +1,6 @@
 # NPC Characters - Seth
 
-`modules/sethnpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/sethnpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** sethnpc.zip from dragonprime-reborn.ca
 

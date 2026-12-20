@@ -1,6 +1,6 @@
 # Amulet of Ru
 
-`modules/amuletru.php` · **Category:** Lodge · **Version:** 1.02 · **Author:** Enhas, based on racestorm by Chris Vorndran
+`classic-lotgd/amuletru.php` · **Category:** Lodge · **Version:** 1.02 · **Author:** Enhas, based on racestorm by Chris Vorndran
 **Requires:** None
 **Source:** amuletru.zip from dragonprime-reborn.ca
 

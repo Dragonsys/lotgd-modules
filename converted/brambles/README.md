@@ -33,5 +33,5 @@ None known. (The event sets `specialinc` but adds no links; the game's event han
 as in 1.1.2.)
 
 ## Original
-The unconverted module and its documentation: [`modules/brambles.php`](../../modules/brambles.php),
+The unconverted module and its documentation: [`classic-lotgd/brambles.php`](../../classic-lotgd/brambles.php),
 [`docs/modules/brambles.md`](../../docs/modules/brambles.md).

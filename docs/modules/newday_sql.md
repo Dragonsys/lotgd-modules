@@ -1,6 +1,6 @@
 # Newday Sql
 
-`modules/newday_sql.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** kickme
+`classic-lotgd/newday_sql.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** kickme
 **Requires:** None
 **Source:** newday_sql.tar.gz from dragonprime-reborn.ca
 

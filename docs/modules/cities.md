@@ -1,13 +1,13 @@
 # Multiple Cities
 
-`modules/cities.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/cities.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary
 The core multi-village system. It turns the default village into the capital, splits features between the capital, the player's home city and other cities, and adds travel between villages with a daily allowance and a chance of being ambushed on the road. Most race and village modules depend on it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Superseded by Villages, the multi-village module being written from scratch to come bundled with Resurrection Enhanced. Converting this module as well would duplicate it.
+**Not planned for conversion.** Superseded by [Villages](villages.md), the multi-village module being written from scratch to come bundled with Resurrection Enhanced. Converting this module as well would duplicate it.
 
 ## What it does
 - **Village layout (villagetext):** the capital gets its own description, title, clock text, calendar text and nav headings (Combat Avenue, Store Street, Ale Alley). Feature split:

@@ -1,6 +1,6 @@
 # Der Fremde (The Stranger)
 
-`modules/derfremde.php` · **Category:** Forest Specials · **Version:** 1.32 · **Author:** Oliver Wellinghoff
+`classic-lotgd/derfremde.php` · **Category:** Forest Specials · **Version:** 1.32 · **Author:** Oliver Wellinghoff
 **Requires:** None (optional: `alignment`)
 **Source:** derfremde098.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Additional Bioinfos
 
-`modules/additionalbioinfos.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/additionalbioinfos.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** additionalbioinfos0.zip from dragonprime-reborn.ca
 

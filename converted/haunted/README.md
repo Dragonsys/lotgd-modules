@@ -79,5 +79,5 @@ No settings.
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/haunted.php`](../../modules/haunted.php),
+The unconverted module and its documentation: [`classic-lotgd/haunted.php`](../../classic-lotgd/haunted.php),
 [`docs/modules/haunted.md`](../../docs/modules/haunted.md).

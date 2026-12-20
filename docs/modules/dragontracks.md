@@ -1,6 +1,6 @@
 # Dragon Tracks
 
-`modules/dragontracks.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/dragontracks.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** dragontracks.zip from dragonprime-reborn.ca
 

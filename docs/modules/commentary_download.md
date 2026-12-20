@@ -1,6 +1,6 @@
 # Mail Downloader 1.1.1nb
 
-`modules/commentary_download.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/commentary_download.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (needs the FPDF library, see below)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

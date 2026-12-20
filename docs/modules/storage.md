@@ -1,6 +1,6 @@
 # Estate Storage
 
-`modules/storage.php` · **Category:** House System · **Version:** 1.0 · **Author:** Thanatos
+`classic-lotgd/storage.php` · **Category:** House System · **Version:** 1.0 · **Author:** Thanatos
 **Requires:** None declared; needs a `house` module and the `trading` module (its item prefs)
 **Source:** EstateStorage.zip from dragonprime-reborn.ca
 

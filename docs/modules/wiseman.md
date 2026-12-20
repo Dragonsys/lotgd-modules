@@ -1,6 +1,6 @@
 # Wise Man
 
-`modules/wiseman.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/wiseman.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** arena 1.3
 **Source:** arena.zip from dragonprime-reborn.ca
 

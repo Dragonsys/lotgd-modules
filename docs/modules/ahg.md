@@ -1,6 +1,6 @@
 # Advanced Hunting Grounds
 
-`modules/ahg.php` · **Category:** Village · **Version:** 1.1 · **Author:** Jeremy Darling
+`classic-lotgd/ahg.php` · **Category:** Village · **Version:** 1.1 · **Author:** Jeremy Darling
 **Requires:** None
 **Source:** ahg.zip from dragonprime-reborn.ca
 

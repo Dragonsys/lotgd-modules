@@ -1,6 +1,6 @@
 # Prancing Ninny
 
-`modules/ninny.php` · **Category:** Forest Specials · **Version:** 0.8 · **Author:** Steve McCorry
+`classic-lotgd/ninny.php` · **Category:** Forest Specials · **Version:** 0.8 · **Author:** Steve McCorry
 **Requires:** None (uses `alignment` if active)
 **Source:** ninny.zip from dragonprime-reborn.ca
 

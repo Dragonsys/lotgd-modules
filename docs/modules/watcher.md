@@ -1,6 +1,6 @@
 # The Watcher
 
-`modules/watcher.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS
+`classic-lotgd/watcher.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS
 **Requires:** None
 **Source:** watcher0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Oli der Tanzbär (Oli the Dancing Bear)
 
-`modules/olibear.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/olibear.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** olibear.zip from dragonprime-reborn.ca
 

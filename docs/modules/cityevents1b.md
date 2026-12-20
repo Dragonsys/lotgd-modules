@@ -1,6 +1,6 @@
 # City Events 1b (Toki)
 
-`modules/cityevents1b.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** eph
+`classic-lotgd/cityevents1b.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** eph
 **Requires:** None (uses the alignment module if active)
 **Source:** Cities__cityevents1b.zip from dragonprime-reborn.ca
 

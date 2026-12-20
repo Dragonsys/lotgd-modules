@@ -50,5 +50,5 @@ module was installed have no stored choice and get white.
   no leading colour code gets the player's colour put back.
 
 ## Original
-The unconverted module and its documentation: [`modules/creationColor.php`](../../modules/creationColor.php),
+The unconverted module and its documentation: [`classic-lotgd/creationColor.php`](../../classic-lotgd/creationColor.php),
 [`docs/modules/creationColor.md`](../../docs/modules/creationColor.md).

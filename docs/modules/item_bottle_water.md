@@ -1,6 +1,6 @@
 # Item: Bottle of Water
 
-`modules/item_bottle_water.php` · **Category:** Items: Food · **Version:** 1.0 · **Author:** Gary Hartzell
+`classic-lotgd/item_bottle_water.php` · **Category:** Items: Food · **Version:** 1.0 · **Author:** Gary Hartzell
 **Requires:** inv (EGW Inventory Core); uses `stamina` and `travel` (EGW) prefs
 **Source:** lotgd-archivist/logd_modules (from inv1.0.zip)
 

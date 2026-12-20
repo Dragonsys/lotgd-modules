@@ -1,6 +1,6 @@
 # House Party
 
-`modules/party.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/party.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** houses 1.0 (also uses quarry, lumberyard and drinks prefs without declaring them)
 **Source:** houses.zip from dragonprime-reborn.ca
 

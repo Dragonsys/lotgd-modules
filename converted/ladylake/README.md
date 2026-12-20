@@ -45,5 +45,5 @@ None.
   since it only affects which translation namespace the buff's text is looked up in.
 
 ## Original
-The unconverted module and its documentation: [`modules/ladylake.php`](../../modules/ladylake.php),
+The unconverted module and its documentation: [`classic-lotgd/ladylake.php`](../../classic-lotgd/ladylake.php),
 [`docs/modules/ladylake.md`](../../docs/modules/ladylake.md).

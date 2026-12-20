@@ -1,6 +1,6 @@
 # Jewels By Kiara
 
-`modules/jewels.php` · **Category:** Village · **Version:** 1.0 · **Author:** Cassandra & RPGSL - based on Mystie's Sweet Shop by Chris Vorndran
+`classic-lotgd/jewels.php` · **Category:** Village · **Version:** 1.0 · **Author:** Cassandra & RPGSL - based on Mystie's Sweet Shop by Chris Vorndran
 **Requires:** None
 **Source:** jewels.zip from dragonprime-reborn.ca
 

@@ -51,5 +51,5 @@ None.
 - A module that vetoes an expiry keeps its account; the page says how many.
 
 ## Original
-The unconverted module and its documentation: [`modules/charclean.php`](../../modules/charclean.php),
+The unconverted module and its documentation: [`classic-lotgd/charclean.php`](../../classic-lotgd/charclean.php),
 [`docs/modules/charclean.md`](../../docs/modules/charclean.md).

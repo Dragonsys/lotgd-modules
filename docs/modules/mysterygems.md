@@ -1,6 +1,6 @@
 # Gem's Eternal Mysteries
 
-`modules/mysterygems.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** RPGee.com
+`classic-lotgd/mysterygems.php` · **Category:** Village Specials · **Version:** 2.0 · **Author:** RPGee.com
 **Requires:** None
 **Source:** mysterygems0.zip from dragonprime-reborn.ca
 

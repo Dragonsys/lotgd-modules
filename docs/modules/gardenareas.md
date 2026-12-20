@@ -1,6 +1,6 @@
 # Gartenareale (Garden Areas)
 
-`modules/gardenareas.php` · **Category:** Gardens · **Version:** 1.02 · **Author:** Arvex
+`classic-lotgd/gardenareas.php` · **Category:** Gardens · **Version:** 1.02 · **Author:** Arvex
 **Requires:** None
 **Source:** gartenareale.zip from dragonprime-reborn.ca
 

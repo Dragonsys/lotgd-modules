@@ -1,6 +1,6 @@
 # Hall of Myths
 
-`modules/hallofmyth.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
+`classic-lotgd/hallofmyth.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
 **Requires:** None
 **Source:** hallofmyth.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Most Donators Ranking
 
-`modules/mostdonators.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/mostdonators.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses the core `paylog` table)
 **Source:** mostdonators.zip from dragonprime-reborn.ca
 

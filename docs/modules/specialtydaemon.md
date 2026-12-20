@@ -1,6 +1,6 @@
 # Specialty - Daemonic Powers
 
-`modules/specialtydaemon.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
+`classic-lotgd/specialtydaemon.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
 **Requires:** None (optional: alignment)
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

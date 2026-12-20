@@ -1,6 +1,6 @@
 # Sanctuary
 
-`modules/sanctuary.php` · **Category:** Village · **Version:** 1.14 · **Author:** Kevin Kilgore (Nivek) & Jake Taft (Zanzaras)
+`classic-lotgd/sanctuary.php` · **Category:** Village · **Version:** 1.14 · **Author:** Kevin Kilgore (Nivek) & Jake Taft (Zanzaras)
 **Requires:** None
 **Source:** Sanctuary Module.zip from dragonprime-reborn.ca
 

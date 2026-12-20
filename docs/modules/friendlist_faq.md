@@ -1,6 +1,6 @@
 # FAQ for Friendlist
 
-`modules/friendlist_faq.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Oliver Brendel, based on FAQ Central Server
+`classic-lotgd/friendlist_faq.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Oliver Brendel, based on FAQ Central Server
 **Requires:** None declared (documents the friend list module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

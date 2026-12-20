@@ -1,6 +1,6 @@
 # Scavenger
 
-`modules/scavenge.php` · **Category:** Graveyard Specials · **Version:** 1.25 · **Author:** Copied and Pasted by Sneakabout
+`classic-lotgd/scavenge.php` · **Category:** Graveyard Specials · **Version:** 1.25 · **Author:** Copied and Pasted by Sneakabout
 **Requires:** None (optionally reads `specialtydarkarts`)
 
 ## Summary

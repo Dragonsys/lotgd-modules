@@ -1,6 +1,6 @@
 # Exhausted Traveller
 
-`modules/extrav.php` · **Category:** Forest Specials · **Version:** 0.66 · **Author:** Chris Vorndran
+`classic-lotgd/extrav.php` · **Category:** Forest Specials · **Version:** 0.66 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** extrav.zip from dragonprime-reborn.ca
 

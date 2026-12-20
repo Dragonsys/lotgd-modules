@@ -1,6 +1,6 @@
 # Christmas Lottery
 
-`modules/xmas_lottery.php` · **Category:** Village · **Version:** 0.1.0 · **Author:** Davy Bowes
+`classic-lotgd/xmas_lottery.php` · **Category:** Village · **Version:** 0.1.0 · **Author:** Davy Bowes
 **Requires:** None
 **Source:** lotgd-archivist/smok (modules)
 

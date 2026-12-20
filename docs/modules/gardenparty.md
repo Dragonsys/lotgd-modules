@@ -1,6 +1,6 @@
 # Garden Party
 
-`modules/gardenparty.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/gardenparty.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Elite Forest
 
-`modules/eliteforest.php` · **Category:** Forest · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/eliteforest.php` · **Category:** Forest · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None declared (needs the `eliteforest` hook from the Shinobi Legends `hokagevillage` module and Shinobi Legends core changes)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # User Status - Appear Offline and more
 
-`modules/userstatus.php` · **Category:** User · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/userstatus.php` · **Category:** User · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** NB-Core/modules (general)
 

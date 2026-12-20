@@ -1,6 +1,6 @@
 # The Squirrel Lady
 
-`modules/squirrellady.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** CortalUX
+`classic-lotgd/squirrellady.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** CortalUX
 **Requires:** None
 **Source:** squirrellady.zip from dragonprime-reborn.ca
 

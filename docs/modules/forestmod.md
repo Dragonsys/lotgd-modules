@@ -1,6 +1,6 @@
 # Forst Modification inspired by XChrisX
 
-`modules/forestmod.php` · **Category:** Forest · **Version:** 1.02 · **Author:** Oliver Brendel
+`classic-lotgd/forestmod.php` · **Category:** Forest · **Version:** 1.02 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** forestmod.zip from dragonprime-reborn.ca
 

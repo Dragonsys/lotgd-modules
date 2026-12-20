@@ -1,6 +1,6 @@
 # Specialty - Goth Rocker
 
-`modules/specialtygothrocker.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Lunarian Powers by Zena Silverwinds
+`classic-lotgd/specialtygothrocker.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Lunarian Powers by Zena Silverwinds
 **Requires:** None
 **Source:** Specialties__specialtygothrocker.zip from dragonprime-reborn.ca
 

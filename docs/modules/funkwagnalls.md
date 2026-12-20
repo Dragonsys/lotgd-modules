@@ -1,6 +1,6 @@
 # Funk & Wagnalls
 
-`modules/funkwagnalls.php` · **Category:** Village · **Version:** 1.0 · **Author:** Deedee & Mentaloid
+`classic-lotgd/funkwagnalls.php` · **Category:** Village · **Version:** 1.0 · **Author:** Deedee & Mentaloid
 **Requires:** None
 **Source:** SEDD_FunkWagnalls.zip from dragonprime-reborn.ca
 

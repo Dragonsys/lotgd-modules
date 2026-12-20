@@ -1,6 +1,6 @@
 # Doppleganger Converter
 
-`modules/dopplegangerconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/dopplegangerconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** doppleganger 3.0
 **Source:** doppleganger0.zip from dragonprime-reborn.ca
 

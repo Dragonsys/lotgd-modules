@@ -34,5 +34,5 @@ centred in green. There is no player interaction.
 - The default list ("commentary.php, motd.php") is only an example; change it to match your server or blank it.
 
 ## Original
-The unconverted module and its documentation: [`modules/coremodify.php`](../../modules/coremodify.php),
+The unconverted module and its documentation: [`classic-lotgd/coremodify.php`](../../classic-lotgd/coremodify.php),
 [`docs/modules/coremodify.md`](../../docs/modules/coremodify.md).

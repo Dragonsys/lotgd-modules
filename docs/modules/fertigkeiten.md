@@ -1,6 +1,6 @@
 # Fertigkeiten
 
-`modules/fertigkeiten.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Wellinghoff, Michael Jandke
+`classic-lotgd/fertigkeiten.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Wellinghoff, Michael Jandke
 **Requires:** None
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Alignment in HOF
 
-`modules/hofalignment.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/hofalignment.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** alignment 1.72
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

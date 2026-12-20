@@ -68,5 +68,5 @@ forest event from that mission's list straight away, without searching the fores
 - The bundled secured events (such as `goldmine`) show their own confirmation page first, as they do from a search.
 
 ## Original
-The unconverted module and its documentation: [`modules/forest_ops.php`](../../modules/forest_ops.php),
+The unconverted module and its documentation: [`classic-lotgd/forest_ops.php`](../../classic-lotgd/forest_ops.php),
 [`docs/modules/forest_ops.md`](../../docs/modules/forest_ops.md).

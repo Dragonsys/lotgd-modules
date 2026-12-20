@@ -48,5 +48,5 @@ yourself sleeping here, sharing your ID."), and the count is written to the debu
 - Only the game's PvP page uses the hooks.
 
 ## Original
-The unconverted module and its documentation: [`modules/pvpnocheat.php`](../../modules/pvpnocheat.php),
+The unconverted module and its documentation: [`classic-lotgd/pvpnocheat.php`](../../classic-lotgd/pvpnocheat.php),
 [`docs/modules/pvpnocheat.md`](../../docs/modules/pvpnocheat.md).

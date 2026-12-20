@@ -1,6 +1,6 @@
 # Alternative Resurrection
 
-`modules/alternativeresurrect.php` · **Category:** Shades · **Version:** 0.2 · **Author:** Maeher
+`classic-lotgd/alternativeresurrect.php` · **Category:** Shades · **Version:** 0.2 · **Author:** Maeher
 **Requires:** None
 **Source:** alternativeresurrect.zip from dragonprime-reborn.ca
 

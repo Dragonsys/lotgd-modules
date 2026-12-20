@@ -1,6 +1,6 @@
 # Sneeze
 
-`modules/sneeze.php` · **Category:** Inn Specials · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/sneeze.php` · **Category:** Inn Specials · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** sneeze.zip from dragonprime-reborn.ca
 

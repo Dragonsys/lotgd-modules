@@ -1,6 +1,6 @@
 # Traveller's Grave
 
-`modules/grave.php` · **Category:** Travel Specials · **Version:** 1.1 · **Author:** Nightwind
+`classic-lotgd/grave.php` · **Category:** Travel Specials · **Version:** 1.1 · **Author:** Nightwind
 **Requires:** cities 1.0
 
 ## Summary

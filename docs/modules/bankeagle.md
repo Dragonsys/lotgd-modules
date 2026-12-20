@@ -1,6 +1,6 @@
 # Banking Eagle
 
-`modules/bankeagle.php` · **Category:** Forest · **Version:** 1.2 · **Author:** CortalUX, based on Instabank by Arune
+`classic-lotgd/bankeagle.php` · **Category:** Forest · **Version:** 1.2 · **Author:** CortalUX, based on Instabank by Arune
 **Requires:** None (gem banking needs bankmod or bankgems)
 **Source:** bankeagle.zip from dragonprime-reborn.ca
 

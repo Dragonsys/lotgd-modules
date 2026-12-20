@@ -1,6 +1,6 @@
 # Pumpkin Carving Contest
 
-`modules/pumpkin.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates
+`classic-lotgd/pumpkin.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

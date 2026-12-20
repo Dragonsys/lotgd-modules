@@ -1,6 +1,6 @@
 # Find Vial
 
-`modules/findvial.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Ozental Gimwald
+`classic-lotgd/findvial.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Ozental Gimwald
 **Requires:** None
 **Source:** findvial.zip from dragonprime-reborn.ca
 

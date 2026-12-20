@@ -1,6 +1,6 @@
 # Show the Crimson Leaf Clover in HOF
 
-`modules/hofcrimsonleaf.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/hofcrimsonleaf.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** crimsonleaf 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

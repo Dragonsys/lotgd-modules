@@ -1,6 +1,6 @@
 # Text Talk - Test
 
-`modules/text_talk_demo.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/text_talk_demo.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** text_talk 1.1 (CortalUX)
 **Source:** text_talk.zip from dragonprime-reborn.ca
 

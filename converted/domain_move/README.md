@@ -54,5 +54,5 @@ it is shown the notice), or both. Useful after moving a game to a new domain.
 - Behind a proxy the module sees the host the proxy passes on, as the original did.
 
 ## Original
-The unconverted module and its documentation: [`modules/domain_move.php`](../../modules/domain_move.php),
+The unconverted module and its documentation: [`classic-lotgd/domain_move.php`](../../classic-lotgd/domain_move.php),
 [`docs/modules/domain_move.md`](../../docs/modules/domain_move.md).

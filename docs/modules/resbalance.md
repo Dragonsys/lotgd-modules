@@ -1,6 +1,6 @@
 # Resurrection Balance Protection
 
-`modules/resbalance.php` · **Category:** Underworld · **Version:** 1.1 · **Author:** Lisstrielle
+`classic-lotgd/resbalance.php` · **Category:** Underworld · **Version:** 1.1 · **Author:** Lisstrielle
 **Requires:** None
 **Source:** resbalance.zip from dragonprime-reborn.ca
 

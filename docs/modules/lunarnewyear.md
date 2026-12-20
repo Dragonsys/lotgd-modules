@@ -1,6 +1,6 @@
 # Meet the Kirin (Lunar New Year) (fixed dates till 2043, when I retire)
 
-`modules/lunarnewyear.php` · **Category:** Holidays|Lunar New Year · **Version:** 1.01 · **Author:** Oliver Brendel
+`classic-lotgd/lunarnewyear.php` · **Category:** Holidays|Lunar New Year · **Version:** 1.01 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** NB-Core/modules (holidays)
 

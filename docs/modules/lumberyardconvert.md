@@ -1,6 +1,6 @@
 # Lumberyard Converter
 
-`modules/lumberyardconvert.php` · **Category:** Converter · **Version:** 5.01 · **Author:** DaveS
+`classic-lotgd/lumberyardconvert.php` · **Category:** Converter · **Version:** 5.01 · **Author:** DaveS
 **Requires:** lumberyard 3.0
 **Source:** lumberyard.zip from dragonprime-reborn.ca
 

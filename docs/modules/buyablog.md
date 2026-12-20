@@ -1,6 +1,6 @@
 # Buy a blog
 
-`modules/buyablog.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/buyablog.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** mightyblogs 1.1
 **Source:** buyablog.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # WK DonationPoints
 
-`modules/dpafterwk.php` · **Category:** General · **Version:** 1.0 · **Author:** Daisuke
+`classic-lotgd/dpafterwk.php` · **Category:** General · **Version:** 1.0 · **Author:** Daisuke
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

@@ -51,5 +51,5 @@ No player preferences.
 - The page is an `allowanonymous` module page with `override_forced_nav`, as in the original; it only shows text.
 
 ## Original
-The unconverted module and its documentation: [`modules/faq_addown.php`](../../modules/faq_addown.php),
+The unconverted module and its documentation: [`classic-lotgd/faq_addown.php`](../../classic-lotgd/faq_addown.php),
 [`docs/modules/faq_addown.md`](../../docs/modules/faq_addown.md).

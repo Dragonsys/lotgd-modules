@@ -1,6 +1,6 @@
 # Activity Core
 
-`modules/activity.php` · **Category:** General · **Version:** 1.00 · **Author:** Daniel Kalchev
+`classic-lotgd/activity.php` · **Category:** General · **Version:** 1.00 · **Author:** Daniel Kalchev
 **Requires:** None
 **Source:** activity.zip from dragonprime-reborn.ca
 

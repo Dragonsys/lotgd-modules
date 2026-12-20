@@ -1,6 +1,6 @@
 # The Ice Castle
 
-`modules/icecastle.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/icecastle.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (optionally uses `stafflist` and `marquee` for flavour text)
 
 ## Summary

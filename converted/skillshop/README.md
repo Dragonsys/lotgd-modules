@@ -57,5 +57,5 @@ when the uses are below that number; the count restarts at each new day.
 - A player with no specialty is shown "You do not need to refresh today" and no button.
 
 ## Original
-The unconverted module and its documentation: [`modules/skillshop.php`](../../modules/skillshop.php),
+The unconverted module and its documentation: [`classic-lotgd/skillshop.php`](../../classic-lotgd/skillshop.php),
 [`docs/modules/skillshop.md`](../../docs/modules/skillshop.md).

@@ -1,6 +1,6 @@
 # Holiday - Christmas
 
-`modules/holiday_xmas.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/holiday_xmas.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

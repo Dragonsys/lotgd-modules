@@ -1,6 +1,6 @@
 # Clan Weapon and Armor
 
-`modules/clanwa.php` · **Category:** Clan add-on · **Version:** 1.3 · **Author:** Damien
+`classic-lotgd/clanwa.php` · **Category:** Clan add-on · **Version:** 1.3 · **Author:** Damien
 **Requires:** None
 **Source:** Clans__clanwa.zip from dragonprime-reborn.ca
 

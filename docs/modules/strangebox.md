@@ -1,6 +1,6 @@
 # Strange Box
 
-`modules/strangebox.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Jeffrey Riddle (built with Module Builder by Lonny Luberts)
+`classic-lotgd/strangebox.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Jeffrey Riddle (built with Module Builder by Lonny Luberts)
 **Requires:** None
 **Source:** strangebox.zip from dragonprime-reborn.ca
 

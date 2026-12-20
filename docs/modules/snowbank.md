@@ -1,6 +1,6 @@
 # Snow Bank
 
-`modules/snowbank.php` · **Category:** Village · **Version:** 2.0 · **Author:** E Stevens, JT Traub, S Brown
+`classic-lotgd/snowbank.php` · **Category:** Village · **Version:** 2.0 · **Author:** E Stevens, JT Traub, S Brown
 **Requires:** None
 
 ## Summary

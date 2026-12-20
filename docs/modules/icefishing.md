@@ -1,6 +1,6 @@
 # Wholly Mackerel Ice Fishing
 
-`modules/icefishing.php` · **Category:** Village · **Version:** 2.1 · **Author:** Kalisiin and DaveS, HOF by Iori
+`classic-lotgd/icefishing.php` · **Category:** Village · **Version:** 2.1 · **Author:** Kalisiin and DaveS, HOF by Iori
 **Requires:** icetown (Ice Town by Shannon Brown)
 **Source:** icefishing.zip from dragonprime-reborn.ca
 

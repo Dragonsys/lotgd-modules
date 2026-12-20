@@ -33,5 +33,5 @@ None.
 - The install and uninstall messages print on the Modules page as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/newdaystats.php`](../../modules/newdaystats.php),
+The unconverted module and its documentation: [`classic-lotgd/newdaystats.php`](../../classic-lotgd/newdaystats.php),
 [`docs/modules/newdaystats.md`](../../docs/modules/newdaystats.md).

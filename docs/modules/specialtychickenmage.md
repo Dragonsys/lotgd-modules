@@ -1,6 +1,6 @@
 # Specialty - Chicken Mage
 
-`modules/specialtychickenmage.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Ben Wong
+`classic-lotgd/specialtychickenmage.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Ben Wong
 **Requires:** None (optionally `moons`)
 
 ## Summary

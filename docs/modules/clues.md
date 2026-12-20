@@ -1,6 +1,6 @@
 # Hoan's Mystery
 
-`modules/clues.php` · **Category:** Village · **Version:** 1.01 · **Author:** DaveS, idea by Sasquatch with bug fixes by Afkamm
+`classic-lotgd/clues.php` · **Category:** Village · **Version:** 1.01 · **Author:** DaveS, idea by Sasquatch with bug fixes by Afkamm
 **Requires:** petshop, hauntedlibrary, holidayhotel, kitchen, haberdasher, sichshop (any version)
 **Source:** clues0.zip from dragonprime-reborn.ca
 

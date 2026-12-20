@@ -1,6 +1,6 @@
 # Dreidel
 
-`modules/dreidel.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/dreidel.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

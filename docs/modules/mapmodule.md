@@ -1,6 +1,6 @@
 # Map
 
-`modules/mapmodule.php` · **Category:** General · **Version:** 1.0 · **Author:** Matthew Crouse
+`classic-lotgd/mapmodule.php` · **Category:** General · **Version:** 1.0 · **Author:** Matthew Crouse
 **Requires:** None
 **Source:** mapmodule.zip from dragonprime-reborn.ca
 

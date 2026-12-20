@@ -1,6 +1,6 @@
 # Grave Gold
 
-`modules/gravegold.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/gravegold.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** gravegold.zip from dragonprime-reborn.ca
 

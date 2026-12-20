@@ -1,6 +1,6 @@
 # Holiday Christmas Gift Shop (timelocked)
 
-`modules/xmasshoppe.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/xmasshoppe.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** stocking 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

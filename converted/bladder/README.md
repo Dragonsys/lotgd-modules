@@ -51,5 +51,5 @@ With the inn toilet setting on, the inn has "The Head", where a player can use t
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/bladder.php`](../../modules/bladder.php),
+The unconverted module and its documentation: [`classic-lotgd/bladder.php`](../../classic-lotgd/bladder.php),
 [`docs/modules/bladder.md`](../../docs/modules/bladder.md).

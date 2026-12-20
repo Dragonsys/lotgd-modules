@@ -58,5 +58,5 @@ hook it fires, or read its settings.
   Resurrection does not have).
 
 ## Original
-The unconverted module and its documentation: [`modules/moons.php`](../../modules/moons.php),
+The unconverted module and its documentation: [`classic-lotgd/moons.php`](../../classic-lotgd/moons.php),
 [`docs/modules/moons.md`](../../docs/modules/moons.md).

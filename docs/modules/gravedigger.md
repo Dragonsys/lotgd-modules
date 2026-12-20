@@ -1,6 +1,6 @@
 # Grave Digger
 
-`modules/gravedigger.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/gravedigger.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** gravedigger098.zip from dragonprime-reborn.ca
 

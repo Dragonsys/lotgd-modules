@@ -1,6 +1,6 @@
 # Clan Barracks
 
-`modules/clanbarracks.php` · **Category:** Clan · **Version:** 1.3 · **Author:** CortalUX
+`classic-lotgd/clanbarracks.php` · **Category:** Clan · **Version:** 1.3 · **Author:** CortalUX
 **Requires:** clanoptions 1.5
 **Source:** Clans__clanbarracks.zip from dragonprime-reborn.ca
 

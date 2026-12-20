@@ -32,5 +32,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/keepfavor.php`](../../modules/keepfavor.php),
+The unconverted module and its documentation: [`classic-lotgd/keepfavor.php`](../../classic-lotgd/keepfavor.php),
 [`docs/modules/keepfavor.md`](../../docs/modules/keepfavor.md).

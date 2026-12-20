@@ -1,6 +1,6 @@
 # Guiniveres Smile
 
-`modules/smile.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert, converted by Arune
+`classic-lotgd/smile.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert, converted by Arune
 **Requires:** None
 **Source:** smile098.zip from dragonprime-reborn.ca
 

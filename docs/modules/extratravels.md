@@ -1,6 +1,6 @@
 # Extra Travels
 
-`modules/extratravels.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel, based on Extra Forest Fights by Eric Stevens
+`classic-lotgd/extratravels.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel, based on Extra Forest Fights by Eric Stevens
 **Requires:** cities 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

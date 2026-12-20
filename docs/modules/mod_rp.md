@@ -1,6 +1,6 @@
 # Moderate Roleplay
 
-`modules/mod_rp.php` · **Category:** General · **Version:** 1.1 · **Author:** Michael Jandke
+`classic-lotgd/mod_rp.php` · **Category:** General · **Version:** 1.1 · **Author:** Michael Jandke
 **Requires:** None (needs a core edit to `lib/commentary.php`)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

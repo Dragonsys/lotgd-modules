@@ -1,6 +1,6 @@
 # RP Chat Commands
 
-`modules/rp_chatcommands.php` · **Category:** Chat · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/rp_chatcommands.php` · **Category:** Chat · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (needs Shinobi Legends' `gmcommentarea` commentary hook)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

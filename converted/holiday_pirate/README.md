@@ -40,5 +40,5 @@ On September 19 (Talk Like a Pirate Day, configurable) the game text is rewritte
 - The "you" to "ye" replacement runs before the regular expression for " yer scurvey self ", so that expression rarely matches, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_pirate.php`](../../modules/holiday_pirate.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_pirate.php`](../../classic-lotgd/holiday_pirate.php),
 [`docs/modules/holiday_pirate.md`](../../docs/modules/holiday_pirate.md).

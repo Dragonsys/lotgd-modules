@@ -30,5 +30,5 @@ None.
 - None known. It shows the exact charm number, which the game normally keeps hidden.
 
 ## Original
-The unconverted module and its documentation: [`modules/showcharm.php`](../../modules/showcharm.php),
+The unconverted module and its documentation: [`classic-lotgd/showcharm.php`](../../classic-lotgd/showcharm.php),
 [`docs/modules/showcharm.md`](../../docs/modules/showcharm.md).

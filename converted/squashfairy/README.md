@@ -48,5 +48,5 @@ a day.
   `fairychance` setting (or 0 once squashed today), set by the `collect-events` hook.
 
 ## Original
-The unconverted module and its documentation: [`modules/squashfairy.php`](../../modules/squashfairy.php),
+The unconverted module and its documentation: [`classic-lotgd/squashfairy.php`](../../classic-lotgd/squashfairy.php),
 [`docs/modules/squashfairy.md`](../../docs/modules/squashfairy.md).

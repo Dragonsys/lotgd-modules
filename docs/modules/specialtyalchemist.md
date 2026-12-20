@@ -1,6 +1,6 @@
 # Specialty - Alchemist
 
-`modules/specialtyalchemist.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Ignatus / Kyle Spence, DaveS Modifications
+`classic-lotgd/specialtyalchemist.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Ignatus / Kyle Spence, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

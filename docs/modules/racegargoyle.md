@@ -1,6 +1,6 @@
 # Race - Gargoyle
 
-`modules/racegargoyle.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/racegargoyle.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** racedwarf (checked at install)
 **Source:** Races__racegargoyle.zip from dragonprime-reborn.ca
 

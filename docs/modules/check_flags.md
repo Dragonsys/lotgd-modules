@@ -1,6 +1,6 @@
 # Check Superuser Flags
 
-`modules/check_flags.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/check_flags.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** check_flags.zip from dragonprime-reborn.ca
 

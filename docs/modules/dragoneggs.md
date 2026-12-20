@@ -1,6 +1,6 @@
 # Dragon Eggs Expansion
 
-`modules/dragoneggs.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
+`classic-lotgd/dragoneggs.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
 **Requires:** dragoneggpoints 1.0
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

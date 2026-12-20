@@ -1,6 +1,6 @@
 # Well of Enutorf
 
-`modules/wellenutorf.php` · **Category:** Forest Specials · **Version:** 1.31 · **Author:** Enhas
+`classic-lotgd/wellenutorf.php` · **Category:** Forest Specials · **Version:** 1.31 · **Author:** Enhas
 **Requires:** None (optional `salesman` integration)
 **Source:** wellenutorf.zip from dragonprime-reborn.ca
 

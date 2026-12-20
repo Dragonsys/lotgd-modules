@@ -1,6 +1,6 @@
 # Game Day Accumulation
 
-`modules/daysave.php` · **Category:** General · **Version:** 1.5 · **Author:** Exxar, fixes by SexyCook
+`classic-lotgd/daysave.php` · **Category:** General · **Version:** 1.5 · **Author:** Exxar, fixes by SexyCook
 **Requires:** None
 **Source:** daysave0.zip from dragonprime-reborn.ca
 

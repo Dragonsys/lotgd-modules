@@ -1,6 +1,6 @@
 # Ekwipunek (Equipment)
 
-`modules/eq.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/eq.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None declared (uses the `rep` module's `rep` pref; optionally `donator`)
 **Source:** lotgd-archivist/smok (modules)
 

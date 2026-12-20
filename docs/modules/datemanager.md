@@ -1,6 +1,6 @@
 # Library Module for Date mechanics (on/off) for use in modules
 
-`modules/datemanager.php` · **Category:** Libraries · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/datemanager.php` · **Category:** Libraries · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** NB-Core/modules (general)
 

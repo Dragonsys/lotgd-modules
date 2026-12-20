@@ -1,6 +1,6 @@
 # Race - Gnome (city)
 
-`modules/racegnome.php` · **Category:** Races · **Version:** 1.34 · **Author:** T. J. Brumfield - Enderandrew
+`classic-lotgd/racegnome.php` · **Category:** Races · **Version:** 1.34 · **Author:** T. J. Brumfield - Enderandrew
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racegnome.zip from dragonprime-reborn.ca
 

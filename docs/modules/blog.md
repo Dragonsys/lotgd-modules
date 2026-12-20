@@ -1,6 +1,6 @@
 # MightyE Blog
 
-`modules/blog.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/blog.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

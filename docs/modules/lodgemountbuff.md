@@ -1,6 +1,6 @@
 # Extended Mount Buff Rounds
 
-`modules/lodgemountbuff.php` · **Category:** Lodge · **Version:** 1.01 · **Author:** Iori, using Extra Forest Fights as a template
+`classic-lotgd/lodgemountbuff.php` · **Category:** Lodge · **Version:** 1.01 · **Author:** Iori, using Extra Forest Fights as a template
 **Requires:** None
 **Source:** lodgemountbuff0.zip from dragonprime-reborn.ca
 

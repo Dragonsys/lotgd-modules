@@ -1,6 +1,6 @@
 # Charm Display
 
-`modules/showcharm.php` · **Category:** Stat Display · **Version:** 1.11 · **Author:** Joshua Ecklund
+`classic-lotgd/showcharm.php` · **Category:** Stat Display · **Version:** 1.11 · **Author:** Joshua Ecklund
 **Requires:** None
 **Source:** showcharm.zip from dragonprime-reborn.ca
 

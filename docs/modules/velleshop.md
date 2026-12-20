@@ -1,6 +1,6 @@
 # Velle's Flower Shop
 
-`modules/velleshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Velle, based on code by Chris Vorndran, with additions by seekey
+`classic-lotgd/velleshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Velle, based on code by Chris Vorndran, with additions by seekey
 **Requires:** None
 **Source:** velleflowershop.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Fairy Dust
 
-`modules/fairydust.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Copied and pasted by Sneakabout, requested by the JCP
+`classic-lotgd/fairydust.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Copied and pasted by Sneakabout, requested by the JCP
 **Requires:** None
 
 ## Summary

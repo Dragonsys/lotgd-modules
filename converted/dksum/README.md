@@ -43,5 +43,5 @@ text, the word used for the kills (banners, skulls, teeth...) and its colour are
 - `dkreguser` also prints a dragon-kill total on the login page; activating both shows two lines (see its README).
 
 ## Original
-The unconverted module and its documentation: [`modules/dksum.php`](../../modules/dksum.php),
+The unconverted module and its documentation: [`classic-lotgd/dksum.php`](../../classic-lotgd/dksum.php),
 [`docs/modules/dksum.md`](../../docs/modules/dksum.md).

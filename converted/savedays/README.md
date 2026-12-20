@@ -56,5 +56,5 @@ maximum. Players can opt out of the bonus.
 - New accounts get their first row at the next system new day, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/savedays.php`](../../modules/savedays.php),
+The unconverted module and its documentation: [`classic-lotgd/savedays.php`](../../classic-lotgd/savedays.php),
 [`docs/modules/savedays.md`](../../docs/modules/savedays.md).

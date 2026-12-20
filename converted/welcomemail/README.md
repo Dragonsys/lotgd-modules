@@ -45,5 +45,5 @@ No player preferences.
 - No mail is sent for accounts made other ways than the sign-up page (the `process-create` hook fires only there).
 
 ## Original
-The unconverted module and its documentation: [`modules/welcomemail.php`](../../modules/welcomemail.php),
+The unconverted module and its documentation: [`classic-lotgd/welcomemail.php`](../../classic-lotgd/welcomemail.php),
 [`docs/modules/welcomemail.md`](../../docs/modules/welcomemail.md).

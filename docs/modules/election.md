@@ -1,6 +1,6 @@
 # Election System
 
-`modules/election.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout - modifications/enhancements Lonny Luberts
+`classic-lotgd/election.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout - modifications/enhancements Lonny Luberts
 **Requires:** townfinance 1.0
 **Source:** taxelectfin98.zip from dragonprime-reborn.ca
 

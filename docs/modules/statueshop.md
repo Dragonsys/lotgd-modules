@@ -1,6 +1,6 @@
 # Configurable Statue Shoppe
 
-`modules/statueshop.php` · **Category:** Village · **Version:** 1.26 · **Author:** Chris Vorndran
+`classic-lotgd/statueshop.php` · **Category:** Village · **Version:** 1.26 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** statueshop.zip from dragonprime-reborn.ca
 

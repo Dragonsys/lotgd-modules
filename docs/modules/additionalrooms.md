@@ -1,6 +1,6 @@
 # Dwelling additionalrooms
 
-`modules/additionalrooms.php` · **Category:** Dwellings · **Version:** 20060210 · **Author:** Christian Rutsch
+`classic-lotgd/additionalrooms.php` · **Category:** Dwellings · **Version:** 20060210 · **Author:** Christian Rutsch
 **Requires:** dwellings 20060105, inventory 2.0
 **Source:** additionalrooms.zip from dragonprime-reborn.ca
 

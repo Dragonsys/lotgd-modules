@@ -1,6 +1,6 @@
 # Pie Throwing Stall
 
-`modules/piestall.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/piestall.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark, parkprizes
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

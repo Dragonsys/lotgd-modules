@@ -1,6 +1,6 @@
 # The Potion Shop
 
-`modules/potionshop.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/potionshop.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None (useless without potion modules that hook into it)
 **Source:** potionpack.zip from dragonprime-reborn.ca
 

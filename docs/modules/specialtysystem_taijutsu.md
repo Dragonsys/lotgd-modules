@@ -1,6 +1,6 @@
 # Specialty System - Taijutsu
 
-`modules/specialtysystem_taijutsu.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/specialtysystem_taijutsu.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** specialtysystem 1.0 (Specialty System by Oliver Brendel)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

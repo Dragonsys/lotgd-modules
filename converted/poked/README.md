@@ -44,5 +44,5 @@ effect.
 - None known. As in the original, the hitpoint loss only happens to a player with more than `reward` hitpoints.
 
 ## Original
-The unconverted module and its documentation: [`modules/poked.php`](../../modules/poked.php),
+The unconverted module and its documentation: [`classic-lotgd/poked.php`](../../classic-lotgd/poked.php),
 [`docs/modules/poked.md`](../../docs/modules/poked.md).

@@ -1,6 +1,6 @@
 # Social Links on Bio Page
 
-`modules/sociallinks.php` · **Category:** User · **Version:** 2022.11.05 · **Author:** Tifa Zabat
+`classic-lotgd/sociallinks.php` · **Category:** User · **Version:** 2022.11.05 · **Author:** Tifa Zabat
 **Requires:** None
 **Source:** lotgd-archivist/logd_sociallinks
 

@@ -1,6 +1,6 @@
 # Dwellings Plunder The Dwelling
 
-`modules/dwellings_plunder.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/dwellings_plunder.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** dwellings 1.0
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

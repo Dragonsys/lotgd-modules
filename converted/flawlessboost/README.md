@@ -39,5 +39,5 @@ None.
   `buffbadguy` hook, so it is never boosted (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/flawlessboost.php`](../../modules/flawlessboost.php),
+The unconverted module and its documentation: [`classic-lotgd/flawlessboost.php`](../../classic-lotgd/flawlessboost.php),
 [`docs/modules/flawlessboost.md`](../../docs/modules/flawlessboost.md).

@@ -55,5 +55,5 @@ come back until the next new day.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/alienencounter.php`](../../modules/alienencounter.php),
+The unconverted module and its documentation: [`classic-lotgd/alienencounter.php`](../../classic-lotgd/alienencounter.php),
 [`docs/modules/alienencounter.md`](../../docs/modules/alienencounter.md).

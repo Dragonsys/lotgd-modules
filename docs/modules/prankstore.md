@@ -1,6 +1,6 @@
 # Prankatorium
 
-`modules/prankstore.php` · **Category:** Village · **Version:** 5.04 · **Author:** DaveS, idea by Stinei
+`classic-lotgd/prankstore.php` · **Category:** Village · **Version:** 5.04 · **Author:** DaveS, idea by Stinei
 **Requires:** None
 **Source:** prankstore.zip from dragonprime-reborn.ca
 

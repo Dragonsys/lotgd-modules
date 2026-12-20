@@ -35,5 +35,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gardenbench.php`](../../modules/gardenbench.php),
+The unconverted module and its documentation: [`classic-lotgd/gardenbench.php`](../../classic-lotgd/gardenbench.php),
 [`docs/modules/gardenbench.md`](../../docs/modules/gardenbench.md).

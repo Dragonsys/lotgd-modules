@@ -37,5 +37,5 @@ None.
 - The player's own title is not changed; the module only shows the gravestone.
 
 ## Original
-The unconverted module and its documentation: [`modules/ramiusdarling.php`](../../modules/ramiusdarling.php),
+The unconverted module and its documentation: [`classic-lotgd/ramiusdarling.php`](../../classic-lotgd/ramiusdarling.php),
 [`docs/modules/ramiusdarling.md`](../../docs/modules/ramiusdarling.md).

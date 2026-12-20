@@ -1,6 +1,6 @@
 # Mass Commentary Post
 
-`modules/mass_commentary_post.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/mass_commentary_post.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (mass_commentary_post.zip)
 

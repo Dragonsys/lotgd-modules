@@ -1,6 +1,6 @@
 # Creature Targets
 
-`modules/creaturetargets.php` · **Category:** General · **Version:** 2008-09-24 · **Author:** Dan Hall
+`classic-lotgd/creaturetargets.php` · **Category:** General · **Version:** 2008-09-24 · **Author:** Dan Hall
 **Requires:** None
 **Source:** creature_targets_20080924.zip from dragonprime-reborn.ca
 

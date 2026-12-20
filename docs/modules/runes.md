@@ -1,6 +1,6 @@
 # Rune Scavenging
 
-`modules/runes.php` · **Category:** Village · **Version:** 1.32 · **Author:** Chris Vorndran
+`classic-lotgd/runes.php` · **Category:** Village · **Version:** 1.32 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** runes.zip from dragonprime-reborn.ca
 

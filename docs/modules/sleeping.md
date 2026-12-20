@@ -1,6 +1,6 @@
 # Sleeping Dwarf
 
-`modules/sleeping.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** Robert - Coverted by: Arune
+`classic-lotgd/sleeping.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** Robert - Coverted by: Arune
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (sleeping098.zip)
 

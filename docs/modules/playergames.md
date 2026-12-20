@@ -1,6 +1,6 @@
 # Player Games
 
-`modules/playergames.php` · **Category:** Games · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/playergames.php` · **Category:** Games · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (needs at least one game module such as madmax, uno or wordpython)
 **Source:** playergames.zip from dragonprime-reborn.ca
 

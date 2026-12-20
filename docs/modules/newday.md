@@ -1,6 +1,6 @@
 # Allow Newday Purchasing
 
-`modules/newday.php` · **Category:** Village · **Version:** 1.0.2 · **Author:** kickme, coding correction by BansheeElhayn, idea by Iscariot
+`classic-lotgd/newday.php` · **Category:** Village · **Version:** 1.0.2 · **Author:** kickme, coding correction by BansheeElhayn, idea by Iscariot
 **Requires:** None
 **Source:** newday.zip from dragonprime-reborn.ca
 

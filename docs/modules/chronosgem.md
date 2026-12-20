@@ -1,6 +1,6 @@
 # Chronos Gem
 
-`modules/chronosgem.php` · **Category:** Lodge · **Version:** 1.01 · **Author:** Enhas, based on racestorm by Chris Vorndran
+`classic-lotgd/chronosgem.php` · **Category:** Lodge · **Version:** 1.01 · **Author:** Enhas, based on racestorm by Chris Vorndran
 **Requires:** None
 **Source:** chronosgem.zip from dragonprime-reborn.ca
 

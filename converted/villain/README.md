@@ -58,5 +58,5 @@ No player preferences.
   loss of the original rather than the game's `forestexploss` setting.
 
 ## Original
-The unconverted module and its documentation: [`modules/villain.php`](../../modules/villain.php),
+The unconverted module and its documentation: [`classic-lotgd/villain.php`](../../classic-lotgd/villain.php),
 [`docs/modules/villain.md`](../../docs/modules/villain.md).

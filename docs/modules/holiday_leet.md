@@ -1,6 +1,6 @@
 # Holiday - JCP's Birthday (l33t speak)
 
-`modules/holiday_leet.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/holiday_leet.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

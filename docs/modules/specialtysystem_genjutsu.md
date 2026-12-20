@@ -1,6 +1,6 @@
 # Specialty System - Genjutsu
 
-`modules/specialtysystem_genjutsu.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/specialtysystem_genjutsu.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** specialtysystem 1.0 (Specialty System by Oliver Brendel)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

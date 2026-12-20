@@ -1,6 +1,6 @@
 # City Funds
 
-`modules/cityfunds.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/cityfunds.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** cityleaders 20060210
 **Source:** Cities__cityleadersandfunds.zip from dragonprime-reborn.ca
 

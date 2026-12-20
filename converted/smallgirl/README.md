@@ -35,5 +35,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/smallgirl.php`](../../modules/smallgirl.php),
+The unconverted module and its documentation: [`classic-lotgd/smallgirl.php`](../../classic-lotgd/smallgirl.php),
 [`docs/modules/smallgirl.md`](../../docs/modules/smallgirl.md).

@@ -1,6 +1,6 @@
 # PvP Balancing based on DKs
 
-`modules/pvpbalance.php` · **Category:** PVP · **Version:** 1.04 · **Author:** Oliver Brendel, idea from XChrisX
+`classic-lotgd/pvpbalance.php` · **Category:** PVP · **Version:** 1.04 · **Author:** Oliver Brendel, idea from XChrisX
 **Requires:** None
 **Source:** pvpbalance.zip from dragonprime-reborn.ca
 

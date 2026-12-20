@@ -1,6 +1,6 @@
 # Tattoo Monster
 
-`modules/tatmonster.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/tatmonster.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** `petra` 1.0 (by Shannon Brown, core)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Topiary
 
-`modules/topiary.php` · **Category:** Gardens · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/topiary.php` · **Category:** Gardens · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** topiary_v1x.zip from dragonprime-reborn.ca
 

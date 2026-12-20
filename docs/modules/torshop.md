@@ -1,6 +1,6 @@
 # Der Torshop
 
-`modules/torshop.php` · **Category:** Stadttor · **Version:** 1.4 · **Author:** Apollon und BansheeElhayn
+`classic-lotgd/torshop.php` · **Category:** Stadttor · **Version:** 1.4 · **Author:** Apollon und BansheeElhayn
 **Requires:** stadttor 1.7 (by Apollon und BansheeElhayn)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

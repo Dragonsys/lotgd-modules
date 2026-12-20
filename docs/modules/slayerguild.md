@@ -1,6 +1,6 @@
 # Dark Slayer's Guild
 
-`modules/slayerguild.php` · **Category:** Village · **Version:** 1.51 · **Author:** Chris Vorndran
+`classic-lotgd/slayerguild.php` · **Category:** Village · **Version:** 1.51 · **Author:** Chris Vorndran
 **Requires:** None (uses alignment if active; hidden for holyguild members)
 **Source:** slayerguild.zip from dragonprime-reborn.ca
 

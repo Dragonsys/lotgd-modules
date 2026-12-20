@@ -1,6 +1,6 @@
 # Leprechaun
 
-`modules/lep.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** Robert, converted by Arune
+`classic-lotgd/lep.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** Robert, converted by Arune
 **Requires:** None
 **Source:** lep.zip from dragonprime-reborn.ca
 

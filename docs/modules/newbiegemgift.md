@@ -1,6 +1,6 @@
 # Newbie gem gift
 
-`modules/newbiegemgift.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/newbiegemgift.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** newbiegemgift.zip from dragonprime-reborn.ca
 

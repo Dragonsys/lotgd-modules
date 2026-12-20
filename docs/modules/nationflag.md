@@ -1,6 +1,6 @@
 # National Flags
 
-`modules/nationflag.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Chris Vorndran (idea: Robert)
+`classic-lotgd/nationflag.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Chris Vorndran (idea: Robert)
 **Requires:** None
 **Source:** nationflag.zip from dragonprime-reborn.ca
 

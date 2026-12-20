@@ -1,6 +1,6 @@
 # Der Richtplatz
 
-`modules/richtplatz.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
+`classic-lotgd/richtplatz.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
 **Requires:** stadttor 1.7
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

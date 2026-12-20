@@ -34,5 +34,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/frogpond.php`](../../modules/frogpond.php),
+The unconverted module and its documentation: [`classic-lotgd/frogpond.php`](../../classic-lotgd/frogpond.php),
 [`docs/modules/frogpond.md`](../../docs/modules/frogpond.md).

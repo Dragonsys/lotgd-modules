@@ -1,6 +1,6 @@
 # Race - Penguin based on Race - Storm Giant by Chris Vorndran
 
-`modules/racepenguin.php` · **Category:** Races · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/racepenguin.php` · **Category:** Races · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** icetown 1.0 (core download); `cities` for travel/home city; `icecaravan` optional
 **Source:** Races__racepenguin.zip from dragonprime-reborn.ca
 

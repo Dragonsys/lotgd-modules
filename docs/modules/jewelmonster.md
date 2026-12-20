@@ -1,6 +1,6 @@
 # Jewelry Monster
 
-`modules/jewelmonster.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Shannon Brown, based on tatmonster by Chris Vorndran
+`classic-lotgd/jewelmonster.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Shannon Brown, based on tatmonster by Chris Vorndran
 **Requires:** jeweler 1.0
 
 ## Summary

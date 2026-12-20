@@ -1,6 +1,6 @@
 # Easter Egg Hunt
 
-`modules/easteregghunt.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/easteregghunt.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** eastertown 1.0, easterbank 1.0
 **Source:** easteregghunt.zip from dragonprime-reborn.ca
 

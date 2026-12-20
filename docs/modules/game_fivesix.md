@@ -1,6 +1,6 @@
 # Five Sixes Dice Game
 
-`modules/game_fivesix.php` · **Category:** Darkhorse Game · **Version:** 1.7 · **Author:** Talisman
+`classic-lotgd/game_fivesix.php` · **Category:** Darkhorse Game · **Version:** 1.7 · **Author:** Talisman
 **Requires:** None (shows up only through the `darkhorse` module's old man)
 
 > **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install installs it but leaves it inactive.

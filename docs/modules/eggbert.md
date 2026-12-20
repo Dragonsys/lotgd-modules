@@ -1,6 +1,6 @@
 # Eggbert
 
-`modules/eggbert.php` · **Category:** Holidays|Easter Holiday · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/eggbert.php` · **Category:** Holidays|Easter Holiday · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs the Shinobi Legends inventory module and core function `datedifference_events()`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

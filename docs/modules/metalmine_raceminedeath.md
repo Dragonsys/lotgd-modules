@@ -1,6 +1,6 @@
 # Metal Mine Race Death Chances
 
-`modules/metalmine_raceminedeath.php` · **Category:** Materials · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/metalmine_raceminedeath.php` · **Category:** Materials · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** metalmine 5.0
 **Source:** metalmine_raceminedeath_v0.0.1.zip from dragonprime-reborn.ca
 

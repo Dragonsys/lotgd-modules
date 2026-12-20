@@ -52,5 +52,5 @@ None.
 - Un-mute still fires no hook (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/mutemod.php`](../../modules/mutemod.php),
+The unconverted module and its documentation: [`classic-lotgd/mutemod.php`](../../classic-lotgd/mutemod.php),
 [`docs/modules/mutemod.md`](../../docs/modules/mutemod.md).

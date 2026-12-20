@@ -42,5 +42,5 @@ Preferences page.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/bioequip.php`](../../modules/bioequip.php),
+The unconverted module and its documentation: [`classic-lotgd/bioequip.php`](../../classic-lotgd/bioequip.php),
 [`docs/modules/bioequip.md`](../../docs/modules/bioequip.md).

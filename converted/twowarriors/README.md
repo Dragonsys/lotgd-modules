@@ -69,5 +69,5 @@ No preferences.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/twowarriors.php`](../../modules/twowarriors.php),
+The unconverted module and its documentation: [`classic-lotgd/twowarriors.php`](../../classic-lotgd/twowarriors.php),
 [`docs/modules/twowarriors.md`](../../docs/modules/twowarriors.md).

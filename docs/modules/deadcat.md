@@ -1,6 +1,6 @@
 # Dead Cat
 
-`modules/deadcat.php` · **Category:** Graveyard Specials · **Version:** 1.4 · **Author:** Robert (maddrio.com)
+`classic-lotgd/deadcat.php` · **Category:** Graveyard Specials · **Version:** 1.4 · **Author:** Robert (maddrio.com)
 **Requires:** None
 **Source:** deadcat.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Default Commentary Color Selection
 
-`modules/defaultcolor.php` · **Category:** General · **Version:** 1.11 · **Author:** Joshua Ecklund
+`classic-lotgd/defaultcolor.php` · **Category:** General · **Version:** 1.11 · **Author:** Joshua Ecklund
 **Requires:** None
 **Source:** defaultcolor.zip from dragonprime-reborn.ca
 

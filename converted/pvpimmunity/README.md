@@ -50,5 +50,5 @@ Player preferences:
   are still never shown as a target to others.
 
 ## Original
-The unconverted module and its documentation: [`modules/pvpimmunity.php`](../../modules/pvpimmunity.php),
+The unconverted module and its documentation: [`classic-lotgd/pvpimmunity.php`](../../classic-lotgd/pvpimmunity.php),
 [`docs/modules/pvpimmunity.md`](../../docs/modules/pvpimmunity.md).

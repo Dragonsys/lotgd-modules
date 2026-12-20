@@ -1,6 +1,6 @@
 # Breakin Module
 
-`modules/breakin.php` · **Category:** Inn · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/breakin.php` · **Category:** Inn · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None (optional: `stocks`, `matthias`)
 
 ## Summary

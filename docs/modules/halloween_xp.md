@@ -1,6 +1,6 @@
 # Halloween XP (timelocked)
 
-`modules/halloween_xp.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/halloween_xp.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

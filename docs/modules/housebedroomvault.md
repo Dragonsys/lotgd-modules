@@ -1,6 +1,6 @@
 # House Rooms - Bedroom Vault
 
-`modules/housebedroomvault.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
+`classic-lotgd/housebedroomvault.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
 **Requires:** houserooms 2.5
 **Source:** housepack-098.zip from dragonprime-reborn.ca
 

@@ -38,5 +38,5 @@ village it removes the Curious Rock and Clan Halls links; in the inn it removes 
   module is added; the Dark Horse Tavern's etchings (`darkhorse`) are blocked.
 
 ## Original
-The unconverted module and its documentation: [`modules/commentblock.php`](../../modules/commentblock.php),
+The unconverted module and its documentation: [`classic-lotgd/commentblock.php`](../../classic-lotgd/commentblock.php),
 [`docs/modules/commentblock.md`](../../docs/modules/commentblock.md).

@@ -1,6 +1,6 @@
 # ipcheck
 
-`modules/ipcheck.php` · **Category:** Administrative · **Version:** 0.8 · **Author:** Rapsoel
+`classic-lotgd/ipcheck.php` · **Category:** Administrative · **Version:** 0.8 · **Author:** Rapsoel
 **Requires:** None
 **Source:** ipcheck.zip from dragonprime-reborn.ca
 

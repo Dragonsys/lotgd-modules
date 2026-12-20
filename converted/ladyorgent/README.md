@@ -55,5 +55,5 @@ kills to 0% at `dkmax`. A gem blocks further drops until the next new day.
 - With the defaults, keeping the item is as rewarding as returning it (doc Notes); unchanged.
 
 ## Original
-The unconverted module and its documentation: [`modules/ladyorgent.php`](../../modules/ladyorgent.php),
+The unconverted module and its documentation: [`classic-lotgd/ladyorgent.php`](../../classic-lotgd/ladyorgent.php),
 [`docs/modules/ladyorgent.md`](../../docs/modules/ladyorgent.md).

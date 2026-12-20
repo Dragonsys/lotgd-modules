@@ -1,6 +1,6 @@
 # Backpack
 
-`modules/backpack.php` · **Category:** Bkobjects · **Version:** 0.5 · **Author:** Billie Kennedy
+`classic-lotgd/backpack.php` · **Category:** Bkobjects · **Version:** 0.5 · **Author:** Billie Kennedy
 **Requires:** generalstore 1.0
 **Source:** backpack.zip from dragonprime-reborn.ca
 

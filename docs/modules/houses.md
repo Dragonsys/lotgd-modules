@@ -1,6 +1,6 @@
 # Houses
 
-`modules/houses.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/houses.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** None declared (uses lumberyard and quarry prefs)
 **Source:** houses.zip from dragonprime-reborn.ca
 

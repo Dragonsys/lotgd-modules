@@ -59,5 +59,5 @@ The converted Alignment Core (`alignment`) must be installed and active first.
 - The version string is the original's "1.".
 
 ## Original
-The unconverted module and its documentation: [`modules/wanderingholyman.php`](../../modules/wanderingholyman.php),
+The unconverted module and its documentation: [`classic-lotgd/wanderingholyman.php`](../../classic-lotgd/wanderingholyman.php),
 [`docs/modules/wanderingholyman.md`](../../docs/modules/wanderingholyman.md).

@@ -1,6 +1,6 @@
 # Rainbow Quest - Hunt for Gold
 
-`modules/rainbowquest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/rainbowquest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** None (`witchgarden` optional)
 **Source:** arena.zip from dragonprime-reborn.ca
 

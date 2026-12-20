@@ -1,6 +1,6 @@
 # Aging Mounts
 
-`modules/dragonstable.php` · **Category:** Mounts · **Version:** 5.0 · **Author:** DaveS, based on Garland's Stables by Lonny LUmbert, idea by Tim Distel
+`classic-lotgd/dragonstable.php` · **Category:** Mounts · **Version:** 5.0 · **Author:** DaveS, based on Garland's Stables by Lonny LUmbert, idea by Tim Distel
 **Requires:** None
 **Source:** dragonstable.zip from dragonprime-reborn.ca
 

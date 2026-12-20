@@ -1,6 +1,6 @@
 # Bellerophontes' Turm
 
-`modules/bellerophontes.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Oliver Wellinghoff
+`classic-lotgd/bellerophontes.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Oliver Wellinghoff
 **Requires:** None (uses alignment if active)
 **Source:** bellerophontes098.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Save dragonpoints
 
-`modules/dkspent_savepoints.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - Mad Props to XChrisX, updated by Kendaer
+`classic-lotgd/dkspent_savepoints.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - Mad Props to XChrisX, updated by Kendaer
 **Requires:** None
 **Source:** dkspent_savepoints0.zip from dragonprime-reborn.ca
 

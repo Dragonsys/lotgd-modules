@@ -1,6 +1,6 @@
 # Email String Creator
 
-`modules/esc.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/esc.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** esc.zip from dragonprime-reborn.ca
 

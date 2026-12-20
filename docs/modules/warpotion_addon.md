@@ -1,6 +1,6 @@
 # War Potions
 
-`modules/warpotion_addon.php` · **Category:** Clanwar · **Version:** 1.3 · **Author:** CortalUX
+`classic-lotgd/warpotion_addon.php` · **Category:** Clanwar · **Version:** 1.3 · **Author:** CortalUX
 **Requires:** potionshop 1.0, clanwar 1.9
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 

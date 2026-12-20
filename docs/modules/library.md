@@ -1,6 +1,6 @@
 # The Library
 
-`modules/library.php` · **Category:** Library · **Version:** 2.75 · **Author:** Chris Vorndran, original idea: Cleodelia
+`classic-lotgd/library.php` · **Category:** Library · **Version:** 2.75 · **Author:** Chris Vorndran, original idea: Cleodelia
 **Requires:** None
 **Source:** librarypack.zip from dragonprime-reborn.ca
 

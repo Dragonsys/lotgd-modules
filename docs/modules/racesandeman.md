@@ -1,6 +1,6 @@
 # Race - Sandeman
 
-`modules/racesandeman.php` · **Category:** Races · **Version:** 1.0 · **Author:** Coding by Silverfox, Sandeman Race created by Ann Wilson
+`classic-lotgd/racesandeman.php` · **Category:** Races · **Version:** 1.0 · **Author:** Coding by Silverfox, Sandeman Race created by Ann Wilson
 **Requires:** `racehuman` must be installed (install refuses otherwise)
 **Source:** Races__racesandeman0.zip from dragonprime-reborn.ca
 

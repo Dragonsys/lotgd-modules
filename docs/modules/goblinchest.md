@@ -1,6 +1,6 @@
 # Goblin Chest
 
-`modules/goblinchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/goblinchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** goblinchest.zip from dragonprime-reborn.ca
 

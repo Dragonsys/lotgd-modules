@@ -1,6 +1,6 @@
 # Emoticons
 
-`modules/emoticons.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts, Dannic, and CortalUX
+`classic-lotgd/emoticons.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts, Dannic, and CortalUX
 **Requires:** None
 **Source:** emoticons_2.zip from dragonprime-reborn.ca
 

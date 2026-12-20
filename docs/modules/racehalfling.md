@@ -1,6 +1,6 @@
 # Race - Halfling
 
-`modules/racehalfling.php` · **Category:** Races · **Version:** 1.13 · **Author:** Sneakabout, altered by Enderandrew
+`classic-lotgd/racehalfling.php` · **Category:** Races · **Version:** 1.13 · **Author:** Sneakabout, altered by Enderandrew
 **Requires:** racegnome 1.31
 **Source:** Races__racehalfling.zip from dragonprime-reborn.ca
 

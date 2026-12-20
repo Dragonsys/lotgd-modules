@@ -1,6 +1,6 @@
 # Petition Antispam
 
-`modules/petition_antispam.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/petition_antispam.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** petition_antispam_v0.0.1.zip from dragonprime-reborn.ca
 

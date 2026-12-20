@@ -1,6 +1,6 @@
 # Stat Tracker
 
-`modules/stattracker.php` · **Category:** Stat Display · **Version:** 1.7 · **Author:** Dan Norton
+`classic-lotgd/stattracker.php` · **Category:** Stat Display · **Version:** 1.7 · **Author:** Dan Norton
 **Requires:** None
 
 ## Summary

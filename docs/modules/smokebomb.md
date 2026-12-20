@@ -1,6 +1,6 @@
 # Smoke Bomb
 
-`modules/smokebomb.php` · **Category:** Lodge · **Version:** 1.02 · **Author:** Enhas, based on racestorm by Chris Vorndran
+`classic-lotgd/smokebomb.php` · **Category:** Lodge · **Version:** 1.02 · **Author:** Enhas, based on racestorm by Chris Vorndran
 **Requires:** thieves 1.7 (core distribution)
 **Source:** smokebomb.zip from dragonprime-reborn.ca
 

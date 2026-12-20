@@ -1,6 +1,6 @@
 # Rumors
 
-`modules/rumors.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
+`classic-lotgd/rumors.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
 **Requires:** dragoneggs 1.0
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Ghost Town
 
-`modules/ghosttown.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/ghosttown.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None declared; relies on the `cities` module for travel and location registration.
 
 ## Summary

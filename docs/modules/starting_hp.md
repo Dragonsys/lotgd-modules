@@ -1,6 +1,6 @@
 # Starting HP
 
-`modules/starting_hp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Gary Hartzell, special thanks to Dave S and Shadow Raven
+`classic-lotgd/starting_hp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Gary Hartzell, special thanks to Dave S and Shadow Raven
 **Requires:** None
 **Source:** starting_hp.zip from dragonprime-reborn.ca
 

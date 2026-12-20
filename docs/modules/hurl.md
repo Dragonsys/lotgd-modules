@@ -1,6 +1,6 @@
 # Hurl Player
 
-`modules/hurl.php` · **Category:** Travel · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/hurl.php` · **Category:** Travel · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** cities 1.0
 **Source:** hurl.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Thunder Storm
 
-`modules/thunderstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/thunderstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** thunderstorm_v1.1.zip from dragonprime-reborn.ca
 

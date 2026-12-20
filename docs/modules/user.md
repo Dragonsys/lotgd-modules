@@ -1,6 +1,6 @@
 # User
 
-`modules/user.php` · **Category:** Administrative · **Version:** 0.03 · **Author:** Arvex
+`classic-lotgd/user.php` · **Category:** Administrative · **Version:** 0.03 · **Author:** Arvex
 **Requires:** None
 **Source:** user.zip from dragonprime-reborn.ca
 

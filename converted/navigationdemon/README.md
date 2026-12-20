@@ -58,5 +58,5 @@ button. Each use is counted in a preference.
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/navigationdemon.php`](../../modules/navigationdemon.php),
-[`modules/navigationdemon/`](../../modules/navigationdemon/), [`docs/modules/navigationdemon.md`](../../docs/modules/navigationdemon.md).
+The unconverted module and its documentation: [`classic-lotgd/navigationdemon.php`](../../classic-lotgd/navigationdemon.php),
+[`classic-lotgd/navigationdemon/`](../../classic-lotgd/navigationdemon/), [`docs/modules/navigationdemon.md`](../../docs/modules/navigationdemon.md).

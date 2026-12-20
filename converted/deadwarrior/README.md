@@ -36,5 +36,5 @@ written to the debug log.
 - None known. As in the original there is no daily limit.
 
 ## Original
-The unconverted module and its documentation: [`modules/deadwarrior.php`](../../modules/deadwarrior.php),
+The unconverted module and its documentation: [`classic-lotgd/deadwarrior.php`](../../classic-lotgd/deadwarrior.php),
 [`docs/modules/deadwarrior.md`](../../docs/modules/deadwarrior.md).

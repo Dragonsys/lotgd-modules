@@ -1,6 +1,6 @@
 # Dwellings made private
 
-`modules/privatedwellings.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/privatedwellings.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (meant for the Dwellings module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

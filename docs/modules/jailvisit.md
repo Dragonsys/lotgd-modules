@@ -1,6 +1,6 @@
 # Visit a foe
 
-`modules/jailvisit.php` · **Category:** Jail · **Version:** 20050426 · **Author:** Sixf00t4 - from Sichae's Estate Break-in
+`classic-lotgd/jailvisit.php` · **Category:** Jail · **Version:** 20050426 · **Author:** Sixf00t4 - from Sichae's Estate Break-in
 **Requires:** jail 20050310
 **Source:** jailvisit.zip from dragonprime-reborn.ca
 

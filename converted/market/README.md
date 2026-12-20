@@ -66,5 +66,5 @@ the `market` section, 25 lines.
 - `show_nav` and the `market` preference are declared but unused, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/market.php`](../../modules/market.php),
+The unconverted module and its documentation: [`classic-lotgd/market.php`](../../classic-lotgd/market.php),
 [`docs/modules/market.md`](../../docs/modules/market.md).

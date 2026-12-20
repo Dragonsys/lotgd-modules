@@ -1,6 +1,6 @@
 # Magic Mirror
 
-`modules/magicmirror.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
+`classic-lotgd/magicmirror.php` · **Category:** General · **Version:** 2.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** magicmirror.zip from dragonprime-reborn.ca
 

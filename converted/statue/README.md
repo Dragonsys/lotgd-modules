@@ -47,5 +47,5 @@ No player preferences.
 - A dragon slayer becomes the hero even if an admin set `hero` by hand; the setting is simply overwritten.
 
 ## Original
-The unconverted module and its documentation: [`modules/statue.php`](../../modules/statue.php),
+The unconverted module and its documentation: [`classic-lotgd/statue.php`](../../classic-lotgd/statue.php),
 [`docs/modules/statue.md`](../../docs/modules/statue.md).

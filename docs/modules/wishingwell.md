@@ -1,6 +1,6 @@
 # Wishingwell
 
-`modules/wishingwell.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** DaFish, updated by Robert
+`classic-lotgd/wishingwell.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** DaFish, updated by Robert
 **Requires:** None
 **Source:** wishingwell.zip from dragonprime-reborn.ca
 

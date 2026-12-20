@@ -1,6 +1,6 @@
 # Secondaryweapon
 
-`modules/secondweapon.php` · **Category:** PQcomp · **Version:** 2.21 · **Author:** Lonny Luberts
+`classic-lotgd/secondweapon.php` · **Category:** PQcomp · **Version:** 2.21 · **Author:** Lonny Luberts
 **Requires:** None (optional altcurrency)
 **Source:** secondweapon98.zip from dragonprime-reborn.ca
 

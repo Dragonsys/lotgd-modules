@@ -40,5 +40,5 @@ No player preferences.
 - It runs alongside the bundled `findgold` (or `findgold2`), so players find gold more often (as intended).
 
 ## Original
-The unconverted module and its documentation: [`modules/findgold3.php`](../../modules/findgold3.php),
+The unconverted module and its documentation: [`classic-lotgd/findgold3.php`](../../classic-lotgd/findgold3.php),
 [`docs/modules/findgold3.md`](../../docs/modules/findgold3.md).

@@ -1,6 +1,6 @@
 # Dwelling Editor
 
-`modules/dwellingseditor.php` · **Category:** Dwellings · **Version:** 20060109 · **Author:** Sixf00t4
+`classic-lotgd/dwellingseditor.php` · **Category:** Dwellings · **Version:** 20060109 · **Author:** Sixf00t4
 **Requires:** dwellings 20060105
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

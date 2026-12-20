@@ -1,6 +1,6 @@
 # Hitchhiking Module
 
-`modules/hitch.php` · **Category:** Travel · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/hitch.php` · **Category:** Travel · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None declared; built around the `cities` travel system.
 
 ## Summary

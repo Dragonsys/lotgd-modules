@@ -49,5 +49,5 @@ the last sneeze, while they have many forest fights left, and (optionally) while
   game's own setting, not this module's.
 
 ## Original
-The unconverted module and its documentation: [`modules/sneeze.php`](../../modules/sneeze.php),
+The unconverted module and its documentation: [`classic-lotgd/sneeze.php`](../../classic-lotgd/sneeze.php),
 [`docs/modules/sneeze.md`](../../docs/modules/sneeze.md).

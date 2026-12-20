@@ -111,5 +111,5 @@ attack buff and costs a forest fight; losing kills the player. Every ending tell
   the event chances back.
 
 ## Original
-The unconverted module and its documentation: [`modules/spellingbee.php`](../../modules/spellingbee.php),
-[`modules/spellingbee/`](../../modules/spellingbee/), [`docs/modules/spellingbee.md`](../../docs/modules/spellingbee.md).
+The unconverted module and its documentation: [`classic-lotgd/spellingbee.php`](../../classic-lotgd/spellingbee.php),
+[`classic-lotgd/spellingbee/`](../../classic-lotgd/spellingbee/), [`docs/modules/spellingbee.md`](../../docs/modules/spellingbee.md).

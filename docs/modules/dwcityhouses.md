@@ -1,6 +1,6 @@
 # Cityhouse Dwellings
 
-`modules/dwcityhouses.php` · **Category:** Dwellings · **Version:** 20051221 · **Author:** Nightborn based on Sixf00t4s work
+`classic-lotgd/dwcityhouses.php` · **Category:** Dwellings · **Version:** 20051221 · **Author:** Nightborn based on Sixf00t4s work
 **Requires:** dwellings 20051206 (Sixf00t4)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

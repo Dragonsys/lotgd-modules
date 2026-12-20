@@ -39,5 +39,5 @@ No player preferences.
 - The forest event keeps its weight of 100, as common as the most common forest events.
 
 ## Original
-The unconverted module and its documentation: [`modules/annoyingkid.php`](../../modules/annoyingkid.php),
+The unconverted module and its documentation: [`classic-lotgd/annoyingkid.php`](../../classic-lotgd/annoyingkid.php),
 [`docs/modules/annoyingkid.md`](../../docs/modules/annoyingkid.md).

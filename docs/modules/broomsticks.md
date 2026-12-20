@@ -1,6 +1,6 @@
 # Broomstick Ride
 
-`modules/broomsticks.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, Tweaks by DaveS
+`classic-lotgd/broomsticks.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, Tweaks by DaveS
 **Requires:** amusementpark, parkprizes (Amusement Park Package; no versions given)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

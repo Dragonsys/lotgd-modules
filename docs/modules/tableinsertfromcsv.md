@@ -1,6 +1,6 @@
 # Insert into tables from CSV
 
-`modules/tableinsertfromcsv.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/tableinsertfromcsv.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

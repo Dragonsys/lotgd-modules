@@ -1,6 +1,6 @@
 # Save turns
 
-`modules/sturns.php` · **Category:** General · **Version:** 1.0 · **Author:** Simon Welsh
+`classic-lotgd/sturns.php` · **Category:** General · **Version:** 1.0 · **Author:** Simon Welsh
 **Requires:** None
 **Source:** sturns.tar.gz from dragonprime-reborn.ca
 

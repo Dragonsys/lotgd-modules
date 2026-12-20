@@ -1,6 +1,6 @@
 # Delete Commentary
 
-`modules/commentdelete.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Seekey based on an idea by Feyaria
+`classic-lotgd/commentdelete.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Seekey based on an idea by Feyaria
 **Requires:** None
 **Source:** commentdelete0.zip from dragonprime-reborn.ca
 

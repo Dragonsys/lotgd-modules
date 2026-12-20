@@ -1,6 +1,6 @@
 # Mushroom Forest Event
 
-`modules/mushrooms.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Shannon Brown, based on mushstrength by RPGSL
+`classic-lotgd/mushrooms.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Shannon Brown, based on mushstrength by RPGSL
 **Requires:** None (optional: food)
 **Source:** mushrooms.zip from dragonprime-reborn.ca
 

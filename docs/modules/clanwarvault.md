@@ -1,6 +1,6 @@
 # Clan War Vault
 
-`modules/clanwarvault.php` · **Category:** Clan · **Version:** 1.0 · **Author:** ShadowRaven
+`classic-lotgd/clanwarvault.php` · **Category:** Clan · **Version:** 1.0 · **Author:** ShadowRaven
 **Requires:** clanpyramid 1.1+
 **Source:** Clans__clanpyramid.zip from dragonprime-reborn.ca
 

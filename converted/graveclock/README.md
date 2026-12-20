@@ -50,5 +50,5 @@ text (for example "A sinister demon hangs upon the door, chanting that the new d
   About page does, so it reads as hours, minutes and seconds left (the time to the next game day is always under a day).
 
 ## Original
-The unconverted module and its documentation: [`modules/graveclock.php`](../../modules/graveclock.php),
-[`modules/graveclock/`](../../modules/graveclock/), [`docs/modules/graveclock.md`](../../docs/modules/graveclock.md).
+The unconverted module and its documentation: [`classic-lotgd/graveclock.php`](../../classic-lotgd/graveclock.php),
+[`classic-lotgd/graveclock/`](../../classic-lotgd/graveclock/), [`docs/modules/graveclock.md`](../../docs/modules/graveclock.md).

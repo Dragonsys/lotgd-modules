@@ -1,6 +1,6 @@
 # Mount DK and ID Display for Mount Editor
 
-`modules/mountdkdisplay.php` · **Category:** Mounts · **Version:** 1.0 · **Author:** Iori and Kickme
+`classic-lotgd/mountdkdisplay.php` · **Category:** Mounts · **Version:** 1.0 · **Author:** Iori and Kickme
 **Requires:** None
 **Source:** mountdkdisplay.zip from dragonprime-reborn.ca
 

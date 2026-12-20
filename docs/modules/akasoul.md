@@ -1,6 +1,6 @@
 # Akatsuki Souls
 
-`modules/akasoul.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/akasoul.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** slayerguild 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

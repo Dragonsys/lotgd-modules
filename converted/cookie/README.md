@@ -51,5 +51,5 @@ None.
   navs).
 
 ## Original
-The unconverted module and its documentation: [`modules/cookie.php`](../../modules/cookie.php),
+The unconverted module and its documentation: [`classic-lotgd/cookie.php`](../../classic-lotgd/cookie.php),
 [`docs/modules/cookie.md`](../../docs/modules/cookie.md).

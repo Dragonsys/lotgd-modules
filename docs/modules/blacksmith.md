@@ -1,6 +1,6 @@
 # Blacksmith
 
-`modules/blacksmith.php` · **Category:** Village · **Version:** 1.02 · **Author:** Sigg
+`classic-lotgd/blacksmith.php` · **Category:** Village · **Version:** 1.02 · **Author:** Sigg
 **Requires:** None
 **Source:** blacksmith0.zip from dragonprime-reborn.ca
 

@@ -40,5 +40,5 @@ Each new day the player gets a few points (default 1), and each dragon kill give
 - Points are added to `donation` (the lifetime total), so they mix with real donations, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/donationday.php`](../../modules/donationday.php),
-[`modules/donationday/`](../../modules/donationday/), [`docs/modules/donationday.md`](../../docs/modules/donationday.md).
+The unconverted module and its documentation: [`classic-lotgd/donationday.php`](../../classic-lotgd/donationday.php),
+[`classic-lotgd/donationday/`](../../classic-lotgd/donationday/), [`docs/modules/donationday.md`](../../docs/modules/donationday.md).

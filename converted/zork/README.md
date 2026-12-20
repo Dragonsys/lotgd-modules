@@ -113,5 +113,5 @@ death overlord. The text blames a random other player for locking him in.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/zork.php`](../../modules/zork.php),
+The unconverted module and its documentation: [`classic-lotgd/zork.php`](../../classic-lotgd/zork.php),
 [`docs/modules/zork.md`](../../docs/modules/zork.md).

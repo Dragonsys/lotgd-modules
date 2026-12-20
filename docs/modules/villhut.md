@@ -1,6 +1,6 @@
 # Villager's Hut
 
-`modules/villhut.php` · **Category:** Village · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/villhut.php` · **Category:** Village · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

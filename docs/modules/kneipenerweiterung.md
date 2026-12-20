@@ -1,6 +1,6 @@
 # Kneipenerweiterungen (Inn Extensions)
 
-`modules/kneipenerweiterung.php` · **Category:** Inn · **Version:** 1.2 · **Author:** Oliver Wellinghoff, Nico Lachmann
+`classic-lotgd/kneipenerweiterung.php` · **Category:** Inn · **Version:** 1.2 · **Author:** Oliver Wellinghoff, Nico Lachmann
 **Requires:** mod_rp (Moderate Roleplay by Michael Jandke), drinks (Exotic Drinks)
 **Source:** kneipenerweiterung.zip from dragonprime-reborn.ca
 

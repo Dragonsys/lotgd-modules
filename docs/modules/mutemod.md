@@ -1,6 +1,6 @@
 # Mute Moderation
 
-`modules/mutemod.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Sneakabout
+`classic-lotgd/mutemod.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Sneakabout
 **Requires:** None
 
 ## Summary

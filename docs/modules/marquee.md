@@ -1,6 +1,6 @@
 # Holiday Marquee
 
-`modules/marquee.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/marquee.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (pizza vouchers come from `hepzibah`; staff names from `stafflist` if active)
 
 ## Summary

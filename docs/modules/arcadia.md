@@ -1,6 +1,6 @@
 # Arcadia Village
 
-`modules/arcadia.php` · **Category:** Village · **Version:** 2.1 · **Author:** Dhampir Kampf
+`classic-lotgd/arcadia.php` · **Category:** Village · **Version:** 2.1 · **Author:** Dhampir Kampf
 **Requires:** None
 **Source:** arcadia.zip from dragonprime-reborn.ca
 

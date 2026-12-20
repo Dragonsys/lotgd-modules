@@ -1,6 +1,6 @@
 # Ruin World 2: Dinosaur World
 
-`modules/ruinworld2.php` · **Category:** Forest Specials · **Version:** 5.21 · **Author:** DaveS
+`classic-lotgd/ruinworld2.php` · **Category:** Forest Specials · **Version:** 5.21 · **Author:** DaveS
 **Requires:** None (optional lostruins, allprefseditor, alignment)
 **Source:** ruinworld20.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Gladiator Arena's
 
-`modules/arena.php` · **Category:** Village · **Version:** 1.4 · **Author:** Kalazaar
+`classic-lotgd/arena.php` · **Category:** Village · **Version:** 1.4 · **Author:** Kalazaar
 **Requires:** None (the Magical Arena half needs the separate `magicarena` module)
 **Source:** arena.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Pinata
 
-`modules/pinata.php` · **Category:** Forest Specials · **Version:** 2.2 · **Author:** Elessa and Talisman
+`classic-lotgd/pinata.php` · **Category:** Forest Specials · **Version:** 2.2 · **Author:** Elessa and Talisman
 **Requires:** None (optional `gardenparty`, `cities`)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Race - Custom Troll Weapons
 
-`modules/customweapons_troll.php` · **Category:** Races · **Version:** 1.1 · **Author:** Christian Rutsch
+`classic-lotgd/customweapons_troll.php` · **Category:** Races · **Version:** 1.1 · **Author:** Christian Rutsch
 **Requires:** racetroll 1.0 (core module), racedwarf 1.1 (core module)
 **Source:** customweapons_troll.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Mushroom Strength
 
-`modules/mushstrength.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+`classic-lotgd/mushstrength.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
 **Requires:** None
 **Source:** mushstrength.zip from dragonprime-reborn.ca
 

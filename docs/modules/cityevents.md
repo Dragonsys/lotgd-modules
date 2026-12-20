@@ -1,6 +1,6 @@
 # City Events
 
-`modules/cityevents.php` · **Category:** Village · **Version:** 0.0.1 · **Author:** MarcTheSlayer, original module by Sixf00t4
+`classic-lotgd/cityevents.php` · **Category:** Village · **Version:** 0.0.1 · **Author:** MarcTheSlayer, original module by Sixf00t4
 **Requires:** cityprefs 20070417
 **Source:** Cities__cityevents_v0.0.1.zip from dragonprime-reborn.ca
 

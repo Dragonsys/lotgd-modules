@@ -34,5 +34,5 @@ None known. Blocking the link is enough: Resurrection's forced navigation refuse
 new-clan form cannot be reached by typing its address.
 
 ## Original
-The unconverted module and its documentation: [`modules/clanrequirements.php`](../../modules/clanrequirements.php),
+The unconverted module and its documentation: [`classic-lotgd/clanrequirements.php`](../../classic-lotgd/clanrequirements.php),
 [`docs/modules/clanrequirements.md`](../../docs/modules/clanrequirements.md).

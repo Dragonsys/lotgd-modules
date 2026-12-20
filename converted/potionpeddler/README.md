@@ -68,5 +68,5 @@ days. The riskier potions need enough "leftover" max HP (max HP above level x 10
 - "Is the rainbox potion here today?" keeps the original's typo in the settings page label.
 
 ## Original
-The unconverted module and its documentation: [`modules/potionpeddler.php`](../../modules/potionpeddler.php),
+The unconverted module and its documentation: [`classic-lotgd/potionpeddler.php`](../../classic-lotgd/potionpeddler.php),
 [`docs/modules/potionpeddler.md`](../../docs/modules/potionpeddler.md).

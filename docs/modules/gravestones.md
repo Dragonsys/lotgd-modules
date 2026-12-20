@@ -1,6 +1,6 @@
 # GraveStones
 
-`modules/gravestones.php` · **Category:** Shades · **Version:** 1.0 · **Author:** ShadowRaven
+`classic-lotgd/gravestones.php` · **Category:** Shades · **Version:** 1.0 · **Author:** ShadowRaven
 **Requires:** None
 **Source:** gravestones.zip from dragonprime-reborn.ca
 

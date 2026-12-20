@@ -1,6 +1,6 @@
 # Specialty - Tactics
 
-`modules/specialtytacticsskills.php` · **Category:** Specialties · **Version:** 1.31 · **Author:** Rewritten by Enderandrew, original by Lonny Luberts, based on work by Sixf00t4
+`classic-lotgd/specialtytacticsskills.php` · **Category:** Specialties · **Version:** 1.31 · **Author:** Rewritten by Enderandrew, original by Lonny Luberts, based on work by Sixf00t4
 **Requires:** None (optional book in `lonnycastle`'s library)
 **Source:** Specialties__specialtytacticsskills.zip from dragonprime-reborn.ca
 

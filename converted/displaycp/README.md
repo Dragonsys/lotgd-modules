@@ -61,5 +61,5 @@ the same section and label is one row; rows under different labels or sections a
 - The bar has the game's single bar colour.
 
 ## Original
-The unconverted module and its documentation: [`modules/displaycp.php`](../../modules/displaycp.php),
+The unconverted module and its documentation: [`classic-lotgd/displaycp.php`](../../classic-lotgd/displaycp.php),
 [`docs/modules/displaycp.md`](../../docs/modules/displaycp.md).

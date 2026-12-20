@@ -41,5 +41,5 @@ them away because they are still a farmboy. Players with enough kills, and playe
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/dkreq4gldldrs.php`](../../modules/dkreq4gldldrs.php),
+The unconverted module and its documentation: [`classic-lotgd/dkreq4gldldrs.php`](../../classic-lotgd/dkreq4gldldrs.php),
 [`docs/modules/dkreq4gldldrs.md`](../../docs/modules/dkreq4gldldrs.md).

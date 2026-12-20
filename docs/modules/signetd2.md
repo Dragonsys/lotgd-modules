@@ -1,6 +1,6 @@
 # Signet Maze 2: Aarde Temple
 
-`modules/signetd2.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS
+`classic-lotgd/signetd2.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS
 **Requires:** signetsale 5.01
 **Source:** signetseries.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Isolde Banking
 
-`modules/isoldebanking.php` · **Category:** Forest · **Version:** 0.9 · **Author:** Gucky2000
+`classic-lotgd/isoldebanking.php` · **Category:** Forest · **Version:** 0.9 · **Author:** Gucky2000
 **Requires:** None
 **Source:** isoldebanking.zip from dragonprime-reborn.ca
 

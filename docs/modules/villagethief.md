@@ -1,6 +1,6 @@
 # Village Thief
 
-`modules/villagethief.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Eth
+`classic-lotgd/villagethief.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Eth
 **Requires:** None
 **Source:** villagethief.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Data Privacy Module and Downloader
 
-`modules/gdpr.php` · **Category:** Data Privacy · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/gdpr.php` · **Category:** Data Privacy · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

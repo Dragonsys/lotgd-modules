@@ -1,6 +1,6 @@
 # Creation Addon Index Display
 
-`modules/creationaddon_indexdisplay.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel, based on Creation Addon by Billie Kennedy
+`classic-lotgd/creationaddon_indexdisplay.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel, based on Creation Addon by Billie Kennedy
 **Requires:** None (reads settings of `creationaddon`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Race - Formorian Monk
 
-`modules/raceformorianmonk.php` · **Category:** Races · **Version:** 1.0 · **Author:** DaFish
+`classic-lotgd/raceformorianmonk.php` · **Category:** Races · **Version:** 1.0 · **Author:** DaFish
 **Requires:** specialtymonkskills 1.6; racetroll (checked at install)
 **Source:** Races__raceformorianmonk.zip from dragonprime-reborn.ca
 

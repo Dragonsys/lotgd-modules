@@ -1,6 +1,6 @@
 # St. Patrick's Day Leprechaun
 
-`modules/stpatsday.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert - Talisman
+`classic-lotgd/stpatsday.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert - Talisman
 **Requires:** None
 **Source:** stpatsday0.zip from dragonprime-reborn.ca
 

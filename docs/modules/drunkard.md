@@ -1,6 +1,6 @@
 # Drunkard
 
-`modules/drunkard.php` · **Category:** Inn Specials · **Version:** 1.0 · **Author:** JT Traub, with mods suggested by Jason Still
+`classic-lotgd/drunkard.php` · **Category:** Inn Specials · **Version:** 1.0 · **Author:** JT Traub, with mods suggested by Jason Still
 **Requires:** None
 
 ## Summary

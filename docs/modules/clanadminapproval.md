@@ -1,6 +1,6 @@
 # Clan Approval
 
-`modules/clanadminapproval.php` · **Category:** Clan · **Version:** 20070829b · **Author:** Sixf00t4
+`classic-lotgd/clanadminapproval.php` · **Category:** Clan · **Version:** 20070829b · **Author:** Sixf00t4
 **Requires:** None
 **Source:** Clans__clanadminapproval00.zip from dragonprime-reborn.ca
 

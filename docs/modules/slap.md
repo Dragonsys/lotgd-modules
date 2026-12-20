@@ -1,6 +1,6 @@
 # Slap Challenge
 
-`modules/slap.php` · **Category:** General · **Version:** 1.3 · **Author:** Josh Elwell - Sanctum
+`classic-lotgd/slap.php` · **Category:** General · **Version:** 1.3 · **Author:** Josh Elwell - Sanctum
 **Requires:** None
 **Source:** slap.zip from dragonprime-reborn.ca
 

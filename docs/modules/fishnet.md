@@ -1,6 +1,6 @@
 # Atlantis Fishnet
 
-`modules/fishnet.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kristen Fox, Eric Stevens
+`classic-lotgd/fishnet.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kristen Fox, Eric Stevens
 **Requires:** None
 **Source:** fishnet.zip from dragonprime-reborn.ca
 

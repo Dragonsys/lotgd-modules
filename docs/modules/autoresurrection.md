@@ -1,6 +1,6 @@
 # AutoResurrection
 
-`modules/autoresurrection.php` · **Category:** General · **Version:** 1.3 · **Author:** Damien
+`classic-lotgd/autoresurrection.php` · **Category:** General · **Version:** 1.3 · **Author:** Damien
 **Requires:** None
 **Source:** autoresurrection.zip from dragonprime-reborn.ca
 

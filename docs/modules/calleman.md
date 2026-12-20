@@ -1,6 +1,6 @@
 # Village Shell Giver
 
-`modules/calleman.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/calleman.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None declared (only does anything with `highcity`, `caravan`/`icecaravan`, `crying`, `calletrader`)
 
 ## Summary

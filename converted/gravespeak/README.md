@@ -64,5 +64,5 @@ pass is used up by one visit. The pass is gone at the next new day either way.
   village's. The code for it stays for a game that has the module.
 
 ## Original
-The unconverted module and its documentation: [`modules/gravespeak.php`](../../modules/gravespeak.php),
+The unconverted module and its documentation: [`classic-lotgd/gravespeak.php`](../../classic-lotgd/gravespeak.php),
 [`docs/modules/gravespeak.md`](../../docs/modules/gravespeak.md).

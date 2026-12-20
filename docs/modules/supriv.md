@@ -1,6 +1,6 @@
 # SU-Priv Module
 
-`modules/supriv.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Arune - Kevin Hatfield, bug fixes by Dragon89
+`classic-lotgd/supriv.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Arune - Kevin Hatfield, bug fixes by Dragon89
 **Requires:** None (works with the bladder, odor and usechow modules)
 **Source:** supriv.zip from dragonprime-reborn.ca
 

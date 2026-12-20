@@ -1,6 +1,6 @@
 # EGW Stamina System
 
-`modules/stamina.php` · **Category:** EGW Systems · **Version:** 1.1 · **Author:** Gary Hartzell
+`classic-lotgd/stamina.php` · **Category:** EGW Systems · **Version:** 1.1 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** lotgd-archivist/logd_modules (from stamina1.1.zip)
 

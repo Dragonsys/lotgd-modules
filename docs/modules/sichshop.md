@@ -1,6 +1,6 @@
 # Sichae's Apple Shop
 
-`modules/sichshop.php` · **Category:** Village · **Version:** 2.0 · **Author:** Chris Vorndran
+`classic-lotgd/sichshop.php` · **Category:** Village · **Version:** 2.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** sichshop.zip from dragonprime-reborn.ca
 

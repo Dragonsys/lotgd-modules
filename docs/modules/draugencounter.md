@@ -1,6 +1,6 @@
 # Draug Encounter
 
-`modules/draugencounter.php` · **Category:** Valhalla Specials · **Version:** 1.1 · **Author:** Eth (Lich Encounter), Valhalla modification by Kalisiin
+`classic-lotgd/draugencounter.php` · **Category:** Valhalla Specials · **Version:** 1.1 · **Author:** Eth (Lich Encounter), Valhalla modification by Kalisiin
 **Requires:** None declared (needs the `valhalla` module, which provides the `ancienthall` event location)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

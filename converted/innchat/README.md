@@ -36,5 +36,5 @@ None. There are no preferences either.
 - None known. The `innchatter` hook fires from the inn's opening text, which Resurrection keeps.
 
 ## Original
-The unconverted module and its documentation: [`modules/innchat.php`](../../modules/innchat.php),
+The unconverted module and its documentation: [`classic-lotgd/innchat.php`](../../classic-lotgd/innchat.php),
 [`docs/modules/innchat.md`](../../docs/modules/innchat.md).

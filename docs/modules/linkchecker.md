@@ -1,6 +1,6 @@
 # Linkchecker for your installed modules
 
-`modules/linkchecker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Oliver Brendel
+`classic-lotgd/linkchecker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** linkchecker.zip from dragonprime-reborn.ca
 

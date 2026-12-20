@@ -42,5 +42,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/showoff.php`](../../modules/showoff.php),
+The unconverted module and its documentation: [`classic-lotgd/showoff.php`](../../classic-lotgd/showoff.php),
 [`docs/modules/showoff.md`](../../docs/modules/showoff.md).

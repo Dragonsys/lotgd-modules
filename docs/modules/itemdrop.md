@@ -1,6 +1,6 @@
 # Item Drop Module
 
-`modules/itemdrop.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Turock
+`classic-lotgd/itemdrop.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Turock
 **Requires:** None
 **Source:** itemdrop.zip from dragonprime-reborn.ca
 

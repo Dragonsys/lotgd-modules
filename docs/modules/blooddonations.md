@@ -1,6 +1,6 @@
 # Blood Donations
 
-`modules/blooddonations.php` · **Category:** Village · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/blooddonations.php` · **Category:** Village · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** blooddonations_v1.0.0.zip from dragonprime-reborn.ca
 

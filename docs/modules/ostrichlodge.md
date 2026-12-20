@@ -1,6 +1,6 @@
 # Ostrich Lodge Award
 
-`modules/ostrichlodge.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Billie Kennedy, Lonny Luberts
+`classic-lotgd/ostrichlodge.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Billie Kennedy, Lonny Luberts
 **Requires:** garlandstables (checked at install, not declared)
 **Source:** ostrichlodge.zip from dragonprime-reborn.ca
 

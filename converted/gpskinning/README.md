@@ -59,6 +59,6 @@ whatever the profession is called. `pending` shows the crafted item waiting to b
 - Crafted armor and weapons are set directly on the player (as the original did); the game's own armor and weapon shops do not know the module's items.
 
 ## Original
-The unconverted module and its documentation: [`modules/gpskinning.php`](../../modules/gpskinning.php),
-[`docs/modules/gpskinning.md`](../../docs/modules/gpskinning.md). The shared files it used are in [`modules/lib/`](../../modules/lib/) (`gphook.php`, `gprun.php`, `gpfunc.php`); the pack's own folder is
-[`modules/gpmining/`](../../modules/gpmining/) (`readme.txt` and a copy of `gpfunc.php`).
+The unconverted module and its documentation: [`classic-lotgd/gpskinning.php`](../../classic-lotgd/gpskinning.php),
+[`docs/modules/gpskinning.md`](../../docs/modules/gpskinning.md). The shared files it used are in [`classic-lotgd/lib/`](../../classic-lotgd/lib/) (`gphook.php`, `gprun.php`, `gpfunc.php`); the pack's own folder is
+[`classic-lotgd/gpmining/`](../../classic-lotgd/gpmining/) (`readme.txt` and a copy of `gpfunc.php`).

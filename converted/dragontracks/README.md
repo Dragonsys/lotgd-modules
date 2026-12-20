@@ -31,5 +31,5 @@ None.
 - None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/dragontracks.php`](../../modules/dragontracks.php),
+The unconverted module and its documentation: [`classic-lotgd/dragontracks.php`](../../classic-lotgd/dragontracks.php),
 [`docs/modules/dragontracks.md`](../../docs/modules/dragontracks.md).

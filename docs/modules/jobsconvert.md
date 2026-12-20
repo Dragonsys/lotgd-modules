@@ -1,6 +1,6 @@
 # Jobs Converter
 
-`modules/jobsconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/jobsconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** None
 **Source:** jobsplus0.zip from dragonprime-reborn.ca
 

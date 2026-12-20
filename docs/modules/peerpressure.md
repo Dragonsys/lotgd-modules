@@ -1,6 +1,6 @@
 # Peer Pressure
 
-`modules/peerpressure.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Red Yates
+`classic-lotgd/peerpressure.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Red Yates
 **Requires:** None (uses `dragonplace` if active)
 
 ## Summary

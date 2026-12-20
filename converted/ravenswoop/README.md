@@ -33,5 +33,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/ravenswoop.php`](../../modules/ravenswoop.php),
+The unconverted module and its documentation: [`classic-lotgd/ravenswoop.php`](../../classic-lotgd/ravenswoop.php),
 [`docs/modules/ravenswoop.md`](../../docs/modules/ravenswoop.md).

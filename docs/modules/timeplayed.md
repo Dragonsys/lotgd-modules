@@ -1,6 +1,6 @@
 # Time Played Counter
 
-`modules/timeplayed.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/timeplayed.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

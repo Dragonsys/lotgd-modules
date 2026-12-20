@@ -1,6 +1,6 @@
 # Die Hoehle (Waldspecial) (The Cave, forest special)
 
-`modules/elis_special_hoehle.php` · **Category:** Eliwoods Module · **Version:** 1.1b · **Author:** Eliwood
+`classic-lotgd/elis_special_hoehle.php` · **Category:** Eliwoods Module · **Version:** 1.1b · **Author:** Eliwood
 **Requires:** None (calls an external `give_new_loot()` function)
 **Source:** elis_special_hoehle.zip from dragonprime-reborn.ca
 

@@ -46,5 +46,5 @@ None.
 - One preference lookup per online player, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/hiddenplayers.php`](../../modules/hiddenplayers.php),
+The unconverted module and its documentation: [`classic-lotgd/hiddenplayers.php`](../../classic-lotgd/hiddenplayers.php),
 [`docs/modules/hiddenplayers.md`](../../docs/modules/hiddenplayers.md).

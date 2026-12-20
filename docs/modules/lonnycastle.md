@@ -1,6 +1,6 @@
 # Lonny's Castle
 
-`modules/lonnycastle.php` · **Category:** PQcomp · **Version:** 2.03 · **Author:** Lonny Luberts, contributions by Hex
+`classic-lotgd/lonnycastle.php` · **Category:** PQcomp · **Version:** 2.03 · **Author:** Lonny Luberts, contributions by Hex
 **Requires:** None (optional integration with trading, alignment, usechow, drinks, bladder, odor, morgue and the specialty modules)
 **Source:** lonnycastle98.zip from dragonprime-reborn.ca
 

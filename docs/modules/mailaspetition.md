@@ -1,6 +1,6 @@
 # Mail as petition
 
-`modules/mailaspetition.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Rohen von Falkenbruch
+`classic-lotgd/mailaspetition.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Rohen von Falkenbruch
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

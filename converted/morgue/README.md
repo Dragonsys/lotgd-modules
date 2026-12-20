@@ -57,5 +57,5 @@ The module was translated from German.
 - Burying clears the morgue's record and writes the news line; it does not touch the player, who stays dead.
 
 ## Original
-The unconverted module and its documentation: [`modules/morgue.php`](../../modules/morgue.php),
+The unconverted module and its documentation: [`classic-lotgd/morgue.php`](../../classic-lotgd/morgue.php),
 [`docs/modules/morgue.md`](../../docs/modules/morgue.md).

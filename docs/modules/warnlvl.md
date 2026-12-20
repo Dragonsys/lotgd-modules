@@ -1,6 +1,6 @@
 # Warning Level and Bans
 
-`modules/warnlvl.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Sephiroth
+`classic-lotgd/warnlvl.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Sephiroth
 **Requires:** None
 **Source:** warning.zip from dragonprime-reborn.ca
 

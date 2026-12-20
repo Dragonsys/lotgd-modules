@@ -1,6 +1,6 @@
 # Dark Sorceress
 
-`modules/darksorceress.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** shadowblack
+`classic-lotgd/darksorceress.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** shadowblack
 **Requires:** alignment 1.7 (WebPixie, Lonny Luberts and Chris Vorndran)
 **Source:** darksorceress0.zip from dragonprime-reborn.ca
 

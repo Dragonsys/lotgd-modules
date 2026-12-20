@@ -1,6 +1,6 @@
 # Specialty - Care of Magical Creatures
 
-`modules/specialtymagicalcreatures.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** JollyGG
+`classic-lotgd/specialtymagicalcreatures.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** JollyGG
 **Requires:** None
 **Source:** harry-potter-specialty-pack-2-JollyGG.zip from dragonprime-reborn.ca
 

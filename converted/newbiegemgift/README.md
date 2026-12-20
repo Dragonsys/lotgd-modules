@@ -53,5 +53,5 @@ Player preferences:
 - The default message says "two gems" whatever `numgems` is set to (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/newbiegemgift.php`](../../modules/newbiegemgift.php),
+The unconverted module and its documentation: [`classic-lotgd/newbiegemgift.php`](../../classic-lotgd/newbiegemgift.php),
 [`docs/modules/newbiegemgift.md`](../../docs/modules/newbiegemgift.md).

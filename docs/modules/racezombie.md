@@ -1,6 +1,6 @@
 # Race - Zombie
 
-`modules/racezombie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Dan Hall, based on the Humans race by Eric Stevens
+`classic-lotgd/racezombie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Dan Hall, based on the Humans race by Eric Stevens
 **Requires:** None (`cities` optional for the village)
 **Source:** improbable_races.zip from dragonprime-reborn.ca
 

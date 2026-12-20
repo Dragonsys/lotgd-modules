@@ -1,6 +1,6 @@
 # World Map
 
-`modules/worldmap.php` · **Category:** Map · **Version:** 1.6g · **Author:** Aes
+`classic-lotgd/worldmap.php` · **Category:** Map · **Version:** 1.6g · **Author:** Aes
 **Requires:** cities (checked at install)
 **Source:** worldmap.zip from dragonprime-reborn.ca
 

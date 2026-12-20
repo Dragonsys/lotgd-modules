@@ -1,6 +1,6 @@
 # Core Blocknavs
 
-`modules/blockCoreNavs.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
+`classic-lotgd/blockCoreNavs.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

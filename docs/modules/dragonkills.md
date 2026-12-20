@@ -1,6 +1,6 @@
 # DragonKill Display
 
-`modules/dragonkills.php` · **Category:** Stat Display · **Version:** 0.3 · **Author:** Michael Tartre, modified by MarcTheSlayer
+`classic-lotgd/dragonkills.php` · **Category:** Stat Display · **Version:** 0.3 · **Author:** Michael Tartre, modified by MarcTheSlayer
 **Requires:** None
 **Source:** dragonkills0.zip from dragonprime-reborn.ca
 

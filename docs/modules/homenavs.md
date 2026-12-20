@@ -1,6 +1,6 @@
 # Home Navs
 
-`modules/homenavs.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
+`classic-lotgd/homenavs.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** homenavs98.zip from dragonprime-reborn.ca
 

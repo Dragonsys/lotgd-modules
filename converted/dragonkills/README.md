@@ -37,5 +37,5 @@ stats.
 None known. (The author text keeps its colour codes, as the bundled `game_fivesix` does.)
 
 ## Original
-The unconverted module and its documentation: [`modules/dragonkills.php`](../../modules/dragonkills.php),
+The unconverted module and its documentation: [`classic-lotgd/dragonkills.php`](../../classic-lotgd/dragonkills.php),
 [`docs/modules/dragonkills.md`](../../docs/modules/dragonkills.md).

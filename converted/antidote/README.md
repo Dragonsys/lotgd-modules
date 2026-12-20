@@ -51,5 +51,5 @@ No preferences.
 - The tent's link appears only while the player has a listed buff.
 
 ## Original
-The unconverted module and its documentation: [`modules/antidote.php`](../../modules/antidote.php),
+The unconverted module and its documentation: [`classic-lotgd/antidote.php`](../../classic-lotgd/antidote.php),
 [`docs/modules/antidote.md`](../../docs/modules/antidote.md).

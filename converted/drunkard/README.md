@@ -51,5 +51,5 @@ spills over the player, who loses a point of charm. The drunk shows up a limited
   default, so nothing happens until an admin raises it. This is the game's own setting, not this module's.
 
 ## Original
-The unconverted module and its documentation: [`modules/drunkard.php`](../../modules/drunkard.php),
+The unconverted module and its documentation: [`classic-lotgd/drunkard.php`](../../classic-lotgd/drunkard.php),
 [`docs/modules/drunkard.md`](../../docs/modules/drunkard.md).

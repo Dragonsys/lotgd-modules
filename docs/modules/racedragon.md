@@ -1,6 +1,6 @@
 # Race - Green Dragon
 
-`modules/racedragon.php` · **Category:** Races · **Version:** 2.0 · **Author:** Adam Churchill
+`classic-lotgd/racedragon.php` · **Category:** Races · **Version:** 2.0 · **Author:** Adam Churchill
 **Requires:** racehuman 1.0, specialtygreendragon 1.0 (not publicly released)
 **Source:** Races__racegreendragon.zip from dragonprime-reborn.ca
 

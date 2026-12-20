@@ -1,6 +1,6 @@
 # Recent SQL/PHP history
 
-`modules/recentsql.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/recentsql.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None (extends the core Raw SQL/PHP page)
 
 ## Summary

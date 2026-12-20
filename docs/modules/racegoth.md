@@ -1,6 +1,6 @@
 # Race - Goth
 
-`modules/racegoth.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Vampire by Chris Vorndran
+`classic-lotgd/racegoth.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Vampire by Chris Vorndran
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racegoth0.zip from dragonprime-reborn.ca
 

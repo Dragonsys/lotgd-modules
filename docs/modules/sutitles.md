@@ -1,6 +1,6 @@
 # Musik
 
-`modules/sutitles.php` · **Category:** General · **Version:** 1.0 · **Author:** Vancha March
+`classic-lotgd/sutitles.php` · **Category:** General · **Version:** 1.0 · **Author:** Vancha March
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

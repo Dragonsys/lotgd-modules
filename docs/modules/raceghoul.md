@@ -1,6 +1,6 @@
 # Race - Ghoul
 
-`modules/raceghoul.php` · **Category:** Races · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/raceghoul.php` · **Category:** Races · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** racevamp (checked at install)
 **Source:** Races__raceghoul.zip from dragonprime-reborn.ca
 

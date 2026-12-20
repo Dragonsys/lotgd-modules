@@ -1,6 +1,6 @@
 # Signet Converter
 
-`modules/signetconvert.php` · **Category:** Converter · **Version:** 5.22 · **Author:** DaveS
+`classic-lotgd/signetconvert.php` · **Category:** Converter · **Version:** 5.22 · **Author:** DaveS
 **Requires:** signetsale, signetd1, signetd2, signetd3, signetd4, signetd5 (all 3.0, by DaveS)
 **Source:** signetseries.zip from dragonprime-reborn.ca
 

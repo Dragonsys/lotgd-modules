@@ -1,6 +1,6 @@
 # Charm Drain
 
-`modules/cpdrain.php` · **Category:** RPG · **Version:** 1.01 · **Author:** Christian Rutsch, translation by Enderandrew
+`classic-lotgd/cpdrain.php` · **Category:** RPG · **Version:** 1.01 · **Author:** Christian Rutsch, translation by Enderandrew
 **Requires:** None
 **Source:** cpdrain.zip from dragonprime-reborn.ca
 

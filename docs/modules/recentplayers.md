@@ -1,6 +1,6 @@
 # Recent Players List
 
-`modules/recentplayers.php` · **Category:** Village · **Version:** 1.2 · **Author:** Joshua Ecklund
+`classic-lotgd/recentplayers.php` · **Category:** Village · **Version:** 1.2 · **Author:** Joshua Ecklund
 **Requires:** None
 **Source:** recentplayers.zip from dragonprime-reborn.ca
 

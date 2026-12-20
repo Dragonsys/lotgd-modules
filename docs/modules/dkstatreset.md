@@ -1,6 +1,6 @@
 # DK Stats Reset
 
-`modules/dkstatreset.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/dkstatreset.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** dkstatreset_v0.0.2.zip from dragonprime-reborn.ca
 

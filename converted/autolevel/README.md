@@ -58,5 +58,5 @@ reaches the next level, they gain a level (+1 level, +10 max HP and a full heal,
 - The master can still come to the player through the game's auto-challenge in the village, as in 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/autolevel.php`](../../modules/autolevel.php),
+The unconverted module and its documentation: [`classic-lotgd/autolevel.php`](../../classic-lotgd/autolevel.php),
 [`docs/modules/autolevel.md`](../../docs/modules/autolevel.md).

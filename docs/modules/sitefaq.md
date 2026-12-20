@@ -1,6 +1,6 @@
 # Site FaQs
 
-`modules/sitefaq.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/sitefaq.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None (uses emoticons if active)
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

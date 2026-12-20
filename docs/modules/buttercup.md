@@ -1,6 +1,6 @@
 # Butter Cup
 
-`modules/buttercup.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/buttercup.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** buttercup.zip from dragonprime-reborn.ca
 

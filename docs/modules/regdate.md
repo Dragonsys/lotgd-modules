@@ -1,6 +1,6 @@
 # Registration Date
 
-`modules/regdate.php` · **Category:** General · **Version:** 1.0 · **Author:** Sixf00t4 and CortalUX
+`classic-lotgd/regdate.php` · **Category:** General · **Version:** 1.0 · **Author:** Sixf00t4 and CortalUX
 **Requires:** None
 **Source:** regdate.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Garden of Honor
 
-`modules/midgargarden.php` · **Category:** Village · **Version:** 1.0 · **Author:** Gilwen
+`classic-lotgd/midgargarden.php` · **Category:** Village · **Version:** 1.0 · **Author:** Gilwen
 **Requires:** None
 **Source:** gardenofhonor.zip from dragonprime-reborn.ca
 

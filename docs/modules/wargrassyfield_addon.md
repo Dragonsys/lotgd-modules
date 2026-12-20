@@ -1,6 +1,6 @@
 # Grassy Field - Addon
 
-`modules/wargrassyfield_addon.php` · **Category:** Clanwar · **Version:** 1.2 · **Author:** CortalUX
+`classic-lotgd/wargrassyfield_addon.php` · **Category:** Clanwar · **Version:** 1.2 · **Author:** CortalUX
 **Requires:** clanwar 1.9, grassyfield 1.1
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 

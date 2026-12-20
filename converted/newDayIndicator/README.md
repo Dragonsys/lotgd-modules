@@ -35,5 +35,5 @@ None.
 - The original's `debug()` line stays: staff with debug output on see the minutes in the debug output.
 
 ## Original
-The unconverted module and its documentation: [`modules/newDayIndicator.php`](../../modules/newDayIndicator.php),
+The unconverted module and its documentation: [`classic-lotgd/newDayIndicator.php`](../../classic-lotgd/newDayIndicator.php),
 [`docs/modules/newDayIndicator.md`](../../docs/modules/newDayIndicator.md).

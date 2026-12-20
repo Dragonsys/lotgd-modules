@@ -1,6 +1,6 @@
 # Race - Lupine
 
-`modules/racelupe.php` · **Category:** Races · **Version:** 1.0 · **Author:** Rowne Mastaile
+`classic-lotgd/racelupe.php` · **Category:** Races · **Version:** 1.0 · **Author:** Rowne Mastaile
 **Requires:** None (the village needs `cities`; the "spirit ride home" needs a one-line edit to `worldmap.php`/`cities.php`)
 **Source:** Races__racelupe-098.zip from dragonprime-reborn.ca
 

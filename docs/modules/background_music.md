@@ -1,6 +1,6 @@
 # Background Music
 
-`modules/background_music.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/background_music.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** background_music.zip from dragonprime-reborn.ca
 

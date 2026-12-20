@@ -1,6 +1,6 @@
 # Holiday - Talk like a Troll day
 
-`modules/holiday_troll.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/holiday_troll.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** holiday_troll.zip from dragonprime-reborn.ca
 

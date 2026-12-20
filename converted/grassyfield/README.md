@@ -51,5 +51,5 @@ None.
 - The mount itself does not change, so nothing reloads `$playermount`.
 
 ## Original
-The unconverted module and its documentation: [`modules/grassyfield.php`](../../modules/grassyfield.php),
+The unconverted module and its documentation: [`classic-lotgd/grassyfield.php`](../../classic-lotgd/grassyfield.php),
 [`docs/modules/grassyfield.md`](../../docs/modules/grassyfield.md).

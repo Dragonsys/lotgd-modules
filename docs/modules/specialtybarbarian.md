@@ -1,6 +1,6 @@
 # Specialty - Barbarian
 
-`modules/specialtybarbarian.php` · **Category:** Specialties · **Version:** 1.11 · **Author:** Enderandrew
+`classic-lotgd/specialtybarbarian.php` · **Category:** Specialties · **Version:** 1.11 · **Author:** Enderandrew
 **Requires:** None (optional tie-in with lonnycastle)
 **Source:** Specialties__specialtybarbarian.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Stones
 
-`modules/stonesgame.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/stonesgame.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** pqcasino (not declared in `requires`, but the hook is only installed if pqcasino is active)
 **Source:** stonesgame98.zip from dragonprime-reborn.ca
 

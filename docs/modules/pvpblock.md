@@ -1,6 +1,6 @@
 # PvP Block
 
-`modules/pvpblock.php` · **Category:** PVP · **Version:** 1.2.1 · **Author:** CortalUX
+`classic-lotgd/pvpblock.php` · **Category:** PVP · **Version:** 1.2.1 · **Author:** CortalUX
 **Requires:** None (optional `alignment`, `clanwar`)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Soul Doodads
 
-`modules/souldoodad.php` · **Category:** Graveyard · **Version:** 1.0.0 · **Author:** Simon Welsh, idea by Elessa
+`classic-lotgd/souldoodad.php` · **Category:** Graveyard · **Version:** 1.0.0 · **Author:** Simon Welsh, idea by Elessa
 **Requires:** None
 **Source:** souldoodad.tar.gz from dragonprime-reborn.ca
 

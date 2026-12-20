@@ -1,6 +1,6 @@
 # Consolation Prize
 
-`modules/consolation.php` · **Category:** Graveyard · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/consolation.php` · **Category:** Graveyard · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 **Source:** consolation.zip from dragonprime-reborn.ca
 

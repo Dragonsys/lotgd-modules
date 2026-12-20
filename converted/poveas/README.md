@@ -69,5 +69,5 @@ away. A new day resets the hunting turns; a dragon kill takes away the dog, bow,
 - None known beyond the above. The hunting turns reset only on a real new day (not a resurrection), as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/poveas.php`](../../modules/poveas.php),
-[`modules/lib/poveas.php`](../../modules/lib/poveas.php), [`docs/modules/poveas.md`](../../docs/modules/poveas.md).
+The unconverted module and its documentation: [`classic-lotgd/poveas.php`](../../classic-lotgd/poveas.php),
+[`classic-lotgd/lib/poveas.php`](../../classic-lotgd/lib/poveas.php), [`docs/modules/poveas.md`](../../docs/modules/poveas.md).

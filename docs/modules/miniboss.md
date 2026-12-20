@@ -1,6 +1,6 @@
 # Mini Bosses
 
-`modules/miniboss.php` · **Category:** Forest · **Version:** 5.03 · **Author:** DaveS
+`classic-lotgd/miniboss.php` · **Category:** Forest · **Version:** 5.03 · **Author:** DaveS
 **Requires:** None (uses the cities module's `homecity` pref if present)
 **Source:** miniboss0.zip from dragonprime-reborn.ca
 

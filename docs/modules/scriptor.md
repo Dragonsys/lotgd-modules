@@ -1,6 +1,6 @@
 # The Scriptor
 
-`modules/scriptor.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Christian Rutsch
+`classic-lotgd/scriptor.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** scriptor.zip from dragonprime-reborn.ca
 

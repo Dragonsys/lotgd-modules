@@ -1,6 +1,6 @@
 # Mailarchive
 
-`modules/mailarchive.php` · **Category:** Mail · **Version:** 1.01 · **Author:** Oliver Brendel
+`classic-lotgd/mailarchive.php` · **Category:** Mail · **Version:** 1.01 · **Author:** Oliver Brendel
 **Requires:** None (uses Shinobi Legends' mail hooks)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

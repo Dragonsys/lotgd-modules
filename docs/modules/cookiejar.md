@@ -1,6 +1,6 @@
 # Cookie Jar
 
-`modules/cookiejar.php` · **Category:** Made By Night · **Version:** 3.9 · **Author:** Night
+`classic-lotgd/cookiejar.php` · **Category:** Made By Night · **Version:** 3.9 · **Author:** Night
 **Requires:** None
 **Source:** cookiejar0.zip from dragonprime-reborn.ca
 

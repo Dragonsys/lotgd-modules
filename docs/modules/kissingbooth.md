@@ -1,6 +1,6 @@
 # The Kissing Booth
 
-`modules/kissingbooth.php` · **Category:** Village · **Version:** 1.1 · **Author:** Chris Murray
+`classic-lotgd/kissingbooth.php` · **Category:** Village · **Version:** 1.1 · **Author:** Chris Murray
 **Requires:** None
 
 ## Summary

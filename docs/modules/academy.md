@@ -1,6 +1,6 @@
 # Dycedarg's Academy
 
-`modules/academy.php` · **Category:** Village · **Version:** 1.31 · **Author:** Chris Vorndran (idea by Michael Caternolo, changes by Aelia)
+`classic-lotgd/academy.php` · **Category:** Village · **Version:** 1.31 · **Author:** Chris Vorndran (idea by Michael Caternolo, changes by Aelia)
 **Requires:** None
 **Source:** academy.zip from dragonprime-reborn.ca
 

@@ -37,5 +37,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/wishingwell.php`](../../modules/wishingwell.php),
+The unconverted module and its documentation: [`classic-lotgd/wishingwell.php`](../../classic-lotgd/wishingwell.php),
 [`docs/modules/wishingwell.md`](../../docs/modules/wishingwell.md).

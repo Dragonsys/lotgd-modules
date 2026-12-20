@@ -1,6 +1,6 @@
 # Witch Hut
 
-`modules/witchhut.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Anpera, conversion by Christian Rutsch
+`classic-lotgd/witchhut.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Anpera, conversion by Christian Rutsch
 **Requires:** None (optional: drinks, lovers, outhouse, lottery)
 **Source:** witchhut.zip from dragonprime-reborn.ca
 

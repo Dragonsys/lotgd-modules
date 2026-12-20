@@ -1,6 +1,6 @@
 # Trading Converter
 
-`modules/tradingconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/tradingconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** None (used once, together with the old and new `trading` modules)
 **Source:** tradingmodified.zip from dragonprime-reborn.ca
 

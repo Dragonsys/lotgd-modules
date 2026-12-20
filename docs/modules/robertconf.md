@@ -1,6 +1,6 @@
 # Confections Shop
 
-`modules/robertconf.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran, idea: Robert
+`classic-lotgd/robertconf.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran, idea: Robert
 **Requires:** None
 **Source:** robertconf.zip from dragonprime-reborn.ca
 

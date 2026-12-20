@@ -1,6 +1,6 @@
 # Lady Erwin - The White Rat
 
-`modules/ladyerwin.php` · **Category:** Forest Specials · **Version:** 1.06 · **Author:** Oliver Brendel
+`classic-lotgd/ladyerwin.php` · **Category:** Forest Specials · **Version:** 1.06 · **Author:** Oliver Brendel
 **Requires:** None (supports alignment)
 **Source:** ladyerwin0.zip from dragonprime-reborn.ca
 

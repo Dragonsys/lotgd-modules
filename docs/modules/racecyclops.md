@@ -1,6 +1,6 @@
 # Race - Cyclops
 
-`modules/racecyclops.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos
+`classic-lotgd/racecyclops.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos
 **Requires:** None
 **Source:** Races__RacePack.zip from dragonprime-reborn.ca
 

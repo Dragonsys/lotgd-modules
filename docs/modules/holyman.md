@@ -1,6 +1,6 @@
 # Holy Man
 
-`modules/holyman.php` · **Category:** Graveyard Specials · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/holyman.php` · **Category:** Graveyard Specials · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** holyman.zip from dragonprime-reborn.ca
 

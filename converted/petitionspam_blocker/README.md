@@ -53,5 +53,5 @@ petition is cancelled with a message that tells a real person to try another bro
   are told not to change them.
 
 ## Original
-The unconverted module and its documentation: [`modules/petitionspam_blocker.php`](../../modules/petitionspam_blocker.php),
+The unconverted module and its documentation: [`classic-lotgd/petitionspam_blocker.php`](../../classic-lotgd/petitionspam_blocker.php),
 [`docs/modules/petitionspam_blocker.md`](../../docs/modules/petitionspam_blocker.md).

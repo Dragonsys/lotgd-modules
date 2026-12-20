@@ -1,6 +1,6 @@
 # Advertising -- Google
 
-`modules/advertising_google.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/advertising_google.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None declared (only useful with the `advertising` module)
 
 ## Summary

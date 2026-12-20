@@ -39,5 +39,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/showlastregistered.php`](../../modules/showlastregistered.php),
+The unconverted module and its documentation: [`classic-lotgd/showlastregistered.php`](../../classic-lotgd/showlastregistered.php),
 [`docs/modules/showlastregistered.md`](../../docs/modules/showlastregistered.md).

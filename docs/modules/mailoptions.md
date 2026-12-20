@@ -1,6 +1,6 @@
 # Mail Options
 
-`modules/mailoptions.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/mailoptions.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** mailoptions0.zip from dragonprime-reborn.ca
 

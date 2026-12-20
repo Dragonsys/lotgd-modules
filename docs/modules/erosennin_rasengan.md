@@ -1,6 +1,6 @@
 # Ero Sennin - Rasengan Extension
 
-`modules/erosennin_rasengan.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/erosennin_rasengan.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** erosennin 1.03, specialtysystem_rasengan 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

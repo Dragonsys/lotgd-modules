@@ -1,6 +1,6 @@
 # Casper RPS Game - Haunted House
 
-`modules/casperhh.php` · **Category:** Haunted House · **Version:** 1.2 · **Author:** Robert, incorporated and edited by KainStrider
+`classic-lotgd/casperhh.php` · **Category:** Haunted House · **Version:** 1.2 · **Author:** Robert, incorporated and edited by KainStrider
 **Requires:** None declared (needs `hauntedhouse` to be reachable)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

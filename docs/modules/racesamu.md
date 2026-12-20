@@ -1,6 +1,6 @@
 # Race - Samurai
 
-`modules/racesamu.php` · **Category:** Races · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/racesamu.php` · **Category:** Races · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None (lives in the `racehuman` village if that is active)
 **Source:** Races__racesamu.zip from dragonprime-reborn.ca
 

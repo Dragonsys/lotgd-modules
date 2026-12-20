@@ -1,6 +1,6 @@
 # Hara's Bakery
 
-`modules/bakery.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
+`classic-lotgd/bakery.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
 **Requires:** None (jail module optional for the cake; allprefseditor needed for the admin editor)
 **Source:** bakery0.zip from dragonprime-reborn.ca
 

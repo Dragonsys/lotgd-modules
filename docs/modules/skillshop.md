@@ -1,6 +1,6 @@
 # Minzer's Skill Shop
 
-`modules/skillshop.php` · **Category:** Village · **Version:** 2.3 · **Author:** Reznarth, updated by Chris Vorndran
+`classic-lotgd/skillshop.php` · **Category:** Village · **Version:** 2.3 · **Author:** Reznarth, updated by Chris Vorndran
 **Requires:** None
 **Source:** skillshop.zip from dragonprime-reborn.ca
 

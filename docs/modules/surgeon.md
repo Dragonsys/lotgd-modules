@@ -1,6 +1,6 @@
 # Plastic surgeon
 
-`modules/surgeon.php` · **Category:** Village · **Version:** 1.0 · **Author:** Moi
+`classic-lotgd/surgeon.php` · **Category:** Village · **Version:** 1.0 · **Author:** Moi
 **Requires:** None
 **Source:** surgeon.zip from dragonprime-reborn.ca
 

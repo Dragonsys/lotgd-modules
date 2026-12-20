@@ -1,6 +1,6 @@
 # Pvps to forest fights
 
-`modules/pvpstoforest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Damien
+`classic-lotgd/pvpstoforest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Damien
 **Requires:** None
 **Source:** pvpstoforest.zip from dragonprime-reborn.ca
 

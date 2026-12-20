@@ -1,6 +1,6 @@
 # Race - Equine
 
-`modules/racehorse.php` · **Category:** Races · **Version:** 1.1 · **Author:** Rowne Mastaile
+`classic-lotgd/racehorse.php` · **Category:** Races · **Version:** 1.1 · **Author:** Rowne Mastaile
 **Requires:** None (the village needs `cities`; the travel bonus needs a one-line edit to `cities.php` or `worldmap.php`)
 **Source:** Races__racehorse-098.zip from dragonprime-reborn.ca
 

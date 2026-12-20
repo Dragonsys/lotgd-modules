@@ -1,6 +1,6 @@
 # Race - Dragoon
 
-`modules/racedragoon.php` · **Category:** Races · **Version:** 1.2 · **Author:** DaFish
+`classic-lotgd/racedragoon.php` · **Category:** Races · **Version:** 1.2 · **Author:** DaFish
 **Requires:** raceelf 1.0
 **Source:** Races__racedragoon0.zip from dragonprime-reborn.ca
 

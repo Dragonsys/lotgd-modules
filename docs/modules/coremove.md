@@ -1,6 +1,6 @@
 # Core Program Nav Mover
 
-`modules/coremove.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS, idea by bodinxx
+`classic-lotgd/coremove.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS, idea by bodinxx
 **Requires:** None
 **Source:** coremove0.zip from dragonprime-reborn.ca
 

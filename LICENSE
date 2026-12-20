@@ -10,7 +10,7 @@ Attribution-NonCommercial-ShareAlike 2.0 license:
 The modules are add-ons to that game and were shared by their authors for other
 LotGD servers to install.
 
-modules/
+classic-lotgd/
     The original modules, unchanged, shared on the same terms as the game. Each
     one remains the work of the author or authors named in it, with the
     copyright notices and license statements it carries. Where a module names
@@ -29,12 +29,21 @@ converted/
     copyright notices; its README lists every change made from the original and
     links to it.
 
+enhanced/
+    New modules, and clean-room rewrites of old ones, written by Eric Baugh
+    for Legend of the Green Dragon Resurrection Enhanced. A clean-room rewrite
+    is written from a description of what the old module does; no code or text
+    is copied from it. These modules are released under the Creative Commons
+    Attribution-NonCommercial-ShareAlike 4.0 International license:
+
+        https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
 docs/
     Documentation written for this repository, released under the Creative
     Commons Attribution-NonCommercial-ShareAlike 4.0 International license.
 
-In short, you may copy, change and share the conversions and documentation if
-you:
+In short, you may copy, change and share the conversions, the new modules and
+the documentation if you:
 
   - Attribution: keep the original authors' credits and copyright notices,
     give credit for the conversion, link to the license, and say what you

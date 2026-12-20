@@ -1,6 +1,6 @@
 # Bonus Interest
 
-`modules/interest.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS, idea by tarepanda
+`classic-lotgd/interest.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS, idea by tarepanda
 **Requires:** None
 **Source:** interest.zip from dragonprime-reborn.ca
 

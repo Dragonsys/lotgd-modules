@@ -57,5 +57,5 @@ is lost, and the Shades page says why. The race is a setting.
 - The player must have the race named in `availablerace`. The bundled Dwarf race is named `Dwarf`.
 
 ## Original
-The unconverted module and its documentation: [`modules/rbuffdwarf.php`](../../modules/rbuffdwarf.php),
+The unconverted module and its documentation: [`classic-lotgd/rbuffdwarf.php`](../../classic-lotgd/rbuffdwarf.php),
 [`docs/modules/rbuffdwarf.md`](../../docs/modules/rbuffdwarf.md).

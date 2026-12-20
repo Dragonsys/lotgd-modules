@@ -1,6 +1,6 @@
 # Alternate Currencies
 
-`modules/altcurrency.php` · **Category:** General · **Version:** 3.0 · **Author:** Lonny Luberts, code revision by Dragon89
+`classic-lotgd/altcurrency.php` · **Category:** General · **Version:** 3.0 · **Author:** Lonny Luberts, code revision by Dragon89
 **Requires:** None
 **Source:** altcurrency0.zip from dragonprime-reborn.ca
 

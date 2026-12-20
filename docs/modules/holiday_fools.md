@@ -1,6 +1,6 @@
 # Holiday - April Fool's day
 
-`modules/holiday_fools.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/holiday_fools.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Most Populated Cities
 
-`modules/popcities.php` · **Category:** General · **Version:** 20050909 · **Author:** Sixf00t4
+`classic-lotgd/popcities.php` · **Category:** General · **Version:** 20050909 · **Author:** Sixf00t4
 **Requires:** cities 1.0
 **Source:** popcities.zip from dragonprime-reborn.ca
 

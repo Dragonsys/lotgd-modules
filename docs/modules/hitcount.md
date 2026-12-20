@@ -1,6 +1,6 @@
 # Hit Counter
 
-`modules/hitcount.php` · **Category:** General · **Version:** 0.4 · **Author:** Chris Vorndran
+`classic-lotgd/hitcount.php` · **Category:** General · **Version:** 0.4 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** hitcount.zip from dragonprime-reborn.ca
 

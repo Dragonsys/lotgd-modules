@@ -38,5 +38,5 @@ Refusing does nothing.
   player with no forest fights left is still paid. The choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/davinci.php`](../../modules/davinci.php),
+The unconverted module and its documentation: [`classic-lotgd/davinci.php`](../../classic-lotgd/davinci.php),
 [`docs/modules/davinci.md`](../../docs/modules/davinci.md).

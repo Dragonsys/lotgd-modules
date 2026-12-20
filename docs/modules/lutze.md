@@ -1,6 +1,6 @@
 # Lu-Tze, History Monk
 
-`modules/lutze.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kai Borschinsky
+`classic-lotgd/lutze.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kai Borschinsky
 **Requires:** None
 **Source:** lutze_en.zip from dragonprime-reborn.ca
 

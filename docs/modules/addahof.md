@@ -1,6 +1,6 @@
 # Add-A-HoF
 
-`modules/addahof.php` · **Category:** Administrative · **Version:** 3.01 · **Author:** DaveS
+`classic-lotgd/addahof.php` · **Category:** Administrative · **Version:** 3.01 · **Author:** DaveS
 **Requires:** None
 **Source:** addahof.zip from dragonprime-reborn.ca
 

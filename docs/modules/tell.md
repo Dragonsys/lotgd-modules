@@ -1,6 +1,6 @@
 # Mieser kleiner Heckenschütze ("Nasty little sniper")
 
-`modules/tell.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Landfloh
+`classic-lotgd/tell.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Landfloh
 **Requires:** None
 **Source:** tell.zip from dragonprime-reborn.ca
 

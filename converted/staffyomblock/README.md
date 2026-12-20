@@ -50,5 +50,5 @@ and anyone can write to everybody who is not listed.
 - A player can still reach staff through the petition, as intended.
 
 ## Original
-The unconverted module and its documentation: [`modules/staffyomblock.php`](../../modules/staffyomblock.php),
+The unconverted module and its documentation: [`classic-lotgd/staffyomblock.php`](../../classic-lotgd/staffyomblock.php),
 [`docs/modules/staffyomblock.md`](../../docs/modules/staffyomblock.md).

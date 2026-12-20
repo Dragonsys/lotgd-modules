@@ -1,6 +1,6 @@
 # White Screen of Death
 
-`modules/whitesod.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/whitesod.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
 **Requires:** None
 **Source:** whitesod.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # About Your Site
 
-`modules/aboutyou.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** DaveS
+`classic-lotgd/aboutyou.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** DaveS
 **Requires:** None
 **Source:** aboutyou1.zip from dragonprime-reborn.ca
 

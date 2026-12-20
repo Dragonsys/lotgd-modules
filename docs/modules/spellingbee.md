@@ -1,6 +1,6 @@
 # Spelling Bee
 
-`modules/spellingbee.php` · **Category:** Forest Specials · **Version:** 3.12 · **Author:** DaveS
+`classic-lotgd/spellingbee.php` · **Category:** Forest Specials · **Version:** 3.12 · **Author:** DaveS
 **Requires:** None
 **Source:** spellingbee0.zip from dragonprime-reborn.ca
 

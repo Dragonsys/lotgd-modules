@@ -1,6 +1,6 @@
 # Status Donatora (Donator Status)
 
-`modules/donator.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/donator.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None declared (calls `add_title()` / `rm_title()`, which are not in stock 1.1.x)
 **Source:** lotgd-archivist/smok (modules)
 

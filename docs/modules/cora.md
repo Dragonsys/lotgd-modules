@@ -1,6 +1,6 @@
 # Cora im Wald (Cora in the Forest)
 
-`modules/cora.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Nightborn
+`classic-lotgd/cora.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Nightborn
 **Requires:** None
 **Source:** cora_german.zip from dragonprime-reborn.ca
 

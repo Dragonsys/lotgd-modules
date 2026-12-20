@@ -1,6 +1,6 @@
 # Training
 
-`modules/training.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar, based on a concept by Ian Major
+`classic-lotgd/training.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar, based on a concept by Ian Major
 **Requires:** None
 **Source:** training.zip from dragonprime-reborn.ca
 

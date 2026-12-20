@@ -1,6 +1,6 @@
 # Sandemans: A brief look at their race and culture (Book)
 
-`modules/book_sandeman.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Coding by Silverfox. Sandeman race created by Ann Wilson
+`classic-lotgd/book_sandeman.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Coding by Silverfox. Sandeman race created by Ann Wilson
 **Requires:** library (checked at install; not declared in `requires`)
 **Source:** sandemanbook.zip from dragonprime-reborn.ca
 

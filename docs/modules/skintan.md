@@ -1,6 +1,6 @@
 # Skinning and Tanning
 
-`modules/skintan.php` · **Category:** Village · **Version:** 2.1.0 · **Author:** Rowne-Wuff Mastaile
+`classic-lotgd/skintan.php` · **Category:** Village · **Version:** 2.1.0 · **Author:** Rowne-Wuff Mastaile
 **Requires:** None
 **Source:** skintan.zip from dragonprime-reborn.ca
 

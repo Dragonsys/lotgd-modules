@@ -47,5 +47,5 @@ Player preferences, kept by the module: `deadflag` (has died), `timeofdead` (the
 - The "daily" run is the game's `newday-runonce` hook: it runs when the daily maintenance (`cron.php` or the web cron) runs.
 
 ## Original
-The unconverted module and its documentation: [`modules/autoresurrection.php`](../../modules/autoresurrection.php),
+The unconverted module and its documentation: [`classic-lotgd/autoresurrection.php`](../../classic-lotgd/autoresurrection.php),
 [`docs/modules/autoresurrection.md`](../../docs/modules/autoresurrection.md).

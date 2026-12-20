@@ -31,5 +31,5 @@ None.
   balance there.
 
 ## Original
-The unconverted module and its documentation: [`modules/goldbank.php`](../../modules/goldbank.php),
+The unconverted module and its documentation: [`classic-lotgd/goldbank.php`](../../classic-lotgd/goldbank.php),
 [`docs/modules/goldbank.md`](../../docs/modules/goldbank.md).

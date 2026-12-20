@@ -1,6 +1,6 @@
 # City - Generic 2
 
-`modules/citygeneric2.php` · **Category:** Cities · **Version:** 1.01 · **Author:** Billie Kennedy, modified by DaveS
+`classic-lotgd/citygeneric2.php` · **Category:** Cities · **Version:** 1.01 · **Author:** Billie Kennedy, modified by DaveS
 **Requires:** cities 1.0
 **Source:** Cities__citygeneric0.zip from dragonprime-reborn.ca
 

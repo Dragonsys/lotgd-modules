@@ -60,5 +60,5 @@ the village's own link exactly.
   among the module editors.
 
 ## Original
-The unconverted module and its documentation: [`modules/streets.php`](../../modules/streets.php),
+The unconverted module and its documentation: [`classic-lotgd/streets.php`](../../classic-lotgd/streets.php),
 [`docs/modules/streets.md`](../../docs/modules/streets.md).

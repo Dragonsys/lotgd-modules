@@ -1,6 +1,6 @@
 # Creature Item Drop
 
-`modules/creaturedrop.php` · **Category:** Inventory · **Version:** 1.2 · **Author:** Iori, tips from XChrisX
+`classic-lotgd/creaturedrop.php` · **Category:** Inventory · **Version:** 1.2 · **Author:** Iori, tips from XChrisX
 **Requires:** inventory (Inventory Basic System, by XChrisX)
 **Source:** creaturedrop1.2.zip from dragonprime-reborn.ca
 

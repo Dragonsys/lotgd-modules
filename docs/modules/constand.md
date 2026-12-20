@@ -1,6 +1,6 @@
 # User-Run Booth
 
-`modules/constand.php` · **Category:** Village · **Version:** 0.1 · **Author:** Chris Vorndran
+`classic-lotgd/constand.php` · **Category:** Village · **Version:** 0.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** constand.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Date Display on Index
 
-`modules/timeindex.php` · **Category:** General · **Version:** 0.11 · **Author:** Chris Vorndran
+`classic-lotgd/timeindex.php` · **Category:** General · **Version:** 0.11 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** timeindex.zip from dragonprime-reborn.ca
 

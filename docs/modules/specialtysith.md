@@ -1,6 +1,6 @@
 # Specialty - Sith
 
-`modules/specialtysith.php` · **Category:** Specialties · **Version:** 1.00 · **Author:** Pulni4kiya
+`classic-lotgd/specialtysith.php` · **Category:** Specialties · **Version:** 1.00 · **Author:** Pulni4kiya
 **Requires:** None
 **Source:** Specialties__specialtysith0.zip from dragonprime-reborn.ca
 

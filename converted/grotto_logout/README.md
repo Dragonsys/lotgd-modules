@@ -57,5 +57,5 @@ get the link; other accounts need the `allow` preference. If an account loses ac
   Resurrection), not under a "Navigation" heading.
 
 ## Original
-The unconverted module and its documentation: [`modules/grotto_logout.php`](../../modules/grotto_logout.php),
+The unconverted module and its documentation: [`classic-lotgd/grotto_logout.php`](../../classic-lotgd/grotto_logout.php),
 [`docs/modules/grotto_logout.md`](../../docs/modules/grotto_logout.md).

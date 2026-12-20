@@ -1,6 +1,6 @@
 # Ocean Quest
 
-`modules/oceanquest.php` · **Category:** Forest · **Version:** 5.25 · **Author:** DaveS
+`classic-lotgd/oceanquest.php` · **Category:** Forest · **Version:** 5.25 · **Author:** DaveS
 **Requires:** None (the superuser prefs editor uses `allprefseditor`; `bearhof`, `jobs` and `potions` are used if active)
 **Source:** oceanquest0.zip from dragonprime-reborn.ca
 

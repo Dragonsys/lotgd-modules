@@ -65,5 +65,5 @@ or no limit).
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/toji.php`](../../modules/toji.php),
+The unconverted module and its documentation: [`classic-lotgd/toji.php`](../../classic-lotgd/toji.php),
 [`docs/modules/toji.md`](../../docs/modules/toji.md).

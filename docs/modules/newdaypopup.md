@@ -1,6 +1,6 @@
 # New Day Pop-Up
 
-`modules/newdaypopup.php` · **Category:** General · **Version:** 1.5 · **Author:** MaZice
+`classic-lotgd/newdaypopup.php` · **Category:** General · **Version:** 1.5 · **Author:** MaZice
 **Requires:** None
 **Source:** newdaypopup.zip from dragonprime-reborn.ca
 

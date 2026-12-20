@@ -1,6 +1,6 @@
 # Race - Imp
 
-`modules/raceimp.php` · **Category:** Races · **Version:** 1.11 · **Author:** Chris Vorndran
+`classic-lotgd/raceimp.php` · **Category:** Races · **Version:** 1.11 · **Author:** Chris Vorndran
 **Requires:** `raceelf` must be installed (install refuses otherwise)
 **Source:** Races__raceimp.zip from dragonprime-reborn.ca
 

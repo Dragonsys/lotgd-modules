@@ -1,6 +1,6 @@
 # PdV - Der Platz der Völker
 
-`modules/wettkampf.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/wettkampf.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** fertigkeiten 1.0
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

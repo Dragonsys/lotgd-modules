@@ -64,5 +64,5 @@ active).
 - As in the original, the "+1" check looks only for a " +1" or " -1" suffix.
 
 ## Original
-The unconverted module and its documentation: [`modules/wellenutorf.php`](../../modules/wellenutorf.php),
+The unconverted module and its documentation: [`classic-lotgd/wellenutorf.php`](../../classic-lotgd/wellenutorf.php),
 [`docs/modules/wellenutorf.md`](../../docs/modules/wellenutorf.md).

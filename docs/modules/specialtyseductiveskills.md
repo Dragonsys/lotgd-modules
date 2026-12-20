@@ -1,6 +1,6 @@
 # Specialty - Seductive Skills
 
-`modules/specialtyseductiveskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Lonny Luberts, based on work by Sixf00t4, DaveS Modifications
+`classic-lotgd/specialtyseductiveskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Lonny Luberts, based on work by Sixf00t4, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

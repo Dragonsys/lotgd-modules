@@ -1,6 +1,6 @@
 # Sectioned Chats
 
-`modules/sectionedchats.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Aeolus, with additional code by Xpert, added clan support (+nb)
+`classic-lotgd/sectionedchats.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Aeolus, with additional code by Xpert, added clan support (+nb)
 **Requires:** None (needs core changes, see Notes)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

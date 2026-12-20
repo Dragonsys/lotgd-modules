@@ -1,6 +1,6 @@
 # Mount Feeder
 
-`modules/mount_feeder.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/mount_feeder.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None declared (needs Shinobi Legends' inventory module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Keep Track of Monster Kills
 
-`modules/monsterkills.php` · **Category:** Forest · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/monsterkills.php` · **Category:** Forest · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** monsterkills0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Dragon Buffercizer
 
-`modules/dragonbuffercizer.php` · **Category:** Dragon Mods · **Version:** 1.1 · **Author:** Dan Norton
+`classic-lotgd/dragonbuffercizer.php` · **Category:** Dragon Mods · **Version:** 1.1 · **Author:** Dan Norton
 **Requires:** None
 
 ## Summary

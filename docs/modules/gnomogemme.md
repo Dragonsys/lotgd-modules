@@ -1,6 +1,6 @@
 # Gem's Gnome
 
-`modules/gnomogemme.php` · **Category:** Forest Specials · **Version:** 1.10 · **Author:** Excalibur
+`classic-lotgd/gnomogemme.php` · **Category:** Forest Specials · **Version:** 1.10 · **Author:** Excalibur
 **Requires:** None
 **Source:** gnomogemme098.zip from dragonprime-reborn.ca
 

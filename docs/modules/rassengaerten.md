@@ -1,6 +1,6 @@
 # Gaerten der Rassen
 
-`modules/rassengaerten.php` · **Category:** gardens · **Version:** 1.0 · **Author:** Apollon
+`classic-lotgd/rassengaerten.php` · **Category:** gardens · **Version:** 1.0 · **Author:** Apollon
 **Requires:** None
 **Source:** rassengaerten.zip from dragonprime-reborn.ca
 

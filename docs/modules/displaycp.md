@@ -1,6 +1,6 @@
 # Stat Display Control Panel
 
-`modules/displaycp.php` · **Category:** Stat Display · **Version:** 1.22 · **Author:** Chris Vorndran
+`classic-lotgd/displaycp.php` · **Category:** Stat Display · **Version:** 1.22 · **Author:** Chris Vorndran
 **Requires:** None (drunkenness display reads the `drinks` module's pref)
 **Source:** displaycp.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # City Images
 
-`modules/cityimages.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/cityimages.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** cityprefs 20051113
 **Source:** Cities__cityimages0.zip from dragonprime-reborn.ca
 

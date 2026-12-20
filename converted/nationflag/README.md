@@ -60,5 +60,5 @@ nav column under "Nationality" or in the bio stats as "Nationality: [flag] (Coun
   shows a broken image until they pick again.
 
 ## Original
-The unconverted module and its documentation: [`modules/nationflag.php`](../../modules/nationflag.php),
-[`modules/nationflag/`](../../modules/nationflag/), [`docs/modules/nationflag.md`](../../docs/modules/nationflag.md).
+The unconverted module and its documentation: [`classic-lotgd/nationflag.php`](../../classic-lotgd/nationflag.php),
+[`classic-lotgd/nationflag/`](../../classic-lotgd/nationflag/), [`docs/modules/nationflag.md`](../../docs/modules/nationflag.md).

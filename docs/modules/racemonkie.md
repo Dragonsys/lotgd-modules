@@ -1,6 +1,6 @@
 # Race - Monkie
 
-`modules/racemonkie.php` · **Category:** Races · **Version:** 1.11 · **Author:** Retext By Monkie... Original code Imp by Chris Vorndran
+`classic-lotgd/racemonkie.php` · **Category:** Races · **Version:** 1.11 · **Author:** Retext By Monkie... Original code Imp by Chris Vorndran
 **Requires:** `raceelf` must be installed (install refuses otherwise)
 **Source:** Races__racemonkie.zip from dragonprime-reborn.ca
 

@@ -42,5 +42,5 @@ it adds `torments` - 10 to the player's grave fights. With the default of 10 not
 - The leftover `debug()` call still prints the new count to staff who have debug output on.
 
 ## Original
-The unconverted module and its documentation: [`modules/tormentsconfig.php`](../../modules/tormentsconfig.php),
+The unconverted module and its documentation: [`classic-lotgd/tormentsconfig.php`](../../classic-lotgd/tormentsconfig.php),
 [`docs/modules/tormentsconfig.md`](../../docs/modules/tormentsconfig.md).

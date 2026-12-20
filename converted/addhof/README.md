@@ -30,5 +30,5 @@ None.
 - The link goes under whatever nav heading is current when the hook runs, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/addhof.php`](../../modules/addhof.php),
+The unconverted module and its documentation: [`classic-lotgd/addhof.php`](../../classic-lotgd/addhof.php),
 [`docs/modules/addhof.md`](../../docs/modules/addhof.md).

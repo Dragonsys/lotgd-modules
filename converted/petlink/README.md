@@ -51,5 +51,5 @@ None.
 - `override_forced_nav` is kept in the module info (as in the original); the module has no page of its own, so it does nothing.
 
 ## Original
-The unconverted module and its documentation: [`modules/petlink.php`](../../modules/petlink.php),
-[`modules/petlink/`](../../modules/petlink/), [`docs/modules/petlink.md`](../../docs/modules/petlink.md).
+The unconverted module and its documentation: [`classic-lotgd/petlink.php`](../../classic-lotgd/petlink.php),
+[`classic-lotgd/petlink/`](../../classic-lotgd/petlink/), [`docs/modules/petlink.md`](../../docs/modules/petlink.md).

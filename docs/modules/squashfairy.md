@@ -1,6 +1,6 @@
 # Squash a Fairy
 
-`modules/squashfairy.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eth
+`classic-lotgd/squashfairy.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eth
 **Requires:** None
 **Source:** squashfairy.zip from dragonprime-reborn.ca
 

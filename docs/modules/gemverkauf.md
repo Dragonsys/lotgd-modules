@@ -1,6 +1,6 @@
 # Edelsteine (An- und Verkauf) (Gem Trading)
 
-`modules/gemverkauf.php` · **Category:** General · **Version:** 1.01 · **Author:** Oliver Wellinghoff
+`classic-lotgd/gemverkauf.php` · **Category:** General · **Version:** 1.01 · **Author:** Oliver Wellinghoff
 **Requires:** None
 **Source:** gemverkauf.zip from dragonprime-reborn.ca
 

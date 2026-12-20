@@ -36,5 +36,5 @@ None.
   0 HP (the forest then refuses to start a fight until they heal).
 
 ## Original
-The unconverted module and its documentation: [`modules/findpotion.php`](../../modules/findpotion.php),
+The unconverted module and its documentation: [`classic-lotgd/findpotion.php`](../../classic-lotgd/findpotion.php),
 [`docs/modules/findpotion.md`](../../docs/modules/findpotion.md).

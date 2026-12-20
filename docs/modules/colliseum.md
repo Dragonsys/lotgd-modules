@@ -1,6 +1,6 @@
 # Clan Colliseum
 
-`modules/colliseum.php` · **Category:** Clan · **Version:** 1.1 · **Author:** Kalazaar
+`classic-lotgd/colliseum.php` · **Category:** Clan · **Version:** 1.1 · **Author:** Kalazaar
 **Requires:** None
 **Source:** colliseum.zip from dragonprime-reborn.ca
 

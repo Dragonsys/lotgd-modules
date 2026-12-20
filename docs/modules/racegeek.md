@@ -1,6 +1,6 @@
 # Race - Geek
 
-`modules/racegeek.php` · **Category:** Races · **Version:** 0.1 · **Author:** Gordon McCallum
+`classic-lotgd/racegeek.php` · **Category:** Races · **Version:** 0.1 · **Author:** Gordon McCallum
 **Requires:** None (village needs `cities`)
 **Source:** Races__racegeek.zip from dragonprime-reborn.ca
 

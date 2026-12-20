@@ -1,6 +1,6 @@
 # Lodge Color Table
 
-`modules/lodge_colortable.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** copied from Darkhorse Tavern
+`classic-lotgd/lodge_colortable.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** copied from Darkhorse Tavern
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

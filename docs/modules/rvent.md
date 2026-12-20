@@ -1,6 +1,6 @@
 # Random Events
 
-`modules/rvent.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/rvent.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None (uses alignment if active)
 **Source:** rvent0.zip from dragonprime-reborn.ca
 

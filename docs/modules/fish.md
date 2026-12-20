@@ -1,6 +1,6 @@
 # Fishing Module
 
-`modules/fish.php` · **Category:** Poseidon Pool · **Version:** 1.8 · **Author:** Arune - Kevin Hatfield (updated by Sichae)
+`classic-lotgd/fish.php` · **Category:** Poseidon Pool · **Version:** 1.8 · **Author:** Arune - Kevin Hatfield (updated by Sichae)
 **Requires:** None declared (needs the `pool` and `bait` modules from the same pack)
 **Source:** poseidon98.zip from dragonprime-reborn.ca
 

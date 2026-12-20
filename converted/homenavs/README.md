@@ -40,5 +40,5 @@ in a new window.
 - Use ordinary `http(s)://` addresses; a `javascript:` link would be blocked by the game's Content Security Policy.
 
 ## Original
-The unconverted module and its documentation: [`modules/homenavs.php`](../../modules/homenavs.php),
+The unconverted module and its documentation: [`classic-lotgd/homenavs.php`](../../classic-lotgd/homenavs.php),
 [`docs/modules/homenavs.md`](../../docs/modules/homenavs.md).

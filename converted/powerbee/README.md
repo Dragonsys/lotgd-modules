@@ -38,5 +38,5 @@ exceed the maximum until the next heal or new day. There are no choices; the gai
   Resurrection does not have. Only the forest event (chance 25) happens.
 
 ## Original
-The unconverted module and its documentation: [`modules/powerbee.php`](../../modules/powerbee.php),
+The unconverted module and its documentation: [`classic-lotgd/powerbee.php`](../../classic-lotgd/powerbee.php),
 [`docs/modules/powerbee.md`](../../docs/modules/powerbee.md).

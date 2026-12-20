@@ -1,6 +1,6 @@
 # Deputy Moderator
 
-`modules/deputymoderator.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/deputymoderator.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 
 ## Summary

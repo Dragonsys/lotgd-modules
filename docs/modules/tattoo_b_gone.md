@@ -1,6 +1,6 @@
 # Tattoo Removal
 
-`modules/tattoo_b_gone.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/tattoo_b_gone.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** petra 1.31 (Shannon Brown, part of the core package)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

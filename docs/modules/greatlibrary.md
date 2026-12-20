@@ -1,6 +1,6 @@
 # Great Library
 
-`modules/greatlibrary.php` · **Category:** Village · **Version:** 0.23 · **Author:** Danny Moules (Rushyo)
+`classic-lotgd/greatlibrary.php` · **Category:** Village · **Version:** 0.23 · **Author:** Danny Moules (Rushyo)
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (rushyo_modules)
 

@@ -1,6 +1,6 @@
 # The Dark Tower
 
-`modules/thedarktower.php` · **Category:** Miscellaneous · **Version:** 1.0 · **Author:** chz160
+`classic-lotgd/thedarktower.php` · **Category:** Miscellaneous · **Version:** 1.0 · **Author:** chz160
 **Requires:** None
 **Source:** lotgd-archivist/LotGD_Mod_TheDarkTower
 

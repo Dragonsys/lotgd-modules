@@ -1,6 +1,6 @@
 # DK DonationPoints
 
-`modules/dpafterdk.php` · **Category:** General · **Version:** 1.2 · **Author:** Arvex
+`classic-lotgd/dpafterdk.php` · **Category:** General · **Version:** 1.2 · **Author:** Arvex
 **Requires:** None
 **Source:** dpafterdk.zip from dragonprime-reborn.ca
 

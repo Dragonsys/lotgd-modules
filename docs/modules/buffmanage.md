@@ -1,6 +1,6 @@
 # Player Buff Manager
 
-`modules/buffmanage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** ThricebornPhoenix, Suggested by DaveS
+`classic-lotgd/buffmanage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** ThricebornPhoenix, Suggested by DaveS
 **Requires:** None
 **Source:** buffmanage.zip from dragonprime-reborn.ca
 

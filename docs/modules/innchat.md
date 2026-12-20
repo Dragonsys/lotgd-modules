@@ -1,6 +1,6 @@
 # Additional Inn Chat topics
 
-`modules/innchat.php` · **Category:** Inn · **Version:** 1.0 · **Author:** JT Traub (as a demo for Anpera)
+`classic-lotgd/innchat.php` · **Category:** Inn · **Version:** 1.0 · **Author:** JT Traub (as a demo for Anpera)
 **Requires:** None
 
 ## Summary

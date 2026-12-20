@@ -1,6 +1,6 @@
 # Hidden Players
 
-`modules/hiddenplayers.php` · **Category:** Administrative · **Version:** 20050509 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
+`classic-lotgd/hiddenplayers.php` · **Category:** Administrative · **Version:** 20050509 · **Author:** Sixf00t4 - edit from XChrisX's onlinelist
 **Requires:** None
 **Source:** hiddenplayers.zip from dragonprime-reborn.ca
 

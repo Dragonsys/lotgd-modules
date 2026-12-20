@@ -1,6 +1,6 @@
 # Equipment Buffs
 
-`modules/mysticalshop_buffs.php` · **Category:** Equipment Shop · **Version:** 1.3.1 · **Author:** Eth
+`classic-lotgd/mysticalshop_buffs.php` · **Category:** Equipment Shop · **Version:** 1.3.1 · **Author:** Eth
 **Requires:** mysticalshop 2.8
 **Source:** mysticalshop_buffs0.zip from dragonprime-reborn.ca
 

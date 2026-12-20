@@ -1,6 +1,6 @@
 # City Events (Elves)
 
-`modules/cityevents2b.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** eph
+`classic-lotgd/cityevents2b.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** eph
 **Requires:** None (uses the alignment module if active)
 **Source:** Cities__cityevents2b.zip from dragonprime-reborn.ca
 

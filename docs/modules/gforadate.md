@@ -1,6 +1,6 @@
 # Gift for a Date
 
-`modules/gforadate.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/gforadate.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** gforadate.zip from dragonprime-reborn.ca
 

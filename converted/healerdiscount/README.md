@@ -59,5 +59,5 @@ with a message when the token is used up.
   Get Ready page and Golinda.
 
 ## Original
-The unconverted module and its documentation: [`modules/healerdiscount.php`](../../modules/healerdiscount.php),
+The unconverted module and its documentation: [`classic-lotgd/healerdiscount.php`](../../classic-lotgd/healerdiscount.php),
 [`docs/modules/healerdiscount.md`](../../docs/modules/healerdiscount.md).

@@ -1,6 +1,6 @@
 # Rainy Weather Addon
 
-`modules/rainyweather.php` · **Category:** General · **Version:** 1.0 · **Author:** Sephiroth
+`classic-lotgd/rainyweather.php` · **Category:** General · **Version:** 1.0 · **Author:** Sephiroth
 **Requires:** None
 **Source:** rainyweather.zip from dragonprime-reborn.ca
 

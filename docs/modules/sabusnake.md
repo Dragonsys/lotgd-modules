@@ -1,6 +1,6 @@
 # Sabu the Snakecharmer
 
-`modules/sabusnake.php` · **Category:** Village · **Version:** 1.02 · **Author:** Enhas, based on applebob by Chris Vorndran
+`classic-lotgd/sabusnake.php` · **Category:** Village · **Version:** 1.02 · **Author:** Enhas, based on applebob by Chris Vorndran
 **Requires:** None
 **Source:** sabusnake.zip from dragonprime-reborn.ca
 

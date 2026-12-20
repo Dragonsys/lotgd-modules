@@ -1,6 +1,6 @@
 # Clan Avatars
 
-`modules/clan_avatars.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Chris Vorndran, modified by Oliver Brendel
+`classic-lotgd/clan_avatars.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Chris Vorndran, modified by Oliver Brendel
 **Requires:** None
 **Source:** Clans__clan_avatars.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Specialty - Forbidden Arts
 
-`modules/specialtyforbiddenarts.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtydarkarts
+`classic-lotgd/specialtyforbiddenarts.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtydarkarts
 **Requires:** mana 1.0
 **Source:** mana.zip from dragonprime-reborn.ca
 

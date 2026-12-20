@@ -1,6 +1,6 @@
 # Small Petition Captcha
 
-`modules/smallcaptcha_111.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/smallcaptcha_111.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

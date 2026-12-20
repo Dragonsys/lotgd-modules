@@ -1,6 +1,6 @@
 # Quester
 
-`modules/quester.php` · **Category:** Quest · **Version:** 0.9.3 · **Author:** Derek
+`classic-lotgd/quester.php` · **Category:** Quest · **Version:** 0.9.3 · **Author:** Derek
 **Requires:** None (uses cities if active)
 **Source:** Quester.zip from dragonprime-reborn.ca
 

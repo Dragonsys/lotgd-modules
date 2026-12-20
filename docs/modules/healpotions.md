@@ -1,6 +1,6 @@
 # Heal Potions
 
-`modules/healpotions.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/healpotions.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** potionshop 1.0, potions 1.43
 **Source:** healpotions.zip from dragonprime-reborn.ca
 

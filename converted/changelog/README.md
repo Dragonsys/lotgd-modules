@@ -61,5 +61,5 @@ on the About page, and visitors who are not signed in can read it.
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/changelog.php`](../../modules/changelog.php),
+The unconverted module and its documentation: [`classic-lotgd/changelog.php`](../../classic-lotgd/changelog.php),
 [`docs/modules/changelog.md`](../../docs/modules/changelog.md).

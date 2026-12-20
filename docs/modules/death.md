@@ -1,6 +1,6 @@
 # Death
 
-`modules/death.php` · **Category:** Event · **Version:** 1.0 · **Author:** Night
+`classic-lotgd/death.php` · **Category:** Event · **Version:** 1.0 · **Author:** Night
 **Requires:** None
 **Source:** death.zip from dragonprime-reborn.ca
 

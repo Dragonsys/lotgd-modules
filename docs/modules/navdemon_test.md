@@ -1,6 +1,6 @@
 # Navigation Demon - Test
 
-`modules/navdemon_test.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/navdemon_test.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** navigationdemon 1.0
 **Source:** navigationdemon.zip from dragonprime-reborn.ca
 

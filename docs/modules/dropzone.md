@@ -1,6 +1,6 @@
 # DropZone
 
-`modules/dropzone.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/dropzone.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark (Amusement Park by Kalazaar), parkprizes (Park Prizes by Kalazaar)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

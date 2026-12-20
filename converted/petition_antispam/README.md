@@ -64,5 +64,5 @@ unless the administrator turns that on.
 - Words are matched as plain text anywhere in the petition (a short word also matches inside longer ones).
 
 ## Original
-The unconverted module and its documentation: [`modules/petition_antispam.php`](../../modules/petition_antispam.php),
+The unconverted module and its documentation: [`classic-lotgd/petition_antispam.php`](../../classic-lotgd/petition_antispam.php),
 [`docs/modules/petition_antispam.md`](../../docs/modules/petition_antispam.md).

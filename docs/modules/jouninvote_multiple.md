@@ -1,6 +1,6 @@
 # Vote
 
-`modules/jouninvote_multiple.php` · **Category:** Diplomacy · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/jouninvote_multiple.php` · **Category:** Diplomacy · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

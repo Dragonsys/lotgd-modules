@@ -1,6 +1,6 @@
 # Banner Exchange
 
-`modules/banner_exchange.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer, ideas from JT Traub, Rolland
+`classic-lotgd/banner_exchange.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer, ideas from JT Traub, Rolland
 **Requires:** None
 **Source:** banner_exchange_v0.0.4.zip from dragonprime-reborn.ca
 

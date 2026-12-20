@@ -1,6 +1,6 @@
 # Subordinates by rank
 
-`modules/companions_rank_bleach.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Oliver Brendel for legendofbleach.com / shinobilegends.com
+`classic-lotgd/companions_rank_bleach.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Oliver Brendel for legendofbleach.com / shinobilegends.com
 **Requires:** None (core companions, `lib/playerfunctions.php`)
 **Source:** companions_rank_bleach.zip from dragonprime-reborn.ca
 

@@ -43,5 +43,5 @@ None.
 
 ## Original
 The unconverted module and its documentation:
-[`modules/clanleadersecretroom.php`](../../modules/clanleadersecretroom.php),
+[`classic-lotgd/clanleadersecretroom.php`](../../classic-lotgd/clanleadersecretroom.php),
 [`docs/modules/clanleadersecretroom.md`](../../docs/modules/clanleadersecretroom.md).

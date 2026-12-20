@@ -1,6 +1,6 @@
 # Information Center
 
-`modules/infocenter.php` · **Category:** General · **Version:** 1.0 · **Author:** Rolland
+`classic-lotgd/infocenter.php` · **Category:** General · **Version:** 1.0 · **Author:** Rolland
 **Requires:** None
 **Source:** Information Center.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # DK Resets: Align/Gems
 
-`modules/resets.php` · **Category:** Administrative · **Version:** 3.1 · **Author:** DaveS
+`classic-lotgd/resets.php` · **Category:** Administrative · **Version:** 3.1 · **Author:** DaveS
 **Requires:** None (alignment part needs the alignment module)
 **Source:** resets.zip from dragonprime-reborn.ca
 

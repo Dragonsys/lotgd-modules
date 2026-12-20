@@ -56,5 +56,5 @@ Points spent on something other than hitpoints, attack, defense or forest fights
 is kept.
 
 ## Original
-The unconverted module and its documentation: [`modules/dragonpoints.php`](../../modules/dragonpoints.php),
+The unconverted module and its documentation: [`classic-lotgd/dragonpoints.php`](../../classic-lotgd/dragonpoints.php),
 [`docs/modules/dragonpoints.md`](../../docs/modules/dragonpoints.md).

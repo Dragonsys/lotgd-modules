@@ -61,5 +61,5 @@ skill, they can banish a vengeful wraith.
   repeating them is made harmless by the checks above.
 
 ## Original
-The unconverted module and its documentation: [`modules/scavenge.php`](../../modules/scavenge.php),
+The unconverted module and its documentation: [`classic-lotgd/scavenge.php`](../../classic-lotgd/scavenge.php),
 [`docs/modules/scavenge.md`](../../docs/modules/scavenge.md).

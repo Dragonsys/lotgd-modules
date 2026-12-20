@@ -35,5 +35,5 @@ None.
 - One debug log row per player new day, as before; prune the debug log on busy servers.
 
 ## Original
-The unconverted module and its documentation: [`modules/newdaylog.php`](../../modules/newdaylog.php),
+The unconverted module and its documentation: [`classic-lotgd/newdaylog.php`](../../classic-lotgd/newdaylog.php),
 [`docs/modules/newdaylog.md`](../../docs/modules/newdaylog.md).

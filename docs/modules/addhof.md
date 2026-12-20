@@ -1,6 +1,6 @@
 # Add HOF
 
-`modules/addhof.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/addhof.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (gemdust_wayback)
 

@@ -1,6 +1,6 @@
 # Lose Gems
 
-`modules/losegem.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Hatfield - Arune, modified by DaveS
+`classic-lotgd/losegem.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Hatfield - Arune, modified by DaveS
 **Requires:** None
 **Source:** losegem980.zip from dragonprime-reborn.ca
 

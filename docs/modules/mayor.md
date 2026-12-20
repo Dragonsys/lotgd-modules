@@ -1,6 +1,6 @@
 # Mayors House
 
-`modules/mayor.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/mayor.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** mayor.zip from dragonprime-reborn.ca
 

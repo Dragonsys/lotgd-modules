@@ -1,6 +1,6 @@
 # Flirt with Others
 
-`modules/flirt.php` · **Category:** Inn · **Version:** 1.02 · **Author:** James M Burke, updated by Arune - Kevin Hatfield
+`classic-lotgd/flirt.php` · **Category:** Inn · **Version:** 1.02 · **Author:** James M Burke, updated by Arune - Kevin Hatfield
 **Requires:** None
 **Source:** flirt.zip from dragonprime-reborn.ca
 

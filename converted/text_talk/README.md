@@ -44,6 +44,6 @@ Player preference (on the Preferences page):
   pages where the plain "says" would not be.
 
 ## Original
-The unconverted module and its documentation: [`modules/text_talk.php`](../../modules/text_talk.php),
+The unconverted module and its documentation: [`classic-lotgd/text_talk.php`](../../classic-lotgd/text_talk.php),
 [`docs/modules/text_talk.md`](../../docs/modules/text_talk.md).
-Support folder: [`modules/text_talk/`](../../modules/text_talk/). The same folder has `text_talk_demo.php`, a demo module that was not converted.
+Support folder: [`classic-lotgd/text_talk/`](../../classic-lotgd/text_talk/). The same folder has `text_talk_demo.php`, a demo module that was not converted.

@@ -45,5 +45,5 @@ or pull it a percentage of the way back toward neutral (45).
   neutral instead of moved toward 45). It never runs here, since the alignment module is missing.
 
 ## Original
-The unconverted module and its documentation: [`modules/resets.php`](../../modules/resets.php),
+The unconverted module and its documentation: [`classic-lotgd/resets.php`](../../classic-lotgd/resets.php),
 [`docs/modules/resets.md`](../../docs/modules/resets.md).

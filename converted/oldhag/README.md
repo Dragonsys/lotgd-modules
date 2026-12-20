@@ -51,5 +51,5 @@ Added in the conversion (the original had none); the default keeps the original'
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/oldhag.php`](../../modules/oldhag.php),
+The unconverted module and its documentation: [`classic-lotgd/oldhag.php`](../../classic-lotgd/oldhag.php),
 [`docs/modules/oldhag.md`](../../docs/modules/oldhag.md).

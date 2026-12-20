@@ -1,6 +1,6 @@
 # Inn Cellar
 
-`modules/cellar.php` · **Category:** Inn · **Version:** 1.4 · **Author:** Spider
+`classic-lotgd/cellar.php` · **Category:** Inn · **Version:** 1.4 · **Author:** Spider
 **Requires:** None
 **Source:** cellar.zip from dragonprime-reborn.ca
 

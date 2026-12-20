@@ -1,6 +1,6 @@
 # Garrison's Training Center
 
-`modules/garrisons.php` · **Category:** Village · **Version:** 3.2 · **Author:** Gary Hartzell
+`classic-lotgd/garrisons.php` · **Category:** Village · **Version:** 3.2 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** garrisons0.zip from dragonprime-reborn.ca
 

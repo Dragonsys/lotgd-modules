@@ -1,6 +1,6 @@
 # Easter Egg
 
-`modules/easteregg.php` · **Category:** Forest Specials - Holiday · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/easteregg.php` · **Category:** Forest Specials - Holiday · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** easteregg_v1x.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Race Customise Text
 
-`modules/race_customisetext.php` · **Category:** Races · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/race_customisetext.php` · **Category:** Races · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** race_creator 1.0.0
 **Source:** Races__race_creator_v1.0.0beta.zip from dragonprime-reborn.ca
 

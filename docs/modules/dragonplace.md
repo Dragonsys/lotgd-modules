@@ -1,6 +1,6 @@
 # Dragon Place
 
-`modules/dragonplace.php` · **Category:** Forest · **Version:** 1.32 · **Author:** CortalUX
+`classic-lotgd/dragonplace.php` · **Category:** Forest · **Version:** 1.32 · **Author:** CortalUX
 **Requires:** cities 1.0
 
 ## Summary

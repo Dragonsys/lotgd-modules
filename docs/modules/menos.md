@@ -1,6 +1,6 @@
 # Menos
 
-`modules/menos.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/menos.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (written for Shinobi Legends' "Wind Country" village)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

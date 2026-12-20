@@ -1,6 +1,6 @@
 # Mass Module Things
 
-`modules/massmodule.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/massmodule.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

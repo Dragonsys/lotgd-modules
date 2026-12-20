@@ -1,6 +1,6 @@
 # Restore Soul from Ancient Halls
 
-`modules/refreshsoul.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** SexyCook, Valhalla modifications by Kalisiin
+`classic-lotgd/refreshsoul.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** SexyCook, Valhalla modifications by Kalisiin
 **Requires:** `valhalla` (not declared; it uses that module's `ancienthall` hook and pages)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

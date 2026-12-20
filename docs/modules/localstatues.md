@@ -1,6 +1,6 @@
 # Local Statues
 
-`modules/localstatues.php` · **Category:** Village · **Version:** 1.0 · **Author:** Ben Wong
+`classic-lotgd/localstatues.php` · **Category:** Village · **Version:** 1.0 · **Author:** Ben Wong
 **Requires:** racedwarf 1.0, raceelf 1.0, racehuman 1.0, racetroll 1.0, cities 1.0
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

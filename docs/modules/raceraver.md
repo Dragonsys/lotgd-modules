@@ -1,6 +1,6 @@
 # Race - Raver
 
-`modules/raceraver.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Lycan by Lord Zeus & Twisted & Perelda
+`classic-lotgd/raceraver.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland based on Lycan by Lord Zeus & Twisted & Perelda
 **Requires:** racegoth 1.0; `alignment` optional
 **Source:** Races__raceraver.zip from dragonprime-reborn.ca
 

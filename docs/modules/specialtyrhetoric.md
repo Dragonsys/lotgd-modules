@@ -1,6 +1,6 @@
 # Specialty - Rhetoric
 
-`modules/specialtyrhetoric.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Sixf00t4, DaveS Modifications
+`classic-lotgd/specialtyrhetoric.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Sixf00t4, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

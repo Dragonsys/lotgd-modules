@@ -1,6 +1,6 @@
 # Aura's Gypsy Dance Hut
 
-`modules/gdance.php` · **Category:** Village · **Version:** 1.0 · **Author:** Niksolo
+`classic-lotgd/gdance.php` · **Category:** Village · **Version:** 1.0 · **Author:** Niksolo
 **Requires:** None
 **Source:** gdance.zip from dragonprime-reborn.ca
 

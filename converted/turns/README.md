@@ -46,5 +46,5 @@ total after carry-over.
 - It also carries turns over on a resurrection new day (Ramius), as 1.1.2's `newday-intercept` did.
 
 ## Original
-The unconverted module and its documentation: [`modules/turns.php`](../../modules/turns.php),
+The unconverted module and its documentation: [`classic-lotgd/turns.php`](../../classic-lotgd/turns.php),
 [`docs/modules/turns.md`](../../docs/modules/turns.md).

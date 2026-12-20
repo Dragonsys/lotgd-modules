@@ -44,5 +44,5 @@ The module was translated from German. The original's German support notes carry
 - The buff counts in PvP when the Dragon is the attacker or the defender according to the game's PvP rules for buffs.
 
 ## Original
-The unconverted module and its documentation: [`modules/raceDrachen.php`](../../modules/raceDrachen.php),
+The unconverted module and its documentation: [`classic-lotgd/raceDrachen.php`](../../classic-lotgd/raceDrachen.php),
 [`docs/modules/raceDrachen.md`](../../docs/modules/raceDrachen.md).

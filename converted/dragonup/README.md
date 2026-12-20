@@ -49,5 +49,5 @@ told "It's not the Green Dragon... it is the X", and the choice is written to th
 - The weapon labels for dragons 4 and 5 still say "Name", as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/dragonup.php`](../../modules/dragonup.php),
+The unconverted module and its documentation: [`classic-lotgd/dragonup.php`](../../classic-lotgd/dragonup.php),
 [`docs/modules/dragonup.md`](../../docs/modules/dragonup.md).

@@ -1,6 +1,6 @@
 # Bio Commentary
 
-`modules/biocomment.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Sneakabout
+`classic-lotgd/biocomment.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Sneakabout
 **Requires:** None
 
 ## Summary

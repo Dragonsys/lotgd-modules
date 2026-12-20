@@ -1,6 +1,6 @@
 # Anti-Acronymist Movement
 
-`modules/antiacronym.php` · **Category:** Forest Specials · **Version:** 0.21 · **Author:** Rowne-Wuff Mastaile
+`classic-lotgd/antiacronym.php` · **Category:** Forest Specials · **Version:** 0.21 · **Author:** Rowne-Wuff Mastaile
 **Requires:** None (uses alignment if active)
 **Source:** antiacronym0.zip from dragonprime-reborn.ca
 

@@ -44,5 +44,5 @@ defaults the player gets 20 extra the first day, then 2 fewer each day until the
   and it prints `debug()` lines, which only staff with debug output see.
 
 ## Original
-The unconverted module and its documentation: [`modules/newbieturns.php`](../../modules/newbieturns.php),
+The unconverted module and its documentation: [`classic-lotgd/newbieturns.php`](../../classic-lotgd/newbieturns.php),
 [`docs/modules/newbieturns.md`](../../docs/modules/newbieturns.md).

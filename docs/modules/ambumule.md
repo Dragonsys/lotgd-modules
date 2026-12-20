@@ -1,6 +1,6 @@
 # Ambumule
 
-`modules/ambumule.php` · **Category:** Village Specials · **Version:** 1.3 · **Author:** Jake Taft (Zanzaras)
+`classic-lotgd/ambumule.php` · **Category:** Village Specials · **Version:** 1.3 · **Author:** Jake Taft (Zanzaras)
 **Requires:** None
 **Source:** Ambumule Module.zip from dragonprime-reborn.ca
 

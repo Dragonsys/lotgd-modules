@@ -1,6 +1,6 @@
 # Kampfspezialisierung Stat-display
 
-`modules/fightspeccharstats.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Haku
+`classic-lotgd/fightspeccharstats.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Haku
 **Requires:** None (reads the pref of elis_fightspec)
 **Source:** fightspeccharstats.zip from dragonprime-reborn.ca
 

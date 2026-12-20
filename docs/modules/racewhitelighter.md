@@ -1,6 +1,6 @@
 # Race - Whitelighter
 
-`modules/racewhitelighter.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland (built with Lonny Luberts' Module Builder)
+`classic-lotgd/racewhitelighter.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland (built with Lonny Luberts' Module Builder)
 **Requires:** `racehuman` must be installed (install refuses otherwise)
 **Source:** Races__racewhitelighter.zip from dragonprime-reborn.ca
 

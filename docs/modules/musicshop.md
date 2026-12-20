@@ -1,6 +1,6 @@
 # Amleine's Music Shop
 
-`modules/musicshop.php` · **Category:** Village · **Version:** 5.23 · **Author:** DaveS, HoF idea by Arieswind
+`classic-lotgd/musicshop.php` · **Category:** Village · **Version:** 5.23 · **Author:** DaveS, HoF idea by Arieswind
 **Requires:** None (optional: allprefseditor for the admin editor)
 **Source:** musicshop.zip from dragonprime-reborn.ca
 

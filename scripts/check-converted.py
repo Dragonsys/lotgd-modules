@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Checks the converted modules and the docs that count them. Run by .github/workflows/check.yml on every pull request.
+"""Checks the converted and new modules and the docs that count them. Run by .github/workflows/check.yml on every pull
+request.
 
-Only our own work is checked: converted/ (the modules converted for Resurrection Enhanced) and the docs that list
-them. The originals in modules/ and improbable-island/ are kept as they were published, for an old PHP, and are not
-checked.
+Only our own work is checked: converted/ (the modules converted for Resurrection Enhanced), enhanced/ (the new modules
+and clean-room rewrites made only for it) and the docs that list them. The originals in classic-lotgd/ and
+improbable-island/ are kept as they were published, for an old PHP, and are not checked.
 
-For every PHP file under converted/:
+For every PHP file under converted/ and enhanced/:
 - the first statement after <?php is the entry guard Resurrection requires;
 - the file does not end with a closing ?> (whitespace after it would be output);
 - none of the PHP removed in PHP 8 or refused by Resurrection is used: each(), create_function(), ereg*(), split(),
   mysql_*(), and no inline script, event attribute, javascript: link, style attribute, <font> or bgcolor.
 
 For the docs:
-- each module folder in converted/ has its README.md and its <module>.php, and a page in docs/modules/;
+- each module folder in converted/ and enhanced/ has its README.md and its <module>.php, and a page in docs/modules/
+  (the README.md files that sit directly in converted/ and enhanced/ describe the folder and are not modules);
+- a module in enhanced/ has a name that no module in classic-lotgd/, converted/ or improbable-island/ has;
 - the legend counts in docs/README.md match the table;
 - the count in README.md ("N modules converted for") matches the folders in converted/;
 - compatible-modules.json is valid JSON.
@@ -69,19 +72,46 @@ def check_php(path):
                 problem(f"{rel}:{n}", f"uses {name}")
 
 
-def check_docs():
-    conv = ROOT / "converted"
-    folders = sorted(p.name for p in conv.iterdir() if p.is_dir())
+def module_folders(folder):
+    """The module folders in converted/ or enhanced/; a README.md or any other file beside them is not a module."""
+    base = ROOT / folder
+    return sorted(p.name for p in base.iterdir() if p.is_dir()) if base.is_dir() else []
+
+
+def taken_names():
+    """Lower-cased names of the modules in classic-lotgd/, improbable-island/ and converted/."""
+    names = set()
+    for folder in ("classic-lotgd", "improbable-island/modules"):
+        base = ROOT / folder
+        if base.is_dir():
+            names.update(p.stem.lower() for p in base.iterdir() if p.suffix == ".php" or p.is_dir())
+    names.update(m.lower() for m in module_folders("converted"))
+    return names
+
+
+def check_folder(folder):
+    base = ROOT / folder
+    folders = module_folders(folder)
     for m in folders:
-        if not (conv / m / "README.md").is_file():
-            problem(f"converted/{m}", "has no README.md")
-        if not (conv / m / f"{m}.php").is_file():
-            problem(f"converted/{m}", f"has no {m}.php")
+        if not (base / m / "README.md").is_file():
+            problem(f"{folder}/{m}", "has no README.md")
+        if not (base / m / f"{m}.php").is_file():
+            problem(f"{folder}/{m}", f"has no {m}.php")
         if not (ROOT / "docs" / "modules" / f"{m}.md").is_file():
-            problem(f"converted/{m}", f"has no docs/modules/{m}.md")
+            problem(f"{folder}/{m}", f"has no docs/modules/{m}.md")
+    return folders
+
+
+def check_docs():
+    folders = check_folder("converted")
+    taken = taken_names()
+    for m in check_folder("enhanced"):
+        if m.lower() in taken:
+            problem(f"enhanced/{m}", "has the name of a module in classic-lotgd/, converted/ or improbable-island/")
 
     index = (ROOT / "docs" / "README.md").read_text(encoding="utf-8").replace("\r\n", "\n")
-    for icon, label in [("📦", "Resurrection Enhanced"), ("✅", "Converted"), ("🚧", "Converted - Not Tested"),
+    for icon, label in [("📦", "Resurrection Enhanced"), ("✅", "Converted"), ("✨", "New or Rewritten"),
+                        ("🚧", "Converted - Not Tested"),
                         ("➖", "Not Started"),
                         ("📋", "Planned"), ("❌", "Not Planned")]:
         rows = len(re.findall(r"^\| [^|]* \| [^|]* \| " + re.escape(icon) + r" \| \[", index, re.M))
@@ -105,13 +135,14 @@ def check_docs():
 
 
 def main():
-    files = sorted((ROOT / "converted").rglob("*.php"))
+    files = sorted(path for folder in ("converted", "enhanced") if (ROOT / folder).is_dir()
+                   for path in (ROOT / folder).rglob("*.php"))
     for path in files:
         check_php(path)
     check_docs()
     for line in problems:
         print(line)
-    print(f"{len(files)} converted PHP files checked, {len(problems)} problem(s)")
+    print(f"{len(files)} converted and enhanced PHP files checked, {len(problems)} problem(s)")
     return 1 if problems else 0
 
 

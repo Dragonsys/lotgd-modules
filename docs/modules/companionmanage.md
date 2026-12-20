@@ -1,6 +1,6 @@
 # Player Companion Manager
 
-`modules/companionmanage.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/companionmanage.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
 **Requires:** None (core companions, 1.1.1+)
 **Source:** companionmanage_v0.0.2.zip from dragonprime-reborn.ca
 

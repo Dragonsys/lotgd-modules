@@ -1,6 +1,6 @@
 # Mount Stable Spots
 
-`modules/mountstables.php` · **Category:** Mounts · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/mountstables.php` · **Category:** Mounts · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses mountname and prizemount if active)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

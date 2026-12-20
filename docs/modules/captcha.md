@@ -1,6 +1,6 @@
 # Captcha
 
-`modules/captcha.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/captcha.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

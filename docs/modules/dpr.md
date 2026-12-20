@@ -1,6 +1,6 @@
 # Dread Pirate Roberts
 
-`modules/dpr.php` · **Category:** Multi Specials · **Version:** 1.01 · **Author:** Deedee, built with Module Builder by Lonny Luberts
+`classic-lotgd/dpr.php` · **Category:** Multi Specials · **Version:** 1.01 · **Author:** Deedee, built with Module Builder by Lonny Luberts
 **Requires:** None
 **Source:** SEDD_DreadPirateRoberts0.zip from dragonprime-reborn.ca
 

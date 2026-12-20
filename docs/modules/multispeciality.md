@@ -1,6 +1,6 @@
 # Multiklassen (german)
 
-`modules/multispeciality.php` · **Category:** General · **Version:** 0.77 · **Author:** Antic
+`classic-lotgd/multispeciality.php` · **Category:** General · **Version:** 0.77 · **Author:** Antic
 **Requires:** None
 **Source:** Specialties__multispeciality.zip from dragonprime-reborn.ca
 

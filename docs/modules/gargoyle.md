@@ -1,6 +1,6 @@
 # Gargoyle
 
-`modules/gargoyle.php` · **Category:** Pets · **Version:** 1.1 · **Author:** Jonathan Newton (based on Fairy Dragon by Eth)
+`classic-lotgd/gargoyle.php` · **Category:** Pets · **Version:** 1.1 · **Author:** Jonathan Newton (based on Fairy Dragon by Eth)
 **Requires:** None
 **Source:** Forest Pets.zip from dragonprime-reborn.ca
 

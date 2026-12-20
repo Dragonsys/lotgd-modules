@@ -1,6 +1,6 @@
 # Hypnosis
 
-`modules/hypnotise.php` · **Category:** Tournament · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/hypnotise.php` · **Category:** Tournament · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (only fires with tourneylock)
 **Source:** hypnotise.zip from dragonprime-reborn.ca
 

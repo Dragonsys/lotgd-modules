@@ -38,5 +38,5 @@ None.
 - On staff pages that use the staff shell, the link shows under "This page".
 
 ## Original
-The unconverted module and its documentation: [`modules/sulink.php`](../../modules/sulink.php),
+The unconverted module and its documentation: [`classic-lotgd/sulink.php`](../../classic-lotgd/sulink.php),
 [`docs/modules/sulink.md`](../../docs/modules/sulink.md).

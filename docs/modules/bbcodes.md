@@ -1,6 +1,6 @@
 # BBCodes
 
-`modules/bbcodes.php` · **Category:** Exclusive · **Version:** 0.0.1 · **Author:** MarcTheSlayer, for Contessa
+`classic-lotgd/bbcodes.php` · **Category:** Exclusive · **Version:** 0.0.1 · **Author:** MarcTheSlayer, for Contessa
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

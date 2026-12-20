@@ -1,6 +1,6 @@
 # Race - Human
 
-`modules/racehuman.php` · **Category:** Races · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/racehuman.php` · **Category:** Races · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None (city features need `cities`; `racecat` requires this module)
 
 > **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.

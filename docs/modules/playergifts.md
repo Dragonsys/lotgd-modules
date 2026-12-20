@@ -1,6 +1,6 @@
 # Player Gifting Module
 
-`modules/playergifts.php` · **Category:** Donator Rewards · **Version:** 1.0 · **Author:** Talisman, based on Shannon Brown's addgems
+`classic-lotgd/playergifts.php` · **Category:** Donator Rewards · **Version:** 1.0 · **Author:** Talisman, based on Shannon Brown's addgems
 **Requires:** None
 **Source:** playergifts.zip from dragonprime-reborn.ca
 

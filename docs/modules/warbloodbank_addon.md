@@ -1,6 +1,6 @@
 # Bloodbank - Addon
 
-`modules/warbloodbank_addon.php` · **Category:** Clanwar · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/warbloodbank_addon.php` · **Category:** Clanwar · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** clanwar 1.9, bloodbank 2.0
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 

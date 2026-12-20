@@ -1,6 +1,6 @@
 # The Haunted Museum
 
-`modules/haunted.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Lurch
+`classic-lotgd/haunted.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Lurch
 **Requires:** None
 **Source:** haunted.zip from dragonprime-reborn.ca
 

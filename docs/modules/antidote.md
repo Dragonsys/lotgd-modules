@@ -1,6 +1,6 @@
 # Gypsy Addon - Poison Healing
 
-`modules/antidote.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Seekey - Name Settings Idea by Iori
+`classic-lotgd/antidote.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Seekey - Name Settings Idea by Iori
 **Requires:** None (needs some other module that applies the poison buff)
 **Source:** antidote.zip from dragonprime-reborn.ca
 

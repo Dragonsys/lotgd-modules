@@ -1,6 +1,6 @@
 # Mana Core
 
-`modules/mana.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos
+`classic-lotgd/mana.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos
 **Requires:** None
 **Source:** mana.zip from dragonprime-reborn.ca
 

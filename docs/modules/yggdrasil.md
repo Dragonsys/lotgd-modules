@@ -1,6 +1,6 @@
 # Yggdrasil - The Tree Of Life
 
-`modules/yggdrasil.php` · **Category:** Valhalla Specials · **Version:** 1.01 · **Author:** Chris Vorndran (Ramius Crystals), Kalisiin modifications
+`classic-lotgd/yggdrasil.php` · **Category:** Valhalla Specials · **Version:** 1.01 · **Author:** Chris Vorndran (Ramius Crystals), Kalisiin modifications
 **Requires:** None (written for the Valhalla pack)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

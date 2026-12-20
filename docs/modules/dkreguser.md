@@ -1,6 +1,6 @@
 # DragonKills & Reg Users
 
-`modules/dkreguser.php` · **Category:** General · **Version:** 1.0 · **Author:** Dragon89
+`classic-lotgd/dkreguser.php` · **Category:** General · **Version:** 1.0 · **Author:** Dragon89
 **Requires:** None
 **Source:** dkreguser.zip from dragonprime-reborn.ca
 

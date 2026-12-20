@@ -1,6 +1,6 @@
 # Gopher Hole
 
-`modules/gopherhole.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/gopherhole.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** gopherhole.zip from dragonprime-reborn.ca
 

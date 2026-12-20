@@ -1,6 +1,6 @@
 # Grave of Dragons
 
-`modules/graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Nightwind
+`classic-lotgd/graveofdragons.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Nightwind
 **Requires:** None
 
 ## Summary

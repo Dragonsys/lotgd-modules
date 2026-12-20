@@ -1,6 +1,6 @@
 # Donator Kills
 
-`modules/donatorkills.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Maynard Price
+`classic-lotgd/donatorkills.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Maynard Price
 **Requires:** None
 **Source:** donatorkills.zip from dragonprime-reborn.ca
 

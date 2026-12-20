@@ -1,6 +1,6 @@
 # Race - Drow
 
-`modules/racedrow.php` · **Category:** Races · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/racedrow.php` · **Category:** Races · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** raceelf (checked at install)
 **Source:** Races__racedrow.zip from dragonprime-reborn.ca
 

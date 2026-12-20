@@ -95,6 +95,6 @@ experience. The event happens once a day or once per dragon kill.
   the event chances back.
 
 ## Original
-The unconverted module and its documentation: [`modules/staggeringwarrior.php`](../../modules/staggeringwarrior.php),
-[`modules/staggeringwarrior/`](../../modules/staggeringwarrior/),
+The unconverted module and its documentation: [`classic-lotgd/staggeringwarrior.php`](../../classic-lotgd/staggeringwarrior.php),
+[`classic-lotgd/staggeringwarrior/`](../../classic-lotgd/staggeringwarrior/),
 [`docs/modules/staggeringwarrior.md`](../../docs/modules/staggeringwarrior.md).

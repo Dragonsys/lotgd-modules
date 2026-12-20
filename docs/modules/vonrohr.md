@@ -1,6 +1,6 @@
 # vonrohr
 
-`modules/vonrohr.php` · **Category:** Lenny's Modules · **Version:** 1.0 · **Author:** Landfloh
+`classic-lotgd/vonrohr.php` · **Category:** Lenny's Modules · **Version:** 1.0 · **Author:** Landfloh
 **Requires:** None (uses alignment if active)
 **Source:** vonrohr.zip from dragonprime-reborn.ca
 

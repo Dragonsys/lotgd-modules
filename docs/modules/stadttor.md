@@ -1,6 +1,6 @@
 # Das Stadttor (The City Gate)
 
-`modules/stadttor.php` · **Category:** Stadttor · **Version:** 1.7 · **Author:** Apollon und BansheeElhayn
+`classic-lotgd/stadttor.php` · **Category:** Stadttor · **Version:** 1.7 · **Author:** Apollon und BansheeElhayn
 **Requires:** cities (core)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

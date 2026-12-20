@@ -40,5 +40,5 @@ Preference: `seentoday` (has rebuilt Frosty today, 0).
 - The choices are GET links, as the game's own random events use.
 
 ## Original
-The unconverted module and its documentation: [`modules/frosty.php`](../../modules/frosty.php),
+The unconverted module and its documentation: [`classic-lotgd/frosty.php`](../../classic-lotgd/frosty.php),
 [`docs/modules/frosty.md`](../../docs/modules/frosty.md).

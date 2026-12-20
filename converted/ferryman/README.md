@@ -97,5 +97,5 @@ a fight to the death.
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/ferryman.php`](../../modules/ferryman.php),
+The unconverted module and its documentation: [`classic-lotgd/ferryman.php`](../../classic-lotgd/ferryman.php),
 [`docs/modules/ferryman.md`](../../docs/modules/ferryman.md).

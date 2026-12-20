@@ -1,6 +1,6 @@
 # Soup Kitchen
 
-`modules/soupkitchen.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/soupkitchen.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** soupkitchen_v1x.zip from dragonprime-reborn.ca
 

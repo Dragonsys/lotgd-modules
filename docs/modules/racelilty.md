@@ -1,6 +1,6 @@
 # Rasse - Lilty
 
-`modules/racelilty.php` · **Category:** Rassen · **Version:** 1.0 · **Author:** Basilius Sauter
+`classic-lotgd/racelilty.php` · **Category:** Rassen · **Version:** 1.0 · **Author:** Basilius Sauter
 **Requires:** None (the village needs `cities`; see Notes about `raceelf`)
 **Source:** Races__racelilty.zip from dragonprime-reborn.ca
 

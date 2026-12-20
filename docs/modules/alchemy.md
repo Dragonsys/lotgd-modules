@@ -1,6 +1,6 @@
 # Angul's Alchemy
 
-`modules/alchemy.php` · **Category:** Village · **Version:** 1.3 · **Author:** Chris Vorndran
+`classic-lotgd/alchemy.php` · **Category:** Village · **Version:** 1.3 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** alchemy.zip from dragonprime-reborn.ca
 

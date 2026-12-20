@@ -1,6 +1,6 @@
 # Der Fluss
 
-`modules/fluss.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/fluss.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** fertigkeiten 1.0, weather 2.0
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

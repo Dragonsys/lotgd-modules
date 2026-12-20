@@ -1,6 +1,6 @@
 # Stonehenge
 
-`modules/stonehenge.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Colin Harvie, updates by JT Traub
+`classic-lotgd/stonehenge.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Colin Harvie, updates by JT Traub
 **Requires:** None (reads `globalhp` if active)
 
 ## Summary

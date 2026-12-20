@@ -1,6 +1,6 @@
 # Advanced Equipment Editor
 
-`modules/adveqedit.php` · **Category:** Administrative · **Version:** 1.3 · **Author:** Chris Vorndran
+`classic-lotgd/adveqedit.php` · **Category:** Administrative · **Version:** 1.3 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** adveqedit.zip from dragonprime-reborn.ca
 

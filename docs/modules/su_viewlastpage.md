@@ -1,6 +1,6 @@
 # View Last Page Hit
 
-`modules/su_viewlastpage.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/su_viewlastpage.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** su_viewlastpage_v0.0.1.zip from dragonprime-reborn.ca
 

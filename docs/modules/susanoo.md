@@ -1,6 +1,6 @@
 # Susanoo, Gyururu Memorial
 
-`modules/susanoo.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/susanoo.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** vampirelord 1.1 (Mike Counts, conversion by XChrisX, translated back by Oliver Brendel); circulum_uchiha 1.0 (Oliver Brendel)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

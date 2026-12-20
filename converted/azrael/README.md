@@ -40,5 +40,5 @@ Preferences: none.
 - The treat, trick and ignore choices are GET links, as the game's own random events use.
 
 ## Original
-The unconverted module and its documentation: [`modules/azrael.php`](../../modules/azrael.php),
+The unconverted module and its documentation: [`classic-lotgd/azrael.php`](../../classic-lotgd/azrael.php),
 [`docs/modules/azrael.md`](../../docs/modules/azrael.md).

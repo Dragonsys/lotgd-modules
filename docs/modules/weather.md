@@ -1,6 +1,6 @@
 # Weather
 
-`modules/weather.php` · **Category:** General · **Version:** 2.5 · **Author:** Talisman
+`classic-lotgd/weather.php` · **Category:** General · **Version:** 2.5 · **Author:** Talisman
 **Requires:** None
 
 ## Summary

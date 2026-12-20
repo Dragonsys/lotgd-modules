@@ -80,5 +80,5 @@ missing or inactive.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/gewtom.php`](../../modules/gewtom.php),
+The unconverted module and its documentation: [`classic-lotgd/gewtom.php`](../../classic-lotgd/gewtom.php),
 [`docs/modules/gewtom.md`](../../docs/modules/gewtom.md).

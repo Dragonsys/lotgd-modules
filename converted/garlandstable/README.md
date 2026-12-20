@@ -61,8 +61,8 @@ Player preferences, kept by the module: `eggage` (days of age of the egg or ostr
 - A player whose mount is removed by the uninstall keeps the mount's buff until their next new day, as when the mount editor deletes a mount.
 
 ## Original
-The unconverted module and its documentation: [`modules/garlandstable.php`](../../modules/garlandstable.php),
-its support files [`modules/lib/garlandstable.php`](../../modules/lib/garlandstable.php),
-[`modules/lib/garlandstable_install.php`](../../modules/lib/garlandstable_install.php),
-[`modules/lib/garlandstable_newday.php`](../../modules/lib/garlandstable_newday.php) and
+The unconverted module and its documentation: [`classic-lotgd/garlandstable.php`](../../classic-lotgd/garlandstable.php),
+its support files [`classic-lotgd/lib/garlandstable.php`](../../classic-lotgd/lib/garlandstable.php),
+[`classic-lotgd/lib/garlandstable_install.php`](../../classic-lotgd/lib/garlandstable_install.php),
+[`classic-lotgd/lib/garlandstable_newday.php`](../../classic-lotgd/lib/garlandstable_newday.php) and
 [`docs/modules/garlandstable.md`](../../docs/modules/garlandstable.md).

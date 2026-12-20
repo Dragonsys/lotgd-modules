@@ -1,6 +1,6 @@
 # Block Core Programs
 
-`modules/coreblocker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS, idea by Daddlertl and Nightborn
+`classic-lotgd/coreblocker.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS, idea by Daddlertl and Nightborn
 **Requires:** None
 **Source:** coreblocker0.zip from dragonprime-reborn.ca
 

@@ -41,5 +41,5 @@ None.
   until the player buys a new weapon, so it may not match the weapon's real damage.
 
 ## Original
-The unconverted module and its documentation: [`modules/randop.php`](../../modules/randop.php),
+The unconverted module and its documentation: [`classic-lotgd/randop.php`](../../classic-lotgd/randop.php),
 [`docs/modules/randop.md`](../../docs/modules/randop.md).

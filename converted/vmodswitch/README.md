@@ -59,5 +59,5 @@ page.
   no picks until it has run once.
 
 ## Original
-The unconverted module and its documentation: [`modules/Vmodswitch.php`](../../modules/Vmodswitch.php),
+The unconverted module and its documentation: [`classic-lotgd/Vmodswitch.php`](../../classic-lotgd/Vmodswitch.php),
 [`docs/modules/vmodswitch.md`](../../docs/modules/vmodswitch.md).

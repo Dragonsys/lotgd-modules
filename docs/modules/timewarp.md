@@ -1,6 +1,6 @@
 # Time Warp
 
-`modules/timewarp.php` · **Category:** RPGSL · **Version:** 1.13 · **Author:** RPGSL
+`classic-lotgd/timewarp.php` · **Category:** RPGSL · **Version:** 1.13 · **Author:** RPGSL
 **Requires:** None
 **Source:** timewarp.zip from dragonprime-reborn.ca
 

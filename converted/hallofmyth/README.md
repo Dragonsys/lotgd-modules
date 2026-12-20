@@ -42,5 +42,5 @@ None.
   the gold) are kept as the author wrote them.
 
 ## Original
-The unconverted module and its documentation: [`modules/hallofmyth.php`](../../modules/hallofmyth.php),
+The unconverted module and its documentation: [`classic-lotgd/hallofmyth.php`](../../classic-lotgd/hallofmyth.php),
 [`docs/modules/hallofmyth.md`](../../docs/modules/hallofmyth.md).

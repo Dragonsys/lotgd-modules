@@ -1,6 +1,6 @@
 # Donation Day
 
-`modules/donationday.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/donationday.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** donationday.zip from dragonprime-reborn.ca
 

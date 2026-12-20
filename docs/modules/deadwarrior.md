@@ -1,6 +1,6 @@
 # Dead Warrior
 
-`modules/deadwarrior.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/deadwarrior.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** deadwarrior.zip from dragonprime-reborn.ca
 

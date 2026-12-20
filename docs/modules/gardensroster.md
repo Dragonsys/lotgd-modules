@@ -1,6 +1,6 @@
 # Gardens Roster
 
-`modules/gardensroster.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/gardensroster.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** gardensroster.zip from dragonprime-reborn.ca
 

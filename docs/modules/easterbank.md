@@ -1,6 +1,6 @@
 # Easter Bank
 
-`modules/easterbank.php` · **Category:** Village · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/easterbank.php` · **Category:** Village · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** None (designed to go with Easter Town)
 **Source:** easterpack.zip from dragonprime-reborn.ca
 

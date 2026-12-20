@@ -53,5 +53,5 @@ no effect.
   experience goes up by base + bonus. Start a new day: the "Happy Happy Halloween" buff is listed.
 
 ## Original
-The unconverted module and its documentation: [`modules/halloween_xp.php`](../../modules/halloween_xp.php),
+The unconverted module and its documentation: [`classic-lotgd/halloween_xp.php`](../../classic-lotgd/halloween_xp.php),
 [`docs/modules/halloween_xp.md`](../../docs/modules/halloween_xp.md).

@@ -1,6 +1,6 @@
 # Gunsmanship
 
-`modules/gunsmanship.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Jeffrey D. Riddle
+`classic-lotgd/gunsmanship.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Jeffrey D. Riddle
 **Requires:** None
 **Source:** gunsmanship.zip from dragonprime-reborn.ca
 

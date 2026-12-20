@@ -64,5 +64,5 @@ gained that day are lost again at each new day of the ban.
   (refused, nothing taken).
 
 ## Original
-The unconverted module and its documentation: [`modules/robertconf.php`](../../modules/robertconf.php),
+The unconverted module and its documentation: [`classic-lotgd/robertconf.php`](../../classic-lotgd/robertconf.php),
 [`docs/modules/robertconf.md`](../../docs/modules/robertconf.md).

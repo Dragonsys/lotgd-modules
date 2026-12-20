@@ -52,5 +52,5 @@ Until the admin sets the image's path the page says that the map is not set up y
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/mapmodule.php`](../../modules/mapmodule.php),
+The unconverted module and its documentation: [`classic-lotgd/mapmodule.php`](../../classic-lotgd/mapmodule.php),
 [`docs/modules/mapmodule.md`](../../docs/modules/mapmodule.md).

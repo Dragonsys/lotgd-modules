@@ -1,6 +1,6 @@
 # Get even with the old man
 
-`modules/gewtom.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Damien
+`classic-lotgd/gewtom.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Damien
 **Requires:** game_dice and darkhorse (checked at install, not in `requires`)
 **Source:** gewtom.zip from dragonprime-reborn.ca
 

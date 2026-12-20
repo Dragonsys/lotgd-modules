@@ -1,6 +1,6 @@
 # Disable Commentary
 
-`modules/commdisable.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** M. Sturman-ShadowLegacy.com, based on Mutemod by Sneakabout
+`classic-lotgd/commdisable.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** M. Sturman-ShadowLegacy.com, based on Mutemod by Sneakabout
 **Requires:** None
 **Source:** commdisable.zip from dragonprime-reborn.ca
 

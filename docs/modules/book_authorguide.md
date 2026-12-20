@@ -1,6 +1,6 @@
 # Author's Alcove (Book)
 
-`modules/book_authorguide.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie
+`classic-lotgd/book_authorguide.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie
 **Requires:** library (checked at install)
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

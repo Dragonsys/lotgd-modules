@@ -1,6 +1,6 @@
 # Dwellings Cost Dragon Egg Points
 
-`modules/dwellingscostde.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Sixf00t4, DaveS modification
+`classic-lotgd/dwellingscostde.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Sixf00t4, DaveS modification
 **Requires:** dwellings 20051118, dragoneggs 1.0 (Dragon Eggs Expansion by DaveS)
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

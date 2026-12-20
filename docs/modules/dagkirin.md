@@ -1,6 +1,6 @@
 # Kirin Hunt
 
-`modules/dagkirin.php` · **Category:** Quest · **Version:** 1.0 · **Author:** AI, based on work from Sneakabout Manticore
+`classic-lotgd/dagkirin.php` · **Category:** Quest · **Version:** 1.0 · **Author:** AI, based on work from Sneakabout Manticore
 **Requires:** dagquests 1.1, lunarnewyear 1.01
 **Source:** NB-Core/modules (quests)
 

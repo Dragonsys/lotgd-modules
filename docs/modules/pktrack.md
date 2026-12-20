@@ -1,6 +1,6 @@
 # PK Tracking
 
-`modules/pktrack.php` · **Category:** Stat Display · **Version:** 1.51 · **Author:** Chris Vorndran
+`classic-lotgd/pktrack.php` · **Category:** Stat Display · **Version:** 1.51 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** pktrack.zip from dragonprime-reborn.ca
 

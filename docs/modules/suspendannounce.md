@@ -1,6 +1,6 @@
 # Suspension Announce
 
-`modules/suspendannounce.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel, based on Server Maintenance Suspension by Eric Stevens
+`classic-lotgd/suspendannounce.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel, based on Server Maintenance Suspension by Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

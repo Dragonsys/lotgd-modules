@@ -1,6 +1,6 @@
 # Fund Drive Indicator
 
-`modules/funddrive.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Eric Stevens
+`classic-lotgd/funddrive.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

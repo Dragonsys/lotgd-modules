@@ -44,5 +44,5 @@ None.
   the mark waits for the next ordinary creature.
 
 ## Original
-The unconverted module and its documentation: [`modules/flawlesspause.php`](../../modules/flawlesspause.php),
+The unconverted module and its documentation: [`classic-lotgd/flawlesspause.php`](../../classic-lotgd/flawlesspause.php),
 [`docs/modules/flawlesspause.md`](../../docs/modules/flawlesspause.md).

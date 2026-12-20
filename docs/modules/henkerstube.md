@@ -1,6 +1,6 @@
 # Die Henkerstube und der Galgen (The Executioner's Room and the Gallows)
 
-`modules/henkerstube.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
+`classic-lotgd/henkerstube.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
 **Requires:** stadttor 1.7, richtplatz 1.0 (optional: battlearena, alignment; reads the `bounty` table of the dag module)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

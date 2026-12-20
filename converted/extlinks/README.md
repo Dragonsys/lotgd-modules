@@ -55,5 +55,5 @@ link appears only when both its text and its address are set. Slot 1 starts as "
   address, as it does to every navigation link.
 
 ## Original
-The unconverted module and its documentation: [`modules/extlinks.php`](../../modules/extlinks.php),
+The unconverted module and its documentation: [`classic-lotgd/extlinks.php`](../../classic-lotgd/extlinks.php),
 [`docs/modules/extlinks.md`](../../docs/modules/extlinks.md).

@@ -43,5 +43,5 @@ Preferences: `scaretoday` (scared already today, 0) and `visitstoday` (rooms sea
 - The `stafflist` module is not part of Resurrection. The module works without it, with the fallback names above.
 
 ## Original
-The unconverted module and its documentation: [`modules/oldhouse.php`](../../modules/oldhouse.php),
+The unconverted module and its documentation: [`classic-lotgd/oldhouse.php`](../../classic-lotgd/oldhouse.php),
 [`docs/modules/oldhouse.md`](../../docs/modules/oldhouse.md).

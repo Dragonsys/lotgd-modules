@@ -1,6 +1,6 @@
 # RSS News Feeds Display Nav
 
-`modules/rss_nav.php` · **Category:** General · **Version:** 1.2 · **Author:** Eric Stevens, modified by Oliver Brendel
+`classic-lotgd/rss_nav.php` · **Category:** General · **Version:** 1.2 · **Author:** Eric Stevens, modified by Oliver Brendel
 **Requires:** rss 1.2 (Oliver Brendel's modified RSS module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

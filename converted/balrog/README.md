@@ -94,5 +94,5 @@ One player preference, shown only (not editable):
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/balrog.php`](../../modules/balrog.php),
+The unconverted module and its documentation: [`classic-lotgd/balrog.php`](../../classic-lotgd/balrog.php),
 [`docs/modules/balrog.md`](../../docs/modules/balrog.md).

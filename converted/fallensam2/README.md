@@ -40,5 +40,5 @@ No player preferences.
   the original; stats reset at the next dragon kill).
 
 ## Original
-The unconverted module and its documentation: [`modules/fallensam2.php`](../../modules/fallensam2.php),
+The unconverted module and its documentation: [`classic-lotgd/fallensam2.php`](../../classic-lotgd/fallensam2.php),
 [`docs/modules/fallensam2.md`](../../docs/modules/fallensam2.md).

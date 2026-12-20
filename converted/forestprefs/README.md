@@ -56,5 +56,5 @@ experience alone ("AutoTrain") so they never have to fight their master.
   module order.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestprefs.php`](../../modules/forestprefs.php),
+The unconverted module and its documentation: [`classic-lotgd/forestprefs.php`](../../classic-lotgd/forestprefs.php),
 [`docs/modules/forestprefs.md`](../../docs/modules/forestprefs.md).

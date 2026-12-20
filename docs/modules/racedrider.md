@@ -1,6 +1,6 @@
 # Race - Dragon Rider
 
-`modules/racedrider.php` · **Category:** Races · **Version:** 1.0 · **Author:** Rolland - based on Samurai by Harry Balzitch
+`classic-lotgd/racedrider.php` · **Category:** Races · **Version:** 1.0 · **Author:** Rolland - based on Samurai by Harry Balzitch
 **Requires:** raceelf
 **Source:** Races__Race - Dragon Rider 1.00.zip from dragonprime-reborn.ca
 

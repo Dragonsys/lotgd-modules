@@ -40,5 +40,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/goosewalk.php`](../../modules/goosewalk.php),
+The unconverted module and its documentation: [`classic-lotgd/goosewalk.php`](../../classic-lotgd/goosewalk.php),
 [`docs/modules/goosewalk.md`](../../docs/modules/goosewalk.md).

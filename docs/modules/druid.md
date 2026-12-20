@@ -1,6 +1,6 @@
 # Druid
 
-`modules/druid.php` · **Category:** Forest Specials · **Version:** 1.62 · **Author:** Strider and Talisman of Legendgard / Dragonprime
+`classic-lotgd/druid.php` · **Category:** Forest Specials · **Version:** 1.62 · **Author:** Strider and Talisman of Legendgard / Dragonprime
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Race - Draconus
 
-`modules/racedraconus.php` · **Category:** Races · **Version:** 1.1 · **Author:** Lightbringer
+`classic-lotgd/racedraconus.php` · **Category:** Races · **Version:** 1.1 · **Author:** Lightbringer
 **Requires:** racehuman 1.0
 **Source:** Races__racedraconus.zip from dragonprime-reborn.ca
 

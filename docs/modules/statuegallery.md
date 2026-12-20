@@ -1,6 +1,6 @@
 # Statue Gallery
 
-`modules/statuegallery.php` · **Category:** Village · **Version:** 1.2 · **Author:** Eth
+`classic-lotgd/statuegallery.php` · **Category:** Village · **Version:** 1.2 · **Author:** Eth
 **Requires:** None (optional `quarry` by DaveS)
 **Source:** statuegallery.zip from dragonprime-reborn.ca
 

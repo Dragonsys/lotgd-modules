@@ -1,6 +1,6 @@
 # bobcat
 
-`modules/bobcat.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Gator, based on tutorial by Shannon Brown
+`classic-lotgd/bobcat.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Gator, based on tutorial by Shannon Brown
 **Requires:** None
 **Source:** bobcat.zip from dragonprime-reborn.ca
 

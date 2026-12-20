@@ -1,6 +1,6 @@
 # Bluff Fight
 
-`modules/blufffight.php` · **Category:** Forest Specials · **Version:** 0.9 · **Author:** Keith, debugged by DaveS
+`classic-lotgd/blufffight.php` · **Category:** Forest Specials · **Version:** 0.9 · **Author:** Keith, debugged by DaveS
 **Requires:** None
 **Source:** blufffight.zip from dragonprime-reborn.ca
 

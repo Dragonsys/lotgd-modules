@@ -1,6 +1,6 @@
 # Elite Hindrance
 
-`modules/elitehindrance.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** RPGee.com
+`classic-lotgd/elitehindrance.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** RPGee.com
 **Requires:** None
 **Source:** elitehindrance.zip from dragonprime-reborn.ca
 

@@ -38,5 +38,5 @@ On April 1 (configurable) the game text is rewritten into Swedish-Chef style "bo
 - The replacements are applied to the raw text, so they can also touch a colour code followed by a space or a word that starts the same way, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_fools.php`](../../modules/holiday_fools.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_fools.php`](../../classic-lotgd/holiday_fools.php),
 [`docs/modules/holiday_fools.md`](../../docs/modules/holiday_fools.md).

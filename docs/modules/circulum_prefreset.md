@@ -1,6 +1,6 @@
 # Circulum Pref Reset
 
-`modules/circulum_prefreset.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/circulum_prefreset.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** circulum 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

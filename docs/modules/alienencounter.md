@@ -1,6 +1,6 @@
 # Alien Encounter
 
-`modules/alienencounter.php` · **Category:** Forest Events · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/alienencounter.php` · **Category:** Forest Events · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** alienencounter.zip from dragonprime-reborn.ca
 

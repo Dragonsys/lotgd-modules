@@ -1,6 +1,6 @@
 # Valhalla Gravestones
 
-`modules/graves.php` · **Category:** Valhalla · **Version:** 1.0 · **Author:** ShadowRaven, Valhalla Modification by Kalisiin
+`classic-lotgd/graves.php` · **Category:** Valhalla · **Version:** 1.0 · **Author:** ShadowRaven, Valhalla Modification by Kalisiin
 **Requires:** valhalla (not declared; uses its `ancienthall` hook and return link)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

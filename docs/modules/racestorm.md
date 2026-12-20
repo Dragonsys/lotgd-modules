@@ -1,6 +1,6 @@
 # Race - Storm Giant
 
-`modules/racestorm.php` · **Category:** Races · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/racestorm.php` · **Category:** Races · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** `racedwarf` 1.0
 
 ## Summary

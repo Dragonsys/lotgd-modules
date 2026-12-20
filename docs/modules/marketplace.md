@@ -1,6 +1,6 @@
 # Market Place
 
-`modules/marketplace.php` · **Category:** General · **Version:** beta 2 · **Author:** Nightborn, compiled from Eliwood's 0.9.7
+`classic-lotgd/marketplace.php` · **Category:** General · **Version:** beta 2 · **Author:** Nightborn, compiled from Eliwood's 0.9.7
 **Requires:** None
 **Source:** multiserverchat10x.zip from dragonprime-reborn.ca
 

@@ -35,5 +35,5 @@ None known. As in the original, a formatting typo (`` ` ^ ``) leaves the experie
 sets `alive` to true, which changes nothing in the forest.
 
 ## Original
-The unconverted module and its documentation: [`modules/wannabe1.php`](../../modules/wannabe1.php),
+The unconverted module and its documentation: [`classic-lotgd/wannabe1.php`](../../classic-lotgd/wannabe1.php),
 [`docs/modules/wannabe1.md`](../../docs/modules/wannabe1.md).

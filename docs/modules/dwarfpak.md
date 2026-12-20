@@ -1,6 +1,6 @@
 # Dwarf Pak
 
-`modules/dwarfpak.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
+`classic-lotgd/dwarfpak.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert
 **Requires:** None (optional: alignment)
 **Source:** dwarfpak.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Dags Quests
 
-`modules/dagquests.php` · **Category:** Quest · **Version:** 1.1 · **Author:** Sneakabout
+`classic-lotgd/dagquests.php` · **Category:** Quest · **Version:** 1.1 · **Author:** Sneakabout
 **Requires:** None (uses the `dagnav` hook provided by the `dag` module)
 
 ## Summary

@@ -1,6 +1,6 @@
 # The Grinch Miniboss
 
-`modules/thegrinch.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** ShinobiIceSlayer, modified by Neji
+`classic-lotgd/thegrinch.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** ShinobiIceSlayer, modified by Neji
 **Requires:** None declared (item drops need the Shinobi Legends `inventory` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

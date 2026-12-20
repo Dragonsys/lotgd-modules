@@ -1,6 +1,6 @@
 # Dwellings Cost Site Points
 
-`modules/dwellingscostsp.php` · **Category:** Dwellings · **Version:** 20051218 · **Author:** Sixf00t4
+`classic-lotgd/dwellingscostsp.php` · **Category:** Dwellings · **Version:** 20051218 · **Author:** Sixf00t4
 **Requires:** dwellings 20051118
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

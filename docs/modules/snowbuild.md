@@ -1,6 +1,6 @@
 # Snowman Building Contest
 
-`modules/snowbuild.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates & Shannon Brown
+`classic-lotgd/snowbuild.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates & Shannon Brown
 **Requires:** None
 
 ## Summary

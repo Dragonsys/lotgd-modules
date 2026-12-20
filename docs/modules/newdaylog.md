@@ -1,6 +1,6 @@
 # Newday Log
 
-`modules/newdaylog.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/newdaylog.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** newdaylog.zip from dragonprime-reborn.ca
 

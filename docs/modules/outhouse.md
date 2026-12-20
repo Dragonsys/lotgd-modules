@@ -1,6 +1,6 @@
 # Gnomish Outhouse
 
-`modules/outhouse.php` · **Category:** Forest · **Version:** 2.0 · **Author:** John Collins
+`classic-lotgd/outhouse.php` · **Category:** Forest · **Version:** 2.0 · **Author:** John Collins
 **Requires:** None
 
 > **Bundled with Resurrection v1.1.0.** [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced) ships its own modified copy of this module under the same version number, reworked for PHP 8.4 and its security rules. On a Resurrection server, use that copy, not this file. A fresh Resurrection install activates it by default.

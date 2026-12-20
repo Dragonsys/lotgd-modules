@@ -1,6 +1,6 @@
 # Seltene Rüstungen (Rare Armours)
 
-`modules/elis_rarearmors.php` · **Category:** Eliwoods Module · **Version:** 1.3 · **Author:** Eliwood
+`classic-lotgd/elis_rarearmors.php` · **Category:** Eliwoods Module · **Version:** 1.3 · **Author:** Eliwood
 **Requires:** None
 **Source:** elis_rare.zip from dragonprime-reborn.ca
 

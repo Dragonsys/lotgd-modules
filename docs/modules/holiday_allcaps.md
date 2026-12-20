@@ -1,6 +1,6 @@
 # Holiday - ALL CAPS day
 
-`modules/holiday_allcaps.php` · **Category:** Holiday Texts · **Version:** 20051022 · **Author:** sixf00t4
+`classic-lotgd/holiday_allcaps.php` · **Category:** Holiday Texts · **Version:** 20051022 · **Author:** sixf00t4
 **Requires:** None
 **Source:** holiday_allcaps.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # New Petitions
 
-`modules/newpetition.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** Stephen Kise
+`classic-lotgd/newpetition.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

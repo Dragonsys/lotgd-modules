@@ -1,6 +1,6 @@
 # Treasure Chest
 
-`modules/treasure.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/treasure.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None declared (needs the Shinobi Legends `inventory` module and its items)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

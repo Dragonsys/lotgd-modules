@@ -48,5 +48,5 @@ Companion settings, on a "Companions Rarity" tab of each companion in the compan
 - The roll runs with the daily maintenance (`newday-runonce`, from `cron.php` or the web cron).
 
 ## Original
-The unconverted module and its documentation: [`modules/comprarity.php`](../../modules/comprarity.php),
+The unconverted module and its documentation: [`classic-lotgd/comprarity.php`](../../classic-lotgd/comprarity.php),
 [`docs/modules/comprarity.md`](../../docs/modules/comprarity.md).

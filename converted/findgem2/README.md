@@ -36,5 +36,5 @@ None.
   gives its gem when it fires, as in 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/findgem2.php`](../../modules/findgem2.php),
+The unconverted module and its documentation: [`classic-lotgd/findgem2.php`](../../classic-lotgd/findgem2.php),
 [`docs/modules/findgem2.md`](../../docs/modules/findgem2.md).

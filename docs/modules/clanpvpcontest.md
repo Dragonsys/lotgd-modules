@@ -1,6 +1,6 @@
 # Clan PvP Contest
 
-`modules/clanpvpcontest.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/clanpvpcontest.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** None (rewards need Clan Vault)
 **Source:** Clans__clanpvpcontest.zip from dragonprime-reborn.ca
 

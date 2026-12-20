@@ -1,6 +1,6 @@
 # Quiz Loader
 
-`modules/quizload.php` · **Category:** Village · **Version:** 3.01 · **Author:** DaveS
+`classic-lotgd/quizload.php` · **Category:** Village · **Version:** 3.01 · **Author:** DaveS
 **Requires:** None
 **Source:** quizload.zip from dragonprime-reborn.ca
 

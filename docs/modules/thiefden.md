@@ -1,6 +1,6 @@
 # The Thieves Den and Upstairs
 
-`modules/thiefden.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/thiefden.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** None (designed to work with specialtythiefskills, drinks and breakin)
 **Source:** thiefden.zip from dragonprime-reborn.ca
 

@@ -38,5 +38,5 @@ the Shades wrapped in chains: the "Wrapped in Chains" buff multiplies their atta
 - Set `roundsinchains` after installing, or the module does nothing.
 
 ## Original
-The unconverted module and its documentation: [`modules/chains.php`](../../modules/chains.php),
+The unconverted module and its documentation: [`classic-lotgd/chains.php`](../../classic-lotgd/chains.php),
 [`docs/modules/chains.md`](../../docs/modules/chains.md).

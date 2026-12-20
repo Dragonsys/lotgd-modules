@@ -1,6 +1,6 @@
 # Buy travel
 
-`modules/lodgetravel.php` · **Category:** Lodge · **Version:** 1.0.0 · **Author:** Simon Welsh
+`classic-lotgd/lodgetravel.php` · **Category:** Lodge · **Version:** 1.0.0 · **Author:** Simon Welsh
 **Requires:** cities 1.0
 **Source:** lodgetravel.tar.gz from dragonprime-reborn.ca
 

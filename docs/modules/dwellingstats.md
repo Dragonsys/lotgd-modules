@@ -1,6 +1,6 @@
 # Dwelling Stats Display
 
-`modules/dwellingstats.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** SexyCook
+`classic-lotgd/dwellingstats.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** SexyCook
 **Requires:** dwellings 20060105, dwellings_pvp 1.022
 **Source:** Dwellings__dwellingstats.zip from dragonprime-reborn.ca
 

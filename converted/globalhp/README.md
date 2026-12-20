@@ -58,5 +58,5 @@ player a new day to spend them again. The tool is destructive.
 - The dragon kill hit point hook (`hprecalc`) works as before; no other part of the module runs during play.
 
 ## Original
-The unconverted module and its documentation: [`modules/globalhp.php`](../../modules/globalhp.php),
+The unconverted module and its documentation: [`classic-lotgd/globalhp.php`](../../classic-lotgd/globalhp.php),
 [`docs/modules/globalhp.md`](../../docs/modules/globalhp.md).

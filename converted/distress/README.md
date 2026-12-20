@@ -37,5 +37,5 @@ None.
 - None known. The choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/distress.php`](../../modules/distress.php),
+The unconverted module and its documentation: [`classic-lotgd/distress.php`](../../classic-lotgd/distress.php),
 [`docs/modules/distress.md`](../../docs/modules/distress.md).

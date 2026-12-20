@@ -40,5 +40,5 @@ On April 28 (JCP's birthday, configurable) the game text is rewritten into l33t 
 - The result is random on every page view; the typo pass can change any character of the text, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_leet.php`](../../modules/holiday_leet.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_leet.php`](../../classic-lotgd/holiday_leet.php),
 [`docs/modules/holiday_leet.md`](../../docs/modules/holiday_leet.md).

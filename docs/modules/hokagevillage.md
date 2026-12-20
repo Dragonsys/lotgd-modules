@@ -1,6 +1,6 @@
 # Hokage City
 
-`modules/hokagevillage.php` · **Category:** Cities · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/hokagevillage.php` · **Category:** Cities · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** cities 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

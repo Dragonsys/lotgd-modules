@@ -1,6 +1,6 @@
 # Race System
 
-`modules/racesystem.php` · **Category:** Races · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/racesystem.php` · **Category:** Races · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (uses cities, alignment, calendar if active; built for Shinobi Legends)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

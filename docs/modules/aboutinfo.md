@@ -1,6 +1,6 @@
 # About Page Server Info
 
-`modules/aboutinfo.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/aboutinfo.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** aboutinfo.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Rasse - Echse
 
-`modules/racesaur.php` · **Category:** Races · **Version:** 08082004ger · **Author:** anpera, based on code by JT Traub
+`classic-lotgd/racesaur.php` · **Category:** Races · **Version:** 08082004ger · **Author:** anpera, based on code by JT Traub
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racesaur-098pre2-ger.zip from dragonprime-reborn.ca
 

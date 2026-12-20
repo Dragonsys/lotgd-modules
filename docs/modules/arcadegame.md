@@ -1,6 +1,6 @@
 # Arcade Game
 
-`modules/arcadegame.php` · **Category:** Inn · **Version:** 0.7 · **Author:** Maeher
+`classic-lotgd/arcadegame.php` · **Category:** Inn · **Version:** 0.7 · **Author:** Maeher
 **Requires:** None (respects the breakin module's guilt flag if installed)
 **Source:** arcadegame0.zip from dragonprime-reborn.ca
 

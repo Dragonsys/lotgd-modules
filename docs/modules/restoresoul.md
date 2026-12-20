@@ -1,6 +1,6 @@
 # Restore Soul from Graveyard
 
-`modules/restoresoul.php` · **Category:** Shades · **Version:** 1.0 · **Author:** SexyCook
+`classic-lotgd/restoresoul.php` · **Category:** Shades · **Version:** 1.0 · **Author:** SexyCook
 **Requires:** None
 **Source:** restoresoul.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Health Bar
 
-`modules/healthbar.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/healthbar.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

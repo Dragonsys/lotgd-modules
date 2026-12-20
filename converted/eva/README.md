@@ -52,5 +52,5 @@ None.
 - The module's own hook `eva-footer` is still called at the bottom of each page; no converted module uses it.
 
 ## Original
-The unconverted module and its documentation: [`modules/eva.php`](../../modules/eva.php),
+The unconverted module and its documentation: [`classic-lotgd/eva.php`](../../classic-lotgd/eva.php),
 [`docs/modules/eva.md`](../../docs/modules/eva.md).

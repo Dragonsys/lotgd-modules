@@ -1,6 +1,6 @@
 # PvP Quotes
 
-`modules/pvpquotes.php` · **Category:** PVP · **Version:** 1.0 · **Author:** Oliver Brendel, inspired by XChrisX
+`classic-lotgd/pvpquotes.php` · **Category:** PVP · **Version:** 1.0 · **Author:** Oliver Brendel, inspired by XChrisX
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

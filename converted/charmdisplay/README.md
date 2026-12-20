@@ -47,5 +47,5 @@ characters) chosen by four charm thresholds.
   1.1.2 did.
 
 ## Original
-The unconverted module and its documentation: [`modules/charmdisplay.php`](../../modules/charmdisplay.php),
+The unconverted module and its documentation: [`classic-lotgd/charmdisplay.php`](../../classic-lotgd/charmdisplay.php),
 [`docs/modules/charmdisplay.md`](../../docs/modules/charmdisplay.md).

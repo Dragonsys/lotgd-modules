@@ -41,5 +41,5 @@ becomes the level divided by 3, rounded up. Each player is processed once.
   Mystical Powers, Thievery) answer.
 
 ## Original
-The unconverted module and its documentation: [`modules/restorespecialty.php`](../../modules/restorespecialty.php),
+The unconverted module and its documentation: [`classic-lotgd/restorespecialty.php`](../../classic-lotgd/restorespecialty.php),
 [`docs/modules/restorespecialty.md`](../../docs/modules/restorespecialty.md).

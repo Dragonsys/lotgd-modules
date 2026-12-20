@@ -1,6 +1,6 @@
 # Specialty System - Hyouton Kekkei Genkai
 
-`modules/specialtysystem_kekkei_genkai_hyouton.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
+`classic-lotgd/specialtysystem_kekkei_genkai_hyouton.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
 **Requires:** specialtysystem 1.0 (Specialty System by Oliver Brendel)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

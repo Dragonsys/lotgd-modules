@@ -1,6 +1,6 @@
 # Gold Boost
 
-`modules/boosts_gold.php` · **Category:** Boosts · **Version:** 0.1 · **Author:** R4000
+`classic-lotgd/boosts_gold.php` · **Category:** Boosts · **Version:** 0.1 · **Author:** R4000
 **Requires:** boosts_admin 1.2
 **Source:** boosts.zip from dragonprime-reborn.ca
 

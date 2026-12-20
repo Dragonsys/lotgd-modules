@@ -1,6 +1,6 @@
 # Death Door Potions
 
-`modules/deathdoorpotion.php` · **Category:** Potions · **Version:** 1.3 · **Author:** CortalUX, modified by DaveS
+`classic-lotgd/deathdoorpotion.php` · **Category:** Potions · **Version:** 1.3 · **Author:** CortalUX, modified by DaveS
 **Requires:** potionshop 1.0 (CortalUX)
 **Source:** deathdoorpotion.zip from dragonprime-reborn.ca
 

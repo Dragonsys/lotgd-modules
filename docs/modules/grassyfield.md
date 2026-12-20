@@ -1,6 +1,6 @@
 # Grassy Field
 
-`modules/grassyfield.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Sean McKillion, modified by Eric Stevens & JT Traub
+`classic-lotgd/grassyfield.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Sean McKillion, modified by Eric Stevens & JT Traub
 **Requires:** None
 
 ## Summary

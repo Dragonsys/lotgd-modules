@@ -1,6 +1,6 @@
 # Small Girl
 
-`modules/smallgirl.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
+`classic-lotgd/smallgirl.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
 **Requires:** None
 **Source:** smallgirl.zip from dragonprime-reborn.ca
 

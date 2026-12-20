@@ -1,6 +1,6 @@
 # Damsel In Distress
 
-`modules/distress.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Joe Naylor and Matt Clift
+`classic-lotgd/distress.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Joe Naylor and Matt Clift
 **Requires:** None
 
 ## Summary

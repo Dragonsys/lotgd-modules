@@ -1,6 +1,6 @@
 # Race - Dunkelelf
 
-`modules/raceDunkelelf.php` · **Category:** Races · **Version:** 1.5 · **Author:** Eliwood
+`classic-lotgd/raceDunkelelf.php` · **Category:** Races · **Version:** 1.5 · **Author:** Eliwood
 **Requires:** None
 **Source:** lotgd-archivist/0.9.7_anpera_archive (from Rassen.zip)
 

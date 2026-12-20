@@ -1,6 +1,6 @@
 # Race - Fiend
 
-`modules/racefiend.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
+`classic-lotgd/racefiend.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
 **Requires:** None (village needs `cities`)
 **Source:** Races__racefiend0.zip from dragonprime-reborn.ca
 

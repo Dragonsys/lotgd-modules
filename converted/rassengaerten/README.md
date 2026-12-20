@@ -61,5 +61,5 @@ The village settings start as the game's village name. There are no player prefe
 - Without the Cities module the game has one village, so every garden is set to it; a garden set to a village that does not exist is not offered.
 
 ## Original
-The unconverted module and its documentation: [`modules/rassengaerten.php`](../../modules/rassengaerten.php), [`modules/rassengaerten/`](../../modules/rassengaerten/),
+The unconverted module and its documentation: [`classic-lotgd/rassengaerten.php`](../../classic-lotgd/rassengaerten.php), [`classic-lotgd/rassengaerten/`](../../classic-lotgd/rassengaerten/),
 [`docs/modules/rassengaerten.md`](../../docs/modules/rassengaerten.md).

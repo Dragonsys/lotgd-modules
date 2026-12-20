@@ -43,5 +43,5 @@ dragon kills have a limit of 0.
   1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/aciddragon.php`](../../modules/aciddragon.php),
-[`modules/aciddragon/`](../../modules/aciddragon/), [`docs/modules/aciddragon.md`](../../docs/modules/aciddragon.md).
+The unconverted module and its documentation: [`classic-lotgd/aciddragon.php`](../../classic-lotgd/aciddragon.php),
+[`classic-lotgd/aciddragon/`](../../classic-lotgd/aciddragon/), [`docs/modules/aciddragon.md`](../../docs/modules/aciddragon.md).

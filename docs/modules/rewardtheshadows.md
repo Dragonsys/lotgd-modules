@@ -1,6 +1,6 @@
 # Reward the Shadows
 
-`modules/rewardtheshadows.php` · **Category:** Made By Night · **Version:** 1.7 · **Author:** Night
+`classic-lotgd/rewardtheshadows.php` · **Category:** Made By Night · **Version:** 1.7 · **Author:** Night
 **Requires:** None
 **Source:** rewardtheshadows.zip from dragonprime-reborn.ca
 

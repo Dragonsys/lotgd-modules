@@ -63,5 +63,5 @@ has no effect on the day it is bought.
 - `amuletru`, a similar module, is not part of this batch (Not planned in favour of this one).
 
 ## Original
-The unconverted module and its documentation: [`modules/fingol.php`](../../modules/fingol.php),
+The unconverted module and its documentation: [`classic-lotgd/fingol.php`](../../classic-lotgd/fingol.php),
 [`docs/modules/fingol.md`](../../docs/modules/fingol.md).

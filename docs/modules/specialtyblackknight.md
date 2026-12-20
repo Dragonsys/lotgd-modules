@@ -1,6 +1,6 @@
 # Specialty - Black Knight
 
-`modules/specialtyblackknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
+`classic-lotgd/specialtyblackknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
 **Requires:** None (optional: alignment)
 **Source:** Specialties__specialtyblackknight.zip from dragonprime-reborn.ca
 

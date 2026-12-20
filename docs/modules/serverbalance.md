@@ -1,6 +1,6 @@
 # Serverbalance
 
-`modules/serverbalance.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/serverbalance.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** serverbalance.zip from dragonprime-reborn.ca
 

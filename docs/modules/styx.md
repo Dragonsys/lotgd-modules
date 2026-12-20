@@ -1,6 +1,6 @@
 # River of Souls
 
-`modules/styx.php` · **Category:** Graveyard Specials · **Version:** 25082004ger · **Author:** A. Rauch (anpera)
+`classic-lotgd/styx.php` · **Category:** Graveyard Specials · **Version:** 25082004ger · **Author:** A. Rauch (anpera)
 **Requires:** None
 **Source:** styx-098pre4.zip from dragonprime-reborn.ca
 

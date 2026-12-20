@@ -1,6 +1,6 @@
 # Weather Plus
 
-`modules/weatherplus.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer
+`classic-lotgd/weatherplus.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer
 **Requires:** None
 **Source:** weatherplus.zip from dragonprime-reborn.ca
 

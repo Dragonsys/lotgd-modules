@@ -1,6 +1,6 @@
 # Cartographer
 
-`modules/cartographer.php` · **Category:** Maps · **Version:** 20050404 · **Author:** sixf00t4
+`classic-lotgd/cartographer.php` · **Category:** Maps · **Version:** 20050404 · **Author:** sixf00t4
 **Requires:** None
 **Source:** cartographer.zip from dragonprime-reborn.ca
 

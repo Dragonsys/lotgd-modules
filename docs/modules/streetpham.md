@@ -1,6 +1,6 @@
 # Street Pharmacist
 
-`modules/streetpham.php` · **Category:** Village · **Version:** 1.01 · **Author:** Mr Zone
+`classic-lotgd/streetpham.php` · **Category:** Village · **Version:** 1.01 · **Author:** Mr Zone
 **Requires:** theflu (The Flu by Mr Zone)
 **Source:** streetpham0.zip from dragonprime-reborn.ca
 

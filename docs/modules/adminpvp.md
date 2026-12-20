@@ -1,6 +1,6 @@
 # Admin PvP Immunity
 
-`modules/adminpvp.php` · **Category:** PVP · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/adminpvp.php` · **Category:** PVP · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

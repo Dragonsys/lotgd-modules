@@ -42,5 +42,5 @@ The admin then credits the points by hand.
 - The author name in the module info keeps its colour codes; the Modules page shows them as colours.
 
 ## Original
-The unconverted module and its documentation: [`modules/addpayment.php`](../../modules/addpayment.php),
+The unconverted module and its documentation: [`classic-lotgd/addpayment.php`](../../classic-lotgd/addpayment.php),
 [`docs/modules/addpayment.md`](../../docs/modules/addpayment.md).

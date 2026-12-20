@@ -1,6 +1,6 @@
 # Upgrade Pyramids
 
-`modules/pyramidupgrade.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/pyramidupgrade.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** clanpyramid (Clan Pyramid by Kalazaar)
 **Source:** Clans__clanpyramid.zip from dragonprime-reborn.ca
 

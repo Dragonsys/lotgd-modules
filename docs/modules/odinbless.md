@@ -1,6 +1,6 @@
 # Odins' Blessing
 
-`modules/odinbless.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Ben Wong (Ramius Blessing), Valhalla modification by Kalisiin
+`classic-lotgd/odinbless.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Ben Wong (Ramius Blessing), Valhalla modification by Kalisiin
 **Requires:** None declared (needs the `valhalla` module, which fires the `Odinfavors` hook)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

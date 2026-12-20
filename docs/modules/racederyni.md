@@ -1,6 +1,6 @@
 # Race - Deryni
 
-`modules/racederyni.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jonathan Newton
+`classic-lotgd/racederyni.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jonathan Newton
 **Requires:** None (village needs `cities`)
 **Source:** Races__racederyni.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Clan Vault for gems and gold
 
-`modules/clanvault.php` · **Category:** Clan · **Version:** 1.99 · **Author:** Damien and CortalUX; with modifications by Lonnyl and RPGSL
+`classic-lotgd/clanvault.php` · **Category:** Clan · **Version:** 1.99 · **Author:** Damien and CortalUX; with modifications by Lonnyl and RPGSL
 **Requires:** None
 **Source:** Clans__clanvault.zip from dragonprime-reborn.ca
 

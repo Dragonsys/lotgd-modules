@@ -56,5 +56,5 @@ preferences. No images are included: you supply your own.
 - Resurrection already shows a scene picture above each player page; these pictures appear in the page text below it.
 
 ## Original
-The unconverted module and its documentation: [`modules/addimages.php`](../../modules/addimages.php),
+The unconverted module and its documentation: [`classic-lotgd/addimages.php`](../../classic-lotgd/addimages.php),
 [`docs/modules/addimages.md`](../../docs/modules/addimages.md).

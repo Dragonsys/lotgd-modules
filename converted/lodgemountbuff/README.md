@@ -51,5 +51,5 @@ days are left. The bonus starts the game day after the purchase.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/lodgemountbuff.php`](../../modules/lodgemountbuff.php),
+The unconverted module and its documentation: [`classic-lotgd/lodgemountbuff.php`](../../classic-lotgd/lodgemountbuff.php),
 [`docs/modules/lodgemountbuff.md`](../../docs/modules/lodgemountbuff.md).

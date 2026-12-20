@@ -42,5 +42,5 @@ No preferences.
   original).
 
 ## Original
-The unconverted module and its documentation: [`modules/clownchest.php`](../../modules/clownchest.php),
+The unconverted module and its documentation: [`classic-lotgd/clownchest.php`](../../classic-lotgd/clownchest.php),
 [`docs/modules/clownchest.md`](../../docs/modules/clownchest.md).

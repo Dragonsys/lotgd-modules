@@ -1,6 +1,6 @@
 # Name Change module
 
-`modules/changename.php` · **Category:** Administrative · **Version:** 1.13 · **Author:** Shannon Brown
+`classic-lotgd/changename.php` · **Category:** Administrative · **Version:** 1.13 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

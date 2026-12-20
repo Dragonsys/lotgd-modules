@@ -64,5 +64,5 @@ left, and more than `dayprot` days since their last fall.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/quicksand.php`](../../modules/quicksand.php),
+The unconverted module and its documentation: [`classic-lotgd/quicksand.php`](../../classic-lotgd/quicksand.php),
 [`docs/modules/quicksand.md`](../../docs/modules/quicksand.md).

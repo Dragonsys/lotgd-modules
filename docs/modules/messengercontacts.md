@@ -1,6 +1,6 @@
 # Messenger Contacts
 
-`modules/messengercontacts.php` · **Category:** General · **Version:** 20050909 · **Author:** Sixf00t4
+`classic-lotgd/messengercontacts.php` · **Category:** General · **Version:** 20050909 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** messengercontacts0.zip from dragonprime-reborn.ca
 

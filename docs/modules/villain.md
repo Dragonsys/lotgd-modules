@@ -1,6 +1,6 @@
 # The Villain's Cave
 
-`modules/villain.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Christian Rutsch, inspired by Talisman, improved by Elessa
+`classic-lotgd/villain.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Christian Rutsch, inspired by Talisman, improved by Elessa
 **Requires:** None
 **Source:** villain.zip from dragonprime-reborn.ca
 

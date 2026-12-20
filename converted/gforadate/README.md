@@ -53,5 +53,5 @@ gift once on 10 May each year (the author's birthday); that is built into the co
   1.1.x (use the steps above instead).
 
 ## Original
-The unconverted module and its documentation: [`modules/gforadate.php`](../../modules/gforadate.php),
-[`modules/gforadate/`](../../modules/gforadate/), [`docs/modules/gforadate.md`](../../docs/modules/gforadate.md).
+The unconverted module and its documentation: [`classic-lotgd/gforadate.php`](../../classic-lotgd/gforadate.php),
+[`classic-lotgd/gforadate/`](../../classic-lotgd/gforadate/), [`docs/modules/gforadate.md`](../../docs/modules/gforadate.md).

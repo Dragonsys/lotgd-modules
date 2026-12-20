@@ -40,5 +40,5 @@ No settings.
 - The `continue` step ("Lirpa Loof!") is unreachable, as in the original (its link is commented out).
 
 ## Original
-The unconverted module and its documentation: [`modules/chipmunks.php`](../../modules/chipmunks.php),
+The unconverted module and its documentation: [`classic-lotgd/chipmunks.php`](../../classic-lotgd/chipmunks.php),
 [`docs/modules/chipmunks.md`](../../docs/modules/chipmunks.md).

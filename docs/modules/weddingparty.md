@@ -1,6 +1,6 @@
 # Wedding Party, based on gardenparty by Eric Stevens
 
-`modules/weddingparty.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Eric Stevens, modified by Oliver Brendel
+`classic-lotgd/weddingparty.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Eric Stevens, modified by Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

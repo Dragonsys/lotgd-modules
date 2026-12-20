@@ -1,6 +1,6 @@
 # WeatherFX
 
-`modules/weatherfx.php` · **Category:** General · **Version:** v0.9.2 · **Author:** Derek
+`classic-lotgd/weatherfx.php` · **Category:** General · **Version:** v0.9.2 · **Author:** Derek
 **Requires:** weather 2.5
 **Source:** weatherfx0.zip from dragonprime-reborn.ca
 

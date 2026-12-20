@@ -1,6 +1,6 @@
 # Specialty System - Basic Techniques
 
-`modules/specialtysystem_basic.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/specialtysystem_basic.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** specialtysystem 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

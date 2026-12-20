@@ -34,5 +34,5 @@ None.
 None known. The page changes nothing, so it needs no POST form.
 
 ## Original
-The unconverted module and its documentation: [`modules/gravestones.php`](../../modules/gravestones.php),
+The unconverted module and its documentation: [`classic-lotgd/gravestones.php`](../../classic-lotgd/gravestones.php),
 [`docs/modules/gravestones.md`](../../docs/modules/gravestones.md).

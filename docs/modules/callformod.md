@@ -1,6 +1,6 @@
 # Call for Moderator
 
-`modules/callformod.php` · **Category:** Commentary · **Version:** 1.1 · **Author:** Oliver Brendel, idea by XChrisX
+`classic-lotgd/callformod.php` · **Category:** Commentary · **Version:** 1.1 · **Author:** Oliver Brendel, idea by XChrisX
 **Requires:** None
 **Source:** mod.zip from dragonprime-reborn.ca
 

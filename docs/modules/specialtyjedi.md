@@ -1,6 +1,6 @@
 # Specialty - Jedi
 
-`modules/specialtyjedi.php` · **Category:** Specialties · **Version:** 1.00 · **Author:** Pulni4kiya
+`classic-lotgd/specialtyjedi.php` · **Category:** Specialties · **Version:** 1.00 · **Author:** Pulni4kiya
 **Requires:** None
 **Source:** Specialties__specialtyjedi.zip from dragonprime-reborn.ca
 

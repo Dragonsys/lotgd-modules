@@ -1,6 +1,6 @@
 # Yueki's kleines Waffenlädchen (Yueki's little weapon shop)
 
-`modules/waffenvonyueki.php` · **Category:** Village · **Version:** 1.0 · **Author:** Daisuke
+`classic-lotgd/waffenvonyueki.php` · **Category:** Village · **Version:** 1.0 · **Author:** Daisuke
 **Requires:** None declared (location comes from the `villagekioto` module)
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

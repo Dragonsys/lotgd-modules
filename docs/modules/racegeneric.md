@@ -1,6 +1,6 @@
 # Race - Generic Human
 
-`modules/racegeneric.php` · **Category:** Theming · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/racegeneric.php` · **Category:** Theming · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (gemdust_wayback)
 

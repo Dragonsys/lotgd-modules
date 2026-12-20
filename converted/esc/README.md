@@ -42,5 +42,5 @@ None.
 - A very long list is one long line in the page; copy it with the mouse as the original expected.
 
 ## Original
-The unconverted module and its documentation: [`modules/esc.php`](../../modules/esc.php),
+The unconverted module and its documentation: [`classic-lotgd/esc.php`](../../classic-lotgd/esc.php),
 [`docs/modules/esc.md`](../../docs/modules/esc.md).

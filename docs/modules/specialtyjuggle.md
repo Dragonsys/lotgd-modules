@@ -1,6 +1,6 @@
 # Specialty - Juggling Act
 
-`modules/specialtyjuggle.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** DaFish
+`classic-lotgd/specialtyjuggle.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** DaFish
 **Requires:** None
 **Source:** Specialties__specialtyjuggle.zip from dragonprime-reborn.ca
 

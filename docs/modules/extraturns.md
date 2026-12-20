@@ -1,6 +1,6 @@
 # Extra Turns
 
-`modules/extraturns.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Turock
+`classic-lotgd/extraturns.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Turock
 **Requires:** None
 **Source:** extraturns.zip from dragonprime-reborn.ca
 

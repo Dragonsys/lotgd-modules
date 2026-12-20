@@ -1,6 +1,6 @@
 # Specialty - Green Dragon Magics
 
-`modules/specialtygreendragon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Adam Churchill
+`classic-lotgd/specialtygreendragon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Adam Churchill
 **Requires:** None (intended for the Green Dragon race)
 **Source:** Races__racegreendragon.zip from dragonprime-reborn.ca
 

@@ -45,5 +45,5 @@ Preferences: none (it uses the `drinks` module's `drunkeness` preference).
 - Drunkenness is 0 to 100, which is why the cap was added.
 
 ## Original
-The unconverted module and its documentation: [`modules/goblinhotel.php`](../../modules/goblinhotel.php),
+The unconverted module and its documentation: [`classic-lotgd/goblinhotel.php`](../../classic-lotgd/goblinhotel.php),
 [`docs/modules/goblinhotel.md`](../../docs/modules/goblinhotel.md).

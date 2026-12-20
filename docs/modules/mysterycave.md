@@ -1,6 +1,6 @@
 # Cave of Mystery
 
-`modules/mysterycave.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Akutozo, Kalazaar, tweaks by Kalisiin
+`classic-lotgd/mysterycave.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Akutozo, Kalazaar, tweaks by Kalisiin
 **Requires:** None (but see the `nav1`-`nav3` settings)
 **Source:** MysteryCave1.5.zip from dragonprime-reborn.ca
 

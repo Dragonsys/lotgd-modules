@@ -34,5 +34,5 @@ None.
 - The install and uninstall messages print on the Modules page, as in 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/buttercup.php`](../../modules/buttercup.php),
+The unconverted module and its documentation: [`classic-lotgd/buttercup.php`](../../classic-lotgd/buttercup.php),
 [`docs/modules/buttercup.md`](../../docs/modules/buttercup.md).

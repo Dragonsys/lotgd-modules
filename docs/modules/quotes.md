@@ -1,6 +1,6 @@
 # Random Quotes
 
-`modules/quotes.php` · **Category:** General · **Version:** 1.8.1 · **Author:** CortalUX, edited by Kickme
+`classic-lotgd/quotes.php` · **Category:** General · **Version:** 1.8.1 · **Author:** CortalUX, edited by Kickme
 **Requires:** None (optional: emoticons)
 **Source:** quotes0.zip from dragonprime-reborn.ca
 

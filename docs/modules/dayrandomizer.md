@@ -1,6 +1,6 @@
 # Day Randomizer
 
-`modules/dayrandomizer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS
+`classic-lotgd/dayrandomizer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** DaveS
 **Requires:** None
 **Source:** dayrandomizer.zip from dragonprime-reborn.ca
 

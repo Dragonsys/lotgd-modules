@@ -1,6 +1,6 @@
 # NewDAY! Module
 
-`modules/newdayfun.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Arune (Kevin Hatfield)
+`classic-lotgd/newdayfun.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Arune (Kevin Hatfield)
 **Requires:** None
 **Source:** newdayfun.zip from dragonprime-reborn.ca
 

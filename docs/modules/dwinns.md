@@ -1,6 +1,6 @@
 # User controlled inns as dwellings
 
-`modules/dwinns.php` · **Category:** Dwellings · **Version:** 2.16 · **Author:** SexyCook and Maeher
+`classic-lotgd/dwinns.php` · **Category:** Dwellings · **Version:** 2.16 · **Author:** SexyCook and Maeher
 **Requires:** dwellings 20060724
 **Source:** Dwellings__dwinns0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Lodge Incentives
 
-`modules/lodge_incentives.php` · **Category:** Lodge · **Version:** 0.0.2 · **Author:** MarcTheSlayer, idea from Rolland's Incentives module
+`classic-lotgd/lodge_incentives.php` · **Category:** Lodge · **Version:** 0.0.2 · **Author:** MarcTheSlayer, idea from Rolland's Incentives module
 **Requires:** None
 **Source:** lodge_incentives_v0.0.2.zip from dragonprime-reborn.ca
 

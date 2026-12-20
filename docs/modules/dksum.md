@@ -1,6 +1,6 @@
 # Dragonkill Sum Display
 
-`modules/dksum.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, idea by Robert
+`classic-lotgd/dksum.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, idea by Robert
 **Requires:** None
 **Source:** dksum.zip from dragonprime-reborn.ca
 

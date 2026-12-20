@@ -51,5 +51,5 @@ No player preferences.
   offer). It shows text only and changes nothing.
 
 ## Original
-The unconverted module and its documentation: [`modules/staffrules.php`](../../modules/staffrules.php),
+The unconverted module and its documentation: [`classic-lotgd/staffrules.php`](../../classic-lotgd/staffrules.php),
 [`docs/modules/staffrules.md`](../../docs/modules/staffrules.md).

@@ -1,6 +1,6 @@
 # Kampfspezialisierung - Grundkampfarten
 
-`modules/fightspec_base.php` · **Category:** Kampfspezialisierung · **Version:** 0.6 · **Author:** Eliwood
+`classic-lotgd/fightspec_base.php` · **Category:** Kampfspezialisierung · **Version:** 0.6 · **Author:** Eliwood
 **Requires:** elis_fightspec Beta
 **Source:** fightspec.zip from dragonprime-reborn.ca
 

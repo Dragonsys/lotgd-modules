@@ -1,6 +1,6 @@
 # Coins Module
 
-`modules/coins.php` · **Category:** Coins · **Version:** 2.01 · **Author:** R4000, DaveS Repairs
+`classic-lotgd/coins.php` · **Category:** Coins · **Version:** 2.01 · **Author:** R4000, DaveS Repairs
 **Requires:** None
 **Source:** coins.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Konohamaru
 
-`modules/konohamaru.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/konohamaru.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** bingobook, alignment
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

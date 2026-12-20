@@ -1,6 +1,6 @@
 # Stuck Dwarf
 
-`modules/stuckdwarf.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/stuckdwarf.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (stuckdwarf098.zip)
 

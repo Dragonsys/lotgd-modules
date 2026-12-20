@@ -33,5 +33,5 @@ rabbit hole and loses a forest turn (if they have one); otherwise they rest unde
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/rabbithole.php`](../../modules/rabbithole.php),
+The unconverted module and its documentation: [`classic-lotgd/rabbithole.php`](../../classic-lotgd/rabbithole.php),
 [`docs/modules/rabbithole.md`](../../docs/modules/rabbithole.md).

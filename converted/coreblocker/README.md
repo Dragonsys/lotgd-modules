@@ -48,5 +48,5 @@ All are `bool`.
 - Only the village links are hidden; other pages that link to the same places still reach them, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/coreblocker.php`](../../modules/coreblocker.php),
+The unconverted module and its documentation: [`classic-lotgd/coreblocker.php`](../../classic-lotgd/coreblocker.php),
 [`docs/modules/coreblocker.md`](../../docs/modules/coreblocker.md).

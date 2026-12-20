@@ -1,6 +1,6 @@
 # Small Hut
 
-`modules/smallhut.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/smallhut.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** smallhut.zip from dragonprime-reborn.ca
 

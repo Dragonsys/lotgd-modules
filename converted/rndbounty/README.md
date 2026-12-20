@@ -57,5 +57,5 @@ active, the event is never drawn.
 - Weight 100 is high for an event that only hurts the player, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/rndbounty.php`](../../modules/rndbounty.php),
+The unconverted module and its documentation: [`classic-lotgd/rndbounty.php`](../../classic-lotgd/rndbounty.php),
 [`docs/modules/rndbounty.md`](../../docs/modules/rndbounty.md).

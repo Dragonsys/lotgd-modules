@@ -1,6 +1,6 @@
 # PdV - Erzieherin
 
-`modules/pdverzieherin.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/pdverzieherin.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** wettkampf (Platz der Voelker)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

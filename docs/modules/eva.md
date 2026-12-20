@@ -1,6 +1,6 @@
 # Eva's House
 
-`modules/eva.php` · **Category:** Alley · **Version:** 1.2 · **Author:** Spider
+`classic-lotgd/eva.php` · **Category:** Alley · **Version:** 1.2 · **Author:** Spider
 **Requires:** darkalley (checked at install)
 **Source:** darkalley.zip from dragonprime-reborn.ca
 

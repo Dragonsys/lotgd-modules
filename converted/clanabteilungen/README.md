@@ -62,5 +62,5 @@ The module was translated from German. The original's German support notes carry
 - A clan that is deleted leaves its suggestion board behind in the comments; it shows to moderators as "a clan that no longer exists".
 
 ## Original
-The unconverted module and its documentation: [`modules/clanabteilungen.php`](../../modules/clanabteilungen.php),
+The unconverted module and its documentation: [`classic-lotgd/clanabteilungen.php`](../../classic-lotgd/clanabteilungen.php),
 [`docs/modules/clanabteilungen.md`](../../docs/modules/clanabteilungen.md).

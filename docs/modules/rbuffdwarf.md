@@ -1,6 +1,6 @@
 # Gold Fever
 
-`modules/rbuffdwarf.php` · **Category:** Racial Buff · **Version:** 1.0 · **Author:** Jason Tomlinson
+`classic-lotgd/rbuffdwarf.php` · **Category:** Racial Buff · **Version:** 1.0 · **Author:** Jason Tomlinson
 **Requires:** None
 **Source:** rbuffdwarf.zip from dragonprime-reborn.ca
 

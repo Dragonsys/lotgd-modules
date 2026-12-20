@@ -1,6 +1,6 @@
 # In-game tutor
 
-`modules/tutor.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Booger & Shannon Brown & JT Traub
+`classic-lotgd/tutor.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Booger & Shannon Brown & JT Traub
 **Requires:** None
 
 ## Summary

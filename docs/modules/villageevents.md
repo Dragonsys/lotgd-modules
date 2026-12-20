@@ -1,6 +1,6 @@
 # Village Events
 
-`modules/villageevents.php` · **Category:** Village · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/villageevents.php` · **Category:** Village · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** villageevents0.zip from dragonprime-reborn.ca
 

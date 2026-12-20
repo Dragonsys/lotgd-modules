@@ -1,6 +1,6 @@
 # Points Transfer
 
-`modules/pointstransfer.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Red Yates
+`classic-lotgd/pointstransfer.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Red Yates
 **Requires:** None (accounts for `titlechange` purchases if active)
 
 ## Summary

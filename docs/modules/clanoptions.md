@@ -1,6 +1,6 @@
 # Clan Options
 
-`modules/clanoptions.php` · **Category:** Clan · **Version:** 1.5 · **Author:** CortalUX
+`classic-lotgd/clanoptions.php` · **Category:** Clan · **Version:** 1.5 · **Author:** CortalUX
 **Requires:** None
 **Source:** Clans__clanoptions.zip from dragonprime-reborn.ca
 

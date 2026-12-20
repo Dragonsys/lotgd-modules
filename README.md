@@ -1,6 +1,6 @@
 # lotgd-modules
 
-A collection of 1,790 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades and converted copies for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
+A collection of 1,790 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades, converted copies and new modules for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
 
 The converted copies are made and tested for Resurrection Enhanced only. They are not updates for newer versions of LotGD, such as 1.1.2 DragonPrime Edition or later, NB-Core's +nb edition or other modernised LotGD cores, and they do not run on them: see [converted/README.md](converted/README.md#which-game-the-conversions-are-for).
 
@@ -12,16 +12,17 @@ This repository lives on GitHub at https://github.com/Dragonsys/lotgd-modules, w
 
 | Folder | Contents |
 |---|---|
-| [modules/](modules/) | ⚠️ **Unsafe: do not install these on a production site.** They are the modules as published, unpatched, for PHP 5-era servers: some are unsafe just by being on a web server, and some let anyone run code or inject SQL (see [Before you deploy anything](#before-you-deploy-anything)). Use the tested copies in `converted/` instead. One `<module>.php` each; readmes, images and SQL from a module's download are in its own folder, `modules/<module>/`. |
+| [classic-lotgd/](classic-lotgd/) | ⚠️ **Unsafe: do not install these on a production site.** They are the original modules as published, unpatched, for PHP 5-era servers: some are unsafe just by being on a web server, and some let anyone run code or inject SQL (see [Before you deploy anything](#before-you-deploy-anything)). Use the tested copies in `converted/` instead. One `<module>.php` each; readmes, images and SQL from a module's download are in its own folder, `classic-lotgd/<module>/`. |
 | [docs/](docs/README.md) | One page per module: what it does, settings, player preferences, hooks, tables and files, and bugs or PHP-version problems found in the source. The index groups them by category and shows each module's Resurrection, port-effort and conversion status. |
 | [converted/](converted/README.md) | 483 modules converted for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced), each with a README listing every change from the original. |
+| [enhanced/](enhanced/README.md) | New modules and clean-room rewrites written only for Resurrection Enhanced, each with its own README and download zip. None have been added yet. |
 | [improbable-island/](improbable-island/README.md) | 180 modules from the Improbable Island game, with their own docs. They are kept apart because they need Improbable Island's own core. |
 
 ## Compatible module list
 
-[compatible-modules.json](compatible-modules.json) lists every converted module that has been tested and is not
-bundled with Resurrection, for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
-The game installs a module from `converted/` only when its files match one of the versions listed here, so an edited
+[compatible-modules.json](compatible-modules.json) lists every converted module (and every module in `enhanced/`) that
+has been tested and is not bundled with Resurrection, for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
+The game installs a module from `converted/` or `enhanced/` only when its files match one of the versions listed here, so an edited
 copy is never loaded. A game release carries a copy of the list.
 
 ```json
@@ -49,7 +50,7 @@ copy is never loaded. A game release carries a copy of the list.
   `modules/lib/<file>.php`, `modules/<module>/...`), each hashed with CRLF line ends read as LF.
 
 [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py) builds the list from the tested modules in
-the [docs/](docs/README.md) table. It is run on a clean master right after each merge that marks modules tested, and
+the [docs/](docs/README.md) table, reading each module from `converted/` (✅ in the Conversion column) or `enhanced/` (✨). It is run on a clean master right after each merge that marks modules tested, and
 the list is committed on its own on top; `--check` says whether it is up to date.
 
 The list is signed. Each time the build writes it, [scripts/sign-compatible-modules.py](scripts/sign-compatible-modules.py)
@@ -76,25 +77,25 @@ Each module's doc page names where it came from.
 ## Checks
 
 Every pull request and every push to master runs two GitHub Actions workflows on our own work only: the converted
-modules in `converted/`, the tools in `scripts/` and the docs that count them. The original modules in `modules/` and
+modules in `converted/`, the new modules in `enhanced/`, the tools in `scripts/` and the docs that count them. The original modules in `classic-lotgd/` and
 `improbable-island/` are kept as they were published, for an old PHP, and are never checked.
 
 - [Checks](.github/workflows/check.yml):
-  - a PHP lint of every converted file on PHP 8.4 and 8.5, the versions Resurrection Enhanced supports;
+  - a PHP lint of every converted and enhanced file on PHP 8.4 and 8.5, the versions Resurrection Enhanced supports;
   - [scripts/check-converted.py](scripts/check-converted.py), which checks the conversion rules a machine can check
     (the entry guard, no closing `?>`, no removed PHP functions or inline scripts and styles), the docs counts and
     `compatible-modules.json`.
-- [SonarQube Cloud](.github/workflows/sonarqube.yml) scans `converted/` and `scripts/` (settings in
+- [SonarQube Cloud](.github/workflows/sonarqube.yml) scans `converted/`, `enhanced/` and `scripts/` (settings in
   [.github/sonar-project.properties](.github/sonar-project.properties)).
 
 ## Before you deploy anything
 
 These are third-party modules written for PHP 5-era servers. Apart from the copies in `converted/`, none of them has been patched.
 
-- Read [docs/SECURITY.md](docs/SECURITY.md) first. A few files in `modules/` are unsafe just by being on a web server, and some modules let anyone run code or inject SQL. The Improbable Island modules have their own list in [improbable-island/docs/SECURITY.md](improbable-island/docs/SECURITY.md).
+- Read [docs/SECURITY.md](docs/SECURITY.md) first. A few files in `classic-lotgd/` are unsafe just by being on a web server, and some modules let anyone run code or inject SQL. The Improbable Island modules have their own list in [improbable-island/docs/SECURITY.md](improbable-island/docs/SECURITY.md).
 - Many modules stop with errors on PHP 7 or 8. Each module's page lists its PHP problems under Notes.
-- Install only the modules you need, not the whole `modules/` folder.
+- Install only the modules you need, not the whole `classic-lotgd/` folder.
 
 ## License
 
-Legend of the Green Dragon is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 2.0. The original modules in `modules/` and `improbable-island/` are shared on the same terms, keeping their authors' credits and any license they name. The conversions in [converted/](converted/README.md) and the documentation are released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. See [LICENSE](LICENSE), which also says how an author can ask for a module to be removed.
+Legend of the Green Dragon is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 2.0. The original modules in `classic-lotgd/` and `improbable-island/` are shared on the same terms, keeping their authors' credits and any license they name. The conversions in [converted/](converted/README.md), the new modules in [enhanced/](enhanced/README.md) and the documentation are released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. See [LICENSE](LICENSE), which also says how an author can ask for a module to be removed.

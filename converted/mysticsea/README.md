@@ -53,6 +53,6 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/mysticsea.php`](../../modules/mysticsea.php),
-[`modules/mysticsea/`](../../modules/mysticsea/), [`modules/arvex/mysticsea/`](../../modules/arvex/mysticsea/),
+The unconverted module and its documentation: [`classic-lotgd/mysticsea.php`](../../classic-lotgd/mysticsea.php),
+[`classic-lotgd/mysticsea/`](../../classic-lotgd/mysticsea/), [`classic-lotgd/arvex/mysticsea/`](../../classic-lotgd/arvex/mysticsea/),
 [`docs/modules/mysticsea.md`](../../docs/modules/mysticsea.md).

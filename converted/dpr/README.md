@@ -57,5 +57,5 @@ There are no player preferences.
   none because of the typo.
 
 ## Original
-The unconverted module and its documentation: [`modules/dpr.php`](../../modules/dpr.php),
+The unconverted module and its documentation: [`classic-lotgd/dpr.php`](../../classic-lotgd/dpr.php),
 [`docs/modules/dpr.md`](../../docs/modules/dpr.md).

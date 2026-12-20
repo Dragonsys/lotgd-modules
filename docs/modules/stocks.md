@@ -1,6 +1,6 @@
 # Village Stocks
 
-`modules/stocks.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/stocks.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

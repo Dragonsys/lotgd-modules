@@ -89,5 +89,5 @@ still sick.
 - Other inflictions (Poison Oak, Small Pox and the rest) are only cured here; nothing in this module gives them.
 
 ## Original
-The unconverted module and its documentation: [`modules/clinic.php`](../../modules/clinic.php), its support folder
-[`modules/clinic/`](../../modules/clinic/), [`docs/modules/clinic.md`](../../docs/modules/clinic.md).
+The unconverted module and its documentation: [`classic-lotgd/clinic.php`](../../classic-lotgd/clinic.php), its support folder
+[`classic-lotgd/clinic/`](../../classic-lotgd/clinic/), [`docs/modules/clinic.md`](../../docs/modules/clinic.md).

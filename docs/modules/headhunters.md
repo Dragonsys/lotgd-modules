@@ -1,6 +1,6 @@
 # Heads Hunter
 
-`modules/headhunters.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oberon of 'Fantasy Italia'
+`classic-lotgd/headhunters.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oberon of 'Fantasy Italia'
 **Requires:** None declared; uses `alignment` (optional) and `jail`
 **Source:** headhunters.zip from dragonprime-reborn.ca
 

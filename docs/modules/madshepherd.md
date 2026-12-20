@@ -1,6 +1,6 @@
 # Mad Shepherd
 
-`modules/madshepherd.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Nevhiliel aka Harthas
+`classic-lotgd/madshepherd.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Nevhiliel aka Harthas
 **Requires:** None
 **Source:** madshepherd0.zip from dragonprime-reborn.ca
 

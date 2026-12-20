@@ -45,5 +45,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/faqmute.php`](../../modules/faqmute.php),
+The unconverted module and its documentation: [`classic-lotgd/faqmute.php`](../../classic-lotgd/faqmute.php),
 [`docs/modules/faqmute.md`](../../docs/modules/faqmute.md).

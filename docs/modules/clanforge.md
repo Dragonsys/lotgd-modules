@@ -1,6 +1,6 @@
 # Clan Forge
 
-`modules/clanforge.php` · **Category:** Clan · **Version:** 1.3 · **Author:** Kalazaar
+`classic-lotgd/clanforge.php` · **Category:** Clan · **Version:** 1.3 · **Author:** Kalazaar
 **Requires:** None
 **Source:** Clans__clanforge.zip from dragonprime-reborn.ca
 

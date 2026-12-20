@@ -1,6 +1,6 @@
 # Keeper of the Keys
 
-`modules/keykeeper.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/keykeeper.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

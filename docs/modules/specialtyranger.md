@@ -1,6 +1,6 @@
 # Specialty - Ranger
 
-`modules/specialtyranger.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** CortalUX - Buffs fixed by XChrisX, DaveS Modifications
+`classic-lotgd/specialtyranger.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** CortalUX - Buffs fixed by XChrisX, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

@@ -37,5 +37,5 @@ None.
   so neither replaces the other.
 
 ## Original
-The unconverted module and its documentation: [`modules/extrastats.php`](../../modules/extrastats.php),
+The unconverted module and its documentation: [`classic-lotgd/extrastats.php`](../../classic-lotgd/extrastats.php),
 [`docs/modules/extrastats.md`](../../docs/modules/extrastats.md).

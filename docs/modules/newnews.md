@@ -1,6 +1,6 @@
 # Admin News Item Creator
 
-`modules/newnews.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Jason Still
+`classic-lotgd/newnews.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Jason Still
 **Requires:** None
 **Source:** newnews10.zip from dragonprime-reborn.ca
 

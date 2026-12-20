@@ -46,5 +46,5 @@ None. The event appears only while the game's graveyard special chance setting (
 - Hatetepe's links, like every graveyard event link, are ordinary links of the game's graveyard page; a replayed link finds the event already over and changes nothing.
 
 ## Original
-The unconverted module and its documentation: [`modules/styx.php`](../../modules/styx.php),
+The unconverted module and its documentation: [`classic-lotgd/styx.php`](../../classic-lotgd/styx.php),
 [`docs/modules/styx.md`](../../docs/modules/styx.md).

@@ -1,6 +1,6 @@
 # Hoodlems
 
-`modules/hoodlems.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Fliquid
+`classic-lotgd/hoodlems.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Fliquid
 **Requires:** None
 **Source:** hoodlems.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Finding Commentary
 
-`modules/findcomm.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** Chris Vorndran
+`classic-lotgd/findcomm.php` · **Category:** Administrative · **Version:** 1.02 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** findcomm.zip from dragonprime-reborn.ca
 

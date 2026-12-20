@@ -1,6 +1,6 @@
 # Noswal's Zoo
 
-`modules/zoo.php` · **Category:** Village · **Version:** 1.1 · **Author:** Zach Lawson
+`classic-lotgd/zoo.php` · **Category:** Village · **Version:** 1.1 · **Author:** Zach Lawson
 **Requires:** None
 **Source:** zoo.zip from dragonprime-reborn.ca
 

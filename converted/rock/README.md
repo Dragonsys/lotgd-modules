@@ -40,5 +40,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/rock.php`](../../modules/rock.php),
+The unconverted module and its documentation: [`classic-lotgd/rock.php`](../../classic-lotgd/rock.php),
 [`docs/modules/rock.md`](../../docs/modules/rock.md).

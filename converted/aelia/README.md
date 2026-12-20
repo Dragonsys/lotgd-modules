@@ -59,5 +59,5 @@ dragon kill. The points are added to the player's donation total and are spent i
 - The shop does not follow a village rename (the original has no rename hook); change `aelialoc` by hand.
 
 ## Original
-The unconverted module and its documentation: [`modules/aelia.php`](../../modules/aelia.php),
+The unconverted module and its documentation: [`classic-lotgd/aelia.php`](../../classic-lotgd/aelia.php),
 [`docs/modules/aelia.md`](../../docs/modules/aelia.md).

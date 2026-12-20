@@ -1,6 +1,6 @@
 # Tree Guard
 
-`modules/treeguard.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
+`classic-lotgd/treeguard.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
 **Requires:** lumberyard 5.0 (The Lumberyard by DaveS), orchard 5.0 (Orchard XL)
 **Source:** treeguard.zip from dragonprime-reborn.ca
 

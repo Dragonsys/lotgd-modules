@@ -1,6 +1,6 @@
 # Mundane Module Manager Links
 
-`modules/mngmods.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** RPGee.com
+`classic-lotgd/mngmods.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** RPGee.com
 **Requires:** None
 **Source:** mngmods.zip from dragonprime-reborn.ca
 

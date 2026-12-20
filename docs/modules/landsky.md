@@ -1,6 +1,6 @@
 # The Sky
 
-`modules/landsky.php` · **Category:** General · **Version:** 1.5 · **Author:** CortalUX, with modifications by Lonnyl
+`classic-lotgd/landsky.php` · **Category:** General · **Version:** 1.5 · **Author:** CortalUX, with modifications by Lonnyl
 **Requires:** None
 **Source:** landsky.zip from dragonprime-reborn.ca
 

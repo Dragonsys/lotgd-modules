@@ -1,6 +1,6 @@
 # Scrying Pool
 
-`modules/scry.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/scry.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** `cities` (checked at install; install fails without it)
 
 ## Summary

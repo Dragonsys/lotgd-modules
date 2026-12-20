@@ -1,6 +1,6 @@
 # The Lost Ruins
 
-`modules/lostruins.php` · **Category:** Village · **Version:** 5.24 · **Author:** DaveS
+`classic-lotgd/lostruins.php` · **Category:** Village · **Version:** 5.24 · **Author:** DaveS
 **Requires:** None (optional tie-ins: quarry, ruinworld1, ruinworld2, ruinworld3, alignment, jail, hiklit, dianfall, romanbath, sweets, orchard, kitchen, weather, cityprefs, allprefseditor)
 **Source:** lostruins.zip from dragonprime-reborn.ca
 

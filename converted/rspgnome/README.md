@@ -38,5 +38,5 @@ No settings.
 None known. The event's choices stay GET links, as the bundled events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/rspgnome.php`](../../modules/rspgnome.php),
+The unconverted module and its documentation: [`classic-lotgd/rspgnome.php`](../../classic-lotgd/rspgnome.php),
 [`docs/modules/rspgnome.md`](../../docs/modules/rspgnome.md).

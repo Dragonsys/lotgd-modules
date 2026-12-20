@@ -1,6 +1,6 @@
 # Race - Drachen
 
-`modules/raceDrachen.php` · **Category:** Races · **Version:** 1.7 · **Author:** Lord Eliwood
+`classic-lotgd/raceDrachen.php` · **Category:** Races · **Version:** 1.7 · **Author:** Lord Eliwood
 **Requires:** None declared; cities (optional, for the home village)
 **Source:** lotgd-archivist/0.9.7_anpera_archive (from Rassen.zip)
 

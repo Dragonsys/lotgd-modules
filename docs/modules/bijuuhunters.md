@@ -1,6 +1,6 @@
 # Bijuu Hunters
 
-`modules/bijuuhunters.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/bijuuhunters.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None declared (uses the core-module `dag` bounty table and Shinobi Legends' `erosennin`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

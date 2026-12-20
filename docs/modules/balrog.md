@@ -1,6 +1,6 @@
 # The Balrog
 
-`modules/balrog.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** John M (based on Mad Monk by Ges)
+`classic-lotgd/balrog.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** John M (based on Mad Monk by Ges)
 **Requires:** None
 **Source:** balrog.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Kekkei Genkai Reset
 
-`modules/kg_reset.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** ShinobiIceSlayer based on work by Oliver Brendel
+`classic-lotgd/kg_reset.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** ShinobiIceSlayer based on work by Oliver Brendel
 **Requires:** circulum 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

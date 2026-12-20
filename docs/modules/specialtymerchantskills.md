@@ -1,6 +1,6 @@
 # Specialty - Merchant Skills
 
-`modules/specialtymerchantskills.php` · **Category:** Specialties · **Version:** 1.41 · **Author:** Tizen
+`classic-lotgd/specialtymerchantskills.php` · **Category:** Specialties · **Version:** 1.41 · **Author:** Tizen
 **Requires:** None
 **Source:** Specialties__specialtymerchantskills.zip from dragonprime-reborn.ca
 

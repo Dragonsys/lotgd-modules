@@ -1,6 +1,6 @@
 # Clan Turn Training (enhanced)
 
-`modules/clantrain.php` · **Category:** Clan · **Version:** 2.00 · **Author:** Tristan Lueking (original concept), modifications by Lightbringer, Akuma, Kody Sumter, Sloth, enhanced by SexyCook
+`classic-lotgd/clantrain.php` · **Category:** Clan · **Version:** 2.00 · **Author:** Tristan Lueking (original concept), modifications by Lightbringer, Akuma, Kody Sumter, Sloth, enhanced by SexyCook
 **Requires:** None
 **Source:** Clans__clantrain.zip from dragonprime-reborn.ca
 

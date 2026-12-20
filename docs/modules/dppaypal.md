@@ -1,6 +1,6 @@
 # DP PayPal Button
 
-`modules/dppaypal.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** Simon Welsh
+`classic-lotgd/dppaypal.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** Simon Welsh
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

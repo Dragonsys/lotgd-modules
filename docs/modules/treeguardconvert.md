@@ -1,6 +1,6 @@
 # treeguard Converter
 
-`modules/treeguardconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/treeguardconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** None (used once with the old and new `treeguard` modules)
 **Source:** treeguard.zip from dragonprime-reborn.ca
 

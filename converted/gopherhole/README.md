@@ -41,5 +41,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gopherhole.php`](../../modules/gopherhole.php),
+The unconverted module and its documentation: [`classic-lotgd/gopherhole.php`](../../classic-lotgd/gopherhole.php),
 [`docs/modules/gopherhole.md`](../../docs/modules/gopherhole.md).

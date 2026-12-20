@@ -1,6 +1,6 @@
 # Fairy Dragon
 
-`modules/fairydragon.php` · **Category:** Pets · **Version:** 1.3 · **Author:** Eth
+`classic-lotgd/fairydragon.php` · **Category:** Pets · **Version:** 1.3 · **Author:** Eth
 **Requires:** None
 **Source:** fairydragon.zip from dragonprime-reborn.ca
 

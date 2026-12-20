@@ -1,6 +1,6 @@
 # Aladdin's Lamp
 
-`modules/dagaladdin.php` · **Category:** Quest · **Version:** 1.2 · **Author:** Lightbringer - based on Dag's Quests by Sneakabout, debugged by DaveS
+`classic-lotgd/dagaladdin.php` · **Category:** Quest · **Version:** 1.2 · **Author:** Lightbringer - based on Dag's Quests by Sneakabout, debugged by DaveS
 **Requires:** dagquests 1.1 (by Sneakabout)
 **Source:** dagaladdin0.zip from dragonprime-reborn.ca
 

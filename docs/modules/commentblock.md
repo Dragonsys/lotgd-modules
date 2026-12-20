@@ -1,6 +1,6 @@
 # commentblock Module
 
-`modules/commentblock.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/commentblock.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** commentblock.zip from dragonprime-reborn.ca
 

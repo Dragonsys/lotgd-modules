@@ -1,6 +1,6 @@
 # Tale Teller
 
-`modules/taleteller.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/taleteller.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** taleteller098.zip from dragonprime-reborn.ca
 

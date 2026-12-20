@@ -53,5 +53,5 @@ defense penalty for 20 rounds and ends the day's bobbing.
   300 tries.
 
 ## Original
-The unconverted module and its documentation: [`modules/applebob.php`](../../modules/applebob.php),
+The unconverted module and its documentation: [`classic-lotgd/applebob.php`](../../classic-lotgd/applebob.php),
 [`docs/modules/applebob.md`](../../docs/modules/applebob.md).

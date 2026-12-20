@@ -1,6 +1,6 @@
 # MotD JS Popup
 
-`modules/motd_js_popup.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/motd_js_popup.php` · **Category:** General · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** NB-Core/modules (general)
 

@@ -1,6 +1,6 @@
 # Market
 
-`modules/market.php` · **Category:** Village · **Version:** 2022.11.08 · **Author:** Tifa Zabat
+`classic-lotgd/market.php` · **Category:** Village · **Version:** 2022.11.08 · **Author:** Tifa Zabat
 **Requires:** league/commonmark (Composer) for the MoTD display
 **Source:** lotgd-archivist/logd_market
 

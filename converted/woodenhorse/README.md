@@ -31,5 +31,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/woodenhorse.php`](../../modules/woodenhorse.php),
+The unconverted module and its documentation: [`classic-lotgd/woodenhorse.php`](../../classic-lotgd/woodenhorse.php),
 [`docs/modules/woodenhorse.md`](../../docs/modules/woodenhorse.md).

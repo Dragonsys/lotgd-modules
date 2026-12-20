@@ -1,6 +1,6 @@
 # Freya's Fjord
 
-`modules/ffjord.php` · **Category:** Valhalla · **Version:** 1.1 · **Author:** Robert/Talisman, Valhalla Modifications by Kalisiin
+`classic-lotgd/ffjord.php` · **Category:** Valhalla · **Version:** 1.1 · **Author:** Robert/Talisman, Valhalla Modifications by Kalisiin
 **Requires:** None (uses the Valhalla module's Ancient Hall)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

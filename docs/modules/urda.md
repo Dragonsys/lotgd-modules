@@ -1,6 +1,6 @@
 # Spring of Urda
 
-`modules/urda.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Zachery Delafosse (Oasis), Valhalla modification by Kalisiin
+`classic-lotgd/urda.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Zachery Delafosse (Oasis), Valhalla modification by Kalisiin
 **Requires:** None declared (needs valhalla)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

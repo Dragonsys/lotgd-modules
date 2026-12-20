@@ -1,6 +1,6 @@
 # Tsunade's Field Trip
 
-`modules/tsunade.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/tsunade.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

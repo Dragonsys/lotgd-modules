@@ -1,6 +1,6 @@
 # Add masterpics
 
-`modules/addmasterpics.php` · **Category:** Pictures · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/addmasterpics.php` · **Category:** Pictures · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses the `addimages` module if active)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

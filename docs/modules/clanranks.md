@@ -1,6 +1,6 @@
 # Clan Ranks
 
-`modules/clanranks.php` · **Category:** Clan · **Version:** 1.01 · **Author:** Oliver Brendel
+`classic-lotgd/clanranks.php` · **Category:** Clan · **Version:** 1.01 · **Author:** Oliver Brendel
 **Requires:** None (core 1.1.1+ `clanranks` hook)
 **Source:** Clans__clanranks1.zip from dragonprime-reborn.ca
 

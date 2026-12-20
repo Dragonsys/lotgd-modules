@@ -48,5 +48,5 @@ on the login (home) page, above or below the login form.
 - Overlaps with City News (see its README): both add the latest news to the village description; they can run together.
 
 ## Original
-The unconverted module and its documentation: [`modules/villagenews.php`](../../modules/villagenews.php),
+The unconverted module and its documentation: [`classic-lotgd/villagenews.php`](../../classic-lotgd/villagenews.php),
 [`docs/modules/villagenews.md`](../../docs/modules/villagenews.md).

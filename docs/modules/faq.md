@@ -1,6 +1,6 @@
 # Server FAQ
 
-`modules/faq.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
+`classic-lotgd/faq.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
 **Requires:** None (needs the `css` module for its stylesheet)
 **Source:** lotgd-archivist/lotbd-modules (src)
 

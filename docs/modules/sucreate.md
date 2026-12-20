@@ -1,6 +1,6 @@
 # Superuser: Create a Character from the Grotto
 
-`modules/sucreate.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
+`classic-lotgd/sucreate.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
 **Requires:** None
 **Source:** sucreate.zip from dragonprime-reborn.ca
 

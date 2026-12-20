@@ -63,5 +63,5 @@ the game log.
 - The "(only N left!)" note and the higher price apply only to players with more than 2 dragon kills, as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/availability.php`](../../modules/availability.php),
+The unconverted module and its documentation: [`classic-lotgd/availability.php`](../../classic-lotgd/availability.php),
 [`docs/modules/availability.md`](../../docs/modules/availability.md).

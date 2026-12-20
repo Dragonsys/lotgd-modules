@@ -1,6 +1,6 @@
 # Rasse - Vanthira
 
-`modules/racevanthira.php` · **Category:** Races · **Version:** 1.2 · **Author:** Oliver Wellinghoff
+`classic-lotgd/racevanthira.php` · **Category:** Races · **Version:** 1.2 · **Author:** Oliver Wellinghoff
 **Requires:** `racehuman` must be installed (install refuses otherwise); `alignment` optional
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

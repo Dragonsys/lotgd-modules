@@ -1,6 +1,6 @@
 # Skill Editor
 
-`modules/skilleditor.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, based on Eth's mysticalshop
+`classic-lotgd/skilleditor.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, based on Eth's mysticalshop
 **Requires:** mana 1.0 (by Thanatos)
 **Source:** mana.zip from dragonprime-reborn.ca
 

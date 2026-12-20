@@ -1,6 +1,6 @@
 # The Dragon Attacks
 
-`modules/dragonattack.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/dragonattack.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Specialty - Chaos Master
 
-`modules/specialty_CHM.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Prince Setain Lornona Arthia - Built with Module Builder by Lonny Luberts
+`classic-lotgd/specialty_CHM.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Prince Setain Lornona Arthia - Built with Module Builder by Lonny Luberts
 **Requires:** None
 **Source:** Specialties__specialityChaos0.zip from dragonprime-reborn.ca
 

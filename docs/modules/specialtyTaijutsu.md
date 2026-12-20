@@ -1,6 +1,6 @@
 # Specialty - Taijutsu
 
-`modules/specialtyTaijutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Thieving Skills by Eric Stevens
+`classic-lotgd/specialtyTaijutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Thieving Skills by Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

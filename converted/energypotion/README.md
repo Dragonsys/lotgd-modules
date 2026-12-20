@@ -57,5 +57,5 @@ There is no daily limit.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/energypotion.php`](../../modules/energypotion.php),
+The unconverted module and its documentation: [`classic-lotgd/energypotion.php`](../../classic-lotgd/energypotion.php),
 [`docs/modules/energypotion.md`](../../docs/modules/energypotion.md).

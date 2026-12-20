@@ -1,6 +1,6 @@
 # Race - Vulcan
 
-`modules/racevulcan.php` · **Category:** Races · **Version:** 1.0 · **Author:** Lewis Little
+`classic-lotgd/racevulcan.php` · **Category:** Races · **Version:** 1.0 · **Author:** Lewis Little
 **Requires:** None (`cities` optional for the village)
 **Source:** Races__racevulcan.zip from dragonprime-reborn.ca
 

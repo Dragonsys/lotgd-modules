@@ -57,5 +57,5 @@ from German.
   (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/dpafterwk.php`](../../modules/dpafterwk.php),
+The unconverted module and its documentation: [`classic-lotgd/dpafterwk.php`](../../classic-lotgd/dpafterwk.php),
 [`docs/modules/dpafterwk.md`](../../docs/modules/dpafterwk.md).

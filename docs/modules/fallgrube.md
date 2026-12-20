@@ -1,6 +1,6 @@
 # Die Fallgrube (The Pit Trap)
 
-`modules/fallgrube.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/fallgrube.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** fertigkeiten 1.0, alignment 1.12
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

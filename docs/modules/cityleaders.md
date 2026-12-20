@@ -1,6 +1,6 @@
 # City Leaders
 
-`modules/cityleaders.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4, idea from Sneakabout
+`classic-lotgd/cityleaders.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4, idea from Sneakabout
 **Requires:** cityprefs 20051101
 **Source:** Cities__cityleadersandfunds.zip from dragonprime-reborn.ca
 

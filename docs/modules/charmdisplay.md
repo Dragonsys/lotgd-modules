@@ -1,6 +1,6 @@
 # Charm Display
 
-`modules/charmdisplay.php` · **Category:** Stat Display · **Version:** 0.2 · **Author:** Chris Vorndran
+`classic-lotgd/charmdisplay.php` · **Category:** Stat Display · **Version:** 0.2 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

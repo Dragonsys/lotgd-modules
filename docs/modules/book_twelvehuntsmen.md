@@ -1,6 +1,6 @@
 # The Twelve Huntsmen
 
-`modules/book_twelvehuntsmen.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts - based on Script by WebPixie.
+`classic-lotgd/book_twelvehuntsmen.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts - based on Script by WebPixie.
 **Requires:** library (any version; install fails without it)
 **Source:** grimms_library_books.zip from dragonprime-reborn.ca
 

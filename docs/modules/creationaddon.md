@@ -1,6 +1,6 @@
 # Creation Addon
 
-`modules/creationaddon.php` · **Category:** Administrative · **Version:** 3.0.1 · **Author:** Billie Kennedy
+`classic-lotgd/creationaddon.php` · **Category:** Administrative · **Version:** 3.0.1 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** creationaddon.zip from dragonprime-reborn.ca
 

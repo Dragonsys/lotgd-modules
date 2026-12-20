@@ -1,6 +1,6 @@
 # Stumble
 
-`modules/stumble.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Jake Taft (Zanzaras)
+`classic-lotgd/stumble.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Jake Taft (Zanzaras)
 **Requires:** None
 **Source:** Stumble Module.zip from dragonprime-reborn.ca
 

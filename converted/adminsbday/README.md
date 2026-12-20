@@ -43,5 +43,5 @@ Player preference: `gotgift`, whether the player has received the gifts (default
 - Two leftover `debug()` calls print the dates for staff who see debug output (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/adminsbday.php`](../../modules/adminsbday.php),
+The unconverted module and its documentation: [`classic-lotgd/adminsbday.php`](../../classic-lotgd/adminsbday.php),
 [`docs/modules/adminsbday.md`](../../docs/modules/adminsbday.md).

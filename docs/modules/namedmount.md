@@ -1,6 +1,6 @@
 # Named Mounts
 
-`modules/namedmount.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/namedmount.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

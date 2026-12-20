@@ -1,6 +1,6 @@
 # Find Weenie Tots
 
-`modules/findweenietots.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Boofo, based on Eric Stevens' Find Gold
+`classic-lotgd/findweenietots.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Boofo, based on Eric Stevens' Find Gold
 **Requires:** None
 **Source:** findweenietots.zip from dragonprime-reborn.ca
 

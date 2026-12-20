@@ -54,6 +54,6 @@ None.
 - None other known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gardenareas.php`](../../modules/gardenareas.php),
-[`modules/gardenareas/`](../../modules/gardenareas/), [`modules/arvex/gartenareale/`](../../modules/arvex/gartenareale/),
+The unconverted module and its documentation: [`classic-lotgd/gardenareas.php`](../../classic-lotgd/gardenareas.php),
+[`classic-lotgd/gardenareas/`](../../classic-lotgd/gardenareas/), [`classic-lotgd/arvex/gartenareale/`](../../classic-lotgd/arvex/gartenareale/),
 [`docs/modules/gardenareas.md`](../../docs/modules/gardenareas.md).

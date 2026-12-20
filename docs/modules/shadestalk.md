@@ -1,6 +1,6 @@
 # Another Place In The Shades
 
-`modules/shadestalk.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/shadestalk.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

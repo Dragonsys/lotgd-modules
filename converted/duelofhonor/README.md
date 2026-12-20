@@ -105,5 +105,5 @@ The Alignment Core (`alignment`) is optional; without it, alignment is simply no
   the event chances back.
 
 ## Original
-The unconverted module and its documentation: [`modules/duelofhonor.php`](../../modules/duelofhonor.php),
-[`modules/duelofhonor/`](../../modules/duelofhonor/), [`docs/modules/duelofhonor.md`](../../docs/modules/duelofhonor.md).
+The unconverted module and its documentation: [`classic-lotgd/duelofhonor.php`](../../classic-lotgd/duelofhonor.php),
+[`classic-lotgd/duelofhonor/`](../../classic-lotgd/duelofhonor/), [`docs/modules/duelofhonor.md`](../../docs/modules/duelofhonor.md).

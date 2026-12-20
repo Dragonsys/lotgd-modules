@@ -1,6 +1,6 @@
 # First YOM
 
-`modules/firstyom.php` · **Category:** Administrative · **Version:** 20070112 · **Author:** Sixf00t4
+`classic-lotgd/firstyom.php` · **Category:** Administrative · **Version:** 20070112 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** firstyom0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Improbable Travel Agents
 
-`modules/catapult.php` · **Category:** General · **Version:** 2008-06-24 · **Author:** Dan Hall, based loosely on the Travel Agent mod by Andrea Britt, which was based on HitchHike by Shannon Brown
+`classic-lotgd/catapult.php` · **Category:** General · **Version:** 2008-06-24 · **Author:** Dan Hall, based loosely on the Travel Agent mod by Andrea Britt, which was based on HitchHike by Shannon Brown
 **Requires:** None
 **Source:** catapult.zip from dragonprime-reborn.ca
 

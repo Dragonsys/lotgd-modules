@@ -1,6 +1,6 @@
 # PQ Gift Shop
 
-`modules/pqgiftshop.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
+`classic-lotgd/pqgiftshop.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
 **Requires:** None (uses friendlist if present)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

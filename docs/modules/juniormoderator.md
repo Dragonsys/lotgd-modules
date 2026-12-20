@@ -1,6 +1,6 @@
 # Junior Moderator
 
-`modules/juniormoderator.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/juniormoderator.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

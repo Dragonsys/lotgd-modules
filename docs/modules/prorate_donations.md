@@ -1,6 +1,6 @@
 # Prorated Donator Points
 
-`modules/prorate_donations.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/prorate_donations.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

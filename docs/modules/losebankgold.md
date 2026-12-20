@@ -1,6 +1,6 @@
 # Lose Bank Gold
 
-`modules/losebankgold.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/losebankgold.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
 **Requires:** None
 **Source:** losebankgold.zip from dragonprime-reborn.ca
 

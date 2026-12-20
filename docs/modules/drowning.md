@@ -1,6 +1,6 @@
 # Drowning Villager
 
-`modules/drowning.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Eth
+`classic-lotgd/drowning.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Eth
 **Requires:** None (optional: alignment, altcurrency)
 **Source:** drowning.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Tucker Prince
 
-`modules/tucker.php` · **Category:** Village · **Version:** 1.1 · **Author:** Shannon Brown, based on code by Markus Wienhoefer
+`classic-lotgd/tucker.php` · **Category:** Village · **Version:** 1.1 · **Author:** Shannon Brown, based on code by Markus Wienhoefer
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Sentry Duty
 
-`modules/sentryduty.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Robert
+`classic-lotgd/sentryduty.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Robert
 **Requires:** None (uses alignment if active)
 **Source:** sentryduty_v1xx0.zip from dragonprime-reborn.ca
 

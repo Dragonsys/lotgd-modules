@@ -40,5 +40,5 @@ No player preferences.
 - None known. The text still reads "Luckily youlived" (missing space), as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/losegem.php`](../../modules/losegem.php),
+The unconverted module and its documentation: [`classic-lotgd/losegem.php`](../../classic-lotgd/losegem.php),
 [`docs/modules/losegem.md`](../../docs/modules/losegem.md).

@@ -1,6 +1,6 @@
 # Mail Archiver
 
-`modules/mailarchiver.php` · **Category:** Mail · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/mailarchiver.php` · **Category:** Mail · **Version:** 0.1 · **Author:** dying
 **Requires:** None (needs the core `mailfunctions` hook, core 1.0.3+)
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

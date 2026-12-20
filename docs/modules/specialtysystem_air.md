@@ -1,6 +1,6 @@
 # Specialty System - Air
 
-`modules/specialtysystem_air.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver
+`classic-lotgd/specialtysystem_air.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver
 **Requires:** specialtysystem 1.0
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

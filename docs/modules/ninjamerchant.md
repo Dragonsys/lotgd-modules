@@ -1,6 +1,6 @@
 # Ninja Merchant
 
-`modules/ninjamerchant.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/ninjamerchant.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs Shinobi Legends' inventory module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

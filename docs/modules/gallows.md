@@ -1,6 +1,6 @@
 # Gallows
 
-`modules/gallows.php` · **Category:** Village Gallows · **Version:** 2.0 · **Author:** Eth
+`classic-lotgd/gallows.php` · **Category:** Village Gallows · **Version:** 2.0 · **Author:** Eth
 **Requires:** None
 **Source:** gallows.zip from dragonprime-reborn.ca
 

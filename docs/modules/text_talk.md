@@ -1,6 +1,6 @@
 # Text Transformation
 
-`modules/text_talk.php` · **Category:** General · **Version:** 1.2 · **Author:** CortalUX
+`classic-lotgd/text_talk.php` · **Category:** General · **Version:** 1.2 · **Author:** CortalUX
 **Requires:** None
 **Source:** text_talk.zip from dragonprime-reborn.ca
 

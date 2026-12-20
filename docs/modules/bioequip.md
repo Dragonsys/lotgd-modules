@@ -1,6 +1,6 @@
 # Bio: Show Weapon/Armor
 
-`modules/bioequip.php` · **Category:** General · **Version:** 0.1 · **Author:** Chris Vorndran
+`classic-lotgd/bioequip.php` · **Category:** General · **Version:** 0.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** bioequip.zip from dragonprime-reborn.ca
 

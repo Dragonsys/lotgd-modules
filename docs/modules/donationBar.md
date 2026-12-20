@@ -1,6 +1,6 @@
 # Donation Bar
 
-`modules/donationBar.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
+`classic-lotgd/donationBar.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Stephen Kise
 **Requires:** None declared (needs the `css` module for its stylesheet)
 **Source:** lotgd-archivist/lotbd-modules (src)
 

@@ -1,6 +1,6 @@
 # Smiythe the Smith
 
-`modules/smith.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eric Stevens
+`classic-lotgd/smith.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None (behaviour changes if `cities` is active)
 
 ## Summary

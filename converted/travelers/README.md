@@ -31,5 +31,5 @@ None.
 None known. (As in the original, the charm point is free and unlimited at event chance 100.)
 
 ## Original
-The unconverted module and its documentation: [`modules/travelers.php`](../../modules/travelers.php),
+The unconverted module and its documentation: [`classic-lotgd/travelers.php`](../../classic-lotgd/travelers.php),
 [`docs/modules/travelers.md`](../../docs/modules/travelers.md).

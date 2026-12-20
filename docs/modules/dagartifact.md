@@ -1,6 +1,6 @@
 # Artifact Quest
 
-`modules/dagartifact.php` · **Category:** Quest · **Version:** 0.9.1 · **Author:** ratbastid, based on code by Sneakabout
+`classic-lotgd/dagartifact.php` · **Category:** Quest · **Version:** 0.9.1 · **Author:** ratbastid, based on code by Sneakabout
 **Requires:** dagquests 1.1 (by Sneakabout)
 **Source:** dagartifact.zip from dragonprime-reborn.ca
 

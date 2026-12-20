@@ -63,7 +63,7 @@ preferences `oldjar`, `mix` and `strength` hold each player's picture, bottle co
   secured events.
 
 ## Original
-The unconverted module and its documentation: [`modules/secretlab.php`](../../modules/secretlab.php),
-[`modules/lib/secretlab.php`](../../modules/lib/secretlab.php),
-[`modules/lib/secretlab_func.php`](../../modules/lib/secretlab_func.php),
-[`modules/secretlab/`](../../modules/secretlab/), [`docs/modules/secretlab.md`](../../docs/modules/secretlab.md).
+The unconverted module and its documentation: [`classic-lotgd/secretlab.php`](../../classic-lotgd/secretlab.php),
+[`classic-lotgd/lib/secretlab.php`](../../classic-lotgd/lib/secretlab.php),
+[`classic-lotgd/lib/secretlab_func.php`](../../classic-lotgd/lib/secretlab_func.php),
+[`classic-lotgd/secretlab/`](../../classic-lotgd/secretlab/), [`docs/modules/secretlab.md`](../../docs/modules/secretlab.md).

@@ -56,5 +56,5 @@ There are no player preferences.
   otherwise says they had no gems.
 
 ## Original
-The unconverted module and its documentation: [`modules/cityevents2b.php`](../../modules/cityevents2b.php),
+The unconverted module and its documentation: [`classic-lotgd/cityevents2b.php`](../../classic-lotgd/cityevents2b.php),
 [`docs/modules/cityevents2b.md`](../../docs/modules/cityevents2b.md).

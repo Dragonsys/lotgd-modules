@@ -1,6 +1,6 @@
 # Race - Orc
 
-`modules/raceorc.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos, based on Chris Vorndran's raceorc
+`classic-lotgd/raceorc.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos, based on Chris Vorndran's raceorc
 **Requires:** None
 **Source:** Races__RacePack.zip from dragonprime-reborn.ca
 

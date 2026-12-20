@@ -1,6 +1,6 @@
 # Superuser Messaging
 
-`modules/supermessage.php` · **Category:** Administrative · **Version:** 1.11 · **Author:** Chris Vorndran
+`classic-lotgd/supermessage.php` · **Category:** Administrative · **Version:** 1.11 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** supermessage0.zip from dragonprime-reborn.ca
 

@@ -56,5 +56,5 @@ No player preferences.
 - If the victim's account is deleted, the stocks text shows a blank name (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/stocks.php`](../../modules/stocks.php),
+The unconverted module and its documentation: [`classic-lotgd/stocks.php`](../../classic-lotgd/stocks.php),
 [`docs/modules/stocks.md`](../../docs/modules/stocks.md).

@@ -1,6 +1,6 @@
 # New Day Indicator
 
-`modules/newDayIndicator.php` · **Category:** Quality of Life · **Version:** 1.0.0 · **Author:** Joshua Ecklund, Stephen Kise
+`classic-lotgd/newDayIndicator.php` · **Category:** Quality of Life · **Version:** 1.0.0 · **Author:** Joshua Ecklund, Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

@@ -1,6 +1,6 @@
 # Mod Hack
 
-`modules/index.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran; idea: Robert
+`classic-lotgd/index.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran; idea: Robert
 **Requires:** None
 **Source:** index.zip from dragonprime-reborn.ca
 

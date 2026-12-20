@@ -1,6 +1,6 @@
 # Fruit Tree
 
-`modules/fruittree.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/fruittree.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** fruittree.zip from dragonprime-reborn.ca
 

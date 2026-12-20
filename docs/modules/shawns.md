@@ -1,6 +1,6 @@
 # Shaman Shawn's
 
-`modules/shawns.php` · **Category:** Village · **Version:** 1.1 · **Author:** Gary Hartzell
+`classic-lotgd/shawns.php` · **Category:** Village · **Version:** 1.1 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** lotgd-archivist/logd_modules
 

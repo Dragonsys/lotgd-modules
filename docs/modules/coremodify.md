@@ -1,6 +1,6 @@
 # Core Modification
 
-`modules/coremodify.php` · **Category:** Administrative · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/coremodify.php` · **Category:** Administrative · **Version:** 3.0 · **Author:** DaveS
 **Requires:** None
 **Source:** coremodify.zip from dragonprime-reborn.ca
 

@@ -49,5 +49,5 @@ permanent hitpoints. The lich is met once a day (a given gem uses the meeting up
   protection against repeating them is the checks above.
 
 ## Original
-The unconverted module and its documentation: [`modules/lichencounter.php`](../../modules/lichencounter.php),
+The unconverted module and its documentation: [`classic-lotgd/lichencounter.php`](../../classic-lotgd/lichencounter.php),
 [`docs/modules/lichencounter.md`](../../docs/modules/lichencounter.md).

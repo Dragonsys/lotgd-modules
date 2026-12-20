@@ -31,5 +31,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/taleteller.php`](../../modules/taleteller.php),
+The unconverted module and its documentation: [`classic-lotgd/taleteller.php`](../../classic-lotgd/taleteller.php),
 [`docs/modules/taleteller.md`](../../docs/modules/taleteller.md).

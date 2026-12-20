@@ -44,5 +44,5 @@ max HP from the result and fully heals the player.
   extra HP from `extra` a second time (their pref is already 0 by then, so in practice they subtract 0).
 
 ## Original
-The unconverted module and its documentation: [`modules/starting_hp.php`](../../modules/starting_hp.php),
-[`modules/starting_hp/`](../../modules/starting_hp/), [`docs/modules/starting_hp.md`](../../docs/modules/starting_hp.md).
+The unconverted module and its documentation: [`classic-lotgd/starting_hp.php`](../../classic-lotgd/starting_hp.php),
+[`classic-lotgd/starting_hp/`](../../classic-lotgd/starting_hp/), [`docs/modules/starting_hp.md`](../../docs/modules/starting_hp.md).

@@ -1,6 +1,6 @@
 # Door Arena
 
-`modules/doorarena.php` · **Category:** Forest · **Version:** 1.1 · **Author:** Horlix
+`classic-lotgd/doorarena.php` · **Category:** Forest · **Version:** 1.1 · **Author:** Horlix
 **Requires:** None
 **Source:** doorarena0.zip from dragonprime-reborn.ca
 

@@ -44,5 +44,5 @@ No player preferences.
 - The page always returns to the village, as before. It changes nothing, so it needs no POST form.
 
 ## Original
-The unconverted module and its documentation: [`modules/siterules.php`](../../modules/siterules.php),
+The unconverted module and its documentation: [`classic-lotgd/siterules.php`](../../classic-lotgd/siterules.php),
 [`docs/modules/siterules.md`](../../docs/modules/siterules.md).

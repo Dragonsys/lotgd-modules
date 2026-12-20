@@ -61,5 +61,5 @@ times a day. With the `take` setting on, each trade also costs forest fights (th
   fires `mausoleum`.
 
 ## Original
-The unconverted module and its documentation: [`modules/ramcry.php`](../../modules/ramcry.php),
+The unconverted module and its documentation: [`classic-lotgd/ramcry.php`](../../classic-lotgd/ramcry.php),
 [`docs/modules/ramcry.md`](../../docs/modules/ramcry.md).

@@ -1,6 +1,6 @@
 # Collectibles Shop
 
-`modules/collectshop.php` · **Category:** Collectibles · **Version:** 1.1 · **Author:** Dorian and eph
+`classic-lotgd/collectshop.php` · **Category:** Collectibles · **Version:** 1.1 · **Author:** Dorian and eph
 **Requires:** collecteditor
 **Source:** collectibles.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Scroll Of Escape
 
-`modules/scrollofescape.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Peter Corcoran
+`classic-lotgd/scrollofescape.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Peter Corcoran
 **Requires:** None
 **Source:** scrollofescape.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Brendan Blocker
 
-`modules/bblock.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** Christian Rutsch
+`classic-lotgd/bblock.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** bblock0.zip from dragonprime-reborn.ca
 

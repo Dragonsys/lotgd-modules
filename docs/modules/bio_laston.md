@@ -1,6 +1,6 @@
 # Bio: Last On
 
-`modules/bio_laston.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, idea by Robert
+`classic-lotgd/bio_laston.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, idea by Robert
 **Requires:** None
 **Source:** bio_laston.zip from dragonprime-reborn.ca
 

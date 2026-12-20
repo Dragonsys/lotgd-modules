@@ -1,6 +1,6 @@
 # Brothers in Arms
 
-`modules/brother.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/brother.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** brother.zip from dragonprime-reborn.ca
 

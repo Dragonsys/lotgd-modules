@@ -56,5 +56,5 @@ preferences for this module.
   mail function, as with any system mail.
 
 ## Original
-The unconverted module and its documentation: [`modules/pointswage.php`](../../modules/pointswage.php),
+The unconverted module and its documentation: [`classic-lotgd/pointswage.php`](../../classic-lotgd/pointswage.php),
 [`docs/modules/pointswage.md`](../../docs/modules/pointswage.md).

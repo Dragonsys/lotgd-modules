@@ -1,6 +1,6 @@
 # bannerman2
 
-`modules/bannerman2.php` · **Category:** PQcomp · **Version:** 2.01 · **Author:** Lonny Luberts
+`classic-lotgd/bannerman2.php` · **Category:** PQcomp · **Version:** 2.01 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** bannerman.zip from dragonprime-reborn.ca
 

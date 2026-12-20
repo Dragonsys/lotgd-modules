@@ -60,5 +60,5 @@ weather instead. The Shades show the Shades condition.
 - As in the original, `enableshades` is never checked (Shades weather always shows), and `weather_test()` is unused.
 
 ## Original
-The unconverted module and its documentation: [`modules/weather.php`](../../modules/weather.php),
+The unconverted module and its documentation: [`classic-lotgd/weather.php`](../../classic-lotgd/weather.php),
 [`docs/modules/weather.md`](../../docs/modules/weather.md).

@@ -1,6 +1,6 @@
 # The Wandering Holy Man
 
-`modules/wanderingholyman.php` · **Category:** Forest Specials · **Version:** 1. · **Author:** Jon Jagan, Six
+`classic-lotgd/wanderingholyman.php` · **Category:** Forest Specials · **Version:** 1. · **Author:** Jon Jagan, Six
 **Requires:** None (uses alignment)
 **Source:** wanderingholyman.zip from dragonprime-reborn.ca
 

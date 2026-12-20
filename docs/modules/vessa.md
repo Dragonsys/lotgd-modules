@@ -1,6 +1,6 @@
 # Vessa's Gem Shop
 
-`modules/vessa.php` · **Category:** Village · **Version:** 8.0 · **Author:** Reznarth
+`classic-lotgd/vessa.php` · **Category:** Village · **Version:** 8.0 · **Author:** Reznarth
 **Requires:** None
 **Source:** vessa98.zip from dragonprime-reborn.ca
 

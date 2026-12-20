@@ -1,6 +1,6 @@
 # City Themed Creatures Editor
 
-`modules/citythemedcreatures_editor.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer (and Dragonprime Development Team) for RaynDarren
+`classic-lotgd/citythemedcreatures_editor.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer (and Dragonprime Development Team) for RaynDarren
 **Requires:** citythemedcreatures 20070202
 **Source:** Cities__citythemedcreatures_editor_v0.0.4.zip from dragonprime-reborn.ca
 

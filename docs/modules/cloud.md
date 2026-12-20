@@ -1,6 +1,6 @@
 # The cloudisland
 
-`modules/cloud.php` · **Category:** Castle · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
+`classic-lotgd/cloud.php` · **Category:** Castle · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
 **Requires:** castle 1.2
 **Source:** castleV1.2.zip from dragonprime-reborn.ca
 

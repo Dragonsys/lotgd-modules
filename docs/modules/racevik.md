@@ -1,6 +1,6 @@
 # Race - Viking
 
-`modules/racevik.php` · **Category:** Races · **Version:** 5.01 · **Author:** Harry Balzitch, DaveS modifications, Arieswind fixes
+`classic-lotgd/racevik.php` · **Category:** Races · **Version:** 5.01 · **Author:** Harry Balzitch, DaveS modifications, Arieswind fixes
 **Requires:** racehuman 1.0
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

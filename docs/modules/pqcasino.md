@@ -1,6 +1,6 @@
 # Casino
 
-`modules/pqcasino.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/pqcasino.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** pqcasino98.zip from dragonprime-reborn.ca
 

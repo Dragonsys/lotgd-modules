@@ -1,6 +1,6 @@
 # Find Loot
 
-`modules/findloot.php` · **Category:** Inventory · **Version:** 1.01 · **Author:** Christian Rutsch
+`classic-lotgd/findloot.php` · **Category:** Inventory · **Version:** 1.01 · **Author:** Christian Rutsch
 **Requires:** None declared (needs the item system's `lib/itemhandler.php`)
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

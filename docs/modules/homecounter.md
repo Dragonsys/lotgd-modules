@@ -1,6 +1,6 @@
 # Homecounter
 
-`modules/homecounter.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/homecounter.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** homecounter.zip from dragonprime-reborn.ca
 

@@ -57,5 +57,5 @@ reminds the player whether duty has been done, and a dragon kill clears it.
 - The choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/sentryduty.php`](../../modules/sentryduty.php),
+The unconverted module and its documentation: [`classic-lotgd/sentryduty.php`](../../classic-lotgd/sentryduty.php),
 [`docs/modules/sentryduty.md`](../../docs/modules/sentryduty.md).

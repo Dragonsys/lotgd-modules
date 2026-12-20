@@ -36,5 +36,5 @@ every view. It can show above the login form or at the foot of the page.
 - Resurrection's front page has no display selector; with `hook` = 2 the count shows at the foot of the page's content.
 
 ## Original
-The unconverted module and its documentation: [`modules/hitcount.php`](../../modules/hitcount.php),
+The unconverted module and its documentation: [`classic-lotgd/hitcount.php`](../../classic-lotgd/hitcount.php),
 [`docs/modules/hitcount.md`](../../docs/modules/hitcount.md).

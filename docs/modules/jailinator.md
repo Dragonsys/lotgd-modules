@@ -1,6 +1,6 @@
 # Jail Tease
 
-`modules/jailinator.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/jailinator.php` · **Category:** Forest Specials · **Version:** 3.0 · **Author:** DaveS
 **Requires:** None
 **Source:** jailinator.zip from dragonprime-reborn.ca
 

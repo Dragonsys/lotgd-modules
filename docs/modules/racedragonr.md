@@ -1,6 +1,6 @@
 # Race - Donator only Dragon Rider
 
-`modules/racedragonr.php` · **Category:** Races · **Version:** 1.01 · **Author:** Rolland - based on Storm Giant by Chris Vorndran
+`classic-lotgd/racedragonr.php` · **Category:** Races · **Version:** 1.01 · **Author:** Rolland - based on Storm Giant by Chris Vorndran
 **Requires:** raceelf 1.0
 **Source:** Races__Race - Dragon Rider 1.01.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Flawless Fight Cap
 
-`modules/flawlesscap.php` · **Category:** Forest · **Version:** 20050909 · **Author:** Sixf00t4, hints by XChrisX
+`classic-lotgd/flawlesscap.php` · **Category:** Forest · **Version:** 20050909 · **Author:** Sixf00t4, hints by XChrisX
 **Requires:** None
 
 ## Summary

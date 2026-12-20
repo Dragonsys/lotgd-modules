@@ -1,6 +1,6 @@
 # Meet the Kirin (Chinese New Year)
 
-`modules/chinesenewyear.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/chinesenewyear.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses `inventory` for some rewards)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

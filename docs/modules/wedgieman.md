@@ -1,6 +1,6 @@
 # The Wedgie Man!
 
-`modules/wedgieman.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
+`classic-lotgd/wedgieman.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer
 **Requires:** None declared (uses Shinobi Legends attribute stats and the `inventory` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

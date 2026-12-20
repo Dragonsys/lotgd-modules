@@ -47,5 +47,5 @@ No settings. Two player preferences:
 - Overlaps nothing, but shares the Weapon and Armor rows with the game's panel (the name is shown as before).
 
 ## Original
-The unconverted module and its documentation: [`modules/mouseover.php`](../../modules/mouseover.php),
+The unconverted module and its documentation: [`classic-lotgd/mouseover.php`](../../classic-lotgd/mouseover.php),
 [`docs/modules/mouseover.md`](../../docs/modules/mouseover.md).

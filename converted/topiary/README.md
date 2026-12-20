@@ -40,5 +40,5 @@ shapes and two people who wave hello, with a Continue link back to the Gardens. 
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/topiary.php`](../../modules/topiary.php),
+The unconverted module and its documentation: [`classic-lotgd/topiary.php`](../../classic-lotgd/topiary.php),
 [`docs/modules/topiary.md`](../../docs/modules/topiary.md).

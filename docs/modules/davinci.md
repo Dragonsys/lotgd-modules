@@ -1,6 +1,6 @@
 # DaVinci the Painter
 
-`modules/davinci.php` · **Category:** Forest Specials · **Version:** 1.02 · **Author:** Enhas
+`classic-lotgd/davinci.php` · **Category:** Forest Specials · **Version:** 1.02 · **Author:** Enhas
 **Requires:** None
 **Source:** davinci.zip from dragonprime-reborn.ca
 

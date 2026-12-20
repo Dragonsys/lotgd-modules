@@ -1,6 +1,6 @@
 # Staff List
 
-`modules/stafflist.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Red Yates
+`classic-lotgd/stafflist.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

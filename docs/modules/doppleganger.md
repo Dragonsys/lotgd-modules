@@ -1,6 +1,6 @@
 # Doppleganger
 
-`modules/doppleganger.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS
+`classic-lotgd/doppleganger.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS
 **Requires:** None (optional `allprefseditor` for the admin pref editor)
 **Source:** doppleganger0.zip from dragonprime-reborn.ca
 

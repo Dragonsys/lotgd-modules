@@ -1,6 +1,6 @@
 # Race - Urgal
 
-`modules/raceurgal.php` · **Category:** Races · **Version:** 1.01 · **Author:** Fiend Race: Jonathan Newton, edited by Matthew Crouse
+`classic-lotgd/raceurgal.php` · **Category:** Races · **Version:** 1.01 · **Author:** Fiend Race: Jonathan Newton, edited by Matthew Crouse
 **Requires:** None (`cities` optional for the village)
 **Source:** Races__raceurgal0.zip from dragonprime-reborn.ca
 

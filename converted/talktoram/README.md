@@ -34,5 +34,5 @@ None.
 - Favor is generous (resurrection costs 100 favor by default), as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/talktoram.php`](../../modules/talktoram.php),
+The unconverted module and its documentation: [`classic-lotgd/talktoram.php`](../../classic-lotgd/talktoram.php),
 [`docs/modules/talktoram.md`](../../docs/modules/talktoram.md).

@@ -1,6 +1,6 @@
 # Mad Max
 
-`modules/madmax.php` · **Category:** Games · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/madmax.php` · **Category:** Games · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** playergames 1.0
 **Source:** playergames.zip from dragonprime-reborn.ca
 

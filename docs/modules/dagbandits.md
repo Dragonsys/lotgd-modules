@@ -1,6 +1,6 @@
 # Bandits Quest
 
-`modules/dagbandits.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/dagbandits.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** dagquests 1.1
 
 ## Summary

@@ -1,6 +1,6 @@
 # Golinda
 
-`modules/golinda.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** JT Traub, slightly modified by Christian Rutsch
+`classic-lotgd/golinda.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** JT Traub, slightly modified by Christian Rutsch
 **Requires:** None
 
 ## Summary

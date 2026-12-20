@@ -1,6 +1,6 @@
 # Specialty - Arcane Runes
 
-`modules/specialtyarcanerunes.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
+`classic-lotgd/specialtyarcanerunes.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

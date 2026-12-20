@@ -1,6 +1,6 @@
 # Riding Accident 1.1
 
-`modules/ridingaccident.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Fliquid
+`classic-lotgd/ridingaccident.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Fliquid
 **Requires:** None
 **Source:** ridingaccident.zip from dragonprime-reborn.ca
 

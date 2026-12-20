@@ -1,6 +1,6 @@
 # Town Finance System
 
-`modules/townfinance.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout
+`classic-lotgd/townfinance.php` · **Category:** General · **Version:** 2.0 · **Author:** Sneakabout
 **Requires:** taxation 1.0 (by Sneakabout); uses the `election` module for the leader
 **Source:** taxelectfin98.zip from dragonprime-reborn.ca
 

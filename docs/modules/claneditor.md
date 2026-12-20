@@ -1,6 +1,6 @@
 # Clan Editor
 
-`modules/claneditor.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** CortalUX
+`classic-lotgd/claneditor.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** CortalUX
 **Requires:** None
 
 ## Summary

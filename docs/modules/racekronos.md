@@ -1,6 +1,6 @@
 # Race - Kronos
 
-`modules/racekronos.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jigain To'lerean
+`classic-lotgd/racekronos.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jigain To'lerean
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racekronos.zip from dragonprime-reborn.ca
 

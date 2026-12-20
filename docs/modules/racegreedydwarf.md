@@ -1,6 +1,6 @@
 # Race - Greedy Dwarf
 
-`modules/racegreedydwarf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Michael Tartre
+`classic-lotgd/racegreedydwarf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Michael Tartre
 **Requires:** `racedwarf` must be installed (install refuses otherwise)
 **Source:** Races__racegreedydwarf.zip from dragonprime-reborn.ca
 

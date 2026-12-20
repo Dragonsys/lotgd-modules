@@ -1,6 +1,6 @@
 # Specialty - Dragoon Specialty
 
-`modules/specialtydragoon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** The Great Orator
+`classic-lotgd/specialtydragoon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** The Great Orator
 **Requires:** None
 **Source:** Specialties__specialtydragoon.zip from dragonprime-reborn.ca
 

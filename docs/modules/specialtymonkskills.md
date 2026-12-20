@@ -1,6 +1,6 @@
 # Specialty - Monk Skills
 
-`modules/specialtymonkskills.php` · **Category:** Specialties · **Version:** 1.8 · **Author:** Billie Kennedy
+`classic-lotgd/specialtymonkskills.php` · **Category:** Specialties · **Version:** 1.8 · **Author:** Billie Kennedy
 **Requires:** None (optional tie-in with lonnycastle)
 **Source:** Specialties__specialtymonkskills.zip from dragonprime-reborn.ca
 

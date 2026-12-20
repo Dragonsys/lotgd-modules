@@ -1,6 +1,6 @@
 # PvP in Shades
 
-`modules/pvpshades.php` · **Category:** Shades · **Version:** 0.1 · **Author:** The FaTMaN
+`classic-lotgd/pvpshades.php` · **Category:** Shades · **Version:** 0.1 · **Author:** The FaTMaN
 **Requires:** None (needs a support file copied into core `lib/` and a new `accounts` column)
 **Source:** pvpshades.zip from dragonprime-reborn.ca
 

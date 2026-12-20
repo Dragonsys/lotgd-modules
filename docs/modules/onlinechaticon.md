@@ -1,6 +1,6 @@
 # Online Chat Icon
 
-`modules/onlinechaticon.php` · **Category:** Commentary · **Version:** 0.0.3 · **Author:** MarcTheSlayer, idea (and images) from CavemanJoe
+`classic-lotgd/onlinechaticon.php` · **Category:** Commentary · **Version:** 0.0.3 · **Author:** MarcTheSlayer, idea (and images) from CavemanJoe
 **Requires:** None
 **Source:** onlinechaticon_v0.0.3.zip from dragonprime-reborn.ca
 

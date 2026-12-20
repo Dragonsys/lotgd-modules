@@ -1,6 +1,6 @@
 # Find Gold III
 
-`modules/findgold3.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert, based on Eric Stevens' Findgold
+`classic-lotgd/findgold3.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert, based on Eric Stevens' Findgold
 **Requires:** None
 **Source:** findgold3.zip from dragonprime-reborn.ca
 

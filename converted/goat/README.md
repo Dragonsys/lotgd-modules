@@ -31,5 +31,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/goat.php`](../../modules/goat.php),
+The unconverted module and its documentation: [`classic-lotgd/goat.php`](../../classic-lotgd/goat.php),
 [`docs/modules/goat.md`](../../docs/modules/goat.md).

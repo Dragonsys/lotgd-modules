@@ -1,6 +1,6 @@
 # Free Ale
 
-`modules/freeale.php` · **Category:** Inn · **Version:** 20070207 · **Author:** Anpera, converted by Sixf00t4, modified by CortalUX
+`classic-lotgd/freeale.php` · **Category:** Inn · **Version:** 20070207 · **Author:** Anpera, converted by Sixf00t4, modified by CortalUX
 **Requires:** drinks 1.1
 **Source:** freeale0.zip from dragonprime-reborn.ca
 

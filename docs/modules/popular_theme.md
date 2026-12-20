@@ -1,6 +1,6 @@
 # Popular Player Themes
 
-`modules/popular_theme.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/popular_theme.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** popular_theme_v0.0.1.zip from dragonprime-reborn.ca
 

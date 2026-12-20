@@ -1,6 +1,6 @@
 # Basic Item Shop
 
-`modules/basicitemshop.php` · **Category:** Inventory · **Version:** 1.10 · **Author:** Christian Rutsch
+`classic-lotgd/basicitemshop.php` · **Category:** Inventory · **Version:** 1.10 · **Author:** Christian Rutsch
 **Requires:** None declared; needs the item system's `lib/itemhandler.php` (inventory / item tables)
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

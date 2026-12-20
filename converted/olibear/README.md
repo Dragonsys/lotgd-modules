@@ -69,5 +69,5 @@ No player preferences.
   different text for each name.
 
 ## Original
-The unconverted module and its documentation: [`modules/olibear.php`](../../modules/olibear.php),
+The unconverted module and its documentation: [`classic-lotgd/olibear.php`](../../classic-lotgd/olibear.php),
 [`docs/modules/olibear.md`](../../docs/modules/olibear.md).

@@ -48,5 +48,5 @@ No player preferences.
   name (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/customweapons_troll.php`](../../modules/customweapons_troll.php),
+The unconverted module and its documentation: [`classic-lotgd/customweapons_troll.php`](../../classic-lotgd/customweapons_troll.php),
 [`docs/modules/customweapons_troll.md`](../../docs/modules/customweapons_troll.md).

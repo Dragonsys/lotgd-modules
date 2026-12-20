@@ -1,6 +1,6 @@
 # Hidden Chest
 
-`modules/hiddenchest.php` · **Category:** Forest Events · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/hiddenchest.php` · **Category:** Forest Events · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** hiddenchest.zip from dragonprime-reborn.ca
 

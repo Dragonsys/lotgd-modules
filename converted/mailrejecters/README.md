@@ -52,5 +52,5 @@ No player preferences.
   made any other way.
 
 ## Original
-The unconverted module and its documentation: [`modules/mailrejecters.php`](../../modules/mailrejecters.php),
+The unconverted module and its documentation: [`classic-lotgd/mailrejecters.php`](../../classic-lotgd/mailrejecters.php),
 [`docs/modules/mailrejecters.md`](../../docs/modules/mailrejecters.md).

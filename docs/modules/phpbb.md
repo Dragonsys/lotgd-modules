@@ -1,6 +1,6 @@
 # phpbb Integration
 
-`modules/phpbb.php` · **Category:** Forums · **Version:** 1.1.0 · **Author:** Simon Welsh
+`classic-lotgd/phpbb.php` · **Category:** Forums · **Version:** 1.1.0 · **Author:** Simon Welsh
 **Requires:** None
 **Source:** phpbb0.zip from dragonprime-reborn.ca
 

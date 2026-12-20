@@ -1,6 +1,6 @@
 # Old Hag
 
-`modules/oldhag.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Gary Hartzell
+`classic-lotgd/oldhag.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** oldhag2.zip from dragonprime-reborn.ca
 

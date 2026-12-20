@@ -1,6 +1,6 @@
 # Seaendithas Smithe
 
-`modules/SeaendithasSmithe.php` · **Category:** Village · **Version:** 1.1 · **Author:** Jeremy Darling
+`classic-lotgd/SeaendithasSmithe.php` · **Category:** Village · **Version:** 1.1 · **Author:** Jeremy Darling
 **Requires:** None
 **Source:** SeaendithasSmithe.zip from dragonprime-reborn.ca
 

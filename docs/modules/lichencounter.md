@@ -1,6 +1,6 @@
 # Lich Encounter
 
-`modules/lichencounter.php` · **Category:** Graveyard Specials · **Version:** 1.1 · **Author:** Eth
+`classic-lotgd/lichencounter.php` · **Category:** Graveyard Specials · **Version:** 1.1 · **Author:** Eth
 **Requires:** None
 **Source:** lichencounter.zip from dragonprime-reborn.ca
 

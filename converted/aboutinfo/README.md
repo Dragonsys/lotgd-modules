@@ -38,5 +38,5 @@ Lets the admin add free text (colour codes and HTML) to the game's About page wi
 - The info key `allow_anonymous` does nothing (the module has no page of its own), as in 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/aboutinfo.php`](../../modules/aboutinfo.php),
+The unconverted module and its documentation: [`classic-lotgd/aboutinfo.php`](../../classic-lotgd/aboutinfo.php),
 [`docs/modules/aboutinfo.md`](../../docs/modules/aboutinfo.md).

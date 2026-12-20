@@ -72,5 +72,5 @@ forest or fight other players for the rest of the day. The admin can also hide t
   `newday.php`, so it does not give a new day's turns, interest or other daily changes. This is as the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/otherwayresurrect.php`](../../modules/otherwayresurrect.php),
+The unconverted module and its documentation: [`classic-lotgd/otherwayresurrect.php`](../../classic-lotgd/otherwayresurrect.php),
 [`docs/modules/otherwayresurrect.md`](../../docs/modules/otherwayresurrect.md).

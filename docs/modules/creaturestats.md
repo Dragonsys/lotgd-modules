@@ -1,6 +1,6 @@
 # Modify Creature Stats
 
-`modules/creaturestats.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** JT Traub
+`classic-lotgd/creaturestats.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** JT Traub
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

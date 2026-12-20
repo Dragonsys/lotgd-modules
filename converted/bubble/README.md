@@ -39,5 +39,5 @@ None.
   truncated or rounded by the database on save).
 
 ## Original
-The unconverted module and its documentation: [`modules/bubble.php`](../../modules/bubble.php),
+The unconverted module and its documentation: [`classic-lotgd/bubble.php`](../../classic-lotgd/bubble.php),
 [`docs/modules/bubble.md`](../../docs/modules/bubble.md).

@@ -1,6 +1,6 @@
 # Top Donators
 
-`modules/topdonators.php` · **Category:** PQcomp · **Version:** 1.02 · **Author:** Lonny Luberts
+`classic-lotgd/topdonators.php` · **Category:** PQcomp · **Version:** 1.02 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** topdonators98.zip from dragonprime-reborn.ca
 

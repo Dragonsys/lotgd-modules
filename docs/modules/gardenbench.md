@@ -1,6 +1,6 @@
 # Garden Bench
 
-`modules/gardenbench.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/gardenbench.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** gardenbench098.zip from dragonprime-reborn.ca
 

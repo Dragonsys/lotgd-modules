@@ -1,6 +1,6 @@
 # Trick or Treat
 
-`modules/trickortreat.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/trickortreat.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** None
 **Source:** trickortreat.zip from dragonprime-reborn.ca
 

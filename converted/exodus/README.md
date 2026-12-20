@@ -59,5 +59,5 @@ dragon is killed.
 - The new `uses` follow `skill` at the next new day (the specialty module's own rule), not at once.
 
 ## Original
-The unconverted module and its documentation: [`modules/exodus.php`](../../modules/exodus.php),
+The unconverted module and its documentation: [`classic-lotgd/exodus.php`](../../classic-lotgd/exodus.php),
 [`docs/modules/exodus.md`](../../docs/modules/exodus.md).

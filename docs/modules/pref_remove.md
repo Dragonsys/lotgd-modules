@@ -1,6 +1,6 @@
 # Useless Pref Removal
 
-`modules/pref_remove.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/pref_remove.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** pref_remove.zip from dragonprime-reborn.ca
 

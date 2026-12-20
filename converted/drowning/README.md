@@ -67,5 +67,5 @@ the converted Alignment Core module (`alignment`) as well; without it the event 
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/drowning.php`](../../modules/drowning.php),
-[`modules/drowning/`](../../modules/drowning/), [`docs/modules/drowning.md`](../../docs/modules/drowning.md).
+The unconverted module and its documentation: [`classic-lotgd/drowning.php`](../../classic-lotgd/drowning.php),
+[`classic-lotgd/drowning/`](../../classic-lotgd/drowning/), [`docs/modules/drowning.md`](../../docs/modules/drowning.md).

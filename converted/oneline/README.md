@@ -43,6 +43,6 @@ None. The lines are edited in `modules/oneline/oneline.txt`.
 - Each page view of the login page reads the whole text file; it is short, so this is cheap.
 
 ## Original
-The unconverted module and its documentation: [`modules/oneline.php`](../../modules/oneline.php),
-its support folder [`modules/oneline/`](../../modules/oneline/) and
+The unconverted module and its documentation: [`classic-lotgd/oneline.php`](../../classic-lotgd/oneline.php),
+its support folder [`classic-lotgd/oneline/`](../../classic-lotgd/oneline/) and
 [`docs/modules/oneline.md`](../../docs/modules/oneline.md).

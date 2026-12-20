@@ -1,6 +1,6 @@
 # Kagetitles
 
-`modules/kagetitles.php` · **Category:** Titles · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/kagetitles.php` · **Category:** Titles · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

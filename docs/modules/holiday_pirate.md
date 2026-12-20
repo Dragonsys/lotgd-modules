@@ -1,6 +1,6 @@
 # Holiday - Talk like a Pirate day
 
-`modules/holiday_pirate.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/holiday_pirate.php` · **Category:** Holiday Texts · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

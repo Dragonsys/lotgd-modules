@@ -40,5 +40,5 @@ player's current specialty as the specialty modules report it. Players can turn 
 - It still calls the `specialtynames` hook on each call, even with the display off (as the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/specdisplay.php`](../../modules/specdisplay.php),
+The unconverted module and its documentation: [`classic-lotgd/specdisplay.php`](../../classic-lotgd/specdisplay.php),
 [`docs/modules/specdisplay.md`](../../docs/modules/specdisplay.md).

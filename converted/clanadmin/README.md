@@ -47,5 +47,5 @@ None. The closed flag is kept per clan (object preference `clanclosed` on type `
   to a Clan": the refusal page should show with "Back to the clan pages".
 
 ## Original
-The unconverted module and its documentation: [`modules/clanadmin.php`](../../modules/clanadmin.php),
+The unconverted module and its documentation: [`classic-lotgd/clanadmin.php`](../../classic-lotgd/clanadmin.php),
 [`docs/modules/clanadmin.md`](../../docs/modules/clanadmin.md).

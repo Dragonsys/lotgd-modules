@@ -1,6 +1,6 @@
 # Aris Stones
 
-`modules/stones.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Excalibur, converted by Dragon89
+`classic-lotgd/stones.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Excalibur, converted by Dragon89
 **Requires:** None
 **Source:** stones.zip from dragonprime-reborn.ca
 

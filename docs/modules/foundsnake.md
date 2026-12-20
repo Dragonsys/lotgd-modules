@@ -1,6 +1,6 @@
 # Found Snake
 
-`modules/foundsnake.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/foundsnake.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** foundsnake098.zip from dragonprime-reborn.ca
 

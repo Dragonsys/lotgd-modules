@@ -1,6 +1,6 @@
 # Random Bandit Attack
 
-`modules/randombandit.php` · **Category:** Village Specials · **Version:** 1.31 · **Author:** Eth
+`classic-lotgd/randombandit.php` · **Category:** Village Specials · **Version:** 1.31 · **Author:** Eth
 **Requires:** None (`altcurrency` optional)
 **Source:** randombandit.zip from dragonprime-reborn.ca
 

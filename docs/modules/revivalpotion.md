@@ -1,6 +1,6 @@
 # Revival Potion
 
-`modules/revivalpotion.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/revivalpotion.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** revivalpotion.zip from dragonprime-reborn.ca
 

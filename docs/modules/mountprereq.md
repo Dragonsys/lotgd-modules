@@ -1,6 +1,6 @@
 # Mount Prerequisites and Bestiary
 
-`modules/mountprereq.php` · **Category:** Mounts · **Version:** 1.01 · **Author:** Iori, adapted from Mount Rarity by Red Yates, with additions by Thanatos and Aelia
+`classic-lotgd/mountprereq.php` · **Category:** Mounts · **Version:** 1.01 · **Author:** Iori, adapted from Mount Rarity by Red Yates, with additions by Thanatos and Aelia
 **Requires:** None (optional: alignment, mountrarity, mountupgrade, speed)
 **Source:** mountprereq.zip from dragonprime-reborn.ca
 

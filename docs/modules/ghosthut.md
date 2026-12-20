@@ -1,6 +1,6 @@
 # Ghost Town Villager's Hut
 
-`modules/ghosthut.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/ghosthut.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (designed to sit in the Ghost Town village from `ghosttown`)
 
 ## Summary

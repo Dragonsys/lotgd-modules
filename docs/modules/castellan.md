@@ -1,6 +1,6 @@
 # Specialty - Castellan
 
-`modules/castellan.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Kalazaar
+`classic-lotgd/castellan.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Kalazaar
 **Requires:** None
 **Source:** castellan0.zip from dragonprime-reborn.ca
 

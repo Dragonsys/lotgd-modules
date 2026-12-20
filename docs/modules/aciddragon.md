@@ -1,6 +1,6 @@
 # Acid Dragon
 
-`modules/aciddragon.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+`classic-lotgd/aciddragon.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
 **Requires:** None
 **Source:** aciddragon.zip from dragonprime-reborn.ca
 

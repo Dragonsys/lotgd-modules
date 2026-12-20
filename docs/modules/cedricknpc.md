@@ -1,6 +1,6 @@
 # NPC Characters - Cedrick
 
-`modules/cedricknpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/cedricknpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** cedricknpc.zip from dragonprime-reborn.ca
 

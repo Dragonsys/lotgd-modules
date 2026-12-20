@@ -1,6 +1,6 @@
 # Carry over turns
 
-`modules/turns.php` · **Category:** General · **Version:** 1.3.0 · **Author:** kickme
+`classic-lotgd/turns.php` · **Category:** General · **Version:** 1.3.0 · **Author:** kickme
 **Requires:** None
 **Source:** turns.zip from dragonprime-reborn.ca
 

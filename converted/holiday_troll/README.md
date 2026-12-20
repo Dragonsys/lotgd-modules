@@ -43,5 +43,5 @@ On September 19 (configurable) the game text is rewritten into troll speak: you/
 - The September 19 default is the same day as Talk like a Pirate day, so with both modules active on that day the texts are changed one after the other. Change one of the dates if that is not wanted.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_troll.php`](../../modules/holiday_troll.php),
-[`docs/modules/holiday_troll.md`](../../docs/modules/holiday_troll.md), [`modules/holiday_troll/`](../../modules/holiday_troll/).
+The unconverted module and its documentation: [`classic-lotgd/holiday_troll.php`](../../classic-lotgd/holiday_troll.php),
+[`docs/modules/holiday_troll.md`](../../docs/modules/holiday_troll.md), [`classic-lotgd/holiday_troll/`](../../classic-lotgd/holiday_troll/).

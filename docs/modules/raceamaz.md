@@ -1,6 +1,6 @@
 # Race - Amazon
 
-`modules/raceamaz.php` · **Category:** Races · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/raceamaz.php` · **Category:** Races · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None (home-city features need `cities`; uses `racebarb`'s village if active)
 **Source:** Races__raceamaz.zip from dragonprime-reborn.ca
 

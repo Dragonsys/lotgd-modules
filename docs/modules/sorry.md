@@ -1,6 +1,6 @@
 # Sorry
 
-`modules/sorry.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/sorry.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs the Shinobi Legends inventory module and its item IDs)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

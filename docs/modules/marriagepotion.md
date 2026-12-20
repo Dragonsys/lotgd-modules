@@ -1,6 +1,6 @@
 # Marriage Potions
 
-`modules/marriagepotion.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/marriagepotion.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** potionshop 1.0
 **Source:** marriagepotion.zip from dragonprime-reborn.ca
 

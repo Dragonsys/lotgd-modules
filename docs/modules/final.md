@@ -1,6 +1,6 @@
 # Finalna walka ze Smokiem (Final Dragon Fight)
 
-`modules/final.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/final.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None
 **Source:** lotgd-archivist/smok (modules)
 

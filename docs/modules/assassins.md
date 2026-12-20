@@ -1,6 +1,6 @@
 # Assassins
 
-`modules/assassins.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/assassins.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None declared (uses the `alignment` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

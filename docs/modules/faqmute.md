@@ -1,6 +1,6 @@
 # Newbie Mute
 
-`modules/faqmute.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Booger
+`classic-lotgd/faqmute.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Booger
 **Requires:** None
 
 ## Summary

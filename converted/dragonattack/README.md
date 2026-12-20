@@ -64,5 +64,5 @@ cave intro.
   `collect-events` hook.
 
 ## Original
-The unconverted module and its documentation: [`modules/dragonattack.php`](../../modules/dragonattack.php),
+The unconverted module and its documentation: [`classic-lotgd/dragonattack.php`](../../classic-lotgd/dragonattack.php),
 [`docs/modules/dragonattack.md`](../../docs/modules/dragonattack.md).

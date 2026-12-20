@@ -1,6 +1,6 @@
 # Experience Bar
 
-`modules/expbar.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** JT Traub, based on an idea by Dan Van Dyke
+`classic-lotgd/expbar.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** JT Traub, based on an idea by Dan Van Dyke
 **Requires:** None
 
 ## Summary

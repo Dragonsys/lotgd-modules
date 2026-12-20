@@ -1,6 +1,6 @@
 # The Vampire
 
-`modules/ethvampire.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Eth
+`classic-lotgd/ethvampire.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Eth
 **Requires:** alignment
 **Source:** ethvampire.zip from dragonprime-reborn.ca
 

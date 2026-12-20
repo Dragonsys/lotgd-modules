@@ -1,6 +1,6 @@
 # NPC Chat
 
-`modules/npcchat.php` · **Category:** General · **Version:** 0.31 · **Author:** Danny Moules (Rushyo)
+`classic-lotgd/npcchat.php` · **Category:** General · **Version:** 0.31 · **Author:** Danny Moules (Rushyo)
 **Requires:** None (optional: academy for squires, petshop for pets)
 **Source:** lotgd-archivist/1.x_modules (rushyo_modules)
 

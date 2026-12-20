@@ -1,6 +1,6 @@
 # Alignment Events
 
-`modules/alignmentevents.php` · **Category:** Forest Specials · **Version:** 3.12 · **Author:** CortalUX, modified by DaveS and Selenity Hyperion
+`classic-lotgd/alignmentevents.php` · **Category:** Forest Specials · **Version:** 3.12 · **Author:** CortalUX, modified by DaveS and Selenity Hyperion
 **Requires:** alignment 1.8
 **Source:** alignmentevents.zip from dragonprime-reborn.ca
 

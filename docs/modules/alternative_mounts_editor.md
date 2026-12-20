@@ -1,6 +1,6 @@
 # Alternative Mounts Editor
 
-`modules/alternative_mounts_editor.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer and Dragonprime Development Team
+`classic-lotgd/alternative_mounts_editor.php` · **Category:** Administrative · **Version:** 0.0.1 · **Author:** MarcTheSlayer and Dragonprime Development Team
 **Requires:** None
 **Source:** alternative_mounts_editor_v0.0.1.zip from dragonprime-reborn.ca
 

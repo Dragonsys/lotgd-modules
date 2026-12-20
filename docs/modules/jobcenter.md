@@ -1,6 +1,6 @@
 # Job Center
 
-`modules/jobcenter.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/jobcenter.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** jobcenter.zip from dragonprime-reborn.ca
 

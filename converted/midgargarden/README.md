@@ -48,5 +48,5 @@ source.
 - The module reads an undeclared pref `looktoday` it never uses (as in the original); it reads back empty, harmlessly.
 
 ## Original
-The unconverted module and its documentation: [`modules/midgargarden.php`](../../modules/midgargarden.php),
-[`modules/midgargarden/`](../../modules/midgargarden/), [`docs/modules/midgargarden.md`](../../docs/modules/midgargarden.md).
+The unconverted module and its documentation: [`classic-lotgd/midgargarden.php`](../../classic-lotgd/midgargarden.php),
+[`classic-lotgd/midgargarden/`](../../classic-lotgd/midgargarden/), [`docs/modules/midgargarden.md`](../../docs/modules/midgargarden.md).

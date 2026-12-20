@@ -38,5 +38,5 @@ the player's specialty is Dark Arts, the gain is doubled.
 - None known. The optional Dark Arts bonus uses `specialtydarkarts`, which Resurrection bundles.
 
 ## Original
-The unconverted module and its documentation: [`modules/ramiusaltar.php`](../../modules/ramiusaltar.php),
+The unconverted module and its documentation: [`classic-lotgd/ramiusaltar.php`](../../classic-lotgd/ramiusaltar.php),
 [`docs/modules/ramiusaltar.md`](../../docs/modules/ramiusaltar.md).

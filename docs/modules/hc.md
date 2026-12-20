@@ -1,6 +1,6 @@
 # Asgard, Valhalla City of Heroes
 
-`modules/hc.php` · **Category:** Valhalla · **Version:** 1.01 · **Author:** Chris Vorndran (Dead City), Valhalla Modification by Kalisiin
+`classic-lotgd/hc.php` · **Category:** Valhalla · **Version:** 1.01 · **Author:** Chris Vorndran (Dead City), Valhalla Modification by Kalisiin
 **Requires:** drinks (core); valhalla (not declared; uses its `ancienthall` hook and return link)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

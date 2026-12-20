@@ -1,6 +1,6 @@
 # Fertigkeiten-Anzeige (Skill Display)
 
-`modules/statsfert.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Nico Lachmann
+`classic-lotgd/statsfert.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Nico Lachmann
 **Requires:** fertigkeiten 1.0
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

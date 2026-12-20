@@ -56,5 +56,5 @@ behind it sends the player back to the forest, one forest fight poorer.
 
 ## Original
 The unconverted module and its documentation:
-[`modules/elis_forestfindmount.php`](../../modules/elis_forestfindmount.php),
+[`classic-lotgd/elis_forestfindmount.php`](../../classic-lotgd/elis_forestfindmount.php),
 [`docs/modules/elis_forestfindmount.md`](../../docs/modules/elis_forestfindmount.md).

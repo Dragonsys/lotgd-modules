@@ -1,6 +1,6 @@
 # Sicilian Encounter (a PrincessBride Parody)
 
-`modules/sicilian.php` · **Category:** Forest Specials · **Version:** 1.81 · **Author:** Jake Taft (Zanzaras)
+`classic-lotgd/sicilian.php` · **Category:** Forest Specials · **Version:** 1.81 · **Author:** Jake Taft (Zanzaras)
 **Requires:** None (uses alignment if active)
 **Source:** Sicilian Module.zip from dragonprime-reborn.ca
 

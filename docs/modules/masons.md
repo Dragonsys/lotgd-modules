@@ -1,6 +1,6 @@
 # Secret Order of Masons
 
-`modules/masons.php` · **Category:** Village · **Version:** 5.25 · **Author:** DaveS
+`classic-lotgd/masons.php` · **Category:** Village · **Version:** 5.25 · **Author:** DaveS
 **Requires:** quarry (The Quarry by DaveS)
 **Source:** masons.zip from dragonprime-reborn.ca
 

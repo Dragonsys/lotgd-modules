@@ -1,6 +1,6 @@
 # Gravatar
 
-`modules/gravatar.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/gravatar.php` · **Category:** General · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** gravatar.zip from dragonprime-reborn.ca
 

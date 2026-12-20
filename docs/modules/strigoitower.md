@@ -1,6 +1,6 @@
 # Strigoi Tower
 
-`modules/strigoitower.php` · **Category:** Forest Specials · **Version:** 3.06 · **Author:** DaveS, HoF by Arieswind
+`classic-lotgd/strigoitower.php` · **Category:** Forest Specials · **Version:** 3.06 · **Author:** DaveS, HoF by Arieswind
 **Requires:** None (optionally uses potions and drinks)
 **Source:** strigoitower0.zip from dragonprime-reborn.ca
 

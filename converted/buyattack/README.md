@@ -56,5 +56,5 @@ the module unbalancing and advises against installing it.
   Resurrection has none.
 
 ## Original
-The unconverted module and its documentation: [`modules/buyattack.php`](../../modules/buyattack.php),
+The unconverted module and its documentation: [`classic-lotgd/buyattack.php`](../../classic-lotgd/buyattack.php),
 [`docs/modules/buyattack.md`](../../docs/modules/buyattack.md).

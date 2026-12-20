@@ -1,6 +1,6 @@
 # mysteriousfighter
 
-`modules/mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 0.85 · **Author:** ThriceBornPhoenix
+`classic-lotgd/mysteriousfighter.php` · **Category:** Forest Specials · **Version:** 0.85 · **Author:** ThriceBornPhoenix
 **Requires:** None
 **Source:** mysteriousfighter.zip from dragonprime-reborn.ca
 

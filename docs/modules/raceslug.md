@@ -1,6 +1,6 @@
 # Race - Slug
 
-`modules/raceslug.php` · **Category:** Races · **Version:** 1.01 · **Author:** Lonny Luberts
+`classic-lotgd/raceslug.php` · **Category:** Races · **Version:** 1.01 · **Author:** Lonny Luberts
 **Requires:** `racehuman` must be installed (install refuses otherwise)
 **Source:** Races__raceslug0.zip from dragonprime-reborn.ca
 

@@ -41,5 +41,5 @@ Shows the current real-world date ("Today is: Monday the 1st of January, 2007") 
   content. The date uses the server's PHP time zone.
 
 ## Original
-The unconverted module and its documentation: [`modules/timeindex.php`](../../modules/timeindex.php),
+The unconverted module and its documentation: [`classic-lotgd/timeindex.php`](../../classic-lotgd/timeindex.php),
 [`docs/modules/timeindex.md`](../../docs/modules/timeindex.md).

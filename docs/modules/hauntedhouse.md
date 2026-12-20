@@ -1,6 +1,6 @@
 # Haunted House
 
-`modules/hauntedhouse.php` · **Category:** Holidays|Halloween · **Version:** 0.1 · **Author:** KainStrider
+`classic-lotgd/hauntedhouse.php` · **Category:** Holidays|Halloween · **Version:** 0.1 · **Author:** KainStrider
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

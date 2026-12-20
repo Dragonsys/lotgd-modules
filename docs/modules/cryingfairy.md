@@ -1,6 +1,6 @@
 # Crying Fairy
 
-`modules/cryingfairy.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Aelia
+`classic-lotgd/cryingfairy.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Aelia
 **Requires:** lumberyard (DaveS), metalmine (DaveS), quarry (DaveS), beach (eph), raide (eph), library (Chris Vorndran), alignment, mountupgrade (expanded by Aelia)
 **Source:** cryingfairy.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Module Locations
 
-`modules/modloc.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/modloc.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 
 ## Summary

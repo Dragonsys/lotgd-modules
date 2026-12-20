@@ -1,6 +1,6 @@
 # The Flu
 
-`modules/theflu.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** MR Zone
+`classic-lotgd/theflu.php` · **Category:** Forest Specials · **Version:** 1.3 · **Author:** MR Zone
 **Requires:** None
 **Source:** theflu.zip from dragonprime-reborn.ca
 

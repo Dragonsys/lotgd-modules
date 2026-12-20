@@ -38,5 +38,5 @@ capped.
 - None known. As in the original, modules that add turns in their own `newday` hook after this one runs are not capped.
 
 ## Original
-The unconverted module and its documentation: [`modules/turnscap.php`](../../modules/turnscap.php),
+The unconverted module and its documentation: [`classic-lotgd/turnscap.php`](../../classic-lotgd/turnscap.php),
 [`docs/modules/turnscap.md`](../../docs/modules/turnscap.md).

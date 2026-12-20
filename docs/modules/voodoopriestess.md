@@ -1,6 +1,6 @@
 # Voodoo Priestess
 
-`modules/voodoopriestess.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts (alignment by WebPixie, spelling fixes by DaveS)
+`classic-lotgd/voodoopriestess.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts (alignment by WebPixie, spelling fixes by DaveS)
 **Requires:** None (uses alignment, odor, usechow, bladder if active)
 **Source:** voodoopriestess.zip from dragonprime-reborn.ca
 

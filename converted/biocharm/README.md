@@ -35,5 +35,5 @@ None.
   private.
 
 ## Original
-The unconverted module and its documentation: [`modules/biocharm.php`](../../modules/biocharm.php),
+The unconverted module and its documentation: [`classic-lotgd/biocharm.php`](../../classic-lotgd/biocharm.php),
 [`docs/modules/biocharm.md`](../../docs/modules/biocharm.md).

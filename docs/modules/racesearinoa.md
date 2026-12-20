@@ -1,6 +1,6 @@
 # Race - Searinoa
 
-`modules/racesearinoa.php` · **Category:** Races · **Version:** 1.02 · **Author:** Chris Vorndran
+`classic-lotgd/racesearinoa.php` · **Category:** Races · **Version:** 1.02 · **Author:** Chris Vorndran
 **Requires:** racetroll 1.0
 **Source:** Races__racesearinoa.zip from dragonprime-reborn.ca
 

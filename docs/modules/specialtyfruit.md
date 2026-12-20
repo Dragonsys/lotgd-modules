@@ -1,6 +1,6 @@
 # Specialty - Fruit Thrower
 
-`modules/specialtyfruit.php` · **Category:** Specialties · **Version:** 1.0.0 · **Author:** Simon Welsh, using the specialties guide by Chris Vorndran
+`classic-lotgd/specialtyfruit.php` · **Category:** Specialties · **Version:** 1.0.0 · **Author:** Simon Welsh, using the specialties guide by Chris Vorndran
 **Requires:** None
 **Source:** Specialties__specialtyfruit.zip from dragonprime-reborn.ca
 

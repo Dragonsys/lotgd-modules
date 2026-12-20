@@ -1,6 +1,6 @@
 # Uploadavatars
 
-`modules/uploadavatars.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
+`classic-lotgd/uploadavatars.php` · **Category:** PQcomp · **Version:** 1.12 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** uploadavatars98.zip from dragonprime-reborn.ca
 

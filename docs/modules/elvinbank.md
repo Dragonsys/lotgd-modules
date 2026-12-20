@@ -1,6 +1,6 @@
 # Elvin Bank
 
-`modules/elvinbank.php` · **Category:** Village · **Version:** 2.0 · **Author:** E Stevens, JT Traub, S Brown, adapted for Elvin City by Niksolo
+`classic-lotgd/elvinbank.php` · **Category:** Village · **Version:** 2.0 · **Author:** E Stevens, JT Traub, S Brown, adapted for Elvin City by Niksolo
 **Requires:** None
 **Source:** elvinbank.zip from dragonprime-reborn.ca
 

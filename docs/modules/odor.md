@@ -1,6 +1,6 @@
 # Odor
 
-`modules/odor.php` · **Category:** PQcomp · **Version:** 1.46 · **Author:** Lonny Luberts, modifications by Lenny LandFloh
+`classic-lotgd/odor.php` · **Category:** PQcomp · **Version:** 1.46 · **Author:** Lonny Luberts, modifications by Lenny LandFloh
 **Requires:** None
 **Source:** odor.zip from dragonprime-reborn.ca
 

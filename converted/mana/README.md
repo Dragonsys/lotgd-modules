@@ -48,5 +48,5 @@ fill; this module never reads it or spends mana.
 - On its own the module only shows and refills mana; it needs a companion spell module (none is on Resurrection).
 
 ## Original
-The unconverted module and its documentation: [`modules/mana.php`](../../modules/mana.php),
+The unconverted module and its documentation: [`classic-lotgd/mana.php`](../../classic-lotgd/mana.php),
 [`docs/modules/mana.md`](../../docs/modules/mana.md).

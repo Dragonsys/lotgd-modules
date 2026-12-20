@@ -1,6 +1,6 @@
 # Race - Halfling
 
-`modules/racehalf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jonathan Newton
+`classic-lotgd/racehalf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jonathan Newton
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racehalf.zip from dragonprime-reborn.ca
 

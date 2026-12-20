@@ -1,6 +1,6 @@
 # User-settable Chat Colors
 
-`modules/chatcolor.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/chatcolor.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

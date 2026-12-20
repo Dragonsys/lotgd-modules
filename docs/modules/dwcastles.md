@@ -1,6 +1,6 @@
 # Castle Dwellings
 
-`modules/dwcastles.php` · **Category:** Dwellings · **Version:** 20060210 · **Author:** Sixf00t4
+`classic-lotgd/dwcastles.php` · **Category:** Dwellings · **Version:** 20060210 · **Author:** Sixf00t4
 **Requires:** dwellings 20060105
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

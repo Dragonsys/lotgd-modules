@@ -1,6 +1,6 @@
 # Prize Mount
 
-`modules/prizemount.php` · **Category:** General · **Version:** 1.15 · **Author:** JT Traub, with minor modifications by Chris Vorndran
+`classic-lotgd/prizemount.php` · **Category:** General · **Version:** 1.15 · **Author:** JT Traub, with minor modifications by Chris Vorndran
 **Requires:** None (cooperates with `mountupgrade`, `namedmount`)
 
 ## Summary

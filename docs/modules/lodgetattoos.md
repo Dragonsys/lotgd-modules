@@ -1,6 +1,6 @@
 # Lodge Tattoos
 
-`modules/lodgetattoos.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/lodgetattoos.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** petra 1.3
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

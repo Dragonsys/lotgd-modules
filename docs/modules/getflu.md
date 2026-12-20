@@ -1,6 +1,6 @@
 # Get Flu
 
-`modules/getflu.php` · **Category:** Forest Specials · **Version:** 1.2d · **Author:** MR Zone, modified by MarcTheSlayer
+`classic-lotgd/getflu.php` · **Category:** Forest Specials · **Version:** 1.2d · **Author:** MR Zone, modified by MarcTheSlayer
 **Requires:** None
 **Source:** getflu_v1.2d.zip from dragonprime-reborn.ca
 

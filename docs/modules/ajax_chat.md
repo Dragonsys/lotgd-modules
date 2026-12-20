@@ -1,6 +1,6 @@
 # Chatrefresh Tool
 
-`modules/ajax_chat.php` · **Category:** General · **Version:** 1.0 · **Author:** Rohen von Falkenbruch
+`classic-lotgd/ajax_chat.php` · **Category:** General · **Version:** 1.0 · **Author:** Rohen von Falkenbruch
 **Requires:** None
 **Source:** lotgd-archivist/dragonprime_lotgd.de (2022-08-02/modules)
 

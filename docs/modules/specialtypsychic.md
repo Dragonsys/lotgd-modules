@@ -1,6 +1,6 @@
 # Specialty - Psychic Powers
 
-`modules/specialtypsychic.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Selenity Hyperion, idea by DaveS
+`classic-lotgd/specialtypsychic.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Selenity Hyperion, idea by DaveS
 **Requires:** None
 **Source:** Specialties__specialtypsychic.zip from dragonprime-reborn.ca
 

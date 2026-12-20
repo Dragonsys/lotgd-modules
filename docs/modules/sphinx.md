@@ -1,6 +1,6 @@
 # The Sphinx
 
-`modules/sphinx.php` · **Category:** Travel Specials · **Version:** 1.03 · **Author:** Enhas
+`classic-lotgd/sphinx.php` · **Category:** Travel Specials · **Version:** 1.03 · **Author:** Enhas
 **Requires:** cities 1.0
 **Source:** sphinx.zip from dragonprime-reborn.ca
 

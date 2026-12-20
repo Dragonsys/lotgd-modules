@@ -1,6 +1,6 @@
 # Foil Wench Part 3
 
-`modules/foilwench3.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** DaveS, NightBorn; based on FoilWench
+`classic-lotgd/foilwench3.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** DaveS, NightBorn; based on FoilWench
 **Requires:** None
 **Source:** foilwench3.zip from dragonprime-reborn.ca
 

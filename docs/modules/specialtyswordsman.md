@@ -1,6 +1,6 @@
 # Specialty - Swordsman
 
-`modules/specialtyswordsman.php` · **Category:** Specialties · **Version:** 1.40 · **Author:** Tizen
+`classic-lotgd/specialtyswordsman.php` · **Category:** Specialties · **Version:** 1.40 · **Author:** Tizen
 **Requires:** None
 **Source:** Specialties__specialtyswordsman.zip from dragonprime-reborn.ca
 

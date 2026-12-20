@@ -1,6 +1,6 @@
 # Clan Commentary Overview
 
-`modules/clancommentaryoverview.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/clancommentaryoverview.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 
 ## Summary

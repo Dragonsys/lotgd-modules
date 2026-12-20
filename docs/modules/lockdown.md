@@ -1,6 +1,6 @@
 # Lockdown
 
-`modules/lockdown.php` · **Category:** Administrative · **Version:** 0.16 · **Author:** Chris Vorndran
+`classic-lotgd/lockdown.php` · **Category:** Administrative · **Version:** 0.16 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** lockdown.zip from dragonprime-reborn.ca
 

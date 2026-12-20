@@ -1,6 +1,6 @@
 # Specialty - Nekomancer
 
-`modules/specialtynekomancer.php` · **Category:** Specialties · **Version:** 1.2 · **Author:** Iori, some aspects based on 'White Knight' by Admin Lexington
+`classic-lotgd/specialtynekomancer.php` · **Category:** Specialties · **Version:** 1.2 · **Author:** Iori, some aspects based on 'White Knight' by Admin Lexington
 **Requires:** None (uses `alignment` and `speed` if active; built around a "Felyne" race)
 **Source:** Specialties__specialtynekomancer1.zip from dragonprime-reborn.ca
 

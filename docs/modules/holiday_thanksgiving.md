@@ -1,6 +1,6 @@
 # Holiday - Thanksgiving
 
-`modules/holiday_thanksgiving.php` · **Category:** Holiday Texts · **Version:** 20051123 · **Author:** Sixf00t4
+`classic-lotgd/holiday_thanksgiving.php` · **Category:** Holiday Texts · **Version:** 20051123 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** holiday_thanksgiving.zip from dragonprime-reborn.ca
 

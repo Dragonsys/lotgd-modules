@@ -1,6 +1,6 @@
 # Lodge - Account Never Expires
 
-`modules/lodgeneverexpire.php` · **Category:** Lodge · **Version:** 1.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/lodgeneverexpire.php` · **Category:** Lodge · **Version:** 1.0.2 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** lodgeneverexpire_v1.0.2.zip from dragonprime-reborn.ca
 

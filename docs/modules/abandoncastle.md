@@ -1,6 +1,6 @@
 # Abandoned Castle Maze
 
-`modules/abandoncastle.php` · **Category:** PQcomp · **Version:** 2.13 · **Author:** Lonny Luberts (original 0.9.8 conversion by Frederic Hutow, spelling fixes by DaveS)
+`classic-lotgd/abandoncastle.php` · **Category:** PQcomp · **Version:** 2.13 · **Author:** Lonny Luberts (original 0.9.8 conversion by Frederic Hutow, spelling fixes by DaveS)
 **Requires:** None
 **Source:** abandoncastle.zip from dragonprime-reborn.ca
 
