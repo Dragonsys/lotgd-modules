@@ -1,6 +1,6 @@
 # Coffers only for Dwelling Owner
 
-`modules/owncof.php` · **Category:** Dwellings · **Version:** 20051220 · **Author:** Sixf00t4
+`classic-lotgd/owncof.php` · **Category:** Dwellings · **Version:** 20051220 · **Author:** Sixf00t4
 **Requires:** dwellings 20051110
 **Source:** owncof.zip from dragonprime-reborn.ca
 

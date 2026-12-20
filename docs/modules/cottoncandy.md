@@ -1,6 +1,6 @@
 # Cotton Candy
 
-`modules/cottoncandy.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/cottoncandy.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark (Amusement Park Package), parkprizes (Amusement Park Package)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

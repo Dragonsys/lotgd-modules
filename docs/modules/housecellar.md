@@ -1,6 +1,6 @@
 # House Rooms - Cellar
 
-`modules/housecellar.php` · **Category:** House System · **Version:** 1.0.7 · **Author:** Rowne-Wuff Mastaile, altered by Enderandrew
+`classic-lotgd/housecellar.php` · **Category:** House System · **Version:** 1.0.7 · **Author:** Rowne-Wuff Mastaile, altered by Enderandrew
 **Requires:** houserooms 1.0.4
 **Source:** housecellar.zip from dragonprime-reborn.ca
 

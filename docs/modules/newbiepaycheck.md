@@ -1,6 +1,6 @@
 # Newbie Paycheck
 
-`modules/newbiepaycheck.php` · **Category:** Newday · **Version:** 1.0 · **Author:** Maynard Price
+`classic-lotgd/newbiepaycheck.php` · **Category:** Newday · **Version:** 1.0 · **Author:** Maynard Price
 **Requires:** None
 **Source:** newbiepaycheck.zip from dragonprime-reborn.ca
 

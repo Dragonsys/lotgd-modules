@@ -1,6 +1,6 @@
 # Find Gold II
 
-`modules/findgold2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens' Findgold
+`classic-lotgd/findgold2.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** Robert, updated version of Eric Stevens' Findgold
 **Requires:** None
 **Source:** findgold20.zip from dragonprime-reborn.ca
 

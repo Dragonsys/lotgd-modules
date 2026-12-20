@@ -1,6 +1,6 @@
 # Configurable Questing Module
 
-`modules/questing.php` · **Category:** Questing · **Version:** 1.0 · **Author:** Jeremy Darling
+`classic-lotgd/questing.php` · **Category:** Questing · **Version:** 1.0 · **Author:** Jeremy Darling
 **Requires:** Multiple Cities (`cities`) must be installed
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (YourFirstModule.zip)
 

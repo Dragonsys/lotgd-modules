@@ -1,6 +1,6 @@
 # Age
 
-`modules/age.php` · **Category:** Stat Display · **Version:** 1.0b · **Author:** Lurch
+`classic-lotgd/age.php` · **Category:** Stat Display · **Version:** 1.0b · **Author:** Lurch
 **Requires:** None
 **Source:** age.zip from dragonprime-reborn.ca
 

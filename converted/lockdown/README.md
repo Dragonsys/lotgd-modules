@@ -46,5 +46,5 @@ None.
 - `lockdown_run()` is empty (as in the original); the module has no page of its own.
 
 ## Original
-The unconverted module and its documentation: [`modules/lockdown.php`](../../modules/lockdown.php),
+The unconverted module and its documentation: [`classic-lotgd/lockdown.php`](../../classic-lotgd/lockdown.php),
 [`docs/modules/lockdown.md`](../../docs/modules/lockdown.md).

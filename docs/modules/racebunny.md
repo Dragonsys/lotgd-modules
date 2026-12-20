@@ -1,6 +1,6 @@
 # Race - Toki
 
-`modules/racebunny.php` · **Category:** Races · **Version:** 1.3 · **Author:** Billie Kennedy
+`classic-lotgd/racebunny.php` · **Category:** Races · **Version:** 1.3 · **Author:** Billie Kennedy
 **Requires:** None (village needs `cities`)
 **Source:** Races__racebunny.zip from dragonprime-reborn.ca
 

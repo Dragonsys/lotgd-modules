@@ -1,6 +1,6 @@
 # City Creator
 
-`modules/city_creator.php` · **Category:** Cities · **Version:** 1.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/city_creator.php` · **Category:** Cities · **Version:** 1.0.1 · **Author:** MarcTheSlayer
 **Requires:** cities 1.2 (the modified version by MarcTheSlayer)
 **Source:** Cities__city_creator_v1.0.1beta.zip from dragonprime-reborn.ca
 

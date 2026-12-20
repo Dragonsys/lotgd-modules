@@ -58,5 +58,5 @@ once per new day or once per dragon kill, as set.
   `creepchance` setting (or 0 once had), set by the `collect-events` hook.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestfool.php`](../../modules/forestfool.php),
-[`modules/forestfool/`](../../modules/forestfool/), [`docs/modules/forestfool.md`](../../docs/modules/forestfool.md).
+The unconverted module and its documentation: [`classic-lotgd/forestfool.php`](../../classic-lotgd/forestfool.php),
+[`classic-lotgd/forestfool/`](../../classic-lotgd/forestfool/), [`docs/modules/forestfool.md`](../../docs/modules/forestfool.md).

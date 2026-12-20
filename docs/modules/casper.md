@@ -1,6 +1,6 @@
 # Casper RPS
 
-`modules/casper.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/casper.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** casper098.zip from dragonprime-reborn.ca
 

@@ -52,5 +52,5 @@ None.
   of its own, so neither is ever called.
 
 ## Original
-The unconverted module and its documentation: [`modules/mayndung.php`](../../modules/mayndung.php),
+The unconverted module and its documentation: [`classic-lotgd/mayndung.php`](../../classic-lotgd/mayndung.php),
 [`docs/modules/mayndung.md`](../../docs/modules/mayndung.md).

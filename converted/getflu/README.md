@@ -73,5 +73,5 @@ Hall of Fame page lists everyone who has the flu.
   Hall of Fame page (link "The Flu" under "Illnesses").
 
 ## Original
-The unconverted module and its documentation: [`modules/getflu.php`](../../modules/getflu.php),
+The unconverted module and its documentation: [`classic-lotgd/getflu.php`](../../classic-lotgd/getflu.php),
 [`docs/modules/getflu.md`](../../docs/modules/getflu.md).

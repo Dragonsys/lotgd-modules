@@ -1,6 +1,6 @@
 # Game Setting (special)
 
-`modules/gameset.php` · **Category:** General · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/gameset.php` · **Category:** General · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** gameset0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Gardener
 
-`modules/gardener.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/gardener.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

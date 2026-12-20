@@ -1,6 +1,6 @@
 # Toji, the Breathless Trooper
 
-`modules/toji.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jasper Croft
+`classic-lotgd/toji.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jasper Croft
 **Requires:** None
 **Source:** toji0.zip from dragonprime-reborn.ca
 

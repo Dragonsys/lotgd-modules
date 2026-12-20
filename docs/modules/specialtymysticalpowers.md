@@ -1,6 +1,6 @@
 # Specialty - Mystical Powers
 
-`modules/specialtymysticalpowers.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtymysticpowers
+`classic-lotgd/specialtymysticalpowers.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtymysticpowers
 **Requires:** mana 1.0
 **Source:** mana.zip from dragonprime-reborn.ca
 

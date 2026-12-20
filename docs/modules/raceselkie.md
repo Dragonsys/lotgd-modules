@@ -1,6 +1,6 @@
 # Race - Selkie
 
-`modules/raceselkie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/raceselkie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** `raceelf` must be installed (install refuses otherwise); uses `specialtymysticpower` prefs
 **Source:** Races__raceselkie.zip from dragonprime-reborn.ca
 

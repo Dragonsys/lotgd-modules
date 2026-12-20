@@ -1,6 +1,6 @@
 # Popcorn
 
-`modules/popcorn.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar, with text edits by Vanessa, tweaks by DaveS
+`classic-lotgd/popcorn.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar, with text edits by Vanessa, tweaks by DaveS
 **Requires:** amusementpark, parkprizes
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

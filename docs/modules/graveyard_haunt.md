@@ -1,6 +1,6 @@
 # Graveyard Haunting
 
-`modules/graveyard_haunt.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Core extraction by Oliver Brendel
+`classic-lotgd/graveyard_haunt.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Core extraction by Oliver Brendel
 **Requires:** None declared (needs the Shinobi Legends `deathoverlord_actions` hook)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

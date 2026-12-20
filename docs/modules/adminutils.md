@@ -1,6 +1,6 @@
 # Admin Utilities
 
-`modules/adminutils.php` · **Category:** Administrative · **Version:** 0.02 BETA · **Author:** Lisstrielle
+`classic-lotgd/adminutils.php` · **Category:** Administrative · **Version:** 0.02 BETA · **Author:** Lisstrielle
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

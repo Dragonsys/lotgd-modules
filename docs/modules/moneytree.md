@@ -1,6 +1,6 @@
 # Money Tree
 
-`modules/moneytree.php` · **Category:** Forest Specials · **Version:** 0.77 · **Author:** ThriceBornPhoenix
+`classic-lotgd/moneytree.php` · **Category:** Forest Specials · **Version:** 0.77 · **Author:** ThriceBornPhoenix
 **Requires:** None
 **Source:** moneytree0.zip from dragonprime-reborn.ca
 

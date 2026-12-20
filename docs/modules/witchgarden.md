@@ -1,6 +1,6 @@
 # Witches Garden
 
-`modules/witchgarden.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kalazaar
+`classic-lotgd/witchgarden.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kalazaar
 **Requires:** arena 1.3
 **Source:** arena.zip from dragonprime-reborn.ca
 

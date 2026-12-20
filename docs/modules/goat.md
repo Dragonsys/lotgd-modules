@@ -1,6 +1,6 @@
 # Forest Goat
 
-`modules/goat.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/goat.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** goat098.zip from dragonprime-reborn.ca
 

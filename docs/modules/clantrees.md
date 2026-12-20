@@ -1,6 +1,6 @@
 # Clan Christmas Trees
 
-`modules/clantrees.php` · **Category:** Clan · **Version:** 0.1 · **Author:** Sneakabout
+`classic-lotgd/clantrees.php` · **Category:** Clan · **Version:** 0.1 · **Author:** Sneakabout
 **Requires:** None
 
 ## Summary

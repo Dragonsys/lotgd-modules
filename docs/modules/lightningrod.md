@@ -1,6 +1,6 @@
 # Lightning Rod
 
-`modules/lightningrod.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer, tweaked by Enderandrew
+`classic-lotgd/lightningrod.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Lightbringer, tweaked by Enderandrew
 **Requires:** None
 **Source:** lightningrod.zip from dragonprime-reborn.ca
 

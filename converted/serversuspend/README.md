@@ -59,5 +59,5 @@ on. It is meant for the time of an upgrade: do the upgrade, then deactivate the 
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/serversuspend.php`](../../modules/serversuspend.php),
+The unconverted module and its documentation: [`classic-lotgd/serversuspend.php`](../../classic-lotgd/serversuspend.php),
 [`docs/modules/serversuspend.md`](../../docs/modules/serversuspend.md).

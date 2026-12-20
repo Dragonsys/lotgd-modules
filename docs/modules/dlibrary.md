@@ -1,6 +1,6 @@
 # Dragon Egg Library
 
-`modules/dlibrary.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
+`classic-lotgd/dlibrary.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
 **Requires:** dragoneggs 1.0
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

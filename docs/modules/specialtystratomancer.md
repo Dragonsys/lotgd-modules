@@ -1,6 +1,6 @@
 # Specialty - Stratomancer
 
-`modules/specialtystratomancer.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Lightbringer, with modifications by CortalUX
+`classic-lotgd/specialtystratomancer.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Lightbringer, with modifications by CortalUX
 **Requires:** None (village weather button needs the `weather` module)
 **Source:** Specialties__specialtystratomancer.zip from dragonprime-reborn.ca
 

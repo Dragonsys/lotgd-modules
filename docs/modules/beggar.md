@@ -1,6 +1,6 @@
 # Needy Beggar
 
-`modules/beggar.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Eth
+`classic-lotgd/beggar.php` · **Category:** Village Specials · **Version:** 1.4 · **Author:** Eth
 **Requires:** None (uses alignment if active)
 **Source:** beggar.zip from dragonprime-reborn.ca
 

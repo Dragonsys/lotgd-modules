@@ -1,6 +1,6 @@
 # Race - Elemental
 
-`modules/raceelemental.php` · **Category:** Races · **Version:** 0.9.2 · **Author:** shadowblack
+`classic-lotgd/raceelemental.php` · **Category:** Races · **Version:** 0.9.2 · **Author:** shadowblack
 **Requires:** None (village needs `cities`)
 **Source:** Races__raceelemental.zip from dragonprime-reborn.ca
 

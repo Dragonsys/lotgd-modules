@@ -58,5 +58,5 @@ limit on using vials. The Lodge's points list shows the price.
   its own, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/extraturns.php`](../../modules/extraturns.php),
+The unconverted module and its documentation: [`classic-lotgd/extraturns.php`](../../classic-lotgd/extraturns.php),
 [`docs/modules/extraturns.md`](../../docs/modules/extraturns.md).

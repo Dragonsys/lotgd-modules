@@ -1,6 +1,6 @@
 # Specialty - Unholy Powers
 
-`modules/specialtydemon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Christian Rutsch, Text: Feliks Templin
+`classic-lotgd/specialtydemon.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Christian Rutsch, Text: Feliks Templin
 **Requires:** None
 **Source:** Specialties__specialtydemon0.zip from dragonprime-reborn.ca
 

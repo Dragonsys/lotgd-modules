@@ -1,6 +1,6 @@
 # Tunnel
 
-`modules/tunnel.php` · **Category:** Graveyard · **Version:** 20070509 · **Author:** Sixf00t4 - enhanced by enderwiggin and eth
+`classic-lotgd/tunnel.php` · **Category:** Graveyard · **Version:** 20070509 · **Author:** Sixf00t4 - enhanced by enderwiggin and eth
 **Requires:** None (optional: alignment)
 **Source:** tunnel.zip from dragonprime-reborn.ca
 

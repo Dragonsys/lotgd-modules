@@ -1,6 +1,6 @@
 # Money Vault
 
-`modules/moneyvault.php` · **Category:** Bank · **Version:** 1.1.0 · **Author:** kickme, idea by Stick
+`classic-lotgd/moneyvault.php` · **Category:** Bank · **Version:** 1.1.0 · **Author:** kickme, idea by Stick
 **Requires:** None
 **Source:** moneyvault.zip from dragonprime-reborn.ca
 

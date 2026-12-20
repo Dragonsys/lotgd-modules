@@ -49,5 +49,5 @@ A button takes the choice back and sends the player to the matching choice page 
 - The game's specialty page offers only the bundled specialties and its race page the bundled races and the races of active race modules.
 
 ## Original
-The unconverted module and its documentation: [`modules/confirmrs.php`](../../modules/confirmrs.php),
-[`docs/modules/confirmrs.md`](../../docs/modules/confirmrs.md), and its support folder [`modules/confirmrs/`](../../modules/confirmrs/).
+The unconverted module and its documentation: [`classic-lotgd/confirmrs.php`](../../classic-lotgd/confirmrs.php),
+[`docs/modules/confirmrs.md`](../../docs/modules/confirmrs.md), and its support folder [`classic-lotgd/confirmrs/`](../../classic-lotgd/confirmrs/).

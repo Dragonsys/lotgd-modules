@@ -34,5 +34,5 @@ None.
   own images).
 
 ## Original
-The unconverted module and its documentation: [`modules/forestfire.php`](../../modules/forestfire.php),
+The unconverted module and its documentation: [`classic-lotgd/forestfire.php`](../../classic-lotgd/forestfire.php),
 [`docs/modules/forestfire.md`](../../docs/modules/forestfire.md).

@@ -1,6 +1,6 @@
 # Newbie Start
 
-`modules/newbstart.php` · **Category:** Administrative · **Version:** Build 1.00 · **Author:** Middleclaw
+`classic-lotgd/newbstart.php` · **Category:** Administrative · **Version:** Build 1.00 · **Author:** Middleclaw
 **Requires:** None
 **Source:** newbstart.zip from dragonprime-reborn.ca
 

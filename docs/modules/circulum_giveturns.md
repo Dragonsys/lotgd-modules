@@ -1,6 +1,6 @@
 # Circulum Vitae - Additional Turns
 
-`modules/circulum_giveturns.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/circulum_giveturns.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** circulum 1.0
 **Source:** circulum.zip from dragonprime-reborn.ca
 

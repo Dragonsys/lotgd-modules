@@ -1,6 +1,6 @@
 # Name Color Change
 
-`modules/namecolorchange.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Billie Kennedy
+`classic-lotgd/namecolorchange.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** namecolorchange.zip from dragonprime-reborn.ca
 

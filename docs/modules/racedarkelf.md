@@ -1,6 +1,6 @@
 # Race - Dark Elf
 
-`modules/racedarkelf.php` · **Category:** Races · **Version:** 1.3 · **Author:** Kevin Hatfield
+`classic-lotgd/racedarkelf.php` · **Category:** Races · **Version:** 1.3 · **Author:** Kevin Hatfield
 **Requires:** None (village needs `cities`)
 **Source:** Races__racedarkelf.zip from dragonprime-reborn.ca
 

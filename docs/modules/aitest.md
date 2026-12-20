@@ -1,6 +1,6 @@
 # Creature A.I. Script Tester
 
-`modules/aitest.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Iori
+`classic-lotgd/aitest.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Iori
 **Requires:** None (needs a core with creature A.I. scripts and multi-enemy battles, i.e. 1.1.1 DragonPrime Edition or later)
 **Source:** aitest.zip from dragonprime-reborn.ca
 

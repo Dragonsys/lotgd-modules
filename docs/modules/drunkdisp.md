@@ -1,6 +1,6 @@
 # Drunk Display
 
-`modules/drunkdisp.php` · **Category:** Stat Display · **Version:** 1.2 · **Author:** Hex
+`classic-lotgd/drunkdisp.php` · **Category:** Stat Display · **Version:** 1.2 · **Author:** Hex
 **Requires:** drinks (checked at install, not declared)
 **Source:** drunkdisp.zip from dragonprime-reborn.ca
 

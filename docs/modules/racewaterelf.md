@@ -1,6 +1,6 @@
 # Race - Water Elf
 
-`modules/raceWaterElf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Admin Prince Setain Lornona Arthia (built with Lonny Luberts' Module Builder)
+`classic-lotgd/raceWaterElf.php` · **Category:** Races · **Version:** 1.0 · **Author:** Admin Prince Setain Lornona Arthia (built with Lonny Luberts' Module Builder)
 **Requires:** `raceElf` (the core elf race) must be installed (install refuses otherwise)
 **Source:** Races__raceWaterElf.zip from dragonprime-reborn.ca
 

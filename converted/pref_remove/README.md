@@ -41,5 +41,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/pref_remove.php`](../../modules/pref_remove.php),
+The unconverted module and its documentation: [`classic-lotgd/pref_remove.php`](../../classic-lotgd/pref_remove.php),
 [`docs/modules/pref_remove.md`](../../docs/modules/pref_remove.md).

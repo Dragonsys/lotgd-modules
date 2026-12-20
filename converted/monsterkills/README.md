@@ -47,5 +47,5 @@ Player preference: `kills` (the current count).
 - As in the original, the list does not hide staff or locked accounts.
 
 ## Original
-The unconverted module and its documentation: [`modules/monsterkills.php`](../../modules/monsterkills.php),
+The unconverted module and its documentation: [`classic-lotgd/monsterkills.php`](../../classic-lotgd/monsterkills.php),
 [`docs/modules/monsterkills.md`](../../docs/modules/monsterkills.md).

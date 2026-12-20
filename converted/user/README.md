@@ -82,5 +82,5 @@ Player preferences (Accounts page, under the player's module preferences):
   should stay the village's name.
 
 ## Original
-The unconverted module and its documentation: [`modules/user.php`](../../modules/user.php),
-[`modules/arvex/user/`](../../modules/arvex/user/), [`docs/modules/user.md`](../../docs/modules/user.md).
+The unconverted module and its documentation: [`classic-lotgd/user.php`](../../classic-lotgd/user.php),
+[`classic-lotgd/arvex/user/`](../../classic-lotgd/arvex/user/), [`docs/modules/user.md`](../../docs/modules/user.md).

@@ -1,6 +1,6 @@
 # Race Editor
 
-`modules/race.php` · **Category:** Administrative · **Version:** 2005.10.27 · **Author:** Twisted
+`classic-lotgd/race.php` · **Category:** Administrative · **Version:** 2005.10.27 · **Author:** Twisted
 **Requires:** None (uses cities if active)
 **Source:** Races__race.zip from dragonprime-reborn.ca
 

@@ -39,5 +39,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/fallensam.php`](../../modules/fallensam.php),
+The unconverted module and its documentation: [`classic-lotgd/fallensam.php`](../../classic-lotgd/fallensam.php),
 [`docs/modules/fallensam.md`](../../docs/modules/fallensam.md).

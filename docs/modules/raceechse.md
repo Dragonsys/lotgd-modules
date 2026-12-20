@@ -1,6 +1,6 @@
 # Rasse - Echse (Race - Lizard)
 
-`modules/raceechse.php` · **Category:** Races · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/raceechse.php` · **Category:** Races · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** racehuman (checked at install)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

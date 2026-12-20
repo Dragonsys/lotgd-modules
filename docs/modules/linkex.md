@@ -1,6 +1,6 @@
 # Link Exchange
 
-`modules/linkex.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** Rolland
+`classic-lotgd/linkex.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** Rolland
 **Requires:** None
 **Source:** Link Exchange0.zip from dragonprime-reborn.ca
 

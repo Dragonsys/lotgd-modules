@@ -1,6 +1,6 @@
 # Dragon Eggs Docks
 
-`modules/docks.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
+`classic-lotgd/docks.php` · **Category:** Dragon Expansion · **Version:** 1.01 · **Author:** DaveS
 **Requires:** dragoneggs 1.0
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

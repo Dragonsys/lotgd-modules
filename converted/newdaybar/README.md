@@ -41,5 +41,5 @@ Adds a "Next day" line under Personal Info in the character stats: the real time
   page was drawn.
 
 ## Original
-The unconverted module and its documentation: [`modules/newdaybar.php`](../../modules/newdaybar.php),
+The unconverted module and its documentation: [`classic-lotgd/newdaybar.php`](../../classic-lotgd/newdaybar.php),
 [`docs/modules/newdaybar.md`](../../docs/modules/newdaybar.md).

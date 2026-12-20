@@ -10,14 +10,14 @@ How findings were judged:
 
 ## 1. Files that are dangerous just by being on a web server
 
-These run when someone requests them directly, with no login. Do not copy this repo's `modules/` folder to a live server without removing them.
+These run when someone requests them directly, with no login. Do not copy this repo's `classic-lotgd/` folder to a live server without removing them.
 
 | File | Problem |
 |---|---|
-| `modules/index.php` ("Mod Hack") | Runs for anyone who opens `/modules/`. Writes the `X-Forwarded-For` header into SQL unescaped (SQL injection). Uses `mysql_*`, so it crashes on PHP 7+. |
-| `modules/uploadavatars/uploadgif.php`, `uploadjpg.php` | Upload pages with no login check. They keep the client's file name and trust the client's MIME type, so anyone can upload a `.php` file and run it. |
-| `modules/witchhut.php`, `modules/racesaur.php`, `modules/racecentaur.php`, `modules/dwarvengemshop.php` | Top-level `op=download` code prints the module's own source when requested directly (source disclosure only). |
-| `modules/bigbio.php`, `modules/dwcityhouses.php` (1.x_modules archive) | Same kind of top-level download code (`showdownloadorsourcecode` / `op=download`): source disclosure when requested directly. |
+| `classic-lotgd/index.php` ("Mod Hack") | Runs for anyone who opens `/modules/`. Writes the `X-Forwarded-For` header into SQL unescaped (SQL injection). Uses `mysql_*`, so it crashes on PHP 7+. |
+| `classic-lotgd/uploadavatars/uploadgif.php`, `uploadjpg.php` | Upload pages with no login check. They keep the client's file name and trust the client's MIME type, so anyone can upload a `.php` file and run it. |
+| `classic-lotgd/witchhut.php`, `classic-lotgd/racesaur.php`, `classic-lotgd/racecentaur.php`, `classic-lotgd/dwarvengemshop.php` | Top-level `op=download` code prints the module's own source when requested directly (source disclosure only). |
+| `classic-lotgd/bigbio.php`, `classic-lotgd/dwcityhouses.php` (1.x_modules archive) | Same kind of top-level download code (`showdownloadorsourcecode` / `op=download`): source disclosure when requested directly. |
 
 ## 2. Exploitable without logging in
 

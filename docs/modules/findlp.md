@@ -1,6 +1,6 @@
 # Find Lodge Points
 
-`modules/findlp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
+`classic-lotgd/findlp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** umk, based on Find Gold by Eric Stevens
 **Requires:** None
 **Source:** findlp.zip from dragonprime-reborn.ca
 

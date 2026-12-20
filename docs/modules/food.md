@@ -1,6 +1,6 @@
 # Food Module for LoGD
 
-`modules/food.php` · **Category:** Lifestats · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/food.php` · **Category:** Lifestats · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** mushrooms.zip from dragonprime-reborn.ca
 

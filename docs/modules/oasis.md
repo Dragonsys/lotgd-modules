@@ -1,6 +1,6 @@
 # oasis
 
-`modules/oasis.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
+`classic-lotgd/oasis.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Zachery Delafosse
 **Requires:** None
 **Source:** oasis.zip from dragonprime-reborn.ca
 

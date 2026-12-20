@@ -1,6 +1,6 @@
 # Warren's Bun Event
 
-`modules/warrens_buns.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Warren
+`classic-lotgd/warrens_buns.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Warren
 **Requires:** None declared (the "Share the food" option needs the Shinobi Legends `inventory` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

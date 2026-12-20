@@ -35,5 +35,5 @@ then flagged and never gets the bonus again. The amount and the text are hard-co
 - None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/addgems.php`](../../modules/addgems.php),
+The unconverted module and its documentation: [`classic-lotgd/addgems.php`](../../classic-lotgd/addgems.php),
 [`docs/modules/addgems.md`](../../docs/modules/addgems.md).

@@ -1,6 +1,6 @@
 # Town Fountain
 
-`modules/townfountain.php` · **Category:** Village · **Version:** 1.1 · **Author:** Eth
+`classic-lotgd/townfountain.php` · **Category:** Village · **Version:** 1.1 · **Author:** Eth
 **Requires:** None (optional: odor/bathhouse module)
 **Source:** townfountain.zip from dragonprime-reborn.ca
 

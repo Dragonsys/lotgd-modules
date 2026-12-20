@@ -1,6 +1,6 @@
 # Visa Login (formerly Superuserlogin)
 
-`modules/visalogin.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler, modified by Oliver Brendel
+`classic-lotgd/visalogin.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler, modified by Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

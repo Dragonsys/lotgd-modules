@@ -1,6 +1,6 @@
 # Displays Gold in Bank Stat
 
-`modules/goldbank.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Frederic Hutow
+`classic-lotgd/goldbank.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Frederic Hutow
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

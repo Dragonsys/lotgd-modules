@@ -33,5 +33,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/foundsnake.php`](../../modules/foundsnake.php),
+The unconverted module and its documentation: [`classic-lotgd/foundsnake.php`](../../classic-lotgd/foundsnake.php),
 [`docs/modules/foundsnake.md`](../../docs/modules/foundsnake.md).

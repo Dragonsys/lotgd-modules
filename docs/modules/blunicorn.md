@@ -1,6 +1,6 @@
 # Black Unicorn
 
-`modules/blunicorn.php` · **Category:** Forest Specials · **Version:** 3.01 · **Author:** Lonnyl, converted by DaveS
+`classic-lotgd/blunicorn.php` · **Category:** Forest Specials · **Version:** 3.01 · **Author:** Lonnyl, converted by DaveS
 **Requires:** None
 **Source:** blunicorn0.zip from dragonprime-reborn.ca
 

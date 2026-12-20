@@ -1,6 +1,6 @@
 # Forgotten Password Recovery by Mail Input
 
-`modules/forgottenmail.php` · **Category:** Administrative · **Version:** 1.3 · **Author:** SexyCook
+`classic-lotgd/forgottenmail.php` · **Category:** Administrative · **Version:** 1.3 · **Author:** SexyCook
 **Requires:** None
 **Source:** forgottenmail.zip from dragonprime-reborn.ca
 

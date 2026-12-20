@@ -1,6 +1,6 @@
 # NPC Characters - Violet
 
-`modules/violetnpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/violetnpc.php` · **Category:** NPCs · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** violetnpc.zip from dragonprime-reborn.ca
 

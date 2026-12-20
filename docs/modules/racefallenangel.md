@@ -1,6 +1,6 @@
 # Race - Gefallener Engel (Fallen Angel)
 
-`modules/racefallenangel.php` · **Category:** Races · **Version:** 1.10 · **Author:** Arvex
+`classic-lotgd/racefallenangel.php` · **Category:** Races · **Version:** 1.10 · **Author:** Arvex
 **Requires:** racevamp 1.1, alignment 1.6
 **Source:** Races__racefallenangel.zip from dragonprime-reborn.ca
 

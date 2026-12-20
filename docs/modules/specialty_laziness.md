@@ -1,6 +1,6 @@
 # Specialty - Laziness
 
-`modules/specialty_laziness.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Lonny Luberts - Built with Module Builder by Lonny Luberts
+`classic-lotgd/specialty_laziness.php` · **Category:** Specialties · **Version:** 1.01 · **Author:** Lonny Luberts - Built with Module Builder by Lonny Luberts
 **Requires:** None
 **Source:** Specialties__specialty_laziness0.zip from dragonprime-reborn.ca
 

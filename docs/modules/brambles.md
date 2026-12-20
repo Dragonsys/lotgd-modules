@@ -1,6 +1,6 @@
 # Brambles
 
-`modules/brambles.php` · **Category:** Forest Specials · **Version:** 0.5 · **Author:** LoneStrider of Legendgard
+`classic-lotgd/brambles.php` · **Category:** Forest Specials · **Version:** 0.5 · **Author:** LoneStrider of Legendgard
 **Requires:** None
 **Source:** brambles.zip from dragonprime-reborn.ca
 

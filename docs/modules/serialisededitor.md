@@ -1,6 +1,6 @@
 # Serialised Editor
 
-`modules/serialisededitor.php` · **Category:** Serialised Editor · **Version:** 20090510 · **Author:** Dan Hall, aka Caveman Joe, improbableisland.com, rewritten by MarcTheSlayer
+`classic-lotgd/serialisededitor.php` · **Category:** Serialised Editor · **Version:** 20090510 · **Author:** Dan Hall, aka Caveman Joe, improbableisland.com, rewritten by MarcTheSlayer
 **Requires:** None
 **Source:** serialisededitor_v20090510.zip from dragonprime-reborn.ca
 

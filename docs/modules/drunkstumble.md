@@ -1,6 +1,6 @@
 # Drunk Stumble
 
-`modules/drunkstumble.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Qwyxzl
+`classic-lotgd/drunkstumble.php` · **Category:** Village Specials · **Version:** 1.2 · **Author:** Qwyxzl
 **Requires:** drinks 1.0 (core module)
 **Source:** drunkstumble0.zip from dragonprime-reborn.ca
 

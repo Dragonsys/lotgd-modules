@@ -1,6 +1,6 @@
 # Dispeller
 
-`modules/dispeller.php` · **Category:** Village · **Version:** 0.95 · **Author:** ThricebornPhoenix
+`classic-lotgd/dispeller.php` · **Category:** Village · **Version:** 0.95 · **Author:** ThricebornPhoenix
 **Requires:** None
 **Source:** dispeller.zip from dragonprime-reborn.ca
 

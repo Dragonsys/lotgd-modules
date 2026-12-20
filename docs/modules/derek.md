@@ -1,6 +1,6 @@
 # Derek's Stat Shop
 
-`modules/derek.php` · **Category:** Village · **Version:** 2.0 · **Author:** Derek0, Reznarth
+`classic-lotgd/derek.php` · **Category:** Village · **Version:** 2.0 · **Author:** Derek0, Reznarth
 **Requires:** None
 **Source:** derek.zip from dragonprime-reborn.ca
 

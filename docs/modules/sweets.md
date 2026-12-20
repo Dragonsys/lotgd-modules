@@ -1,6 +1,6 @@
 # Mystie's Sweet Shoppe
 
-`modules/sweets.php` · **Category:** Village · **Version:** 1.42 · **Author:** Chris Vorndran
+`classic-lotgd/sweets.php` · **Category:** Village · **Version:** 1.42 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** sweets.zip from dragonprime-reborn.ca
 

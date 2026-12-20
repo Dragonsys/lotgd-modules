@@ -1,6 +1,6 @@
 # The In-and-Out
 
-`modules/inout.php` · **Category:** Stores · **Version:** 1.0 (header says 1.1) · **Author:** Gary Hartzell
+`classic-lotgd/inout.php` · **Category:** Stores · **Version:** 1.0 (header says 1.1) · **Author:** Gary Hartzell
 **Requires:** None declared; meant for the EGW inventory system (`inv` and item modules)
 **Source:** lotgd-archivist/logd_modules (from inv1.0.zip)
 

@@ -1,6 +1,6 @@
 # Duel of Honor
 
-`modules/duelofhonor.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/duelofhonor.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
 **Requires:** None (optional: alignment)
 **Source:** duelofhonor.zip from dragonprime-reborn.ca
 

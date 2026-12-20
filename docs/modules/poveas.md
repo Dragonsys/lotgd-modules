@@ -1,6 +1,6 @@
 # Poveas's Pheasant Hunt
 
-`modules/poveas.php` · **Category:** Forest · **Version:** 3.0 · **Author:** Reznarth, updates by Lonny Luberts
+`classic-lotgd/poveas.php` · **Category:** Forest · **Version:** 3.0 · **Author:** Reznarth, updates by Lonny Luberts
 **Requires:** None
 **Source:** poveas.zip from dragonprime-reborn.ca
 

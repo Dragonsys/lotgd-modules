@@ -107,5 +107,5 @@ colour with the last digit of the dragon kills. Beating it gives experience and 
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/miniboss.php`](../../modules/miniboss.php),
-[`modules/miniboss/`](../../modules/miniboss/), [`docs/modules/miniboss.md`](../../docs/modules/miniboss.md).
+The unconverted module and its documentation: [`classic-lotgd/miniboss.php`](../../classic-lotgd/miniboss.php),
+[`classic-lotgd/miniboss/`](../../classic-lotgd/miniboss/), [`docs/modules/miniboss.md`](../../docs/modules/miniboss.md).

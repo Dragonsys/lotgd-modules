@@ -1,6 +1,6 @@
 # Navigation Demon
 
-`modules/navigationdemon.php` · **Category:** General · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/navigationdemon.php` · **Category:** General · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** None
 **Source:** navigationdemon.zip from dragonprime-reborn.ca
 

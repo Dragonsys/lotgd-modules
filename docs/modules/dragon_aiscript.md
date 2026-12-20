@@ -1,6 +1,6 @@
 # Dragon AI Script
 
-`modules/dragon_aiscript.php` · **Category:** Forest · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/dragon_aiscript.php` · **Category:** Forest · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** dragon_aiscript_v0.0.1.zip from dragonprime-reborn.ca
 

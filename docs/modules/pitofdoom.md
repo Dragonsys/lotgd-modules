@@ -1,6 +1,6 @@
 # Pit Of Doom?
 
-`modules/pitofdoom.php` · **Category:** Forest Specials · **Version:** 1.2.1 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
+`classic-lotgd/pitofdoom.php` · **Category:** Forest Specials · **Version:** 1.2.1 · **Author:** Peter Corcoran - Spell Check by Lee Thomas
 **Requires:** None
 **Source:** pitofdoom.zip from dragonprime-reborn.ca
 

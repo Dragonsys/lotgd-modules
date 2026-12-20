@@ -1,6 +1,6 @@
 # Save Fairy
 
-`modules/savefairy.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert, converted by Arune
+`classic-lotgd/savefairy.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert, converted by Arune
 **Requires:** None
 **Source:** savefairy.zip from dragonprime-reborn.ca
 

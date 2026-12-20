@@ -39,5 +39,5 @@ None. The `guido_block` hook (other modules can set `break` to let a player past
 - The bank must allow borrowing for anyone to be in debt; the game's bank does.
 
 ## Original
-The unconverted module and its documentation: [`modules/guido.php`](../../modules/guido.php),
+The unconverted module and its documentation: [`classic-lotgd/guido.php`](../../classic-lotgd/guido.php),
 [`docs/modules/guido.md`](../../docs/modules/guido.md).

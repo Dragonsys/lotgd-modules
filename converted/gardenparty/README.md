@@ -86,5 +86,5 @@ reset at each new day. Outside the party window the module's page just sends the
 - The Gardens event (`gardenchance`) and the chat are the game's own and are unchanged.
 
 ## Original
-The unconverted module and its documentation: [`modules/gardenparty.php`](../../modules/gardenparty.php),
+The unconverted module and its documentation: [`classic-lotgd/gardenparty.php`](../../classic-lotgd/gardenparty.php),
 [`docs/modules/gardenparty.md`](../../docs/modules/gardenparty.md).

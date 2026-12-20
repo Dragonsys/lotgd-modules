@@ -1,6 +1,6 @@
 # Staggering Warrior
 
-`modules/staggeringwarrior.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/staggeringwarrior.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** staggeringwarrior.zip from dragonprime-reborn.ca
 

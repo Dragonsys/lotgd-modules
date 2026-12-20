@@ -1,6 +1,6 @@
 # Specialty - Medical Ninjutsu
 
-`modules/specialtyMedNinjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Oliver, based on Dark Arts by Eric Stevens
+`classic-lotgd/specialtyMedNinjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Oliver, based on Dark Arts by Eric Stevens
 **Requires:** None (optionally reads the alignment module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

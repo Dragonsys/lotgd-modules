@@ -1,6 +1,6 @@
 # Newday Button
 
-`modules/newdaybutton.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Inach
+`classic-lotgd/newdaybutton.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** Inach
 **Requires:** None
 **Source:** newdaybutton0.zip from dragonprime-reborn.ca
 

@@ -38,5 +38,5 @@ No player preferences.
 None known. (As in the original, the loss is exactly `minloss` or `maxloss`, and "1 turns" is not pluralised.)
 
 ## Original
-The unconverted module and its documentation: [`modules/suddenstorm.php`](../../modules/suddenstorm.php),
+The unconverted module and its documentation: [`classic-lotgd/suddenstorm.php`](../../classic-lotgd/suddenstorm.php),
 [`docs/modules/suddenstorm.md`](../../docs/modules/suddenstorm.md).

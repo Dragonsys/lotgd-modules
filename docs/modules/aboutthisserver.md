@@ -1,6 +1,6 @@
 # About this Server
 
-`modules/aboutThisServer.php` · **Category:** Administrative · **Version:** 1.0.1 · **Author:** Stephen Kise
+`classic-lotgd/aboutThisServer.php` · **Category:** Administrative · **Version:** 1.0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

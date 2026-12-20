@@ -1,6 +1,6 @@
 # Super Dragon Slots
 
-`modules/superslots.php` · **Category:** RPGSL · **Version:** 1.06 · **Author:** RPGSL
+`classic-lotgd/superslots.php` · **Category:** RPGSL · **Version:** 1.06 · **Author:** RPGSL
 **Requires:** pqcasino 1.02 (Lonny Luberts)
 **Source:** superslots.zip from dragonprime-reborn.ca
 

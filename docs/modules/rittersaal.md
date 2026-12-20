@@ -1,6 +1,6 @@
 # Der Rittersaal
 
-`modules/rittersaal.php` · **Category:** Burg · **Version:** 1.2 · **Author:** Apollon
+`classic-lotgd/rittersaal.php` · **Category:** Burg · **Version:** 1.2 · **Author:** Apollon
 **Requires:** burg 1.2
 **Source:** Burgpack.zip from dragonprime-reborn.ca
 

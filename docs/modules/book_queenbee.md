@@ -1,6 +1,6 @@
 # The Queen Bee
 
-`modules/book_queenbee.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts - based on Script by WebPixie.
+`classic-lotgd/book_queenbee.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts - based on Script by WebPixie.
 **Requires:** library (checked at install; not declared in `requires`)
 **Source:** grimms_library_books.zip from dragonprime-reborn.ca
 

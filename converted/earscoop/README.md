@@ -35,5 +35,5 @@ None.
   The choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/earscoop.php`](../../modules/earscoop.php),
+The unconverted module and its documentation: [`classic-lotgd/earscoop.php`](../../classic-lotgd/earscoop.php),
 [`docs/modules/earscoop.md`](../../docs/modules/earscoop.md).

@@ -1,6 +1,6 @@
 # Loveshack
 
-`modules/loveshack.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** CortalUX, rewrite by Oliver Brendel
+`classic-lotgd/loveshack.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** CortalUX, rewrite by Oliver Brendel
 **Requires:** None (uses drinks and friendlist if present)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

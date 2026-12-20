@@ -1,6 +1,6 @@
 # EGW Inventory Core
 
-`modules/inv.php` · **Category:** Inventory · **Version:** 1.0 Beta · **Author:** Gary Hartzell
+`classic-lotgd/inv.php` · **Category:** Inventory · **Version:** 1.0 Beta · **Author:** Gary Hartzell
 **Requires:** None declared; needs `lib/egw.php` from the Earth Gone Wrong (EGW) core (not in stock 1.1.x or this repo)
 **Source:** lotgd-archivist/logd_modules (from inv1.0.zip)
 

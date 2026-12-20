@@ -41,5 +41,5 @@ The module was translated from German. The original's German support notes carry
 - Only the race part works; there is no Dark Elf city, stable or travel.
 
 ## Original
-The unconverted module and its documentation: [`modules/raceDunkelelf.php`](../../modules/raceDunkelelf.php),
+The unconverted module and its documentation: [`classic-lotgd/raceDunkelelf.php`](../../classic-lotgd/raceDunkelelf.php),
 [`docs/modules/raceDunkelelf.md`](../../docs/modules/raceDunkelelf.md).

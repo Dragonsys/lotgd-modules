@@ -1,6 +1,6 @@
 # Wannabe Knight II
 
-`modules/wannabe2.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/wannabe2.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** wannabe2_098.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Ent Grove
 
-`modules/entwoods.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** John McNally, based on Trollbridge by Sneakabout
+`classic-lotgd/entwoods.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** John McNally, based on Trollbridge by Sneakabout
 **Requires:** raceelf 1.0
 **Source:** entwoods.zip from dragonprime-reborn.ca
 

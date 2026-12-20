@@ -1,6 +1,6 @@
 # Signet Maze 3: Wasser's Castle
 
-`modules/signetd3.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS
+`classic-lotgd/signetd3.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS
 **Requires:** signetsale 5.01
 **Source:** signetseries.zip from dragonprime-reborn.ca
 

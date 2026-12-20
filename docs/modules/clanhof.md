@@ -1,6 +1,6 @@
 # Clans HoF
 
-`modules/clanhof.php` · **Category:** Clan · **Version:** 1.2 · **Author:** Kalazaar
+`classic-lotgd/clanhof.php` · **Category:** Clan · **Version:** 1.2 · **Author:** Kalazaar
 **Requires:** clanpyramid (no version given)
 **Source:** Clans__clanpyramid.zip from dragonprime-reborn.ca
 

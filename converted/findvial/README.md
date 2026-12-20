@@ -40,5 +40,5 @@ None.
   "nothing happens" text.
 
 ## Original
-The unconverted module and its documentation: [`modules/findvial.php`](../../modules/findvial.php),
+The unconverted module and its documentation: [`classic-lotgd/findvial.php`](../../classic-lotgd/findvial.php),
 [`docs/modules/findvial.md`](../../docs/modules/findvial.md).

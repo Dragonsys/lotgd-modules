@@ -1,6 +1,6 @@
 # Minesweeper
 
-`modules/minesweeper.php` · **Category:** Games · **Version:** 1.2.8 · **Author:** Simon Welsh
+`classic-lotgd/minesweeper.php` · **Category:** Games · **Version:** 1.2.8 · **Author:** Simon Welsh
 **Requires:** None (needs the PEAR `HTML_AJAX` package on the server, or falls back to a remote script)
 **Source:** minesweeper.tar.gz from dragonprime-reborn.ca
 

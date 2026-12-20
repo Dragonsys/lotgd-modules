@@ -1,6 +1,6 @@
 # Secret Laboratory
 
-`modules/secretlab.php` · **Category:** PQcomp · **Version:** 2.21 · **Author:** Lonny Luberts
+`classic-lotgd/secretlab.php` · **Category:** PQcomp · **Version:** 2.21 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** secretlab.zip from dragonprime-reborn.ca
 

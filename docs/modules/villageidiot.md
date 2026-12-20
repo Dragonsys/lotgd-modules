@@ -1,6 +1,6 @@
 # Village Idiot Pak
 
-`modules/villageidiot.php` · **Category:** Forest Specials · **Version:** 2.1 · **Author:** Robert
+`classic-lotgd/villageidiot.php` · **Category:** Forest Specials · **Version:** 2.1 · **Author:** Robert
 **Requires:** None
 **Source:** villageidiot0.zip from dragonprime-reborn.ca
 

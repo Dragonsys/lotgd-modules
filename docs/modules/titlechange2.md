@@ -1,6 +1,6 @@
 # Title Change
 
-`modules/titlechange2.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Billie Kennedy based off of module by JT Traub
+`classic-lotgd/titlechange2.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Billie Kennedy based off of module by JT Traub
 **Requires:** None (in practice the core `titlechange` module, see Notes)
 **Source:** titlechange2.zip from dragonprime-reborn.ca
 

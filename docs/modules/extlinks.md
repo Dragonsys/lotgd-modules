@@ -1,6 +1,6 @@
 # External Links
 
-`modules/extlinks.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/extlinks.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

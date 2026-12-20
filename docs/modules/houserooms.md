@@ -1,6 +1,6 @@
 # House Rooms
 
-`modules/houserooms.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
+`classic-lotgd/houserooms.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
 **Requires:** None (used with the `house` module)
 **Source:** housepack-098.zip from dragonprime-reborn.ca
 

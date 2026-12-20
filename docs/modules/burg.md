@@ -1,6 +1,6 @@
 # Die Burg
 
-`modules/burg.php` · **Category:** Burg · **Version:** 1.2 · **Author:** Apollon
+`classic-lotgd/burg.php` · **Category:** Burg · **Version:** 1.2 · **Author:** Apollon
 **Requires:** None
 **Source:** Burgpack.zip from dragonprime-reborn.ca
 

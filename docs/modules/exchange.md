@@ -1,6 +1,6 @@
 # Exchange
 
-`modules/exchange.php` · **Category:** Village · **Version:** 1.0 · **Author:** ShadowRaven
+`classic-lotgd/exchange.php` · **Category:** Village · **Version:** 1.0 · **Author:** ShadowRaven
 **Requires:** None
 **Source:** Exchange.zip from dragonprime-reborn.ca
 

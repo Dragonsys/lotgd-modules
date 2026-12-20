@@ -1,6 +1,6 @@
 # Staff Rules
 
-`modules/staffrules.php` · **Category:** Rule Modules · **Version:** 1.1 · **Author:** Christopher King
+`classic-lotgd/staffrules.php` · **Category:** Rule Modules · **Version:** 1.1 · **Author:** Christopher King
 **Requires:** None
 **Source:** staffrules.zip from dragonprime-reborn.ca
 

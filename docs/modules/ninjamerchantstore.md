@@ -1,6 +1,6 @@
 # Ninja Merchant Village Shop
 
-`modules/ninjamerchantstore.php` · **Category:** Village · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/ninjamerchantstore.php` · **Category:** Village · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs Shinobi Legends' inventory module and its Sunagakure village)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

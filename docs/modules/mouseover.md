@@ -1,6 +1,6 @@
 # Mouse Over Script
 
-`modules/mouseover.php` · **Category:** General · **Version:** 1.1 · **Author:** TeMpTeD, with modifications by CortalUX
+`classic-lotgd/mouseover.php` · **Category:** General · **Version:** 1.1 · **Author:** TeMpTeD, with modifications by CortalUX
 **Requires:** None
 **Source:** mouseover.zip from dragonprime-reborn.ca
 

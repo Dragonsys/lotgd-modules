@@ -48,5 +48,5 @@ Player preferences, kept by the module: `poked` (pokes made today), `pokinghisto
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/poke.php`](../../modules/poke.php),
+The unconverted module and its documentation: [`classic-lotgd/poke.php`](../../classic-lotgd/poke.php),
 [`docs/modules/poke.md`](../../docs/modules/poke.md).

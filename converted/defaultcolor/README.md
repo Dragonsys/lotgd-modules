@@ -42,5 +42,5 @@ Player preferences (on the Preferences page):
 - The colour is not applied to emotes when no emote colour is set.
 
 ## Original
-The unconverted module and its documentation: [`modules/defaultcolor.php`](../../modules/defaultcolor.php),
+The unconverted module and its documentation: [`classic-lotgd/defaultcolor.php`](../../classic-lotgd/defaultcolor.php),
 [`docs/modules/defaultcolor.md`](../../docs/modules/defaultcolor.md).

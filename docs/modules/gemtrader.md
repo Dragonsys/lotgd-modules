@@ -1,6 +1,6 @@
 # The Gem Trader
 
-`modules/gemtrader.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Gary Hartzell
+`classic-lotgd/gemtrader.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Gary Hartzell
 **Requires:** None
 **Source:** gemtrader.zip from dragonprime-reborn.ca
 

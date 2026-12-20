@@ -96,5 +96,5 @@ an `al` value change it, and a mount with an `al` value changes it each new day.
   yet, before that player's first new day after install, still store the change alone (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/alignment.php`](../../modules/alignment.php),
-[`modules/alignment/`](../../modules/alignment/), [`docs/modules/alignment.md`](../../docs/modules/alignment.md).
+The unconverted module and its documentation: [`classic-lotgd/alignment.php`](../../classic-lotgd/alignment.php),
+[`classic-lotgd/alignment/`](../../classic-lotgd/alignment/), [`docs/modules/alignment.md`](../../docs/modules/alignment.md).

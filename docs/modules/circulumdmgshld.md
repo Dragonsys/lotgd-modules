@@ -1,6 +1,6 @@
 # Circulum Vitae - Damage Shield Reward
 
-`modules/circulumdmgshld.php` · **Category:** Circulum Vitae · **Version:** 1.01 · **Author:** Kalisiin, based heavily on Circulum Vitae - Regen Buff by Iori
+`classic-lotgd/circulumdmgshld.php` · **Category:** Circulum Vitae · **Version:** 1.01 · **Author:** Kalisiin, based heavily on Circulum Vitae - Regen Buff by Iori
 **Requires:** None (needs circulum to be useful, but does not declare it)
 **Source:** circulumdamageshield.zip from dragonprime-reborn.ca
 

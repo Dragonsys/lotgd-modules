@@ -38,5 +38,5 @@ amount between level x `mingold` and level x `maxgold`. There is no downside.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/geisha.php`](../../modules/geisha.php),
+The unconverted module and its documentation: [`classic-lotgd/geisha.php`](../../classic-lotgd/geisha.php),
 [`docs/modules/geisha.md`](../../docs/modules/geisha.md).

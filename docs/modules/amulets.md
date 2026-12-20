@@ -1,6 +1,6 @@
 # Amulets
 
-`modules/amulets.php` · **Category:** PQcomp · **Version:** 2.37 · **Author:** Lonny Luberts
+`classic-lotgd/amulets.php` · **Category:** PQcomp · **Version:** 2.37 · **Author:** Lonny Luberts
 **Requires:** None (some amulets use alignment, secondweapon, drinks, trading or cities if present)
 **Source:** amulets0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Skill Bar
 
-`modules/skillbar.php` · **Category:** Stat Display · **Version:** 1.1 · **Author:** Christian Rutsch, bug fixed by MarcTheSlayer
+`classic-lotgd/skillbar.php` · **Category:** Stat Display · **Version:** 1.1 · **Author:** Christian Rutsch, bug fixed by MarcTheSlayer
 **Requires:** None
 **Source:** skillbar.zip from dragonprime-reborn.ca
 

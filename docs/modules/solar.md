@@ -1,6 +1,6 @@
 # Solar Eclipse
 
-`modules/solar.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Robert
+`classic-lotgd/solar.php` · **Category:** Forest Specials · **Version:** 1.5 · **Author:** Robert
 **Requires:** None
 **Source:** solar.zip from dragonprime-reborn.ca
 

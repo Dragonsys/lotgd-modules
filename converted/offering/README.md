@@ -46,5 +46,5 @@ None.
   after it the event is cleared, so reloading the link shows the village.
 
 ## Original
-The unconverted module and its documentation: [`modules/offering.php`](../../modules/offering.php),
+The unconverted module and its documentation: [`classic-lotgd/offering.php`](../../classic-lotgd/offering.php),
 [`docs/modules/offering.md`](../../docs/modules/offering.md).

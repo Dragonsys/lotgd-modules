@@ -1,6 +1,6 @@
 # Petra the Tattoo Artist
 
-`modules/petra.php` · **Category:** Village · **Version:** 1.31 · **Author:** Shannon Brown and dying; custom tats by Lonny Luberts
+`classic-lotgd/petra.php` · **Category:** Village · **Version:** 1.31 · **Author:** Shannon Brown and dying; custom tats by Lonny Luberts
 **Requires:** None (optional `kitchen` feather, `matthias`)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Circulum Vitae - Kaguya Ichizoku
 
-`modules/circulum_kaguya.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Gyururu, based on work by Oliver Brendel
+`classic-lotgd/circulum_kaguya.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Gyururu, based on work by Oliver Brendel
 **Requires:** circulum 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

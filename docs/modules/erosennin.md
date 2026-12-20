@@ -1,6 +1,6 @@
 # Ero Sennin - The Perverted Hermit
 
-`modules/erosennin.php` · **Category:** Forest Specials · **Version:** 1.02 · **Author:** Oliver Brendel
+`classic-lotgd/erosennin.php` · **Category:** Forest Specials · **Version:** 1.02 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** erosennin.zip from dragonprime-reborn.ca
 

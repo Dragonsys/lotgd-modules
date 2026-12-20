@@ -1,6 +1,6 @@
 # Disaster Strikes
 
-`modules/disaster.php` · **Category:** General · **Version:** 1.61 · **Author:** CortalUX, edits by DaveS
+`classic-lotgd/disaster.php` · **Category:** General · **Version:** 1.61 · **Author:** CortalUX, edits by DaveS
 **Requires:** cities 1.0
 **Source:** disaster0.zip from dragonprime-reborn.ca
 

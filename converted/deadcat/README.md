@@ -38,5 +38,5 @@ Two times in five it was a cat, and Ramius is pleased: +1 torment (grave fight) 
 - None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/deadcat.php`](../../modules/deadcat.php),
+The unconverted module and its documentation: [`classic-lotgd/deadcat.php`](../../classic-lotgd/deadcat.php),
 [`docs/modules/deadcat.md`](../../docs/modules/deadcat.md).

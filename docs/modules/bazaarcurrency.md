@@ -1,6 +1,6 @@
 # Bazaar Alternate Currencies
 
-`modules/bazaarcurrency.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
+`classic-lotgd/bazaarcurrency.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
 **Requires:** bazaar 0.9.3, altcurrency 3.0
 **Source:** BazaarPack0.zip from dragonprime-reborn.ca
 

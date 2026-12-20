@@ -1,6 +1,6 @@
 # File Check
 
-`modules/filecheck.php` · **Category:** Administrative · **Version:** 1.0.6 · **Author:** Torne
+`classic-lotgd/filecheck.php` · **Category:** Administrative · **Version:** 1.0.6 · **Author:** Torne
 **Requires:** None
 **Source:** filecheck.zip from dragonprime-reborn.ca
 

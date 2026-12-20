@@ -1,6 +1,6 @@
 # Find Ring
 
-`modules/findring.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Atrus
+`classic-lotgd/findring.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Atrus
 **Requires:** None
 
 ## Summary

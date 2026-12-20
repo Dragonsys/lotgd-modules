@@ -1,6 +1,6 @@
 # Display charm in Bio
 
-`modules/biocharm.php` · **Category:** Moi · **Version:** 1.0 · **Author:** moi
+`classic-lotgd/biocharm.php` · **Category:** Moi · **Version:** 1.0 · **Author:** moi
 **Requires:** None
 **Source:** biocharm.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Beach - Sandcastle Contest
 
-`modules/beach_sandcastle.php` · **Category:** incity · **Version:** 1.0 · **Author:** idea by eph, using code by Red Yates
+`classic-lotgd/beach_sandcastle.php` · **Category:** incity · **Version:** 1.0 · **Author:** idea by eph, using code by Red Yates
 **Requires:** Beach Resort (checked at install, not declared)
 **Source:** beach.zip from dragonprime-reborn.ca
 

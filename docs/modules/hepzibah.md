@@ -1,6 +1,6 @@
 # Hepzibah the Spook
 
-`modules/hepzibah.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/hepzibah.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None declared; the voucher only works with the `marquee` module.
 
 ## Summary

@@ -1,6 +1,6 @@
 # Friend List
 
-`modules/friendlist.php` · **Category:** Mail · **Version:** 2.2 · **Author:** CortalUX
+`classic-lotgd/friendlist.php` · **Category:** Mail · **Version:** 2.2 · **Author:** CortalUX
 **Requires:** None
 **Source:** friendlist.zip from dragonprime-reborn.ca
 

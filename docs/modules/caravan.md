@@ -1,6 +1,6 @@
 # Caravan Module
 
-`modules/caravan.php` · **Category:** Travel · **Version:** 1.2 · **Author:** Shannon Brown
+`classic-lotgd/caravan.php` · **Category:** Travel · **Version:** 1.2 · **Author:** Shannon Brown
 **Requires:** ghosttown 1.0, moons 1.0
 
 ## Summary

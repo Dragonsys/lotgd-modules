@@ -54,6 +54,6 @@ hitpoints, with a news line and a debug log entry. Otherwise they find the way o
   module's install function, so the original's `is_module_installed()` check is always true (cosmetic).
 
 ## Original
-The unconverted module and its documentation: [`modules/forest_labyrinth.php`](../../modules/forest_labyrinth.php),
-[`modules/forest_labyrinth/`](../../modules/forest_labyrinth/),
+The unconverted module and its documentation: [`classic-lotgd/forest_labyrinth.php`](../../classic-lotgd/forest_labyrinth.php),
+[`classic-lotgd/forest_labyrinth/`](../../classic-lotgd/forest_labyrinth/),
 [`docs/modules/forest_labyrinth.md`](../../docs/modules/forest_labyrinth.md).

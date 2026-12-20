@@ -1,6 +1,6 @@
 # The Tent
 
-`modules/thetent.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar, Tweaks by DaveS
+`classic-lotgd/thetent.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar, Tweaks by DaveS
 **Requires:** amusementpark (Amusement Park by Kalazaar), parkprizes (Park Prizes by Kalazaar)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

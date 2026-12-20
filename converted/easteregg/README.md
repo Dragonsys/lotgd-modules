@@ -49,5 +49,5 @@ No player preferences.
   the module outside Easter if you do not want the empty egg showing up.
 
 ## Original
-The unconverted module and its documentation: [`modules/easteregg.php`](../../modules/easteregg.php),
+The unconverted module and its documentation: [`classic-lotgd/easteregg.php`](../../classic-lotgd/easteregg.php),
 [`docs/modules/easteregg.md`](../../docs/modules/easteregg.md).

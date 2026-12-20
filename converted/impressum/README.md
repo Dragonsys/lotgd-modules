@@ -83,6 +83,6 @@ No player preferences. Everything entered here is public: anyone who opens the p
   what is entered.
 
 ## Original
-The unconverted module and its documentation: [`modules/impressum.php`](../../modules/impressum.php),
-[`modules/impressum/`](../../modules/impressum/), [`modules/arvex/impressum/`](../../modules/arvex/impressum/),
+The unconverted module and its documentation: [`classic-lotgd/impressum.php`](../../classic-lotgd/impressum.php),
+[`classic-lotgd/impressum/`](../../classic-lotgd/impressum/), [`classic-lotgd/arvex/impressum/`](../../classic-lotgd/arvex/impressum/),
 [`docs/modules/impressum.md`](../../docs/modules/impressum.md).

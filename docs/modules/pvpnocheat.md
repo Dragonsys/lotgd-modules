@@ -1,6 +1,6 @@
 # PvP NoCheat
 
-`modules/pvpnocheat.php` · **Category:** PVP · **Version:** 1.3 · **Author:** Daniel Kalchev
+`classic-lotgd/pvpnocheat.php` · **Category:** PVP · **Version:** 1.3 · **Author:** Daniel Kalchev
 **Requires:** None
 **Source:** pvpnocheat.zip from dragonprime-reborn.ca
 

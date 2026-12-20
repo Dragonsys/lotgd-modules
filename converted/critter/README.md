@@ -48,5 +48,5 @@ and wake with extra hit points and some gems.
 - None known. There is still no daily limit (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/critter.php`](../../modules/critter.php),
+The unconverted module and its documentation: [`classic-lotgd/critter.php`](../../classic-lotgd/critter.php),
 [`docs/modules/critter.md`](../../docs/modules/critter.md).

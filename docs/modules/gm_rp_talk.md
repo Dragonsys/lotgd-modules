@@ -1,6 +1,6 @@
 # GM Comments for Players
 
-`modules/gm_rp_talk.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/gm_rp_talk.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs the Shinobi Legends `gmcommentarea` commentary hook)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

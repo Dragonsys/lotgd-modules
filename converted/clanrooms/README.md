@@ -39,5 +39,5 @@ None.
 - As in the original, the room page does not check the rank again; it relies on the clan hall link.
 
 ## Original
-The unconverted module and its documentation: [`modules/clanrooms.php`](../../modules/clanrooms.php),
+The unconverted module and its documentation: [`classic-lotgd/clanrooms.php`](../../classic-lotgd/clanrooms.php),
 [`docs/modules/clanrooms.md`](../../docs/modules/clanrooms.md).

@@ -1,6 +1,6 @@
 # Race - Centaur
 
-`modules/racecentaur.php` · **Category:** Races · **Version:** 1.1 · **Author:** eph
+`classic-lotgd/racecentaur.php` · **Category:** Races · **Version:** 1.1 · **Author:** eph
 **Requires:** racehuman (checked at install)
 **Source:** Races__racecentaur.zip from dragonprime-reborn.ca
 

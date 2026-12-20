@@ -1,6 +1,6 @@
 # Advance Village Statue
 
-`modules/astatue.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Simon Welsh, based on Village Statue by Eric Stevens
+`classic-lotgd/astatue.php` · **Category:** Village · **Version:** 2.0.1 · **Author:** Simon Welsh, based on Village Statue by Eric Stevens
 **Requires:** None (uses cities and stocks if active)
 **Source:** astatue.tar.gz from dragonprime-reborn.ca
 

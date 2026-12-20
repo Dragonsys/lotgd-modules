@@ -1,6 +1,6 @@
 # The Sheldon Gang
 
-`modules/sheldon.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
+`classic-lotgd/sheldon.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
 **Requires:** dragoneggs 1.0 (Dragon Eggs Expansion by DaveS)
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

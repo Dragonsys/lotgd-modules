@@ -1,6 +1,6 @@
 # Whack a Dragon
 
-`modules/whackadragon.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar from an idea by Amon, tweaks by DaveS
+`classic-lotgd/whackadragon.php` · **Category:** Amusement Park · **Version:** 1.11 · **Author:** Kalazaar from an idea by Amon, tweaks by DaveS
 **Requires:** amusementpark, parkprizes (Amusement Park package)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

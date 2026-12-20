@@ -1,6 +1,6 @@
 # Race - Greedy Barbarian
 
-`modules/racegreedy_barbarian.php` · **Category:** Races · **Version:** 1.1 · **Author:** Magic based on Barbarian by Chris Vorndran
+`classic-lotgd/racegreedy_barbarian.php` · **Category:** Races · **Version:** 1.1 · **Author:** Magic based on Barbarian by Chris Vorndran
 **Requires:** None (the village needs `cities`; the bar uses `drinks`)
 **Source:** Races__racegreedy_barbarian.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Cemetery Spook Module
 
-`modules/cemetery.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub & S Brown
+`classic-lotgd/cemetery.php` · **Category:** Village · **Version:** 1.0 · **Author:** JT Traub & S Brown
 **Requires:** cities 1.0
 
 ## Summary

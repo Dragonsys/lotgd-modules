@@ -1,6 +1,6 @@
 # PdV - Schmied
 
-`modules/pdvschmied.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/pdvschmied.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** wettkampf 1.0 (Platz der Voelker)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

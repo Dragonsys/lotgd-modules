@@ -1,6 +1,6 @@
 # Riddling Gnome
 
-`modules/riddles.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Joe Naylor
+`classic-lotgd/riddles.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Joe Naylor
 **Requires:** None
 
 ## Summary

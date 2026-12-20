@@ -61,5 +61,5 @@ The converted Alignment Core (`alignment`) must be installed and active first.
 - The original's text typos ("in you heart", "tobe") are kept.
 
 ## Original
-The unconverted module and its documentation: [`modules/falls_of_truth.php`](../../modules/falls_of_truth.php),
+The unconverted module and its documentation: [`classic-lotgd/falls_of_truth.php`](../../classic-lotgd/falls_of_truth.php),
 [`docs/modules/falls_of_truth.md`](../../docs/modules/falls_of_truth.md).

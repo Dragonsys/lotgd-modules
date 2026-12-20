@@ -1,6 +1,6 @@
 # Specialty - Draconic Magic
 
-`modules/specialtydraconicmagic.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtydarkarts
+`classic-lotgd/specialtydraconicmagic.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Thanatos, Based on Eric Steven's specialtydarkarts
 **Requires:** mana 1.0
 **Source:** modules.rar (download id 12) from dragonprime-reborn.ca
 

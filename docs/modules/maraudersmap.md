@@ -1,6 +1,6 @@
 # The Marauder's Map
 
-`modules/maraudersmap.php` · **Category:** Village · **Version:** 1.0.4 · **Author:** MarcTheSlayer, event code by Sixf00t4
+`classic-lotgd/maraudersmap.php` · **Category:** Village · **Version:** 1.0.4 · **Author:** MarcTheSlayer, event code by Sixf00t4
 **Requires:** None
 **Source:** maraudersmap_v1.0.4.zip from dragonprime-reborn.ca
 

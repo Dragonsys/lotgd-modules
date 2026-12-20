@@ -1,6 +1,6 @@
 # roc Quest
 
-`modules/dagroc.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Kristen Fox, Sneakabout
+`classic-lotgd/dagroc.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Kristen Fox, Sneakabout
 **Requires:** dagquests 1.1 (by Sneakabout)
 **Source:** dagroc.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Wooden Horse
 
-`modules/woodenhorse.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/woodenhorse.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** woodenhorse098.zip from dragonprime-reborn.ca
 

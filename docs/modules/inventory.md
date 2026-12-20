@@ -1,6 +1,6 @@
 # Inventory Basic System
 
-`modules/inventory.php` · **Category:** Inventory · **Version:** 2.0 · **Author:** Christian Rutsch
+`classic-lotgd/inventory.php` · **Category:** Inventory · **Version:** 2.0 · **Author:** Christian Rutsch
 **Requires:** None (needs the itemsystem libraries `lib/itemhandler.php` and `lib/itemeffects.php`)
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

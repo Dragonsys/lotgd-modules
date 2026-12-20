@@ -45,5 +45,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/hollowtreefind.php`](../../modules/hollowtreefind.php),
+The unconverted module and its documentation: [`classic-lotgd/hollowtreefind.php`](../../classic-lotgd/hollowtreefind.php),
 [`docs/modules/hollowtreefind.md`](../../docs/modules/hollowtreefind.md).

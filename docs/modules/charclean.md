@@ -1,6 +1,6 @@
 # Character Cleanup
 
-`modules/charclean.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/charclean.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** charclean.zip from dragonprime-reborn.ca
 

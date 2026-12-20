@@ -1,6 +1,6 @@
 # The Dark Den
 
-`modules/darkden.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/darkden.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** None declared (in practice: `cemetery`, `specialtydarkarts`, and the core `darkhorse` forest special)
 **Source:** darkden.zip from dragonprime-reborn.ca
 

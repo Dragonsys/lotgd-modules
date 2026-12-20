@@ -1,6 +1,6 @@
 # Test Your Strength
 
-`modules/strengthtest.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/strengthtest.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark, parkprizes (Amusement Park Package by Kalazaar)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

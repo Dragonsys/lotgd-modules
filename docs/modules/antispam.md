@@ -1,6 +1,6 @@
 # Antispam
 
-`modules/antispam.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Qwyxzl
+`classic-lotgd/antispam.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** antispam.zip from dragonprime-reborn.ca
 

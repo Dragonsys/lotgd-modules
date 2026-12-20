@@ -50,5 +50,5 @@ Items" / "Sell Items" headings, then fires the `generalstore` hook so add-on mod
 - The add-on modules that fill the store (`backpack`, `longbeach`) are separate and must be converted on their own.
 
 ## Original
-The unconverted module and its documentation: [`modules/generalstore.php`](../../modules/generalstore.php),
+The unconverted module and its documentation: [`classic-lotgd/generalstore.php`](../../classic-lotgd/generalstore.php),
 [`docs/modules/generalstore.md`](../../docs/modules/generalstore.md).

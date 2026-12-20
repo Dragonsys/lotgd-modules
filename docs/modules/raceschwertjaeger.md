@@ -1,6 +1,6 @@
 # Race - Schwertjaeger
 
-`modules/raceSchwertjaeger.php` · **Category:** Spezialrassen · **Version:** 1.0 · **Author:** Haku
+`classic-lotgd/raceSchwertjaeger.php` · **Category:** Spezialrassen · **Version:** 1.0 · **Author:** Haku
 **Requires:** None (`cities` optional for the home village)
 **Source:** Races__raceShwertjaeger.zip from dragonprime-reborn.ca
 

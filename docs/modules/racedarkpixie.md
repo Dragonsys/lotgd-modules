@@ -1,6 +1,6 @@
 # Race - Dark Pixie
 
-`modules/racedarkpixie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland - Built with Module Builder by Lonny Luberts
+`classic-lotgd/racedarkpixie.php` · **Category:** Races · **Version:** 1.0 · **Author:** Justin (Diego) Holland - Built with Module Builder by Lonny Luberts
 **Requires:** racedraconis (checked at install)
 **Source:** Races__racedarkpixie.zip from dragonprime-reborn.ca
 

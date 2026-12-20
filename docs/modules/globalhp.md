@@ -1,6 +1,6 @@
 # Global Hitpoint Limits
 
-`modules/globalhp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/globalhp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None (uses `cedrikspotions` settings for the refund calculation)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Alignment Modifications
 
-`modules/debt.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/debt.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** alignment 1.9
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

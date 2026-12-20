@@ -1,6 +1,6 @@
 # Fruit Orchard Converter
 
-`modules/orchardconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/orchardconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** orchard 1.0
 **Source:** orchardxl0.zip from dragonprime-reborn.ca
 

@@ -41,5 +41,5 @@ chance, default 50%), they may challenge their master again today. Otherwise onl
 - Bluspring is still called both "her" and "he" in the same text, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/bluspring.php`](../../modules/bluspring.php),
+The unconverted module and its documentation: [`classic-lotgd/bluspring.php`](../../classic-lotgd/bluspring.php),
 [`docs/modules/bluspring.md`](../../docs/modules/bluspring.md).

@@ -1,6 +1,6 @@
 # Race/Specialty - Lion
 
-`modules/racespecialtylion.php` · **Category:** Race Specialities · **Version:** 1.2 · **Author:** Peter Corcoran
+`classic-lotgd/racespecialtylion.php` · **Category:** Race Specialities · **Version:** 1.2 · **Author:** Peter Corcoran
 **Requires:** None (`cities` optional for the village)
 **Source:** Races__racespecialtylion.zip from dragonprime-reborn.ca
 

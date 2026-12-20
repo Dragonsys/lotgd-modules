@@ -1,6 +1,6 @@
 # Magic Clown Chest
 
-`modules/clownchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/clownchest.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** clownchest.zip from dragonprime-reborn.ca
 

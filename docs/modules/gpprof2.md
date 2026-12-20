@@ -1,6 +1,6 @@
 # GP Profession Module -- Prof. 2
 
-`modules/gpprof2.php` · **Category:** Profession · **Version:** v0.9.8 · **Author:** Derek
+`classic-lotgd/gpprof2.php` · **Category:** Profession · **Version:** v0.9.8 · **Author:** Derek
 **Requires:** None (but needs the shared files `modules/lib/gphook.php`, `modules/lib/gprun.php` and `modules/lib/gpfunc.php`)
 **Source:** GPProfessions.zip from dragonprime-reborn.ca
 

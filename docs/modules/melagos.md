@@ -1,6 +1,6 @@
 # Melagos the Smith
 
-`modules/melagos.php` · **Category:** Village · **Version:** 1.42 · **Author:** Chris Vorndran
+`classic-lotgd/melagos.php` · **Category:** Village · **Version:** 1.42 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** melagos.zip from dragonprime-reborn.ca
 

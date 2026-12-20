@@ -1,6 +1,6 @@
 # Donation Points for Staff
 
-`modules/staffdp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/staffdp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

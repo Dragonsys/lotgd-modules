@@ -1,6 +1,6 @@
 # Marriage
 
-`modules/marriage.php` · **Category:** General · **Version:** 3.2 · **Author:** CortalUX, with additions by Alva
+`classic-lotgd/marriage.php` · **Category:** General · **Version:** 3.2 · **Author:** CortalUX, with additions by Alva
 **Requires:** None (optional: `oldchurch`, `drinks`)
 **Source:** marriage.zip from dragonprime-reborn.ca
 

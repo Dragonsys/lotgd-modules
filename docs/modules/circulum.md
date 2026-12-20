@@ -1,6 +1,6 @@
 # Circulum Vitae
 
-`modules/circulum.php` · **Category:** Circulum Vitae · **Version:** 1.01 · **Author:** Oliver Brendel
+`classic-lotgd/circulum.php` · **Category:** Circulum Vitae · **Version:** 1.01 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** circulum.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Raimus' Aide
 
-`modules/raide.php` · **Category:** Alley · **Version:** 1.1 · **Author:** Spider
+`classic-lotgd/raide.php` · **Category:** Alley · **Version:** 1.1 · **Author:** Spider
 **Requires:** `darkalley` must be installed (install refuses otherwise)
 **Source:** darkalley.zip from dragonprime-reborn.ca
 

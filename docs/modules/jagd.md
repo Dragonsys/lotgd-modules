@@ -1,6 +1,6 @@
 # Die Jagd (The Hunt)
 
-`modules/jagd.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/jagd.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** fertigkeiten 1.0 (Oliver Wellinghoff and Michael Jandke)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

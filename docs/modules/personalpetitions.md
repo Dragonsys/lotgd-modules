@@ -1,6 +1,6 @@
 # Personal Petition Categories
 
-`modules/personalpetitions.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/personalpetitions.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** personalpetitions.zip from dragonprime-reborn.ca
 

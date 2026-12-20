@@ -1,6 +1,6 @@
 # Race - Felyne
 
-`modules/racecat.php` · **Category:** Races · **Version:** 1.0 · **Author:** Shannon Brown (concept by JC Petersen)
+`classic-lotgd/racecat.php` · **Category:** Races · **Version:** 1.0 · **Author:** Shannon Brown (concept by JC Petersen)
 **Requires:** `racehuman` must be installed (install refuses otherwise)
 
 ## Summary

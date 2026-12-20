@@ -37,5 +37,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gardensounds.php`](../../modules/gardensounds.php),
+The unconverted module and its documentation: [`classic-lotgd/gardensounds.php`](../../classic-lotgd/gardensounds.php),
 [`docs/modules/gardensounds.md`](../../docs/modules/gardensounds.md).

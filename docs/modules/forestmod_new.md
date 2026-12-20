@@ -1,6 +1,6 @@
 # Forst Modification inspired by XChrisX for 1.1.1 DP Version
 
-`modules/forestmod_new.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/forestmod_new.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (DragonPrime 1.1.1 or later)
 **Source:** forestmod_new.zip from dragonprime-reborn.ca
 

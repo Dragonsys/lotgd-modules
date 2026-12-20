@@ -1,6 +1,6 @@
 # Creature Weapon and Armour Drop
 
-`modules/creature_weapondrop.php` · **Category:** Forest · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/creature_weapondrop.php` · **Category:** Forest · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** creature_weapondrop_v1.0.0.zip from dragonprime-reborn.ca
 

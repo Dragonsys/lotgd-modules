@@ -45,5 +45,5 @@ Mount preference (`prefs-mounts`): `ac`, change to activity from owning this mou
   what the setting describes, but it differs from what 1.1.2 actually did.
 
 ## Original
-The unconverted module and its documentation: [`modules/activity.php`](../../modules/activity.php),
+The unconverted module and its documentation: [`classic-lotgd/activity.php`](../../classic-lotgd/activity.php),
 [`docs/modules/activity.md`](../../docs/modules/activity.md).

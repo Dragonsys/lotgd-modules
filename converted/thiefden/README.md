@@ -126,5 +126,5 @@ day) and, for gems and gold, extra player fights with a hard morning after.
 - With `drinks` off the "blotto" outcomes still apply their buff, but no drunkenness is recorded.
 
 ## Original
-The unconverted module and its documentation: [`modules/thiefden.php`](../../modules/thiefden.php),
+The unconverted module and its documentation: [`classic-lotgd/thiefden.php`](../../classic-lotgd/thiefden.php),
 [`docs/modules/thiefden.md`](../../docs/modules/thiefden.md).

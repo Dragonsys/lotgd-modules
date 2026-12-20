@@ -1,6 +1,6 @@
 # Bifrost Bridge
 
-`modules/bifrost.php` · **Category:** Valhalla · **Version:** 20070109 · **Author:** Sixf00t4, enhanced by enderwiggin and eth, Valhalla modification by Kalisiin
+`classic-lotgd/bifrost.php` · **Category:** Valhalla · **Version:** 20070109 · **Author:** Sixf00t4, enhanced by enderwiggin and eth, Valhalla modification by Kalisiin
 **Requires:** valhalla and alignment (not declared)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

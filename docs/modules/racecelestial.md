@@ -1,6 +1,6 @@
 # Race - Celestial
 
-`modules/racecelestial.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
+`classic-lotgd/racecelestial.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
 **Requires:** None (village needs `cities`)
 **Source:** Races__racecelestial0.zip from dragonprime-reborn.ca
 

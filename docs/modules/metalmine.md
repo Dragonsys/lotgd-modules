@@ -1,6 +1,6 @@
 # Metal Mine
 
-`modules/metalmine.php` · **Category:** Materials · **Version:** 5.32 · **Author:** DaveS and MaryAnn
+`classic-lotgd/metalmine.php` · **Category:** Materials · **Version:** 5.32 · **Author:** DaveS and MaryAnn
 **Requires:** None (optional: alignment, drinks, musicshop, lumberyard, quarry, jonescave, bearhof, allprefseditor, metalmine_raceminedeath)
 **Source:** metalmine00.zip from dragonprime-reborn.ca
 

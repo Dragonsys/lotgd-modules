@@ -1,6 +1,6 @@
 # Vault Guardian
 
-`modules/vaultguardian.php` · **Category:** Clan · **Version:** 1.2 · **Author:** Damien, modifications by CortalUX, fixed by Fieser-Kardinal
+`classic-lotgd/vaultguardian.php` · **Category:** Clan · **Version:** 1.2 · **Author:** Damien, modifications by CortalUX, fixed by Fieser-Kardinal
 **Requires:** clanvault 1.99
 **Source:** vaultguardian.zip from dragonprime-reborn.ca
 

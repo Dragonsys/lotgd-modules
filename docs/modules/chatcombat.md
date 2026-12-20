@@ -1,6 +1,6 @@
 # Chat Combat
 
-`modules/chatcombat.php` · **Category:** Village · **Version:** 1.0 · **Author:** Maynard Price, modeled after Fighting Zone Chatroom by Oliver Brendel
+`classic-lotgd/chatcombat.php` · **Category:** Village · **Version:** 1.0 · **Author:** Maynard Price, modeled after Fighting Zone Chatroom by Oliver Brendel
 **Requires:** None
 **Source:** chatcombat.zip from dragonprime-reborn.ca
 

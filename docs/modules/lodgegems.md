@@ -1,6 +1,6 @@
 # Lodge Gems
 
-`modules/lodgegems.php` · **Category:** Lodge · **Version:** 20060105 · **Author:** Sixf00t4
+`classic-lotgd/lodgegems.php` · **Category:** Lodge · **Version:** 20060105 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** lodgegems.zip from dragonprime-reborn.ca
 

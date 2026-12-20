@@ -1,6 +1,6 @@
 # Multichecker
 
-`modules/multichecker.php` · **Category:** Multichecker · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/multichecker.php` · **Category:** Multichecker · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** multichecker0.zip from dragonprime-reborn.ca
 

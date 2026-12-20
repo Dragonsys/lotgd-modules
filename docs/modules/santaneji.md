@@ -1,6 +1,6 @@
 # Santa Neji
 
-`modules/santaneji.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/santaneji.php` · **Category:** Holidays|Christmas · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (optionally uses alignment, stafflist, curse_seal, susanoo, sevenstar and a donation-hook Kyuubi module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

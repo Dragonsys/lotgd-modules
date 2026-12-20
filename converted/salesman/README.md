@@ -67,5 +67,5 @@ once a day and only to players who can pay.
 - `wayofthehero` and `globalhp` are not part of Resurrection; without them those two checks are simply off.
 
 ## Original
-The unconverted module and its documentation: [`modules/salesman.php`](../../modules/salesman.php),
+The unconverted module and its documentation: [`classic-lotgd/salesman.php`](../../classic-lotgd/salesman.php),
 [`docs/modules/salesman.md`](../../docs/modules/salesman.md).

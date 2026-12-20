@@ -65,5 +65,5 @@ day. The preference `seenmaster` follows the master flag when the player is in t
   Cities module is active, which Resurrection does not have, so it never appears here.
 
 ## Original
-The unconverted module and its documentation: [`modules/resbalance.php`](../../modules/resbalance.php),
+The unconverted module and its documentation: [`classic-lotgd/resbalance.php`](../../classic-lotgd/resbalance.php),
 [`docs/modules/resbalance.md`](../../docs/modules/resbalance.md).

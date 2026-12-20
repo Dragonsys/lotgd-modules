@@ -56,5 +56,5 @@ empty. `pp`: listings per page (40).
 - The preference must be a number above 0 to be listed (as in the original); text values are ignored.
 
 ## Original
-The unconverted module and its documentation: [`modules/addahof.php`](../../modules/addahof.php),
+The unconverted module and its documentation: [`classic-lotgd/addahof.php`](../../classic-lotgd/addahof.php),
 [`docs/modules/addahof.md`](../../docs/modules/addahof.md).

@@ -1,6 +1,6 @@
 # Artifact Quest
 
-`modules/artsearch.php` · **Category:** Quest · **Version:** 1.11 · **Author:** Lightbringer, debugged by DaveS
+`classic-lotgd/artsearch.php` · **Category:** Quest · **Version:** 1.11 · **Author:** Lightbringer, debugged by DaveS
 **Requires:** lament 1.1 (Lightbringer's shrine)
 **Source:** artsearch.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Toad Temple
 
-`modules/toadtemple.php` · **Category:** Village · **Version:** 1.0 · **Author:** Minato
+`classic-lotgd/toadtemple.php` · **Category:** Village · **Version:** 1.0 · **Author:** Minato
 **Requires:** None
 **Source:** toadtemple.rar from dragonprime-reborn.ca
 

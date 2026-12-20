@@ -39,5 +39,5 @@ default), and is written to the debug log. There are no choices and no daily lim
 - If `mingold` is set above `maxgold`, `e_rand()` swaps the bounds, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/lep.php`](../../modules/lep.php),
+The unconverted module and its documentation: [`classic-lotgd/lep.php`](../../classic-lotgd/lep.php),
 [`docs/modules/lep.md`](../../docs/modules/lep.md).

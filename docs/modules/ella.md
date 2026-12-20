@@ -1,6 +1,6 @@
 # Ella's Dance Studio
 
-`modules/ella.php` · **Category:** Village · **Version:** 1.01 · **Author:** Shannon Brown
+`classic-lotgd/ella.php` · **Category:** Village · **Version:** 1.01 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

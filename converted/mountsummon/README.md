@@ -44,5 +44,5 @@ None.
 - A suspended mount buff is replaced at the next new day by the game's fresh mount buff, as in 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/mountsummon.php`](../../modules/mountsummon.php),
+The unconverted module and its documentation: [`classic-lotgd/mountsummon.php`](../../classic-lotgd/mountsummon.php),
 [`docs/modules/mountsummon.md`](../../docs/modules/mountsummon.md).

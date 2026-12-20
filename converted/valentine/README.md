@@ -39,5 +39,5 @@ Preference: `valentine` (gift pending, 0; set to 1 after saying yes).
 - The yes and no choices are GET links, as the game's own random events use.
 
 ## Original
-The unconverted module and its documentation: [`modules/valentine.php`](../../modules/valentine.php),
+The unconverted module and its documentation: [`classic-lotgd/valentine.php`](../../classic-lotgd/valentine.php),
 [`docs/modules/valentine.md`](../../docs/modules/valentine.md).

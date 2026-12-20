@@ -1,6 +1,6 @@
 # Egg Hunt
 
-`modules/egghunt.php` · **Category:** Village · **Version:** 0.8 · **Author:** Catscradler
+`classic-lotgd/egghunt.php` · **Category:** Village · **Version:** 0.8 · **Author:** Catscradler
 **Requires:** None (optional: dag, darkhorse)
 **Source:** egghunt.zip from dragonprime-reborn.ca
 

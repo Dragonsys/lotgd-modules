@@ -1,6 +1,6 @@
 # Altar of Ramius
 
-`modules/ramiusaltar.php` · **Category:** Graveyard Specials · **Version:** 1.01 · **Author:** Enhas
+`classic-lotgd/ramiusaltar.php` · **Category:** Graveyard Specials · **Version:** 1.01 · **Author:** Enhas
 **Requires:** None (`specialtydarkarts` optional)
 **Source:** ramiusaltar.zip from dragonprime-reborn.ca
 

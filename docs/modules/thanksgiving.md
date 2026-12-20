@@ -1,6 +1,6 @@
 # Thanksgiving Special Treat in the village
 
-`modules/thanksgiving.php` · **Category:** Holidays|Thanksgiving · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/thanksgiving.php` · **Category:** Holidays|Thanksgiving · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** slayerguild 1.0 (Slayerguild by Sichae)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

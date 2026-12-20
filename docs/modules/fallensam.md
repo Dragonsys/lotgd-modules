@@ -1,6 +1,6 @@
 # Fallen Samurai
 
-`modules/fallensam.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/fallensam.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** fallensam.zip from dragonprime-reborn.ca
 

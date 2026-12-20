@@ -1,6 +1,6 @@
 # Vampire Lord
 
-`modules/vampirelord.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** genmac
+`classic-lotgd/vampirelord.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** genmac
 **Requires:** None
 **Source:** vampirelord.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Race - Demon
 
-`modules/racedemon.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jigain To'lerean
+`classic-lotgd/racedemon.php` · **Category:** Races · **Version:** 1.0 · **Author:** Jigain To'lerean
 **Requires:** None declared; in practice needs `alignment` (and `cities` for the village)
 **Source:** Races__DemonAngelRace.zip from dragonprime-reborn.ca
 

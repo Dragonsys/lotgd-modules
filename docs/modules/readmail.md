@@ -1,6 +1,6 @@
 # Delete read mails and mark as read
 
-`modules/readmail.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Oliver Brendel
+`classic-lotgd/readmail.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

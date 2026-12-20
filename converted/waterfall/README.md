@@ -43,5 +43,5 @@ fall ill and lose a forest fight). The extra maximum hitpoints are kept across d
   have `globalhp`, so the check is simply false; nothing breaks.
 
 ## Original
-The unconverted module and its documentation: [`modules/waterfall.php`](../../modules/waterfall.php),
+The unconverted module and its documentation: [`classic-lotgd/waterfall.php`](../../classic-lotgd/waterfall.php),
 [`docs/modules/waterfall.md`](../../docs/modules/waterfall.md).

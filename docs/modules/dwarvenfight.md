@@ -1,6 +1,6 @@
 # Dwarven Fight
 
-`modules/dwarvenfight.php` · **Category:** Forest Specials · **Version:** 1.11 · **Author:** Strider, converted by Chris Vorndran
+`classic-lotgd/dwarvenfight.php` · **Category:** Forest Specials · **Version:** 1.11 · **Author:** Strider, converted by Chris Vorndran
 **Requires:** None (uses the `bounty` table from the Dag Durnick module if bounties are on)
 **Source:** dwarvenfight.zip from dragonprime-reborn.ca
 

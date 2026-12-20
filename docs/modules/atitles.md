@@ -1,6 +1,6 @@
 # Alternate Titles
 
-`modules/atitles.php` · **Category:** General · **Version:** 0.3 · **Author:** Daniel Kalchev
+`classic-lotgd/atitles.php` · **Category:** General · **Version:** 0.3 · **Author:** Daniel Kalchev
 **Requires:** None declared; alignment-based titles need the `alignment` module
 **Source:** atitles0.zip from dragonprime-reborn.ca
 

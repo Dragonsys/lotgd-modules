@@ -1,6 +1,6 @@
 # The Dark Alley
 
-`modules/darkalley.php` · **Category:** Village · **Version:** 1.2 · **Author:** Spider
+`classic-lotgd/darkalley.php` · **Category:** Village · **Version:** 1.2 · **Author:** Spider
 **Requires:** None
 **Source:** darkalley.zip from dragonprime-reborn.ca
 

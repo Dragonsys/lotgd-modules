@@ -1,6 +1,6 @@
 # Jail Break
 
-`modules/jailbreak.php` · **Category:** Jail · **Version:** 2.0 · **Author:** Dager - snippets from sixf00t4 and DaveS, debugged by DaveS
+`classic-lotgd/jailbreak.php` · **Category:** Jail · **Version:** 2.0 · **Author:** Dager - snippets from sixf00t4 and DaveS, debugged by DaveS
 **Requires:** jail (The Jail by Sixf00t4, Niksolo, and Lonny)
 **Source:** jailbreak.zip from dragonprime-reborn.ca
 

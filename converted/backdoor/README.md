@@ -51,5 +51,5 @@ No preferences.
 - None known. The 15 scenes are chosen at random, so a test cannot force one; each was checked by substituting the roll.
 
 ## Original
-The unconverted module and its documentation: [`modules/backdoor.php`](../../modules/backdoor.php),
+The unconverted module and its documentation: [`classic-lotgd/backdoor.php`](../../classic-lotgd/backdoor.php),
 [`docs/modules/backdoor.md`](../../docs/modules/backdoor.md).

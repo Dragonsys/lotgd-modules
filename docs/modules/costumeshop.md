@@ -1,6 +1,6 @@
 # Costume Shop
 
-`modules/costumeshop.php` · **Category:** Village · **Version:** 1.4 · **Author:** Booger
+`classic-lotgd/costumeshop.php` · **Category:** Village · **Version:** 1.4 · **Author:** Booger
 **Requires:** None
 
 ## Summary

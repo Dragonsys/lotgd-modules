@@ -49,5 +49,5 @@ None.
 - The game may keep the list in its data cache (`charlisthomepage`), so a change shows once the cache is refreshed.
 
 ## Original
-The unconverted module and its documentation: [`modules/onlinelist.php`](../../modules/onlinelist.php),
+The unconverted module and its documentation: [`classic-lotgd/onlinelist.php`](../../classic-lotgd/onlinelist.php),
 [`docs/modules/onlinelist.md`](../../docs/modules/onlinelist.md).

@@ -1,6 +1,6 @@
 # Zeratul's Hideout
 
-`modules/zeratul.php` · **Category:** Village · **Version:** 1.2 · **Author:** Chris Vorndran
+`classic-lotgd/zeratul.php` · **Category:** Village · **Version:** 1.2 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** zeratul.zip from dragonprime-reborn.ca
 

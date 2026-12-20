@@ -1,6 +1,6 @@
 # New Day Info in Stats
 
-`modules/newdaystats.php` · **Category:** Stat Display · **Version:** 0.01 · **Author:** Derek0
+`classic-lotgd/newdaystats.php` · **Category:** Stat Display · **Version:** 0.01 · **Author:** Derek0
 **Requires:** None
 **Source:** newdaystats.zip from dragonprime-reborn.ca
 

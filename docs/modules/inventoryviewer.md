@@ -1,6 +1,6 @@
 # Inventory Viewer for Admins
 
-`modules/inventoryviewer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/inventoryviewer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None declared (needs the inventory module)
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

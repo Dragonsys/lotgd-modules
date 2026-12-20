@@ -81,6 +81,6 @@ gift and the note (worded as the card's text when the gift's name contains "card
 - No daily limit, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/pqgiftshop3.php`](../../modules/pqgiftshop3.php),
-[`modules/lib/pqgiftshop.php`](../../modules/lib/pqgiftshop.php),
+The unconverted module and its documentation: [`classic-lotgd/pqgiftshop3.php`](../../classic-lotgd/pqgiftshop3.php),
+[`classic-lotgd/lib/pqgiftshop.php`](../../classic-lotgd/lib/pqgiftshop.php),
 [`docs/modules/pqgiftshop3.md`](../../docs/modules/pqgiftshop3.md).

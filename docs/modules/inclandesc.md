@@ -1,6 +1,6 @@
 # Internal Clan Description
 
-`modules/inclandesc.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/inclandesc.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** inclandesc.zip from dragonprime-reborn.ca
 

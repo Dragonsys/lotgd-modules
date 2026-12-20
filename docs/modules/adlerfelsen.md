@@ -1,6 +1,6 @@
 # Der Adlerfelsen
 
-`modules/adlerfelsen.php` · **Category:** Forest · **Version:** 1.0 · **Author:** LordMontekar
+`classic-lotgd/adlerfelsen.php` · **Category:** Forest · **Version:** 1.0 · **Author:** LordMontekar
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

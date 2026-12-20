@@ -1,6 +1,6 @@
 # Guest Book
 
-`modules/guestbook.php` · **Category:** Account · **Version:** 0.0.1 · **Author:** Stephen Kise
+`classic-lotgd/guestbook.php` · **Category:** Account · **Version:** 0.0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

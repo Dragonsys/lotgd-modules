@@ -1,6 +1,6 @@
 # Add Images
 
-`modules/addimages.php` · **Category:** PQcomp · **Version:** 1.13 · **Author:** Lonny Luberts
+`classic-lotgd/addimages.php` · **Category:** PQcomp · **Version:** 1.13 · **Author:** Lonny Luberts
 **Requires:** None (uses the `drinks` module's `drunkeness` pref if present)
 **Source:** addimages98.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Jail
 
-`modules/jail.php` · **Category:** Jail · **Version:** 20061231 · **Author:** Sixf00t4, Niksolo, Lonny, and RPGee.com
+`classic-lotgd/jail.php` · **Category:** Jail · **Version:** 20061231 · **Author:** Sixf00t4, Niksolo, Lonny, and RPGee.com
 **Requires:** alignment 1.0
 **Source:** jail.zip from dragonprime-reborn.ca
 

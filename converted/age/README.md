@@ -37,5 +37,5 @@ Adds "Age" under Vital Info in the character stats: the core `age` field (days p
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/age.php`](../../modules/age.php),
+The unconverted module and its documentation: [`classic-lotgd/age.php`](../../classic-lotgd/age.php),
 [`docs/modules/age.md`](../../docs/modules/age.md).

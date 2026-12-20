@@ -1,6 +1,6 @@
 # Multi Slots
 
-`modules/slots.php` · **Category:** RPGSL · **Version:** 1.25 · **Author:** RPGSL & Lonny Luberts & Sixfoot
+`classic-lotgd/slots.php` · **Category:** RPGSL · **Version:** 1.25 · **Author:** RPGSL & Lonny Luberts & Sixfoot
 **Requires:** pqcasino 1.02 (Lonny Luberts)
 **Source:** slots.zip from dragonprime-reborn.ca
 

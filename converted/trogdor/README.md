@@ -50,5 +50,5 @@ None.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/trogdor.php`](../../modules/trogdor.php),
+The unconverted module and its documentation: [`classic-lotgd/trogdor.php`](../../classic-lotgd/trogdor.php),
 [`docs/modules/trogdor.md`](../../docs/modules/trogdor.md).

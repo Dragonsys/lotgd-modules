@@ -41,5 +41,5 @@ None known. As in the original, the tea can heal slightly above maximum hitpoint
 while the tea is pending (going back to the forest then shows the hut again).
 
 ## Original
-The unconverted module and its documentation: [`modules/smallhut.php`](../../modules/smallhut.php),
+The unconverted module and its documentation: [`classic-lotgd/smallhut.php`](../../classic-lotgd/smallhut.php),
 [`docs/modules/smallhut.md`](../../docs/modules/smallhut.md).

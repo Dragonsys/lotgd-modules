@@ -1,6 +1,6 @@
 # Who's Here
 
-`modules/whoshere.php` · **Category:** PQcomp · **Version:** 1.79 · **Author:** Lonny Luberts, updated by sixf00t4
+`classic-lotgd/whoshere.php` · **Category:** PQcomp · **Version:** 1.79 · **Author:** Lonny Luberts, updated by sixf00t4
 **Requires:** None
 **Source:** whoshere98.zip from dragonprime-reborn.ca
 

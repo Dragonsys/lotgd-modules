@@ -1,6 +1,6 @@
 # Reset Saver - 98%==Character Restorer
 
-`modules/circulum_presave.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Eric Stevens for Character Restorer, Oliver Brendel for little adaptions
+`classic-lotgd/circulum_presave.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Eric Stevens for Character Restorer, Oliver Brendel for little adaptions
 **Requires:** None (works with circulum)
 **Source:** circulum.zip from dragonprime-reborn.ca
 

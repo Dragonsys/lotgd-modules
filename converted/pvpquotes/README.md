@@ -42,5 +42,5 @@ Player preferences:
   and lose; the quote shows on the defeat page.
 
 ## Original
-The unconverted module and its documentation: [`modules/pvpquotes.php`](../../modules/pvpquotes.php),
+The unconverted module and its documentation: [`classic-lotgd/pvpquotes.php`](../../classic-lotgd/pvpquotes.php),
 [`docs/modules/pvpquotes.md`](../../docs/modules/pvpquotes.md).

@@ -1,6 +1,6 @@
 # Aris Stones HoF
 
-`modules/stones_hof.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Excalibur converted by Dragon89
+`classic-lotgd/stones_hof.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Excalibur converted by Dragon89
 **Requires:** None (reads the `stones` table of the Aris Stones module)
 **Source:** stones.zip from dragonprime-reborn.ca
 

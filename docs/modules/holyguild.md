@@ -1,6 +1,6 @@
 # Holy Redeemer's Guild
 
-`modules/holyguild.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/holyguild.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** holyguild.zip from dragonprime-reborn.ca
 

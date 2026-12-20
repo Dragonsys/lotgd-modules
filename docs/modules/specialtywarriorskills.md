@@ -1,6 +1,6 @@
 # Specialty - Warrior Skills
 
-`modules/specialtywarriorskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Daniel Cannon, DaveS Modifications
+`classic-lotgd/specialtywarriorskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Daniel Cannon, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

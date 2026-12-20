@@ -1,6 +1,6 @@
 # Dragon Eggs Jail
 
-`modules/djail.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** Sixf00t4, Lonny, RPGee. DaveS Re-write
+`classic-lotgd/djail.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** Sixf00t4, Lonny, RPGee. DaveS Re-write
 **Requires:** dragoneggs 1.0 (also uses the `dragoneggpoints` module's points; works alongside `jail` and `sheldon` if active)
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Title Change
 
-`modules/titlechange.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** JT Traub
+`classic-lotgd/titlechange.php` · **Category:** Lodge · **Version:** 1.1 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

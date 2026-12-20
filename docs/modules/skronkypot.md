@@ -1,6 +1,6 @@
 # Skronky Pot
 
-`modules/skronkypot.php` · **Category:** Village · **Version:** 0.1 · **Author:** Dan Hall
+`classic-lotgd/skronkypot.php` · **Category:** Village · **Version:** 0.1 · **Author:** Dan Hall
 **Requires:** None
 **Source:** skronkypot0.zip from dragonprime-reborn.ca
 

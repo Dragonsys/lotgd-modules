@@ -1,6 +1,6 @@
 # Estate Breakin
 
-`modules/estbreak.php` · **Category:** House System · **Version:** 1.2 · **Author:** Chris Vorndran
+`classic-lotgd/estbreak.php` · **Category:** House System · **Version:** 1.2 · **Author:** Chris Vorndran
 **Requires:** house 1.75
 **Source:** house.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Inn Backdoor
 
-`modules/backdoor.php` · **Category:** Inn · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/backdoor.php` · **Category:** Inn · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** backdoor_v1x.zip from dragonprime-reborn.ca
 

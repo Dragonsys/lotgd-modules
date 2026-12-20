@@ -41,5 +41,5 @@ No player preferences.
   original).
 
 ## Original
-The unconverted module and its documentation: [`modules/findlp.php`](../../modules/findlp.php),
+The unconverted module and its documentation: [`classic-lotgd/findlp.php`](../../classic-lotgd/findlp.php),
 [`docs/modules/findlp.md`](../../docs/modules/findlp.md).

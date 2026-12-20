@@ -1,6 +1,6 @@
 # news
 
-`modules/news.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr
+`classic-lotgd/news.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (Der kleine Angler.rar)
 

@@ -1,6 +1,6 @@
 # City Prerequisites
 
-`modules/city_prerequisites.php` · **Category:** Cities · **Version:** 1.0.0 · **Author:** MarcTheSlayer, based on Iori's 'mountprereq'
+`classic-lotgd/city_prerequisites.php` · **Category:** Cities · **Version:** 1.0.0 · **Author:** MarcTheSlayer, based on Iori's 'mountprereq'
 **Requires:** city_creator 1.0.1
 **Source:** Cities__city_creator_v1.0.1beta.zip from dragonprime-reborn.ca
 

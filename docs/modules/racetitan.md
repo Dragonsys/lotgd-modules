@@ -1,6 +1,6 @@
 # Race - Titan (city)
 
-`modules/racetitan.php` · **Category:** Races · **Version:** 1.31 · **Author:** T. J. Brumfield - Enderandrew
+`classic-lotgd/racetitan.php` · **Category:** Races · **Version:** 1.31 · **Author:** T. J. Brumfield - Enderandrew
 **Requires:** alignment 1.71
 **Source:** Races__racetitan.zip from dragonprime-reborn.ca
 

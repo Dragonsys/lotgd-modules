@@ -1,6 +1,6 @@
 # Healer Discount
 
-`modules/healerdiscount.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Billie Kennedy
+`classic-lotgd/healerdiscount.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** healerdiscount.zip from dragonprime-reborn.ca
 

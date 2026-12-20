@@ -1,6 +1,6 @@
 # Halloween Ghosts by Yvo (timelocked)
 
-`modules/halloweenghosts.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Jean Yvo (Pics) & Gyururu (Text) & Oliver Brendel (Dumb face)
+`classic-lotgd/halloweenghosts.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Jean Yvo (Pics) & Gyururu (Text) & Oliver Brendel (Dumb face)
 **Requires:** datemanager 1.0
 **Source:** NB-Core/modules (holidays)
 

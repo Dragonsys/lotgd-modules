@@ -30,5 +30,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/showfavors.php`](../../modules/showfavors.php),
+The unconverted module and its documentation: [`classic-lotgd/showfavors.php`](../../classic-lotgd/showfavors.php),
 [`docs/modules/showfavors.md`](../../docs/modules/showfavors.md).

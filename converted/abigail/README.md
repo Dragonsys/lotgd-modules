@@ -62,5 +62,5 @@ It requires the `lovers` module (a Resurrection bundled module), which supplies 
   Resurrection's bundled modules do.
 
 ## Original
-The unconverted module and its documentation: [`modules/abigail.php`](../../modules/abigail.php),
+The unconverted module and its documentation: [`classic-lotgd/abigail.php`](../../classic-lotgd/abigail.php),
 [`docs/modules/abigail.md`](../../docs/modules/abigail.md).

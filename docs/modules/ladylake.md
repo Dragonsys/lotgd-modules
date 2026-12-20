@@ -1,6 +1,6 @@
 # LadyLake
 
-`modules/ladylake.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Excalibur & Strider of OGSI / Legendgard
+`classic-lotgd/ladylake.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Excalibur & Strider of OGSI / Legendgard
 **Requires:** None
 **Source:** ladylake.zip from dragonprime-reborn.ca
 

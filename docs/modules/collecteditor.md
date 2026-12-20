@@ -1,6 +1,6 @@
 # Collectibles Editor
 
-`modules/collecteditor.php` · **Category:** Collectibles · **Version:** 1.1 · **Author:** Dorian and eph
+`classic-lotgd/collecteditor.php` · **Category:** Collectibles · **Version:** 1.1 · **Author:** Dorian and eph
 **Requires:** None (used by collectshop and collecthof)
 **Source:** collectibles.zip from dragonprime-reborn.ca
 

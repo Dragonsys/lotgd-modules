@@ -58,5 +58,5 @@ No player preferences.
 - The weapon/armour destruction is permanent and harsh for a random event (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/elessasfall.php`](../../modules/elessasfall.php),
+The unconverted module and its documentation: [`classic-lotgd/elessasfall.php`](../../classic-lotgd/elessasfall.php),
 [`docs/modules/elessasfall.md`](../../docs/modules/elessasfall.md).

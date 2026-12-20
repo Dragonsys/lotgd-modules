@@ -1,6 +1,6 @@
 # PQ Gift Shop 3
 
-`modules/pqgiftshop3.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
+`classic-lotgd/pqgiftshop3.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (pqgiftshop98.zip)
 

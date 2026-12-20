@@ -1,6 +1,6 @@
 # Marktfrau Petra
 
-`modules/MarktfrauPetra.php` · **Category:** NPCs · **Version:** 1.0 · **Author:** Simon A. Scherr, inspired by Lonny Luberts's Violet NPC
+`classic-lotgd/MarktfrauPetra.php` · **Category:** NPCs · **Version:** 1.0 · **Author:** Simon A. Scherr, inspired by Lonny Luberts's Violet NPC
 **Requires:** None (reads data from `lonnycastle`, `jobs`, `weather`, `whoshere` if present)
 **Source:** Marktfraupetra.rar from dragonprime-reborn.ca
 

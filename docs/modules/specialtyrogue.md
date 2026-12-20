@@ -1,6 +1,6 @@
 # Specialty - Rogue
 
-`modules/specialtyrogue.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Miskatonic
+`classic-lotgd/specialtyrogue.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Miskatonic
 **Requires:** None (optional book in `lonnycastle`'s library)
 **Source:** specialtyrogue.zip (download id 16) from dragonprime-reborn.ca
 

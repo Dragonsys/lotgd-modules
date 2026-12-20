@@ -46,5 +46,5 @@ No player preferences.
   again and again. The loss can never take maximum hitpoints below 10 × level, so the unsigned column is never at risk.
 
 ## Original
-The unconverted module and its documentation: [`modules/kids.php`](../../modules/kids.php),
+The unconverted module and its documentation: [`classic-lotgd/kids.php`](../../classic-lotgd/kids.php),
 [`docs/modules/kids.md`](../../docs/modules/kids.md).

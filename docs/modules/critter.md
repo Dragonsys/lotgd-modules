@@ -1,6 +1,6 @@
 # Critter
 
-`modules/critter.php` · **Category:** Forest Specials · **Version:** 0.3 · **Author:** Rowne-Wuff Mastaile
+`classic-lotgd/critter.php` · **Category:** Forest Specials · **Version:** 0.3 · **Author:** Rowne-Wuff Mastaile
 **Requires:** None
 **Source:** critter-098.zip from dragonprime-reborn.ca
 

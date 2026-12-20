@@ -1,6 +1,6 @@
 # Town Donation
 
-`modules/towndonate.php` · **Category:** General · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/towndonate.php` · **Category:** General · **Version:** 3.0 · **Author:** DaveS
 **Requires:** townfinance 2.0, taxation 1.0 (both by Sneakabout)
 **Source:** towndonate.zip from dragonprime-reborn.ca
 

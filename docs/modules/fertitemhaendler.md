@@ -1,6 +1,6 @@
 # PdV - Spezialhändler, Fertigkeitenitems
 
-`modules/fertitemhaendler.php` · **Category:** Der Platz der Voelker · **Version:** 0.1 · **Author:** Michael Jandke
+`classic-lotgd/fertitemhaendler.php` · **Category:** Der Platz der Voelker · **Version:** 0.1 · **Author:** Michael Jandke
 **Requires:** wettkampf 1.0, fertigkeiten 1.0
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

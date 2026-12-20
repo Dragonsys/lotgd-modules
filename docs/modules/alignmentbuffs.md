@@ -1,6 +1,6 @@
 # Alignment Buffs
 
-`modules/alignmentbuffs.php` · **Category:** General · **Version:** 1.0 · **Author:** SexyCook
+`classic-lotgd/alignmentbuffs.php` · **Category:** General · **Version:** 1.0 · **Author:** SexyCook
 **Requires:** alignment (Alignment Core)
 **Source:** alignmentbuffs.zip from dragonprime-reborn.ca
 

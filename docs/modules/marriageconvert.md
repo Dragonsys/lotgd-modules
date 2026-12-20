@@ -1,6 +1,6 @@
 # MarriageConvert
 
-`modules/marriageconvert.php` · **Category:** Marriage · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/marriageconvert.php` · **Category:** Marriage · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** marriage 1.0 (the "overhauled by Oliver Brendel" version)
 **Source:** marriage0.zip from dragonprime-reborn.ca
 

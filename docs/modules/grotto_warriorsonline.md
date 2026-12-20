@@ -1,6 +1,6 @@
 # Grotto Warriors Online
 
-`modules/grotto_warriorsonline.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer
+`classic-lotgd/grotto_warriorsonline.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** grotto_warriorsonline_v0.0.4.zip from dragonprime-reborn.ca
 

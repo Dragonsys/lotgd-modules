@@ -1,6 +1,6 @@
 # Specialty - Genjutsu
 
-`modules/specialtyGenjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Mystical Powers by Eric Stevens
+`classic-lotgd/specialtyGenjutsu.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Ann, based on Mystical Powers by Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

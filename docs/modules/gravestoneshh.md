@@ -1,6 +1,6 @@
 # GraveStones - Haunted House
 
-`modules/gravestoneshh.php` · **Category:** Shades · **Version:** 1.0 · **Author:** ShadowRaven - Edited by KainStrider
+`classic-lotgd/gravestoneshh.php` · **Category:** Shades · **Version:** 1.0 · **Author:** ShadowRaven - Edited by KainStrider
 **Requires:** None declared (links back to the `hauntedhouse` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

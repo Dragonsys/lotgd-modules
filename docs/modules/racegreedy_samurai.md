@@ -1,6 +1,6 @@
 # Race - Greedy Samurai
 
-`modules/racegreedy_samurai.php` · **Category:** RPGSL · **Version:** 1.0 · **Author:** RPGSL
+`classic-lotgd/racegreedy_samurai.php` · **Category:** RPGSL · **Version:** 1.0 · **Author:** RPGSL
 **Requires:** None (lives in the `racehuman` village if that is active)
 **Source:** Races__racegreedy_samurai.zip from dragonprime-reborn.ca
 

@@ -72,5 +72,5 @@ forest floor instead. The bank shows the player's current bonus rate.
 - `footer-bank` shows the rate on the bank's main page only (`op` empty), as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/interest.php`](../../modules/interest.php),
+The unconverted module and its documentation: [`classic-lotgd/interest.php`](../../classic-lotgd/interest.php),
 [`docs/modules/interest.md`](../../docs/modules/interest.md).

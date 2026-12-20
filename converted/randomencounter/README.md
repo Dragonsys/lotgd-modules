@@ -62,5 +62,5 @@ Added in the conversion (the original had none); the default keeps the original'
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/randomencounter.php`](../../modules/randomencounter.php),
+The unconverted module and its documentation: [`classic-lotgd/randomencounter.php`](../../classic-lotgd/randomencounter.php),
 [`docs/modules/randomencounter.md`](../../docs/modules/randomencounter.md).

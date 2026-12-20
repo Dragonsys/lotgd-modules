@@ -48,5 +48,5 @@ two gems from a skull's eye sockets, or nothing.
 - As in the original, gold found here is given to a dead player, who keeps it.
 
 ## Original
-The unconverted module and its documentation: [`modules/graveofdragons.php`](../../modules/graveofdragons.php),
+The unconverted module and its documentation: [`classic-lotgd/graveofdragons.php`](../../classic-lotgd/graveofdragons.php),
 [`docs/modules/graveofdragons.md`](../../docs/modules/graveofdragons.md).

@@ -47,5 +47,5 @@ outside the allowed range is left off the PvP list, and a line names the ones sl
 - The notice only names players who sleep in the attacker's own town.
 
 ## Original
-The unconverted module and its documentation: [`modules/pvpbalance.php`](../../modules/pvpbalance.php),
+The unconverted module and its documentation: [`classic-lotgd/pvpbalance.php`](../../classic-lotgd/pvpbalance.php),
 [`docs/modules/pvpbalance.md`](../../docs/modules/pvpbalance.md).

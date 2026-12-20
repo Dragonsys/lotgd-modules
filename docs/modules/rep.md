@@ -1,6 +1,6 @@
 # Reputacja
 
-`modules/rep.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/rep.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None
 **Source:** lotgd-archivist/smok (modules)
 

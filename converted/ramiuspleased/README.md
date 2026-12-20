@@ -74,6 +74,6 @@ same favour a second time, and the extra favour is taken back at the next new da
   expired"); pressing the button of the page that opens again works.
 
 ## Original
-The unconverted module and its documentation: [`modules/ramiuspleased.php`](../../modules/ramiuspleased.php),
-its support folder [`modules/ramiuspleased/`](../../modules/ramiuspleased/),
+The unconverted module and its documentation: [`classic-lotgd/ramiuspleased.php`](../../classic-lotgd/ramiuspleased.php),
+its support folder [`classic-lotgd/ramiuspleased/`](../../classic-lotgd/ramiuspleased/),
 [`docs/modules/ramiuspleased.md`](../../docs/modules/ramiuspleased.md).

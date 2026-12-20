@@ -1,6 +1,6 @@
 # Christmas Stocking
 
-`modules/stocking.php` · **Category:** Inn · **Version:** 1.3 · **Author:** Talisman and Robert
+`classic-lotgd/stocking.php` · **Category:** Inn · **Version:** 1.3 · **Author:** Talisman and Robert
 **Requires:** None
 
 ## Summary

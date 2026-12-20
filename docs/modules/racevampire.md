@@ -1,6 +1,6 @@
 # Race - Vampire
 
-`modules/racevampire.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos, based on Eric Stevens's racevampire
+`classic-lotgd/racevampire.php` · **Category:** Races · **Version:** 1.2 · **Author:** Thanatos, based on Eric Stevens's racevampire
 **Requires:** None (`cities` optional)
 **Source:** Races__RacePack.zip from dragonprime-reborn.ca
 

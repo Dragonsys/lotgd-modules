@@ -64,5 +64,5 @@ already in high spirits is turned away with a kind word, and a second visit on t
   checked by setting the player's spirits first.
 
 ## Original
-The unconverted module and its documentation: [`modules/lowspirits.php`](../../modules/lowspirits.php),
+The unconverted module and its documentation: [`classic-lotgd/lowspirits.php`](../../classic-lotgd/lowspirits.php),
 [`docs/modules/lowspirits.md`](../../docs/modules/lowspirits.md).

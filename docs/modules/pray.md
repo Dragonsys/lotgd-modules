@@ -1,6 +1,6 @@
 # Praying to Ramius
 
-`modules/pray.php` · **Category:** Graveyard Specials · **Version:** 0.1 · **Author:** Steve McCorry, cleaned by Chris Vorndran
+`classic-lotgd/pray.php` · **Category:** Graveyard Specials · **Version:** 0.1 · **Author:** Steve McCorry, cleaned by Chris Vorndran
 **Requires:** None
 **Source:** pray.zip from dragonprime-reborn.ca
 

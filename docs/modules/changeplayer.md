@@ -1,6 +1,6 @@
 # Change Player
 
-`modules/changeplayer.php` · **Category:** General · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/changeplayer.php` · **Category:** General · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** changeplayer.zip from dragonprime-reborn.ca
 

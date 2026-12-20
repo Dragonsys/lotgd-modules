@@ -1,6 +1,6 @@
 # Pumpkin Carving - Haunted Castle
 
-`modules/pumpkinhouse.php` · **Category:** Haunted House · **Version:** 1.0 · **Author:** Red Yates, edits by KainStrider for Haunted House
+`classic-lotgd/pumpkinhouse.php` · **Category:** Haunted House · **Version:** 1.0 · **Author:** Red Yates, edits by KainStrider for Haunted House
 **Requires:** None declared (reached from the hauntedhouse module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

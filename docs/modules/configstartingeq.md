@@ -1,6 +1,6 @@
 # Configure Starting Equipment
 
-`modules/configstartingeq.php` · **Category:** General · **Version:** 1.0 · **Author:** Torne
+`classic-lotgd/configstartingeq.php` · **Category:** General · **Version:** 1.0 · **Author:** Torne
 **Requires:** None
 **Source:** configstartingeq.zip from dragonprime-reborn.ca
 

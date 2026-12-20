@@ -1,6 +1,6 @@
 # Homepagenotifier
 
-`modules/homepagenotifier.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/homepagenotifier.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** homepagenotifier0.zip from dragonprime-reborn.ca
 

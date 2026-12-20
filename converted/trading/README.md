@@ -93,6 +93,6 @@ Robbers", can take goods, gold or gems. Dragon kills empty the pack.
 - The goods list and prices are fixed in the module's code (`trading_goods()`); changing them means editing the file.
 
 ## Original
-The unconverted module and its documentation: [`modules/trading.php`](../../modules/trading.php),
-[`modules/lib/trading.php`](../../modules/lib/trading.php), [`modules/lib/trading_event.php`](../../modules/lib/trading_event.php),
+The unconverted module and its documentation: [`classic-lotgd/trading.php`](../../classic-lotgd/trading.php),
+[`classic-lotgd/lib/trading.php`](../../classic-lotgd/lib/trading.php), [`classic-lotgd/lib/trading_event.php`](../../classic-lotgd/lib/trading_event.php),
 [`docs/modules/trading.md`](../../docs/modules/trading.md).

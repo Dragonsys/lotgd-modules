@@ -1,6 +1,6 @@
 # Forest Banking Vulture
 
-`modules/forestbankvulture.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Catscradler
+`classic-lotgd/forestbankvulture.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Catscradler
 **Requires:** None
 **Source:** forestbankvulture.zip from dragonprime-reborn.ca
 

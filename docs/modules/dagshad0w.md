@@ -1,6 +1,6 @@
 # Shad0w Quest
 
-`modules/dagshad0w.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Peter Corcoran
+`classic-lotgd/dagshad0w.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Peter Corcoran
 **Requires:** dagquests 1.1 (by Sneakabout)
 **Source:** dagshad0w.zip from dragonprime-reborn.ca
 

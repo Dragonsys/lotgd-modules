@@ -1,6 +1,6 @@
 # Deedee's Rich Ogre
 
-`modules/richogre.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Deedee - Built with Module Builder by Lonny Luberts
+`classic-lotgd/richogre.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Deedee - Built with Module Builder by Lonny Luberts
 **Requires:** None
 **Source:** SEDD_RichOgre.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Server Maintenance Suspension
 
-`modules/serversuspend.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/serversuspend.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

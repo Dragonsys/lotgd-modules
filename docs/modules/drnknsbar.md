@@ -1,6 +1,6 @@
 # Drunkness Bar
 
-`modules/drnknsbar.php` · **Category:** Stat Display · **Version:** 1.1 · **Author:** Death Dragon, bug fixed by MarcTheSlayer
+`classic-lotgd/drnknsbar.php` · **Category:** Stat Display · **Version:** 1.1 · **Author:** Death Dragon, bug fixed by MarcTheSlayer
 **Requires:** drinks 1.1 (core module)
 **Source:** drnknsbar.zip from dragonprime-reborn.ca
 

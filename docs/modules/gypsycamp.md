@@ -1,6 +1,6 @@
 # Gypsy Camp
 
-`modules/gypsycamp.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
+`classic-lotgd/gypsycamp.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Robert
 **Requires:** None
 **Source:** gypsycamp.zip from dragonprime-reborn.ca
 

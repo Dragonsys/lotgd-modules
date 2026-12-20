@@ -1,6 +1,6 @@
 # Huts
 
-`modules/huts.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
+`classic-lotgd/huts.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
 **Requires:** None declared (needs lonnycastle; refers to trading, voodoopriestess, pqgiftshop)
 **Source:** huts98.zip from dragonprime-reborn.ca
 

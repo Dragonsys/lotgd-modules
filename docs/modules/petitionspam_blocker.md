@@ -1,6 +1,6 @@
 # Spam blocker - petition.php
 
-`modules/petitionspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/petitionspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Tournaments
 
-`modules/tournaments.php` · **Category:** General · **Version:** 1.1 · **Author:** Seeker
+`classic-lotgd/tournaments.php` · **Category:** General · **Version:** 1.1 · **Author:** Seeker
 **Requires:** None
 **Source:** tournaments.zip from dragonprime-reborn.ca
 

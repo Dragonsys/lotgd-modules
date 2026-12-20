@@ -1,6 +1,6 @@
 # Enhanced Keyboard Navigation
 
-`modules/enhancedkeyboardnav.php` · **Category:** Navigation · **Version:** 0.6 · **Author:** IonSprite
+`classic-lotgd/enhancedkeyboardnav.php` · **Category:** Navigation · **Version:** 0.6 · **Author:** IonSprite
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (own_modules)
 

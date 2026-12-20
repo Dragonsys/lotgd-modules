@@ -54,5 +54,5 @@ Readme: `gemtrader/gemtrader.txt`.
   links like the bundled events'.
 
 ## Original
-The unconverted module and its documentation: [`modules/gemtrader.php`](../../modules/gemtrader.php),
-[`modules/gemtrader/`](../../modules/gemtrader/), [`docs/modules/gemtrader.md`](../../docs/modules/gemtrader.md).
+The unconverted module and its documentation: [`classic-lotgd/gemtrader.php`](../../classic-lotgd/gemtrader.php),
+[`classic-lotgd/gemtrader/`](../../classic-lotgd/gemtrader/), [`docs/modules/gemtrader.md`](../../docs/modules/gemtrader.md).

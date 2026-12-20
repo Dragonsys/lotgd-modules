@@ -59,5 +59,5 @@ The smoke buff ends at the end of the next fight of any kind (a training or PvP 
 it. The escape needs `thieves`, which is not part of this conversion batch.
 
 ## Original
-The unconverted module and its documentation: [`modules/smokescreen.php`](../../modules/smokescreen.php),
+The unconverted module and its documentation: [`classic-lotgd/smokescreen.php`](../../classic-lotgd/smokescreen.php),
 [`docs/modules/smokescreen.md`](../../docs/modules/smokescreen.md).

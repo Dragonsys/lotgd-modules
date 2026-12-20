@@ -1,6 +1,6 @@
 # Holiday - Talk like Naruto
 
-`modules/holiday_naruto.php` · **Category:** Holidays|Holiday Texts · **Version:** 1.0 · **Author:** Based on work by JT Traub, edited by Oliver Brendel
+`classic-lotgd/holiday_naruto.php` · **Category:** Holidays|Holiday Texts · **Version:** 1.0 · **Author:** Based on work by JT Traub, edited by Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

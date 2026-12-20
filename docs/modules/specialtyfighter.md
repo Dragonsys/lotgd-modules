@@ -1,6 +1,6 @@
 # Specialty - Fighter
 
-`modules/specialtyfighter.php` · **Category:** Specialties · **Version:** 1.11 · **Author:** Enderandrew
+`classic-lotgd/specialtyfighter.php` · **Category:** Specialties · **Version:** 1.11 · **Author:** Enderandrew
 **Requires:** None (optional tie-in with lonnycastle)
 **Source:** Specialties__specialtyfighter.zip from dragonprime-reborn.ca
 

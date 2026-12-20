@@ -81,5 +81,5 @@ One more setting, `secret`, is made at install and is not shown: the server's ke
 - The exam's pages are open to every player; only the links are hidden when the exam is closed or won.
 
 ## Original
-The unconverted module and its documentation: [`modules/quizgame1.php`](../../modules/quizgame1.php),
-[`modules/quizgame1/quizgame1.php`](../../modules/quizgame1/quizgame1.php), [`docs/modules/quizgame1.md`](../../docs/modules/quizgame1.md).
+The unconverted module and its documentation: [`classic-lotgd/quizgame1.php`](../../classic-lotgd/quizgame1.php),
+[`classic-lotgd/quizgame1/quizgame1.php`](../../classic-lotgd/quizgame1/quizgame1.php), [`docs/modules/quizgame1.md`](../../docs/modules/quizgame1.md).

@@ -1,6 +1,6 @@
 # Integra the Tailor
 
-`modules/integra.php` · **Category:** Village · **Version:** 0.1 · **Author:** Chris Vorndran
+`classic-lotgd/integra.php` · **Category:** Village · **Version:** 0.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** integra.zip from dragonprime-reborn.ca
 

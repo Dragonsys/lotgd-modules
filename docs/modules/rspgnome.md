@@ -1,6 +1,6 @@
 # The RSP gnome
 
-`modules/rspgnome.php` · **Category:** Forest Specials · **Version:** 0.9 · **Author:** Markus Wienhoefer
+`classic-lotgd/rspgnome.php` · **Category:** Forest Specials · **Version:** 0.9 · **Author:** Markus Wienhoefer
 **Requires:** None
 
 ## Summary

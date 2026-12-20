@@ -1,6 +1,6 @@
 # Letter opener
 
-`modules/letteropener.php` · **Category:** Administrative · **Version:** 20070112 · **Author:** Sixf00t4
+`classic-lotgd/letteropener.php` · **Category:** Administrative · **Version:** 20070112 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** letteropener.zip from dragonprime-reborn.ca
 

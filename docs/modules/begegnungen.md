@@ -1,6 +1,6 @@
 # PdV - Begegnungen
 
-`modules/begegnungen.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/begegnungen.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** wettkampf 1.0
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

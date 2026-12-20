@@ -1,6 +1,6 @@
 # Specialty - Blood Magus
 
-`modules/specialtybloodmagus.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington
+`classic-lotgd/specialtybloodmagus.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington
 **Requires:** None
 **Source:** Specialties__specialtybloodmagus.zip from dragonprime-reborn.ca
 

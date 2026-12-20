@@ -1,6 +1,6 @@
 # Pilze, Kräuter und Beeren
 
-`modules/pilze.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
+`classic-lotgd/pilze.php` · **Category:** Fertigkeiten - Wald · **Version:** 1.0 · **Author:** Michael Jandke
 **Requires:** fertigkeiten 1.0 (the Küchenhaus part also needs wettkampf / Platz der Voelker)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

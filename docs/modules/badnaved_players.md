@@ -1,6 +1,6 @@
 # Badnaved Players
 
-`modules/badnaved_players.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/badnaved_players.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** badnaved_players_v0.0.2.zip from dragonprime-reborn.ca
 

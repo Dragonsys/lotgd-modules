@@ -1,6 +1,6 @@
 # PdV - Apfelschuss
 
-`modules/pdvapfelschuss.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/pdvapfelschuss.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** wettkampf (Platz der Voelker); uses lib/fert.php from the Fertigkeiten system
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

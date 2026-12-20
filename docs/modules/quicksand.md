@@ -1,6 +1,6 @@
 # Quicksand
 
-`modules/quicksand.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Shannon Brown
+`classic-lotgd/quicksand.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** quicksand.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Clan Pyramid
 
-`modules/clanpyramid.php` · **Category:** Clan · **Version:** 1.3.2 · **Author:** Kalazaar, based on an idea by STANG
+`classic-lotgd/clanpyramid.php` · **Category:** Clan · **Version:** 1.3.2 · **Author:** Kalazaar, based on an idea by STANG
 **Requires:** None (optional: clanwarvault, clanhof)
 **Source:** Clans__clanpyramid.zip from dragonprime-reborn.ca
 

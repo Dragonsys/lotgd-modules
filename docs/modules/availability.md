@@ -1,6 +1,6 @@
 # EquipmentAvailability
 
-`modules/availability.php` · **Category:** Equipment Modifications · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/availability.php` · **Category:** Equipment Modifications · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

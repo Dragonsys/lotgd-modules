@@ -1,6 +1,6 @@
 # Curse Seals
 
-`modules/curse_seal.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/curse_seal.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** vampirelord 1.1 (Mike Counts / XChrisX conversion)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

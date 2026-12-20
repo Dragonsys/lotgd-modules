@@ -48,5 +48,5 @@ Mount settings, on a "Mount Rarity" tab of each mount in the mount editor:
 - The roll runs with the daily maintenance (`newday-runonce`, from `cron.php` or the web cron).
 
 ## Original
-The unconverted module and its documentation: [`modules/mountrarity.php`](../../modules/mountrarity.php),
+The unconverted module and its documentation: [`classic-lotgd/mountrarity.php`](../../classic-lotgd/mountrarity.php),
 [`docs/modules/mountrarity.md`](../../docs/modules/mountrarity.md).

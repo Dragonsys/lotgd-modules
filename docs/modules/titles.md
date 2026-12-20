@@ -1,6 +1,6 @@
 # Tytuly
 
-`modules/titles.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/titles.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None
 **Source:** lotgd-archivist/smok (modules)
 

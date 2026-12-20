@@ -1,6 +1,6 @@
 # Extra Pets
 
-`modules/extrapets.php` · **Category:** Pets · **Version:** 1.2 · **Author:** Eth
+`classic-lotgd/extrapets.php` · **Category:** Pets · **Version:** 1.2 · **Author:** Eth
 **Requires:** petshop (Pet Shop v3.8)
 **Source:** extrapets.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Spam blocker - list.php
 
-`modules/listspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/listspam_blocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

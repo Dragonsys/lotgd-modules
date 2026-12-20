@@ -1,6 +1,6 @@
 # Specialty - Elementalist Skills
 
-`modules/specialtyelementalistskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Billie Kennedy, DaveS Modifications
+`classic-lotgd/specialtyelementalistskills.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Billie Kennedy, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

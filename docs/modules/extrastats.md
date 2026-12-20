@@ -1,6 +1,6 @@
 # Extra Stats
 
-`modules/extrastats.php` · **Category:** User Interface · **Version:** 1.0 · **Author:** UnderDark
+`classic-lotgd/extrastats.php` · **Category:** User Interface · **Version:** 1.0 · **Author:** UnderDark
 **Requires:** None
 **Source:** extrastats.zip from dragonprime-reborn.ca
 

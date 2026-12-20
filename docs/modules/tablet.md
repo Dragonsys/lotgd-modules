@@ -1,6 +1,6 @@
 # the Tablet
 
-`modules/tablet.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/tablet.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** tablet0980.zip from dragonprime-reborn.ca
 

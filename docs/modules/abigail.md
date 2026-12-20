@@ -1,6 +1,6 @@
 # Abigail the Street Hawker
 
-`modules/abigail.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Shannon Brown, changes by Christian Rutsch
+`classic-lotgd/abigail.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Shannon Brown, changes by Christian Rutsch
 **Requires:** lovers 1.0
 
 ## Summary

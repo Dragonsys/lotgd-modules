@@ -1,6 +1,6 @@
 # Notion Potions
 
-`modules/notionpotion.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/notionpotion.php` · **Category:** Potions · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** potionshop 1.0
 **Source:** notionpotion.zip from dragonprime-reborn.ca
 

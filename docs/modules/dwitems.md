@@ -1,6 +1,6 @@
 # Itemssystem for Dwellings
 
-`modules/dwitems.php` · **Category:** Dwellings · **Version:** 1.1 · **Author:** Maeher
+`classic-lotgd/dwitems.php` · **Category:** Dwellings · **Version:** 1.1 · **Author:** Maeher
 **Requires:** dwellings 20060724
 **Source:** Dwellings__dwitems.zip from dragonprime-reborn.ca
 

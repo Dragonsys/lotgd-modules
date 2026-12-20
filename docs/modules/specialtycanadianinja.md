@@ -1,6 +1,6 @@
 # Specialty - CanadiaNinja
 
-`modules/specialtycanadianinja.php` · **Category:** Specialties · **Version:** Beta · **Author:** Soj Services
+`classic-lotgd/specialtycanadianinja.php` · **Category:** Specialties · **Version:** Beta · **Author:** Soj Services
 **Requires:** None
 **Source:** Specialties__specialtycanadianinja.zip from dragonprime-reborn.ca
 

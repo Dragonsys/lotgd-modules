@@ -1,6 +1,6 @@
 # Vypera the Gainer
 
-`modules/vypera.php` · **Category:** Village · **Version:** 1.6 · **Author:** Chris Vorndran
+`classic-lotgd/vypera.php` · **Category:** Village · **Version:** 1.6 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** vypera.zip from dragonprime-reborn.ca
 

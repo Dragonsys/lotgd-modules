@@ -59,5 +59,5 @@ player's count and last filtered text on their bio.
 - Untested: the button is printed by the `header-badword` hook, so it shows above the bad-word page's own content.
 
 ## Original
-The unconverted module and its documentation: [`modules/unclean.php`](../../modules/unclean.php),
+The unconverted module and its documentation: [`classic-lotgd/unclean.php`](../../classic-lotgd/unclean.php),
 [`docs/modules/unclean.md`](../../docs/modules/unclean.md).

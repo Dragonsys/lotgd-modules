@@ -1,6 +1,6 @@
 # Farmhouse Dwellings
 
-`modules/farmhouses.php` · **Category:** Dwellings · **Version:** 20060120 · **Author:** Sixf00t4
+`classic-lotgd/farmhouses.php` · **Category:** Dwellings · **Version:** 20060120 · **Author:** Sixf00t4
 **Requires:** dwellings 20060105
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

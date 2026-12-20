@@ -1,6 +1,6 @@
 # Developers No Timeout Window
 
-`modules/devnotimeout.php` · **Category:** Administrative · **Version:** 0.0.3 · **Author:** MarcTheSlayer for JollyGG
+`classic-lotgd/devnotimeout.php` · **Category:** Administrative · **Version:** 0.0.3 · **Author:** MarcTheSlayer for JollyGG
 **Requires:** None
 **Source:** devnotimeout_v0.0.3.zip from dragonprime-reborn.ca
 

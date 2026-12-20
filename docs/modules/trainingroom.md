@@ -1,6 +1,6 @@
 # Clan Training Room
 
-`modules/trainingroom.php` · **Category:** Clan · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/trainingroom.php` · **Category:** Clan · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** trainingroom0.zip from dragonprime-reborn.ca
 

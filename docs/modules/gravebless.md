@@ -1,6 +1,6 @@
 # Ramius' Blessing
 
-`modules/gravebless.php` · **Category:** Graveyard · **Version:** 1.1 · **Author:** Ben Wong
+`classic-lotgd/gravebless.php` · **Category:** Graveyard · **Version:** 1.1 · **Author:** Ben Wong
 **Requires:** None
 
 ## Summary

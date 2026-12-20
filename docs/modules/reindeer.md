@@ -1,6 +1,6 @@
 # Lost Reindeer
 
-`modules/reindeer.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
+`classic-lotgd/reindeer.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kalazaar
 **Requires:** None
 **Source:** reindeer.zip from dragonprime-reborn.ca
 

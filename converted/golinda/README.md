@@ -68,5 +68,5 @@ Heal section, and the normal healer's link can be hidden there. Points spent on 
 - The companion module `golinda_eznav` (a separate module) is not part of this conversion.
 
 ## Original
-The unconverted module and its documentation: [`modules/golinda.php`](../../modules/golinda.php),
+The unconverted module and its documentation: [`classic-lotgd/golinda.php`](../../classic-lotgd/golinda.php),
 [`docs/modules/golinda.md`](../../docs/modules/golinda.md).

@@ -1,6 +1,6 @@
 # Dr. Paprika MD
 
-`modules/drpap.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/drpap.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** drpap.zip from dragonprime-reborn.ca
 

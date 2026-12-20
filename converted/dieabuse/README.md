@@ -42,5 +42,5 @@ their forest fights are set to that remembered number minus a penalty (default 6
   modules add in `newday` before this hook runs on a resurrection are overwritten.
 
 ## Original
-The unconverted module and its documentation: [`modules/dieabuse.php`](../../modules/dieabuse.php),
+The unconverted module and its documentation: [`classic-lotgd/dieabuse.php`](../../classic-lotgd/dieabuse.php),
 [`docs/modules/dieabuse.md`](../../docs/modules/dieabuse.md).

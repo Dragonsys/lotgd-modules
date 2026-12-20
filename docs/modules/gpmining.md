@@ -1,6 +1,6 @@
 # GP Profession Module -- Mining
 
-`modules/gpmining.php` · **Category:** Profession · **Version:** v0.9.8 · **Author:** Derek
+`classic-lotgd/gpmining.php` · **Category:** Profession · **Version:** v0.9.8 · **Author:** Derek
 **Requires:** None (needs the shared GP profession library files, see below)
 **Source:** GPProfessions.zip from dragonprime-reborn.ca
 

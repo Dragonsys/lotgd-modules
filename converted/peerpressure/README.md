@@ -76,5 +76,5 @@ without its cave intro. The player also gets the "Heroic Valor" buff for 20 roun
   hook.
 
 ## Original
-The unconverted module and its documentation: [`modules/peerpressure.php`](../../modules/peerpressure.php),
+The unconverted module and its documentation: [`classic-lotgd/peerpressure.php`](../../classic-lotgd/peerpressure.php),
 [`docs/modules/peerpressure.md`](../../docs/modules/peerpressure.md).

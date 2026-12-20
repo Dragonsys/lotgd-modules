@@ -1,6 +1,6 @@
 # Punji Stakes
 
-`modules/punjistakes.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Peter Corcoran
+`classic-lotgd/punjistakes.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Peter Corcoran
 **Requires:** None
 **Source:** punjistakes.zip from dragonprime-reborn.ca
 

@@ -58,5 +58,5 @@ new armor name. The number of tries a day is a setting.
 - None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/rewardtheshadows.php`](../../modules/rewardtheshadows.php),
+The unconverted module and its documentation: [`classic-lotgd/rewardtheshadows.php`](../../classic-lotgd/rewardtheshadows.php),
 [`docs/modules/rewardtheshadows.md`](../../docs/modules/rewardtheshadows.md).

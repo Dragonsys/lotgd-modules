@@ -1,6 +1,6 @@
 # Fuujin & Raijin
 
-`modules/fuujinraijin.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel, based on tatmonster by Sichae
+`classic-lotgd/fuujinraijin.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel, based on tatmonster by Sichae
 **Requires:** petra 1.0, inventory 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Lodge DK Point Reset
 
-`modules/lodgedkpointreset.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/lodgedkpointreset.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Race - Smurf
 
-`modules/race_smurf.php` · **Category:** Races · **Version:** 1.1.0 · **Author:** Simon Welsh
+`classic-lotgd/race_smurf.php` · **Category:** Races · **Version:** 1.1.0 · **Author:** Simon Welsh
 **Requires:** None
 **Source:** Races__race_smurf.tar0.gz from dragonprime-reborn.ca
 

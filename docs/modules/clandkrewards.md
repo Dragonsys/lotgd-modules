@@ -1,6 +1,6 @@
 # Clan Automatic DK Rewards
 
-`modules/clandkrewards.php` · **Category:** Clan · **Version:** 1.1.2 · **Author:** Nicholas Moline
+`classic-lotgd/clandkrewards.php` · **Category:** Clan · **Version:** 1.1.2 · **Author:** Nicholas Moline
 **Requires:** clanvault (no version given)
 **Source:** Clans__clandkrewards0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # No Food for Jenny (Book)
 
-`modules/book_nffj.php` · **Category:** Library · **Version:** 1.0 · **Author:** Story written by Jessica Riviere; converted to LotGD Library Book by Alex Riviere (aka Fimion); Webpixie Template
+`classic-lotgd/book_nffj.php` · **Category:** Library · **Version:** 1.0 · **Author:** Story written by Jessica Riviere; converted to LotGD Library Book by Alex Riviere (aka Fimion); Webpixie Template
 **Requires:** library (checked at install; not declared in `requires`)
 **Source:** book_nffj.zip from dragonprime-reborn.ca
 

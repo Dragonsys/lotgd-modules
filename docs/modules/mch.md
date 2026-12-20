@@ -1,6 +1,6 @@
 # Mass Companion Healing
 
-`modules/mch.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Iori
+`classic-lotgd/mch.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Iori
 **Requires:** None (uses the core mercenary camp and companions)
 **Source:** mch.zip from dragonprime-reborn.ca
 

@@ -37,5 +37,5 @@ Choosing to move on does nothing.
 - The choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/pray.php`](../../modules/pray.php),
+The unconverted module and its documentation: [`classic-lotgd/pray.php`](../../classic-lotgd/pray.php),
 [`docs/modules/pray.md`](../../docs/modules/pray.md).

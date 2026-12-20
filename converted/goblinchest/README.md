@@ -37,5 +37,5 @@ six equally likely results: `gems` gems, 1 gold, a Dark Cloud debuff (10 rounds,
 - As in the original, "minimum" and "maximum" gold are two fixed results; no amount in between is rolled. Kept.
 
 ## Original
-The unconverted module and its documentation: [`modules/goblinchest.php`](../../modules/goblinchest.php),
+The unconverted module and its documentation: [`classic-lotgd/goblinchest.php`](../../classic-lotgd/goblinchest.php),
 [`docs/modules/goblinchest.md`](../../docs/modules/goblinchest.md).

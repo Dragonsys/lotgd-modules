@@ -39,5 +39,5 @@ the mount editor's list, each controlled by a setting.
 - `getmount()` is called twice per mount when both settings are on, as in the original (its result is cached).
 
 ## Original
-The unconverted module and its documentation: [`modules/mountdkdisplay.php`](../../modules/mountdkdisplay.php),
+The unconverted module and its documentation: [`classic-lotgd/mountdkdisplay.php`](../../classic-lotgd/mountdkdisplay.php),
 [`docs/modules/mountdkdisplay.md`](../../docs/modules/mountdkdisplay.md).

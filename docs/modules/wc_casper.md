@@ -1,6 +1,6 @@
 # Casper RPS Game - Haunted House
 
-`modules/wc_casper.php` · **Category:** Winter · **Version:** 1.2 · **Author:** Robert, incorporated and edited by KainStrider
+`classic-lotgd/wc_casper.php` · **Category:** Winter · **Version:** 1.2 · **Author:** Robert, incorporated and edited by KainStrider
 **Requires:** None declared (reached only from `wintercastle`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

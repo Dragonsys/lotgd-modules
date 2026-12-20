@@ -44,5 +44,5 @@ round, the `gotgift` preferences must be cleared (for example by reinstalling th
 - The author text holds a `` `n `` line-break code, kept as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/playergifts.php`](../../modules/playergifts.php),
+The unconverted module and its documentation: [`classic-lotgd/playergifts.php`](../../classic-lotgd/playergifts.php),
 [`docs/modules/playergifts.md`](../../docs/modules/playergifts.md).

@@ -1,6 +1,6 @@
 # World Map
 
-`modules/worldmapen.php` · **Category:** Map · **Version:** 0.8c · **Author:** Originally AES, maintained by Kevin Hatfield
+`classic-lotgd/worldmapen.php` · **Category:** Map · **Version:** 0.8c · **Author:** Originally AES, maintained by Kevin Hatfield
 **Requires:** cities (checked at install)
 **Source:** worldmap08c.zip from dragonprime-reborn.ca
 

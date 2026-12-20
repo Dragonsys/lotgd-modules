@@ -1,6 +1,6 @@
 # Specialty - White Knight
 
-`modules/specialtywhiteknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
+`classic-lotgd/specialtywhiteknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
 **Requires:** None (uses `alignment` if active)
 **Source:** Specialties__specialtywhiteknight.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Point Parlor
 
-`modules/pointparlor.php` · **Category:** Lodge · **Version:** 20050509 · **Author:** sixf00t4, modified by Danilo Stern-Sapad & Lonny Luberts
+`classic-lotgd/pointparlor.php` · **Category:** Lodge · **Version:** 20050509 · **Author:** sixf00t4, modified by Danilo Stern-Sapad & Lonny Luberts
 **Requires:** None (optional: odor, bladder, usechow, potions, secondweapon)
 **Source:** pointparlor98.zip from dragonprime-reborn.ca
 

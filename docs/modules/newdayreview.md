@@ -1,6 +1,6 @@
 # NewdayRückblick (New Day Review)
 
-`modules/newdayreview.php` · **Category:** Character · **Version:** 0.1 · **Author:** Rohen von Falkenbruch
+`classic-lotgd/newdayreview.php` · **Category:** Character · **Version:** 0.1 · **Author:** Rohen von Falkenbruch
 **Requires:** None
 **Source:** lotgd-archivist/dragonprime_lotgd.de (2022-08-02/modules)
 

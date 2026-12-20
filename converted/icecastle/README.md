@@ -42,5 +42,5 @@ Preference: `scaretoday` (scared already today, 0).
 - There is no daily cap on good outcomes, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/icecastle.php`](../../modules/icecastle.php),
+The unconverted module and its documentation: [`classic-lotgd/icecastle.php`](../../classic-lotgd/icecastle.php),
 [`docs/modules/icecastle.md`](../../docs/modules/icecastle.md).

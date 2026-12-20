@@ -1,6 +1,6 @@
 # Home Potions
 
-`modules/homepotions.php` · **Category:** Potions · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/homepotions.php` · **Category:** Potions · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** potionshop 1.0, house 1.75
 **Source:** homepotions.zip from dragonprime-reborn.ca
 

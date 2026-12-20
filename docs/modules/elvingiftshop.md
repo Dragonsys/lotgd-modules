@@ -1,6 +1,6 @@
 # Elvin gift Shop
 
-`modules/elvingiftshop.php` · **Category:** PQcomp · **Version:** 1.55 · **Author:** Lonny Luberts, text modified for elvin gift shop by Niksolo
+`classic-lotgd/elvingiftshop.php` · **Category:** PQcomp · **Version:** 1.55 · **Author:** Lonny Luberts, text modified for elvin gift shop by Niksolo
 **Requires:** None
 **Source:** elvingiftshop.zip from dragonprime-reborn.ca
 

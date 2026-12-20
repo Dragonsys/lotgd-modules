@@ -1,6 +1,6 @@
 # Seltene Waffen (Rare Weapons)
 
-`modules/elis_rareweapons.php` · **Category:** Eliwoods Module · **Version:** 1.2 · **Author:** Eliwood
+`classic-lotgd/elis_rareweapons.php` · **Category:** Eliwoods Module · **Version:** 1.2 · **Author:** Eliwood
 **Requires:** None
 **Source:** elis_rare.zip from dragonprime-reborn.ca
 

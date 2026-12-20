@@ -1,6 +1,6 @@
 # External Links v2
 
-`modules/extlinks2.php` · **Category:** General · **Version:** 2.0 · **Author:** Peter Corcoran based on JT Traub's External Links module
+`classic-lotgd/extlinks2.php` · **Category:** General · **Version:** 2.0 · **Author:** Peter Corcoran based on JT Traub's External Links module
 **Requires:** None
 **Source:** extlinks2.zip from dragonprime-reborn.ca
 

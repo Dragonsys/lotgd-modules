@@ -1,6 +1,6 @@
 # Staff Primer (Book)
 
-`modules/book_staffinfo.php` · **Category:** Library · **Version:** 1.0 · **Author:** Chris Vorndran (WebPixie template)
+`classic-lotgd/book_staffinfo.php` · **Category:** Library · **Version:** 1.0 · **Author:** Chris Vorndran (WebPixie template)
 **Requires:** library (checked at install)
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

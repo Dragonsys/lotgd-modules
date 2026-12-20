@@ -1,6 +1,6 @@
 # Winter Snow on HP (timelocked)
 
-`modules/wintersnow_home.php` · **Category:** Holidays|Christmas · **Version:** 0.1 · **Author:** Oliver Brendel
+`classic-lotgd/wintersnow_home.php` · **Category:** Holidays|Christmas · **Version:** 0.1 · **Author:** Oliver Brendel
 **Requires:** datemanager 1.0
 **Source:** NB-Core/modules (holidays)
 

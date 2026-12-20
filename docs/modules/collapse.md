@@ -1,6 +1,6 @@
 # Collapsible Content Sections
 
-`modules/collapse.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
+`classic-lotgd/collapse.php` · **Category:** General · **Version:** 1.1 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

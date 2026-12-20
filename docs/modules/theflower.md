@@ -1,6 +1,6 @@
 # the Flower
 
-`modules/theflower.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/theflower.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** theflower.zip from dragonprime-reborn.ca
 

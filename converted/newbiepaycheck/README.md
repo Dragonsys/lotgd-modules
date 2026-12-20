@@ -48,5 +48,5 @@ days); a player with fewer turns is told there is no paycheck after a resurrecti
   the setting labels; a resurrection is detected only by the turn count.
 
 ## Original
-The unconverted module and its documentation: [`modules/newbiepaycheck.php`](../../modules/newbiepaycheck.php),
+The unconverted module and its documentation: [`classic-lotgd/newbiepaycheck.php`](../../classic-lotgd/newbiepaycheck.php),
 [`docs/modules/newbiepaycheck.md`](../../docs/modules/newbiepaycheck.md).

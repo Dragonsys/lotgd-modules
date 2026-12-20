@@ -1,6 +1,6 @@
 # War Castle Plains
 
-`modules/warplains.php` · **Category:** Clan add-on · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/warplains.php` · **Category:** Clan add-on · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** cities 1.0
 **Source:** warcastleplains.zip from dragonprime-reborn.ca
 

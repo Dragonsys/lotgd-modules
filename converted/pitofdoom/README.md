@@ -42,5 +42,5 @@ donation points.
   forest then refuses fights until the player heals (1.1.2 let them fight on).
 
 ## Original
-The unconverted module and its documentation: [`modules/pitofdoom.php`](../../modules/pitofdoom.php),
+The unconverted module and its documentation: [`classic-lotgd/pitofdoom.php`](../../classic-lotgd/pitofdoom.php),
 [`docs/modules/pitofdoom.md`](../../docs/modules/pitofdoom.md).

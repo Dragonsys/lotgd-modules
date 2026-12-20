@@ -1,6 +1,6 @@
 # Quest - Lost Son
 
-`modules/quest_lostson.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Peter Corcoran
+`classic-lotgd/quest_lostson.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Peter Corcoran
 **Requires:** questbasics 1.0, cities 1.0, racehuman 1.0, racetroll 1.0, alchemy 1.3
 **Source:** quest_lostson.zip from dragonprime-reborn.ca
 

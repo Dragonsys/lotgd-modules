@@ -1,6 +1,6 @@
 # Dwellings Cost Mithril
 
-`modules/dwcostmithril.php` · **Category:** Dwellings · **Version:** 5.01 · **Author:** Sixf00t4, modified by DaveS
+`classic-lotgd/dwcostmithril.php` · **Category:** Dwellings · **Version:** 5.01 · **Author:** Sixf00t4, modified by DaveS
 **Requires:** dwellings 20051118, metalmine 5.0 (by DaveS)
 **Source:** Dwellings__dwcostmaterials0.zip from dragonprime-reborn.ca
 

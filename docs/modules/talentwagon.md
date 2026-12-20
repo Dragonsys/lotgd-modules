@@ -1,6 +1,6 @@
 # TalentWagon
 
-`modules/talentwagon.php` · **Category:** Village · **Version:** 1.0 · **Author:** matt@mattmullen.net
+`classic-lotgd/talentwagon.php` · **Category:** Village · **Version:** 1.0 · **Author:** matt@mattmullen.net
 **Requires:** None
 **Source:** talentwagon.zip from dragonprime-reborn.ca
 

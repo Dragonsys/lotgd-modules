@@ -1,6 +1,6 @@
 # Angular Chat
 
-`modules/ngchat.php` · **Category:** Gameplay · **Version:** 0.0.1 · **Author:** Stephen Kise
+`classic-lotgd/ngchat.php` · **Category:** Gameplay · **Version:** 0.0.1 · **Author:** Stephen Kise
 **Requires:** Legend of the Blue Dragon core with its API module and AngularJS; see Notes
 **Source:** lotgd-archivist/lotbd-modules (src)
 

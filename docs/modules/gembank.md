@@ -1,6 +1,6 @@
 # Gems Inbank
 
-`modules/gembank.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Haku/CHicu
+`classic-lotgd/gembank.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Haku/CHicu
 **Requires:** bankmod 1.1 (Spider)
 **Source:** gembank.zip from dragonprime-reborn.ca
 

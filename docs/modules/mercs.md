@@ -1,6 +1,6 @@
 # Mercenaries
 
-`modules/mercs.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Talisman
+`classic-lotgd/mercs.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Talisman
 **Requires:** None
 
 ## Summary

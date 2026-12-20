@@ -1,6 +1,6 @@
 # Lady or Gentleman
 
-`modules/ladyorgent.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/ladyorgent.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** None (supports alignment)
 **Source:** ladyorgent.zip.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Signature Server Stats Image
 
-`modules/sigsstats.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
+`classic-lotgd/sigsstats.php` · **Category:** Administrative · **Version:** 0.0.2 · **Author:** MarcTheSlayer
 **Requires:** None (PHP GD with FreeType, and a TrueType font file)
 **Source:** sigsstats_v0.0.2.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # A Dragon Mount
 
-`modules/dragonmount.php` · **Category:** Mounts · **Version:** 0.4 · **Author:** Maeher
+`classic-lotgd/dragonmount.php` · **Category:** Mounts · **Version:** 0.4 · **Author:** Maeher
 **Requires:** None
 **Source:** dragonmount.zip from dragonprime-reborn.ca
 

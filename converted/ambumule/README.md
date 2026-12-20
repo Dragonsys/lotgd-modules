@@ -54,5 +54,5 @@ only show the cart parked outside the inn.
 - The event shows no links of its own: after it the player is on the village page (the event ends with no navs).
 
 ## Original
-The unconverted module and its documentation: [`modules/ambumule.php`](../../modules/ambumule.php),
+The unconverted module and its documentation: [`classic-lotgd/ambumule.php`](../../classic-lotgd/ambumule.php),
 [`docs/modules/ambumule.md`](../../docs/modules/ambumule.md).

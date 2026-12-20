@@ -39,5 +39,5 @@ No player preferences.
 - The points go to `donation`, the lifetime total; the "you now have" figure is that total, not points left to spend.
 
 ## Original
-The unconverted module and its documentation: [`modules/donatorkills.php`](../../modules/donatorkills.php),
+The unconverted module and its documentation: [`classic-lotgd/donatorkills.php`](../../classic-lotgd/donatorkills.php),
 [`docs/modules/donatorkills.md`](../../docs/modules/donatorkills.md).

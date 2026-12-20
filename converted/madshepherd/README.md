@@ -106,5 +106,5 @@ One player preference, shown only (not editable):
   as in the original. Read from the code, not tested.
 
 ## Original
-The unconverted module and its documentation: [`modules/madshepherd.php`](../../modules/madshepherd.php),
+The unconverted module and its documentation: [`classic-lotgd/madshepherd.php`](../../classic-lotgd/madshepherd.php),
 [`docs/modules/madshepherd.md`](../../docs/modules/madshepherd.md).

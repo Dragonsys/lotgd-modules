@@ -1,6 +1,6 @@
 # Clan Moderation
 
-`modules/clanmoderate.php` · **Category:** Clan · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/clanmoderate.php` · **Category:** Clan · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** clanoptions 1.5
 **Source:** Clans__clanmoderate.zip from dragonprime-reborn.ca
 

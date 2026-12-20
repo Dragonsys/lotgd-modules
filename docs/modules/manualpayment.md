@@ -1,6 +1,6 @@
 # Manual Payment Entry
 
-`modules/manualpayment.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/manualpayment.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** manualpayment0.zip from dragonprime-reborn.ca
 

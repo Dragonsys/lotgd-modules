@@ -64,5 +64,5 @@ Added in the conversion (the original had none); the defaults keep the original'
 - As in the original, the text says the player grabs the sword before the "cannot lift" lines when companions are off.
 
 ## Original
-The unconverted module and its documentation: [`modules/foursword.php`](../../modules/foursword.php),
+The unconverted module and its documentation: [`classic-lotgd/foursword.php`](../../classic-lotgd/foursword.php),
 [`docs/modules/foursword.md`](../../docs/modules/foursword.md).

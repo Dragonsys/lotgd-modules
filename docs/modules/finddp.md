@@ -1,6 +1,6 @@
 # Find Donation Points
 
-`modules/finddp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Daniel Kalchev
+`classic-lotgd/finddp.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Daniel Kalchev
 **Requires:** None
 **Source:** finddp.zip from dragonprime-reborn.ca
 

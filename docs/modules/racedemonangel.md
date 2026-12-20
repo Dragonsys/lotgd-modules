@@ -1,6 +1,6 @@
 # Race - Demonic Angel
 
-`modules/racedemonangel.php` · **Category:** Races · **Version:** 1.1 · **Author:** Rolland - based on Storm Giant by Chris Vorndran
+`classic-lotgd/racedemonangel.php` · **Category:** Races · **Version:** 1.1 · **Author:** Rolland - based on Storm Giant by Chris Vorndran
 **Requires:** towndonate (by SaucyWench)
 **Source:** Races__Race - Demonic Angel.zip from dragonprime-reborn.ca
 

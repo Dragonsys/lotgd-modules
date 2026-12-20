@@ -48,5 +48,5 @@ None.
   1.1.2's); the confirmation mail is still sent.
 
 ## Original
-The unconverted module and its documentation: [`modules/sucreate.php`](../../modules/sucreate.php),
-[`modules/sucreate/`](../../modules/sucreate/), [`docs/modules/sucreate.md`](../../docs/modules/sucreate.md).
+The unconverted module and its documentation: [`classic-lotgd/sucreate.php`](../../classic-lotgd/sucreate.php),
+[`classic-lotgd/sucreate/`](../../classic-lotgd/sucreate/), [`docs/modules/sucreate.md`](../../docs/modules/sucreate.md).

@@ -1,6 +1,6 @@
 # Fairies (Book)
 
-`modules/book_fairies.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author: Aelia
+`classic-lotgd/book_fairies.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author: Aelia
 **Requires:** cryingfairy (Crying Fairy by Aelia), library (Library by Chris Vorndran)
 **Source:** cryingfairy.zip from dragonprime-reborn.ca
 

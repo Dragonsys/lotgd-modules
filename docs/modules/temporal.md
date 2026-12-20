@@ -1,6 +1,6 @@
 # The Temporal Mistress
 
-`modules/temporal.php` · **Category:** Village · **Version:** 1.2 · **Author:** RPGee.com
+`classic-lotgd/temporal.php` · **Category:** Village · **Version:** 1.2 · **Author:** RPGee.com
 **Requires:** None
 **Source:** temporal.zip from dragonprime-reborn.ca
 

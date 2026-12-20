@@ -1,6 +1,6 @@
 # Avatars in PvP
 
-`modules/pvpavatars.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/pvpavatars.php` · **Category:** Clan · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** avatar 1.01 (JT Traub, modified by Oliver Brendel, Core >1.1.1)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -54,5 +54,5 @@ day.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/forestspook.php`](../../modules/forestspook.php),
+The unconverted module and its documentation: [`classic-lotgd/forestspook.php`](../../classic-lotgd/forestspook.php),
 [`docs/modules/forestspook.md`](../../docs/modules/forestspook.md).

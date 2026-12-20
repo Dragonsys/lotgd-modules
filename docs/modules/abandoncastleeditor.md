@@ -1,6 +1,6 @@
 # Abandoned Castle Maze Editor
 
-`modules/abandoncastleeditor.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Shinobi Legends
+`classic-lotgd/abandoncastleeditor.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Shinobi Legends
 **Requires:** None (declared), but needs the Shinobi Legends version of the Abandoned Castle module's files (see Notes)
 **Source:** NB-Core/modules (general)
 

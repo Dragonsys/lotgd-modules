@@ -1,6 +1,6 @@
 # Village Statue
 
-`modules/statue.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/statue.php` · **Category:** Village · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

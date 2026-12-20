@@ -1,6 +1,6 @@
 # Mining Basics
 
-`modules/mining.php` · **Category:** Skills · **Version:** 1.0.0 · **Author:** Jeffrey Hoegee
+`classic-lotgd/mining.php` · **Category:** Skills · **Version:** 1.0.0 · **Author:** Jeffrey Hoegee
 **Requires:** skills 1.1.0; inventory (optional, for ore and skillcape items); a namespaced LotGD core, see Notes
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

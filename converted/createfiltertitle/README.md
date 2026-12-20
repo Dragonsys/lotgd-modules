@@ -41,5 +41,5 @@ None.
   letters, such as "Godfrey" or "Kingston".
 
 ## Original
-The unconverted module and its documentation: [`modules/createfiltertitle.php`](../../modules/createfiltertitle.php),
+The unconverted module and its documentation: [`classic-lotgd/createfiltertitle.php`](../../classic-lotgd/createfiltertitle.php),
 [`docs/modules/createfiltertitle.md`](../../docs/modules/createfiltertitle.md).

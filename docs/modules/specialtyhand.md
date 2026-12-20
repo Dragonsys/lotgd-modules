@@ -1,6 +1,6 @@
 # Specialty - Hand Techniques
 
-`modules/specialtyhand.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/specialtyhand.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** Specialties__specialtyhand.zip from dragonprime-reborn.ca
 

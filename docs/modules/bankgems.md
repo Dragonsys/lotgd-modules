@@ -1,6 +1,6 @@
 # Bank w/Gem interest
 
-`modules/bankgems.php` · **Category:** Village · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/bankgems.php` · **Category:** Village · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** bankgems.zip from dragonprime-reborn.ca
 

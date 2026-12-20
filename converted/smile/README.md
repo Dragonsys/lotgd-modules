@@ -38,5 +38,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/smile.php`](../../modules/smile.php),
+The unconverted module and its documentation: [`classic-lotgd/smile.php`](../../classic-lotgd/smile.php),
 [`docs/modules/smile.md`](../../docs/modules/smile.md).

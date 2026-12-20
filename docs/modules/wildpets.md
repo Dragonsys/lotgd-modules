@@ -1,6 +1,6 @@
 # Wild Pets
 
-`modules/wildpets.php` · **Category:** Pets · **Version:** 2.1 · **Author:** Eth
+`classic-lotgd/wildpets.php` · **Category:** Pets · **Version:** 2.1 · **Author:** Eth
 **Requires:** petshop (Pet Editor v3.8)
 **Source:** wildpets.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Git Management
 
-`modules/git.php` · **Category:** Administrative · **Version:** 0.2.1 · **Author:** Stephen Kise
+`classic-lotgd/git.php` · **Category:** Administrative · **Version:** 0.2.1 · **Author:** Stephen Kise
 **Requires:** changelog 0.1.0
 **Source:** lotgd-archivist/lotbd-modules (src)
 

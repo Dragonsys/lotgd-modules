@@ -49,5 +49,5 @@ so the module now only sets the number beside it.
   says the same.
 
 ## Original
-The unconverted module and its documentation: [`modules/expbar.php`](../../modules/expbar.php),
+The unconverted module and its documentation: [`classic-lotgd/expbar.php`](../../classic-lotgd/expbar.php),
 [`docs/modules/expbar.md`](../../docs/modules/expbar.md).

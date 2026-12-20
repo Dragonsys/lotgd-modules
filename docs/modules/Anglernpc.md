@@ -1,6 +1,6 @@
 # Anglernpc
 
-`modules/Anglernpc.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr inspiered by Lonny Luberts's Violet NPC
+`classic-lotgd/Anglernpc.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr inspiered by Lonny Luberts's Violet NPC
 **Requires:** None (reads prefs of `lonnycastle` and `jobs` if present)
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (Der kleine Angler.rar)
 

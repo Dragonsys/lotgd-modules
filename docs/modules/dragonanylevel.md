@@ -1,6 +1,6 @@
 # Dragon Any Level
 
-`modules/dragonanylevel.php` · **Category:** Forest · **Version:** 0.0.1 · **Author:** MarcTheSlayer and Dragonprime Development Team
+`classic-lotgd/dragonanylevel.php` · **Category:** Forest · **Version:** 0.0.1 · **Author:** MarcTheSlayer and Dragonprime Development Team
 **Requires:** None
 **Source:** dragonanylevel_v0.0.1.zip from dragonprime-reborn.ca
 

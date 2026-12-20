@@ -42,5 +42,5 @@ off in the settings.
 - The player count includes every account (staff, unvalidated accounts and so on).
 
 ## Original
-The unconverted module and its documentation: [`modules/dkreguser.php`](../../modules/dkreguser.php),
+The unconverted module and its documentation: [`classic-lotgd/dkreguser.php`](../../classic-lotgd/dkreguser.php),
 [`docs/modules/dkreguser.md`](../../docs/modules/dkreguser.md).

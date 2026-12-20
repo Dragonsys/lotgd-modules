@@ -1,6 +1,6 @@
 # Creation Color
 
-`modules/creationColor.php` · **Category:** Account · **Version:** 1.0.0 · **Author:** Stephen Kise
+`classic-lotgd/creationColor.php` · **Category:** Account · **Version:** 1.0.0 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

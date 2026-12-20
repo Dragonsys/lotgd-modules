@@ -1,6 +1,6 @@
 # Color Picker
 
-`modules/colorpicker.php` · **Category:** Administrative · **Version:** 0.1.0 · **Author:** Stephen Kise
+`classic-lotgd/colorpicker.php` · **Category:** Administrative · **Version:** 0.1.0 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

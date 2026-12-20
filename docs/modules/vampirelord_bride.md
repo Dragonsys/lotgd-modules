@@ -1,6 +1,6 @@
 # Vampire Lord's Bride
 
-`modules/vampirelord_bride.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/vampirelord_bride.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** vampirelord 1.1
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

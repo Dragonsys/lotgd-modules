@@ -51,5 +51,5 @@ No player preferences.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/brother.php`](../../modules/brother.php),
+The unconverted module and its documentation: [`classic-lotgd/brother.php`](../../classic-lotgd/brother.php),
 [`docs/modules/brother.md`](../../docs/modules/brother.md).

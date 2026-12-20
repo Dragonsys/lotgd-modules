@@ -1,6 +1,6 @@
 # Bio: Personal Website
 
-`modules/perws.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/perws.php` · **Category:** General · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** perws.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Black Knight
 
-`modules/blackknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Kendear and LonnyL, converted to new version by Sephiroth
+`classic-lotgd/blackknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Kendear and LonnyL, converted to new version by Sephiroth
 **Requires:** None
 **Source:** blackknight.zip from dragonprime-reborn.ca
 

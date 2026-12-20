@@ -1,6 +1,6 @@
 # Cory's Caricatures
 
-`modules/caricature.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran, Idea by cory
+`classic-lotgd/caricature.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran, Idea by cory
 **Requires:** None
 **Source:** caricature.zip from dragonprime-reborn.ca
 

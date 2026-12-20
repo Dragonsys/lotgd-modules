@@ -1,6 +1,6 @@
 # Race - klingon
 
-`modules/raceklingon.php` · **Category:** Races · **Version:** 1.0 · **Author:** Daniel Cannon
+`classic-lotgd/raceklingon.php` · **Category:** Races · **Version:** 1.0 · **Author:** Daniel Cannon
 **Requires:** None (the village needs `cities`)
 **Source:** Races__raceklingon.zip from dragonprime-reborn.ca
 

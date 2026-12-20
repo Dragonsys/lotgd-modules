@@ -1,6 +1,6 @@
 # The Graveyard Clock
 
-`modules/graveclock.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/graveclock.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** graveclock.zip from dragonprime-reborn.ca
 

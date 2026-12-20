@@ -1,6 +1,6 @@
 # Trading
 
-`modules/trading.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts
+`classic-lotgd/trading.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** trading98.zip from dragonprime-reborn.ca
 

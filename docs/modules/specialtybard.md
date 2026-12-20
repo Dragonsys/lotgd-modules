@@ -1,6 +1,6 @@
 # Specialty - Bard
 
-`modules/specialtybard.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Enderandrew, DaveS Modifications
+`classic-lotgd/specialtybard.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Enderandrew, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

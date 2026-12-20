@@ -1,6 +1,6 @@
 # Medallion Contest
 
-`modules/medcontest.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
+`classic-lotgd/medcontest.php` · **Category:** PQcomp · **Version:** 2.22 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** medcontest98.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Shady Salesman
 
-`modules/salesman.php` · **Category:** Inn Specials · **Version:** 1.5 · **Author:** Red Yates
+`classic-lotgd/salesman.php` · **Category:** Inn Specials · **Version:** 1.5 · **Author:** Red Yates
 **Requires:** None (optionally reads `drinks`, `cedrikspotions`, `globalhp`, `wayofthehero`)
 
 ## Summary

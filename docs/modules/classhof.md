@@ -1,6 +1,6 @@
 # Class Hall of Fame
 
-`modules/classhof.php` · **Category:** AW-Specialties · **Version:** 1.02+bw · **Author:** Aelia, with DaveS, modifications by blarg
+`classic-lotgd/classhof.php` · **Category:** AW-Specialties · **Version:** 1.02+bw · **Author:** Aelia, with DaveS, modifications by blarg
 **Requires:** None (useful only with a specialty module that supports the `classhof` hooks)
 **Source:** lotgd-archivist/blargmedia_lotgd (modules)
 

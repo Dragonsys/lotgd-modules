@@ -42,5 +42,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/wannabe2.php`](../../modules/wannabe2.php),
+The unconverted module and its documentation: [`classic-lotgd/wannabe2.php`](../../classic-lotgd/wannabe2.php),
 [`docs/modules/wannabe2.md`](../../docs/modules/wannabe2.md).

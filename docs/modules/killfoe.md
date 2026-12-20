@@ -1,6 +1,6 @@
 # Kill a Foe
 
-`modules/killfoe.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Colin Harvie
+`classic-lotgd/killfoe.php` · **Category:** Shades · **Version:** 1.0 · **Author:** Colin Harvie
 **Requires:** None (needs a core file edit, see below)
 **Source:** killfoe.zip from dragonprime-reborn.ca
 

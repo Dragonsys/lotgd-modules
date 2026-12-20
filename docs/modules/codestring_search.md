@@ -1,6 +1,6 @@
 # Code String Search
 
-`modules/codestring_search.php` · **Category:** Administrative · **Version:** 0.0.6 · **Author:** MarcTheSlayer, based on Lonny Luberts' codesearch module
+`classic-lotgd/codestring_search.php` · **Category:** Administrative · **Version:** 0.0.6 · **Author:** MarcTheSlayer, based on Lonny Luberts' codesearch module
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Starry Sky
 
-`modules/starrysky.php` · **Category:** Village · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/starrysky.php` · **Category:** Village · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None (uses `alignment` for the title if active)
 **Source:** starrysky.zip from dragonprime-reborn.ca
 

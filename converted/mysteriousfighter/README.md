@@ -44,5 +44,5 @@ None.
 - The event calls `page_header()` again with its own title; this is harmless (it only sets the page title).
 
 ## Original
-The unconverted module and its documentation: [`modules/mysteriousfighter.php`](../../modules/mysteriousfighter.php),
+The unconverted module and its documentation: [`classic-lotgd/mysteriousfighter.php`](../../classic-lotgd/mysteriousfighter.php),
 [`docs/modules/mysteriousfighter.md`](../../docs/modules/mysteriousfighter.md).

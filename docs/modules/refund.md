@@ -1,6 +1,6 @@
 # Estates Refund
 
-`modules/refund.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/refund.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** `house` (reads its `housesize` pref; not declared)
 **Source:** house.zip from dragonprime-reborn.ca
 

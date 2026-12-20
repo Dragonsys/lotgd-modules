@@ -1,6 +1,6 @@
 # City Guards
 
-`modules/cityguards.php` · **Category:** Cities · **Version:** 0.0.1 · **Author:** MarcTheSlayer
+`classic-lotgd/cityguards.php` · **Category:** Cities · **Version:** 0.0.1 · **Author:** MarcTheSlayer
 **Requires:** cityfunds 20080123
 **Source:** Cities__cityguards_v0.0.1.zip from dragonprime-reborn.ca
 

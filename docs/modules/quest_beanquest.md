@@ -1,6 +1,6 @@
 # Quest - Search for the Lost Bean
 
-`modules/quest_beanquest.php` · **Category:** Quest · **Version:** 1.01 · **Author:** Lonny Luberts (built with Module Builder)
+`classic-lotgd/quest_beanquest.php` · **Category:** Quest · **Version:** 1.01 · **Author:** Lonny Luberts (built with Module Builder)
 **Requires:** questbasics 1.0 (XChrisX quest pack), cities 1.0, haberdasher 2.5
 **Source:** quest_beanquest0.zip from dragonprime-reborn.ca
 

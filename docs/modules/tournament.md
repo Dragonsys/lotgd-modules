@@ -1,6 +1,6 @@
 # Tournament
 
-`modules/tournament.php` · **Category:** Village · **Version:** 1.1 · **Author:** Excalibur / Talisman, 0.98 conv: Frederic Hutow, bug fix: LonnyL
+`classic-lotgd/tournament.php` · **Category:** Village · **Version:** 1.1 · **Author:** Excalibur / Talisman, 0.98 conv: Frederic Hutow, bug fix: LonnyL
 **Requires:** None
 **Source:** tournament098.zip from dragonprime-reborn.ca
 

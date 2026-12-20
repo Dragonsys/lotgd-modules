@@ -1,6 +1,6 @@
 # Gem Giant
 
-`modules/gemgiant.php` · **Category:** Forest Specials · **Version:** 1.11 · **Author:** Jake Taft (Zanzaras)
+`classic-lotgd/gemgiant.php` · **Category:** Forest Specials · **Version:** 1.11 · **Author:** Jake Taft (Zanzaras)
 **Requires:** None
 **Source:** GemGiant Module.zip from dragonprime-reborn.ca
 

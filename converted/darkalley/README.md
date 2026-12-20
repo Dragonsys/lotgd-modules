@@ -53,5 +53,5 @@ No player preferences.
 - The alley chat section `alley` is added to the Moderation list through the `moderate` hook, as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/darkalley.php`](../../modules/darkalley.php),
+The unconverted module and its documentation: [`classic-lotgd/darkalley.php`](../../classic-lotgd/darkalley.php),
 [`docs/modules/darkalley.md`](../../docs/modules/darkalley.md).

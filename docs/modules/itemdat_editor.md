@@ -1,6 +1,6 @@
 # Itemdat Editor
 
-`modules/itemdat_editor.php` · **Category:** Administrative · **Version:** 0.6.04 · **Author:** Antic
+`classic-lotgd/itemdat_editor.php` · **Category:** Administrative · **Version:** 0.6.04 · **Author:** Antic
 **Requires:** None
 **Source:** itemdat.zip from dragonprime-reborn.ca
 

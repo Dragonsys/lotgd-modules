@@ -1,6 +1,6 @@
 # Popup Banners
 
-`modules/popupbanners.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Billie Kennedy
+`classic-lotgd/popupbanners.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** popupbanners.zip from dragonprime-reborn.ca
 

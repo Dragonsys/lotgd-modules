@@ -101,5 +101,5 @@ One player preference, shown only (not editable):
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/entwoods.php`](../../modules/entwoods.php),
+The unconverted module and its documentation: [`classic-lotgd/entwoods.php`](../../classic-lotgd/entwoods.php),
 [`docs/modules/entwoods.md`](../../docs/modules/entwoods.md).

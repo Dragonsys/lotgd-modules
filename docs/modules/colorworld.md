@@ -1,6 +1,6 @@
 # Color World Store
 
-`modules/colorworld.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
+`classic-lotgd/colorworld.php` · **Category:** Village · **Version:** 5.2 · **Author:** DaveS
 **Requires:** None (allprefseditor for the admin page)
 **Source:** colorworld.zip from dragonprime-reborn.ca
 

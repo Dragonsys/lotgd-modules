@@ -38,5 +38,5 @@ full level instead, as in the original (+1 level, +1 attack, +1 defense, +10 max
   module's event settings.
 
 ## Original
-The unconverted module and its documentation: [`modules/samurai.php`](../../modules/samurai.php),
+The unconverted module and its documentation: [`classic-lotgd/samurai.php`](../../classic-lotgd/samurai.php),
 [`docs/modules/samurai.md`](../../docs/modules/samurai.md).

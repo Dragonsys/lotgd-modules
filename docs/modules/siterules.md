@@ -1,6 +1,6 @@
 # Site Rules
 
-`modules/siterules.php` · **Category:** Rule Modules · **Version:** 1.4 · **Author:** Christopher King
+`classic-lotgd/siterules.php` · **Category:** Rule Modules · **Version:** 1.4 · **Author:** Christopher King
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

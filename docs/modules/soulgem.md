@@ -1,6 +1,6 @@
 # Soul Gems
 
-`modules/soulgem.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/soulgem.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

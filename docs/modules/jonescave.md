@@ -1,6 +1,6 @@
 # Secret Cave
 
-`modules/jonescave.php` · **Category:** Forest Specials · **Version:** 3.22 · **Author:** DaveS
+`classic-lotgd/jonescave.php` · **Category:** Forest Specials · **Version:** 3.22 · **Author:** DaveS
 **Requires:** None
 **Source:** jonescave0.zip from dragonprime-reborn.ca
 

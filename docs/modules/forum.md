@@ -1,6 +1,6 @@
 # LotGD Forum
 
-`modules/forum.php` · **Category:** General · **Version:** 2.000000000.2 · **Author:** CortalUX, based on a concept by Lonnyl
+`classic-lotgd/forum.php` · **Category:** General · **Version:** 2.000000000.2 · **Author:** CortalUX, based on a concept by Lonnyl
 **Requires:** None
 **Source:** forum.zip from dragonprime-reborn.ca
 

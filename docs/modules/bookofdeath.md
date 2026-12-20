@@ -1,6 +1,6 @@
 # Book of Death
 
-`modules/bookofdeath.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Danny Moules (Rushyo)
+`classic-lotgd/bookofdeath.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Danny Moules (Rushyo)
 **Requires:** None (uses `alignment` if active)
 **Source:** lotgd-archivist/1.x_modules (rushyo_modules)
 

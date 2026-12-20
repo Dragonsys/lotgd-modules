@@ -47,5 +47,5 @@ None.
   above).
 
 ## Original
-The unconverted module and its documentation: [`modules/biocomment.php`](../../modules/biocomment.php),
+The unconverted module and its documentation: [`classic-lotgd/biocomment.php`](../../classic-lotgd/biocomment.php),
 [`docs/modules/biocomment.md`](../../docs/modules/biocomment.md).

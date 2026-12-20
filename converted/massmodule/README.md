@@ -46,5 +46,5 @@ None.
   with the Activate All switch.
 
 ## Original
-The unconverted module and its documentation: [`modules/massmodule.php`](../../modules/massmodule.php),
+The unconverted module and its documentation: [`classic-lotgd/massmodule.php`](../../classic-lotgd/massmodule.php),
 [`docs/modules/massmodule.md`](../../docs/modules/massmodule.md).

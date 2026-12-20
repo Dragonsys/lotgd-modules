@@ -1,6 +1,6 @@
 # Forest Fire
 
-`modules/forestfire.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/forestfire.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** forestfire.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Stadtmauer-Geheimgang (City Wall Secret Passage)
 
-`modules/geheimgang.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
+`classic-lotgd/geheimgang.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
 **Requires:** stadttor (V1.7 by Apollon und BansheeElhayn)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

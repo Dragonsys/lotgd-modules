@@ -1,6 +1,6 @@
 # Costume Shop No. 3
 
-`modules/costumeshop3.php` · **Category:** Village · **Version:** 1.4 · **Author:** Booger (modified by Oliver Brendel from the original costumeshop.php as a third shop)
+`classic-lotgd/costumeshop3.php` · **Category:** Village · **Version:** 1.4 · **Author:** Booger (modified by Oliver Brendel from the original costumeshop.php as a third shop)
 **Requires:** None declared (in practice needs the original `costumeshop` module, see Notes)
 **Source:** morecostumeshops%28booger%29.zip from dragonprime-reborn.ca
 

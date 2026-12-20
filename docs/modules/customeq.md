@@ -1,6 +1,6 @@
 # Custom Equipment
 
-`modules/customeq.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Booger
+`classic-lotgd/customeq.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Booger
 **Requires:** None
 
 ## Summary

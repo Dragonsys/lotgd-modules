@@ -1,6 +1,6 @@
 # Dead City
 
-`modules/dc.php` · **Category:** Graveyard · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/dc.php` · **Category:** Graveyard · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** drinks (Exotic Drinks, core download)
 **Source:** dc.zip from dragonprime-reborn.ca
 

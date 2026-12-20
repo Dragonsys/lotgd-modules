@@ -1,6 +1,6 @@
 # Coffee Shop
 
-`modules/coffeeshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Bradinn mod by RebelTaz
+`classic-lotgd/coffeeshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Bradinn mod by RebelTaz
 **Requires:** None
 **Source:** coffeeshop.zip from dragonprime-reborn.ca
 

@@ -65,5 +65,5 @@ No player preferences.
   not available." and could not be bought (as in 1.1.2). From 2.1.0 the rare items have no stock limit or raised price.
 
 ## Original
-The unconverted module and its documentation: [`modules/elis_rareweapons.php`](../../modules/elis_rareweapons.php),
+The unconverted module and its documentation: [`classic-lotgd/elis_rareweapons.php`](../../classic-lotgd/elis_rareweapons.php),
 [`docs/modules/elis_rareweapons.md`](../../docs/modules/elis_rareweapons.md).

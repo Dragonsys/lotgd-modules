@@ -1,6 +1,6 @@
 # Skill Core Module
 
-`modules/skills.php` · **Category:** Skills · **Version:** 1.1.0 · **Author:** Jeffrey Hoegee
+`classic-lotgd/skills.php` · **Category:** Skills · **Version:** 1.1.0 · **Author:** Jeffrey Hoegee
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

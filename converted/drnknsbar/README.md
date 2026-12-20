@@ -40,5 +40,5 @@ None known. Resurrection's drinks module keeps the preference name `drunkeness` 
 100 (it caps a drink at 100).
 
 ## Original
-The unconverted module and its documentation: [`modules/drnknsbar.php`](../../modules/drnknsbar.php),
+The unconverted module and its documentation: [`classic-lotgd/drnknsbar.php`](../../classic-lotgd/drnknsbar.php),
 [`docs/modules/drnknsbar.md`](../../docs/modules/drnknsbar.md).

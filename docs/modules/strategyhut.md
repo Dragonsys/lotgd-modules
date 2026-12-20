@@ -1,6 +1,6 @@
 # The Strategy Hut
 
-`modules/strategyhut.php` · **Category:** Village · **Version:** 1.0.2 · **Author:** Atrus
+`classic-lotgd/strategyhut.php` · **Category:** Village · **Version:** 1.0.2 · **Author:** Atrus
 **Requires:** None
 
 ## Summary

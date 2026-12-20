@@ -1,6 +1,6 @@
 # Die Wolkeninsel
 
-`modules/wolkeninsel.php` · **Category:** Burg · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
+`classic-lotgd/wolkeninsel.php` · **Category:** Burg · **Version:** 1.0 · **Author:** Apollon und BansheeElhayn
 **Requires:** burg 1.2
 **Source:** Burgpack.zip from dragonprime-reborn.ca
 

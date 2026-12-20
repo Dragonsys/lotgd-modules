@@ -1,6 +1,6 @@
 # Race - gefallener Engel
 
-`modules/racegefallenerEngel.php` · **Category:** Spezialrassen · **Version:** 1.0 · **Author:** Haku
+`classic-lotgd/racegefallenerEngel.php` · **Category:** Spezialrassen · **Version:** 1.0 · **Author:** Haku
 **Requires:** None (village needs `cities`)
 **Source:** Races__racegefallenrEngel.zip from dragonprime-reborn.ca
 

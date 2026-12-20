@@ -52,5 +52,5 @@ Admins can change the date in the module's settings; the month and weekday names
 - Install picks the random date within 13 months, 30 days and 8 weekdays whatever the settings say (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/calendar.php`](../../modules/calendar.php),
+The unconverted module and its documentation: [`classic-lotgd/calendar.php`](../../classic-lotgd/calendar.php),
 [`docs/modules/calendar.md`](../../docs/modules/calendar.md).

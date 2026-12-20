@@ -1,6 +1,6 @@
 # Smoke Screen
 
-`modules/smokescreen.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/smokescreen.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

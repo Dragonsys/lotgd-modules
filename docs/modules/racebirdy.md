@@ -1,6 +1,6 @@
 # Race - Birdy
 
-`modules/racebirdy.php` · **Category:** Races · **Version:** 1.3 · **Author:** Victor Clarke (aka Lord Sephiroth), help from Kalazaar
+`classic-lotgd/racebirdy.php` · **Category:** Races · **Version:** 1.3 · **Author:** Victor Clarke (aka Lord Sephiroth), help from Kalazaar
 **Requires:** None (village needs `cities`)
 **Source:** Races__race-birdy.zip from dragonprime-reborn.ca
 

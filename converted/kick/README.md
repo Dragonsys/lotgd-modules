@@ -45,5 +45,5 @@ No player preferences.
 - The page still ends with a village link, though it is reached from a bio.
 
 ## Original
-The unconverted module and its documentation: [`modules/kick.php`](../../modules/kick.php),
+The unconverted module and its documentation: [`classic-lotgd/kick.php`](../../classic-lotgd/kick.php),
 [`docs/modules/kick.md`](../../docs/modules/kick.md).

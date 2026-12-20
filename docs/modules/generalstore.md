@@ -1,6 +1,6 @@
 # General Store
 
-`modules/generalstore.php` · **Category:** Bkobjects · **Version:** 1.1 · **Author:** Billie Kennedy
+`classic-lotgd/generalstore.php` · **Category:** Bkobjects · **Version:** 1.1 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** generalstore.zip from dragonprime-reborn.ca
 

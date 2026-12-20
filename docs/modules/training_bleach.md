@@ -1,6 +1,6 @@
 # Training Grounds (Bleach)
 
-`modules/training_bleach.php` · **Category:** Training · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/training_bleach.php` · **Category:** Training · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** specialtysystem 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

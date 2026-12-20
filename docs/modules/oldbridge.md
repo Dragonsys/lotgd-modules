@@ -1,6 +1,6 @@
 # Old Bridge
 
-`modules/oldbridge.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/oldbridge.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** oldbridge_098.zip from dragonprime-reborn.ca
 

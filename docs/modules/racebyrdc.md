@@ -1,6 +1,6 @@
 # Race - Byrd (city)
 
-`modules/racebyrdc.php` · **Category:** Races · **Version:** 1.03 · **Author:** Enhas
+`classic-lotgd/racebyrdc.php` · **Category:** Races · **Version:** 1.03 · **Author:** Enhas
 **Requires:** None (village needs `cities`)
 **Source:** Races__racebyrdc.zip from dragonprime-reborn.ca
 

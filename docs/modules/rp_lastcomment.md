@@ -1,6 +1,6 @@
 # RP last comment when/in
 
-`modules/rp_lastcomment.php` · **Category:** RP Modules · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/rp_lastcomment.php` · **Category:** RP Modules · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** cities (checked at install only)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

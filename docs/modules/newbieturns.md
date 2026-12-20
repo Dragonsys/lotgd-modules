@@ -1,6 +1,6 @@
 # Newbie Turns
 
-`modules/newbieturns.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/newbieturns.php` · **Category:** General · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** newbieturns.zip from dragonprime-reborn.ca
 

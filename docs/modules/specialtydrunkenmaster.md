@@ -1,6 +1,6 @@
 # Specialty - Drunken Master
 
-`modules/specialtydrunkenmaster.php` · **Category:** AW-Specialties · **Version:** 1.21+jt · **Author:** Aelia, with Iori
+`classic-lotgd/specialtydrunkenmaster.php` · **Category:** AW-Specialties · **Version:** 1.21+jt · **Author:** Aelia, with Iori
 **Requires:** drinks 1.1
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

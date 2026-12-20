@@ -31,5 +31,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/bankedgold.php`](../../modules/bankedgold.php),
+The unconverted module and its documentation: [`classic-lotgd/bankedgold.php`](../../classic-lotgd/bankedgold.php),
 [`docs/modules/bankedgold.md`](../../docs/modules/bankedgold.md).

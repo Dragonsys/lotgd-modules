@@ -1,6 +1,6 @@
 # Tim Hortons
 
-`modules/tims.php` · **Category:** Village · **Version:** 2.0 · **Author:** Bradinn
+`classic-lotgd/tims.php` · **Category:** Village · **Version:** 2.0 · **Author:** Bradinn
 **Requires:** None
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (tims.zip)
 

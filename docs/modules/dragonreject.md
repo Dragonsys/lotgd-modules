@@ -1,6 +1,6 @@
 # Dragon Reject
 
-`modules/dragonreject.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** RPGee.com
+`classic-lotgd/dragonreject.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** RPGee.com
 **Requires:** None
 **Source:** dragonreject.zip from dragonprime-reborn.ca
 

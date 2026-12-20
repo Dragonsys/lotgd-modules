@@ -101,5 +101,5 @@ and `itemclass` (one rule per class), made on install and kept on uninstall.
   That the game's navigation check accepts such encoded addresses was read from the code, not tried.
 
 ## Original
-The unconverted module and its documentation: [`modules/itemdat_editor.php`](../../modules/itemdat_editor.php),
-[`modules/itemdat/`](../../modules/itemdat/), [`docs/modules/itemdat_editor.md`](../../docs/modules/itemdat_editor.md).
+The unconverted module and its documentation: [`classic-lotgd/itemdat_editor.php`](../../classic-lotgd/itemdat_editor.php),
+[`classic-lotgd/itemdat/`](../../classic-lotgd/itemdat/), [`docs/modules/itemdat_editor.md`](../../docs/modules/itemdat_editor.md).

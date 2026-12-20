@@ -1,6 +1,6 @@
 # Race - Pirate
 
-`modules/racepirate.php` · **Category:** Races · **Version:** 1.0 · **Author:** John McNally, based on troll race by Eric Stevens
+`classic-lotgd/racepirate.php` · **Category:** Races · **Version:** 1.0 · **Author:** John McNally, based on troll race by Eric Stevens
 **Requires:** None (the village needs `cities`)
 **Source:** piratepack.zip from dragonprime-reborn.ca
 

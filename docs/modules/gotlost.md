@@ -1,6 +1,6 @@
 # Getting Lost
 
-`modules/gotlost.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Hatfield - Arune
+`classic-lotgd/gotlost.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Hatfield - Arune
 **Requires:** None
 **Source:** gotlost98.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Big Red Button
 
-`modules/bigredbutton.php` · **Category:** Joke · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/bigredbutton.php` · **Category:** Joke · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 **Source:** bigredbutton.zip from dragonprime-reborn.ca
 

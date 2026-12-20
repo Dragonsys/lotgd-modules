@@ -1,6 +1,6 @@
 # Money Box
 
-`modules/moneybox.php` · **Category:** Village · **Version:** D14-M05-Y2008 · **Author:** Dan Hall
+`classic-lotgd/moneybox.php` · **Category:** Village · **Version:** D14-M05-Y2008 · **Author:** Dan Hall
 **Requires:** None
 **Source:** moneybox.zip from dragonprime-reborn.ca
 

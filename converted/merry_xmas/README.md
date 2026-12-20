@@ -34,5 +34,5 @@ None.
 - The banner is static; the original's moving colours cannot be done without a script.
 
 ## Original
-The unconverted module and its documentation: [`modules/merry_xmas.php`](../../modules/merry_xmas.php),
+The unconverted module and its documentation: [`classic-lotgd/merry_xmas.php`](../../classic-lotgd/merry_xmas.php),
 [`docs/modules/merry_xmas.md`](../../docs/modules/merry_xmas.md).

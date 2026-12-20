@@ -1,6 +1,6 @@
 # Lays
 
-`modules/lays.php` · **Category:** General · **Version:** 2.2 · **Author:** Hex
+`classic-lotgd/lays.php` · **Category:** General · **Version:** 2.2 · **Author:** Hex
 **Requires:** None (needs a patched lovers module that fires `loverlay`)
 **Source:** lays.zip from dragonprime-reborn.ca
 

@@ -37,5 +37,5 @@ and the page says how much was found.
   tune it.
 
 ## Original
-The unconverted module and its documentation: [`modules/gravegold.php`](../../modules/gravegold.php),
+The unconverted module and its documentation: [`classic-lotgd/gravegold.php`](../../classic-lotgd/gravegold.php),
 [`docs/modules/gravegold.md`](../../docs/modules/gravegold.md).

@@ -1,6 +1,6 @@
 # Temple of Shadow and Light
 
-`modules/temple.php` · **Category:** Gardens · **Version:** 1.51 · **Author:** Chris Vorndran
+`classic-lotgd/temple.php` · **Category:** Gardens · **Version:** 1.51 · **Author:** Chris Vorndran
 **Requires:** alignment 1.76 (Chris Vorndran)
 **Source:** temple1.zip from dragonprime-reborn.ca
 

@@ -61,5 +61,5 @@ specialty are turned away by fairies. The event happens at most once a day.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/foilwench2.php`](../../modules/foilwench2.php),
+The unconverted module and its documentation: [`classic-lotgd/foilwench2.php`](../../classic-lotgd/foilwench2.php),
 [`docs/modules/foilwench2.md`](../../docs/modules/foilwench2.md).

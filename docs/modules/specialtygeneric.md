@@ -1,6 +1,6 @@
 # Specialty - Generic
 
-`modules/specialtygeneric.php` · **Category:** Theming · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/specialtygeneric.php` · **Category:** Theming · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (gemdust_wayback)
 

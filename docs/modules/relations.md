@@ -1,6 +1,6 @@
 # Relations
 
-`modules/relations.php` · **Category:** Diplomacy · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/relations.php` · **Category:** Diplomacy · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses the `cities` module's `homecity` pref)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -51,5 +51,5 @@ different mount starts its age at 0. A prize mount from the `prizemount` module 
   warning before the mount weakens or dies.
 
 ## Original
-The unconverted module and its documentation: [`modules/mountage.php`](../../modules/mountage.php),
+The unconverted module and its documentation: [`classic-lotgd/mountage.php`](../../classic-lotgd/mountage.php),
 [`docs/modules/mountage.md`](../../docs/modules/mountage.md).

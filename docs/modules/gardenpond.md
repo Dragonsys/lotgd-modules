@@ -1,6 +1,6 @@
 # Garden Pond
 
-`modules/gardenpond.php` · **Category:** Gardens · **Version:** 1.09 · **Author:** Jake Taft (Zanzaras), based on Shawn Strider's Lily Pond
+`classic-lotgd/gardenpond.php` · **Category:** Gardens · **Version:** 1.09 · **Author:** Jake Taft (Zanzaras), based on Shawn Strider's Lily Pond
 **Requires:** None
 **Source:** GardenPond Module.zip from dragonprime-reborn.ca
 

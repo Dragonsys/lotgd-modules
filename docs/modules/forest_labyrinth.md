@@ -1,6 +1,6 @@
 # Forest Labyrinth
 
-`modules/forest_labyrinth.php` · **Category:** RPGSL · **Version:** 1.02 · **Author:** RPGSL and Joker
+`classic-lotgd/forest_labyrinth.php` · **Category:** RPGSL · **Version:** 1.02 · **Author:** RPGSL and Joker
 **Requires:** None
 **Source:** forest_labyrinth.zip from dragonprime-reborn.ca
 

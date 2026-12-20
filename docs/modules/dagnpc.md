@@ -1,6 +1,6 @@
 # NPC Characters - Dag
 
-`modules/dagnpc.php` · **Category:** NPCs · **Version:** 2.1 · **Author:** Lonny Luberts
+`classic-lotgd/dagnpc.php` · **Category:** NPCs · **Version:** 2.1 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** dagnpc.zip from dragonprime-reborn.ca
 

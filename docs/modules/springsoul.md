@@ -1,6 +1,6 @@
 # Gypsy Addon - Spring a Soul
 
-`modules/springsoul.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/springsoul.php` · **Category:** Gypsy · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** springsoul.zip from dragonprime-reborn.ca
 

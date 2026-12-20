@@ -72,5 +72,5 @@ None.
   unknown location back to the main village.
 
 ## Original
-The unconverted module and its documentation: [`modules/thecell.php`](../../modules/thecell.php),
-[`modules/lib/thecell.php`](../../modules/lib/thecell.php), [`docs/modules/thecell.md`](../../docs/modules/thecell.md).
+The unconverted module and its documentation: [`classic-lotgd/thecell.php`](../../classic-lotgd/thecell.php),
+[`classic-lotgd/lib/thecell.php`](../../classic-lotgd/lib/thecell.php), [`docs/modules/thecell.md`](../../docs/modules/thecell.md).

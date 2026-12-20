@@ -1,6 +1,6 @@
 # Aelia's Gem Shop
 
-`modules/aelia.php` · **Category:** Village · **Version:** 1.3 · **Author:** Aelia, minor update by Iori (modified by MarcTheSlayer)
+`classic-lotgd/aelia.php` · **Category:** Village · **Version:** 1.3 · **Author:** Aelia, minor update by Iori (modified by MarcTheSlayer)
 **Requires:** None
 **Source:** aelia.zip from dragonprime-reborn.ca
 

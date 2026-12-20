@@ -33,5 +33,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/bio_laston.php`](../../modules/bio_laston.php),
+The unconverted module and its documentation: [`classic-lotgd/bio_laston.php`](../../classic-lotgd/bio_laston.php),
 [`docs/modules/bio_laston.md`](../../docs/modules/bio_laston.md).

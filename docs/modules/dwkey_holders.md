@@ -1,6 +1,6 @@
 # Dwelling Key Holders
 
-`modules/dwkey_holders.php` · **Category:** Dwellings · **Version:** 0.0.1 · **Author:** MarcTheSlayer for Contessa
+`classic-lotgd/dwkey_holders.php` · **Category:** Dwellings · **Version:** 0.0.1 · **Author:** MarcTheSlayer for Contessa
 **Requires:** dwellings 20060105
 **Source:** Dwellings__dwkey_holders_v0.0.1.zip from dragonprime-reborn.ca
 

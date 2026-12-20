@@ -1,6 +1,6 @@
 # Forest Spook
 
-`modules/forestspook.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/forestspook.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** forestspook.zip from dragonprime-reborn.ca
 

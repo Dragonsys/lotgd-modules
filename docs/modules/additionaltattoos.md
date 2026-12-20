@@ -1,6 +1,6 @@
 # Additional Tattoos
 
-`modules/additionaltattoos.php` · **Category:** Village · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/additionaltattoos.php` · **Category:** Village · **Version:** 0.1 · **Author:** dying
 **Requires:** petra 1.3
 
 ## Summary

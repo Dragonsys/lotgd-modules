@@ -1,6 +1,6 @@
 # Race - Robot
 
-`modules/racerobot.php` · **Category:** Races · **Version:** 1.0.1 · **Author:** Dan Hall, based on the Humans race by Eric Stevens
+`classic-lotgd/racerobot.php` · **Category:** Races · **Version:** 1.0.1 · **Author:** Dan Hall, based on the Humans race by Eric Stevens
 **Requires:** None (the village needs `cities`)
 **Source:** improbable_races.zip from dragonprime-reborn.ca
 

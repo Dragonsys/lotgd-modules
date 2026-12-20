@@ -1,6 +1,6 @@
 # Trollish Spa
 
-`modules/spa.php` · **Category:** Village · **Version:** 1.3 · **Author:** Booger
+`classic-lotgd/spa.php` · **Category:** Village · **Version:** 1.3 · **Author:** Booger
 **Requires:** `racetroll` (its village name is read at install; install fails if it is missing)
 
 ## Summary

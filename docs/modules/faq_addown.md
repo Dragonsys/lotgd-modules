@@ -1,6 +1,6 @@
 # FAQ - Add Your Own
 
-`modules/faq_addown.php` · **Category:** FAQ · **Version:** 0.0.2 · **Author:** MarcTheSlayer, written for Sara
+`classic-lotgd/faq_addown.php` · **Category:** FAQ · **Version:** 0.0.2 · **Author:** MarcTheSlayer, written for Sara
 **Requires:** None
 **Source:** faq_addown_v0.0.2.zip from dragonprime-reborn.ca
 

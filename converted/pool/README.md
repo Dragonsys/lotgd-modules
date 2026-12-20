@@ -32,5 +32,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/pool.php`](../../modules/pool.php),
+The unconverted module and its documentation: [`classic-lotgd/pool.php`](../../classic-lotgd/pool.php),
 [`docs/modules/pool.md`](../../docs/modules/pool.md).

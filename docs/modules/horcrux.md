@@ -1,6 +1,6 @@
 # Horcrux
 
-`modules/horcrux.php` · **Category:** PvP · **Version:** 1.01 · **Author:** Nicholas Moline, bugfix by ShadowRaven
+`classic-lotgd/horcrux.php` · **Category:** PvP · **Version:** 1.01 · **Author:** Nicholas Moline, bugfix by ShadowRaven
 **Requires:** alignment (any version)
 **Source:** Horcrux.zip from dragonprime-reborn.ca
 

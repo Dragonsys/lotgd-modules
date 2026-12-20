@@ -57,5 +57,5 @@ she dropped); or she trips the player back and beats them (news line). Doing not
 - After the other outcomes the event shows no links of its own: the player is on the village page.
 
 ## Original
-The unconverted module and its documentation: [`modules/littleoldlady.php`](../../modules/littleoldlady.php),
+The unconverted module and its documentation: [`classic-lotgd/littleoldlady.php`](../../classic-lotgd/littleoldlady.php),
 [`docs/modules/littleoldlady.md`](../../docs/modules/littleoldlady.md).

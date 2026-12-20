@@ -1,6 +1,6 @@
 # Ice Caravan
 
-`modules/icecaravan.php` · **Category:** Travel · **Version:** 1.3 · **Author:** Shannon Brown
+`classic-lotgd/icecaravan.php` · **Category:** Travel · **Version:** 1.3 · **Author:** Shannon Brown
 **Requires:** icetown 1.3
 
 ## Summary

@@ -1,6 +1,6 @@
 # Battle Arena
 
-`modules/battlearena.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts
+`classic-lotgd/battlearena.php` · **Category:** PQcomp · **Version:** 2.2 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** battlearena98.zip from dragonprime-reborn.ca
 

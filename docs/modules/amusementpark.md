@@ -1,6 +1,6 @@
 # Amusement Park
 
-`modules/amusementpark.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, modularized by sixf00t4, debugged by DaveS
+`classic-lotgd/amusementpark.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, modularized by sixf00t4, debugged by DaveS
 **Requires:** None declared; in practice needs `parkprizes` (stores the "entered" flag) and attraction modules to be useful
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

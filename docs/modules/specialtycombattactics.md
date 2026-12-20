@@ -1,6 +1,6 @@
 # Specialty - Combat Tactics
 
-`modules/specialtycombattactics.php` · **Category:** Specialties · **Version:** 0.2a · **Author:** CJ Vaughn based on Dark Arts specialty by Eric Stevens
+`classic-lotgd/specialtycombattactics.php` · **Category:** Specialties · **Version:** 0.2a · **Author:** CJ Vaughn based on Dark Arts specialty by Eric Stevens
 **Requires:** None
 **Source:** Specialties__specialtycombattactics.zip from dragonprime-reborn.ca
 

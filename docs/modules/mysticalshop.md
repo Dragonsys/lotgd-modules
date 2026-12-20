@@ -1,6 +1,6 @@
 # Equipment Shop
 
-`modules/mysticalshop.php` · **Category:** Equipment Shop · **Version:** 3.813 · **Author:** Eth, enhanced by White Knight
+`classic-lotgd/mysticalshop.php` · **Category:** Equipment Shop · **Version:** 3.813 · **Author:** Eth, enhanced by White Knight
 **Requires:** None
 **Source:** mysticalshop3813.zip from dragonprime-reborn.ca
 

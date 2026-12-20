@@ -1,6 +1,6 @@
 # Race - Archangel
 
-`modules/racearchangel_city.php` · **Category:** Races · **Version:** 2.0 · **Author:** RPGSL with modifications by RPGee.com
+`classic-lotgd/racearchangel_city.php` · **Category:** Races · **Version:** 2.0 · **Author:** RPGSL with modifications by RPGee.com
 **Requires:** alignment 1.8, racehuman (core)
 **Source:** Races__racearchangel_city0.zip from dragonprime-reborn.ca
 

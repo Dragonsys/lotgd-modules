@@ -55,5 +55,5 @@ None.
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/tutor.php`](../../modules/tutor.php),
+The unconverted module and its documentation: [`classic-lotgd/tutor.php`](../../classic-lotgd/tutor.php),
 [`docs/modules/tutor.md`](../../docs/modules/tutor.md).

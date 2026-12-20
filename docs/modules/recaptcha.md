@@ -1,6 +1,6 @@
 # Google ReCaptcha Plugin
 
-`modules/recaptcha.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/recaptcha.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (PHP curl extension must be loaded to install)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

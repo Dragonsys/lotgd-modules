@@ -1,6 +1,6 @@
 # Bluspring's Encounter
 
-`modules/bluspring.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/bluspring.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** bluspring.zip from dragonprime-reborn.ca
 

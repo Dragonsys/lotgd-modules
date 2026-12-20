@@ -1,6 +1,6 @@
 # Beggars Lane
 
-`modules/beggarslane.php` · **Category:** Village · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/beggarslane.php` · **Category:** Village · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (uses alignment if active)
 **Source:** beggarslane.zip from dragonprime-reborn.ca
 

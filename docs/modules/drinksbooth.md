@@ -1,6 +1,6 @@
 # Drinks Booth
 
-`modules/drinksbooth.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by Vanessa and DaveS
+`classic-lotgd/drinksbooth.php` · **Category:** Amusement Park · **Version:** 1.13 · **Author:** Kalazaar, tweaks by Vanessa and DaveS
 **Requires:** amusementpark (Amusement Park by Kalazaar), parkprizes (Park Prizes by Kalazaar)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

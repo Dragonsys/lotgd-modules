@@ -1,6 +1,6 @@
 # Myrrdin's House
 
-`modules/myrrdin.php` · **Category:** Alley · **Version:** 1.1 · **Author:** Spider
+`classic-lotgd/myrrdin.php` · **Category:** Alley · **Version:** 1.1 · **Author:** Spider
 **Requires:** darkalley (checked at install, no version)
 **Source:** darkalley.zip from dragonprime-reborn.ca
 

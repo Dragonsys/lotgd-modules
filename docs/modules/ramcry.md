@@ -1,6 +1,6 @@
 # Ramius' Crystals
 
-`modules/ramcry.php` · **Category:** Graveyard · **Version:** 1.01 · **Author:** Chris Vorndran
+`classic-lotgd/ramcry.php` · **Category:** Graveyard · **Version:** 1.01 · **Author:** Chris Vorndran
 **Requires:** None (uses the `ramiusfavors` hook from the graveyard)
 **Source:** ramcry.zip from dragonprime-reborn.ca
 

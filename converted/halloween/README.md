@@ -92,5 +92,5 @@ None.
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/halloween.php`](../../modules/halloween.php),
+The unconverted module and its documentation: [`classic-lotgd/halloween.php`](../../classic-lotgd/halloween.php),
 [`docs/modules/halloween.md`](../../docs/modules/halloween.md).

@@ -1,6 +1,6 @@
 # Specialty - Waldläufer (Ranger, Fertigkeiten version)
 
-`modules/specialtywaldlaeufer.php` · **Category:** Specialties · **Version:** 0.96 · **Author:** Michael Jandke
+`classic-lotgd/specialtywaldlaeufer.php` · **Category:** Specialties · **Version:** 0.96 · **Author:** Michael Jandke
 **Requires:** fertigkeiten 1.0, alignment 1.13
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

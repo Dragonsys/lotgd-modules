@@ -1,6 +1,6 @@
 # Dwellings Cost Wood
 
-`modules/dwcostwood.php` · **Category:** Dwellings · **Version:** 5.01 · **Author:** Sixf00t4, DaveS upgrade
+`classic-lotgd/dwcostwood.php` · **Category:** Dwellings · **Version:** 5.01 · **Author:** Sixf00t4, DaveS upgrade
 **Requires:** dwellings 20051118, lumberyard 5.0 (by DaveS)
 **Source:** Dwellings__dwcostmaterials0.zip from dragonprime-reborn.ca
 

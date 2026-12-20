@@ -1,6 +1,6 @@
 # City Weather
 
-`modules/city_weather.php` · **Category:** Cities · **Version:** 3.0.1 · **Author:** Talisman, modified by MarcTheSlayer
+`classic-lotgd/city_weather.php` · **Category:** Cities · **Version:** 3.0.1 · **Author:** Talisman, modified by MarcTheSlayer
 **Requires:** cityprefs 20070417
 **Source:** Cities__city_weather_v3.0.1.zip from dragonprime-reborn.ca
 

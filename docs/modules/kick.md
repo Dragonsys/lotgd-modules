@@ -1,6 +1,6 @@
 # Kick Player
 
-`modules/kick.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/kick.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** kick.zip from dragonprime-reborn.ca
 

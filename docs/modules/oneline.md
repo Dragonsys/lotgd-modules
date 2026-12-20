@@ -1,6 +1,6 @@
 # Oneliners
 
-`modules/oneline.php` · **Category:** General · **Version:** 1.0 · **Author:** Lurch
+`classic-lotgd/oneline.php` · **Category:** General · **Version:** 1.0 · **Author:** Lurch
 **Requires:** None
 **Source:** oneline.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Dwellings Antiplunder
 
-`modules/dwellings_antiplunder.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/dwellings_antiplunder.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** dwellings_plunder 1.02, dwellings 20060212
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

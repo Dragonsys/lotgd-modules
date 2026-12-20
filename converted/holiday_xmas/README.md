@@ -42,5 +42,5 @@ During a date window (default December 15 to 25) the game text is re-themed for 
 - The Christmas replacements are broad and case-insensitive ("Bank", "Village", "Dragon" and so on), so they also change words that contain them, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_xmas.php`](../../modules/holiday_xmas.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_xmas.php`](../../classic-lotgd/holiday_xmas.php),
 [`docs/modules/holiday_xmas.md`](../../docs/modules/holiday_xmas.md).

@@ -51,5 +51,5 @@ With the defaults (both ends 4) nothing ever changes; set `shortday` and `longda
   matter.
 
 ## Original
-The unconverted module and its documentation: [`modules/dayrandomizer.php`](../../modules/dayrandomizer.php),
+The unconverted module and its documentation: [`classic-lotgd/dayrandomizer.php`](../../classic-lotgd/dayrandomizer.php),
 [`docs/modules/dayrandomizer.md`](../../docs/modules/dayrandomizer.md).

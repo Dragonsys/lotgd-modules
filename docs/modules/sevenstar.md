@@ -1,6 +1,6 @@
 # Seven Star Tattoo
 
-`modules/sevenstar.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/sevenstar.php` · **Category:** Extraordinary Abilities · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** petra 1.0 (Petra the Tattoo Artist), inventory 1.0 (XChrisX)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

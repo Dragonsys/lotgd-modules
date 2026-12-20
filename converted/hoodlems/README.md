@@ -36,5 +36,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/hoodlems.php`](../../modules/hoodlems.php),
+The unconverted module and its documentation: [`classic-lotgd/hoodlems.php`](../../classic-lotgd/hoodlems.php),
 [`docs/modules/hoodlems.md`](../../docs/modules/hoodlems.md).

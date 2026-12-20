@@ -1,6 +1,6 @@
 # Specialty - Chronomancy
 
-`modules/specialtychronomancer.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** John M, Enderandrew
+`classic-lotgd/specialtychronomancer.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** John M, Enderandrew
 **Requires:** None (optional tie-in with lonnycastle)
 **Source:** Specialties__specialtychronomancer.zip from dragonprime-reborn.ca
 

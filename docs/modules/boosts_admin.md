@@ -1,6 +1,6 @@
 # Boosts - Admin control module
 
-`modules/boosts_admin.php` · **Category:** Boosts · **Version:** 1.2 · **Author:** R4000
+`classic-lotgd/boosts_admin.php` · **Category:** Boosts · **Version:** 1.2 · **Author:** R4000
 **Requires:** None
 **Source:** boosts.zip from dragonprime-reborn.ca
 

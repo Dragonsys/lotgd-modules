@@ -1,6 +1,6 @@
 # Specialty - Profit Skills
 
-`modules/specialtyprofitskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Daniel Cannon
+`classic-lotgd/specialtyprofitskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Daniel Cannon
 **Requires:** None
 **Source:** Specialties__specialtyprofitskills.zip from dragonprime-reborn.ca
 

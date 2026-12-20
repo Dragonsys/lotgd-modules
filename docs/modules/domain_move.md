@@ -1,6 +1,6 @@
 # Domain Has Moved Notifier
 
-`modules/domain_move.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/domain_move.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

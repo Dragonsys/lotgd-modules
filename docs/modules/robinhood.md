@@ -1,6 +1,6 @@
 # Robin Hood and his band of Merry Men
 
-`modules/robinhood.php` · **Category:** Forest Specials · **Version:** 1.46 · **Author:** Lonny Luberts, fixes by SexyCook
+`classic-lotgd/robinhood.php` · **Category:** Forest Specials · **Version:** 1.46 · **Author:** Lonny Luberts, fixes by SexyCook
 **Requires:** None (uses alignment, altcurrency if present)
 **Source:** robinhood.zip from dragonprime-reborn.ca
 

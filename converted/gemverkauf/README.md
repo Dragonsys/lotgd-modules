@@ -55,5 +55,5 @@ Buying lowers the stock and selling raises it, so prices follow it. The module w
 - The stock is shared by all players and changes only by trades and by an administrator; it does not refill by itself. It is not the same as the Gem Trader village event (`gemtrader`), which is a separate module.
 
 ## Original
-The unconverted module and its documentation: [`modules/gemverkauf.php`](../../modules/gemverkauf.php), [`modules/gemverkauf/`](../../modules/gemverkauf/),
+The unconverted module and its documentation: [`classic-lotgd/gemverkauf.php`](../../classic-lotgd/gemverkauf.php), [`classic-lotgd/gemverkauf/`](../../classic-lotgd/gemverkauf/),
 [`docs/modules/gemverkauf.md`](../../docs/modules/gemverkauf.md).

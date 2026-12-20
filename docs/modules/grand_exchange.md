@@ -1,6 +1,6 @@
 # Grand Exchange
 
-`modules/grand_exchange.php` · **Category:** Market · **Version:** 1.0.2 · **Author:** Legend Continuum Team
+`classic-lotgd/grand_exchange.php` · **Category:** Market · **Version:** 1.0.2 · **Author:** Legend Continuum Team
 **Requires:** inventory (for selling and buying items); a namespaced LotGD core (`Lotgd\…` classes, Doctrine DBAL), see Notes
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

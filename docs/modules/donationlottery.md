@@ -1,6 +1,6 @@
 # Cedrik's lottery
 
-`modules/donationlottery.php` · **Category:** Inn · **Version:** 1.01 · **Author:** Eric Stevens, modified by Oliver Brendel to use DP
+`classic-lotgd/donationlottery.php` · **Category:** Inn · **Version:** 1.01 · **Author:** Eric Stevens, modified by Oliver Brendel to use DP
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

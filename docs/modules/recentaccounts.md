@@ -1,6 +1,6 @@
 # Most Recent Accounts
 
-`modules/recentaccounts.php` · **Category:** General · **Version:** 0.1 · **Author:** Chris Vorndran
+`classic-lotgd/recentaccounts.php` · **Category:** General · **Version:** 0.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** recentaccounts.zip from dragonprime-reborn.ca
 

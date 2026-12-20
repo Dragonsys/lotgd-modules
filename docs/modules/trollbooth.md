@@ -1,6 +1,6 @@
 # The Troll Booth
 
-`modules/trollbooth.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** ThriceBornPhoenix
+`classic-lotgd/trollbooth.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** ThriceBornPhoenix
 **Requires:** None (more frequent with `racetroll`)
 **Source:** trollbooth.zip from dragonprime-reborn.ca
 

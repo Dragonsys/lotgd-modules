@@ -1,6 +1,6 @@
 # Das kleine Wesen im Wald (The Little Creature in the Forest)
 
-`modules/kleineswesen.php` · **Category:** Forest Specials · **Version:** 1.55 · **Author:** Oliver Wellinghoff
+`classic-lotgd/kleineswesen.php` · **Category:** Forest Specials · **Version:** 1.55 · **Author:** Oliver Wellinghoff
 **Requires:** None
 **Source:** kleineswesen098.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Jobs
 
-`modules/jobs.php` · **Category:** PQcomp · **Version:** 20050530b · **Author:** Lonny Luberts, contributions by Hex, tweak by DaveS
+`classic-lotgd/jobs.php` · **Category:** PQcomp · **Version:** 20050530b · **Author:** Lonny Luberts, contributions by Hex, tweak by DaveS
 **Requires:** None
 **Source:** jobs.zip from dragonprime-reborn.ca
 

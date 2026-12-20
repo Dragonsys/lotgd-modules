@@ -1,6 +1,6 @@
 # Specialty - Whitelighter Skills
 
-`modules/specialty_whitelighterskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Justin (Diego) Holland - Built with Module Builder by Lonny Luberts
+`classic-lotgd/specialty_whitelighterskills.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Justin (Diego) Holland - Built with Module Builder by Lonny Luberts
 **Requires:** None (intended for the Whitelighter race)
 **Source:** Specialties__specialty_whitelighterskills.zip from dragonprime-reborn.ca
 

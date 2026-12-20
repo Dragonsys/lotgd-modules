@@ -1,6 +1,6 @@
 # Race/Specialty - Reptile
 
-`modules/racespecialtyreptile.php` · **Category:** Race Specialities · **Version:** 1.2 · **Author:** CortalUX
+`classic-lotgd/racespecialtyreptile.php` · **Category:** Race Specialities · **Version:** 1.2 · **Author:** CortalUX
 **Requires:** None (`cities` optional for the village)
 **Source:** Races__racespecialtyreptile.zip from dragonprime-reborn.ca
 

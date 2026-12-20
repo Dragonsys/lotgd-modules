@@ -1,6 +1,6 @@
 # Altar
 
-`modules/altar.php` · **Category:** Forest Specials · **Version:** 2.4 · **Author:** Unknown; converted for 1.x.x and modified by ShadowRaven
+`classic-lotgd/altar.php` · **Category:** Forest Specials · **Version:** 2.4 · **Author:** Unknown; converted for 1.x.x and modified by ShadowRaven
 **Requires:** None
 **Source:** altar.zip from dragonprime-reborn.ca
 

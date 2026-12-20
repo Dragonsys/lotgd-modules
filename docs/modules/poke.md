@@ -1,6 +1,6 @@
 # Poke
 
-`modules/poke.php` · **Category:** General · **Version:** 0.10 · **Author:** Josh Elwell - Sanctum, from an idea by Eragonlive.com
+`classic-lotgd/poke.php` · **Category:** General · **Version:** 0.10 · **Author:** Josh Elwell - Sanctum, from an idea by Eragonlive.com
 **Requires:** None
 **Source:** poke.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Moons
 
-`modules/moons.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/moons.php` · **Category:** General · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 
 ## Summary

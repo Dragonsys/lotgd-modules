@@ -47,5 +47,5 @@ the admin's own text, if one is set. Colour codes and HTML are allowed in the te
 - The module sets `override_forced_nav` although it has no page of its own (harmless, as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/homepagenotifier.php`](../../modules/homepagenotifier.php),
+The unconverted module and its documentation: [`classic-lotgd/homepagenotifier.php`](../../classic-lotgd/homepagenotifier.php),
 [`docs/modules/homepagenotifier.md`](../../docs/modules/homepagenotifier.md).

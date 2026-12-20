@@ -51,6 +51,6 @@ The minimum of each band is the lowest value its setting allows (1, 10, 15). No 
   points (as in 1.1.2). Unlike the staff grant, they write no debug log line and fire no `donation` hook.
 
 ## Original
-The unconverted module and its documentation: [`modules/dpafterdk.php`](../../modules/dpafterdk.php),
-[`modules/dpafterdk/`](../../modules/dpafterdk/), [`modules/arvex/dpafterdk/`](../../modules/arvex/dpafterdk/),
+The unconverted module and its documentation: [`classic-lotgd/dpafterdk.php`](../../classic-lotgd/dpafterdk.php),
+[`classic-lotgd/dpafterdk/`](../../classic-lotgd/dpafterdk/), [`classic-lotgd/arvex/dpafterdk/`](../../classic-lotgd/arvex/dpafterdk/),
 [`docs/modules/dpafterdk.md`](../../docs/modules/dpafterdk.md).

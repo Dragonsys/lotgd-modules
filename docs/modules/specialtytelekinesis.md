@@ -1,6 +1,6 @@
 # Specialty - Telekinesis
 
-`modules/specialtytelekinesis.php` · **Category:** Specialties · **Version:** 1.2 · **Author:** Crazed Lady
+`classic-lotgd/specialtytelekinesis.php` · **Category:** Specialties · **Version:** 1.2 · **Author:** Crazed Lady
 **Requires:** None
 **Source:** Specialties__specialtytelekinesis.zip from dragonprime-reborn.ca
 

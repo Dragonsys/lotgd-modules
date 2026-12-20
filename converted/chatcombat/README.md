@@ -37,5 +37,5 @@ None.
   original); moderators find them in the general commentary view.
 
 ## Original
-The unconverted module and its documentation: [`modules/chatcombat.php`](../../modules/chatcombat.php),
+The unconverted module and its documentation: [`classic-lotgd/chatcombat.php`](../../classic-lotgd/chatcombat.php),
 [`docs/modules/chatcombat.md`](../../docs/modules/chatcombat.md).

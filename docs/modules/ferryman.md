@@ -1,6 +1,6 @@
 # Ferryman
 
-`modules/ferryman.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Ben Wong, based on a concept by Ken Stephens
+`classic-lotgd/ferryman.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Ben Wong, based on a concept by Ken Stephens
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Name Armor or Weapon
 
-`modules/nameaw.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Lord Wolfen (J F Leigh)
+`classic-lotgd/nameaw.php` · **Category:** Lodge · **Version:** 1.2 · **Author:** Lord Wolfen (J F Leigh)
 **Requires:** None
 **Source:** nameaw0.zip from dragonprime-reborn.ca
 

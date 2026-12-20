@@ -1,6 +1,6 @@
 # Forestfindmount
 
-`modules/elis_forestfindmount.php` · **Category:** Eliwoods Module · **Version:** 1.01 · **Author:** Eliwood (2005 by Basilius/Eliwood)
+`classic-lotgd/elis_forestfindmount.php` · **Category:** Eliwoods Module · **Version:** 1.01 · **Author:** Eliwood (2005 by Basilius/Eliwood)
 **Requires:** None
 **Source:** elis_forestfindmount.zip from dragonprime-reborn.ca
 

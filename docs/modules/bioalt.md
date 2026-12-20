@@ -1,6 +1,6 @@
 # Bio Alt
 
-`modules/bioalt.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Dan Norton
+`classic-lotgd/bioalt.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Dan Norton
 **Requires:** None
 
 ## Summary

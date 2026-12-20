@@ -41,5 +41,5 @@ None known. (As in the original, the spar and the gift pages add no links, so th
 the forest.)
 
 ## Original
-The unconverted module and its documentation: [`modules/morna.php`](../../modules/morna.php),
+The unconverted module and its documentation: [`classic-lotgd/morna.php`](../../classic-lotgd/morna.php),
 [`docs/modules/morna.md`](../../docs/modules/morna.md).

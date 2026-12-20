@@ -1,6 +1,6 @@
 # Admin Quickbar
 
-`modules/admin_quickbar.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/admin_quickbar.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

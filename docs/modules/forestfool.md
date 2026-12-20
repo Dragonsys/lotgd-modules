@@ -1,6 +1,6 @@
 # Forest Fool
 
-`modules/forestfool.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/forestfool.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** forestfool.zip from dragonprime-reborn.ca
 

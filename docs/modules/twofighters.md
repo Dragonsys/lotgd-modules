@@ -1,6 +1,6 @@
 # Two Fighters
 
-`modules/twofighters.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** DaFish (with help from FlashDragon)
+`classic-lotgd/twofighters.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** DaFish (with help from FlashDragon)
 **Requires:** alignment 1.7, dag 1.3
 **Source:** twofighters.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Jeweler
 
-`modules/jeweler.php` · **Category:** Village · **Version:** 1.11 · **Author:** Shannon Brown
+`classic-lotgd/jeweler.php` · **Category:** Village · **Version:** 1.11 · **Author:** Shannon Brown
 **Requires:** None
 
 ## Summary

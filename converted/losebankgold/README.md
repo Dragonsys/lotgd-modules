@@ -47,5 +47,5 @@ No player preferences.
   the balance anyway.
 
 ## Original
-The unconverted module and its documentation: [`modules/losebankgold.php`](../../modules/losebankgold.php),
+The unconverted module and its documentation: [`classic-lotgd/losebankgold.php`](../../classic-lotgd/losebankgold.php),
 [`docs/modules/losebankgold.md`](../../docs/modules/losebankgold.md).

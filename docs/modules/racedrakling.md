@@ -1,6 +1,6 @@
 # Race - Drakling
 
-`modules/racedrakling.php` · **Category:** Races · **Version:** 1.1 · **Author:** Thanatos, based on Eric Stevens racehuman
+`classic-lotgd/racedrakling.php` · **Category:** Races · **Version:** 1.1 · **Author:** Thanatos, based on Eric Stevens racehuman
 **Requires:** None
 **Source:** Races__racedrakling.zip from dragonprime-reborn.ca
 

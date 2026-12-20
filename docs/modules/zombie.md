@@ -1,6 +1,6 @@
 # Zombie Outbreak
 
-`modules/zombie.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
+`classic-lotgd/zombie.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Game Events
 
-`modules/gameevents.php` · **Category:** Administrative · **Version:** 0.5 · **Author:** ShadowRaven
+`classic-lotgd/gameevents.php` · **Category:** Administrative · **Version:** 0.5 · **Author:** ShadowRaven
 **Requires:** None
 **Source:** gameevents.zip from dragonprime-reborn.ca
 

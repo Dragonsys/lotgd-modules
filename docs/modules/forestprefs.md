@@ -1,6 +1,6 @@
 # Forest Preferences
 
-`modules/forestprefs.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Thanatos
+`classic-lotgd/forestprefs.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Thanatos
 **Requires:** None
 **Source:** forestprefs.zip from dragonprime-reborn.ca
 

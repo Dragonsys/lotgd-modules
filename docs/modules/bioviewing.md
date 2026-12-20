@@ -1,6 +1,6 @@
 # Bio Viewing
 
-`modules/bioviewing.php` · **Category:** Administrative · **Version:** 3.01 · **Author:** DaveS
+`classic-lotgd/bioviewing.php` · **Category:** Administrative · **Version:** 3.01 · **Author:** DaveS
 **Requires:** None
 **Source:** bioviewing0.zip from dragonprime-reborn.ca
 

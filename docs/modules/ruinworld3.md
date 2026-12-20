@@ -1,6 +1,6 @@
 # Ruin World 3: The Pyramid
 
-`modules/ruinworld3.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS and MaryAnn
+`classic-lotgd/ruinworld3.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS and MaryAnn
 **Requires:** None (optional lostruins, metalmine, allprefseditor)
 **Source:** ruinworld30.zip from dragonprime-reborn.ca
 

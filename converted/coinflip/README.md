@@ -43,5 +43,5 @@ lose it otherwise. Declining just earns a taunt.
 - None known. The Yes/No choices stay GET links, as the bundled random events' do.
 
 ## Original
-The unconverted module and its documentation: [`modules/coinflip.php`](../../modules/coinflip.php),
+The unconverted module and its documentation: [`classic-lotgd/coinflip.php`](../../classic-lotgd/coinflip.php),
 [`docs/modules/coinflip.md`](../../docs/modules/coinflip.md).

@@ -1,6 +1,6 @@
 # Settings
 
-`modules/settings.php` · **Category:** Miscellaneous · **Version:** 0.0.1 · **Author:** Stephen Kise
+`classic-lotgd/settings.php` · **Category:** Miscellaneous · **Version:** 0.0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

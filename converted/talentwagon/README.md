@@ -52,5 +52,5 @@ may gain a charm point; one who is not loses gold and hitpoints. A second job th
 - The `justice` setting was never used by the original and is still not used (its label says so).
 
 ## Original
-The unconverted module and its documentation: [`modules/talentwagon.php`](../../modules/talentwagon.php),
+The unconverted module and its documentation: [`classic-lotgd/talentwagon.php`](../../classic-lotgd/talentwagon.php),
 [`docs/modules/talentwagon.md`](../../docs/modules/talentwagon.md).

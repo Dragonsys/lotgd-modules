@@ -1,6 +1,6 @@
 # Portable Potions
 
-`modules/potions.php` · **Category:** PQcomp · **Version:** 1.54 · **Author:** Lonny Luberts (0.9.8 conversion by Frederic Hutow, contributions JT Traub)
+`classic-lotgd/potions.php` · **Category:** PQcomp · **Version:** 1.54 · **Author:** Lonny Luberts (0.9.8 conversion by Frederic Hutow, contributions JT Traub)
 **Requires:** None
 **Source:** portablepotions98.zip from dragonprime-reborn.ca
 

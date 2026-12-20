@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Builds compatible-modules.json, the list of converted modules a Resurrection Enhanced game may install.
+"""Builds compatible-modules.json, the list of modules a Resurrection Enhanced game may install.
 
 The list takes every module docs/README.md marks as converted and tested for Resurrection (the Conversion column is a
-tick) and not bundled with Resurrection (the Resurrection column is a cross). For each one it records the version its
-file declares, the commit of this repo that was hashed, the oldest Resurrection Enhanced version the module works with
-(min_game), and the SHA-256 of every PHP file the module ships, at the path the file has in a game folder:
+tick, and the module is in converted/) or as new or rewritten for it (the Conversion column is a sparkle, and the
+module is in enhanced/), and not bundled with Resurrection (the Resurrection column is a cross). For each one it
+records the version its file declares, the commit of this repo that was hashed, the oldest Resurrection Enhanced
+version the module works with (min_game), and the SHA-256 of every PHP file the module ships, at the path the file has
+in a game folder:
 
 - converted/<m>/<m>.php is modules/<m>.php
 - converted/<m>/lib/<f>.php is modules/lib/<f>.php
 - converted/<m>/<m>/<...>.php is modules/<m>/<...>.php
+
+and the same for a module in enhanced/. In the game, modules/ is the game's own modules folder.
 
 A file is hashed with CRLF line ends read as LF, so a copy saved with either line end matches. The game installs,
 activates, reinstalls or uninstalls such a module only when every listed file of one listed version is in its game
@@ -42,7 +46,9 @@ FORMAT = 1
 MIN_GAME = '1.5.0'
 # Modules that need a newer game than MIN_GAME, by module name.
 MIN_GAME_BY_MODULE = {}
-ROW = re.compile(r'^\| ❌ \| [^|]* \| ✅ \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
+ROW = re.compile(r'^\| ❌ \| [^|]* \| (✅|✨) \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
+# The folder that holds a module's files, by the icon in the row's Conversion column.
+FOLDERS = {'✅': 'converted', '✨': 'enhanced'}
 VERSION = re.compile(r'''["']version["']\s*=>\s*["']([^"']+)["']''')
 HEX40 = re.compile(r'\A[0-9a-f]{40}\Z')
 HEX64 = re.compile(r'\A[0-9a-f]{64}\Z')
@@ -56,9 +62,9 @@ def fingerprint(path):
     return hashlib.sha256(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
 
 
-def module_files(module):
+def module_files(module, folder):
     """Every PHP file the module ships, by its path in a game folder."""
-    base = ROOT / 'converted' / module
+    base = ROOT / folder / module
     files = {}
     for path in sorted(base.rglob('*.php')):
         relative = path.relative_to(base).as_posix()
@@ -67,7 +73,7 @@ def module_files(module):
         else:
             raise SystemExit(f'{module}: {relative} has no place in a game folder')
     if 'modules/' + module + '.php' not in files:
-        raise SystemExit(f'{module}: no converted/{module}/{module}.php')
+        raise SystemExit(f'{module}: no {folder}/{module}/{module}.php')
     return dict(sorted(files.items()))
 
 
@@ -77,22 +83,28 @@ def version_key(version):
 
 def read_checkout(allow_dirty):
     # Only what is hashed must match HEAD: the modules and the table that names the tested ones.
-    status = git('status', '--porcelain', '--', 'converted', 'docs/README.md')
+    status = git('status', '--porcelain', '--', 'converted', 'enhanced', 'docs/README.md')
     if status.strip() and not allow_dirty:
         raise SystemExit('The checkout has changes; commit or remove them first:\n' + status)
     commit = git('rev-parse', 'HEAD').strip()
-    names = sorted({m.group(1) for line in (ROOT / 'docs' / 'README.md').read_text(encoding='utf-8').splitlines()
-                    for m in [ROW.match(line)] if m})
-    if not names:
-        raise SystemExit('No converted and tested module found in docs/README.md')
+    folders = {}
+    for line in (ROOT / 'docs' / 'README.md').read_text(encoding='utf-8').splitlines():
+        row = ROW.match(line)
+        if row:
+            module, folder = row.group(2), FOLDERS[row.group(1)]
+            if folders.setdefault(module, folder) != folder:
+                raise SystemExit(f'{module}: listed as both converted and new or rewritten in docs/README.md')
+    if not folders:
+        raise SystemExit('No converted or new and tested module found in docs/README.md')
     owners, modules = {}, {}
-    for module in names:
-        files = module_files(module)
+    for module in sorted(folders):
+        folder = folders[module]
+        files = module_files(module, folder)
         for path in files:
             if path in owners:
                 raise SystemExit(f'{path} is shipped by both {owners[path]} and {module}')
             owners[path] = module
-        source = (ROOT / 'converted' / module / (module + '.php')).read_text(encoding='utf-8', errors='replace')
+        source = (ROOT / folder / module / (module + '.php')).read_text(encoding='utf-8', errors='replace')
         versions = set(VERSION.findall(source))
         if len(versions) != 1:
             raise SystemExit(f'{module}: expected one declared version, found {sorted(versions)}')

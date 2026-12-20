@@ -1,6 +1,6 @@
 # Pawn Shop
 
-`modules/pawnshop.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/pawnshop.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** pawnshop.zip from dragonprime-reborn.ca
 

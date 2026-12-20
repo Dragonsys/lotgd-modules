@@ -1,6 +1,6 @@
 # Grave Speak
 
-`modules/gravespeak.php` · **Category:** Graveyard · **Version:** 0.9 · **Author:** Chris Vorndran
+`classic-lotgd/gravespeak.php` · **Category:** Graveyard · **Version:** 0.9 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** gravespeak.zip from dragonprime-reborn.ca
 

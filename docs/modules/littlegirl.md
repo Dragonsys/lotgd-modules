@@ -1,6 +1,6 @@
 # Lost Little Girl
 
-`modules/littlegirl.php` · **Category:** Forest Specials · **Version:** 1.46 · **Author:** defproc, fixes by DaveS, kickme and SexyCook
+`classic-lotgd/littlegirl.php` · **Category:** Forest Specials · **Version:** 1.46 · **Author:** defproc, fixes by DaveS, kickme and SexyCook
 **Requires:** None (supports alignment)
 **Source:** littlegirl.zip from dragonprime-reborn.ca
 

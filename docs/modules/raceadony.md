@@ -1,6 +1,6 @@
 # Race - Adony
 
-`modules/raceadony.php` · **Category:** Races · **Version:** 1.02 · **Author:** Enhas, based on racecat by Shannon Brown
+`classic-lotgd/raceadony.php` · **Category:** Races · **Version:** 1.02 · **Author:** Enhas, based on racecat by Shannon Brown
 **Requires:** racehuman 1.0
 **Source:** Races__raceadony.zip from dragonprime-reborn.ca
 

@@ -40,5 +40,5 @@ Preferences: none.
 - The Continue choice is a GET link, as the game's own random events use.
 
 ## Original
-The unconverted module and its documentation: [`modules/findfoolgold.php`](../../modules/findfoolgold.php),
+The unconverted module and its documentation: [`classic-lotgd/findfoolgold.php`](../../classic-lotgd/findfoolgold.php),
 [`docs/modules/findfoolgold.md`](../../docs/modules/findfoolgold.md).

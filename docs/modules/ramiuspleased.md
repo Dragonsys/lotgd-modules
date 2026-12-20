@@ -1,6 +1,6 @@
 # Ramius is Pleased
 
-`modules/ramiuspleased.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/ramiuspleased.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** ramiuspleased.zip from dragonprime-reborn.ca
 

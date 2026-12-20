@@ -1,6 +1,6 @@
 # Vending Machine
 
-`modules/vending.php` · **Category:** Village Specials · **Version:** 0.3 · **Author:** Chris Vorndran
+`classic-lotgd/vending.php` · **Category:** Village Specials · **Version:** 0.3 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** vending.zip from dragonprime-reborn.ca
 

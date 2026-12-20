@@ -1,6 +1,6 @@
 # Adventures of 2 Warriors
 
-`modules/twowarriors.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kyle Spence (Ignatus)
+`classic-lotgd/twowarriors.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kyle Spence (Ignatus)
 **Requires:** None
 **Source:** twowarriors.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Forest Fight value for dragonpoints
 
-`modules/dkspent_ffsvalue.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - Mad Props to XChrisX, updated by Kendaer
+`classic-lotgd/dkspent_ffsvalue.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - Mad Props to XChrisX, updated by Kendaer
 **Requires:** dkspent_savepoints 20050511
 **Source:** dkspent_ffsvalue0.zip from dragonprime-reborn.ca
 

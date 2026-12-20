@@ -1,6 +1,6 @@
 # No New Account Creation
 
-`modules/nocreate.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
+`classic-lotgd/nocreate.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
 **Requires:** None
 **Source:** sucreate.zip from dragonprime-reborn.ca
 

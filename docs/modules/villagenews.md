@@ -1,6 +1,6 @@
 # Village News
 
-`modules/villagenews.php` · **Category:** PQcomp · **Version:** 1.05 · **Author:** Lonny Luberts, modified by Oliver Brendel
+`classic-lotgd/villagenews.php` · **Category:** PQcomp · **Version:** 1.05 · **Author:** Lonny Luberts, modified by Oliver Brendel
 **Requires:** None
 **Source:** villagenews98.zip from dragonprime-reborn.ca
 

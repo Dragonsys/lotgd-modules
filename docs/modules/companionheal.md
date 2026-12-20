@@ -1,6 +1,6 @@
 # Companion Heal
 
-`modules/companionheal.php` · **Category:** Forest · **Version:** 1.1 · **Author:** Qwyxzl
+`classic-lotgd/companionheal.php` · **Category:** Forest · **Version:** 1.1 · **Author:** Qwyxzl
 **Requires:** None (needs core companions, 1.1.1+)
 **Source:** companionheal.zip from dragonprime-reborn.ca
 

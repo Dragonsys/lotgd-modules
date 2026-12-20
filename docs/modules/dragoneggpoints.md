@@ -1,6 +1,6 @@
 # Dragon Egg Points
 
-`modules/dragoneggpoints.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
+`classic-lotgd/dragoneggpoints.php` · **Category:** Dragon Expansion · **Version:** 1.0 · **Author:** DaveS
 **Requires:** None declared (reads `mindk` from the `dragoneggs` module; part of the Dragon Eggs expansion)
 **Source:** dragoneggs0.zip from dragonprime-reborn.ca
 

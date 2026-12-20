@@ -1,6 +1,6 @@
 # Specialty - Paladin
 
-`modules/specialtypaladin.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Enderandrew aka T. J. Brumfield, DaveS Modifications
+`classic-lotgd/specialtypaladin.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Enderandrew aka T. J. Brumfield, DaveS Modifications
 **Requires:** alignment 1.13
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

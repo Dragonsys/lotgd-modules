@@ -61,5 +61,5 @@ in the navigation. A new day resets the count.
   original's nav did.
 
 ## Original
-The unconverted module and its documentation: [`modules/banknin.php`](../../modules/banknin.php),
+The unconverted module and its documentation: [`classic-lotgd/banknin.php`](../../classic-lotgd/banknin.php),
 [`docs/modules/banknin.md`](../../docs/modules/banknin.md).

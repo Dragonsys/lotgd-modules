@@ -41,5 +41,5 @@ None.
   nothing. Left unchanged, as it does not break anything.
 
 ## Original
-The unconverted module and its documentation: [`modules/rvent.php`](../../modules/rvent.php),
+The unconverted module and its documentation: [`classic-lotgd/rvent.php`](../../classic-lotgd/rvent.php),
 [`docs/modules/rvent.md`](../../docs/modules/rvent.md).

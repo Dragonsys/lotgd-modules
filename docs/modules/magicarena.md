@@ -1,6 +1,6 @@
 # Magical Arena
 
-`modules/magicarena.php` · **Category:** Village · **Version:** 1.1 · **Author:** Kalazaar
+`classic-lotgd/magicarena.php` · **Category:** Village · **Version:** 1.1 · **Author:** Kalazaar
 **Requires:** arena 1.4 (also uses witchgarden for ingredients and clanforge for the shop/mixing links)
 **Source:** arena.zip from dragonprime-reborn.ca
 

@@ -34,5 +34,5 @@ None.
 None known. The page still shows who has donated, which some players may consider private.
 
 ## Original
-The unconverted module and its documentation: [`modules/topdonators.php`](../../modules/topdonators.php),
+The unconverted module and its documentation: [`classic-lotgd/topdonators.php`](../../classic-lotgd/topdonators.php),
 [`docs/modules/topdonators.md`](../../docs/modules/topdonators.md).

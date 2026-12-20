@@ -83,5 +83,5 @@ One more setting, `secret`, is made at install and is not shown: the server's ke
 - The Quiz HQ and its quiz pages are open to every player; only the village link is hidden when the quiz is closed.
 
 ## Original
-The unconverted module and its documentation: [`modules/quizload.php`](../../modules/quizload.php),
-[`modules/quizload/quizload.php`](../../modules/quizload/quizload.php), [`docs/modules/quizload.md`](../../docs/modules/quizload.md).
+The unconverted module and its documentation: [`classic-lotgd/quizload.php`](../../classic-lotgd/quizload.php),
+[`classic-lotgd/quizload/quizload.php`](../../classic-lotgd/quizload/quizload.php), [`docs/modules/quizload.md`](../../docs/modules/quizload.md).

@@ -51,5 +51,5 @@ There are no preferences.
   game's own Ramius pages), so the link is on the Mausoleum page, which fires `mausoleum`.
 
 ## Original
-The unconverted module and its documentation: [`modules/consolation.php`](../../modules/consolation.php),
+The unconverted module and its documentation: [`classic-lotgd/consolation.php`](../../classic-lotgd/consolation.php),
 [`docs/modules/consolation.md`](../../docs/modules/consolation.md).

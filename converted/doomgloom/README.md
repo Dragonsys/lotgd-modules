@@ -98,5 +98,5 @@ One player preference, shown only (not editable):
 - The Spectral Sword and Shield of Ramius are still recognised only by their exact coloured names.
 
 ## Original
-The unconverted module and its documentation: [`modules/doomgloom.php`](../../modules/doomgloom.php),
+The unconverted module and its documentation: [`classic-lotgd/doomgloom.php`](../../classic-lotgd/doomgloom.php),
 [`docs/modules/doomgloom.md`](../../docs/modules/doomgloom.md).

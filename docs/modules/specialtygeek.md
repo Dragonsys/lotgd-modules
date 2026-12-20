@@ -1,6 +1,6 @@
 # Specialty - Geek
 
-`modules/specialtygeek.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** God R4000 (Peter Corcoran)
+`classic-lotgd/specialtygeek.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** God R4000 (Peter Corcoran)
 **Requires:** None (optional: alignment)
 **Source:** Specialties__specialtygeek.zip from dragonprime-reborn.ca
 

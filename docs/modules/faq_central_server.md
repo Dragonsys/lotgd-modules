@@ -1,6 +1,6 @@
 # FAQ for Classic Server
 
-`modules/faq_central_server.php` · **Category:** General · **Version:** 2.0 · **Author:** Catscradler
+`classic-lotgd/faq_central_server.php` · **Category:** General · **Version:** 2.0 · **Author:** Catscradler
 **Requires:** None
 
 ## Summary

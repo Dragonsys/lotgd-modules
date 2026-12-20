@@ -1,6 +1,6 @@
 # Charmed One's Shop
 
-`modules/charmshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Seeker
+`classic-lotgd/charmshop.php` · **Category:** Village · **Version:** 1.1 · **Author:** Seeker
 **Requires:** None
 **Source:** charmshop0.zip from dragonprime-reborn.ca
 

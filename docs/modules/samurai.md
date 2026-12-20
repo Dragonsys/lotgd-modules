@@ -1,6 +1,6 @@
 # Samurai
 
-`modules/samurai.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/samurai.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** samurai.zip from dragonprime-reborn.ca
 

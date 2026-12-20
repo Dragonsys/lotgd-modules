@@ -1,6 +1,6 @@
 # SMF Integration
 
-`modules/smfbridge.php` · **Category:** Forums · **Version:** 1.0 · **Author:** Simon Welsh (smf code from phpbb.php), ShadowRaven (Melissa Sturman) SMF bridge
+`classic-lotgd/smfbridge.php` · **Category:** Forums · **Version:** 1.0 · **Author:** Simon Welsh (smf code from phpbb.php), ShadowRaven (Melissa Sturman) SMF bridge
 **Requires:** None (an SMF 1.x forum database)
 **Source:** smfbridge.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Tactical Studio
 
-`modules/tactics.php` · **Category:** Village · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/tactics.php` · **Category:** Village · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** tactics.zip from dragonprime-reborn.ca
 

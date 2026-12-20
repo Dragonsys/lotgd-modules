@@ -32,5 +32,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gotlost.php`](../../modules/gotlost.php),
+The unconverted module and its documentation: [`classic-lotgd/gotlost.php`](../../classic-lotgd/gotlost.php),
 [`docs/modules/gotlost.md`](../../docs/modules/gotlost.md).

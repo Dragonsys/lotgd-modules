@@ -1,6 +1,6 @@
 # Circulum Vitae - Regen Buff Reward
 
-`modules/circulumregen.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Iori, based on Circulum Vitae - Additional Turns by Oliver Brendel
+`classic-lotgd/circulumregen.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Iori, based on Circulum Vitae - Additional Turns by Oliver Brendel
 **Requires:** None (needs circulum to be useful, but does not declare it)
 **Source:** cv_modulepack2.zip from dragonprime-reborn.ca
 

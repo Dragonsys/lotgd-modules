@@ -1,6 +1,6 @@
 # Frosty the Snowman - Addon
 
-`modules/warfrosty_addon.php` · **Category:** Clanwar · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/warfrosty_addon.php` · **Category:** Clanwar · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** clanwar 1.9, frosty 1.0
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 

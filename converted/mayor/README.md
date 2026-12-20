@@ -54,5 +54,5 @@ No player preferences.
 - The forum address is shown as text, not as a link.
 
 ## Original
-The unconverted module and its documentation: [`modules/mayor.php`](../../modules/mayor.php),
+The unconverted module and its documentation: [`classic-lotgd/mayor.php`](../../classic-lotgd/mayor.php),
 [`docs/modules/mayor.md`](../../docs/modules/mayor.md).

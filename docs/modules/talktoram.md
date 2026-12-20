@@ -1,6 +1,6 @@
 # Talk Ramius
 
-`modules/talktoram.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/talktoram.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** talktoram0.zip from dragonprime-reborn.ca
 

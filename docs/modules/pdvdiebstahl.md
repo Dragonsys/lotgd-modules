@@ -1,6 +1,6 @@
 # PdV - Diebstahl
 
-`modules/pdvdiebstahl.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
+`classic-lotgd/pdvdiebstahl.php` · **Category:** Der Platz der Voelker · **Version:** 1.0 · **Author:** Oliver Wellinghoff
 **Requires:** wettkampf (Platz der Voelker), mod_rp (Moderate Roleplay); uses lib/fert.php
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

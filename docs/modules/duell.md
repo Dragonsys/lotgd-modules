@@ -1,6 +1,6 @@
 # Duel
 
-`modules/duell.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr based on Eth's Random Bandit Attacks
+`classic-lotgd/duell.php` · **Category:** Der kleine Angler · **Version:** 1.0 · **Author:** Simon A. Scherr based on Eth's Random Bandit Attacks
 **Requires:** None (uses `altcurrency` if active)
 **Source:** NB-Core/modules, _old_dragonprime_snapshot (Der kleine Angler.rar)
 

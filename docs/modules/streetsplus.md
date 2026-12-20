@@ -1,6 +1,6 @@
 # Streets Plus
 
-`modules/streetsplus.php` · **Category:** Streets · **Version:** 1.0 · **Author:** Radioactivebloke, modified by Sigg
+`classic-lotgd/streetsplus.php` · **Category:** Streets · **Version:** 1.0 · **Author:** Radioactivebloke, modified by Sigg
 **Requires:** None
 **Source:** streetsplus.zip from dragonprime-reborn.ca
 

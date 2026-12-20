@@ -1,6 +1,6 @@
 # Turn cap for dragonkillers
 
-`modules/turnscap.php` · **Category:** General · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/turnscap.php` · **Category:** General · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** turnscap0.zip from dragonprime-reborn.ca
 

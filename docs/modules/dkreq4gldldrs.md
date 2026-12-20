@@ -1,6 +1,6 @@
 # Dragon kill requirement for guild leaders
 
-`modules/dkreq4gldldrs.php` · **Category:** Clan · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/dkreq4gldldrs.php` · **Category:** Clan · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** dkreq4gldldrs.zip from dragonprime-reborn.ca
 

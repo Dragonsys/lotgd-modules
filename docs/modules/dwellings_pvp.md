@@ -1,6 +1,6 @@
 # Dwellings PvP
 
-`modules/dwellings_pvp.php` · **Category:** Dwellings · **Version:** 1.2 · **Author:** Chris Vorndran
+`classic-lotgd/dwellings_pvp.php` · **Category:** Dwellings · **Version:** 1.2 · **Author:** Chris Vorndran
 **Requires:** dwellings 1.0
 **Source:** Dwellings__dwellings_pvp.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Avatars
 
-`modules/avatars.php` · **Category:** General · **Version:** 2.6 · **Author:** CortalUX, based upon code by Lonnyl and Anpera
+`classic-lotgd/avatars.php` · **Category:** General · **Version:** 2.6 · **Author:** CortalUX, based upon code by Lonnyl and Anpera
 **Requires:** None
 **Source:** avatars.zip from dragonprime-reborn.ca
 

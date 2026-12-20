@@ -1,6 +1,6 @@
 # Specialty - Gladiator
 
-`modules/specialtygladiator.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Rolland - based on Mystic Powers by Eric Stevens
+`classic-lotgd/specialtygladiator.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Rolland - based on Mystic Powers by Eric Stevens
 **Requires:** None
 **Source:** Specialties__Specialty - Gladiator.zip from dragonprime-reborn.ca
 

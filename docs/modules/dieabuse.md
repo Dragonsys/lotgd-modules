@@ -1,6 +1,6 @@
 # Resurrection Abuse Protection
 
-`modules/dieabuse.php` · **Category:** General · **Version:** 1.0 · **Author:** Michael Tartre
+`classic-lotgd/dieabuse.php` · **Category:** General · **Version:** 1.0 · **Author:** Michael Tartre
 **Requires:** None
 **Source:** dieabuse.zip from dragonprime-reborn.ca
 

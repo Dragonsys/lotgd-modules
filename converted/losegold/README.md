@@ -31,5 +31,5 @@ None. No player preferences.
   is too harsh.
 
 ## Original
-The unconverted module and its documentation: [`modules/losegold.php`](../../modules/losegold.php),
+The unconverted module and its documentation: [`classic-lotgd/losegold.php`](../../classic-lotgd/losegold.php),
 [`docs/modules/losegold.md`](../../docs/modules/losegold.md).

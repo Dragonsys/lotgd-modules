@@ -54,5 +54,5 @@ Clan News module.
   clock and the Shades line). They can run together and then show two blocks; a host will normally pick one.
 
 ## Original
-The unconverted module and its documentation: [`modules/citynews.php`](../../modules/citynews.php),
+The unconverted module and its documentation: [`classic-lotgd/citynews.php`](../../classic-lotgd/citynews.php),
 [`docs/modules/citynews.md`](../../docs/modules/citynews.md).

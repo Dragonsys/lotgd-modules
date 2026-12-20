@@ -1,6 +1,6 @@
 # Demeanor in HOF
 
-`modules/hofdemeanor.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/hofdemeanor.php` · **Category:** Alignment · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** alignment 1.9
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

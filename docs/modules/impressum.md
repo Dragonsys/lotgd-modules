@@ -1,6 +1,6 @@
 # Impressum
 
-`modules/impressum.php` · **Category:** Informativ · **Version:** 1.02 · **Author:** Arvex
+`classic-lotgd/impressum.php` · **Category:** Informativ · **Version:** 1.02 · **Author:** Arvex
 **Requires:** None
 **Source:** impressum.zip from dragonprime-reborn.ca
 

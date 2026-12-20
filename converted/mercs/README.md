@@ -49,5 +49,5 @@ has too few gems is attacked and loses 9% of their hitpoints (never below 1).
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/mercs.php`](../../modules/mercs.php),
+The unconverted module and its documentation: [`classic-lotgd/mercs.php`](../../classic-lotgd/mercs.php),
 [`docs/modules/mercs.md`](../../docs/modules/mercs.md).

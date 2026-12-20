@@ -1,6 +1,6 @@
 # New Mail
 
-`modules/mail.php` · **Category:** Gameplay · **Version:** 0.0.2 · **Author:** Stephen Kise
+`classic-lotgd/mail.php` · **Category:** Gameplay · **Version:** 0.0.2 · **Author:** Stephen Kise
 **Requires:** Legend of the Blue Dragon core; see Notes
 **Source:** lotgd-archivist/lotbd-modules (src)
 

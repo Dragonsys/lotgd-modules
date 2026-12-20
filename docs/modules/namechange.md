@@ -1,6 +1,6 @@
 # User Rename
 
-`modules/namechange.php` · **Category:** Lodge · **Version:** beta · **Author:** Haku/Chicu, thanks to XChrisX and Nightborn
+`classic-lotgd/namechange.php` · **Category:** Lodge · **Version:** beta · **Author:** Haku/Chicu, thanks to XChrisX and Nightborn
 **Requires:** None
 **Source:** namechange.zip from dragonprime-reborn.ca
 

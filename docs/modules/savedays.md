@@ -1,6 +1,6 @@
 # Save Days
 
-`modules/savedays.php` · **Category:** General · **Version:** 1.00 · **Author:** ShinobiIceSlayer
+`classic-lotgd/savedays.php` · **Category:** General · **Version:** 1.00 · **Author:** ShinobiIceSlayer
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

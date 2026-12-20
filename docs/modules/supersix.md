@@ -1,6 +1,6 @@
 # Six's Super Six
 
-`modules/supersix.php` · **Category:** Inn · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/supersix.php` · **Category:** Inn · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** supersix.zip from dragonprime-reborn.ca
 

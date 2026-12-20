@@ -1,6 +1,6 @@
 # template Map
 
-`modules/templatemap.php` · **Category:** Maps · **Version:** 20050404 · **Author:** sixf00t4
+`classic-lotgd/templatemap.php` · **Category:** Maps · **Version:** 20050404 · **Author:** sixf00t4
 **Requires:** cartographer 20050318 (Sixf00t4)
 **Source:** cartographer.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Random Bounty
 
-`modules/rndbounty.php` · **Category:** Forest Specials · **Version:** 1.23 · **Author:** Lonny Luberts
+`classic-lotgd/rndbounty.php` · **Category:** Forest Specials · **Version:** 1.23 · **Author:** Lonny Luberts
 **Requires:** None (needs the `bounty` table from Dag Durnick's module)
 **Source:** 98rndbounty.zip from dragonprime-reborn.ca
 

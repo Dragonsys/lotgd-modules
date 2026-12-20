@@ -1,6 +1,6 @@
 # Superuser List
 
-`modules/superuserList.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Stephen Kise
+`classic-lotgd/superuserList.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Stephen Kise
 **Requires:** None (needs the `faq` module to be reachable)
 **Source:** lotgd-archivist/lotbd-modules (src)
 

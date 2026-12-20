@@ -1,6 +1,6 @@
 # Stat changing values for items
 
-`modules/inv_statvalues.php` · **Category:** Inventory · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/inv_statvalues.php` · **Category:** Inventory · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** inventory 2.0
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

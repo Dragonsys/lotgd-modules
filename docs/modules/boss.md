@@ -1,6 +1,6 @@
 # Walka z Bossem (Boss Fight)
 
-`modules/boss.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
+`classic-lotgd/boss.php` · **Category:** Ciuf · **Version:** 0.1.0 · **Author:** Ciuf
 **Requires:** None declared (uses the `rep` module's settings and prefs, and a `bosses` table it does not create)
 **Source:** lotgd-archivist/smok (modules)
 

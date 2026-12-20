@@ -1,6 +1,6 @@
 # Amulet of Fingol
 
-`modules/fingol.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/fingol.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

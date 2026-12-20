@@ -1,6 +1,6 @@
 # Well-wisher module
 
-`modules/heidi.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/heidi.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (resets `tynan` prefs when DK points are reallocated)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Dwellings Coffer Ban
 
-`modules/coffer_ban.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/coffer_ban.php` · **Category:** Dwellings · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None (an add-on for the Dwellings module)
 **Source:** coffer_ban.zip from dragonprime-reborn.ca
 

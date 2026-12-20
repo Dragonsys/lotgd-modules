@@ -1,6 +1,6 @@
 # Alignment for HoF
 
-`modules/alignmenthof.php` · **Category:** General · **Version:** 1.1 · **Author:** danbi
+`classic-lotgd/alignmenthof.php` · **Category:** General · **Version:** 1.1 · **Author:** danbi
 **Requires:** None (reads Alignment Core prefs)
 **Source:** alignmenthof0.zip from dragonprime-reborn.ca
 

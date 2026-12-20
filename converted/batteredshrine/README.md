@@ -41,5 +41,5 @@ having the gems, changes nothing. The module counts how many times each player d
 - `totalgems` still counts donations, not gems, when `gemcost` is above 1 (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/batteredshrine.php`](../../modules/batteredshrine.php),
+The unconverted module and its documentation: [`classic-lotgd/batteredshrine.php`](../../classic-lotgd/batteredshrine.php),
 [`docs/modules/batteredshrine.md`](../../docs/modules/batteredshrine.md).

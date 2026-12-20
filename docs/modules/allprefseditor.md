@@ -1,6 +1,6 @@
 # Allprefs Editor
 
-`modules/allprefseditor.php` · **Category:** Administrative · **Version:** 1.0b · **Author:** DaveS, modified by MarcTheSlayer
+`classic-lotgd/allprefseditor.php` · **Category:** Administrative · **Version:** 1.0b · **Author:** DaveS, modified by MarcTheSlayer
 **Requires:** None (useful only with modules that use the "allprefs" system)
 **Source:** allprefseditor0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Instant Banking
 
-`modules/instabank.php` · **Category:** Forest · **Version:** 20080918 · **Author:** Kevin Hatfield - Arune (options by sixf00t4), modified by MarcTheSlayer
+`classic-lotgd/instabank.php` · **Category:** Forest · **Version:** 20080918 · **Author:** Kevin Hatfield - Arune (options by sixf00t4), modified by MarcTheSlayer
 **Requires:** None
 **Source:** instabank.zip from dragonprime-reborn.ca
 

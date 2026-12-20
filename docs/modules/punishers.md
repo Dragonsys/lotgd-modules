@@ -1,6 +1,6 @@
 # The Punishers - Swift and Sharp
 
-`modules/punishers.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/punishers.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** alignment 1.72
 **Source:** punishers.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Crying Lady
 
-`modules/crying.php` · **Category:** Inn Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/crying.php` · **Category:** Inn Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None declared (needs `breakin` to ever trigger; optional `matthias`)
 
 ## Summary

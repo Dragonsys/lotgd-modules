@@ -1,6 +1,6 @@
 # Superuser Link
 
-`modules/sulink.php` · **Category:** Administrative · **Version:** 0.11 · **Author:** Chris Vorndran
+`classic-lotgd/sulink.php` · **Category:** Administrative · **Version:** 0.11 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** sulink.zip from dragonprime-reborn.ca
 

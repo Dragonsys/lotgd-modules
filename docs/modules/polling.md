@@ -1,6 +1,6 @@
 # Polling For Propositions
 
-`modules/polling.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/polling.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** polling.zip from dragonprime-reborn.ca
 

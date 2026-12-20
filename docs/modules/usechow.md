@@ -1,6 +1,6 @@
 # Use Chow
 
-`modules/usechow.php` · **Category:** PQcomp · **Version:** 1.53 · **Author:** Lonny Luberts (0.9.8 conversion by Frederic Hutow, contributions by mprowler)
+`classic-lotgd/usechow.php` · **Category:** PQcomp · **Version:** 1.53 · **Author:** Lonny Luberts (0.9.8 conversion by Frederic Hutow, contributions by mprowler)
 **Requires:** None
 **Source:** chow98.zip from dragonprime-reborn.ca
 

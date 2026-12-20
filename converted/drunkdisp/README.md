@@ -49,5 +49,5 @@ of -1 shows the `sober` text. Installing refuses if the drinks module is not ins
   the step never goes past `drunk10` (in 1.1.x a value over 104 showed an empty text).
 
 ## Original
-The unconverted module and its documentation: [`modules/drunkdisp.php`](../../modules/drunkdisp.php),
+The unconverted module and its documentation: [`classic-lotgd/drunkdisp.php`](../../classic-lotgd/drunkdisp.php),
 [`docs/modules/drunkdisp.md`](../../docs/modules/drunkdisp.md).

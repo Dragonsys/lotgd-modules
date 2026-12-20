@@ -1,6 +1,6 @@
 # Weekend Events
 
-`modules/corona_virus.php` · **Category:** Events · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/corona_virus.php` · **Category:** Events · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Specialty - Summoner
 
-`modules/specialtysummoner.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington
+`classic-lotgd/specialtysummoner.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington
 **Requires:** None
 **Source:** Specialties__specialtysummoner.zip from dragonprime-reborn.ca
 

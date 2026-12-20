@@ -71,5 +71,5 @@ No player preferences.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/altar.php`](../../modules/altar.php),
+The unconverted module and its documentation: [`classic-lotgd/altar.php`](../../classic-lotgd/altar.php),
 [`docs/modules/altar.md`](../../docs/modules/altar.md).

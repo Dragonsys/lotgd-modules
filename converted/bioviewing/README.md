@@ -58,5 +58,5 @@ because their names do not start with `user_`): `mastersee` (see all details) an
   form of the game's own bio line.
 
 ## Original
-The unconverted module and its documentation: [`modules/bioviewing.php`](../../modules/bioviewing.php),
+The unconverted module and its documentation: [`classic-lotgd/bioviewing.php`](../../classic-lotgd/bioviewing.php),
 [`docs/modules/bioviewing.md`](../../docs/modules/bioviewing.md).

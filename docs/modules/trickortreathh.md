@@ -1,6 +1,6 @@
 # Trick or Treat - Haunted House
 
-`modules/trickortreathh.php` · **Category:** Haunted House · **Version:** 1.0 · **Author:** Kalazaar Incorporated, edited and cloned by KainStrider
+`classic-lotgd/trickortreathh.php` · **Category:** Haunted House · **Version:** 1.0 · **Author:** Kalazaar Incorporated, edited and cloned by KainStrider
 **Requires:** None declared (reached only from the `hauntedhouse` module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Dragon Queen
 
-`modules/dragonqueen.php` · **Category:** Forest Specials · **Version:** 1.31 · **Author:** Kalazaar
+`classic-lotgd/dragonqueen.php` · **Category:** Forest Specials · **Version:** 1.31 · **Author:** Kalazaar
 **Requires:** None
 **Source:** dragonqueen00.zip from dragonprime-reborn.ca
 

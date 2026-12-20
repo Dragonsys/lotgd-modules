@@ -1,6 +1,6 @@
 # Log Slow Modules
 
-`modules/logslowmodules.php` · **Category:** Images · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/logslowmodules.php` · **Category:** Images · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Random Forest Healer
 
-`modules/forestheal.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Joshua Ecklund
+`classic-lotgd/forestheal.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Joshua Ecklund
 **Requires:** None
 **Source:** forestheal.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Barrel
 
-`modules/barrel.php` · **Category:** Village Specials · **Version:** 20070321 · **Author:** Sixf00t4
+`classic-lotgd/barrel.php` · **Category:** Village Specials · **Version:** 20070321 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** barrel.zip from dragonprime-reborn.ca
 

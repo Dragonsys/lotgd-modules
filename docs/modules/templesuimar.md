@@ -1,6 +1,6 @@
 # Temple of Suimar
 
-`modules/templesuimar.php` · **Category:** Village · **Version:** 1.0 · **Author:** John M, based on Goblin Hotel by Shannon Brown
+`classic-lotgd/templesuimar.php` · **Category:** Village · **Version:** 1.0 · **Author:** John M, based on Goblin Hotel by Shannon Brown
 **Requires:** drinks 1.1 (core)
 **Source:** templesuimar.zip from dragonprime-reborn.ca
 

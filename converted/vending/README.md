@@ -53,5 +53,5 @@ lost, news line).
 - After the soda the event shows no links of its own: the player is back on the village page.
 
 ## Original
-The unconverted module and its documentation: [`modules/vending.php`](../../modules/vending.php),
+The unconverted module and its documentation: [`classic-lotgd/vending.php`](../../classic-lotgd/vending.php),
 [`docs/modules/vending.md`](../../docs/modules/vending.md).

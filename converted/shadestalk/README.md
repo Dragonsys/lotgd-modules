@@ -39,5 +39,5 @@ None.
 - As in the original, the page does not check that the player is dead; it is only offered from the Shades.
 
 ## Original
-The unconverted module and its documentation: [`modules/shadestalk.php`](../../modules/shadestalk.php),
+The unconverted module and its documentation: [`classic-lotgd/shadestalk.php`](../../classic-lotgd/shadestalk.php),
 [`docs/modules/shadestalk.md`](../../docs/modules/shadestalk.md).

@@ -56,5 +56,5 @@ has at least that many), or nothing. There are no choices; the player gets a lin
   after it.
 
 ## Original
-The unconverted module and its documentation: [`modules/villagethief.php`](../../modules/villagethief.php),
+The unconverted module and its documentation: [`classic-lotgd/villagethief.php`](../../classic-lotgd/villagethief.php),
 [`docs/modules/villagethief.md`](../../docs/modules/villagethief.md).

@@ -1,6 +1,6 @@
 # Block Forgotten Passwords when Maxon reached
 
-`modules/forgottenpasswordblocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/forgottenpasswordblocker.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

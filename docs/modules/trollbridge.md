@@ -1,6 +1,6 @@
 # Troll Bridge
 
-`modules/trollbridge.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/trollbridge.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** `racetroll` 1.0 (by Eric Stevens)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Specialty - Waffenmeister (Weapon Master)
 
-`modules/specialtywaffenmeister.php` · **Category:** Specialties · **Version:** 0.95 · **Author:** Michael Jandke
+`classic-lotgd/specialtywaffenmeister.php` · **Category:** Specialties · **Version:** 0.95 · **Author:** Michael Jandke
 **Requires:** None (part of the fertigkeiten package)
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

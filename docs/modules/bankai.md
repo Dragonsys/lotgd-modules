@@ -1,6 +1,6 @@
 # Bankai
 
-`modules/bankai.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/bankai.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

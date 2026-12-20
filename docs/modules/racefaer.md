@@ -1,6 +1,6 @@
 # Race - Faerie
 
-`modules/racefaer.php` · **Category:** Races · **Version:** 1.11 · **Author:** Chris Vorndran
+`classic-lotgd/racefaer.php` · **Category:** Races · **Version:** 1.11 · **Author:** Chris Vorndran
 **Requires:** raceelf (checked at install)
 **Source:** Races__racefaer.zip from dragonprime-reborn.ca
 

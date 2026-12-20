@@ -1,6 +1,6 @@
 # Proxy Blocker
 
-`modules/proxyblock.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** Simon Welsh
+`classic-lotgd/proxyblock.php` · **Category:** Administrative · **Version:** 1.1.0 · **Author:** Simon Welsh
 **Requires:** None (optionally PEAR Net_DNSBL, bundled)
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

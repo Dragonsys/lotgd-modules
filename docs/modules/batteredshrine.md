@@ -1,6 +1,6 @@
 # Battered Shrine
 
-`modules/batteredshrine.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/batteredshrine.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** batteredshrine_v1x.zip from dragonprime-reborn.ca
 

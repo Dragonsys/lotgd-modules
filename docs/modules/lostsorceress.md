@@ -1,6 +1,6 @@
 # Lost Sorceress
 
-`modules/lostsorceress.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** shadowblack
+`classic-lotgd/lostsorceress.php` · **Category:** Forest Specials · **Version:** 2.0 · **Author:** shadowblack
 **Requires:** None declared (needs `modules/alignment/func.php` from the alignment module)
 **Source:** lostsorceress.zip from dragonprime-reborn.ca
 

@@ -54,5 +54,5 @@ No player preferences.
 - As in the original, it does not check `wayofthehero` item levels.
 
 ## Original
-The unconverted module and its documentation: [`modules/smith.php`](../../modules/smith.php),
+The unconverted module and its documentation: [`classic-lotgd/smith.php`](../../classic-lotgd/smith.php),
 [`docs/modules/smith.md`](../../docs/modules/smith.md).

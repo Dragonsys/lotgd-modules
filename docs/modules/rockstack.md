@@ -1,6 +1,6 @@
 # Akatsuchi's Rock Stacking
 
-`modules/rockstack.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kurt Mills
+`classic-lotgd/rockstack.php` · **Category:** Village · **Version:** 1.0 · **Author:** Kurt Mills
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

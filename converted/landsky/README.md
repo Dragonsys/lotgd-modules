@@ -56,5 +56,5 @@ bright to make out the moon(s).
 - The module's own page (`runmodule.php?module=landsky`) is empty, as in the original; nothing links to it.
 
 ## Original
-The unconverted module and its documentation: [`modules/landsky.php`](../../modules/landsky.php),
-[`modules/landsky/`](../../modules/landsky/), [`docs/modules/landsky.md`](../../docs/modules/landsky.md).
+The unconverted module and its documentation: [`classic-lotgd/landsky.php`](../../classic-lotgd/landsky.php),
+[`classic-lotgd/landsky/`](../../classic-lotgd/landsky/), [`docs/modules/landsky.md`](../../docs/modules/landsky.md).

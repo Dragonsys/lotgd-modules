@@ -1,6 +1,6 @@
 # jQuery Commentary
 
-`modules/jQueryCommentary.php` · **Category:** Gameplay · **Version:** 1.3.0 · **Author:** Stephen Kise
+`classic-lotgd/jQueryCommentary.php` · **Category:** Gameplay · **Version:** 1.3.0 · **Author:** Stephen Kise
 **Requires:** Legend of the Blue Dragon core (API module and helpers); see Notes
 **Source:** lotgd-archivist/lotbd-modules (src)
 

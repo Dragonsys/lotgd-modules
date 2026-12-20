@@ -1,6 +1,6 @@
 # Specialty - Ninja
 
-`modules/specialtyninja.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/specialtyninja.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** Specialties__specialtyninja.zip from dragonprime-reborn.ca
 

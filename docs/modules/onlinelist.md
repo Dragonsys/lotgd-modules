@@ -1,6 +1,6 @@
 # Alternative Sorting
 
-`modules/onlinelist.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Christian Rutsch
+`classic-lotgd/onlinelist.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** onlinelist.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Mystischer See (Mystic Lake)
 
-`modules/mysticsea.php` · **Category:** Forest Specials · **Version:** 1.05 · **Author:** Arvex
+`classic-lotgd/mysticsea.php` · **Category:** Forest Specials · **Version:** 1.05 · **Author:** Arvex
 **Requires:** None
 **Source:** mysticsea.zip from dragonprime-reborn.ca
 

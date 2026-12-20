@@ -1,6 +1,6 @@
 # Clan Member Cap
 
-`modules/clanmembercap.php` · **Category:** Clan · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/clanmembercap.php` · **Category:** Clan · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** Clans__clanmembercap0.zip from dragonprime-reborn.ca
 

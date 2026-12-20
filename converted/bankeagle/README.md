@@ -72,5 +72,5 @@ past a dragon-kill limit can be refused, and an eagle picture can be shown. Play
   original. `forestbankvulture` and `banknin` do the same; they work side by side.
 
 ## Original
-The unconverted module and its documentation: [`modules/bankeagle.php`](../../modules/bankeagle.php),
-[`modules/bankeagle/`](../../modules/bankeagle/), [`docs/modules/bankeagle.md`](../../docs/modules/bankeagle.md).
+The unconverted module and its documentation: [`classic-lotgd/bankeagle.php`](../../classic-lotgd/bankeagle.php),
+[`classic-lotgd/bankeagle/`](../../classic-lotgd/bankeagle/), [`docs/modules/bankeagle.md`](../../docs/modules/bankeagle.md).

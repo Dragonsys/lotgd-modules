@@ -1,6 +1,6 @@
 # Brimstone Cave
 
-`modules/bcave.php` · **Category:** Graveyard · **Version:** 1.1 · **Author:** Robert / Talisman
+`classic-lotgd/bcave.php` · **Category:** Graveyard · **Version:** 1.1 · **Author:** Robert / Talisman
 **Requires:** None
 **Source:** bcave.zip from dragonprime-reborn.ca
 

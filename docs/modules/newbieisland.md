@@ -1,6 +1,6 @@
 # Newbie Island
 
-`modules/newbieisland.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/newbieisland.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None (works with `cities` for travel/home city)
 
 ## Summary

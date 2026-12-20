@@ -1,6 +1,6 @@
 # Race Prerequisites
 
-`modules/race_prerequisites.php` · **Category:** Races · **Version:** 1.0.2 · **Author:** MarcTheSlayer, based on Iori's mountprereq
+`classic-lotgd/race_prerequisites.php` · **Category:** Races · **Version:** 1.0.2 · **Author:** MarcTheSlayer, based on Iori's mountprereq
 **Requires:** race_creator 1.0.1
 **Source:** Races__race_prerequisites_v1.0.2.zip from dragonprime-reborn.ca
 

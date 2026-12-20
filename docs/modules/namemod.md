@@ -1,6 +1,6 @@
 # Core Names: 2 Cities
 
-`modules/namemod.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS
+`classic-lotgd/namemod.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** DaveS
 **Requires:** cities 1.0
 **Source:** namemod0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Language Selector
 
-`modules/languageselect.php` · **Category:** General · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/languageselect.php` · **Category:** General · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** None
 **Source:** languageselect_v1.0.0.zip from dragonprime-reborn.ca
 

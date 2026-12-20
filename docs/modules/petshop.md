@@ -1,6 +1,6 @@
 # Pet Shop
 
-`modules/petshop.php` · **Category:** Pets · **Version:** 3.81 · **Author:** Eth
+`classic-lotgd/petshop.php` · **Category:** Pets · **Version:** 3.81 · **Author:** Eth
 **Requires:** None
 **Source:** petshop Folder.zip from dragonprime-reborn.ca
 

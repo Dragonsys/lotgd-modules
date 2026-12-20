@@ -1,6 +1,6 @@
 # The Art of Roleplay (Book)
 
-`modules/book_rpginfo.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author: Chris Vorndran
+`classic-lotgd/book_rpginfo.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author: Chris Vorndran
 **Requires:** library (checked at install)
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

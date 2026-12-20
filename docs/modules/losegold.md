@@ -1,6 +1,6 @@
 # Lose Gold
 
-`modules/losegold.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kevin Hatfield - Arune
+`classic-lotgd/losegold.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Kevin Hatfield - Arune
 **Requires:** None
 **Source:** losegold98.zip from dragonprime-reborn.ca
 

@@ -39,5 +39,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/stumble.php`](../../modules/stumble.php),
+The unconverted module and its documentation: [`classic-lotgd/stumble.php`](../../classic-lotgd/stumble.php),
 [`docs/modules/stumble.md`](../../docs/modules/stumble.md).

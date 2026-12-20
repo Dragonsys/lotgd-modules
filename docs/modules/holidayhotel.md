@@ -1,6 +1,6 @@
 # Holiday Hotel
 
-`modules/holidayhotel.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/holidayhotel.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** drinks 1.1
 
 ## Summary

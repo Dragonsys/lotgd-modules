@@ -1,6 +1,6 @@
 # Inventory Popup System
 
-`modules/inventorypopup.php` · **Category:** Inventory · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/inventorypopup.php` · **Category:** Inventory · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None declared (needs the inventory module and its libraries)
 **Source:** itemsystem.zip from dragonprime-reborn.ca
 

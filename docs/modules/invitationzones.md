@@ -1,6 +1,6 @@
 # Fightingzones by Invitation
 
-`modules/invitationzones.php` · **Category:** Fighting Zones · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/invitationzones.php` · **Category:** Fighting Zones · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** fightingzone 1.2
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

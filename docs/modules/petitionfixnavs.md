@@ -1,6 +1,6 @@
 # Fixnavs in petitions
 
-`modules/petitionfixnavs.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/petitionfixnavs.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** petitionfixnavs.zip from dragonprime-reborn.ca
 

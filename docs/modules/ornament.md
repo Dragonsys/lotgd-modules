@@ -1,6 +1,6 @@
 # Christmas Ornament Contest
 
-`modules/ornament.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates, modifications by Ginny
+`classic-lotgd/ornament.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates, modifications by Ginny
 **Requires:** None
 **Source:** ornament.zip from dragonprime-reborn.ca
 

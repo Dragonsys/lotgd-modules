@@ -39,5 +39,5 @@ total, like the finddp module.
 - None known. Like the original, the event fires in the village (chance 25) with no confirmation step.
 
 ## Original
-The unconverted module and its documentation: [`modules/findlodgecoupons.php`](../../modules/findlodgecoupons.php),
+The unconverted module and its documentation: [`classic-lotgd/findlodgecoupons.php`](../../classic-lotgd/findlodgecoupons.php),
 [`docs/modules/findlodgecoupons.md`](../../docs/modules/findlodgecoupons.md).

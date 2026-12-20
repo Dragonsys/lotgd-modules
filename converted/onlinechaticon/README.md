@@ -44,6 +44,6 @@ they last viewed (`section`, shown only), which it sets itself.
 
 
 ## Original
-The unconverted module and its documentation: [`modules/onlinechaticon.php`](../../modules/onlinechaticon.php),
+The unconverted module and its documentation: [`classic-lotgd/onlinechaticon.php`](../../classic-lotgd/onlinechaticon.php),
 [`docs/modules/onlinechaticon.md`](../../docs/modules/onlinechaticon.md).
-Support folder (the icon files): [`modules/onlinechaticon/`](../../modules/onlinechaticon/).
+Support folder (the icon files): [`classic-lotgd/onlinechaticon/`](../../classic-lotgd/onlinechaticon/).

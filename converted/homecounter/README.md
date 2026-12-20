@@ -59,5 +59,5 @@ plural) and the word before the last part can be changed to another language. Wh
 - The install and uninstall messages are kept; the "updated" message only shows if the module was already active.
 
 ## Original
-The unconverted module and its documentation: [`modules/homecounter.php`](../../modules/homecounter.php),
+The unconverted module and its documentation: [`classic-lotgd/homecounter.php`](../../classic-lotgd/homecounter.php),
 [`docs/modules/homecounter.md`](../../docs/modules/homecounter.md).

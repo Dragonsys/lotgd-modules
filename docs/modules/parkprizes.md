@@ -1,6 +1,6 @@
 # Amusement Park Prize Stall
 
-`modules/parkprizes.php` · **Category:** Amusement Park · **Version:** 1.4 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/parkprizes.php` · **Category:** Amusement Park · **Version:** 1.4 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark (not declared)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

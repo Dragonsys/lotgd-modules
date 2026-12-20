@@ -1,6 +1,6 @@
 # Grössere Bio
 
-`modules/bigbio.php` · **Category:** Bio · **Version:** 0.3.5 · **Author:** Basilius "Wasili" Sauter
+`classic-lotgd/bigbio.php` · **Category:** Bio · **Version:** 0.3.5 · **Author:** Basilius "Wasili" Sauter
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

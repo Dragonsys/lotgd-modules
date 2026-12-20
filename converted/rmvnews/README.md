@@ -44,5 +44,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/rmvnews.php`](../../modules/rmvnews.php),
+The unconverted module and its documentation: [`classic-lotgd/rmvnews.php`](../../classic-lotgd/rmvnews.php),
 [`docs/modules/rmvnews.md`](../../docs/modules/rmvnews.md).

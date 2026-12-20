@@ -1,6 +1,6 @@
 # The Quarry
 
-`modules/quarry.php` · **Category:** Materials · **Version:** 5.27 · **Author:** DaveS
+`classic-lotgd/quarry.php` · **Category:** Materials · **Version:** 5.27 · **Author:** DaveS
 **Requires:** None (optional: lostruins, alignment, masons, orchard, allprefseditor, bearhof)
 **Source:** quarry0.zip from dragonprime-reborn.ca
 

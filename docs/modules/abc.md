@@ -1,6 +1,6 @@
 # Aravis' Talismans
 
-`modules/abc.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/abc.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** abc.zip from dragonprime-reborn.ca
 

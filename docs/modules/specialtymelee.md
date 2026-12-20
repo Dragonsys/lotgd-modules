@@ -1,6 +1,6 @@
 # Specialty - Melee
 
-`modules/specialtymelee.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Avanae
+`classic-lotgd/specialtymelee.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Avanae
 **Requires:** None
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

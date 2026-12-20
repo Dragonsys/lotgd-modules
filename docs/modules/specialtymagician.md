@@ -1,6 +1,6 @@
 # Specialty - Magician
 
-`modules/specialtymagician.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Crazed Lady, DaveS Modifications
+`classic-lotgd/specialtymagician.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Crazed Lady, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Mermaid's Rock (Beach)
 
-`modules/beach_mermaid.php` · **Category:** incity · **Version:** 1.0 · **Author:** eph
+`classic-lotgd/beach_mermaid.php` · **Category:** incity · **Version:** 1.0 · **Author:** eph
 **Requires:** Beach Resort (checked at install, not declared)
 **Source:** beach.zip from dragonprime-reborn.ca
 

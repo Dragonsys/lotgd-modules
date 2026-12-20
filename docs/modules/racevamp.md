@@ -1,6 +1,6 @@
 # Race - Vampire
 
-`modules/racevamp.php` · **Category:** Races · **Version:** 5.01 · **Author:** Chris Vorndran, DaveS modifications, Arieswind fixes
+`classic-lotgd/racevamp.php` · **Category:** Races · **Version:** 5.01 · **Author:** Chris Vorndran, DaveS modifications, Arieswind fixes
 **Requires:** racehuman 1.0
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

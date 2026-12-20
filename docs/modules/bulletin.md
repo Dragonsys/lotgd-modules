@@ -1,6 +1,6 @@
 # Clan Bulletins
 
-`modules/bulletin.php` · **Category:** Clan · **Version:** 1.51 · **Author:** Chris Vorndran
+`classic-lotgd/bulletin.php` · **Category:** Clan · **Version:** 1.51 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** bulletin.zip from dragonprime-reborn.ca
 

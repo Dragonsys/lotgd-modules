@@ -1,6 +1,6 @@
 # Name Colorization
 
-`modules/namecolor.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/namecolor.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

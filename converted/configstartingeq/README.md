@@ -39,5 +39,5 @@ the core sets them. The original was released under CC BY-NC-SA 2.5; this conver
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/configstartingeq.php`](../../modules/configstartingeq.php),
+The unconverted module and its documentation: [`classic-lotgd/configstartingeq.php`](../../classic-lotgd/configstartingeq.php),
 [`docs/modules/configstartingeq.md`](../../docs/modules/configstartingeq.md).

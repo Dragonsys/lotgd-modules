@@ -35,5 +35,5 @@ None.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/oldbridge.php`](../../modules/oldbridge.php),
+The unconverted module and its documentation: [`classic-lotgd/oldbridge.php`](../../classic-lotgd/oldbridge.php),
 [`docs/modules/oldbridge.md`](../../docs/modules/oldbridge.md).

@@ -39,5 +39,5 @@ only the colour codes and the grave accent itself.
 - The game has its own limit on the number of colours in a line (`maxcolors`); this module does not change it.
 
 ## Original
-The unconverted module and its documentation: [`modules/meaninglesscode.php`](../../modules/meaninglesscode.php),
+The unconverted module and its documentation: [`classic-lotgd/meaninglesscode.php`](../../classic-lotgd/meaninglesscode.php),
 [`docs/modules/meaninglesscode.md`](../../docs/modules/meaninglesscode.md).

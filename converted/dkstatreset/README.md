@@ -54,5 +54,5 @@ All are `bool`; 1 = reset at a dragon kill, 0 = keep.
 - Keeping attack or defence means the dragon points' bonuses are added on top of the kept value, as on 1.1.2.
 
 ## Original
-The unconverted module and its documentation: [`modules/dkstatreset.php`](../../modules/dkstatreset.php),
+The unconverted module and its documentation: [`classic-lotgd/dkstatreset.php`](../../classic-lotgd/dkstatreset.php),
 [`docs/modules/dkstatreset.md`](../../docs/modules/dkstatreset.md).

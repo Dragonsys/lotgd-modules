@@ -1,6 +1,6 @@
 # BattleArenaRankings in HOF
 
-`modules/hofbattlearena.php` · **Category:** Stats · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/hofbattlearena.php` · **Category:** Stats · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** battlearena 3.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

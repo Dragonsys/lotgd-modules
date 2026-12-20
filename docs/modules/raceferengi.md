@@ -1,6 +1,6 @@
 # Race - Ferengi
 
-`modules/raceferengi.php` · **Category:** Races · **Version:** 1.0 · **Author:** Daniel Cannon
+`classic-lotgd/raceferengi.php` · **Category:** Races · **Version:** 1.0 · **Author:** Daniel Cannon
 **Requires:** None (village needs `cities`)
 **Source:** Races__raceferengi.zip from dragonprime-reborn.ca
 

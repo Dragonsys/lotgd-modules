@@ -57,5 +57,5 @@ The module also stores a `skills` preference (the skill level per specialty at t
   spent on that same page lowers the amount the stored maximum rises by.
 
 ## Original
-The unconverted module and its documentation: [`modules/skillbar.php`](../../modules/skillbar.php),
+The unconverted module and its documentation: [`classic-lotgd/skillbar.php`](../../classic-lotgd/skillbar.php),
 [`docs/modules/skillbar.md`](../../docs/modules/skillbar.md).

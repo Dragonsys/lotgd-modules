@@ -1,6 +1,6 @@
 # valhalla
 
-`modules/valhalla.php` · **Category:** Underworld · **Version:** 20050909b · **Author:** Sixf00t4 (with Niksolo)
+`classic-lotgd/valhalla.php` · **Category:** Underworld · **Version:** 20050909b · **Author:** Sixf00t4 (with Niksolo)
 **Requires:** alignment 1.0
 **Source:** valhalla.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # NPC Characters - Spike
 
-`modules/spikenpc.php` · **Category:** NPCs · **Version:** 1.21 · **Author:** Original code by Lonny Luberts, modified by Jim Lunsford
+`classic-lotgd/spikenpc.php` · **Category:** NPCs · **Version:** 1.21 · **Author:** Original code by Lonny Luberts, modified by Jim Lunsford
 **Requires:** None
 **Source:** spikenpc98.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Lumber Yard
 
-`modules/lumberyard.php` · **Category:** Materials · **Version:** 5.23 · **Author:** DaveS, help from Chris Vorndran
+`classic-lotgd/lumberyard.php` · **Category:** Materials · **Version:** 5.23 · **Author:** DaveS, help from Chris Vorndran
 **Requires:** None (optional tie-ins: orchard, treeguard, bakery, alignment, bearhof, cityprefs, cities, allprefseditor)
 **Source:** lumberyard.zip from dragonprime-reborn.ca
 

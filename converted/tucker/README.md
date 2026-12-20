@@ -40,5 +40,5 @@ Preferences: `playedtoday` (won today, 0), `playerpoints` and `princepoints` (po
 - The original's flavour texts and comments that do not match the win table are left as they were.
 
 ## Original
-The unconverted module and its documentation: [`modules/tucker.php`](../../modules/tucker.php),
+The unconverted module and its documentation: [`classic-lotgd/tucker.php`](../../classic-lotgd/tucker.php),
 [`docs/modules/tucker.md`](../../docs/modules/tucker.md).

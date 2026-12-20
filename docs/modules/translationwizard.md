@@ -1,6 +1,6 @@
 # Translation Wizard
 
-`modules/translationwizard.php` · **Category:** Translations · **Version:** 1.46 · **Author:** Written by Oliver Brendel, based on the untranslated.php by Christian Rutsch, Filescan by Edorian
+`classic-lotgd/translationwizard.php` · **Category:** Translations · **Version:** 1.46 · **Author:** Written by Oliver Brendel, based on the untranslated.php by Christian Rutsch, Filescan by Edorian
 **Requires:** None
 **Source:** translationwizard.zip from dragonprime-reborn.ca
 

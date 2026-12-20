@@ -1,6 +1,6 @@
 # Musicshop Converter
 
-`modules/musicshopconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/musicshopconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** None (used with musicshop)
 **Source:** musicshop.zip from dragonprime-reborn.ca
 

@@ -1,11 +1,11 @@
 # Modules converted for Resurrection Enhanced
 
-Each folder here holds one module from `modules/` converted to run on
+Each folder here holds one module from `classic-lotgd/` converted to run on
 [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced),
 with a `README.md` that covers what it does, how to install it, its settings, every change made from the original, and
 what does not work on Resurrection.
 
-The originals in `modules/` are left as they were. A module's status is shown in the Conversion column of
+The originals in `classic-lotgd/` are left as they were. A module's status is shown in the Conversion column of
 [docs/README.md](../docs/README.md): 🚧 Converted - Not Tested means its converted copy is here but has not been tried
 on a server yet.
 
@@ -20,7 +20,7 @@ Edition or later releases, NB-Core's +nb edition, or other modernised LotGD core
 - some of them call Resurrection's own helpers (its POST forms, action tokens and refusal pages), which other cores
   do not have.
 
-On another LotGD version, start from the original in `modules/`; its page in [docs/](../docs/README.md) lists the bugs
+On another LotGD version, start from the original in `classic-lotgd/`; its page in [docs/](../docs/README.md) lists the bugs
 and PHP problems found in it. Plain Resurrection v1.1.0 installs only its bundled modules, so a converted module runs
 there only after the extra step under [Installing one](#installing-one).
 

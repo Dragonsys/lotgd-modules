@@ -1,6 +1,6 @@
 # Specialty - Geomancy
 
-`modules/specialtygeomancy.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** John M, Eric Stevens
+`classic-lotgd/specialtygeomancy.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** John M, Eric Stevens
 **Requires:** None
 **Source:** Specialties__specialtygeomancy.zip from dragonprime-reborn.ca
 

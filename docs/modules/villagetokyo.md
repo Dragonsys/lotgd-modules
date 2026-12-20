@@ -1,6 +1,6 @@
 # Village - Tokyo
 
-`modules/villagetokyo.php` · **Category:** Städte (Cities) · **Version:** 1.0 · **Author:** Haku
+`classic-lotgd/villagetokyo.php` · **Category:** Städte (Cities) · **Version:** 1.0 · **Author:** Haku
 **Requires:** None declared (needs cities)
 **Source:** villagetokyo.zip from dragonprime-reborn.ca
 

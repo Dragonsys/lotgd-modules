@@ -1,6 +1,6 @@
 # Varied Villages
 
-`modules/variedvillage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Kara Abbott, modified code from holiday_xmas by Eric Stevens
+`classic-lotgd/variedvillage.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Kara Abbott, modified code from holiday_xmas by Eric Stevens
 **Requires:** None
 **Source:** variedvillage.zip from dragonprime-reborn.ca
 

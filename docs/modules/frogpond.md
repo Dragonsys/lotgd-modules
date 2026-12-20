@@ -1,6 +1,6 @@
 # Frog Pond
 
-`modules/frogpond.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/frogpond.php` · **Category:** Gardens · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** frogpond098.zip from dragonprime-reborn.ca
 

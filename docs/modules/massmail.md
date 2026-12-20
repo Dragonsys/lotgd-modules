@@ -1,6 +1,6 @@
 # Mass Mail
 
-`modules/massmail.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Kalazaar
+`classic-lotgd/massmail.php` · **Category:** Mail · **Version:** 1.1 · **Author:** Kalazaar
 **Requires:** None
 **Source:** massmail.zip from dragonprime-reborn.ca
 

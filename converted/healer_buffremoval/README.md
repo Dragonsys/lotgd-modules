@@ -56,5 +56,5 @@ buff passes them to `apply_buff()`) before you activate it.
   of its own, so test it with a buff from another module.
 
 ## Original
-The unconverted module and its documentation: [`modules/healer_buffremoval.php`](../../modules/healer_buffremoval.php),
+The unconverted module and its documentation: [`classic-lotgd/healer_buffremoval.php`](../../classic-lotgd/healer_buffremoval.php),
 [`docs/modules/healer_buffremoval.md`](../../docs/modules/healer_buffremoval.md).

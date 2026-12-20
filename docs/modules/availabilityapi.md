@@ -1,6 +1,6 @@
 # Availability API
 
-`modules/availabilityapi.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Shinobi Legends
+`classic-lotgd/availabilityapi.php` · **Category:** Administrative · **Version:** 1.0.0 · **Author:** Shinobi Legends
 **Requires:** mountrarity 1.2 (Mount Rarity), ninjamerchantstore 1.0 (Ninja Merchant Village Shop)
 **Source:** NB-Core/modules (general)
 

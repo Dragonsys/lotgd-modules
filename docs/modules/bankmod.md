@@ -1,6 +1,6 @@
 # Bank Modification
 
-`modules/bankmod.php` · **Category:** Bank · **Version:** 1.1 · **Author:** Spider, contributions by Hex
+`classic-lotgd/bankmod.php` · **Category:** Bank · **Version:** 1.1 · **Author:** Spider, contributions by Hex
 **Requires:** None
 **Source:** bankmod11.zip from dragonprime-reborn.ca
 

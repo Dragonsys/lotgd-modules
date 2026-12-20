@@ -1,6 +1,6 @@
 # Der Henker im Wald
 
-`modules/derhenker.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
+`classic-lotgd/derhenker.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
 **Requires:** None (part of the Stadttor pack; uses the `bounty` table and writes a setting of the `henkerstube` module)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

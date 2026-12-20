@@ -1,6 +1,6 @@
 # Geisha Girls
 
-`modules/geisha.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/geisha.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** geisha.zip from dragonprime-reborn.ca
 

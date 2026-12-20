@@ -1,6 +1,6 @@
 # The Bazaar
 
-`modules/bazaar.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
+`classic-lotgd/bazaar.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
 **Requires:** None
 **Source:** BazaarPack0.zip from dragonprime-reborn.ca
 

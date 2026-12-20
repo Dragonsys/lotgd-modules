@@ -1,6 +1,6 @@
 # Waterfall
 
-`modules/waterfall.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Kilgore with help from Jake Taft
+`classic-lotgd/waterfall.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Kevin Kilgore with help from Jake Taft
 **Requires:** None (reads `globalhp` if active)
 
 ## Summary

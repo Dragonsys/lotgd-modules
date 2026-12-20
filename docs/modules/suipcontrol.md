@@ -1,6 +1,6 @@
 # Superuser IP Access Control
 
-`modules/suipcontrol.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/suipcontrol.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

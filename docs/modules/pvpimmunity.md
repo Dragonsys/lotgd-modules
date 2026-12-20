@@ -1,6 +1,6 @@
 # PVP Immunity
 
-`modules/pvpimmunity.php` · **Category:** PVP · **Version:** 1.0 · **Author:** JT Traub
+`classic-lotgd/pvpimmunity.php` · **Category:** PVP · **Version:** 1.0 · **Author:** JT Traub
 **Requires:** None (interacts with `heidi`)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Mail Downloader 1.1.1nb
 
-`modules/mail_download.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/mail_download.php` · **Category:** Mail · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (needs the FPDF library and Shinobi Legends' mail hooks; works with mailarchive)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

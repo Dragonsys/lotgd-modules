@@ -1,6 +1,6 @@
 # Jeweler Addon - BioStats Display/Gift
 
-`modules/jewmod.php` · **Category:** Village · **Version:** 1.01 · **Author:** Oliver Brendel - adds to Jeweler by Shannon Brown
+`classic-lotgd/jewmod.php` · **Category:** Village · **Version:** 1.01 · **Author:** Oliver Brendel - adds to Jeweler by Shannon Brown
 **Requires:** jeweler 1.1
 **Source:** jewmod.zip from dragonprime-reborn.ca
 

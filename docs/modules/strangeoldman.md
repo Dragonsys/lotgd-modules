@@ -1,6 +1,6 @@
 # Alter Mann im Wald
 
-`modules/strangeoldman.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Christian Rutsch, Christoph Meyer, Thomas Kramer
+`classic-lotgd/strangeoldman.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Christian Rutsch, Christoph Meyer, Thomas Kramer
 **Requires:** None
 **Source:** lotgd-archivist/dragonprime_lotgd.de (2022-05-18/modules)
 

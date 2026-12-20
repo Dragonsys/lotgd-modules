@@ -1,6 +1,6 @@
 # Forest Special Race
 
-`modules/racefs.php` · **Category:** Shadowblack · **Version:** 1.1 · **Author:** shadowblack
+`classic-lotgd/racefs.php` · **Category:** Shadowblack · **Version:** 1.1 · **Author:** shadowblack
 **Requires:** None (home-city features need `cities`)
 **Source:** Races__racefs.zip from dragonprime-reborn.ca
 

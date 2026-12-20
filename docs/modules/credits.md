@@ -1,6 +1,6 @@
 # Credits
 
-`modules/credits.php` · **Category:** General · **Version:** 2005.10.25 · **Author:** Twisted.
+`classic-lotgd/credits.php` · **Category:** General · **Version:** 2005.10.25 · **Author:** Twisted.
 **Requires:** None
 **Source:** credits.zip from dragonprime-reborn.ca
 

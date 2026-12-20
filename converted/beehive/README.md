@@ -36,5 +36,5 @@ No preferences.
 None known. (The install and uninstall messages print on the Modules page, as in 1.1.2.)
 
 ## Original
-The unconverted module and its documentation: [`modules/beehive.php`](../../modules/beehive.php),
+The unconverted module and its documentation: [`classic-lotgd/beehive.php`](../../classic-lotgd/beehive.php),
 [`docs/modules/beehive.md`](../../docs/modules/beehive.md).

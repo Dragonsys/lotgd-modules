@@ -34,5 +34,5 @@ None.
 - None known. The module's own page changes nothing, so it needs no form.
 
 ## Original
-The unconverted module and its documentation: [`modules/bigredbutton.php`](../../modules/bigredbutton.php),
+The unconverted module and its documentation: [`classic-lotgd/bigredbutton.php`](../../classic-lotgd/bigredbutton.php),
 [`docs/modules/bigredbutton.md`](../../docs/modules/bigredbutton.md).

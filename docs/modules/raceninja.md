@@ -1,6 +1,6 @@
 # Race - Ninja
 
-`modules/raceninja.php` · **Category:** Races · **Version:** 0.1 · **Author:** Gordon McCallum
+`classic-lotgd/raceninja.php` · **Category:** Races · **Version:** 0.1 · **Author:** Gordon McCallum
 **Requires:** None (the village needs `cities`)
 **Source:** Races__raceninja.zip from dragonprime-reborn.ca
 

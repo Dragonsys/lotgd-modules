@@ -1,6 +1,6 @@
 # Ear Scoop
 
-`modules/earscoop.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/earscoop.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** earscoop.zip from dragonprime-reborn.ca
 

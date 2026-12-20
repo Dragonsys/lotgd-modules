@@ -1,6 +1,6 @@
 # Power Bee
 
-`modules/powerbee.php` · **Category:** Forest Specials · **Version:** 2.1 · **Author:** Fliquid
+`classic-lotgd/powerbee.php` · **Category:** Forest Specials · **Version:** 2.1 · **Author:** Fliquid
 **Requires:** None
 **Source:** powerbee.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Grave Gem
 
-`modules/gravegem.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/gravegem.php` · **Category:** Graveyard Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** gravegem.zip from dragonprime-reborn.ca
 

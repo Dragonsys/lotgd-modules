@@ -1,6 +1,6 @@
 # Testing Module
 
-`modules/testmodule.php` · **Category:** Testing · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/testmodule.php` · **Category:** Testing · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

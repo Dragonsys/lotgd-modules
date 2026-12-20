@@ -1,6 +1,6 @@
 # Race - Goddess
 
-`modules/racegoddess.php` · **Category:** Races · **Version:** 1.1 · **Author:** Kyle Spence based on Chris Vorndran(Sichae) imp
+`classic-lotgd/racegoddess.php` · **Category:** Races · **Version:** 1.1 · **Author:** Kyle Spence based on Chris Vorndran(Sichae) imp
 **Requires:** `raceelf` must be installed (install refuses otherwise)
 **Source:** godandgoddess race.zip from dragonprime-reborn.ca
 

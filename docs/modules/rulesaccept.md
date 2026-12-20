@@ -1,6 +1,6 @@
 # Rules Accept
 
-`modules/rulesaccept.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Seekey
+`classic-lotgd/rulesaccept.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Seekey
 **Requires:** creationaddon 3.0.1
 **Source:** rulesaccept.zip from dragonprime-reborn.ca
 

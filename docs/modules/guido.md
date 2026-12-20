@@ -1,6 +1,6 @@
 # Guido the Goblin
 
-`modules/guido.php` · **Category:** General · **Version:** 1.02 · **Author:** Chris Vorndran
+`classic-lotgd/guido.php` · **Category:** General · **Version:** 1.02 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** guido.zip from dragonprime-reborn.ca
 

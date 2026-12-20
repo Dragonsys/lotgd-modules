@@ -41,5 +41,5 @@ Modules or Megauser rights, signed-in viewers also see extra text copied from th
 - Test in a live game: set a reason, activate the module, and open the village and the login page.
 
 ## Original
-The unconverted module and its documentation: [`modules/suspendannounce.php`](../../modules/suspendannounce.php),
+The unconverted module and its documentation: [`classic-lotgd/suspendannounce.php`](../../classic-lotgd/suspendannounce.php),
 [`docs/modules/suspendannounce.md`](../../docs/modules/suspendannounce.md).

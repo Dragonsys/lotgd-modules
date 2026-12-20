@@ -48,5 +48,5 @@ No preferences.
   without a dragon kill, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/strategyhut.php`](../../modules/strategyhut.php),
+The unconverted module and its documentation: [`classic-lotgd/strategyhut.php`](../../classic-lotgd/strategyhut.php),
 [`docs/modules/strategyhut.md`](../../docs/modules/strategyhut.md).

@@ -1,6 +1,6 @@
 # Thalia's Cookie Stand
 
-`modules/cookie.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Chris Vorndran
+`classic-lotgd/cookie.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** cookie.zip from dragonprime-reborn.ca
 

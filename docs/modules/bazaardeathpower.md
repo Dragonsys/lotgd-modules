@@ -1,6 +1,6 @@
 # Bazaar Deathpower
 
-`modules/bazaardeathpower.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Magpie, based on Derek's Bazaar Gem module
+`classic-lotgd/bazaardeathpower.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Magpie, based on Derek's Bazaar Gem module
 **Requires:** bazaar 0.9.3
 **Source:** BazaarPack0.zip from dragonprime-reborn.ca
 

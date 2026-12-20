@@ -1,6 +1,6 @@
 # Developer Test Module
 
-`modules/devtest.php` · **Category:** Administrative · **Version:** 1.6 · **Author:** Kevin Hatfield - Arune
+`classic-lotgd/devtest.php` · **Category:** Administrative · **Version:** 1.6 · **Author:** Kevin Hatfield - Arune
 **Requires:** None (links to `fixnavs` and `listproc` if active)
 **Source:** devtest.zip from dragonprime-reborn.ca
 

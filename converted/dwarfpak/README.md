@@ -64,5 +64,5 @@ The Alignment Core (`alignment`) is optional. Without it the player is treated a
   1.1.2 apart from the two accidents above.
 
 ## Original
-The unconverted module and its documentation: [`modules/dwarfpak.php`](../../modules/dwarfpak.php),
+The unconverted module and its documentation: [`classic-lotgd/dwarfpak.php`](../../classic-lotgd/dwarfpak.php),
 [`docs/modules/dwarfpak.md`](../../docs/modules/dwarfpak.md).

@@ -1,6 +1,6 @@
 # Specialty - Diebeskünste (Thieving Skills, Fertigkeiten version)
 
-`modules/specialtythiefskillsfw.php` · **Category:** Specialties · **Version:** 1.02 · **Author:** Eric Stevens, mod by Michael Jandke
+`classic-lotgd/specialtythiefskillsfw.php` · **Category:** Specialties · **Version:** 1.02 · **Author:** Eric Stevens, mod by Michael Jandke
 **Requires:** fertigkeiten 1.0, alignment 1.13
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

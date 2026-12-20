@@ -42,5 +42,5 @@ None known. The list keeps its original markup (`<ul type='square'>` and a small
 style.
 
 ## Original
-The unconverted module and its documentation: [`modules/clannews.php`](../../modules/clannews.php),
+The unconverted module and its documentation: [`classic-lotgd/clannews.php`](../../classic-lotgd/clannews.php),
 [`docs/modules/clannews.md`](../../docs/modules/clannews.md).

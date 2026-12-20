@@ -38,5 +38,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/gravedigger.php`](../../modules/gravedigger.php),
+The unconverted module and its documentation: [`classic-lotgd/gravedigger.php`](../../classic-lotgd/gravedigger.php),
 [`docs/modules/gravedigger.md`](../../docs/modules/gravedigger.md).

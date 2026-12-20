@@ -32,5 +32,5 @@ None.
   registration is kept because it is harmless; only the forest event runs.
 
 ## Original
-The unconverted module and its documentation: [`modules/confront.php`](../../modules/confront.php),
+The unconverted module and its documentation: [`classic-lotgd/confront.php`](../../classic-lotgd/confront.php),
 [`docs/modules/confront.md`](../../docs/modules/confront.md).

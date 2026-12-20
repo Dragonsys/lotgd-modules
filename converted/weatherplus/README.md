@@ -45,5 +45,5 @@ None.
 - The Ice Wall and Blood Rain buffs set multipliers to 0, so for those rounds the player cannot hit (as written).
 
 ## Original
-The unconverted module and its documentation: [`modules/weatherplus.php`](../../modules/weatherplus.php),
+The unconverted module and its documentation: [`classic-lotgd/weatherplus.php`](../../classic-lotgd/weatherplus.php),
 [`docs/modules/weatherplus.md`](../../docs/modules/weatherplus.md).

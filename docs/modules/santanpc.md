@@ -1,6 +1,6 @@
 # NPC Characters - Santa
 
-`modules/santanpc.php` · **Category:** NPCs · **Version:** 1.1 · **Author:** WebPixie, template by Lonny Luberts
+`classic-lotgd/santanpc.php` · **Category:** NPCs · **Version:** 1.1 · **Author:** WebPixie, template by Lonny Luberts
 **Requires:** None
 **Source:** santanpc98.zip from dragonprime-reborn.ca
 

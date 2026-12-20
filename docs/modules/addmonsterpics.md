@@ -1,6 +1,6 @@
 # Add Monster Pics
 
-`modules/addmonsterpics.php` · **Category:** Pictures · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/addmonsterpics.php` · **Category:** Pictures · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None (only works while the `addimages` module is active)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

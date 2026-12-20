@@ -1,6 +1,6 @@
 # Potion Peddler
 
-`modules/potionpeddler.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel, text by Gyururu
+`classic-lotgd/potionpeddler.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel, text by Gyururu
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

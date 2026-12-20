@@ -1,6 +1,6 @@
 # Gems Demon
 
-`modules/gemsdemon.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Pulni4kiya
+`classic-lotgd/gemsdemon.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Pulni4kiya
 **Requires:** None
 **Source:** gemsdemon.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Corpse in the Forest
 
-`modules/forestcorpse.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Jon Jagan, Six
+`classic-lotgd/forestcorpse.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Jon Jagan, Six
 **Requires:** alignment 1.0
 **Source:** forestcorpse.zip from dragonprime-reborn.ca
 

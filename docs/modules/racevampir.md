@@ -1,6 +1,6 @@
 # Rasse - Vampir
 
-`modules/racevampir.php` · **Category:** Races · **Version:** 1.1 · **Author:** Oliver Wellinghoff
+`classic-lotgd/racevampir.php` · **Category:** Races · **Version:** 1.1 · **Author:** Oliver Wellinghoff
 **Requires:** `racehuman` must be installed (install refuses otherwise); `alignment` optional
 **Source:** fertigkeiten.zip from dragonprime-reborn.ca
 

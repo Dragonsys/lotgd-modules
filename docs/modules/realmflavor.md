@@ -1,6 +1,6 @@
 # Realm Flavor
 
-`modules/realmflavor.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/realmflavor.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** realmflavor.zip from dragonprime-reborn.ca
 

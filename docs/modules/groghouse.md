@@ -1,6 +1,6 @@
 # Grog House
 
-`modules/groghouse.php` · **Category:** Village · **Version:** 1.0 · **Author:** Text by John M: Code by Shannon Brown
+`classic-lotgd/groghouse.php` · **Category:** Village · **Version:** 1.0 · **Author:** Text by John M: Code by Shannon Brown
 **Requires:** drinks 1.1
 **Source:** groghouse.zip from dragonprime-reborn.ca
 

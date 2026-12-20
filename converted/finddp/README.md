@@ -43,5 +43,5 @@ No player preferences.
   donations (as in the original).
 
 ## Original
-The unconverted module and its documentation: [`modules/finddp.php`](../../modules/finddp.php),
+The unconverted module and its documentation: [`classic-lotgd/finddp.php`](../../classic-lotgd/finddp.php),
 [`docs/modules/finddp.md`](../../docs/modules/finddp.md).

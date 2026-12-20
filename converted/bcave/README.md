@@ -39,5 +39,5 @@ short text; there are no rewards or costs. Three of the seven random etchings us
 - None known. The cave's pages change nothing, so they stay plain GET links.
 
 ## Original
-The unconverted module and its documentation: [`modules/bcave.php`](../../modules/bcave.php),
+The unconverted module and its documentation: [`classic-lotgd/bcave.php`](../../classic-lotgd/bcave.php),
 [`docs/modules/bcave.md`](../../docs/modules/bcave.md).

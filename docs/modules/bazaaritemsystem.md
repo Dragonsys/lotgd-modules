@@ -1,6 +1,6 @@
 # Bazaar Item System
 
-`modules/bazaaritemsystem.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
+`classic-lotgd/bazaaritemsystem.php` · **Category:** Bazaar · **Version:** 0.9.3 · **Author:** Derek
 **Requires:** bazaar 0.9.3, inventory 2.0
 **Source:** BazaarPack0.zip from dragonprime-reborn.ca
 

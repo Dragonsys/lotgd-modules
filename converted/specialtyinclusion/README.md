@@ -42,5 +42,5 @@ None.
   Powers, Thievery) do.
 
 ## Original
-The unconverted module and its documentation: [`modules/specialtyinclusion.php`](../../modules/specialtyinclusion.php),
+The unconverted module and its documentation: [`classic-lotgd/specialtyinclusion.php`](../../classic-lotgd/specialtyinclusion.php),
 [`docs/modules/specialtyinclusion.md`](../../docs/modules/specialtyinclusion.md).

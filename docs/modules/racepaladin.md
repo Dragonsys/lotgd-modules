@@ -1,6 +1,6 @@
 # Race - Paladin
 
-`modules/racepaladin.php` · **Category:** Races · **Version:** 1.0 · **Author:** Eternal
+`classic-lotgd/racepaladin.php` · **Category:** Races · **Version:** 1.0 · **Author:** Eternal
 **Requires:** `alignment` must be installed (install refuses otherwise); the village needs `cities`
 **Source:** Races__racepaladin.zip from dragonprime-reborn.ca
 

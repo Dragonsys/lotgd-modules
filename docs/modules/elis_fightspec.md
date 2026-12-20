@@ -1,6 +1,6 @@
 # Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)
 
-`modules/elis_fightspec.php` · **Category:** Eliwoods Module · **Version:** 0.4 · **Author:** Eliwood
+`classic-lotgd/elis_fightspec.php` · **Category:** Eliwoods Module · **Version:** 0.4 · **Author:** Eliwood
 **Requires:** None
 **Source:** fightspec.zip from dragonprime-reborn.ca
 

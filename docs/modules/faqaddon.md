@@ -1,6 +1,6 @@
 # Faq Addon
 
-`modules/faqaddon.php` · **Category:** Administrative · **Version:** 1.41 · **Author:** Billie Kennedy
+`classic-lotgd/faqaddon.php` · **Category:** Administrative · **Version:** 1.41 · **Author:** Billie Kennedy
 **Requires:** None
 **Source:** faqaddon.zip from dragonprime-reborn.ca
 

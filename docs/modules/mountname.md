@@ -1,6 +1,6 @@
 # Mount Naming
 
-`modules/mountname.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/mountname.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** mountname.zip from dragonprime-reborn.ca
 

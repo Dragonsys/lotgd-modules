@@ -1,6 +1,6 @@
 # Aloysius' Market
 
-`modules/aloysius.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/aloysius.php` · **Category:** Village · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** aloysius.zip from dragonprime-reborn.ca
 

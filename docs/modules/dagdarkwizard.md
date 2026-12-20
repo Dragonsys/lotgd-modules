@@ -1,6 +1,6 @@
 # Dark Wizard's Tower
 
-`modules/dagdarkwizard.php` · **Category:** Quest · **Version:** 1.0 · **Author:** John M, based on Bandits Quest by Sneakabout
+`classic-lotgd/dagdarkwizard.php` · **Category:** Quest · **Version:** 1.0 · **Author:** John M, based on Bandits Quest by Sneakabout
 **Requires:** dagquests 1.1 (by Sneakabout)
 **Source:** dagdarkwizard.zip from dragonprime-reborn.ca
 

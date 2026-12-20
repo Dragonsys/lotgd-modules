@@ -1,6 +1,6 @@
 # City Property Values
 
-`modules/citypropvalue.php` · **Category:** Dwellings · **Version:** 20051220 · **Author:** Sixf00t4
+`classic-lotgd/citypropvalue.php` · **Category:** Dwellings · **Version:** 20051220 · **Author:** Sixf00t4
 **Requires:** dwellings 20051118
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

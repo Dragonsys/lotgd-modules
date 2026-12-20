@@ -1,6 +1,6 @@
 # Long Beach
 
-`modules/longbeach.php` · **Category:** Village · **Version:** 1.1 · **Author:** Billie Kennedy
+`classic-lotgd/longbeach.php` · **Category:** Village · **Version:** 1.1 · **Author:** Billie Kennedy
 **Requires:** None declared (uses backpack and generalstore)
 **Source:** longbeach.zip from dragonprime-reborn.ca
 

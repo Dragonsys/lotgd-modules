@@ -63,5 +63,5 @@ once and a news line is posted. A dragon kill clears the "found" flags so new it
   "armor".
 
 ## Original
-The unconverted module and its documentation: [`modules/itemdrop.php`](../../modules/itemdrop.php),
+The unconverted module and its documentation: [`classic-lotgd/itemdrop.php`](../../classic-lotgd/itemdrop.php),
 [`docs/modules/itemdrop.md`](../../docs/modules/itemdrop.md).

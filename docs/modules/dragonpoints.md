@@ -1,6 +1,6 @@
 # Dragon points reset
 
-`modules/dragonpoints.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** ShadowRaven
+`classic-lotgd/dragonpoints.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** ShadowRaven
 **Requires:** None
 **Source:** dragonpoints.zip from dragonprime-reborn.ca
 

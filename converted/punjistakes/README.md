@@ -45,5 +45,5 @@ None.
   Resurrection does not have.
 
 ## Original
-The unconverted module and its documentation: [`modules/punjistakes.php`](../../modules/punjistakes.php),
+The unconverted module and its documentation: [`classic-lotgd/punjistakes.php`](../../classic-lotgd/punjistakes.php),
 [`docs/modules/punjistakes.md`](../../docs/modules/punjistakes.md).

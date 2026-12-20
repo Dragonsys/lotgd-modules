@@ -107,7 +107,7 @@ for his gold.
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/taxation.php`](../../modules/taxation.php),
-[`modules/lib/taxation_event.php`](../../modules/lib/taxation_event.php),
-[`modules/lib/taxation.php`](../../modules/lib/taxation.php),
+The unconverted module and its documentation: [`classic-lotgd/taxation.php`](../../classic-lotgd/taxation.php),
+[`classic-lotgd/lib/taxation_event.php`](../../classic-lotgd/lib/taxation_event.php),
+[`classic-lotgd/lib/taxation.php`](../../classic-lotgd/lib/taxation.php),
 [`docs/modules/taxation.md`](../../docs/modules/taxation.md).

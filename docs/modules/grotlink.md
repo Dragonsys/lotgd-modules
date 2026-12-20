@@ -1,6 +1,6 @@
 # Grotto Links
 
-`modules/grotlink.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** CortalUX
+`classic-lotgd/grotlink.php` · **Category:** Administrative · **Version:** 1.5 · **Author:** CortalUX
 **Requires:** None
 **Source:** grotlink.zip from dragonprime-reborn.ca
 

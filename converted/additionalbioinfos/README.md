@@ -55,5 +55,5 @@ player turns the display on. The options page shows the character limit, and tex
   "Height: 120 cm" until they change it (as in 1.1.2).
 
 ## Original
-The unconverted module and its documentation: [`modules/additionalbioinfos.php`](../../modules/additionalbioinfos.php),
+The unconverted module and its documentation: [`classic-lotgd/additionalbioinfos.php`](../../classic-lotgd/additionalbioinfos.php),
 [`docs/modules/additionalbioinfos.md`](../../docs/modules/additionalbioinfos.md).

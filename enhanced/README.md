@@ -1,0 +1,59 @@
+# New modules for Resurrection Enhanced
+
+This folder holds the modules I write only for
+[Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced): new
+modules, and clean-room rewrites of old ones. It is for work that is not a conversion. A module converted from an
+original in `classic-lotgd/` goes in [converted/](../converted/README.md) instead. No module has been added here yet.
+
+Each module has its own folder and the same layout as in `converted/`:
+
+- `enhanced/<module>/<module>.php`, the module file;
+- an optional `lib/` folder, for files that go into the game's `modules/lib/`;
+- an optional `<module>/` folder, for files that go into the game's `modules/<module>/`;
+- `README.md`, which covers what the module does, how to install it, its settings and what does not work on
+  Resurrection;
+- `<module>.zip`, the download: everything in `enhanced/<module>/`, rebuilt whenever the module changes.
+
+## Rules for a module here
+
+- It has a new lower-case name that clashes with no module in `classic-lotgd/`, `converted/` or `improbable-island/`,
+  and with none of the modules bundled with the game.
+- It is my own code. A clean-room rewrite means I read the old module only to learn what it does; no code and no text
+  is copied from it. A rewrite of an old module is not a conversion, so its README names the module it replaces and
+  does not list changes from it.
+- Its files follow the same code rules as the converted modules: every PHP file starts with Resurrection's entry
+  guard, none ends with a closing `?>`, none uses PHP removed in PHP 8 or anything Resurrection refuses (inline
+  scripts and styles, event attributes, `javascript:` links, `<font>`, `bgcolor`), and every value in its SQL is bound
+  as a parameter. [scripts/check-converted.py](../scripts/check-converted.py) checks these in `enhanced/` as it does in
+  `converted/`, and the PHP lint in the checks runs on both.
+- It has a page in [docs/modules/](../docs/README.md), `docs/modules/<module>.md`, and a row in the table in
+  `docs/README.md` with ✨ **New or Rewritten** in the Conversion column. A rewrite's original keeps its own row,
+  marked ❌ Not Planned, with a Summary that points to the new module.
+- A module that ships bundled with the game is never put here or on the compatible module list. The game refuses the
+  whole list if it names a bundled module.
+
+## License
+
+The modules here are my own work and are released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International license ([legal code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)), as stated in
+[LICENSE](../LICENSE). If you share or change one, keep its credits, do not use it for commercial gain, and share your
+version under the same license.
+
+## The compatible module list
+
+A module here that has been tested for Resurrection Enhanced is on the same
+[compatible module list](../converted/README.md#the-compatible-module-list) as the converted ones, with its version and
+the SHA-256 of every PHP file it ships, so the game installs it only while its files are exactly the tested ones.
+[scripts/build-compatible-modules.py](../scripts/build-compatible-modules.py) takes it from the table row's ✨ in the
+Conversion column, reads its files from `enhanced/<module>/` and gives them the same paths in the game folder as a
+converted module's: `<module>.php` is `modules/<module>.php`, `lib/<file>.php` is `modules/lib/<file>.php` and
+`<module>/...` is `modules/<module>/...`.
+
+## Downloading one
+
+Each module's zip is at
+
+`https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/<module>/<module>.zip`
+
+and its README links to it. Copy its files into the game's folders as that README says and leave them exactly as they
+are; the game checks them against the compatible module list, and refuses a module whose files have been edited.

@@ -1,6 +1,6 @@
 # Mischief and Mayhem, Attorneys-at-Law
 
-`modules/mephisto.php` · **Category:** Village · **Version:** 1.0 · **Author:** Silverfox
+`classic-lotgd/mephisto.php` · **Category:** Village · **Version:** 1.0 · **Author:** Silverfox
 **Requires:** The core `bounty` table (from the Dag Durnick bounty module)
 **Source:** mephisto.zip from dragonprime-reborn.ca
 

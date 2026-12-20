@@ -1,6 +1,6 @@
 # Courting Ione - A Love Ballad
 
-`modules/book_ione.php` · **Category:** Library · **Version:** 1.1 · **Author:** Script by WebPixie, Author Enderandrew
+`classic-lotgd/book_ione.php` · **Category:** Library · **Version:** 1.1 · **Author:** Script by WebPixie, Author Enderandrew
 **Requires:** library (checked at install; not declared in `requires`)
 **Source:** library-books.zip from dragonprime-reborn.ca
 

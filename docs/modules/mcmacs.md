@@ -1,6 +1,6 @@
 # McMac's
 
-`modules/mcmacs.php` · **Category:** Village · **Version:** 1.2.1 · **Author:** Gary Hartzell
+`classic-lotgd/mcmacs.php` · **Category:** Village · **Version:** 1.2.1 · **Author:** Gary Hartzell
 **Requires:** stamina (EGW stamina system; not declared in getmoduleinfo)
 **Source:** lotgd-archivist/logd_modules
 

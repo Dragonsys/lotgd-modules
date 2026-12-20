@@ -1,6 +1,6 @@
 # Community Brothel
 
-`modules/brothel.php` · **Category:** Village · **Version:** 1.5 · **Author:** Kallell (Phofire), Converted by Chris Vorndran
+`classic-lotgd/brothel.php` · **Category:** Village · **Version:** 1.5 · **Author:** Kallell (Phofire), Converted by Chris Vorndran
 **Requires:** None
 **Source:** brothel.zip from dragonprime-reborn.ca
 

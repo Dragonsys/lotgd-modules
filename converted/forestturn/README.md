@@ -35,5 +35,5 @@ forest fight; otherwise a sleepy flower scent makes them nap and lose one (if th
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestturn.php`](../../modules/forestturn.php),
+The unconverted module and its documentation: [`classic-lotgd/forestturn.php`](../../classic-lotgd/forestturn.php),
 [`docs/modules/forestturn.md`](../../docs/modules/forestturn.md).

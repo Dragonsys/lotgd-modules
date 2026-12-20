@@ -43,6 +43,6 @@ None. No player preferences.
   module's event settings. The news text's pronouns are wrong as in the original ("found only him charred remains").
 
 ## Original
-The unconverted module and its documentation: [`modules/lightningrod.php`](../../modules/lightningrod.php),
-[`modules/lightningrod/`](../../modules/lightningrod/),
+The unconverted module and its documentation: [`classic-lotgd/lightningrod.php`](../../classic-lotgd/lightningrod.php),
+[`classic-lotgd/lightningrod/`](../../classic-lotgd/lightningrod/),
 [`docs/modules/lightningrod.md`](../../docs/modules/lightningrod.md).

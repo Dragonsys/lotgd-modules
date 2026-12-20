@@ -1,6 +1,6 @@
 # Penguin Overlord
 
-`modules/penguin.php` · **Category:** Forest · **Version:** 1.02 · **Author:** Chris Vorndran
+`classic-lotgd/penguin.php` · **Category:** Forest · **Version:** 1.02 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** penguin.zip from dragonprime-reborn.ca
 

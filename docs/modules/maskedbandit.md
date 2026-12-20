@@ -1,6 +1,6 @@
 # Masked Bandit
 
-`modules/maskedbandit.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/maskedbandit.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** maskedbandit098.zip from dragonprime-reborn.ca
 

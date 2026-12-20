@@ -1,6 +1,6 @@
 # Schafweide
 
-`modules/schafweide.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** Seekey nach Ideen und mit Hilfe von Feyaria und Pamina
+`classic-lotgd/schafweide.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** Seekey nach Ideen und mit Hilfe von Feyaria und Pamina
 **Requires:** changename 1.13
 **Source:** schafweide.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Deck of Many Things
 
-`modules/deckofmanythings.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS
+`classic-lotgd/deckofmanythings.php` · **Category:** Forest Specials · **Version:** 5.2 · **Author:** DaveS
 **Requires:** None (optional: `moons`, `potions`; the admin editor needs `allprefseditor`)
 **Source:** deckmanythings.zip from dragonprime-reborn.ca
 

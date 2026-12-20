@@ -1,6 +1,6 @@
 # Tynan the Bodybuilder
 
-`modules/tynan.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/tynan.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

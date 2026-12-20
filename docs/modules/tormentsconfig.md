@@ -1,6 +1,6 @@
 # Configure Torments
 
-`modules/tormentsconfig.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Iori
+`classic-lotgd/tormentsconfig.php` · **Category:** Graveyard · **Version:** 1.0 · **Author:** Iori
 **Requires:** None
 **Source:** tormentsconfig.zip from dragonprime-reborn.ca
 

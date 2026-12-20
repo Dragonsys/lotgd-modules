@@ -1,6 +1,6 @@
 # Farmies' Guide To The Lands (Book)
 
-`modules/book_newbieguide.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author Sichae
+`classic-lotgd/book_newbieguide.php` · **Category:** Library · **Version:** 1.0 · **Author:** Script by WebPixie. Author Sichae
 **Requires:** library (checked at install)
 **Source:** lotgd-archivist/1.x_modules (misc_wayback)
 

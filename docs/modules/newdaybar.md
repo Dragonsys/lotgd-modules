@@ -1,6 +1,6 @@
 # New Day Bar
 
-`modules/newdaybar.php` · **Category:** Stat Display · **Version:** 1.2 · **Author:** Joshua Ecklund
+`classic-lotgd/newdaybar.php` · **Category:** Stat Display · **Version:** 1.2 · **Author:** Joshua Ecklund
 **Requires:** None
 **Source:** newdaybar.zip from dragonprime-reborn.ca
 

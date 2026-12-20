@@ -1,6 +1,6 @@
 # Admin Hammer
 
-`modules/adminhammer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Kalazaar, from an idea by WheezingWeasel
+`classic-lotgd/adminhammer.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Kalazaar, from an idea by WheezingWeasel
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

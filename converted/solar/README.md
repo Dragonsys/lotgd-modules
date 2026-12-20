@@ -33,5 +33,5 @@ without dying (hitpoints is a signed column, so this does not stop the page). Th
 more turns, so turns never go below 0.
 
 ## Original
-The unconverted module and its documentation: [`modules/solar.php`](../../modules/solar.php),
+The unconverted module and its documentation: [`classic-lotgd/solar.php`](../../classic-lotgd/solar.php),
 [`docs/modules/solar.md`](../../docs/modules/solar.md).

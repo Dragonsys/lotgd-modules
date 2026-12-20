@@ -1,6 +1,6 @@
 # Wrongful Wraiths
 
-`modules/wraiths.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/wraiths.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** wraiths.zip from dragonprime-reborn.ca
 

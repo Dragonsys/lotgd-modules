@@ -65,5 +65,5 @@ way the Talisman is used up. A player holds one Talisman at a time.
 - The revive costs the 100 favor of the ritual on top of the shop's price (see above).
 
 ## Original
-The unconverted module and its documentation: [`modules/abc.php`](../../modules/abc.php),
+The unconverted module and its documentation: [`classic-lotgd/abc.php`](../../classic-lotgd/abc.php),
 [`docs/modules/abc.md`](../../docs/modules/abc.md).

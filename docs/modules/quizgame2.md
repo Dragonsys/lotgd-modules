@@ -1,6 +1,6 @@
 # Quiz Game 2: Gods and Goddesses
 
-`modules/quizgame2.php` · **Category:** Village · **Version:** 3.0 · **Author:** DaveS
+`classic-lotgd/quizgame2.php` · **Category:** Village · **Version:** 3.0 · **Author:** DaveS
 **Requires:** None (optionally hooks into quizload)
 **Source:** quizgame2.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Race - Werewolf
 
-`modules/racewerewolf.php` · **Category:** Races · **Version:** 1.04 · **Author:** Enhas, based on caravan and dwarvenfight by Shannon Brown and Chris Vorndran
+`classic-lotgd/racewerewolf.php` · **Category:** Races · **Version:** 1.04 · **Author:** Enhas, based on caravan and dwarvenfight by Shannon Brown and Chris Vorndran
 **Requires:** racehuman 1.0, moons 1.0, rabidwerewolf 1.01
 **Source:** Races__racewerewolf.zip from dragonprime-reborn.ca
 

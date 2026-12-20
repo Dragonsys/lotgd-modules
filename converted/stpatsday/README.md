@@ -47,5 +47,5 @@ Preferences: `stage` (stage of the quest, 0) and `done` (times completed, 0).
 - The wish choices are GET links, as the game's own random events use.
 
 ## Original
-The unconverted module and its documentation: [`modules/stpatsday.php`](../../modules/stpatsday.php),
+The unconverted module and its documentation: [`classic-lotgd/stpatsday.php`](../../classic-lotgd/stpatsday.php),
 [`docs/modules/stpatsday.md`](../../docs/modules/stpatsday.md).

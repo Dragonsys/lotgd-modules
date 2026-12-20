@@ -71,5 +71,5 @@ resets at each new day. It was written for the Valhalla pack and runs on its own
 - The favour is added to `deathpower`, which Resurrection keeps as the favour with Ramius.
 
 ## Original
-The unconverted module and its documentation: [`modules/yggdrasil.php`](../../modules/yggdrasil.php),
+The unconverted module and its documentation: [`classic-lotgd/yggdrasil.php`](../../classic-lotgd/yggdrasil.php),
 [`docs/modules/yggdrasil.md`](../../docs/modules/yggdrasil.md).

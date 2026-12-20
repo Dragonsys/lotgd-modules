@@ -1,6 +1,6 @@
 # The Pumpkin King in the Forest
 
-`modules/pumpkinking.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Oliver Brendel, text by Gyururu
+`classic-lotgd/pumpkinking.php` · **Category:** Holidays|Halloween · **Version:** 1.0 · **Author:** Oliver Brendel, text by Gyururu
 **Requires:** None declared (needs Shinobi Legends' inventory module)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

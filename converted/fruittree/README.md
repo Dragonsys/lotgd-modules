@@ -36,5 +36,5 @@ None.
 - `fruittree_dohook()` prints an "Un-Installing" line, but the module registers no hooks, so it is never called.
 
 ## Original
-The unconverted module and its documentation: [`modules/fruittree.php`](../../modules/fruittree.php),
+The unconverted module and its documentation: [`classic-lotgd/fruittree.php`](../../classic-lotgd/fruittree.php),
 [`docs/modules/fruittree.md`](../../docs/modules/fruittree.md).

@@ -1,6 +1,6 @@
 # Black Jack Game for DarkHorse
 
-`modules/game_black_jack.php` · **Category:** Darkhorse Game · **Version:** 0.81 · **Author:** Hazardy, fix by SexyCook
+`classic-lotgd/game_black_jack.php` · **Category:** Darkhorse Game · **Version:** 0.81 · **Author:** Hazardy, fix by SexyCook
 **Requires:** None (appears through the Dark Horse Tavern's old man games)
 **Source:** game_black_jack0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Far East Marvels
 
-`modules/marvels.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/marvels.php` · **Category:** Village · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** marvels0.zip from dragonprime-reborn.ca
 

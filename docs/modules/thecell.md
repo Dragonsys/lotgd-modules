@@ -1,6 +1,6 @@
 # The Cell
 
-`modules/thecell.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
+`classic-lotgd/thecell.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
 **Requires:** None
 **Source:** thecell98.zip from dragonprime-reborn.ca
 

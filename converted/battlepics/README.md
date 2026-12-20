@@ -91,5 +91,5 @@ case with spaces and other non-word characters (colour codes too) removed.
   picture.
 
 ## Original
-The unconverted module and its documentation: [`modules/battlepics.php`](../../modules/battlepics.php),
-[`modules/battlepics/`](../../modules/battlepics/), [`docs/modules/battlepics.md`](../../docs/modules/battlepics.md).
+The unconverted module and its documentation: [`classic-lotgd/battlepics.php`](../../classic-lotgd/battlepics.php),
+[`classic-lotgd/battlepics/`](../../classic-lotgd/battlepics/), [`docs/modules/battlepics.md`](../../docs/modules/battlepics.md).

@@ -1,6 +1,6 @@
 # Geisha Wagon
 
-`modules/geishawagon.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
+`classic-lotgd/geishawagon.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry B and Kenny Chu
 **Requires:** None
 **Source:** geishawagon.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Specialty - Lunarian Powers
 
-`modules/specialtylunarianpowers.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Zena Silverwinds
+`classic-lotgd/specialtylunarianpowers.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Zena Silverwinds
 **Requires:** None
 **Source:** Specialties__specialtylunarianpowers.zip from dragonprime-reborn.ca
 

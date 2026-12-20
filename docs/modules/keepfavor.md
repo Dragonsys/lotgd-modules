@@ -1,6 +1,6 @@
 # Keep Favor
 
-`modules/keepfavor.php` · **Category:** Dragonkill · **Version:** 1.1 · **Author:** Jigain To'lerean
+`classic-lotgd/keepfavor.php` · **Category:** Dragonkill · **Version:** 1.1 · **Author:** Jigain To'lerean
 **Requires:** None
 **Source:** keepfavor.zip from dragonprime-reborn.ca
 

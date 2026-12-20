@@ -40,5 +40,5 @@ No player preferences.
   later rename of the village.
 
 ## Original
-The unconverted module and its documentation: [`modules/tablet.php`](../../modules/tablet.php),
+The unconverted module and its documentation: [`classic-lotgd/tablet.php`](../../classic-lotgd/tablet.php),
 [`docs/modules/tablet.md`](../../docs/modules/tablet.md).

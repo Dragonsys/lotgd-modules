@@ -1,6 +1,6 @@
 # Donator Skin
 
-`modules/donatorskin.php` · **Category:** Lodge · **Version:** 2008-08-05 · **Author:** Dan Hall
+`classic-lotgd/donatorskin.php` · **Category:** Lodge · **Version:** 2008-08-05 · **Author:** Dan Hall
 **Requires:** None
 **Source:** donatorskin.zip from dragonprime-reborn.ca
 

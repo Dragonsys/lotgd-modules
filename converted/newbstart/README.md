@@ -44,5 +44,5 @@ get it at their next new day, because the preference starts at 0.
   should use a plain number.
 
 ## Original
-The unconverted module and its documentation: [`modules/newbstart.php`](../../modules/newbstart.php),
+The unconverted module and its documentation: [`classic-lotgd/newbstart.php`](../../classic-lotgd/newbstart.php),
 [`docs/modules/newbstart.md`](../../docs/modules/newbstart.md).

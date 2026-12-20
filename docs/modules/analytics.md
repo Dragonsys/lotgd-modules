@@ -1,6 +1,6 @@
 # Analytics
 
-`modules/analytics.php` · **Category:** Administrative · **Version:** 2008-07-28 · **Author:** Dan Hall, and anyone who wants to join in
+`classic-lotgd/analytics.php` · **Category:** Administrative · **Version:** 2008-07-28 · **Author:** Dan Hall, and anyone who wants to join in
 **Requires:** None
 **Source:** analytics.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Buy non-expiration account
 
-`modules/lodgenonexpiration.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver B.
+`classic-lotgd/lodgenonexpiration.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Oliver B.
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

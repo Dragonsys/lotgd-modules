@@ -1,6 +1,6 @@
 # Clanabteilungen (Clan Departments)
 
-`modules/clanabteilungen.php` · **Category:** Clan · **Version:** 1.00 · **Author:** Arvex
+`classic-lotgd/clanabteilungen.php` · **Category:** Clan · **Version:** 1.00 · **Author:** Arvex
 **Requires:** None
 **Source:** Clans__clanabteilungen.zip from dragonprime-reborn.ca
 

@@ -63,5 +63,5 @@ No player preferences.
   losses (10% experience, all gold on hand), not the forest's.
 
 ## Original
-The unconverted module and its documentation: [`modules/lostsorceress.php`](../../modules/lostsorceress.php),
+The unconverted module and its documentation: [`classic-lotgd/lostsorceress.php`](../../classic-lotgd/lostsorceress.php),
 [`docs/modules/lostsorceress.md`](../../docs/modules/lostsorceress.md).

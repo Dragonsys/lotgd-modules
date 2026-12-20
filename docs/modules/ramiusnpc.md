@@ -1,6 +1,6 @@
 # NPC Characters - Ramius
 
-`modules/ramiusnpc.php` · **Category:** NPCs · **Version:** 20070207 · **Author:** Sixf00t4, NPC code by Lonny Luberts
+`classic-lotgd/ramiusnpc.php` · **Category:** NPCs · **Version:** 20070207 · **Author:** Sixf00t4, NPC code by Lonny Luberts
 **Requires:** None (`whoshere`, `weather` optional)
 **Source:** ramiusnpc0.zip from dragonprime-reborn.ca
 

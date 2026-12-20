@@ -1,6 +1,6 @@
 # Bubble
 
-`modules/bubble.php` · **Category:** Forest Specials · **Version:** 1.0 (declared as `ver`) · **Author:** Kalazaar
+`classic-lotgd/bubble.php` · **Category:** Forest Specials · **Version:** 1.0 (declared as `ver`) · **Author:** Kalazaar
 **Requires:** None
 **Source:** bubble.zip from dragonprime-reborn.ca
 

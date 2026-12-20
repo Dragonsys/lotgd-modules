@@ -52,5 +52,5 @@ License Info pages, and those pages link back to it.
 None known. The page changes nothing, so it needs no POST form.
 
 ## Original
-The unconverted module and its documentation: [`modules/aboutThisServer.php`](../../modules/aboutThisServer.php),
+The unconverted module and its documentation: [`classic-lotgd/aboutThisServer.php`](../../classic-lotgd/aboutThisServer.php),
 [`docs/modules/aboutthisserver.md`](../../docs/modules/aboutthisserver.md).

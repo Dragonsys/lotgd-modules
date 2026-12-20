@@ -1,6 +1,6 @@
 # Auto Level Up
 
-`modules/autolevel.php` · **Category:** Forest · **Version:** 1.0.2 · **Author:** Thanatos, modified by MarcTheSlayer
+`classic-lotgd/autolevel.php` · **Category:** Forest · **Version:** 1.0.2 · **Author:** Thanatos, modified by MarcTheSlayer
 **Requires:** None
 **Source:** autolevel_v1.0.2.zip from dragonprime-reborn.ca
 

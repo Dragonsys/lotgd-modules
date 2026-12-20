@@ -1,6 +1,6 @@
 # Delete All Comments
 
-`modules/delallcomments.php` · **Category:** Administrative · **Version:** 0.01 · **Author:** Derek0
+`classic-lotgd/delallcomments.php` · **Category:** Administrative · **Version:** 0.01 · **Author:** Derek0
 **Requires:** None
 **Source:** delallcomments.zip from dragonprime-reborn.ca
 

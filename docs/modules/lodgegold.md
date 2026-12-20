@@ -1,6 +1,6 @@
 # Lodge Gold
 
-`modules/lodgegold.php` · **Category:** Lodge · **Version:** 20060105 · **Author:** Sixf00t4
+`classic-lotgd/lodgegold.php` · **Category:** Lodge · **Version:** 20060105 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** lodgegold.zip from dragonprime-reborn.ca
 

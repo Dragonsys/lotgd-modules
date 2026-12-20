@@ -32,5 +32,5 @@ None.
 - The fixed 6-gem reward is unchanged and generous (see the doc's Notes).
 
 ## Original
-The unconverted module and its documentation: [`modules/gravegem.php`](../../modules/gravegem.php),
+The unconverted module and its documentation: [`classic-lotgd/gravegem.php`](../../classic-lotgd/gravegem.php),
 [`docs/modules/gravegem.md`](../../docs/modules/gravegem.md).

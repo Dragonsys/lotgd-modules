@@ -1,6 +1,6 @@
 # The castle
 
-`modules/castle.php` · **Category:** Castle · **Version:** 1.2 · **Author:** Apollon
+`classic-lotgd/castle.php` · **Category:** Castle · **Version:** 1.2 · **Author:** Apollon
 **Requires:** None
 **Source:** castleV1.2.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Donation Points for All
 
-`modules/alldp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/alldp.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** NB-Core/modules (administrative)
 

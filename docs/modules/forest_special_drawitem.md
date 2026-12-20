@@ -1,6 +1,6 @@
 # Forest Special - Draw Item
 
-`modules/forest_special_drawitem.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** OpenAI Assistant
+`classic-lotgd/forest_special_drawitem.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** OpenAI Assistant
 **Requires:** None declared (needs the inventory module)
 **Source:** NB-Core/modules (general)
 

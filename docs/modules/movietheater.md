@@ -1,6 +1,6 @@
 # Movie Theater
 
-`modules/movietheater.php` · **Category:** Village · **Version:** 0.2 · **Author:** Lee Thomas, based on Movies (v1.0) by Zachary Bridges
+`classic-lotgd/movietheater.php` · **Category:** Village · **Version:** 0.2 · **Author:** Lee Thomas, based on Movies (v1.0) by Zachary Bridges
 **Requires:** None
 **Source:** movietheater.zip from dragonprime-reborn.ca
 

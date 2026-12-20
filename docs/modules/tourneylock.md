@@ -1,6 +1,6 @@
 # Tourney Lock Module
 
-`modules/tourneylock.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Shannon Brown
+`classic-lotgd/tourneylock.php` · **Category:** Administrative · **Version:** 1.2 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** tourneylock.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Forest Special Ops(=call events)
 
-`modules/forest_ops.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/forest_ops.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs the named forest event modules)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Mount Rarity
 
-`modules/mountrarity.php` · **Category:** Mounts · **Version:** 1.1 · **Author:** Red Yates
+`classic-lotgd/mountrarity.php` · **Category:** Mounts · **Version:** 1.1 · **Author:** Red Yates
 **Requires:** None
 
 ## Summary

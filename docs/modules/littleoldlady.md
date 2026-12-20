@@ -1,6 +1,6 @@
 # The Little Old Lady
 
-`modules/littleoldlady.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Eth
+`classic-lotgd/littleoldlady.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Eth
 **Requires:** None
 **Source:** littleoldlady.zip from dragonprime-reborn.ca
 

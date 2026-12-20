@@ -1,6 +1,6 @@
 # Lonestrider's Band
 
-`modules/thieves.php` · **Category:** Forest Specials · **Version:** 1.8 · **Author:** Shawn Strider
+`classic-lotgd/thieves.php` · **Category:** Forest Specials · **Version:** 1.8 · **Author:** Shawn Strider
 **Requires:** None (optionally interacts with `specialtythiefskills`, `dag`, `jeweler`)
 
 ## Summary

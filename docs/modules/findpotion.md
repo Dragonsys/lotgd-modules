@@ -1,6 +1,6 @@
 # Find Potion
 
-`modules/findpotion.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Peter Corcoran
+`classic-lotgd/findpotion.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Peter Corcoran
 **Requires:** None
 **Source:** findpotion.zip from dragonprime-reborn.ca
 

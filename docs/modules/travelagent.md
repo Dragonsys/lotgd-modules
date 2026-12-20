@@ -1,6 +1,6 @@
 # TravelAgent Module
 
-`modules/travelagent.php` · **Category:** Travel · **Version:** 1.1 · **Author:** WebPixie, based on Shannon Brown's Hitch mod
+`classic-lotgd/travelagent.php` · **Category:** Travel · **Version:** 1.1 · **Author:** WebPixie, based on Shannon Brown's Hitch mod
 **Requires:** None (works with the core `cities` module)
 **Source:** travelagent_98.zip from dragonprime-reborn.ca
 

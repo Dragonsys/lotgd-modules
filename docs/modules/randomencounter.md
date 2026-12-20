@@ -1,6 +1,6 @@
 # Random Encounter
 
-`modules/randomencounter.php` · **Category:** Forest Specials · **Version:** 0.0.1 · **Author:** Chris Vorndran, modified by MarcTheSlayer
+`classic-lotgd/randomencounter.php` · **Category:** Forest Specials · **Version:** 0.0.1 · **Author:** Chris Vorndran, modified by MarcTheSlayer
 **Requires:** None
 **Source:** randomencounter_v0.0.1.zip from dragonprime-reborn.ca
 

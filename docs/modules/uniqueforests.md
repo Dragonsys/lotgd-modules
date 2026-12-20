@@ -1,6 +1,6 @@
 # Unique Forests
 
-`modules/uniqueforests.php` · **Category:** Cities · **Version:** 20070427 · **Author:** Sixf00t4, based on code by XChrisX
+`classic-lotgd/uniqueforests.php` · **Category:** Cities · **Version:** 20070427 · **Author:** Sixf00t4, based on code by XChrisX
 **Requires:** cityprefs 20051110
 **Source:** uniqueforests.zip from dragonprime-reborn.ca
 

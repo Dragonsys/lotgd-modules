@@ -1,6 +1,6 @@
 # Lily Pond
 
-`modules/lilypond.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Shawn Strider, converted by Chris Vorndran
+`classic-lotgd/lilypond.php` · **Category:** Gardens · **Version:** 1.0 · **Author:** Shawn Strider, converted by Chris Vorndran
 **Requires:** drinks 1.1
 **Source:** lilypond.zip from dragonprime-reborn.ca
 

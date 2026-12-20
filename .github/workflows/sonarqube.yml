@@ -1,7 +1,7 @@
 name: SonarQube Cloud
 # A SonarQube Cloud scan of every pull request and every push to master, for the project in the dragonsys organization.
-# The settings are in .github/sonar-project.properties: only converted/ and scripts/ are scanned, never the original
-# modules. Without the SONAR_TOKEN secret the scan is skipped with a notice.
+# The settings are in .github/sonar-project.properties: only converted/, enhanced/ and scripts/ are scanned, never the
+# original modules. Without the SONAR_TOKEN secret the scan is skipped with a notice.
 on:
   push:
     branches: [master]

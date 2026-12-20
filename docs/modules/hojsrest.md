@@ -1,6 +1,6 @@
 # Hoj's Restaurant
 
-`modules/hojsrest.php` · **Category:** Village · **Version:** 3.1 · **Author:** DaveS and Chris Vorndran
+`classic-lotgd/hojsrest.php` · **Category:** Village · **Version:** 3.1 · **Author:** DaveS and Chris Vorndran
 **Requires:** None
 **Source:** hojsrest0.zip from dragonprime-reborn.ca
 

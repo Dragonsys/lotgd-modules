@@ -1,6 +1,6 @@
 # The Old House
 
-`modules/oldhouse.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/oldhouse.php` · **Category:** Village · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None (staff names from `stafflist` if active)
 
 ## Summary

@@ -1,6 +1,6 @@
 # Karma
 
-`modules/karma.php` · **Category:** Account · **Version:** 0.0.1 · **Author:** Stephen Kise
+`classic-lotgd/karma.php` · **Category:** Account · **Version:** 0.0.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

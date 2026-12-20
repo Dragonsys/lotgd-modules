@@ -1,6 +1,6 @@
 # Thanksgiving Feast Contest
 
-`modules/turkey.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates, modifications by Ginny
+`classic-lotgd/turkey.php` · **Category:** Village · **Version:** 1.0 · **Author:** Red Yates, modifications by Ginny
 **Requires:** None
 **Source:** turkey.zip from dragonprime-reborn.ca
 

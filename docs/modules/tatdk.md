@@ -1,6 +1,6 @@
 # Tattoo DK Rewards
 
-`modules/tatdk.php` · **Category:** Village · **Version:** 1.1 · **Author:** Iori, with improvement help from kickme
+`classic-lotgd/tatdk.php` · **Category:** Village · **Version:** 1.1 · **Author:** Iori, with improvement help from kickme
 **Requires:** petra 1.3 (Petra the tattoo artist, by Shannon Brown and dying)
 **Source:** tatdk0.zip from dragonprime-reborn.ca
 

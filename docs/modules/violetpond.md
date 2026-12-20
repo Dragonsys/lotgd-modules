@@ -1,6 +1,6 @@
 # Violet Pond
 
-`modules/violetpond.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
+`classic-lotgd/violetpond.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Robert
 **Requires:** None
 **Source:** violetpond098.zip from dragonprime-reborn.ca
 

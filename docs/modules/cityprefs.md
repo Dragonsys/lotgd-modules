@@ -1,6 +1,6 @@
 # City Preferences Addon
 
-`modules/cityprefs.php` · **Category:** General · **Version:** 20070417 · **Author:** Sixf00t4
+`classic-lotgd/cityprefs.php` · **Category:** General · **Version:** 20070417 · **Author:** Sixf00t4
 **Requires:** None
 **Source:** Cities__cityprefs0.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Lost Ruins Converter
 
-`modules/lostruinsconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/lostruinsconvert.php` · **Category:** Converter · **Version:** 5.0 · **Author:** DaveS
 **Requires:** lostruins 3.0
 **Source:** lostruins.zip from dragonprime-reborn.ca
 

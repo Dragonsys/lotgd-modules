@@ -1,6 +1,6 @@
 # Race - Lizardman
 
-`modules/racelzrd.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
+`classic-lotgd/racelzrd.php` · **Category:** Races · **Version:** 1.01 · **Author:** Jonathan Newton
 **Requires:** None (the village needs `cities`)
 **Source:** Races__racelzrd0.zip from dragonprime-reborn.ca
 

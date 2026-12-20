@@ -1,6 +1,6 @@
 # Goose Walk
 
-`modules/goosewalk.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
+`classic-lotgd/goosewalk.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Harry Balzitch
 **Requires:** None
 **Source:** goosewalk.zip from dragonprime-reborn.ca
 

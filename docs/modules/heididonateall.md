@@ -1,6 +1,6 @@
 # Heidi Donate All
 
-`modules/heididonateall.php` · **Category:** Village · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/heididonateall.php` · **Category:** Village · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** heidi 1.0
 **Source:** heididonateall.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Mr. Black - The Black Rat
 
-`modules/mrblack.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/mrblack.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** ladyerwin 1.06
 **Source:** mrblack (2).zip from dragonprime-reborn.ca
 

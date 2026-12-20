@@ -44,5 +44,5 @@ the module now only sets the coloured number beside it.
   colour instead.
 
 ## Original
-The unconverted module and its documentation: [`modules/healthbar.php`](../../modules/healthbar.php),
+The unconverted module and its documentation: [`classic-lotgd/healthbar.php`](../../classic-lotgd/healthbar.php),
 [`docs/modules/healthbar.md`](../../docs/modules/healthbar.md).

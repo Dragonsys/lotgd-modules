@@ -1,6 +1,6 @@
 # Bee Hive
 
-`modules/beehive.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/beehive.php` · **Category:** Forest Specials · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** beehive.zip from dragonprime-reborn.ca
 

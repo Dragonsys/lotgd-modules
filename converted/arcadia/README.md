@@ -61,5 +61,5 @@ Armor, the bank, the stables and the inn).
 - Arcadia shares the `arcadia` chat section with the Arcadian District module, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/arcadia.php`](../../modules/arcadia.php),
+The unconverted module and its documentation: [`classic-lotgd/arcadia.php`](../../classic-lotgd/arcadia.php),
 [`docs/modules/arcadia.md`](../../docs/modules/arcadia.md).

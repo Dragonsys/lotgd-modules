@@ -34,5 +34,5 @@ None.
   passes through, as before.
 
 ## Original
-The unconverted module and its documentation: [`modules/nocreate.php`](../../modules/nocreate.php),
+The unconverted module and its documentation: [`classic-lotgd/nocreate.php`](../../classic-lotgd/nocreate.php),
 [`docs/modules/nocreate.md`](../../docs/modules/nocreate.md).

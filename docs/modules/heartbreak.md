@@ -1,6 +1,6 @@
 # The Ghost of Valentine
 
-`modules/heartbreak.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/heartbreak.php` · **Category:** Village Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -1,6 +1,6 @@
 # Lightbringer's Lament
 
-`modules/lament.php` · **Category:** Village · **Version:** 1.1 · **Author:** Lightbringer, debugged by DaveS
+`classic-lotgd/lament.php` · **Category:** Village · **Version:** 1.1 · **Author:** Lightbringer, debugged by DaveS
 **Requires:** None
 **Source:** lament0.zip from dragonprime-reborn.ca
 

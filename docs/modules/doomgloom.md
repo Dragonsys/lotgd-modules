@@ -1,6 +1,6 @@
 # Doom and Gloom
 
-`modules/doomgloom.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** ThricebornPhoenix
+`classic-lotgd/doomgloom.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** ThricebornPhoenix
 **Requires:** None
 **Source:** doomgloom.zip from dragonprime-reborn.ca
 

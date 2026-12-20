@@ -1,6 +1,6 @@
 # Class HoF - Drunken Master
 
-`modules/drunkenhof.php` · **Category:** AW-Specialties · **Version:** 1.02+bw · **Author:** Aelia, with DaveS, modified by Ben Wong
+`classic-lotgd/drunkenhof.php` · **Category:** AW-Specialties · **Version:** 1.02+bw · **Author:** Aelia, with DaveS, modified by Ben Wong
 **Requires:** None declared (reads prefs of `specialtydrunkenmaster`)
 **Source:** lotgd-archivist/lotgd_1.x (1.0.6+classic+jt+ext/modules)
 

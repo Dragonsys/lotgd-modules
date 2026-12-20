@@ -1,6 +1,6 @@
 # Four Sword
 
-`modules/foursword.php` · **Category:** Forest Specials · **Version:** V1.0 · **Author:** Soj Services, with coding support from L and Kala
+`classic-lotgd/foursword.php` · **Category:** Forest Specials · **Version:** V1.0 · **Author:** Soj Services, with coding support from L and Kala
 **Requires:** None (needs companions enabled)
 **Source:** foursword.tar from dragonprime-reborn.ca
 

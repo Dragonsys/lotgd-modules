@@ -1,6 +1,6 @@
 # Donation Incentives
 
-`modules/incentives.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Rolland
+`classic-lotgd/incentives.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Rolland
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

@@ -41,6 +41,6 @@ lowered, keeping the first letter of each word. Each of the three groups can be 
 - The module's second file, `nicecomments/dohook.php`, must be copied with it.
 
 ## Original
-The unconverted module and its documentation: [`modules/nicecomments.php`](../../modules/nicecomments.php),
+The unconverted module and its documentation: [`classic-lotgd/nicecomments.php`](../../classic-lotgd/nicecomments.php),
 [`docs/modules/nicecomments.md`](../../docs/modules/nicecomments.md).
-Support folder: [`modules/nicecomments/`](../../modules/nicecomments/).
+Support folder: [`classic-lotgd/nicecomments/`](../../classic-lotgd/nicecomments/).

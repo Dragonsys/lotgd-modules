@@ -1,6 +1,6 @@
 # Confront
 
-`modules/confront.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/confront.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (gemdust_wayback)
 

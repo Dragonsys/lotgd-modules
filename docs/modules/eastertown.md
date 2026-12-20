@@ -1,6 +1,6 @@
 # Easter Town
 
-`modules/eastertown.php` · **Category:** Village · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/eastertown.php` · **Category:** Village · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** None (uses the `cities` module for travel)
 **Source:** easterpack.zip from dragonprime-reborn.ca
 

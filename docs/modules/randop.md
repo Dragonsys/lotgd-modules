@@ -1,6 +1,6 @@
 # Random Doppleganger
 
-`modules/randop.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Chris Vorndran
+`classic-lotgd/randop.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** randop.zip from dragonprime-reborn.ca
 

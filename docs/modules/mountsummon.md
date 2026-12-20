@@ -1,6 +1,6 @@
 # Mount Summoning
 
-`modules/mountsummon.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/mountsummon.php` · **Category:** Forest · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** mountsummon.zip from dragonprime-reborn.ca
 

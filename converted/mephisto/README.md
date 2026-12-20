@@ -54,5 +54,5 @@ No preferences.
 - The office is open to every player; the room itself is not gated by the number of dragon kills.
 
 ## Original
-The unconverted module and its documentation: [`modules/mephisto.php`](../../modules/mephisto.php),
+The unconverted module and its documentation: [`classic-lotgd/mephisto.php`](../../classic-lotgd/mephisto.php),
 [`docs/modules/mephisto.md`](../../docs/modules/mephisto.md).

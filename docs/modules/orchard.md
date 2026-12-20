@@ -1,6 +1,6 @@
 # Fruit Orchard
 
-`modules/orchard.php` · **Category:** Village · **Version:** 2.0 · **Author:** Spider, Billie Kennedy, modified by Lonny Luberts
+`classic-lotgd/orchard.php` · **Category:** Village · **Version:** 2.0 · **Author:** Spider, Billie Kennedy, modified by Lonny Luberts
 **Requires:** None (optional tie-ins: cellar, darkalley)
 **Source:** orchard.zip from dragonprime-reborn.ca
 

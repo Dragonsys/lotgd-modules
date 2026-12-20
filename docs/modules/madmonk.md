@@ -1,6 +1,6 @@
 # The Mad Monk
 
-`modules/madmonk.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ges
+`classic-lotgd/madmonk.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ges
 **Requires:** None
 **Source:** madmonk.zip from dragonprime-reborn.ca
 

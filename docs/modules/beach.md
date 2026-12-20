@@ -1,6 +1,6 @@
 # Beach Resort
 
-`modules/beach.php` · **Category:** incity · **Version:** 1.0 · **Author:** eph, based on Dark Alley by Spider
+`classic-lotgd/beach.php` · **Category:** incity · **Version:** 1.0 · **Author:** eph, based on Dark Alley by Spider
 **Requires:** None
 **Source:** beach.zip from dragonprime-reborn.ca
 

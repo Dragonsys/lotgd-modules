@@ -1,6 +1,6 @@
 # Site points for dragonpoints
 
-`modules/dkspent_sitepoints.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - updated by Kendaer
+`classic-lotgd/dkspent_sitepoints.php` · **Category:** Dragonpoint Spending · **Version:** 20070130 · **Author:** Sixf00t4 - updated by Kendaer
 **Requires:** None (uses `dkspent_savepoints` when the cost is above 1)
 **Source:** dkspent_sitepoints0.zip from dragonprime-reborn.ca
 

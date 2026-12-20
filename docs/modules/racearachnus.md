@@ -1,6 +1,6 @@
 # Race - Arachnus
 
-`modules/racearachnus.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
+`classic-lotgd/racearachnus.php` · **Category:** RPGSL · **Version:** 1.01 · **Author:** RPGSL
 **Requires:** racespecialtyreptile 1.2
 **Source:** Races__racearachnus.zip from dragonprime-reborn.ca
 

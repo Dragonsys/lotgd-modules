@@ -1,6 +1,6 @@
 # Ruin World 1: Advanced Weapons Shop
 
-`modules/ruinworld1.php` · **Category:** Forest Specials · **Version:** 5.23 · **Author:** DaveS
+`classic-lotgd/ruinworld1.php` · **Category:** Forest Specials · **Version:** 5.23 · **Author:** DaveS
 **Requires:** None (optional lostruins, allprefseditor)
 **Source:** ruinworld10.zip from dragonprime-reborn.ca
 

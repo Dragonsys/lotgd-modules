@@ -1,6 +1,6 @@
 # Bio Popup System
 
-`modules/shortbio.php` · **Category:** RPG · **Version:** 0.1 · **Author:** Rohen von Falkenbruch, slim popup version of the core bio
+`classic-lotgd/shortbio.php` · **Category:** RPG · **Version:** 0.1 · **Author:** Rohen von Falkenbruch, slim popup version of the core bio
 **Requires:** None
 **Source:** lotgd-archivist/dragonprime_lotgd.de (2022-08-02/modules)
 

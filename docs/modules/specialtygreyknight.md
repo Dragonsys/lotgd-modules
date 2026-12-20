@@ -1,6 +1,6 @@
 # Specialty - Grey Knight
 
-`modules/specialtygreyknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
+`classic-lotgd/specialtygreyknight.php` · **Category:** Specialties · **Version:** 1.0 · **Author:** Admin Lexington, Alignment Ready Fixed by Zelion
 **Requires:** None (optional: alignment)
 **Source:** Specialties__specialtygreyknight.zip from dragonprime-reborn.ca
 

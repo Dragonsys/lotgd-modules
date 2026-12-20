@@ -1,6 +1,6 @@
 # Specialtyinclusion for v1.11
 
-`modules/specialtyinclusion.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/specialtyinclusion.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** Specialties__specialtyinclusion0.zip from dragonprime-reborn.ca
 

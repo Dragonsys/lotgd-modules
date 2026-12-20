@@ -1,6 +1,6 @@
 # Signet Sale
 
-`modules/signetsale.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS, kickme fixes + Aelia HoF
+`classic-lotgd/signetsale.php` · **Category:** Signet Series · **Version:** 5.22 · **Author:** DaveS, kickme fixes + Aelia HoF
 **Requires:** None (the five Signet dungeons require this module)
 **Source:** signetseries.zip from dragonprime-reborn.ca
 

@@ -59,5 +59,5 @@ mark the tradeable mounts in the mount editor ("Exhausted Traveller Mount Prefs"
   have given.
 
 ## Original
-The unconverted module and its documentation: [`modules/extrav.php`](../../modules/extrav.php),
+The unconverted module and its documentation: [`classic-lotgd/extrav.php`](../../classic-lotgd/extrav.php),
 [`docs/modules/extrav.md`](../../docs/modules/extrav.md).

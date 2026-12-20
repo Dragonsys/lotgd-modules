@@ -1,6 +1,6 @@
 # Keep Money
 
-`modules/keepgold.php` · **Category:** Dragonkill · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/keepgold.php` · **Category:** Dragonkill · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** keepgold.zip from dragonprime-reborn.ca
 

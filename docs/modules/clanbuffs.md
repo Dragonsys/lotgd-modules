@@ -1,6 +1,6 @@
 # Clan Buffs
 
-`modules/clanbuffs.php` · **Category:** Clan · **Version:** 2.1 · **Author:** Aelia
+`classic-lotgd/clanbuffs.php` · **Category:** Clan · **Version:** 2.1 · **Author:** Aelia
 **Requires:** None
 **Source:** Clans__clanbuffs0.zip from dragonprime-reborn.ca
 

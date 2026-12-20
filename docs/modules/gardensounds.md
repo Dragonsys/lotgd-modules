@@ -1,6 +1,6 @@
 # Garden Sounds
 
-`modules/gardensounds.php` · **Category:** Garden · **Version:** 1.0 · **Author:** WebPixie
+`classic-lotgd/gardensounds.php` · **Category:** Garden · **Version:** 1.0 · **Author:** WebPixie
 **Requires:** None
 **Source:** gardensounds.zip from dragonprime-reborn.ca
 

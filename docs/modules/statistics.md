@@ -1,6 +1,6 @@
 # Datenerfassung Verbrauch
 
-`modules/statistics.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
+`classic-lotgd/statistics.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Christian Rutsch
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

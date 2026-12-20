@@ -1,6 +1,6 @@
 # Hollow Tree Finds
 
-`modules/hollowtreefind.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle, fixes by Tela
+`classic-lotgd/hollowtreefind.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Jeffrey Riddle, fixes by Tela
 **Requires:** None
 **Source:** hollowtreefind.zip from dragonprime-reborn.ca
 

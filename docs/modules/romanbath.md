@@ -1,6 +1,6 @@
 # Roman Bath
 
-`modules/romanbath.php` · **Category:** Village · **Version:** 20071206 · **Author:** Sixf00t4, edited by Oliver Brendel
+`classic-lotgd/romanbath.php` · **Category:** Village · **Version:** 20071206 · **Author:** Sixf00t4, edited by Oliver Brendel
 **Requires:** None
 **Source:** romanbath.zip from dragonprime-reborn.ca
 

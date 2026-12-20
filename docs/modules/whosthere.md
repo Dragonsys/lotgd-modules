@@ -1,6 +1,6 @@
 # Who's There
 
-`modules/whosthere.php` · **Category:** General · **Version:** 0.0.2 · **Author:** Lonny Luberts, Sixf00t4, modified heavily by MarcTheSlayer
+`classic-lotgd/whosthere.php` · **Category:** General · **Version:** 0.0.2 · **Author:** Lonny Luberts, Sixf00t4, modified heavily by MarcTheSlayer
 **Requires:** None (core file edits required)
 **Source:** whosthere_v0.0.2.zip from dragonprime-reborn.ca
 

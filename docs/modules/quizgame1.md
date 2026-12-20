@@ -1,6 +1,6 @@
 # Quiz Game 1
 
-`modules/quizgame1.php` · **Category:** Village · **Version:** 3.03 · **Author:** DaveS (from an original by DaveS and Kestrel Sky)
+`classic-lotgd/quizgame1.php` · **Category:** Village · **Version:** 3.03 · **Author:** DaveS (from an original by DaveS and Kestrel Sky)
 **Requires:** None (optionally hooks into quizload)
 **Source:** quizgame1.zip from dragonprime-reborn.ca
 

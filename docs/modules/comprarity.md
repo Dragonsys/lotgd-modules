@@ -1,6 +1,6 @@
 # Companions Rarity
 
-`modules/comprarity.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Iori, based on Mount Rarity by Red Yates
+`classic-lotgd/comprarity.php` · **Category:** Companions · **Version:** 1.0 · **Author:** Iori, based on Mount Rarity by Red Yates
 **Requires:** None (core companions, 1.1.x)
 **Source:** comprarity.zip from dragonprime-reborn.ca
 

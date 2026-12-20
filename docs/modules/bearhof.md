@@ -1,6 +1,6 @@
 # Bear HoF
 
-`modules/bearhof.php` · **Category:** Administrative · **Version:** 5.0 · **Author:** DaveS
+`classic-lotgd/bearhof.php` · **Category:** Administrative · **Version:** 5.0 · **Author:** DaveS
 **Requires:** None
 **Source:** bearhof.zip from dragonprime-reborn.ca
 

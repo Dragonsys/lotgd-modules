@@ -1,6 +1,6 @@
 # Bloodlust
 
-`modules/rbufftroll.php` · **Category:** Racial Buff · **Version:** 1.0 · **Author:** Jason Tomlinson
+`classic-lotgd/rbufftroll.php` · **Category:** Racial Buff · **Version:** 1.0 · **Author:** Jason Tomlinson
 **Requires:** `pktrack` (not declared; it reads that module's `count` pref)
 **Source:** rbufftroll.zip from dragonprime-reborn.ca
 

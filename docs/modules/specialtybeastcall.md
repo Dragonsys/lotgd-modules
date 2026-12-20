@@ -1,6 +1,6 @@
 # Specialty - Beast Calling
 
-`modules/specialtybeastcall.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
+`classic-lotgd/specialtybeastcall.php` · **Category:** Specialties · **Version:** 5.0 · **Author:** Chris Vorndran, DaveS Modifications
 **Requires:** None
 **Source:** Races__races specialties.zip from dragonprime-reborn.ca
 

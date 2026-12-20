@@ -1,6 +1,6 @@
 # Rob the Bank
 
-`modules/robbank.php` · **Category:** Bank · **Version:** 20060911 · **Author:** Sixf00t4, fixes by DaveS and SexyCook
+`classic-lotgd/robbank.php` · **Category:** Bank · **Version:** 20060911 · **Author:** Sixf00t4, fixes by DaveS and SexyCook
 **Requires:** None (uses jail, dag, alignment if present)
 **Source:** robbank.zip from dragonprime-reborn.ca
 

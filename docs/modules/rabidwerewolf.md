@@ -1,6 +1,6 @@
 # Rabid Werewolf
 
-`modules/rabidwerewolf.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Enhas, based on tatmonster by Chris Vorndran
+`classic-lotgd/rabidwerewolf.php` · **Category:** Forest Specials · **Version:** 1.03 · **Author:** Enhas, based on tatmonster by Chris Vorndran
 **Requires:** None (optional: racewerewolf)
 **Source:** rabidwerewolf.zip from dragonprime-reborn.ca
 

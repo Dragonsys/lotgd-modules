@@ -1,6 +1,6 @@
 # Zork
 
-`modules/zork.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** Deadmouse with help from DaveS
+`classic-lotgd/zork.php` · **Category:** Forest Specials · **Version:** 1.01 · **Author:** Deadmouse with help from DaveS
 **Requires:** None
 **Source:** zork.zip from dragonprime-reborn.ca
 

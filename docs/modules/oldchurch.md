@@ -1,6 +1,6 @@
 # The Old Church
 
-`modules/oldchurch.php` · **Category:** Village · **Version:** 1.01 · **Author:** Sneakabout
+`classic-lotgd/oldchurch.php` · **Category:** Village · **Version:** 1.01 · **Author:** Sneakabout
 **Requires:** None
 
 ## Summary

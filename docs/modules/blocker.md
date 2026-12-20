@@ -1,6 +1,6 @@
 # Blocker
 
-`modules/blocker.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Oliver Brendel
+`classic-lotgd/blocker.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Oliver Brendel
 **Requires:** None
 **Source:** blocker.zip from dragonprime-reborn.ca
 

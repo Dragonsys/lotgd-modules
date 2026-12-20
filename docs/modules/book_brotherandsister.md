@@ -1,6 +1,6 @@
 # Brother and Sister
 
-`modules/book_brotherandsister.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts, based on script by WebPixie
+`classic-lotgd/book_brotherandsister.php` · **Category:** Library · **Version:** 1.0 · **Author:** Lonny Luberts, based on script by WebPixie
 **Requires:** library (checked at install, not declared)
 **Source:** grimms_library_books.zip from dragonprime-reborn.ca
 

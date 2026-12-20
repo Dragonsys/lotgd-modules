@@ -1,6 +1,6 @@
 # BlackJack
 
-`modules/blackjack.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
+`classic-lotgd/blackjack.php` · **Category:** PQcomp · **Version:** 2.0 · **Author:** Lonny Luberts
 **Requires:** pqcasino (not declared; only hooks in if it is active at install)
 **Source:** blackjack98.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Race - Dark Felyne
 
-`modules/racedarkfelyne.php` · **Category:** Races · **Version:** 1.0 · **Author:** Akutozo, based off Shannon Brown's Felyne
+`classic-lotgd/racedarkfelyne.php` · **Category:** Races · **Version:** 1.0 · **Author:** Akutozo, based off Shannon Brown's Felyne
 **Requires:** None
 **Source:** DarkFelyne.zip from dragonprime-reborn.ca
 

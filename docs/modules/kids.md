@@ -1,6 +1,6 @@
 # 12 year olds beat up players
 
-`modules/kids.php` · **Category:** Forest Specials · **Version:** 20070420 · **Author:** Sixf00t4, converted by Lurch
+`classic-lotgd/kids.php` · **Category:** Forest Specials · **Version:** 20070420 · **Author:** Sixf00t4, converted by Lurch
 **Requires:** None
 **Source:** kids.zip from dragonprime-reborn.ca
 

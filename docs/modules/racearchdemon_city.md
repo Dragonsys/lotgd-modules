@@ -1,6 +1,6 @@
 # Race - Archdemon
 
-`modules/racearchdemon_city.php` · **Category:** RPGSL · **Version:** 1.04 · **Author:** RPGSL
+`classic-lotgd/racearchdemon_city.php` · **Category:** RPGSL · **Version:** 1.04 · **Author:** RPGSL
 **Requires:** alignment 1.6, racevamp 1.1 (install also accepts `racedemon` instead of `racevamp`)
 **Source:** Races__racearchdemon_city.zip from dragonprime-reborn.ca
 

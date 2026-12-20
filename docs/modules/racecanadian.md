@@ -1,6 +1,6 @@
 # Race - canadian
 
-`modules/racecanadian.php` · **Category:** Races · **Version:** 1.0 · **Author:** Soj Services
+`classic-lotgd/racecanadian.php` · **Category:** Races · **Version:** 1.0 · **Author:** Soj Services
 **Requires:** None (village needs `cities`)
 **Source:** canadian.zip from dragonprime-reborn.ca
 

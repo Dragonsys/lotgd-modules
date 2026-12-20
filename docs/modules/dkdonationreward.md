@@ -1,6 +1,6 @@
 # Donation points for DKs
 
-`modules/dkdonationreward.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
+`classic-lotgd/dkdonationreward.php` · **Category:** Rewards · **Version:** 1.0 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** dkdonationreward.zip from dragonprime-reborn.ca
 

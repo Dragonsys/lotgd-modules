@@ -78,5 +78,5 @@ Pictures go in the game's own `images/` folder.
   module's picture is shown in addition.
 
 ## Original
-The unconverted module and its documentation: [`modules/creatureaddon.php`](../../modules/creatureaddon.php),
+The unconverted module and its documentation: [`classic-lotgd/creatureaddon.php`](../../classic-lotgd/creatureaddon.php),
 [`docs/modules/creatureaddon.md`](../../docs/modules/creatureaddon.md).

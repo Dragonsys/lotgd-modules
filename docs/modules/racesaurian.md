@@ -1,6 +1,6 @@
 # Race - Saurian
 
-`modules/racesaurian.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/racesaurian.php` · **Category:** Races · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** `racetroll` must be installed (install refuses otherwise)
 **Source:** Races__racesaurian.zip from dragonprime-reborn.ca
 

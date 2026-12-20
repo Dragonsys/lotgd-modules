@@ -1,6 +1,6 @@
 # Material Store
 
-`modules/materialstore.php` · **Category:** Materials · **Version:** 5.01 · **Author:** DaveS, idea by Kalisiin
+`classic-lotgd/materialstore.php` · **Category:** Materials · **Version:** 5.01 · **Author:** DaveS, idea by Kalisiin
 **Requires:** At least one of lumberyard, quarry or metalmine (not declared; the store only shows when one is active)
 **Source:** materialstore.zip from dragonprime-reborn.ca
 

@@ -73,5 +73,5 @@ module links ("Weapon/Armour Drop").
 - The drop is decided after each foe is killed, inside the forest's fight; the text shows on the fight's result.
 
 ## Original
-The unconverted module and its documentation: [`modules/creature_weapondrop.php`](../../modules/creature_weapondrop.php),
+The unconverted module and its documentation: [`classic-lotgd/creature_weapondrop.php`](../../classic-lotgd/creature_weapondrop.php),
 [`docs/modules/creature_weapondrop.md`](../../docs/modules/creature_weapondrop.md).

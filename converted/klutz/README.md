@@ -45,5 +45,5 @@ None.
 - The event shows no links of its own: after it the player is on the village page.
 
 ## Original
-The unconverted module and its documentation: [`modules/klutz.php`](../../modules/klutz.php),
+The unconverted module and its documentation: [`classic-lotgd/klutz.php`](../../classic-lotgd/klutz.php),
 [`docs/modules/klutz.md`](../../docs/modules/klutz.md).

@@ -1,6 +1,6 @@
 # Mount Upgrade
 
-`modules/mountupgrade.php` · **Category:** Mounts · **Version:** 1.2 · **Author:** Red Yates
+`classic-lotgd/mountupgrade.php` · **Category:** Mounts · **Version:** 1.2 · **Author:** Red Yates
 **Requires:** None (cooperates with `prizemount`)
 
 ## Summary

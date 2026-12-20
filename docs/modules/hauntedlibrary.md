@@ -1,6 +1,6 @@
 # The Haunted Library
 
-`modules/hauntedlibrary.php` · **Category:** Village · **Version:** 0.5 · **Author:** Chris Murray
+`classic-lotgd/hauntedlibrary.php` · **Category:** Village · **Version:** 0.5 · **Author:** Chris Murray
 **Requires:** None (written for the Ghost Town / Esoterra village)
 
 ## Summary

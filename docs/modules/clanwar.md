@@ -1,6 +1,6 @@
 # Clan War System
 
-`modules/clanwar.php` · **Category:** Clan · **Version:** 2.0 · **Author:** CortalUX
+`classic-lotgd/clanwar.php` · **Category:** Clan · **Version:** 2.0 · **Author:** CortalUX
 **Requires:** None (optional: magicmirror, house, darkportal)
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 

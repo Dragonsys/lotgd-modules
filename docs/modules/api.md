@@ -1,6 +1,6 @@
 # API
 
-`modules/api.php` · **Category:** Administrative · **Version:** 0.1.1 · **Author:** Stephen Kise
+`classic-lotgd/api.php` · **Category:** Administrative · **Version:** 0.1.1 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

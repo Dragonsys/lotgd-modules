@@ -54,5 +54,5 @@ cost the player a little: forest fights, hitpoints or charm, as the settings say
 - The rotation is per player and only moves on when the event fires, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/villageidiot.php`](../../modules/villageidiot.php),
+The unconverted module and its documentation: [`classic-lotgd/villageidiot.php`](../../classic-lotgd/villageidiot.php),
 [`docs/modules/villageidiot.md`](../../docs/modules/villageidiot.md).

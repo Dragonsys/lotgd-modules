@@ -1,6 +1,6 @@
 # Vessa's Clan Gem Shop
 
-`modules/vessaclan.php` · **Category:** Clan · **Version:** 9.3 · **Author:** CortalUX, based upon vessa by Reznarth
+`classic-lotgd/vessaclan.php` · **Category:** Clan · **Version:** 9.3 · **Author:** CortalUX, based upon vessa by Reznarth
 **Requires:** None (uses clanvault if active)
 **Source:** vessaclan.zip from dragonprime-reborn.ca
 

@@ -45,5 +45,5 @@ None. Player preferences (staff see them on the Accounts editor's module page): 
 - Staff editing their own counters on the Accounts editor's module page can get "This changed. Reload ... before acting" (a 409): their own page loads change the stored counters between the form and its save. Editing another player's counters is not affected.
 
 ## Original
-The unconverted module and its documentation: [`modules/timeplayed.php`](../../modules/timeplayed.php),
+The unconverted module and its documentation: [`classic-lotgd/timeplayed.php`](../../classic-lotgd/timeplayed.php),
 [`docs/modules/timeplayed.md`](../../docs/modules/timeplayed.md).

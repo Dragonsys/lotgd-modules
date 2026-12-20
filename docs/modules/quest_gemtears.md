@@ -1,6 +1,6 @@
 # Quest - Gemtears
 
-`modules/quest_gemtears.php` · **Category:** Quest · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/quest_gemtears.php` · **Category:** Quest · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** questbasics 1.0, cities 1.0, bankmod 1.1, raceelf 1.0, racedwarf 1.0, smith 1.1
 **Source:** quest_gemtears.zip from dragonprime-reborn.ca
 

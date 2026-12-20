@@ -1,6 +1,6 @@
 # Alternative Creatures Editor
 
-`modules/alternative_creatures_editor.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer and Dragonprime Development Team
+`classic-lotgd/alternative_creatures_editor.php` · **Category:** Administrative · **Version:** 0.0.4 · **Author:** MarcTheSlayer and Dragonprime Development Team
 **Requires:** None (needs a core with `lib/creatures.php` / `creature_stats()` and creature A.I. scripts)
 **Source:** alternative_creatures_editor_v0.0.4.zip from dragonprime-reborn.ca
 

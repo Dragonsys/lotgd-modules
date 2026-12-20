@@ -40,5 +40,5 @@ No player preferences.
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/stuckdwarf.php`](../../modules/stuckdwarf.php),
+The unconverted module and its documentation: [`classic-lotgd/stuckdwarf.php`](../../classic-lotgd/stuckdwarf.php),
 [`docs/modules/stuckdwarf.md`](../../docs/modules/stuckdwarf.md).

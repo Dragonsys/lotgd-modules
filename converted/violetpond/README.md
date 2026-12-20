@@ -42,5 +42,5 @@ None known. The two settings have no field type in their declaration; Resurrecti
 can be saved.
 
 ## Original
-The unconverted module and its documentation: [`modules/violetpond.php`](../../modules/violetpond.php),
+The unconverted module and its documentation: [`classic-lotgd/violetpond.php`](../../classic-lotgd/violetpond.php),
 [`docs/modules/violetpond.md`](../../docs/modules/violetpond.md).

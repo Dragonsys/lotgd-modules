@@ -1,6 +1,6 @@
 # Städtegärten (City Gardens)
 
-`modules/citygardens.php` · **Category:** Garten · **Version:** 1.0 · **Author:** Daisuke; texts by Daisuke, Lucia and Moschus
+`classic-lotgd/citygardens.php` · **Category:** Garten · **Version:** 1.0 · **Author:** Daisuke; texts by Daisuke, Lucia and Moschus
 **Requires:** cities 1.0, racedwarf 1.0, raceelf 1.0, racehuman 1.0, racetroll 1.0
 **Source:** lotgd-archivist/1.x_modules (anpera)
 

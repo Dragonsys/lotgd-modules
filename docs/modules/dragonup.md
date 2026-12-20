@@ -1,6 +1,6 @@
 # Dragon PowerUp
 
-`modules/dragonup.php` · **Category:** Dragon · **Version:** 1.1 · **Author:** Kevin Hatfield, changes by Oliver Brendel
+`classic-lotgd/dragonup.php` · **Category:** Dragon · **Version:** 1.1 · **Author:** Kevin Hatfield, changes by Oliver Brendel
 **Requires:** None
 **Source:** dragonup.zip from dragonprime-reborn.ca
 

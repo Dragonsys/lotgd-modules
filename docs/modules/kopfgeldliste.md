@@ -1,6 +1,6 @@
 # Kopfgeldliste (Bounty List)
 
-`modules/kopfgeldliste.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
+`classic-lotgd/kopfgeldliste.php` · **Category:** Stadttor · **Version:** 1.0 · **Author:** BansheeElhayn
 **Requires:** None (reads the `bounty` table created by Dag Durnick, `dag`)
 **Source:** stadttor-pack.zip from dragonprime-reborn.ca
 

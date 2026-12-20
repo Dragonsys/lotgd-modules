@@ -1,6 +1,6 @@
 # Bridge of Death
 
-`modules/bridge.php` · **Category:** Forest Specials · **Version:** 20070510 · **Author:** Sixf00t4, Converted by David Brotman
+`classic-lotgd/bridge.php` · **Category:** Forest Specials · **Version:** 20070510 · **Author:** Sixf00t4, Converted by David Brotman
 **Requires:** None
 **Source:** bridge.zip from dragonprime-reborn.ca
 

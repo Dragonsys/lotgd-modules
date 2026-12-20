@@ -1,6 +1,6 @@
 # MotD on News Page
 
-`modules/newsmotd.php` · **Category:** General · **Version:** 0.15 · **Author:** Chris Vorndran
+`classic-lotgd/newsmotd.php` · **Category:** General · **Version:** 0.15 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

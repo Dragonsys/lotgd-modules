@@ -83,5 +83,5 @@ No settings. One player preference, shown only (not editable):
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/rabidwerewolf.php`](../../modules/rabidwerewolf.php),
+The unconverted module and its documentation: [`classic-lotgd/rabidwerewolf.php`](../../classic-lotgd/rabidwerewolf.php),
 [`docs/modules/rabidwerewolf.md`](../../docs/modules/rabidwerewolf.md).

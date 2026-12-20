@@ -1,6 +1,6 @@
 # Nice Comments Comment Sanitizer
 
-`modules/nicecomments.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/nicecomments.php` · **Category:** Commentary · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

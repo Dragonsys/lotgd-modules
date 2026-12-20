@@ -1,6 +1,6 @@
 # Motion Potions
 
-`modules/movepotion.php` · **Category:** Potions · **Version:** 2.4 · **Author:** CortalUX
+`classic-lotgd/movepotion.php` · **Category:** Potions · **Version:** 2.4 · **Author:** CortalUX
 **Requires:** potionshop (for the shop listing; not declared); optional: worldmap/worldmapen, backpack, newbieisland
 **Source:** movepotion.zip from dragonprime-reborn.ca
 

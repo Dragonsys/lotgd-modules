@@ -1,6 +1,6 @@
 # Race Creator
 
-`modules/race_creator.php` · **Category:** Races · **Version:** 1.0.0 · **Author:** MarcTheSlayer
+`classic-lotgd/race_creator.php` · **Category:** Races · **Version:** 1.0.0 · **Author:** MarcTheSlayer
 **Requires:** None (uses cities if active)
 **Source:** Races__race_creator_v1.0.0beta.zip from dragonprime-reborn.ca
 

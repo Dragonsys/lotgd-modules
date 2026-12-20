@@ -52,5 +52,5 @@ room page a player holding coupons gets an extra choice to show a coupon instead
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/inncoupons.php`](../../modules/inncoupons.php),
+The unconverted module and its documentation: [`classic-lotgd/inncoupons.php`](../../classic-lotgd/inncoupons.php),
 [`docs/modules/inncoupons.md`](../../docs/modules/inncoupons.md).

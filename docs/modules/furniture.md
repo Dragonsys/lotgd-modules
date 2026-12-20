@@ -1,6 +1,6 @@
 # Furniture Store
 
-`modules/furniture.php` · **Category:** Dwellings · **Version:** 5.06 · **Author:** DaveS
+`classic-lotgd/furniture.php` · **Category:** Dwellings · **Version:** 5.06 · **Author:** DaveS
 **Requires:** dwellings (Dwellings by Sixf00t4)
 **Source:** furniture1.zip from dragonprime-reborn.ca
 

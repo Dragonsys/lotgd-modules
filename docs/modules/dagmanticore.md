@@ -1,6 +1,6 @@
 # Manticore Quest
 
-`modules/dagmanticore.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Sneakabout
+`classic-lotgd/dagmanticore.php` · **Category:** Quest · **Version:** 1.0 · **Author:** Sneakabout
 **Requires:** dagquests 1.1
 
 ## Summary

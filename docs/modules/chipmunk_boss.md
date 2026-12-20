@@ -1,6 +1,6 @@
 # Chipmunk Boos
 
-`modules/chipmunk_boss.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
+`classic-lotgd/chipmunk_boss.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** ShinobiIceSlayer, based on work by Oliver Brendel
 **Requires:** chipmunks 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

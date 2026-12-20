@@ -1,6 +1,6 @@
 # Elessas Waterfall
 
-`modules/elessasfall.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Elessa, technical assistant: Oliver Brendel
+`classic-lotgd/elessasfall.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Elessa, technical assistant: Oliver Brendel
 **Requires:** None
 **Source:** elessasfall.zip from dragonprime-reborn.ca
 

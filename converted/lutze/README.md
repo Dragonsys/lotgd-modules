@@ -43,5 +43,5 @@ No player preferences.
 - The functions are named `LuTze_...`; PHP function names ignore case, so they still match the module name `lutze`.
 
 ## Original
-The unconverted module and its documentation: [`modules/lutze.php`](../../modules/lutze.php),
+The unconverted module and its documentation: [`classic-lotgd/lutze.php`](../../classic-lotgd/lutze.php),
 [`docs/modules/lutze.md`](../../docs/modules/lutze.md).

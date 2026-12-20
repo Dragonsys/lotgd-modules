@@ -31,5 +31,5 @@ None.
 - The graveyard only runs events when the game's graveyard event chance is above 0.
 
 ## Original
-The unconverted module and its documentation: [`modules/soulgem.php`](../../modules/soulgem.php),
+The unconverted module and its documentation: [`classic-lotgd/soulgem.php`](../../classic-lotgd/soulgem.php),
 [`docs/modules/soulgem.md`](../../docs/modules/soulgem.md).

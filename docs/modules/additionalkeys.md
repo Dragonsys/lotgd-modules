@@ -1,6 +1,6 @@
 # Additional Keys
 
-`modules/additionalkeys.php` · **Category:** Dwellings · **Version:** 1.1 · **Author:** Sixf00t4, modified by Duena
+`classic-lotgd/additionalkeys.php` · **Category:** Dwellings · **Version:** 1.1 · **Author:** Sixf00t4, modified by Duena
 **Requires:** dwellings 20051118
 **Source:** Dwellings__dwellings0.zip from dragonprime-reborn.ca
 

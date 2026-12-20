@@ -1,6 +1,6 @@
 # Admin Functions from Bio
 
-`modules/adfuncbio.php` · **Category:** Administrative · **Version:** 0.21 · **Author:** Chris Vorndran
+`classic-lotgd/adfuncbio.php` · **Category:** Administrative · **Version:** 0.21 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** adfuncbio0.zip from dragonprime-reborn.ca
 

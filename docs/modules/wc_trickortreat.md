@@ -1,6 +1,6 @@
 # Trick or Treat for Winter Castle, based on Haunted House
 
-`modules/wc_trickortreat.php` · **Category:** Winter · **Version:** 1.0 · **Author:** Kalazaar Incorporated, edited and cloned by KainStrider
+`classic-lotgd/wc_trickortreat.php` · **Category:** Winter · **Version:** 1.0 · **Author:** Kalazaar Incorporated, edited and cloned by KainStrider
 **Requires:** None declared (reached only from `wintercastle`)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

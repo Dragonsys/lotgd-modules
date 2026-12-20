@@ -1,6 +1,6 @@
 # Race - Half-Elf
 
-`modules/racehalfelf.php` · **Category:** Races · **Version:** 1.11 · **Author:** Billie Kennedy
+`classic-lotgd/racehalfelf.php` · **Category:** Races · **Version:** 1.11 · **Author:** Billie Kennedy
 **Requires:** `raceelf` must be installed (install refuses otherwise)
 **Source:** Races__racehalfelf.zip from dragonprime-reborn.ca
 

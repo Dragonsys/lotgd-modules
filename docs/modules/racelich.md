@@ -1,6 +1,6 @@
 # Race - Lich
 
-`modules/racelich.php` · **Category:** Races · **Version:** 1.2 · **Author:** Sneakabout, altered by Enderandrew
+`classic-lotgd/racelich.php` · **Category:** Races · **Version:** 1.2 · **Author:** Sneakabout, altered by Enderandrew
 **Requires:** racevampire 1.0, alignment 1.71 (install also refuses without `racevampire`)
 **Source:** Races__racelich.zip from dragonprime-reborn.ca
 

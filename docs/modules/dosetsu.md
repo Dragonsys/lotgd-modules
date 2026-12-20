@@ -1,6 +1,6 @@
 # Fight vs Dosetsu
 
-`modules/dosetsu.php` · **Category:** Forest Specials · **Version:** 1.00 · **Author:** fabian2_de, written for Somtaaw
+`classic-lotgd/dosetsu.php` · **Category:** Forest Specials · **Version:** 1.00 · **Author:** fabian2_de, written for Somtaaw
 **Requires:** None
 **Source:** dosetsufight.zip from dragonprime-reborn.ca
 

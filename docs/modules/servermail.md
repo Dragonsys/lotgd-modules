@@ -1,6 +1,6 @@
 # Server Mail
 
-`modules/servermail.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Radioactivebloke
+`classic-lotgd/servermail.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Radioactivebloke
 **Requires:** None
 **Source:** Module Packs__modules_all.zip from dragonprime-reborn.ca
 

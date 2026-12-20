@@ -40,5 +40,5 @@ gains favour; otherwise nothing happens. The amount is random between `minfavor`
 - As in the original, one line names "Ramius" instead of `lordname`.
 
 ## Original
-The unconverted module and its documentation: [`modules/dieingwarrior.php`](../../modules/dieingwarrior.php),
+The unconverted module and its documentation: [`classic-lotgd/dieingwarrior.php`](../../classic-lotgd/dieingwarrior.php),
 [`docs/modules/dieingwarrior.md`](../../docs/modules/dieingwarrior.md).

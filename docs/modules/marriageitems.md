@@ -1,6 +1,6 @@
 # Marriage Flirt Items
 
-`modules/marriageitems.php` · **Category:** Marriage · **Version:** 5.0 · **Author:** CortalUX, overhaul: Oliver Brendel, Expanded by DaveS
+`classic-lotgd/marriageitems.php` · **Category:** Marriage · **Version:** 5.0 · **Author:** CortalUX, overhaul: Oliver Brendel, Expanded by DaveS
 **Requires:** marriage 5.03 ("Marriage Expanded" by CortalUX, Oliver Brendel, expanded by DaveS)
 **Source:** marriageexp.zip from dragonprime-reborn.ca
 

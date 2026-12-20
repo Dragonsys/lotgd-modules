@@ -1,6 +1,6 @@
 # Turn Tavern
 
-`modules/turntavern.php` · **Category:** RPGSL · **Version:** 2.01 · **Author:** RPGSL
+`classic-lotgd/turntavern.php` · **Category:** RPGSL · **Version:** 2.01 · **Author:** RPGSL
 **Requires:** None
 **Source:** turntavern.zip from dragonprime-reborn.ca
 

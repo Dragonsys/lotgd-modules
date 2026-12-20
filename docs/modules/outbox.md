@@ -1,6 +1,6 @@
 # Outbox
 
-`modules/outbox.php` · **Category:** Mail · **Version:** 1.01 · **Author:** Oliver Brendel (based on mail.php)
+`classic-lotgd/outbox.php` · **Category:** Mail · **Version:** 1.01 · **Author:** Oliver Brendel (based on mail.php)
 **Requires:** None
 **Source:** outbox.zip from dragonprime-reborn.ca
 

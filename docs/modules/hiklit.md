@@ -1,6 +1,6 @@
 # Hikaru's Literature
 
-`modules/hiklit.php` · **Category:** Village · **Version:** 2.22 · **Author:** Chris Vorndran
+`classic-lotgd/hiklit.php` · **Category:** Village · **Version:** 2.22 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** hiklit.zip from dragonprime-reborn.ca
 

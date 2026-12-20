@@ -1,6 +1,6 @@
 # House Rooms - Bathroom
 
-`modules/housebathroom.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
+`classic-lotgd/housebathroom.php` · **Category:** House System · **Version:** 2.56 · **Author:** Rowne-Wuff Mastaile/Lonny Luberts
 **Requires:** odor 1.4, bladder 1.3, houserooms 2.5
 **Source:** housepack-098.zip from dragonprime-reborn.ca
 

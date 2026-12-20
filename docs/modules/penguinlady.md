@@ -1,6 +1,6 @@
 # The penguin Lady
 
-`modules/penguinlady.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Squirrellady by CortalUX, modified by Oliver Brendel
+`classic-lotgd/penguinlady.php` · **Category:** Forest Specials · **Version:** 1.4 · **Author:** Squirrellady by CortalUX, modified by Oliver Brendel
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

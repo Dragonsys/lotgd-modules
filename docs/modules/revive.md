@@ -1,6 +1,6 @@
 # Revive Serum
 
-`modules/revive.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Shannon Brown
+`classic-lotgd/revive.php` · **Category:** Lodge · **Version:** 1.0 · **Author:** Shannon Brown
 **Requires:** tourneylock 1.0
 **Source:** revive.zip from dragonprime-reborn.ca
 

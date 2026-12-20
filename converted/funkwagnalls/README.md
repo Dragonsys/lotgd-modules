@@ -55,5 +55,5 @@ take the gold back. A player has one jar at a time.
 - A player who stays at or above `minlevel` cannot open the jar (that is the shop's design).
 
 ## Original
-The unconverted module and its documentation: [`modules/funkwagnalls.php`](../../modules/funkwagnalls.php),
+The unconverted module and its documentation: [`classic-lotgd/funkwagnalls.php`](../../classic-lotgd/funkwagnalls.php),
 [`docs/modules/funkwagnalls.md`](../../docs/modules/funkwagnalls.md).

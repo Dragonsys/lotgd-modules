@@ -47,5 +47,5 @@ Added in the conversion (the original had none); the default keeps the original'
 - The news line reads "<name> mount had an accident..." (no possessive), as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/ridingaccident.php`](../../modules/ridingaccident.php),
+The unconverted module and its documentation: [`classic-lotgd/ridingaccident.php`](../../classic-lotgd/ridingaccident.php),
 [`docs/modules/ridingaccident.md`](../../docs/modules/ridingaccident.md).

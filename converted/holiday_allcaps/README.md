@@ -38,5 +38,5 @@ A holiday text filter that turns all game text into capital letters on one day o
 - Only a few lower-case colour codes are restored. Every other lower-case colour code (for example the ones for e, g and t) becomes its upper-case partner on that day, so some colours change, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/holiday_allcaps.php`](../../modules/holiday_allcaps.php),
+The unconverted module and its documentation: [`classic-lotgd/holiday_allcaps.php`](../../classic-lotgd/holiday_allcaps.php),
 [`docs/modules/holiday_allcaps.md`](../../docs/modules/holiday_allcaps.md).

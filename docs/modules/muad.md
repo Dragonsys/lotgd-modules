@@ -1,6 +1,6 @@
 # Muad's Smoothie Shoppe
 
-`modules/muad.php` · **Category:** Village · **Version:** 1.2 · **Author:** Chris Vorndran, idea by Ken Stephens
+`classic-lotgd/muad.php` · **Category:** Village · **Version:** 1.2 · **Author:** Chris Vorndran, idea by Ken Stephens
 **Requires:** None
 **Source:** muad.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # The Mad Hatter
 
-`modules/madhatter.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** CortalUX
+`classic-lotgd/madhatter.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** CortalUX
 **Requires:** None (optional tie-in with haberdasher)
 **Source:** madhatter.zip from dragonprime-reborn.ca
 

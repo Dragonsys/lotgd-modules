@@ -53,5 +53,5 @@ None.
 - Heal-cost modifiers from other modules (`healmultiply`) apply, as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/forestmod_new.php`](../../modules/forestmod_new.php),
+The unconverted module and its documentation: [`classic-lotgd/forestmod_new.php`](../../classic-lotgd/forestmod_new.php),
 [`docs/modules/forestmod_new.md`](../../docs/modules/forestmod_new.md).

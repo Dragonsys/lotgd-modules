@@ -1,6 +1,6 @@
 # Clan PvP Tracking
 
-`modules/clanpvptrack.php` · **Category:** Clan · **Version:** 0.9 · **Author:** Qwyxzl
+`classic-lotgd/clanpvptrack.php` · **Category:** Clan · **Version:** 0.9 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** Clans__clanpvptrack.zip from dragonprime-reborn.ca
 

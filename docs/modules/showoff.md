@@ -1,6 +1,6 @@
 # Showing Off
 
-`modules/showoff.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Steve McCorry
+`classic-lotgd/showoff.php` · **Category:** Forest Specials · **Version:** 0.1 · **Author:** Steve McCorry
 **Requires:** None
 **Source:** showoff.zip from dragonprime-reborn.ca
 

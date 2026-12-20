@@ -1,6 +1,6 @@
 # Famous Quotes (book)
 
-`modules/book_quotes.php` · **Category:** Library · **Version:** 1.1 · **Author:** Script by WebPixie, Author Enderandrew
+`classic-lotgd/book_quotes.php` · **Category:** Library · **Version:** 1.1 · **Author:** Script by WebPixie, Author Enderandrew
 **Requires:** library (checked at install; not declared in `requires`)
 **Source:** library-books.zip from dragonprime-reborn.ca
 

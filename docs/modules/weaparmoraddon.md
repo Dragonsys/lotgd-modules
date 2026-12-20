@@ -1,6 +1,6 @@
 # Weapon and Armor Editor addon
 
-`modules/weaparmoraddon.php` · **Category:** Administrative · **Version:** .9 · **Author:** Qwyxzl
+`classic-lotgd/weaparmoraddon.php` · **Category:** Administrative · **Version:** .9 · **Author:** Qwyxzl
 **Requires:** None
 **Source:** weaparmoraddon.zip from dragonprime-reborn.ca
 

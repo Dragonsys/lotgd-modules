@@ -1,6 +1,6 @@
 # Farmie Help
 
-`modules/farmiehelp.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Enhas
+`classic-lotgd/farmiehelp.php` · **Category:** Administrative · **Version:** 1.01 · **Author:** Enhas
 **Requires:** None
 **Source:** farmiehelp.zip from dragonprime-reborn.ca
 

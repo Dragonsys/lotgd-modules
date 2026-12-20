@@ -1,6 +1,6 @@
 # Usechow Bathroom Module
 
-`modules/usechow_bathroom.php` · **Category:** RPGSL · **Version:** 1.02 · **Author:** RPGSL
+`classic-lotgd/usechow_bathroom.php` · **Category:** RPGSL · **Version:** 1.02 · **Author:** RPGSL
 **Requires:** usechow 1.53
 **Source:** usechow_bathroom.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Cedrik's Lottery
 
-`modules/lottery.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/lottery.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Additional Commentary Args
 
-`modules/viewcommentaryargs.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Stephen Kise
+`classic-lotgd/viewcommentaryargs.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

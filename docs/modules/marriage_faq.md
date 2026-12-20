@@ -1,6 +1,6 @@
 # marriage_faq FAQ addon
 
-`modules/marriage_faq.php` · **Category:** marriage · **Version:** 1.0 · **Author:** CortalUX, overhauled by Oliver Brendel
+`classic-lotgd/marriage_faq.php` · **Category:** marriage · **Version:** 1.0 · **Author:** CortalUX, overhauled by Oliver Brendel
 **Requires:** marriage 1.1 ("Marriage Module by CortalUX, overhauled by Oliver Brendel")
 **Source:** marriage0.zip from dragonprime-reborn.ca
 

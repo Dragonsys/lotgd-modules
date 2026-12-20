@@ -1,6 +1,6 @@
 # Dieing Warrior
 
-`modules/dieingwarrior.php` · **Category:** Graveyard Specials · **Version:** 1.2 · **Author:** Robert
+`classic-lotgd/dieingwarrior.php` · **Category:** Graveyard Specials · **Version:** 1.2 · **Author:** Robert
 **Requires:** None
 **Source:** dieingwarrior_v1x.zip from dragonprime-reborn.ca
 

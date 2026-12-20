@@ -1,6 +1,6 @@
 # Restore Specialty
 
-`modules/restorespecialty.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/restorespecialty.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** restorespecialty.zip from dragonprime-reborn.ca
 

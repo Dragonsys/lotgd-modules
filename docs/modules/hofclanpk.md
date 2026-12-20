@@ -1,6 +1,6 @@
 # Hall of Fame: Clan Player Kills
 
-`modules/hofclanpk.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, modified by Oliver Brendel
+`classic-lotgd/hofclanpk.php` · **Category:** General · **Version:** 1.0 · **Author:** Chris Vorndran, modified by Oliver Brendel
 **Requires:** pktrack 1.0
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

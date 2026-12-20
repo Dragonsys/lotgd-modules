@@ -1,6 +1,6 @@
 # Forest Turn win/lose
 
-`modules/forestturn.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** JT Traub, based on code from 4winz
+`classic-lotgd/forestturn.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** JT Traub, based on code from 4winz
 **Requires:** None
 
 ## Summary

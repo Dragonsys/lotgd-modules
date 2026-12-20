@@ -1,6 +1,6 @@
 # Spawn Orochimaru
 
-`modules/spawnorochi.php` · **Category:** Dragon · **Version:** 1.0 · **Author:** Oliver Brendel, some code+idea from XChrisX
+`classic-lotgd/spawnorochi.php` · **Category:** Dragon · **Version:** 1.0 · **Author:** Oliver Brendel, some code+idea from XChrisX
 **Requires:** None
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

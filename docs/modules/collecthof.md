@@ -1,6 +1,6 @@
 # Collectibles HoF
 
-`modules/collecthof.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Dorian, based on code by Chris Vorndran
+`classic-lotgd/collecthof.php` · **Category:** Stat Display · **Version:** 1.0 · **Author:** Dorian, based on code by Chris Vorndran
 **Requires:** None (needs the `cowner` table from Collectibles Editor)
 **Source:** collectibles.zip from dragonprime-reborn.ca
 

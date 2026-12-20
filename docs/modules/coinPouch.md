@@ -1,6 +1,6 @@
 # Coin Pouch
 
-`modules/coinPouch.php` · **Category:** Gameplay · **Version:** 0.1.0 · **Author:** Stephen Kise
+`classic-lotgd/coinPouch.php` · **Category:** Gameplay · **Version:** 0.1.0 · **Author:** Stephen Kise
 **Requires:** None
 **Source:** lotgd-archivist/lotbd-modules (src)
 

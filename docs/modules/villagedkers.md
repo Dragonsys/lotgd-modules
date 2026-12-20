@@ -1,6 +1,6 @@
 # Village Dragon Killers
 
-`modules/villagedkers.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
+`classic-lotgd/villagedkers.php` · **Category:** Cities · **Version:** 20070207 · **Author:** Sixf00t4
 **Requires:** cities 1.0, cityprefs 20051113
 **Source:** villagedkers0.zip from dragonprime-reborn.ca
 

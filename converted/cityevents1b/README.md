@@ -59,5 +59,5 @@ There are no player preferences.
 - As in the original, a player who searches for the owner loses a forest turn only if they have one.
 
 ## Original
-The unconverted module and its documentation: [`modules/cityevents1b.php`](../../modules/cityevents1b.php),
+The unconverted module and its documentation: [`classic-lotgd/cityevents1b.php`](../../classic-lotgd/cityevents1b.php),
 [`docs/modules/cityevents1b.md`](../../docs/modules/cityevents1b.md).

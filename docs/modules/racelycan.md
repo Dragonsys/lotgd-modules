@@ -1,6 +1,6 @@
 # Race - Lycan
 
-`modules/raceLycan.php` · **Category:** Races · **Version:** 1.0 · **Author:** Lord Zeus & Twisted & Perelda
+`classic-lotgd/raceLycan.php` · **Category:** Races · **Version:** 1.0 · **Author:** Lord Zeus & Twisted & Perelda
 **Requires:** `racevamp` must be installed (install refuses otherwise); `alignment` optional
 **Source:** Races__raceLycan.zip from dragonprime-reborn.ca
 

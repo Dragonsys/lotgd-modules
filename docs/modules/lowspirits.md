@@ -1,6 +1,6 @@
 # Low Spirits
 
-`modules/lowspirits.php` · **Category:** Inn · **Version:** 1.3 · **Author:** Deedee and Mentaloid
+`classic-lotgd/lowspirits.php` · **Category:** Inn · **Version:** 1.3 · **Author:** Deedee and Mentaloid
 **Requires:** None
 **Source:** SEDD_LowSpirits.zip from dragonprime-reborn.ca
 

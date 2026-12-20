@@ -1,6 +1,6 @@
 # Circulum Vitae - Dwellings Coffer Emptier
 
-`modules/circulum_dwcoffer.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Roman Koellges (Dilbert166), based on Circulum Vitae - Additional Turns by Oliver Brendel
+`classic-lotgd/circulum_dwcoffer.php` · **Category:** Circulum Vitae · **Version:** 1.0 · **Author:** Roman Koellges (Dilbert166), based on Circulum Vitae - Additional Turns by Oliver Brendel
 **Requires:** circulum (no version given)
 **Source:** circulum_dwcoffer.zip from dragonprime-reborn.ca
 

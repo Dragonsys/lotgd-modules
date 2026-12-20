@@ -58,5 +58,5 @@ away.
 - As in the bundled events, the choices stay GET links (the brief's rule 7 allows that for events).
 
 ## Original
-The unconverted module and its documentation: [`modules/foilwench3.php`](../../modules/foilwench3.php),
+The unconverted module and its documentation: [`classic-lotgd/foilwench3.php`](../../classic-lotgd/foilwench3.php),
 [`docs/modules/foilwench3.md`](../../docs/modules/foilwench3.md).

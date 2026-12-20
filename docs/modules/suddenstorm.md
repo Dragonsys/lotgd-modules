@@ -1,6 +1,6 @@
 # Sudden Storm
 
-`modules/suddenstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
+`classic-lotgd/suddenstorm.php` · **Category:** Forest Specials · **Version:** 1.1 · **Author:** Robert
 **Requires:** None
 **Source:** suddenstorm098.zip from dragonprime-reborn.ca
 

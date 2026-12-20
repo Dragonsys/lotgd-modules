@@ -1,6 +1,6 @@
 # Alternate Character Listing
 
-`modules/alt_char_list.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
+`classic-lotgd/alt_char_list.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** alt_char_list.zip from dragonprime-reborn.ca
 

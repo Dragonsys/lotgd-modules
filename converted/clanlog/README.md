@@ -47,5 +47,5 @@ None.
 - The banner needs the game's `scene` hook with the `file` key (Resurrection Enhanced 1.8.0 or later).
 
 ## Original
-The unconverted module and its documentation: [`modules/clanlog.php`](../../modules/clanlog.php),
+The unconverted module and its documentation: [`classic-lotgd/clanlog.php`](../../classic-lotgd/clanlog.php),
 [`docs/modules/clanlog.md`](../../docs/modules/clanlog.md).

@@ -1,6 +1,6 @@
 # The Akatsuki - Swift and Sharp
 
-`modules/akatsuki.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** Oliver Brendel
+`classic-lotgd/akatsuki.php` · **Category:** Travel Specials · **Version:** 1.0 · **Author:** Oliver Brendel
 **Requires:** None declared (needs `slayerguild` to ever trigger)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

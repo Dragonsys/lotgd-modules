@@ -1,6 +1,6 @@
 # Morgue
 
-`modules/morgue.php` · **Category:** PQcomp · **Version:** 1.1 · **Author:** Lonny Luberts, translated and enriched by LandFloh
+`classic-lotgd/morgue.php` · **Category:** PQcomp · **Version:** 1.1 · **Author:** Lonny Luberts, translated and enriched by LandFloh
 **Requires:** None
 **Source:** morgue.zip from dragonprime-reborn.ca
 

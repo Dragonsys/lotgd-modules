@@ -1,6 +1,6 @@
 # Talk Odin
 
-`modules/talktoodin.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Harry Balzitch (Talk To Ramius), Valhalla modification by Kalisiin
+`classic-lotgd/talktoodin.php` · **Category:** Valhalla Specials · **Version:** 1.0 · **Author:** Harry Balzitch (Talk To Ramius), Valhalla modification by Kalisiin
 **Requires:** valhalla (Valhalla by Sixf00t4)
 **Source:** ValhallaTenPack.zip from dragonprime-reborn.ca
 

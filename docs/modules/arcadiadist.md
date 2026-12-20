@@ -1,6 +1,6 @@
 # The Arcadian District
 
-`modules/arcadiadist.php` · **Category:** Streets · **Version:** 3.0 · **Author:** Sigg, based on Dhampir Kampf's Arcadia Village
+`classic-lotgd/arcadiadist.php` · **Category:** Streets · **Version:** 3.0 · **Author:** Sigg, based on Dhampir Kampf's Arcadia Village
 **Requires:** streetsplus (Streets Plus)
 **Source:** arcadiadist.zip from dragonprime-reborn.ca
 

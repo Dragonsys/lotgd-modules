@@ -1,6 +1,6 @@
 # Specialty System - Wind
 
-`modules/specialtysystem_wind.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver
+`classic-lotgd/specialtysystem_wind.php` · **Category:** Specialty System · **Version:** 1.0 · **Author:** Oliver
 **Requires:** specialtysystem 1.0 (Specialty System by Oliver Brendel)
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 

@@ -41,5 +41,5 @@ No module settings.
   listed until they visit the village or their login times out.
 
 ## Original
-The unconverted module and its documentation: [`modules/gardensroster.php`](../../modules/gardensroster.php),
+The unconverted module and its documentation: [`classic-lotgd/gardensroster.php`](../../classic-lotgd/gardensroster.php),
 [`docs/modules/gardensroster.md`](../../docs/modules/gardensroster.md).

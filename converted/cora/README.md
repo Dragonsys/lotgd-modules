@@ -104,5 +104,5 @@ One player preference, shown only (not editable):
 - Another module's `alter-gemchance` hook that runs after this one could change the gem chance back.
 
 ## Original
-The unconverted module and its documentation: [`modules/cora.php`](../../modules/cora.php),
+The unconverted module and its documentation: [`classic-lotgd/cora.php`](../../classic-lotgd/cora.php),
 [`docs/modules/cora.md`](../../docs/modules/cora.md).

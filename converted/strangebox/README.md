@@ -61,5 +61,5 @@ A loss that would take the stat to 0 or below does nothing. Attack and defense c
   kept), and the roll `e_rand(0,100) <= goodevent` gives slightly more than `goodevent`% good results.
 
 ## Original
-The unconverted module and its documentation: [`modules/strangebox.php`](../../modules/strangebox.php),
+The unconverted module and its documentation: [`classic-lotgd/strangebox.php`](../../classic-lotgd/strangebox.php),
 [`docs/modules/strangebox.md`](../../docs/modules/strangebox.md).

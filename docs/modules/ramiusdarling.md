@@ -1,6 +1,6 @@
 # Ramius liebling
 
-`modules/ramiusdarling.php` · **Category:** Graveyard · **Version:** 1.00 · **Author:** Twilight
+`classic-lotgd/ramiusdarling.php` · **Category:** Graveyard · **Version:** 1.00 · **Author:** Twilight
 **Requires:** None
 **Source:** lotgd-archivist/dragonprime_lotgd.de (2022-05-18/modules)
 

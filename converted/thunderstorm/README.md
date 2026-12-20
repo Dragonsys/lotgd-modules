@@ -49,5 +49,5 @@ and repeated storms add to the days left.
   never read, so this does nothing in play; on the Accounts page their checkbox may show a count as ticked.
 
 ## Original
-The unconverted module and its documentation: [`modules/thunderstorm.php`](../../modules/thunderstorm.php),
+The unconverted module and its documentation: [`classic-lotgd/thunderstorm.php`](../../classic-lotgd/thunderstorm.php),
 [`docs/modules/thunderstorm.md`](../../docs/modules/thunderstorm.md).

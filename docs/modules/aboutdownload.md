@@ -1,6 +1,6 @@
 # Download from this Site
 
-`modules/aboutdownload.php` · **Category:** About · **Version:** 1.0 · **Author:** CortalUX
+`classic-lotgd/aboutdownload.php` · **Category:** About · **Version:** 1.0 · **Author:** CortalUX
 **Requires:** None
 **Source:** aboutdownload.zip from dragonprime-reborn.ca
 

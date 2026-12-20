@@ -1,6 +1,6 @@
 # Archery
 
-`modules/archery.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
+`classic-lotgd/archery.php` · **Category:** Amusement Park · **Version:** 1.12 · **Author:** Kalazaar, tweaks by DaveS
 **Requires:** amusementpark, parkprizes (Amusement Park package)
 **Source:** amusementpark0.zip from dragonprime-reborn.ca
 

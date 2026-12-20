@@ -1,6 +1,6 @@
 # Drink DK Requirement
 
-`modules/drinksreq.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Iori
+`classic-lotgd/drinksreq.php` · **Category:** Inn · **Version:** 1.0 · **Author:** Iori
 **Requires:** drinks (Exotic Drinks module, distributed with core)
 **Source:** drinksreq.zip from dragonprime-reborn.ca
 

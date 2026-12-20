@@ -1,6 +1,6 @@
 # Exodus Specialty
 
-`modules/exodus.php` · **Category:** Village · **Version:** 1.3 · **Author:** Chris Vorndran
+`classic-lotgd/exodus.php` · **Category:** Village · **Version:** 1.3 · **Author:** Chris Vorndran
 **Requires:** None
 **Source:** exodus.zip from dragonprime-reborn.ca
 

@@ -1,6 +1,6 @@
 # Title Filter at Creation
 
-`modules/createfiltertitle.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
+`classic-lotgd/createfiltertitle.php` · **Category:** Administrative · **Version:** 0.1 · **Author:** dying
 **Requires:** None
 
 ## Summary

@@ -1,6 +1,6 @@
 # Specialty - Arcanist Skills
 
-`modules/specialtyarcanistskills.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Lightbringer, modified by Enderandrew
+`classic-lotgd/specialtyarcanistskills.php` · **Category:** Specialties · **Version:** 1.1 · **Author:** Lightbringer, modified by Enderandrew
 **Requires:** None (optional tie-in with lonnycastle)
 **Source:** Specialties__specialtyarcanistskills0.zip from dragonprime-reborn.ca
 

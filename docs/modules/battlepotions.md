@@ -1,6 +1,6 @@
 # Battle Potions
 
-`modules/battlepotions.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
+`classic-lotgd/battlepotions.php` · **Category:** PQcomp · **Version:** 2.1 · **Author:** Lonny Luberts
 **Requires:** altcurrency 1.11
 **Source:** battlepotions.zip from dragonprime-reborn.ca
 

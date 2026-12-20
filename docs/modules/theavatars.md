@@ -1,6 +1,6 @@
 # The Avatars
 
-`modules/theavatars.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** shadowblack
+`classic-lotgd/theavatars.php` · **Category:** Village Specials · **Version:** 1.1 · **Author:** shadowblack
 **Requires:** alignment 1.7 (WebPixie, Lonny Luberts and Chris Vorndran)
 **Source:** theavatars.zip from dragonprime-reborn.ca
 

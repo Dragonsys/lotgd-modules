@@ -1,6 +1,6 @@
 # MPDF Content Downloader (Mails/Chats)
 
-`modules/mpdf_downloader.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Oliver Brendel & LotGD Codex
+`classic-lotgd/mpdf_downloader.php` · **Category:** Administrative · **Version:** 1.1 · **Author:** Oliver Brendel & LotGD Codex
 **Requires:** The mPDF library via Composer; a namespaced LotGD core (`Lotgd\…`, Doctrine DBAL), see Notes
 **Source:** lotgd-archivist/lotgd_avanae (modules)
 

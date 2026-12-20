@@ -43,5 +43,5 @@ None. The module keeps an undeclared preference, `visited` ("yes" after the firs
 None known. As in the original, the maximum hitpoints loss has no lower bound other than 0.
 
 ## Original
-The unconverted module and its documentation: [`modules/vampirelord.php`](../../modules/vampirelord.php),
+The unconverted module and its documentation: [`classic-lotgd/vampirelord.php`](../../classic-lotgd/vampirelord.php),
 [`docs/modules/vampirelord.md`](../../docs/modules/vampirelord.md).

@@ -1,6 +1,6 @@
 # Superuser Login
 
-`modules/sulogin.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
+`classic-lotgd/sulogin.php` · **Category:** Administrative · **Version:** 1.0 · **Author:** Catscradler
 **Requires:** None
 **Source:** sulogin.zip from dragonprime-reborn.ca
 

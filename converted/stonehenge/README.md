@@ -46,5 +46,5 @@ kept across dragon kills when `carrydk` is on and the globalhp module (if active
 - The preferences section title still reads "Fairy Forest Event User Preferences", as in the original.
 
 ## Original
-The unconverted module and its documentation: [`modules/stonehenge.php`](../../modules/stonehenge.php),
+The unconverted module and its documentation: [`classic-lotgd/stonehenge.php`](../../classic-lotgd/stonehenge.php),
 [`docs/modules/stonehenge.md`](../../docs/modules/stonehenge.md).

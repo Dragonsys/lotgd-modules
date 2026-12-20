@@ -1,6 +1,6 @@
 # Dart Potions
 
-`modules/dartpotion.php` · **Category:** Potions · **Version:** 1.81 · **Author:** CortalUX
+`classic-lotgd/dartpotion.php` · **Category:** Potions · **Version:** 1.81 · **Author:** CortalUX
 **Requires:** potionshop 1.0 (CortalUX)
 **Source:** dartpotion0.zip from dragonprime-reborn.ca
 

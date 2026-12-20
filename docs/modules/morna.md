@@ -1,6 +1,6 @@
 # Morna, a Sandeman W'woman
 
-`modules/morna.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Coding by Silverfox, text and Sandeman race by Ann Wilson
+`classic-lotgd/morna.php` · **Category:** Forest Specials · **Version:** 1.0 · **Author:** Coding by Silverfox, text and Sandeman race by Ann Wilson
 **Requires:** None
 **Source:** morna.zip from dragonprime-reborn.ca
 

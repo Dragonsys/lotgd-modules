@@ -40,5 +40,5 @@ of warriors, an evil woman, a creature, friendly creatures, a spellcaster) are s
 None known.
 
 ## Original
-The unconverted module and its documentation: [`modules/realmflavor.php`](../../modules/realmflavor.php),
+The unconverted module and its documentation: [`classic-lotgd/realmflavor.php`](../../classic-lotgd/realmflavor.php),
 [`docs/modules/realmflavor.md`](../../docs/modules/realmflavor.md).

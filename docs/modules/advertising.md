@@ -1,6 +1,6 @@
 # Advertising
 
-`modules/advertising.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
+`classic-lotgd/advertising.php` · **Category:** General · **Version:** 1.0 · **Author:** Eric Stevens
 **Requires:** None (banner content normally comes from the `advertising_*` provider modules)
 
 ## Summary
