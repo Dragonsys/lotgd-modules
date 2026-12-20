@@ -8,7 +8,7 @@
 A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. As written, the event weights are wrong and the quest cannot start or finish (see Notes).
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs the quest system (`questbasics`), which is not in this archive and could not be found.
+**Not planned for conversion.** Needs the quest system (`questbasics`), which is Not Started (see [questbasics](questbasics.md)).
 
 ## What it does
 Intended flow (quest stations):
@@ -50,7 +50,7 @@ Intended flow (quest stations):
 - Event hooks `village`, `forest`, `travel` via `quest_beanquest_chance()`.
 
 ## Database & files
-On install deletes and re-inserts this quest's rows in the `quests` table (created by questbasics; the name is not passed through `db_prefix`). Needs `lib/quests.php` from the questbasics pack (not in this repo).
+On install deletes and re-inserts this quest's rows in the `quests` table (created by questbasics; the name is not passed through `db_prefix`). Needs `lib/quests.php` from the questbasics pack (`classic-lotgd/lib/quests.php`).
 
 ## Notes
 - **Broken event chances:** `quest_beanquest_chance()` returns 0 for `village` and `travel`, so the village start and finish events never fire. For eligible players it returns 50–100 for `forest` at every station, but the forest event only does something at station 2, so at other stations it fires as an empty event.

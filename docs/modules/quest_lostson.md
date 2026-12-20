@@ -8,7 +8,7 @@
 A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". It has the same huge default rewards and the same skippable-fight bug.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs the quest system (`questbasics`), which is not in this archive and could not be found. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs.
+**Not planned for conversion.** Needs the quest system (`questbasics`), which is Not Started (see [questbasics](questbasics.md)). It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs.
 
 ## What it does
 Steps (quest stations):
@@ -50,7 +50,7 @@ Steps (quest stations):
 - Event hooks `village` and `forest` via `quest_lostson_chance()`.
 
 ## Database & files
-Deletes and re-inserts this quest's rows in the unprefixed `quests` table (questbasics). Needs `lib/quests.php` from the questbasics pack (not in this repo).
+Deletes and re-inserts this quest's rows in the unprefixed `quests` table (questbasics). Needs `lib/quests.php` from the questbasics pack (`classic-lotgd/lib/quests.php`).
 
 ## Notes
 - **Bug (skippable fight):** "Return the Child to Angul" is offered at station 4, before the fight, and nothing at station 5, so the reward can be claimed without fighting and a player who wins never gets a return link.

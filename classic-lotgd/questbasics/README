@@ -1,0 +1,24 @@
+To install these modules copy quests.php to your lib directory.
+The other two files need to be placed in the modules directory.
+
+Then activate first questbasics.php which will install the database 
+fields and tables required to run the quests.
+
+The quest_littlegirl.php is a basic quest, where the user meets a 
+little girl that has lost her favourite toy. Petra, the tattoo artist, 
+may know about the whereabouts, but she will need the blossoms of 
+a rare flower, which can be found in the forest. After you bring the 
+blossom to Petra, she gives you the toy and you can return it to the girl.
+After completing the quest you are rewarded with gold, gems, experience
+and so called "questpoints". 
+
+I will code a hut, where some mysterious person(s) may turn these points 
+into experience, gold, gems or any other reward, that will be coded.
+The total will be similar to the hunter's lodge, but I think it should contain
+some rewards for good gameplay and not spending money.
+
+If you want to install this mod on your server I only ask for a few things:
+1) Keep any copyright information intact
+2) If you code another quest, send it to my email-address: christian.rutsch@gmx.de
+
+Have fun!

@@ -6,13 +6,13 @@
 - ✅ **Converted** (418)
 - ✨ **New or Rewritten** (0)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (758)
+- ➖ **Not Started** (761)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (590)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1790 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -21,6 +21,7 @@ Modules beyond the original DragonPrime set were imported from dragonprime-rebor
 A further 236 modules came from the [lotgd-archivist/1.x_modules](https://github.com/lotgd-archivist/1.x_modules) archive, most of them from the Shinobi Legends server (a Naruto-themed game); their pages name the archive collection, and many expect Shinobi Legends' other modules and core changes.
 Another 79 came from other [lotgd-archivist](https://github.com/lotgd-archivist) repositories (lotgd_1.x, lotbd-modules, lotgd_avanae, smok, dragonprime_lotgd.de, logd_modules and a few single-module repos); their pages name the repo. The lotbd-modules ones were written for Legend of the Blue Dragon and the lotgd_avanae ones for Avanae, so several need that game's newer core.
 Another 21 came from [NB-Core/modules](https://github.com/NB-Core/modules), the module collection for Oliver Brendel's "+nb" core edition (some of them expect that core), and from the old DragonPrime download archives kept in that repo.
+Another 3, the quest pack by XChrisX (Christian Rutsch), came from the Wayback Machine's copy of the old lotgd.de download `questpack.zip`; their pages say so, and the pack's readme and German copies are in `classic-lotgd/questbasics/`.
 The 180 Improbable Island modules from the same archive are kept apart in [improbable-island/](../improbable-island/README.md), with their own pages, because they need Improbable Island's own core.
 
 See [SECURITY.md](SECURITY.md) for the most serious security and data-damage problems found, and which modules must not be deployed as they are.
@@ -46,7 +47,7 @@ The Port effort column estimates how much work it would take to make each non-bu
 
 - 🟢 **Easy** (297): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
 - 🟡 **Medium** (301): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
-- 🔴 **Hard** (954): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
+- 🔴 **Hard** (957): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
 - ⚪ **Incompatible** (214): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
@@ -1898,9 +1899,12 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Kirin Hunt](modules/dagkirin.md) (`dagkirin`) | A seasonal quest offered by Dag Durnick in the inn during the Lunar New Year: hunt a Kirin in the forest for gold, gems, experience and Dag quest reputation. Written for the ninja-themed Shinobi Legends game. |
 | ❌ | 🔴 | ➖ | [Manticore Quest](modules/dagmanticore.md) (`dagmanticore`) | A Dag Durnick quest for high-level players: search the trails for a manticore that destroyed a wagon, kill it, and keep the loot found at the wreck. |
 | ❌ | 🔴 | ➖ | [Minotaur Quest](modules/dagminotaur.md) (`dagminotaur`) | A Dag Durnick quest for mid-level players: search the caves for a minotaur, kill it, and bring its head back to Dag for gold and gems. |
-| ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found, and also needs Cities. Its rewards are too big. |
-| ❌ | 🔴 | ❌ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs. |
-| ❌ | 🔴 | ❌ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. |
+| ❌ | 🔴 | ❌ | [Quest - Gemtears](modules/quest_gemtears.md) (`quest_gemtears`) | A multi-step quest for the questbasics system: help the elf Elessa recover stolen gems by finding clues in the forest and the dwarven village, then defeating a Gem Phantasm. **Not planned:** Needs the quest system (`questbasics`), which is Not Started, and also needs Cities. Its rewards are too big. |
+| ❌ | 🔴 | ➖ | [Quest - Little Girl](modules/quest_littlegirl.md) (`quest_littlegirl`) | Part of the quest pack: a small quest in which a crying girl has lost her toy, Petra the tattoo artist needs a forest flower for it, and the reward is gold, gems, experience and quest points. **Not started:** Part of the quest pack; needs `questbasics`, and a rewrite to work with the bundled Villages module. |
+| ❌ | 🔴 | ❌ | [Quest - Lost Son](modules/quest_lostson.md) (`quest_lostson`) | A questbasics quest, closely copied from Quest - Gemtears: find Angul's missing child via clues in the forest and the troll village, then defeat the "Cone Clown Marionette". **Not planned:** Needs the quest system (`questbasics`), which is Not Started. It is also a re-texted copy of `quest_gemtears` with the same rewards and bugs. |
+| ❌ | 🔴 | ❌ | [Quest - Search for the Lost Bean](modules/quest_beanquest.md) (`quest_beanquest`) | A short beginner quest for the questbasics quest system: find a man's lost bean via Deimos the haberdasher. **Not planned:** Needs the quest system (`questbasics`), which is Not Started. |
+| ❌ | 🔴 | ➖ | [Quest Basic Installation](modules/questbasics.md) (`questbasics`) | The base of XChrisX's quest pack: it creates the quest tables, keeps each player's quest points and quest counts, adds a "Mysterious Hut" to every village and shows the current quest in a player's bio. The shared quest functions are in `lib/quests.php`. **Not started:** The quest system the quest modules need; the original was found on the Wayback Machine and is archived here. |
+| ❌ | 🔴 | ➖ | [Quest Book](modules/questbook.md) (`questbook`) | Part of the quest pack: a "Questbook" page listing a player's current quest step by step and the quests they have finished, with a link from other players' bios. **Not started:** Part of the quest pack; needs `questbasics`. |
 | ❌ | 🔴 | ➖ | [Quester](modules/quester.md) (`quester`) | Cedrik the bartender hands out randomly generated multi-stage quests: find named items or kill named monsters in the forest of a given city, ending with a boss. |
 | ❌ | 🔴 | ➖ | [roc Quest](modules/dagroc.md) (`dagroc`) | A short Dag Durnick quest for high-level players: lie in wait at a village near the forest and kill a giant Roc bird. |
 | ❌ | 🔴 | ➖ | [Shad0w Quest](modules/dagshad0w.md) (`dagshad0w`) | A Dag Durnick quest to hunt a "Shad0w" monster in the village sewers. |
@@ -1909,7 +1913,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ❌ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not planned:** Needs the quest system (`questbasics`), which is not in this archive and could not be found. |
+| ❌ | 🔴 | ❌ | [Quest to Points Conversion](modules/qpconversion.md) (`qpconversion`) | Lets players convert Quest points (from the questbasics quest hut) into Hunter's Lodge donation points, and optionally the reverse. **Not planned:** Needs the quest system (`questbasics`), which is Not Started. |
 
 ## Race Specialities
 
