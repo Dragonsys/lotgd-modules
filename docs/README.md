@@ -5,9 +5,9 @@
 - 📦 **Resurrection Enhanced** (24)
 - ✅ **Converted** (483)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (939)
+- ➖ **Not Started** (938)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (344)
+- ❌ **Not Planned** (345)
 
 One page per module in `modules/` (1790 modules), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
@@ -2528,7 +2528,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Money Box](modules/moneybox.md) | A village jackpot machine: players feed gold into a shared box, and whoever puts in the coin that pushes it past a hidden threshold wins 90% of the pot. |
 | ❌ | 🔴 | ➖ | [Movie Theater](modules/movietheater.md) | A village movie theater with opening hours, a snack stand and three films that can each be watched once per day for a small reward. |
 | ❌ | 🔴 | ➖ | [Muad's Smoothie Shoppe](modules/muad.md) | A village smoothie shop selling a combat buff that is addictive: regular drinkers grow more addicted, prices rise, and skipping a day brings a withdrawal debuff. |
-| ❌ | 🔴 | ➖ | [Multiple Cities](modules/cities.md) | The core multi-village system. **Needs game core changes:** Resurrection does not include Cities, its `travel` event type never fires, and its module guide does not admit the Cities module. It stays Not Started until the game supports it, and so do the modules that need it. |
+| ❌ | 🔴 | ❌ | [Multiple Cities](modules/cities.md) | The core multi-village system. **Not planned:** Superseded by Villages, the multi-village module being written from scratch to come bundled with Resurrection Enhanced. Converting this module as well would duplicate it. |
 | ❌ | 🔴 | ➖ | [Mystie's Sweet Shoppe](modules/sweets.md) | A village sweet shop where players buy random sweets for a random boon, chat in a back room, and prank other players with chocolate (cosmetic dumping or "Choco-Guns" that cost the victim a turn). |
 | ❌ | 🔴 | ➖ | [Ninja Merchant Village Shop](modules/ninjamerchantstore.md) | A village-shop copy of the Ninja Merchant, placed in Shinobi Legends' Sunagakure village. It always sells Loot items, plus one rotating "special offer" item per day in limited quantity. |
 | ❌ | 🔴 | ➖ | [Noswal's Zoo](modules/zoo.md) | A village zoo, either a permanent shop in one city or a random village event, where players pay a small fee to visit one animal enclosure for a chance at a short combat buff, charm or an extra forest fight (or the opposite). |
