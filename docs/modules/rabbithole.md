@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that only gives or takes a forest fight.
+
 ## What it does
 - Forest event, weight 100.
 - With `percentage`% chance (default 50) the player gets stuck and loses 1 forest fight (if they have any); otherwise they rest and gain 1 forest fight.

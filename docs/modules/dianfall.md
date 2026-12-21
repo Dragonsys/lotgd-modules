@@ -7,6 +7,9 @@
 ## Summary
 A Gardens location where a druid lets a living player pay gems to resurrect a dead player, or give some of their own favor with Ramius to a dead player. Usable once per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It lets a player pay gems to resurrect others, and its player search has an SQL injection.
+
 ## What it does
 - "Diancecht's Waterfall" appears under "Explore" in the Gardens when the player is in the `waterloc` city.
 - Once per game day (pref `has`) the player can choose one of:

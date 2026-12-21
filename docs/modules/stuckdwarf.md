@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: a dwarf hangs upside down in a snare and the player shakes gold out of him. Always a flat gold gain, no choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that always gives a flat amount of gold.
+
 ## What it does
 - Forest special event (weight 100). The player always gains gold (not level-scaled):
   - 20%: a random amount between `mingold` and `maxgold`.

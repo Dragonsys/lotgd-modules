@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin add up to ten custom links (with headings) to the nav bar of the login/home page, for example to forums or a wiki.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds up to ten custom links to the login page navigation.
+
 ## What it does
 - On the home page, for each configured slot that has a heading, a name and a link, it adds the heading and a nav link. Links open in a new window (popup flag) and are added without forced-nav registration.
 

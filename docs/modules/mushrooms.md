@@ -7,6 +7,9 @@
 ## Summary
 A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. Usually it heals them (sometimes +1 attack); occasionally it poisons them and ends their fighting for the day. It also appears in the gardens.
 
+## Resurrection compatibility
+**Not planned for conversion.** A rewrite of `mushstrength`, which is not planned.
+
 ## What it does
 Event in the forest and the gardens (chance 100 each).
 - **Leave them alone** – nothing happens.

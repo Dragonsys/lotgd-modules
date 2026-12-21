@@ -7,6 +7,9 @@
 ## Summary
 A personal "enemies list" (the Naruto Bingo Book) reached from the mail popup. Players add other characters with a private comment and can see at a glance whether they are online, alive and where they are. It skips forced navigation, which makes its SQL injection bugs directly exploitable.
 
+## Resurrection compatibility
+**Not planned for conversion.** An enemies list with SQL injection and cross-site scripting holes in its URLs.
+
 ## What it does
 - The mail window gets a **[Bingo Book]** link.
 - **List:** every entry with name (link to write mail), logged in yes/no, location, alive yes/no, entry date, comment, and **Change comment** / **Remove** links.

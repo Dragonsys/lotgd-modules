@@ -7,6 +7,9 @@
 ## Summary
 A one-screen forest event: the player trips over a dead warrior and finds a pouch of gold.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen forest event that only gives a pouch of gold.
+
 ## What it does
 - Forest event, chance 100. No choices: the player gains a random amount of gold between `level × mingold` and `level × maxgold` (default 10–100 per level). Logged to the debug log.
 

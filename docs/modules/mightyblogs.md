@@ -6,6 +6,9 @@
 ## Summary
 A simple staff/news blog inside the game. Users flagged with the `canblog` pref can write HTML blog posts that everyone, including logged-out visitors and dead players, can read.
 
+## Resurrection compatibility
+**Not planned for conversion.** A blog with SQL injection in its post form and unrestricted HTML; the game's news and message of the day cover this.
+
 ## What it does
 - Adds a blog nav (title and hotkey from settings, default "MightyBlogs" / `#`) to the village "other" section, the Shades footer and the login page. The nav is bold when a post newer than the player's last read exists.
 - **View:** shows posts from the last 7 days (max 15), a month calendar with links to days that have posts, and a "Browse by Author" nav listing each author and when they last posted. Each view by someone other than the author increments the post's hit counter.

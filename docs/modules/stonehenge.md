@@ -6,6 +6,9 @@
 ## Summary
 The classic forest special: a stone circle the player can step into for an unpredictable result, from extra gems or max HP to instant death.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest gamble with random rewards or death, much like the bundled `glowingstream`.
+
 ## What it does
 - Forest special event (chance 100). The player may enter the circle or leave it alone.
 - Entering rolls 1-22:

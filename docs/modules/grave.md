@@ -6,6 +6,9 @@
 ## Summary
 A small travel event: the player can spend a forest fight praying at a roadside grave to gain favor with the death overlord (Ramius).
 
+## Resurrection compatibility
+**Not planned for conversion.** A small travel event that only gives favor for a forest fight.
+
 ## What it does
 While travelling between cities, the player sees a crude grave. If they have forest fights left they can pray: costs 1 forest fight and gives a random 9–11 favor (`deathpower`). Otherwise, or by choice, they continue on.
 

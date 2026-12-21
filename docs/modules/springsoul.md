@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Free a Soul" option to the Gypsy's tent: for a gem price the player can give a dead player 100 favor with Ramius so they can resurrect. Once per day. Contains an SQL injection in the player search.
 
+## Resurrection compatibility
+**Not planned for conversion.** It lets a player pay gems to give another favor, and its player search has an SQL injection.
+
 ## What it does
 - At the Gypsy, players with at least `dkreq` dragon kills who have not used it today see **Seance > Free a Soul**.
 - The gypsy names her price (`cost` gems). If the player has enough gems they can agree and type part of a player name.

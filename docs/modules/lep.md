@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that only gives some gold.
+
 ## What it does
 Forest event, weight 100, no daily limit and no choices. The player gains a random amount between `mingold` × level and `maxgold` × level gold (default 10–25 gold per level). The amount is written to the debug log.
 

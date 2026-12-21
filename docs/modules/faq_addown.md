@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin add a custom FAQ section and a "Site Rules" page by typing text into the module settings, without editing any files.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds a custom FAQ section and a rules page from text typed into its settings.
+
 ## What it does
 - **FAQ**: adds a link (text from `title`) to the FAQ table of contents; it opens a popup showing the `qanda` text with "Return to Contents" links.
 - **Rules**: if `index` is on, adds a "Site Rules" link (text `title2`) under "Game Functions" on the login page; the page shows the `randg` text with a "Return to Homepage" link.

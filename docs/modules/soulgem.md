@@ -6,6 +6,9 @@
 ## Summary
 A tiny, purely beneficial graveyard event: a dead player finds a glowing gem that grants an extra grave fight and a little favor.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny graveyard event that only gives an extra grave fight and a little favor.
+
 ## What it does
 - Graveyard special event (chance 100 relative to other graveyard events).
 - The player gets +1 grave fight (torment) and +1-5 favor with the death overlord. No choices.

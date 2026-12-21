@@ -7,6 +7,9 @@
 ## Summary
 Shows the weapon and armor names of the player whose bio is being viewed. Players can hide this with a preference unless the admin overrides it.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only shows the weapon and armor names in bios.
+
 ## What it does
 - In a bio's stat list, if the viewed player has `user_showequip` on (or `override` is on), prints "Weapon: …" and "Armor: …".
 

@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: the player finds a sleeping dwarf and always walks away with some level-scaled gold. No choices, no risk.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that always gives some gold, with no choices or risk.
+
 ## What it does
 - Forest special event (weight 100). The player always gains gold; `min` = level × `mingold`, `max` = level × `maxgold`:
   - 40%: steals a random amount between min and max.

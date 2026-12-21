@@ -7,6 +7,9 @@
 ## Summary
 A forest special where the player drops all the gold they are carrying. No settings, no choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event that only takes the gold the player carries.
+
 ## What it does
 - Forest event (chance 100). Sets the player's gold on hand to 0 and logs it. Bank gold is not touched.
 

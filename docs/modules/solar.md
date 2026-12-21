@@ -7,6 +7,9 @@
 ## Summary
 A small forest event: a solar eclipse happens; watching it may give or cost a few turns, ignoring it costs 5 HP.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small forest event that only gives or takes a few turns or hitpoints.
+
 ## What it does
 - Forest event (chance 100). Choices:
   - **Watch the event**: with at least 3 turns, roll 1-7: +2 turns (1/7), -2 turns (2/7), -1 turn (2/7), +1 HP (2/7). With fewer than 3 turns, nothing happens.

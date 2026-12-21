@@ -7,6 +7,9 @@
 ## Summary
 Replaces the "who is online" list (login page sidebar) with two groups: online staff first, then online players, each sorted by level.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only splits the online list into staff and players.
+
 ## What it does
 - Takes over the core online character list (`handled = true`).
 - "Online Staff": logged-in, unlocked accounts with any superuser flag (`superuser > 0`), seen within the `LOGINTIMEOUT` game setting, sorted by superuser value then level.

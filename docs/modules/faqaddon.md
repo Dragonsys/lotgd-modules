@@ -7,6 +7,9 @@
 ## Summary
 A database-backed FAQ editor: admins create FAQ topics with questions and answers in the grotto, and they appear in the game's FAQ table of contents. As shipped, the status and question-status actions and the FAQ viewer have no access control and take unescaped input, so anonymous visitors can delete FAQs and run SQL injection. Do not enable without fixing.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its FAQ pages have no access control, so anonymous visitors can delete FAQs and inject SQL.
+
 ## What it does
 - **FAQ contents**: each active topic is listed as a link in the FAQ table of contents; it opens a popup with the topic's active questions (numbered, question in yellow, answer in green). Topics marked admin-only are meant only for players with the `special` pref.
 - **Login page**: if `onindex`, adds a "F.A.Q. (newbies start here)" popup link.

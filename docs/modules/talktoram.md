@@ -7,6 +7,9 @@
 ## Summary
 A graveyard event where the dead player chats with Ramius and gains grave fights and favor.
 
+## Resurrection compatibility
+**Not planned for conversion.** A graveyard event that only gives grave fights and favor.
+
 ## What it does
 - Graveyard event, chance 100 (the graveyard only runs events if the game's graveyard special chance is above 0), no choices.
 - Gives +5 grave fights and 20–75 favor.

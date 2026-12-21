@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event: the player trips, hits their head and loses a share of max hitpoints, then finds gems if they survive.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that takes hitpoints and may give gems.
+
 ## What it does
 - Forest special, chance 100, no choices.
 - Damage is `stumbledamage`% of max hitpoints. If that kills the player: dead, all gold and remaining turns lost, news line posted.

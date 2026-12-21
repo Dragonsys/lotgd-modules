@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event where a storm costs the player forest turns.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that only takes forest fights.
+
 ## What it does
 - Forest special, chance 100, no choices.
 - 3 in 5: the storm passes quickly, lose `minloss` turns. 2 in 5: a long storm, lose `maxloss` turns. Turns never go below 0.

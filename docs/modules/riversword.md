@@ -7,6 +7,9 @@
 ## Summary
 A forest event, available on days when someone has killed the dragon, where the player spots a sword in a river and trades their weapon for a "River Sword" that is a little better or a little worse.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event that only swaps the player's weapon for one a little better or worse, and only after a dragon kill.
+
 ## What it does
 - Forest event with weight `chance` (default 25), only once per player per day, and only if at least one dragon has been killed on the server today (`today` counter).
 - The player can try to reach the sword (link to the module's run page) or go back to the forest.

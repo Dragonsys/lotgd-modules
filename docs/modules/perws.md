@@ -7,6 +7,9 @@
 ## Summary
 Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. The URL and name are output without escaping, so it allows stored script injection.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its bio link is output without escaping, which allows stored script injection.
+
 ## What it does
 - **Preferences**: "What is the name of your website?" and "What is the URL?" (the `user_` prefs are player-editable).
 - **Bio**: "Personal Website: <name>" linking to the URL in a new window, unless the URL is banned.

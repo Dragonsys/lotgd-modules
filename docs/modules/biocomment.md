@@ -6,6 +6,9 @@
 ## Summary
 Adds a private commentary area to each character's bio, visible and writable only by accounts given permission. Typically used by staff to leave notes about a player.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds a private commentary area to bios for permitted accounts.
+
 ## What it does
 When a user with the `canaddcomments` pref views any bio, a "Commentary from others" box for that character appears (section `pet-bio-<acctid>`), where they can read and add comments. Other viewers see nothing. The module also asks the bio page not to collapse its sections.
 

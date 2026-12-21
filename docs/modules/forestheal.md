@@ -7,6 +7,9 @@
 ## Summary
 A one-screen forest event: a wandering healer either heals the player a random amount or, as an "evil healer", takes hitpoints away.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen forest event that only heals or hurts the player a little.
+
 ## What it does
 - Random forest event (weight 100).
 - `percenthurt`% chance (default 10), if the player has more than 1 HP: an evil healer removes a random 1 to (HP - 1) hitpoints (never kills).

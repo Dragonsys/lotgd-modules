@@ -7,6 +7,9 @@
 ## Summary
 Adds per-creature extras in the creature editor: bonus hit points, attack, defence and gold, a description and an image shown when the creature is encountered, and an intended gem-drop chance (which does not work).
 
+## Resurrection compatibility
+**Not planned for conversion.** Its gem-drop chance does not work, and the rest only adds small extras to creatures.
+
 ## What it does
 - When a creature with these prefs is encountered, its gold, health, attack and defence are increased by the configured amounts.
 - If an `image` is set, it is shown centered (from the game's `images/` folder); if a `description` is set, it is printed below.

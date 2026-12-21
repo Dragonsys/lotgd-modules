@@ -7,6 +7,9 @@
 ## Summary
 One-screen forest event: the player steps into a gopher hole and traps a leprechaun, who pays gold for his freedom.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen forest event that only pays some gold.
+
 ## What it does
 - Forest special event (chance 100). No choices.
 - The player gains a random amount between level x `mingold` and level x `maxgold` gold. Logged in the debug log.

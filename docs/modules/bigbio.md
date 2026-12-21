@@ -7,6 +7,9 @@
 ## Summary
 A German-language "extended biography": players can write a long bio (default up to 2048 characters) shown on a separate page linked from their normal bio. Meant to be reviewed by staff, but the review editor was never written.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German-language long bio page whose staff review editor was never written.
+
 ## What it does
 - **Bio page:** adds "Ausführliche Biographie" (detailed biography) under "Sonstiges" on every player's bio. It shows the stored text; if staff marked it `bad` only a "not suitable" notice is shown; if `none` (unchecked) a warning that it has not been reviewed is shown above it. With `blockoldbio` on, the normal bio text is hidden.
 - **Preferences page:** adds a link to edit your own extended bio. The edit page shows status, last check, any reward (donation points) and character count, plus a textarea.

@@ -7,6 +7,9 @@
 ## Summary
 Adds up to three admin-written info pages linked from the login page, for things like rules or server information.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds up to three static info pages to the login page.
+
 ## What it does
 - On the home/login page, adds an "Other Info" heading with up to three links. A link appears when its `addnavN` setting is filled in.
 - Each link opens a page with the header `headerN` and the body text `textN` (colour codes allowed), plus a "Login Page" link back.

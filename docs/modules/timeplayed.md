@@ -6,6 +6,9 @@
 ## Summary
 Estimates how long each character has been played and shows it on their bio. Low overhead; purely informational.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only estimates and shows the time played in bios.
+
 ## What it does
 - On every logged-in page hit, if the gap since the player's previous hit is under the login timeout, adds that gap to `countedtime` and +1 to `countedhits`.
 - On the bio page shows "Estimated Time Played", e.g. "3 days". The estimate is the counted time plus the player's older, uncounted page hits (core `gentimecount` minus counted hits) multiplied by the average time per hit (or 10 seconds per hit while fewer than 100 hits are counted).

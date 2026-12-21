@@ -7,6 +7,9 @@
 ## Summary
 Lets players bribe the bartender for information about other players' Bingo Books: who has them listed, what was written about them and when.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs `bingobook`, which is not planned.
+
 ## What it does
 - After a successful bartender bribe, adds **Ask about Bingo Book**. The bartender offers:
   - **Who has me in his bingo book?** – lists everyone who has the player in their book.

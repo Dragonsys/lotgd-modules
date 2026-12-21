@@ -7,6 +7,9 @@
 ## Summary
 A forest event where the player pokes a bush, startles a sleeping (offline) player, and the two swap weapons in the scuffle. The victim is sent a mail. A modified version of `randop` that also swaps weapon damage and value.
 
+## Resurrection compatibility
+**Not planned for conversion.** It swaps weapons with a sleeping player, and its update query has an SQL injection through the weapon name.
+
 ## What it does
 - Forest event, weight 100. Choices:
   - **Be a Hero:** a random offline player in the same location is picked. The two players swap weapon name, weapon damage and weapon value, and both attack values are adjusted. The victim gets a "Witness Report!" system mail, and a news item is posted. If no offline player is found, the player gets "Simple Simon"'s Rusty Wood-Chopping Axe (damage 12, value 6840).

@@ -6,6 +6,9 @@
 ## Summary
 Adds up to five admin-defined external links (forums, wiki, Discord and so on) to the nav bar on the login page, the villages and/or the Shades.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds a few admin-set external links to the login page, villages and Shades.
+
 ## What it does
 - For each of 5 link slots the admin sets a nav heading, link text, URL and where it appears (any of Index page, Village, Shades).
 - A link is added only if both its text and URL are set; it opens in a popup window. The heading is added even if the slot has no text/URL.

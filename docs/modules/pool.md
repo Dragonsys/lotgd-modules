@@ -7,6 +7,9 @@
 ## Summary
 Tiny forest event: a clear pool; drinking from it gives a small bonus.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that gives a small bonus or nothing.
+
 ## What it does
 - Event chance 100. "Take a Drink" gives one of (equal odds): +1 forest fight, +1 gold, +1 HP, +2 HP, +3 HP. "Don't risk it" does nothing.
 
