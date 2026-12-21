@@ -7,6 +7,9 @@
 ## Summary
 A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. It spreads to clan members at new day and between players in PvP, and a Hall of Fame page lists who is sick.
 
+## Resurrection compatibility
+**Not planned for conversion.** An illness that only takes a few percent off attack and defence.
+
 ## What it does
 - **Forest event** (chance 80) and **travel event** (chance 25):
   - Healthy and not immune: roughly `fluchance`% chance (default 20) to catch the flu for `elast` days (default 3); otherwise "you feel a little ill but it passes".

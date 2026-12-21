@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (418)
+- ✅ **Converted** (413)
 - ✨ **New or Rewritten** (3)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (763)
+- ➖ **Not Started** (759)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (588)
+- ❌ **Not Planned** (597)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -112,7 +112,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Block Core Programs](modules/coreblocker.md) (`coreblocker`) | Lets an admin hide selected core village locations (gardens, bank, inn, PvP and so on) from the village navigation without editing core files. |
 | ❌ | 🔴 | ➖ | [Block Forgotten Passwords when Maxon reached](modules/forgottenpasswordblocker.md) (`forgottenpasswordblocker`) | Enforces the "max players online" limit in places core does not: it blocks logins and account e-mail validation while the server is full, and blocks self-referral sign-ups. Contains an SQL injection on the account-creation page. |
 | ❌ | 🔴 | ➖ | [Blocker](modules/blocker.md) (`blocker`) | Blocks new account registrations whose email address matches a block list, optionally only warning the admin. |
-| ❌ | 🟡 | ✅ | [Bonus Interest](modules/interest.md) (`interest`) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. |
+| ❌ | 🟡 | ❌ | [Bonus Interest](modules/interest.md) (`interest`) | Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. **Not planned:** It only adds a bonus to bank interest through a forest encounter. |
 | ❌ | 🔴 | ❌ | [Brendan Blocker](modules/bblock.md) (`bblock`) | Blocks one specific troublemaker ("Brendan", by a hard-coded IP and ID list) and optionally permanently banned players from the login page, showing them a taunt and mailing the admin. **Not planned:** It blocks one person by a hard-coded IP address. |
 | ❌ | 🔴 | ❌ | [Captcha](modules/captcha.md) (`captcha`) | Anti-bot check: after a random number of page hits (about 75) the player's page is replaced by an image captcha; wrong answers several times in a row lock the account out for some hours. Correct answers can earn one gem per real day. Needs the GD extension with FreeType and TrueType fonts you supply. **Not planned:** I decided not to add captcha modules. |
 | ❌ | 🟡 | ❌ | [Changelog](modules/changelog.md) (`changelog`) | A public "Server Changelog" page built from the core game log: module installs (and, on LotBD, translation saves and git updates from the `git` module) are logged under a changelog category and listed 25 per page. Written for Legend of the Blue Dragon; most of it works on 1.1.x, which has the `gamelog` table. **Not planned:** The game log and the staff home page already show recent changes. |
@@ -456,7 +456,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Avatars in PvP](modules/pvpavatars.md) (`pvpavatars`) | Shows the defender's validated avatar picture at the top of the PvP fight page. |
+| ❌ | 🔴 | ❌ | [Avatars in PvP](modules/pvpavatars.md) (`pvpavatars`) | Shows the defender's validated avatar picture at the top of the PvP fight page. **Not planned:** It needs `avatar`, which is not planned. |
 | ❌ | 🟢 | ✅ | [Clan Admin Functions](modules/clanadmin.md) (`clanadmin`) | Lets clan leaders close their clan to new applications, and blocks applications to closed clans. |
 | ❌ | 🔴 | ➖ | [Clan Approval](modules/clanadminapproval.md) (`clanadminapproval`) | Requires staff approval before a newly founded clan can use its clan hall. |
 | ❌ | 🔴 | ➖ | [Clan Automatic DK Rewards](modules/clandkrewards.md) (`clandkrewards`) | Pays clan members a reward of gold and/or gems from the clan vault (clanvault module) after each dragon kill, with an optional extra bonus for fast DKs. |
@@ -907,7 +907,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟡 | ✅ | [Forest Spook](modules/forestspook.md) (`forestspook`) | A light-hearted forest event: a ghost approaches and the player can yell "Boo!" at it or run away. |
 | ❌ | 🟢 | ✅ | [Forest Turn win/lose](modules/forestturn.md) (`forestturn`) | Simple forest event that randomly gives or takes one forest fight. |
 | ❌ | 🟢 | ✅ | [Found Snake](modules/foundsnake.md) (`foundsnake`) | A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints. |
-| ❌ | 🟡 | ✅ | [Four Sword](modules/foursword.md) (`foursword`) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. |
+| ❌ | 🟡 | ❌ | [Four Sword](modules/foursword.md) (`foursword`) | Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. **Not planned:** It does not compile on PHP 7 or later, and it gives three full-strength companions with no daily limit. |
 | ❌ | 🟢 | ✅ | [Fruit Tree](modules/fruittree.md) (`fruittree`) | A one-screen forest event: the player eats fruit from a tree and either picks up two mildly annoying fly buffs or regains some hitpoints. |
 | ❌ | 🔴 | ❌ | [Fuujin & Raijin](modules/fuujinraijin.md) (`fuujinraijin`) | A Naruto-themed rework of the core Tattoo Monster event: the food-obsessed brothers Fuujin and Raijin ambush the player. The player can flee, bribe them with food from the inventory, or fight both at once; tattoos from Petra make the fight easier. **Not planned:** Naruto or Bleach content for a system that is not converted or not planned. |
 | ❌ | 🟢 | ❌ | [Geisha Girls](modules/geisha.md) (`geisha`) | One-screen forest event: the player chases off a bandit and receives a gold reward. **Not planned:** A one-screen event with one small effect and no real choice. |
@@ -915,7 +915,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Gem Giant](modules/gemgiant.md) (`gemgiant`) | A forest event where a giant mugs the player, taking a percentage of their gems (and optionally gold) and some turns. |
 | ❌ | 🔴 | ➖ | [Gem's Gnome](modules/gnomogemme.md) (`gnomogemme`) | A forest gambling event: a gnome with a bag of gems lets the player pay gems to guess dice rolls on dice with an increasing number of faces. |
 | ❌ | 🟡 | ✅ | [Get even with the old man](modules/gewtom.md) (`gewtom`) | A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day. |
-| ❌ | 🟡 | ✅ | [Get Flu](modules/getflu.md) (`getflu`) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. |
+| ❌ | 🟡 | ❌ | [Get Flu](modules/getflu.md) (`getflu`) | A contagious illness: players can catch the flu in the forest or while travelling, which gives a small attack/defence penalty for several game days. **Not planned:** An illness that only takes a few percent off attack and defence. |
 | ❌ | 🟢 | ✅ | [Getting Lost](modules/gotlost.md) (`gotlost`) | One-line forest event: the player gets lost and loses one forest turn. |
 | ✅ | — | 📦 | [Glowing Stream](modules/glowingstream.md) (`glowingstream`) | A classic forest/travel special event: drink from a magic stream for a random reward or a chance of death. |
 | ❌ | 🟢 | ✅ | [Goblin Chest](modules/goblinchest.md) (`goblinchest`) | Forest event: two goblins argue over a chest. |
@@ -1020,7 +1020,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) (`theflower`) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ❌ | [The Flu](modules/theflu.md) (`theflu`) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
 | ❌ | 🟡 | ✅ | [The Haunted Museum](modules/haunted.md) (`haunted`) | A forest event where the player falls into an underground museum and picks a door: small gold or charm rewards, a long-lasting combat buff, or a tough mummy fight. |
-| ❌ | 🟡 | ✅ | [The Mad Hatter](modules/madhatter.md) (`madhatter`) | A once-per-day forest event with a mad dwarf in a giant hat. |
+| ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) (`madhatter`) | A once-per-day forest event with a mad dwarf in a giant hat. **Not planned:** A once-per-day forest event with little to it; its hat enlargement needs `haberdasher`, which is not planned. |
 | ❌ | 🟡 | ✅ | [The Mad Monk](modules/madmonk.md) (`madmonk`) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ❌ | [The penguin Lady](modules/penguinlady.md) (`penguinlady`) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. **Not planned:** A penguin reskin of `squirrellady` with stronger monsters; `squirrellady` covers it. |
 | ❌ | 🔴 | ➖ | [The Punishers - Swift and Sharp](modules/punishers.md) (`punishers`) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
@@ -1140,9 +1140,9 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Alternate Currencies](modules/altcurrency.md) (`altcurrency`) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ❌ | [Alternate Titles](modules/atitles.md) (`atitles`) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. **Not planned:** The weapon part does not work and the armor part ignores its conditions. |
 | ❌ | 🟡 | ✅ | [AutoResurrection](modules/autoresurrection.md) (`autoresurrection`) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
-| ❌ | 🔴 | ➖ | [Avatars](modules/avatars.md) (`avatars`) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
+| ❌ | 🔴 | ❌ | [Avatars](modules/avatars.md) (`avatars`) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. **Not planned:** It has serious security holes in its uploads and image URLs, and player avatar pictures are not planned. |
 | ❌ | 🔴 | ❌ | [Background Music](modules/background_music.md) (`background_music`) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. **Not planned:** It plays music automatically on the login page. |
-| ❌ | 🟡 | ✅ | [Battlepics](modules/battlepics.md) (`battlepics`) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. |
+| ❌ | 🟡 | ❌ | [Battlepics](modules/battlepics.md) (`battlepics`) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. **Not planned:** The bundled set has only about 45 old, low-resolution creature pictures, so most fights would show a default picture. |
 | ❌ | 🟢 | ✅ | [Bio: Last On](modules/bio_laston.md) (`bio_laston`) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
 | ❌ | 🔴 | ➖ | [Bio: Personal Website](modules/perws.md) (`perws`) | Players can enter a personal website name and URL in their preferences, which is shown as a link in their bio; staff can ban individual URLs. |
 | ❌ | 🟡 | ✅ | [Bio: Show Weapon/Armor](modules/bioequip.md) (`bioequip`) | Shows the weapon and armor names of the player whose bio is being viewed. |
@@ -1188,7 +1188,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Lays](modules/lays.md) (`lays`) | In the spirit of LoRD, counts how many times each player has "got laid" with their lover. **Not planned:** A joke counter. |
 | ❌ | 🔴 | ➖ | [Liver Cirrhosis](modules/cirrhosis.md) (`cirrhosis`) | A long-term consequence for heavy drinking at the inn (drinks module): accumulated drunkenness can give the player cirrhosis, which slowly eats max hitpoints until a donor liver is found or bought from a shady dealer in the forest. |
 | ❌ | 🔴 | ❌ | [LoGD Store](modules/store.md) (`store`) | lotgd.net's old merchandise page: a "LoGD Merchandise" link that shows a table of CafePress T-shirts, mugs and similar items. The hardcoded items are lotgd.net's own old CafePress links, so it has little use on another server. **Not planned:** It has old lotgd.net merchandise links. |
-| ❌ | 🔴 | ➖ | [LotGD Forum](modules/forum.md) (`forum`) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. |
+| ❌ | 🔴 | ❌ | [LotGD Forum](modules/forum.md) (`forum`) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. **Not planned:** An unfinished in-game message board, and its post form is not otherwise restricted. |
 | ❌ | 🔴 | ❌ | [Magic Mirror](modules/magicmirror.md) (`magicmirror`) | A small AJAX "chat room" that opens in a popup window from the character stats panel. **Not planned:** The core chat areas already cover it. |
 | ❌ | 🟡 | ✅ | [Map](modules/mapmodule.md) (`mapmodule`) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
 | ❌ | 🔴 | ❌ | [Market Place](modules/marketplace.md) (`marketplace`) | A German-language cross-server chat area ("Marktplatz von Renais"): several chat rooms whose comments are stored on a central remote server shared by multiple LotGD games. **Not planned:** Its chat rooms are on a remote server that no longer exists. |
@@ -1576,7 +1576,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ✅ | [Amulet of Fingol](modules/fingol.md) (`fingol`) | A Hunter's Lodge item: an amulet bought with donation points that, for a few game days, gives extra forest fights and a small attack/defence buff each morning. |
 | ❌ | 🟡 | ❌ | [Amulet of Ru](modules/amuletru.md) (`amuletru`) | A Hunter's Lodge item bought with donation points. **Not planned:** A renamed rework of `fingol`, the original Lodge amulet. |
-| ❌ | 🔴 | ➖ | [Bio Avatars](modules/avatar.md) (`avatar`) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
+| ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) (`avatar`) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. **Not planned:** Player avatar pictures are not planned; this one sells portraits from three bundled image sets for donator points. |
 | ❌ | 🔴 | ➖ | [Buy a blog](modules/buyablog.md) (`buyablog`) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
 | ❌ | 🟡 | ❌ | [Buy Attack](modules/buyattack.md) (`buyattack`) | Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it. **Not planned:** The author warns it is unbalancing, and the bonus is lost at the next dragon kill. |
 | ❌ | 🔴 | ➖ | [Buy non-expiration account](modules/lodgenonexpiration.md) (`lodgenonexpiration`) | A Hunter's Lodge purchase that makes the player's account never expire, by setting the core "never expire" superuser flag. Also shows an "Eternal Ninja" label on the MoTD link. |
@@ -2571,7 +2571,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Snowman Building Contest](modules/snowbuild.md) (`snowbuild`) | A winter village minigame: pay gold to build a snowman and possibly win prize money; the latest first-prize winner is named in the village description. |
 | ❌ | 🔴 | ❌ | [Soup Kitchen](modules/soupkitchen.md) (`soupkitchen`) | A small flavour shop in the village ("senseless mod" per its own description): players can rob it once a day for a few gold at the cost of the same amount of charm, or donate gold to gain charm. **Not planned:** A self-described senseless shop. |
 | ❌ | 🔴 | ➖ | [Statue Gallery](modules/statuegallery.md) (`statuegallery`) | A village gallery where players with enough dragon kills can spend gems to commission a statue of themselves (or a pet or object) with a custom name and inscription, shown in a public gallery. |
-| ❌ | 🔴 | ❌ | [Street Pharmacist](modules/streetpham.md) (`streetpham`) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. **Not planned:** Requires `theflu`, which is not planned (`getflu` replaces it). |
+| ❌ | 🔴 | ❌ | [Street Pharmacist](modules/streetpham.md) (`streetpham`) | A village shop selling herbal buffs and flu cures (for The Flu module), plus a service to infect another player with the flu. **Not planned:** Requires `theflu`, which is not planned (`getflu`, its successor, is not planned either). |
 | ❌ | 🟢 | ✅ | [Streets](modules/streets.md) (`streets`) | Reduces village clutter by moving configured village links onto four sub-pages ("streets"), each with its own chat. |
 | ❌ | 🔴 | ❌ | [Sympathy Buy](modules/sympathy.md) (`sympathy`) | A joke shop in the Shinobi Legends village Konohagakure where a shopkeeper sells the player "sympathy" once a day for gold, with a small chance of a gem or a charm point. **Not planned:** A joke shop. |
 | ❌ | 🔴 | ❌ | [Tactical Studio](modules/tactics.md) (`tactics`) | An opt-in statistics service: after signing up, a player's forest searches are counted by type (normal, slumming, thrillseeking, suicidal) and shown as percentages and ratios. **Not planned:** Opt-in stats of search types. |

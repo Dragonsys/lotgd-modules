@@ -7,6 +7,9 @@
 ## Summary
 Meant as a forest/travel event where the player pulls a cursed sword from a pedestal and splits into four: three coloured copies join as fighting companions. As shipped the file does not compile on PHP 7 or later (see notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** It does not compile on PHP 7 or later, and it gives three full-strength companions with no daily limit.
+
 ## What it does
 - Intended: random event in the forest (weight 100) and while travelling (weight 20).
 - If companions are enabled (`enablecompanions`), the player gets three companions, "Blue", "Red" and "Purple" plus the player's name, each with the player's current HP, max HP and attack. They fight, do not count toward the companion limit, and "rejoin the player's soul" when they die.

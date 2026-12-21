@@ -7,6 +7,9 @@
 ## Summary
 A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. It is unfinished (shows "in development" notes to forum admins) and has severe security holes: anyone, including visitors who are not logged in, can delete posts and forums and inject SQL. Do not enable it on a public server without rewriting the access checks.
 
+## Resurrection compatibility
+**Not planned for conversion.** An unfinished in-game message board, and its post form is not otherwise restricted.
+
 ## What it does
 - **Links**: "LotGD Forum" nav (with "- NEW!" when there are posts newer than the player's last visit) in the village (other section), the Grotto (Actions), the Shades (Places) and the login page (Game Functions), for players with `canSee`, and for logged-out visitors when `allowBrowse` is on. A forum FAQ entry is added to the FAQ table of contents. Bios show the player's forum post count (if their `user_pcount` pref is on).
 - **Browsing** (`op=list`, `threadlist`, `thread`): category parents with their forums (last post time, poster and title, read/unread/locked icons); thread list with starter, reply count and last reply; thread view with author name, avatar (needs the `avatars` module), post count, tag-line, content and signature.
