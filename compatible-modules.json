@@ -1458,13 +1458,14 @@
         }
       }
     ],
-    "dragonattack": [
+    "dragonhunt": [
       {
-        "version": "2.0.1",
-        "commit": "cd6cc9b8906b95b6525b28a5381e563dea6cc96f",
-        "min_game": "1.5.0",
+        "version": "1.0.0",
+        "commit": "8b5d64825a17f8db7945e4014cbb68677ba94a5e",
+        "min_game": "1.8.0-dev",
         "files": {
-          "modules/dragonattack.php": "68fd0fea3e09333603b6e8742f723a8b582ce4e615b642ed3bf1135525d43577"
+          "modules/dragonhunt.php": "89f557843c548a9c97047023125b17f63bd913fd3dfe094234a24bc1be6b251a",
+          "modules/lib/dragonhunt.php": "0a17f13320787671518b528ca94692a2b380014f442f86c33587f31bff804705"
         }
       }
     ],
@@ -1823,16 +1824,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/extraturns.php": "98381557dca4fce81a97eea44ccdc6915ca39c4b572c5fd4c2a9e9829e95d05f"
-        }
-      }
-    ],
-    "extrav": [
-      {
-        "version": "1.0.1",
-        "commit": "240967bd7af7cd4af1823c6e1d2c4edfce98b699",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/extrav.php": "095b30b234f27ae0c62c6ee9ca7e3f2f7f75c7089f58f15fc009066ac7d1bb7e"
         }
       }
     ],
@@ -4051,6 +4042,17 @@
         "min_game": "1.5.0",
         "files": {
           "modules/mountrarity.php": "f21dc9cc4989f790122da749892f6ac0886725574316f55d8571efcf27b6fe54"
+        }
+      }
+    ],
+    "mountswap": [
+      {
+        "version": "1.0.0",
+        "commit": "8b5d64825a17f8db7945e4014cbb68677ba94a5e",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/mountswap.php": "675443e8f87dbf444a5a7efd92691015bdb1fb8c7696133003845a8795c94415",
+          "modules/mountswap.php": "88d59ca3e9f03766aeb20d415f3a803b93fa88bcb6e5b00fd1fee5e7b05abe01"
         }
       }
     ],
