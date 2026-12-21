@@ -50,7 +50,7 @@ MIN_GAME = '1.5.0'
 # the 1.8.0 development game install them too: by SemVer 1.8.0-dev is below 1.8.0, and every 1.8.0 or later release is
 # above it.
 MIN_GAME_BY_MODULE = {'questhall': '1.8.0-dev', 'lostbean': '1.8.0-dev', 'mapmaker': '1.8.0-dev', 'mountswap': '1.8.0-dev',
-                       'dragonhunt': '1.8.0-dev'}
+                       'dragonhunt': '1.8.0-dev', 'fountain': '1.8.0-dev'}
 ROW = re.compile(r'^\| ❌ \| [^|]* \| (✅|✨) \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
 # The folder that holds a module's files, by the icon in the row's Conversion column.
 FOLDERS = {'✅': 'converted', '✨': 'enhanced'}
