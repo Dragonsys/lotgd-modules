@@ -3,7 +3,7 @@
 This folder holds the modules I write only for
 [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced): new
 modules, and clean-room rewrites of old ones. It is for work that is not a conversion. A module converted from an
-original in `classic-lotgd/` goes in [converted/](../converted/README.md) instead. [Quest Hall](questhall/README.md), a rewrite of `questbasics`, is the first. [The Lost Bean](lostbean/README.md), a rewrite of `quest_beanquest`, is a quest that runs on it. [Cartographer](mapmaker/README.md) (`mapmaker`), a new module, lets players find villages and roads and see them on a map. [The Mount Swap](mountswap/README.md) (`mountswap`), a clean-room rewrite of `extrav`, is a forest and travel special in which a stranger offers to swap a mount hidden under a blanket for the player's own.
+original in `classic-lotgd/` goes in [converted/](../converted/README.md) instead. [Quest Hall](questhall/README.md), a rewrite of `questbasics`, is the first. [The Lost Bean](lostbean/README.md), a rewrite of `quest_beanquest`, is a quest that runs on it. [Cartographer](mapmaker/README.md) (`mapmaker`), a new module, lets players find villages and roads and see them on a map. [The Mount Swap](mountswap/README.md) (`mountswap`), a clean-room rewrite of `extrav`, is a forest and travel special in which a stranger offers to swap a mount hidden under a blanket for the player's own. [The Dragon Hunts](dragonhunt/README.md) (`dragonhunt`), a new module and the rewrite of `dragonattack`, warns players who linger at level 15 and then has the Green Dragon carry them to its cave.
 
 Each module has its own folder and the same layout as in `converted/`:
 
