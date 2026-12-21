@@ -7,6 +7,9 @@
 ## Summary
 The original mushroom forest event: a coin flip between +1 attack with a full heal and -1 attack. Superseded by the Mushroom Forest Event (mushrooms) rewrite; do not run both.
 
+## Resurrection compatibility
+**Not planned for conversion.** A coin-flip forest event for plus or minus one attack, with little to it.
+
 ## What it does
 Forest special event (chance 100). The player can take a bite or leave the mushrooms.
 - Bite, 50%: full heal, +1 attack, -1 forest turn (if any left).

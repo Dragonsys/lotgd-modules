@@ -7,6 +7,9 @@
 ## Summary
 A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). It has no effect on the player; the names used in the scenes are configurable to fit your realm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A text-only forest event with no rewards or penalties.
+
 ## What it does
 - Forest event, weight 10. No choices and no rewards or penalties.
 - Picks one of 20 scenes at random. Some scenes insert the setting values, e.g. an abandoned `building`, a passing group of `name1` or `name2`, the cackle of the `name3`, a `name4` blocking the path, `name5` playing, a `spellcaster` casting.

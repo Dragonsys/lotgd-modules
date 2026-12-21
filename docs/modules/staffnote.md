@@ -7,6 +7,9 @@
 ## Summary
 Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only shows a private staff note at the top of a player's bio.
+
 ## What it does
 - **Bio page:** if the viewer has the Edit Users permission (or has the `staffsee` pref set) and the bio's player has a note, it shows "Staff Note: ..." in red.
 - Viewers with Edit Users (or `staffedit`) get an **Admin Functions > Edit Staff Note** link.

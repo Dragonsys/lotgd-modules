@@ -7,6 +7,9 @@
 ## Summary
 Shows a simple hit counter on the login (index) page and counts each view.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only shows a hit counter on the login page.
+
 ## What it does
 - Each view of the index page shows "Current Hit Count: N" and adds 1 to the stored count.
 - Placement: above the login form near the statue (`hook` = 1) or below the display selector at the page footer (`hook` = 2, default).

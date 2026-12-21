@@ -7,6 +7,9 @@
 ## Summary
 When a new game account is created, also creates a matching member in a Simple Machines Forum (SMF 1.x) database with a random temporary password, and mails the forum login to the player at their first new day. Uses the removed `mysql_*` API and puts registration form input into SQL unescaped.
 
+## Resurrection compatibility
+**Not planned for conversion.** It links the game to an outside forum (SMF) that the game does not support.
+
 ## What it does
 - **On account creation:** generates a 6-character password, stores it in the player's `pass` pref, connects to the SMF database with the configured credentials, and inserts a row into `<prefix>members` (name, email, SHA1(login+password), IP, activated, post group 4). The new SMF member id is stored in pref `id`.
 - **At new day:** if the forum login has not been sent yet, mails the player the forum URL, username and temporary password (from `from`, 0 = system), then sets `sent`.

@@ -6,6 +6,9 @@
 ## Summary
 A core forest event: a peaceful field where the player is fully healed and, if they have a mount, the mount's buff is recharged at the cost of a forest fight. Includes a small chat area.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only heals the player and recharges a mount buff, and it can take forest fights below zero.
+
 ## What it does
 - **With a mount:** shows the mount's `recharge` or `partrecharge` message (or a default), re-applies the full mount buff, heals to full, sobers the player up (`soberup` hook, factor 0.8), and costs 1 forest fight.
 - **Without a mount:** heals to full at no cost.

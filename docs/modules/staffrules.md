@@ -7,6 +7,9 @@
 ## Summary
 A page in the superuser grotto listing up to ten staff rules and ten notes, entered by the admin in the module settings.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only lists staff rules typed into its settings on a grotto page.
+
 ## What it does
 - Adds **Specials > Staff Rules** to the superuser grotto.
 - The page shows "The Staff Rules", then each non-empty rule ("Rule N."), then a "Notes" heading and each non-empty note, a divider and a "Last Updated" line. Links back to the village and to refresh.

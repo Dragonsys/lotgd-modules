@@ -7,6 +7,9 @@
 ## Summary
 A harmless forest joke event: the player meets a "doppelganger" of a random other player and ends up with that player's weapon *name*. Stats do not change.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest joke event that only gives the player another player's weapon name.
+
 ## What it does
 - Forest event, weight 100. Choices:
   - **Be a Hero:** a random other account is picked; the player's weapon name is replaced with that account's weapon name (damage and value unchanged), and a news item is posted. The other player is not affected.

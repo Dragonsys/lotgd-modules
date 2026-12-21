@@ -7,6 +7,9 @@
 ## Summary
 A one-screen forest event: the player startles a snake and is bitten, losing a percentage of current hitpoints.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-screen forest event that only takes a percentage of hitpoints.
+
 ## What it does
 - Random forest event (weight 100).
 - One of six snakes (1–11 roll); the player keeps 95%, 90%, 85%, 80% or 75% of current HP (each 2 in 11), or 65% for the large snake (1 in 11).

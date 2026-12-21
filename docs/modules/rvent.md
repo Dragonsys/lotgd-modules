@@ -7,6 +7,9 @@
 ## Summary
 A flavor forest event with five short scenes whose text and small reward depend on whether the player is good, evil or neutral.
 
+## Resurrection compatibility
+**Not planned for conversion.** A flavor forest event with five short scenes and at most a few gold or favor.
+
 ## What it does
 Forest event, weight 50. One of five scenes:
 - Rabbit hole: neutral players lose 1 turn.

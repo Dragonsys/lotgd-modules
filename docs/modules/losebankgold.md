@@ -7,6 +7,9 @@
 ## Summary
 A forest special where the player is knocked out and an impostor withdraws some of their bank gold. Pure loss, no choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event that only takes some bank gold.
+
 ## What it does
 - Forest event (chance 100). The player is hit on the head; then bank gold is taken:
   - **Percentage mode** (default): `percentage`% (default 5) of the bank balance, rounded.

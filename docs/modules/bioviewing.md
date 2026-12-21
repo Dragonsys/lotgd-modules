@@ -7,6 +7,9 @@
 ## Summary
 Shows extra character details (gold, bank, gems, experience, stats, hitpoints, turns, PvP fights, favor, last on) in player bios. Each field can be made public by setting, or visible only to chosen players (e.g. staff) by preference.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds extra character details to player bios.
+
 ## What it does
 - In the bio stat list, for each field: if the matching setting is on (or `masterssee`), everyone sees it in yellow; else if the viewer has the matching pref on (or `mastersee`), that viewer sees it in red.
 - Weapon and armor lines are skipped when the `bioequip` module is active.

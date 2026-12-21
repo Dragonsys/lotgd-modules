@@ -7,6 +7,9 @@
 ## Summary
 Shows a line on the login page with the total number of dragon kills on the server, worded like "Soaring high over {city}, you can see {count} Dragon banners whipped about in the wind."
 
+## Resurrection compatibility
+**Not planned for conversion.** It only shows the total dragon kills as a line on the login page.
+
 ## What it does
 - On the index page, prints `string` with `{city}` replaced by the main village name, `{count}` by the sum of all players' dragon kills, and `{type}` by `type`, in the chosen colour.
 

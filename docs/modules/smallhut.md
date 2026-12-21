@@ -7,6 +7,9 @@
 ## Summary
 A small forest event (converted from a 0.9.7 event): an injured player finds a hut, which may contain a peasant woman offering healing tea. Minor HP gains only.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small forest event that only heals a few hitpoints.
+
 ## What it does
 - Forest event (chance 100). Only players below max HP get the **Enter the hut** option; full-HP players just walk on.
 - Inside (roll 1-5): empty hut, bones, hunter's gear, or a sick woman (nothing happens); or a woman offering tea.

@@ -6,6 +6,9 @@
 ## Summary
 Publishes RSS 2.0 feeds of the daily news, who's online, and Messages of the Day. Useful if you want players to follow the server in a feed reader; it is reachable without logging in.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only publishes RSS feeds of the news, the online list and the message of the day.
+
 ## What it does
 - Adds an "RSS News Feeds" link on the About page that leads to a description page listing the enabled feeds as links.
 - Feeds are served at `runmodule.php?module=rss&feed=news|online|motd`:

@@ -7,6 +7,9 @@
 ## Summary
 A German-language forest event parodying William Tell: the player may walk through a sunken lane and is either shot by a crossbow bolt, finds gold, or finds a gem. Contains a large gold-doubling bug.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German-language joke forest event with a small gold or gem reward or a shot.
+
 ## What it does
 - Forest special, chance 100. The player chooses to go through the "hohle Gasse" (sunken lane) or not.
 - Going through (roll 1–10):

@@ -7,6 +7,9 @@
 ## Summary
 A "Most Recent Players" page listing who has been online most recently, linked from the village, the login screen and the Warrior List. Visible to logged-out visitors too.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only lists who was online most recently; the Warrior List already has a Last On column.
+
 ## What it does
 - Links: village "Info" section, login page "Game Functions", Warrior List footer.
 - Lists up to `howmany` (default 10) unlocked accounts ordered by last activity: number, name, level, race, sex, optional alive status (`showalive`), and "Last On" ("Now" if currently logged in and not timed out, otherwise a relative date).

@@ -7,6 +7,9 @@
 ## Summary
 A forest special where the player falls off a cliff and loses some gems. Pure loss, no choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event that only takes some gems.
+
 ## What it does
 - Forest event (chance 100). The player loses either `percentage`% of their gems (default 5, rounded) or a fixed `number` of gems (default 2, capped at what they carry), depending on `losegem`.
 - The text says whether they lost nothing, one gem, several, or all of them. The loss is written to the debug log.

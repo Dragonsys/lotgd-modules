@@ -7,6 +7,9 @@
 ## Summary
 A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. As shipped, pressing the button does nothing because of a broken op name, so the event is purely flavour unless fixed.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest gamble with buffs, permanent hitpoints or death, much like `stonehenge`, which is not planned.
+
 ## What it does
 - Forest event (weight 100). The player finds a staff and can **Press the button** or **Leave it alone**.
 - Intended outcomes of pressing (roll 1–22):

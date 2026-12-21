@@ -7,6 +7,9 @@
 ## Summary
 Replaces the "Characters Online" list on the login/home page so that chosen accounts (e.g. staff) are left out of it.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only hides chosen accounts from the online list on the login page.
+
 ## What it does
 - Takes over the core online character list: shows logged-in, unlocked accounts active within the login timeout, highest level first, skipping anyone whose `hidden` pref is set.
 - Admins mark accounts as hidden in the user editor (module prefs).

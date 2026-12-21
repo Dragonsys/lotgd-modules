@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. "2 days").
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds a Last On line to bios; the Warrior List already shows when a player was last on.
+
 ## What it does
 - In a bio's stat list it prints `Last On: <relative date>` using the viewed player's `laston` field and core `relativedate()`.
 

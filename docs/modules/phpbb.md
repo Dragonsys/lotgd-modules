@@ -7,6 +7,9 @@
 ## Summary
 When a new game account is created, also creates a matching user in a phpBB (2.x-style) forum database. Uses the removed `mysql_*` API and unescaped input, so it does not run on PHP 7+ and is unsafe as written.
 
+## Resurrection compatibility
+**Not planned for conversion.** It links the game to an outside forum (phpBB) that the game does not support.
+
 ## What it does
 - On account creation, connects to the forum database with the configured server/user/password, and inserts a row into `<prefix>users` with the login name, an MD5 of the password (the core's pre-hashed `!md5!` value is used as-is), registration time and email.
 - Stores the new forum user id in the player's `id` pref.

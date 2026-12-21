@@ -7,6 +7,9 @@
 ## Summary
 A short, purely negative forest event: the player stumbles into a bramble patch and loses half their hitpoints and a tenth of their forest fights.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that only takes hitpoints and a forest fight.
+
 ## What it does
 - Forest special event (weight 100). No choices.
 - The player loses `round(hitpoints × 0.5)` hitpoints and `round(turns × 0.10)` forest fights.

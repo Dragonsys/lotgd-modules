@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: the player frees a fairy from a spider web and gains 1 charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that only gives 1 charm.
+
 ## What it does
 Forest event, weight 100. Text only, then +1 charm. No choices.
 

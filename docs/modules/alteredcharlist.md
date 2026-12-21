@@ -7,6 +7,9 @@
 ## Summary
 Replaces the core "Online Characters" sidebar list with one that shortens long names, splits staff from players, and can show staff descriptions as hover tooltips. It also writes the online count to a hard-coded log file on the Shinobi Legends server.
 
+## Resurrection compatibility
+**Not planned for conversion.** It replaces the core online list and writes the online count to a hard-coded log file on one server.
+
 ## What it does
 - Takes over the online character list: lists every logged-in, unlocked account seen within the login timeout, ordered by level.
 - Names are cut to 27 visible characters (colour codes not counted), with `...` added; italics codes are removed; holiday name changes are applied.

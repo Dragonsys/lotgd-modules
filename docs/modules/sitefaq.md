@@ -7,6 +7,9 @@
 ## Summary
 Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. The editing page has no permission check and accepts HTML, so as shipped any logged-in player can rewrite the FAQs.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its editor has no access control, so any logged-in player can replace the FAQ pages.
+
 ## What it does
 - Grotto **Module Configurations > Edit FaQs** lists the five FAQ slots. Each has a link text (shown in the FAQ contents; empty hides it), a title, a body (colour codes and HTML allowed, newlines converted), and an option to replace `*grin*`-style codes with emoticon images when the emoticons module is active (clickable smilies are shown in the editor).
 - Players see the non-empty links in the FAQ table of contents (petition.php?op=faq); each opens a popup page with the FAQ text and a link back to Contents.

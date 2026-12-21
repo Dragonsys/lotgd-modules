@@ -7,6 +7,9 @@
 ## Summary
 A one-page forest event: the player breaks open an old bee hive and either gains or loses 2 forest fights.
 
+## Resurrection compatibility
+**Not planned for conversion.** A one-page forest event that only gives or takes 2 forest fights.
+
 ## What it does
 - Forest event (weight 25). No choices.
 - With `percentage` chance (default 50) the hive has honey: +2 turns.

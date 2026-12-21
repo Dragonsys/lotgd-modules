@@ -7,6 +7,9 @@
 ## Summary
 A harsh trap event: the player walks into punji stakes and either dies, loses a random amount of hit points, or avoids them. No choices.
 
+## Resurrection compatibility
+**Not planned for conversion.** A trap event that only kills the player, takes hitpoints or does nothing.
+
 ## What it does
 - Forest event and travel event, both weight 100 (high compared with most events).
 - Roll 1–6:

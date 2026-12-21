@@ -7,6 +7,9 @@
 ## Summary
 A joke reskin of Find Gold: the player stumbles on "Al's" hidden stash of Weenie Tots and Al pays them to go away.
 
+## Resurrection compatibility
+**Not planned for conversion.** A joke reskin of Find Gold, which the game already has.
+
 ## What it does
 - Random forest event (weight 100).
 - The player gets gold between level x `mingold` and level x `maxgold` (default 10–50 per level). Logged in the debug log.

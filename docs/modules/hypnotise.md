@@ -7,6 +7,9 @@
 ## Summary
 A forest event for tournament play: a brownie offers to hypnotise new players, boosting their experience.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only gives new players experience during tournament play, and it needs `tourneylock`.
+
 ## What it does
 - Forest event with chance 100, but only for players with 0 dragon kills while the `tourneylock` module is active and its `tourneyon` setting is 1; otherwise chance 0.
 - **Drink the liquid:** the player passes out, then wakes up with experience = (experience + 50) × 1.5.

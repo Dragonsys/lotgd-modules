@@ -7,6 +7,9 @@
 ## Summary
 A forest event where an old hag asks for a gem in exchange for healing, or +1 max HP if the player is already at full health.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event that only trades a gem for healing or one max hitpoint.
+
 ## What it does
 - Forest event, weight 100, but only when the `cities` module is not active (chance 0 otherwise).
 - **Give her a gem**: with no gems the hag hits the player and HP drops to 1. Otherwise -1 gem and a full heal, or, if already at full HP, +1 max HP (and +1 HP).

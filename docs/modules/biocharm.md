@@ -8,7 +8,7 @@
 Meant to show a player's charm in their bio, but it shows the viewer's own charm instead.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Charm is already shown by the converted `bioviewing` and `charmdisplay`.
+**Not planned for conversion.** It shows the viewer's charm, not the player's, and `charmdisplay` shows charm in the stats panel.
 
 ## What it does
 - Adds a "Charm: N" line to every bio's stat list.

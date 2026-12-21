@@ -7,6 +7,9 @@
 ## Summary
 A graveyard special event where the dead player finds pouches of gold. The reward is a multiple of the gold the player is carrying, so it is usually nothing.
 
+## Resurrection compatibility
+**Not planned for conversion.** A graveyard event that only gives some gold.
+
 ## What it does
 - Graveyard special event (weight 100).
 - Computes 2.5 x the player's gold on hand and adds that amount both to gold on hand and to the bank. The text always says the player found "many pouches" of gold.

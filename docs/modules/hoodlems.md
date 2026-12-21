@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that only gives or takes a forest fight.
+
 ## What it does
 - Random forest event (weight 100).
 - With `percentage`% chance the player is attacked and loses 1 forest fight (if they have any); otherwise they walk around them and gain 1 forest fight.

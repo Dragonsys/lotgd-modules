@@ -7,6 +7,9 @@
 ## Summary
 A simple "The Law" page listing up to 10 rules and 15 notes typed into the module settings, linked from the village.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only lists rules typed into its settings on one page.
+
 ## What it does
 - Adds **Other > Site Rules** to the village nav.
 - The page shows, in order and skipping empty ones: the top blurb, Rule 1-10, the middle blurb, Note 1-15, the bottom blurb, and a centred "Last Updated" line. Then a link back to the village.

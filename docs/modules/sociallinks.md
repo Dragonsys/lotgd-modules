@@ -7,6 +7,9 @@
 ## Summary
 Lets players list usernames for about 110 social sites (Discord, Twitch, GitHub, Steam, etc.) and shows them as icon links on their biography page. The links are output without escaping, so it allows stored cross-site scripting.
 
+## Resurrection compatibility
+**Not planned for conversion.** It outputs player-typed usernames without escaping, which allows stored cross-site scripting.
+
 ## What it does
 - **Bio page**: a "Social Links" section with a 32×32 icon for each site the player filled in and the admin has enabled (`show_<site>`). Most icons link to the site's profile URL with the username inserted; Discord, Nintendo 3DS and Nintendo Switch show the icon plus the username as text. Mastodon and Website use the entered value as the whole URL.
 - **Editing**:

@@ -7,6 +7,9 @@
 ## Summary
 Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs `mightyblogs`, which is not planned.
+
 ## What it does
 - Hunter's Lodge: "Blog permission (400 points)" if the player cannot blog yet, otherwise "Change blog signature (free)".
 - Buying checks the player has `cost` unspent donation points (default 400), then sets the mightyblogs `canblog` pref to 1 and charges the points. The player can then set a signature.

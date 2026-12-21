@@ -7,6 +7,9 @@
 ## Summary
 A tiny forest event: the player naps among flowers and either heals 5 hitpoints or loses a forest fight.
 
+## Resurrection compatibility
+**Not planned for conversion.** A tiny forest event that only heals 5 hitpoints or takes a forest fight.
+
 ## What it does
 - Forest special event (weight 25), no choices.
 - If the player is below maximum hitpoints they gain 5 hitpoints; otherwise they lose 1 forest fight.

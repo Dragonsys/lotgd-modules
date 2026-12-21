@@ -7,6 +7,9 @@
 ## Summary
 A staff blog ("MightyBlogs") readable from the village, the shades and the login page, with a calendar, per-author browsing, hit counts and HTML posts. It was private code from lotgd.net and has serious security problems for logged-out visitors; do not enable it on a public server without fixing them.
 
+## Resurrection compatibility
+**Not planned for conversion.** A staff blog with serious security holes for logged-out visitors; the game's news and message of the day cover this.
+
 ## What it does
 - Nav "MightyBlogs" in the village (other section), the shades and the login page; shown bold when there is a post newer than the player last read.
 - The blog page shows posts from the last 7 days (max 15), a month calendar in the nav column (days with posts are links), "Browse by Author" links and a hit counter per post (your own views are not counted).

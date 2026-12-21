@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Most Recent Accounts" page linked from the Warrior List, listing the newest characters that have no dragon kills yet and are still young. Useful for welcoming new players.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only lists the newest young characters on a page linked from the Warrior List.
+
 ## What it does
 - **Warrior List** footer: "Most Recent Accounts" link.
 - The page lists up to `howmany` (default 25) accounts with 0 dragon kills and age (game days) at most `agetop` (default 5), newest account id first: number, name, level, race and sex.

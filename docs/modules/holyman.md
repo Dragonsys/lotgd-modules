@@ -7,6 +7,9 @@
 ## Summary
 A small graveyard event: a holy man repels the dead player, costing a torment and some favour with Ramius. New players (0 dragon kills) escape unharmed.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small graveyard event that only costs a torment and some favor.
+
 ## What it does
 - Random graveyard event (weight 100).
 - Players with at least 1 dragon kill lose 1 grave fight (if any remain) and `favourloss` favour (deathpower), not below 0.
