@@ -2015,6 +2015,17 @@
         }
       }
     ],
+    "fountain": [
+      {
+        "version": "1.0.0",
+        "commit": "382aa0819accf61815f718753c246312c53c0a66",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/fountain.php": "98255de96594f25cf2099b5eaaaaba1bbfb3f7e836454af94ac858bb5caec36e",
+          "modules/lib/fountain.php": "4f0ca76c4e616d6193b04bc382fbe6c4039d9c3408f550faa9400bd7fb6b7ed0"
+        }
+      }
+    ],
     "frogpond": [
       {
         "version": "2.1.0",
@@ -4333,6 +4344,17 @@
         }
       }
     ],
+    "runestones": [
+      {
+        "version": "1.0.0",
+        "commit": "382aa0819accf61815f718753c246312c53c0a66",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/runestones.php": "449fedb02ac6fe1cd3ef560f0de8a5e3ae0b03aac28d415fa35f33c8c6c7b90f",
+          "modules/runestones.php": "ba664d2f4cc74535bb9cec1ffe04ec93a1e371d9585170f77b203c5c731cbca3"
+        }
+      }
+    ],
     "salesman": [
       {
         "version": "2.0.1",
@@ -5145,6 +5167,17 @@
         }
       }
     ],
+    "twinrats": [
+      {
+        "version": "1.0.0",
+        "commit": "382aa0819accf61815f718753c246312c53c0a66",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/twinrats.php": "49de7f443f3f0e4eebe3c8e4828a1eca043f8ab2351696b1444ba72cdeef8f2b",
+          "modules/twinrats.php": "2be77e864f5c10e30715539d9e8504e64ed861cfb39941b0070b6eacb5ec232d"
+        }
+      }
+    ],
     "twowarriors": [
       {
         "version": "2.0.1",
@@ -5363,24 +5396,6 @@
         }
       }
     ],
-    "wellenutorf": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wellenutorf.php": "17e915fcb5fd799f9b6f1b170684e9b806fceea1677c68f79c1e40a994334345"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wellenutorf.php": "5cc273908cc2823e306ae31386d1cfe0b3f359183c2f10447ccfb2d5d29d5622"
-        }
-      }
-    ],
     "whitesod": [
       {
         "version": "4.0.2",
@@ -5396,24 +5411,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/whitesod.php": "ac69040252a54f93ac6b81e1558258b675f46f2d56493e0e2727e786d6b45d1d"
-        }
-      }
-    ],
-    "wishingwell": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wishingwell.php": "96be23c19b91f66cb2fc5a947e0fdb500131b805d0fa8cbbf86ad8848ba2c77c"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wishingwell.php": "41549e8e84eb08fa59e83a0c37cd5f1b1da812eb772c0181dfe76e95e81e7eb9"
         }
       }
     ],
