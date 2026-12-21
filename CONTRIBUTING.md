@@ -198,9 +198,12 @@ the module's README. The compatible list only names versions that were tested, s
 
 ## Checks your pull request must pass
 
-Every pull request runs two GitHub Actions workflows, [Checks](.github/workflows/check.yml) and
-[SonarQube Cloud](.github/workflows/sonarqube.yml). They run on `converted/`, `enhanced/` and `scripts/` only, never on
-`classic-lotgd/` or `improbable-island/`. Run the first two yourself before you push:
+`classic-lotgd/` and `improbable-island/` are archived exactly as published, so no tests or checks are run on them,
+and you do not run any for a module you add there.
+
+For `converted/` and `enhanced/`, every pull request runs two GitHub Actions workflows,
+[Checks](.github/workflows/check.yml) and [SonarQube Cloud](.github/workflows/sonarqube.yml), on `converted/`,
+`enhanced/` and `scripts/` only. Run these two yourself before you push:
 
 ```
 php -l converted/<module>/<module>.php        # repeat for every PHP file you add; use PHP 8.4 or 8.5
@@ -244,6 +247,7 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
 - [ ] The version is raised and the download link is set to the module's zip
 - [ ] Original authors' credits are kept; credit is in the README and docs only, not in the in-game text
 - [ ] I added or updated `docs/modules/<module>.md`, set the Conversion column to ✅, and updated the counts
+- [ ] `php -l` passes on every PHP file I added, and `python3 scripts/check-converted.py` reports 0 problems
 
 ### For enhanced
 
@@ -255,11 +259,11 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
   - Database (MySQL or MariaDB) and version(s):
 - [ ] `enhanced/<module>/` has `<module>.php`, `README.md` and `<module>.zip`
 - [ ] I added `docs/modules/<module>.md` and a table row marked ✨, and updated the counts
+- [ ] `php -l` passes on every PHP file I added, and `python3 scripts/check-converted.py` reports 0 problems
 
 ### For every pull request
 
 - [ ] One module in this pull request, branched from `master`
-- [ ] `php -l` passes on every PHP file I added, and `python3 scripts/check-converted.py` reports 0 problems
 - [ ] I did not edit `compatible-modules.json` or `compatible-modules.json.sig`
 - [ ] I have the right to share everything I added, and I agree to the licence in `LICENSE`
 - [ ] No email addresses in anything I added
