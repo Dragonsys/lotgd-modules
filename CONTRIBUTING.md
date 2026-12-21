@@ -199,11 +199,13 @@ the module's README. The compatible list only names versions that were tested, s
 ## Checks your pull request must pass
 
 `classic-lotgd/` and `improbable-island/` are archived exactly as published, so no tests or checks are run on them,
-and you do not run any for a module you add there.
+and you do not run any for a module you add there. A pull request that changes only those two folders does not start
+the GitHub Actions workflows at all.
 
-For `converted/` and `enhanced/`, every pull request runs two GitHub Actions workflows,
-[Checks](.github/workflows/check.yml) and [SonarQube Cloud](.github/workflows/sonarqube.yml), on `converted/`,
-`enhanced/` and `scripts/` only. Run these two yourself before you push:
+Any other change (to `converted/`, `enhanced/`, `scripts/` or the docs) starts two GitHub Actions workflows,
+[Checks](.github/workflows/check.yml) and [SonarQube Cloud](.github/workflows/sonarqube.yml). They check `converted/`,
+`enhanced/` and `scripts/` only. If you add or change a module in `converted/` or `enhanced/`, run these two yourself
+before you push:
 
 ```
 php -l converted/<module>/<module>.php        # repeat for every PHP file you add; use PHP 8.4 or 8.5
