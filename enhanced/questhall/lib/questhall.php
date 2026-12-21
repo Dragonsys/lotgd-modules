@@ -11,7 +11,7 @@ preference queststep of the quest module. The notes in README.md describe each c
 const QUESTHALL_MAX_AMOUNT = 2147483647;
 /** The most quest points a single reward may give. */
 const QUESTHALL_MAX_POINTS = 1000000;
-/** The quest of a quest log line that records a change of quest points made by questhall_add() or questhall_spend(). */
+/** The quest of the quest log lines that versions before 1.2.0 wrote for quest points. Only used to skip old rows; nothing writes it now. */
 const QUESTHALL_POINTS_EVENT = '*points';
 
 /** True for a name a module can have: a letter, then letters, digits or underscores. */
@@ -54,22 +54,71 @@ function questhall_completed($acctid = false): int {
 	return max(0, questhall_pref_int('completed', $acctid));
 }
 
-/**
- * The module name of the quest the player is on, or "" when there is none. A quest whose module is switched off does
- * not count, so a quest that is taken away never keeps a player from starting another; the player picks it up again if
- * the module comes back.
- */
-function questhall_in_progress($acctid = false): string {
-	if (!is_module_active('questhall')) return '';
-	$quest = (string)get_module_pref('quest', 'questhall', $acctid);
-	if (!questhall_valid_name($quest) || !is_module_active($quest)) return '';
-	return $quest;
+/** The most quests a player may be on at once: the hall's maxquests setting, 1 to 10 (1 when it is missing). */
+function questhall_max_quests(): int {
+	return max(1, min(10, (int)get_module_setting('maxquests', 'questhall')));
 }
 
-/** The title the player's quest in progress was started with, or "". */
-function questhall_title($acctid = false): string {
-	if (questhall_in_progress($acctid) === '') return '';
-	return (string)get_module_pref('title', 'questhall', $acctid);
+/**
+ * Every quest the player is on, switched-off quest modules included, as array(module => title), in the order they were
+ * started. They are kept in the preference quests (JSON). A player from before 1.2.0 has the single preferences quest
+ * and title instead; they are read here as one more quest, so nobody loses a quest in progress, and the next change
+ * (start, complete, fail) stores them in quests and clears the old two.
+ */
+function questhall_quests_raw($acctid = false): array {
+	$list = array();
+	$stored = json_decode((string)get_module_pref('quests', 'questhall', $acctid), true);
+	if (is_array($stored)) {
+		foreach ($stored as $quest => $title) {
+			if (!is_string($quest) || !questhall_valid_name($quest) || !is_string($title)) continue;
+			$list[$quest] = mb_substr($title, 0, 100);
+		}
+	}
+	$old = (string)get_module_pref('quest', 'questhall', $acctid);
+	if (questhall_valid_name($old) && !isset($list[$old])) $list[$old] = mb_substr((string)get_module_pref('title', 'questhall', $acctid), 0, 100);
+	return $list;
+}
+
+/**
+ * The quests the player is on as array(module => title), in the order they were started. A quest whose module is
+ * switched off is left out and does not count against the limit, so a quest that is taken away never keeps a player
+ * from starting another; the player picks it up again if the module comes back. An empty list when the hall is off.
+ */
+function questhall_quests($acctid = false): array {
+	if (!is_module_active('questhall')) return array();
+	$list = array();
+	foreach (questhall_quests_raw($acctid) as $quest => $title) {
+		if (is_module_active($quest)) $list[$quest] = $title;
+	}
+	return $list;
+}
+
+/** True when the player is on this quest. */
+function questhall_on_quest($quest, $acctid = false): bool {
+	return questhall_valid_name($quest) && isset(questhall_quests($acctid)[$quest]);
+}
+
+/**
+ * The module name of the first quest the player is on, or "" when there is none. It exists for callers from before 1.2.0,
+ * when a player was on one quest at most; use questhall_on_quest() or questhall_quests() in new code.
+ */
+function questhall_in_progress($acctid = false): string {
+	foreach (questhall_quests($acctid) as $quest => $title) return $quest;
+	return '';
+}
+
+/** The title of the quest $quest, or of the first quest the player is on when $quest is left out; "" when there is none. */
+function questhall_title($acctid = false, $quest = ''): string {
+	$list = questhall_quests($acctid);
+	if ($quest === '' || $quest === null) return (string)(reset($list) ?: '');
+	return (string)($list[$quest] ?? '');
+}
+
+/** Stores the list of quests (module => title) and clears the preferences of before 1.2.0. */
+function questhall_store_quests(array $list): void {
+	set_module_pref('quests', json_encode($list === array() ? new stdClass() : $list, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'questhall');
+	set_module_pref('quest', '', 'questhall');
+	set_module_pref('title', '', 'questhall');
 }
 
 /**
@@ -80,18 +129,48 @@ function questhall_step($quest, $acctid = false): int {
 	return (int)get_module_pref('queststep', $quest, $acctid);
 }
 
+/** The preference finished (JSON, module => unix time the player last completed it), as an array. */
+function questhall_finished_times($acctid = false): array {
+	$list = array();
+	$stored = json_decode((string)get_module_pref('finished', 'questhall', $acctid), true);
+	if (is_array($stored)) {
+		foreach ($stored as $quest => $time) {
+			if (is_string($quest) && questhall_valid_name($quest) && is_numeric($time) && (int)$time > 0) $list[$quest] = (int)$time;
+		}
+	}
+	return $list;
+}
+
 /**
- * Whether the player may start this quest now. The player is on no quest, has not finished this one, and meets the
- * quest module's own optional settings: req_min_lev, req_max_lev, req_min_dk, req_max_dk (0 or missing is no limit)
- * and req_quest, the name of a quest that must be finished first. A superuser may always start a quest that has
- * req_superuser switched on, to test it; being on another quest still stops even a superuser.
+ * The unix time the player last completed the quest, or 0 when it is not known: a player who finished the quest before
+ * 1.2.0 has no time stored, and is treated as having finished it long ago.
+ */
+function questhall_finished_at($quest, $acctid = false): int {
+	if (!questhall_valid_name($quest)) return 0;
+	return questhall_finished_times($acctid)[$quest] ?? 0;
+}
+
+/**
+ * Whether the player may start this quest now. The player is not on it already, is on fewer quests than the hall's
+ * maxquests setting allows (1 by default), and meets the quest module's own optional settings. A finished quest is
+ * closed for good unless its module has repeatable switched on, and then it opens again once repeat_days real days (0
+ * is no wait) have passed since the player finished it; a failed quest may be tried again at once. The other settings
+ * are req_min_lev, req_max_lev, req_min_dk, req_max_dk (0 or missing is no limit) and req_quest, the name of a quest
+ * that must be finished first. A superuser may skip those three limits for a quest that has req_superuser switched on,
+ * to test it; the limit of quests and the finished or waiting rule stop even a superuser.
  */
 function questhall_can_start($quest): bool {
 	global $session;
 	if (!questhall_valid_name($quest) || !is_module_active('questhall')) return false;
-	if (questhall_in_progress() !== '') return false;
+	$on = questhall_quests();
+	if (isset($on[$quest]) || count($on) >= questhall_max_quests()) return false;
+	if (questhall_step($quest) === -1) {
+		if (!questhall_quest_flag($quest, 'repeatable')) return false;
+		$wait = max(0, questhall_quest_int($quest, 'repeat_days')) * 86400;
+		$at = questhall_finished_at($quest);
+		if ($wait > 0 && $at > 0 && time() - $at < $wait) return false;
+	}
 	if ((int)$session['user']['superuser'] > 0 && questhall_quest_flag($quest, 'req_superuser')) return true;
-	if (questhall_step($quest) === -1) return false;
 	$level = (int)$session['user']['level'];
 	$kills = (int)$session['user']['dragonkills'];
 	$min = questhall_quest_int($quest, 'req_min_lev');
@@ -108,15 +187,38 @@ function questhall_can_start($quest): bool {
 }
 
 /**
- * Writes one line of a quest log and keeps only the newest 50. The player is the one of this request, or the account
- * $acctid. A line of the quest QUESTHALL_POINTS_EVENT records quest points: the step is the change, the title the reason.
+ * One line of text for the quest log or the hall: control characters become spaces, the text is trimmed and cut to
+ * $length characters. Returns "" for anything that is not a string or is empty afterwards.
  */
-function questhall_log_event(string $quest, int $step, string $title, ?int $acctid = null): void {
+function questhall_clean_text($text, int $length): string {
+	if (!is_string($text)) return '';
+	$text = preg_replace('/[\x00-\x1F\x7F]+/u', ' ', $text);
+	if (!is_string($text)) return '';
+	return trim(mb_substr(trim($text), 0, max(0, $length)));
+}
+
+/**
+ * Writes one line of a quest log and keeps only the newest 50. The player is the one of this request, or the account
+ * $acctid.
+ * $event is the text the log shows for the line instead of its default ("Reached step 3", ...): cleaned and cut to 100
+ * characters, and "" for the default. A table from before 1.2.0 has no column for it until the module is upgraded; the
+ * line is then written without it.
+ */
+function questhall_log_event(string $quest, int $step, string $title, ?int $acctid = null, string $event = ''): void {
 	global $session;
 	if ($acctid === null) $acctid = (int)$session['user']['acctid'];
 	$table = db_prefix('questhall_log');
-	db_query('INSERT INTO ' . $table . ' (acctid,quest,title,step,happened) VALUES (?,?,?,?,?)', true,
-		array($acctid, $quest, mb_substr($title, 0, 100), $step, date('Y-m-d H:i:s')));
+	$title = mb_substr($title, 0, 100);
+	$event = questhall_clean_text($event, 100);
+	$written = false;
+	if ($event !== '') {
+		$written = db_query('INSERT INTO ' . $table . ' (acctid,quest,title,step,`event`,happened) VALUES (?,?,?,?,?,?)', false,
+			array($acctid, $quest, $title, $step, $event, date('Y-m-d H:i:s'))) !== false;
+	}
+	if (!$written) {
+		db_query('INSERT INTO ' . $table . ' (acctid,quest,title,step,happened) VALUES (?,?,?,?,?)', true,
+			array($acctid, $quest, $title, $step, date('Y-m-d H:i:s')));
+	}
 	$old = db_query('SELECT id FROM ' . $table . ' WHERE acctid=? ORDER BY id DESC LIMIT 1 OFFSET 50', true, array($acctid));
 	if (is_array($old) && count($old) > 0) {
 		db_query('DELETE FROM ' . $table . ' WHERE acctid=? AND id<=?', true, array($acctid, (int)$old[0]['id']));
@@ -124,7 +226,7 @@ function questhall_log_event(string $quest, int $step, string $title, ?int $acct
 }
 
 /**
- * Starts a quest at step 1 and stores its title. Returns false, and changes nothing, when the player may not start it
+ * Starts a quest at step 1 (also again after finishing it, for a repeatable quest) and stores its title. Returns false, and changes nothing, when the player may not start it
  * (questhall_can_start() is checked here too).
  */
 function questhall_start($quest, $title): bool {
@@ -132,8 +234,9 @@ function questhall_start($quest, $title): bool {
 	$title = trim((string)$title);
 	if ($title === '') $title = (string)$quest;
 	$title = mb_substr($title, 0, 100);
-	set_module_pref('quest', $quest, 'questhall');
-	set_module_pref('title', $title, 'questhall');
+	$list = questhall_quests_raw();
+	$list[$quest] = $title;
+	questhall_store_quests($list);
 	set_module_pref('queststep', 1, $quest);
 	questhall_log_event($quest, 1, $title);
 	return true;
@@ -141,34 +244,40 @@ function questhall_start($quest, $title): bool {
 
 /**
  * Moves the quest on to the next step, or to the given step (1 to 999). Returns the new step, or false when the player
- * is not on this quest.
+ * is not on this quest. $event is optional (1.2.0): the text the quest log shows for this step instead of "Reached step
+ * N", for example "Found the bean". It is cleaned like other log text and cut to 100 characters; empty means the default.
  */
-function questhall_advance($quest, $step = null) {
-	if (!questhall_valid_name($quest) || questhall_in_progress() !== $quest) return false;
+function questhall_advance($quest, $step = null, $event = '') {
+	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
 	$new = $step === null ? questhall_step($quest) + 1 : (int)$step;
 	if ($new < 1 || $new > 999) return false;
 	set_module_pref('queststep', $new, $quest);
-	questhall_log_event($quest, $new, questhall_title());
+	questhall_log_event($quest, $new, questhall_title(false, $quest), null, questhall_clean_text($event, 100));
 	return $new;
 }
 
-/** Clears the quest in progress. */
-function questhall_clear_progress(): void {
-	set_module_pref('quest', '', 'questhall');
-	set_module_pref('title', '', 'questhall');
+/** Takes the quest $quest out of the quests in progress, or all of them when $quest is left out. */
+function questhall_clear_progress($quest = ''): void {
+	$list = questhall_quests_raw();
+	if ($quest === '' || $quest === null) $list = array();
+	else unset($list[$quest]);
+	questhall_store_quests($list);
 }
 
 /**
- * Finishes the quest: step -1, one more quest completed, the quest in progress cleared, the rewards given when asked
- * and, with the hall's shownews setting on, a news line. Returns false when the player is not on this quest, so a
+ * Finishes the quest: step -1 and the time of the finish stored, one more quest completed, the quest in progress
+ * cleared, the rewards given when asked and, with the hall's shownews setting on, a news line. Returns false when the player is not on this quest, so a
  * reloaded page never pays twice.
  */
 function questhall_complete($quest, $reward = true): bool {
 	global $session;
-	if (!questhall_valid_name($quest) || questhall_in_progress() !== $quest) return false;
-	$title = questhall_title();
+	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
+	$title = questhall_title(false, $quest);
 	set_module_pref('queststep', -1, $quest);
-	questhall_clear_progress();
+	$finished = questhall_finished_times();
+	$finished[$quest] = time();
+	set_module_pref('finished', json_encode($finished, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'questhall');
+	questhall_clear_progress($quest);
 	set_module_pref('completed', questhall_completed() + 1, 'questhall');
 	questhall_log_event($quest, -1, $title);
 	if ($reward) questhall_reward($quest);
@@ -178,14 +287,35 @@ function questhall_complete($quest, $reward = true): bool {
 	return true;
 }
 
-/** Ends the quest as failed: step -2 and the quest in progress cleared. Returns false when the player is not on it. */
-function questhall_fail($quest): bool {
-	if (!questhall_valid_name($quest) || questhall_in_progress() !== $quest) return false;
-	$title = questhall_title();
+/**
+ * Ends the quest as failed: step -2 and the quest in progress cleared. Returns false when the player is not on it.
+ * $event is optional (1.2.0): the text the quest log shows instead of "Failed" (cleaned and cut like the text of
+ * questhall_advance()), "" for the default.
+ */
+function questhall_fail($quest, $event = ''): bool {
+	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
+	$title = questhall_title(false, $quest);
 	set_module_pref('queststep', -2, $quest);
-	questhall_clear_progress();
-	questhall_log_event($quest, -2, $title);
+	questhall_clear_progress($quest);
+	questhall_log_event($quest, -2, $title, null, questhall_clean_text($event, 100));
 	return true;
+}
+
+/** Whether the hall lets a player abandon a quest: the hall's allowabandon setting (on by default). */
+function questhall_abandon_allowed(): bool {
+	return questhall_quest_flag('questhall', 'allowabandon');
+}
+
+/**
+ * Drops a quest the player is on (1.2.0). The hook questhall-abandon is fired first, for that quest's module only, so
+ * the quest can clear its own data; then the quest ends as with questhall_fail() (no rewards, the slot is free, the
+ * step is -2 so the quest may be started again at once), and the quest log says "Abandoned". Returns false when the
+ * player is not on the quest. It does not check the allowabandon setting: the hall's page does.
+ */
+function questhall_abandon($quest): bool {
+	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
+	modulehook("questhall-abandon", array('quest' => $quest), false, $quest);
+	return questhall_fail($quest, translate_inline("Abandoned"));
 }
 
 /** A reward amount as a whole number between 0 and $cap. */
@@ -289,7 +419,6 @@ function questhall_change_points(int $sign, $amount, $reason, $acctid) {
 					set_module_pref('earned', $now['earned'], 'questhall', $self ? false : $target);
 				}
 				$available = max(0, $now['earned'] - $now['spent']);
-				questhall_log_event(QUESTHALL_POINTS_EVENT, $sign * $amount, $reason, $target);
 				debuglog(sprintf('%s %d quest points through the module %s: %s', $sign < 0 ? 'spent' : 'received', $amount, $caller, $reason), false, $target);
 				// Drop the copy kept for this request: it may hold older numbers than the ones just written.
 				unset($module_prefs[$target]['questhall']);
@@ -308,7 +437,7 @@ function questhall_change_points(int $sign, $amount, $reason, $acctid) {
 /**
  * Takes quest points from the player of this request, or from the account $acctid. $amount must be a whole number of
  * 1 to QUESTHALL_MAX_POINTS (an int: a float, a string, 0, a negative or a bool is refused). $reason is a short text
- * for the debuglog and the quest log (trimmed, 100 characters at most, not empty). The points are taken only when the
+ * for the debuglog (trimmed, 100 characters at most, not empty). The points are taken only when the
  * player has that many available (earned minus spent), so they never go below 0. Returns true when they were taken,
  * false when nothing was changed. The debuglog line names the calling module. The hook questhall-points follows.
  */
