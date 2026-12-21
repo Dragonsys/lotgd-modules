@@ -11,36 +11,42 @@ Download: <https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/lostbe
 ## What it does
 A short beginner quest on the [Quest Hall](../questhall/README.md). A worried bean farmer has lost the last bean of his seed, a big speckled one he meant to plant for next year's crop. The player finds it and brings it back.
 
-1. **The offer (village event).** The farmer stops the player. "Offer to help" starts the quest; "Walk on" changes nothing, and the event can come again later. The event only comes to a player who may start the quest (see "Limits") and only in the quest's village.
-2. **The pedlar (village).** While the quest is at step 1, the village has a "Look for the pedlar" link under "Quests". The pedlar never took the bean, but a squirrel raided the sacks by his cart and ran off toward the forest.
-3. **The hoard (forest event).** Only at step 2. The player finds a squirrel's hoard in a hollow log, with the speckled bean among the acorns. "Take the bean" moves the quest on; "Leave it" changes nothing, and the event can come again. When the bean is taken, the squirrel may bite (the `bitechance` setting): up to 5 percent of the player's maximum hit points, and never the last hit point.
-4. **The return (village).** At step 3 the village has "Return the bean to the farmer". The farmer is delighted and the quest is completed, which gives the rewards below. A reloaded page pays nothing again.
+The quest is taken and played in the Quest Hall; it adds nothing to the village menu.
 
-Every page checks the step on the server again, so a link kept from an earlier page does nothing. The Quest Hall shows the text of the current step: 1, find the pedlar in the village; 2, search the forest for the squirrel's hoard; 3, bring the bean back to the farmer.
+1. **The offer (two ways in).** The farmer's request is on the Quest Hall's quest board, under "Quests on offer", with an Accept button: "The Lost Bean: A bean farmer has lost the last bean of his seed." The same farmer can also stop the player in the village (a village event): "Offer to help" starts the quest; "Walk on" changes nothing, and the event can come again later. Both ways in only come to a player who may start the quest (see "Limits") and only in the quest's village, and both show the same request and the same thanks.
+2. **The peddler (Quest Hall).** While the quest is at step 1, the Quest Hall shows the button "Look for the peddler" under the quest. The peddler never took the bean, but a squirrel raided the sacks by his cart and ran off toward the forest. The quest log says "Learned that a squirrel took the bean".
+3. **The hoard (forest event).** Only at step 2. The player finds a squirrel's hoard in a hollow log, with the speckled bean among the acorns. "Take the bean" moves the quest on (the quest log says "Found the bean"); "Leave it" changes nothing, and the event can come again. When the bean is taken, the squirrel may bite (the `bitechance` setting): up to 5 percent of the player's maximum hit points, and never the last hit point.
+4. **The return (Quest Hall).** At step 3 the Quest Hall shows the button "Return the bean to the farmer". The farmer is delighted and the quest is completed, which gives the rewards below. A reloaded page pays nothing again.
+
+Every page checks the step on the server again, so a button kept from an earlier page does nothing. The Quest Hall shows the text of the current step: 1, ask the peddler: in the Quest Hall, use "Look for the peddler"; 2, search the forest for the squirrel's hoard; 3, bring the bean back to the farmer: in the Quest Hall, use "Return the bean to the farmer". The buttons work only while the player is in the quest's village (the `village` setting).
 
 The default rewards are 100 experience plus 25 for each level, 100 gold plus 50 for each level, 1 gem and 3 quest points. They are settings, so an administrator can change them.
 
 ## Installing on Resurrection
-1. Install and activate [Quest Hall](../questhall/README.md) 1.1.0 first.
+Needs Resurrection Enhanced 1.8.0 or later.
+
+1. Install and activate [Quest Hall](../questhall/README.md) 1.2.0 first.
 2. Copy `lostbean.php` into the game's `modules/` folder and the `assets/lostbean` folder into the game's `assets/` folder.
 3. Leave the file exactly as it is. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
-The banner picture is shown by the game's `scene` hook (Resurrection Enhanced 1.8.0 or later); older versions ignore it and show their usual scene.
+The banner picture is shown through the game's `scene` hook.
 
 ## Settings
 | Setting | Description | Type | Default |
 |---|---|---|---|
-| village | Village where the farmer and the pedlar are (empty for any village) | text | empty |
-| startchance | Chance of the village event that offers the quest, in percent | 0 to 100 | 25 |
-| findchance | Chance of the forest event that finds the bean, in percent | 0 to 100 | 40 |
+| village | Village where the farmer and the peddler are (empty for any village) | text | empty |
+| startchance | Share, in percent, of the village's events that is the farmer, while the quest can be offered to the player | 0 to 100 | 25 |
+| findchance | Share, in percent, of the forest's events that is the squirrel's hoard, while the player is at step 2 | 0 to 100 | 50 |
 | bitechance | Chance that the squirrel bites when the bean is taken, in percent | 0 to 100 | 20 |
 | req_min_lev | Minimum level | int | 1 |
 | req_max_lev | Maximum level (0 for none) | int | 3 |
 | req_min_dk | Minimum dragon kills | int | 0 |
 | req_max_dk | Maximum dragon kills (0 for none) | int | 0 |
 | req_quest | Quest that must be finished first (module name) | text | empty |
-| req_superuser | Superusers may always start it, to test it | bool | on |
+| req_superuser | Superusers may skip the level, dragon kill and quest limits, to test it (never the finished or waiting rule) | bool | on |
+| repeatable | The quest can be done again after it is completed. Off: it is never offered again once completed | bool | off |
+| repeat_days | Real days after completing before it is offered again; used only when repeatable is on (0 is no wait) | int | 7 |
 | reward_exp | Experience | int | 100 |
 | reward_explevel | More experience for each level | int | 25 |
 | reward_gold | Gold | int | 100 |
@@ -48,7 +54,7 @@ The banner picture is shown by the game's `scene` hook (Resurrection Enhanced 1.
 | reward_gems | Gems | int | 1 |
 | reward_quest | Quest points | int | 3 |
 
-The two event chances work as for the game's other events: the game first decides, with its own village and forest event settings, whether a special event happens at all; then this event is chosen with the chance given here (in percent), sharing the draw with the other events at that place. An event that cannot happen for a player now, because of the step or the village, has the chance 0.
+The two percentages are a share of the events, not a weight against them. The game first decides, with its own village and forest event settings, whether a special event happens at all. If one does, then while the quest's conditions hold the farmer (or the hoard) is that event in `startchance` (or `findchance`) percent of the cases, and the other events at that place share the rest in the proportions they had. At 50, half of the forest's events are the hoard for a player at step 2, however many other forest events there are; the player still has to meet a forest event first, so the game's own forest event chance applies on top. At 100 the quest's event is the only event; at 0 it never comes and the other events share the draw as if it were not there. When the conditions do not hold (the player is on no matching step, cannot start the quest, or is in another village), the quest's event is never drawn and the other events are unchanged.
 
 ## Preferences
 Kept by the module (administrators can see them on the Accounts page).
@@ -58,8 +64,8 @@ Kept by the module (administrators can see them on the Accounts page).
 | queststep | Step of the quest, kept by the Quest Hall (view only) |
 
 ## Limits
-- The Quest Hall decides who may start the quest: a player on no other quest, who has not finished this one, within the level and dragon kill limits above, and who has finished the quest named in `req_quest` (if any). By default that is levels 1 to 3, with no limit on dragon kills (a limit of 0 means none). A superuser may start it at any time while `req_superuser` is on, to test it.
-- A player is on one quest at a time. A player who has finished the quest cannot start it again.
+- The Quest Hall decides who may start the quest: a player who is on fewer quests than the hall's `maxquests` setting allows (1 by default), who is not on it and has not finished it (unless `repeatable` is on and `repeat_days` days have passed since), within the level and dragon kill limits above, and who has finished the quest named in `req_quest` (if any). By default that is levels 1 to 3, with no limit on dragon kills (a limit of 0 means none). A superuser may skip the level, dragon kill and `req_quest` limits while `req_superuser` is on, to test it, but never the finished or waiting rule.
+- Once completed, the quest is not offered again unless `repeatable` is switched on; then it is offered again after `repeat_days` real days (7 by default, 0 for no wait), restarts at step 1 and pays its rewards each time. How many quests a player may be on at once is the Quest Hall's `maxquests` setting (1 by default).
 - The module does nothing at a dragon kill: the game and the Quest Hall keep the player's progress.
 
 ## Credits

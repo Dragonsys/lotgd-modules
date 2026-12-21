@@ -45,7 +45,9 @@ OUTPUT = ROOT / 'compatible-modules.json'
 FORMAT = 1
 MIN_GAME = '1.5.0'
 # Modules that need a newer game than MIN_GAME, by module name.
-MIN_GAME_BY_MODULE = {}
+# The Lost Bean needs Resurrection Enhanced 1.8.0 (through Quest Hall 1.2.0); '1.8.0-dev' so the 1.8.0
+# development game can install it too (SemVer: 1.8.0-dev is below 1.8.0, and every 1.8.0+ release is above it).
+MIN_GAME_BY_MODULE = {'lostbean': '1.8.0-dev'}
 ROW = re.compile(r'^\| ❌ \| [^|]* \| (✅|✨) \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
 # The folder that holds a module's files, by the icon in the row's Conversion column.
 FOLDERS = {'✅': 'converted', '✨': 'enhanced'}
