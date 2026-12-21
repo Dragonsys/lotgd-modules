@@ -7,6 +7,9 @@
 ## Summary
 Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. The price difference between the two mounts is settled in gold and gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Mount Swap](mountswap.md) (`mountswap`), replaces it: a new module for Resurrection Enhanced with the same idea, in [enhanced/mountswap/](../../enhanced/mountswap/README.md).
+
 ## What it does
 - Event in the forest and on travel routes (weight 100 each). It only proceeds if the player has a mount, at least one mount is flagged as tradeable (`ist` mount pref, active, and – if `dkbase` – within the player's DK requirement), and a 1–100 roll is below `ch` (default 50). Otherwise a short "nothing here" text.
 - **Trade**: a random tradeable mount is picked; if it differs from yours you get it and your old one leaves. The gold/gem cost difference × `mult` (default 0.66) is paid to you if your old mount was more expensive, otherwise taken from you (down to 0 if you cannot pay; you keep the new mount anyway). If the pick is your own mount, it was "a magician's trick" and nothing changes.

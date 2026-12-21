@@ -3,16 +3,16 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (413)
-- ✨ **New or Rewritten** (3)
+- ✅ **Converted** (412)
+- ✨ **New or Rewritten** (4)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (759)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (597)
+- ❌ **Not Planned** (598)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean and Cartographer), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer and The Mount Swap), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -880,7 +880,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Elessas Waterfall](modules/elessasfall.md) (`elessasfall`) | A gender-sensitive forest special where the player comes across an elven maiden bathing at a waterfall and can watch, talk to her (male characters) or provoke her (female characters). |
 | ❌ | 🟢 | ✅ | [Ent Grove](modules/entwoods.md) (`entwoods`) | Forest special modelled on Sneakabout's Troll Bridge: the player finds a "No Trespassing" stone in an ancient grove and may cross, meeting a hostile Ent who can be talked down, tricked, fled from or fought. |
 | ❌ | 🟡 | ❌ | [Ero Sennin - The Perverted Hermit](modules/erosennin.md) (`erosennin`) | A Naruto-themed forest special: the player finds an old hermit (Jiraiya/"Ero-Sennin") peeping into a bath house and can join him, scold him (and fight his summoned frogs), or walk away. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters (Jiraiya and his toad summons). |
-| ❌ | 🟡 | ✅ | [Exhausted Traveller](modules/extrav.md) (`extrav`) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. |
+| ❌ | 🟡 | ❌ | [Exhausted Traveller](modules/extrav.md) (`extrav`) | Forest and travel special: a traveller offers to swap his blanket-covered mount for yours, sight unseen. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [The Mount Swap](modules/mountswap.md) (`mountswap`), a new module with the same idea: a stranger offers to swap a blanket-covered mount for the player's own, with the mounts he may offer chosen in the Mount Editor. |
+| ❌ | — | ✨ | [The Mount Swap](modules/mountswap.md) (`mountswap`) | A new forest and travel special that takes its idea from the Exhausted Traveller above: a weary stranger leading a mount hidden under a blanket offers to swap it for the player's own, sight unseen, with no gold or gems changing hands. The mounts he may offer are the ones the staff flag in the Mount Editor. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai](modules/fallensam.md) (`fallensam`) | Tiny forest special: the player finds a dead samurai and takes the gold in his pouch. |
 | ❌ | 🟢 | ✅ | [Fallen Samurai II](modules/fallensam2.md) (`fallensam2`) | Variant of Fallen Samurai where the player also reads the samurai's journal. |
 | ❌ | 🟡 | ✅ | [Ferryman](modules/ferryman.md) (`ferryman`) | Forest special where a hooded ferryman offers to take the player across a river. |
