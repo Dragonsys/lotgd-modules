@@ -96,6 +96,10 @@ These are third-party modules written for PHP 5-era servers. Apart from the copi
 - Many modules stop with errors on PHP 7 or 8. Each module's page lists its PHP problems under Notes.
 - Install only the modules you need, not the whole `classic-lotgd/` folder.
 
+## Contributing
+
+Want to add or update a module? Read [CONTRIBUTING.md](CONTRIBUTING.md) first: each folder has its own rules, and a module for `converted/` or `enhanced/` must say what it was tested with.
+
 ## License
 
 Legend of the Green Dragon is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 2.0. The original modules in `classic-lotgd/` and `improbable-island/` are shared on the same terms, keeping their authors' credits and any license they name. The conversions in [converted/](converted/README.md), the new modules in [enhanced/](enhanced/README.md) and the documentation are released under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. See [LICENSE](LICENSE), which also says how an author can ask for a module to be removed.
