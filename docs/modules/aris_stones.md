@@ -7,6 +7,9 @@
 ## Summary
 Twenty unique magic stones found at a forest/travel spring, each owned by one player at a time and giving a bonus every new day (one is cursed). A rewrite of the older `stones` module, which it converts and uninstalls.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Rune Stones](runestones.md) (`runestones`), replaces it: a new module for Resurrection Enhanced with the same idea, in [enhanced/runestones/](../../enhanced/runestones/README.md).
+
 ## What it does
 - **Event** (forest chance `forestodds`, default 75; travel `travelodds`, default 35):
   - Player without a stone: **Push the Button** picks a random stone 1–20.
