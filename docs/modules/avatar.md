@@ -6,6 +6,9 @@
 ## Summary
 Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. Ships with three image sets.
 
+## Resurrection compatibility
+**Not planned for conversion.** Player avatar pictures are not planned; this one sells portraits from three bundled image sets for donator points.
+
 ## What it does
 - **Lodge:** shows "Bio Avatar Picture (cost points)" before purchase, or "Change Avatar Picture (changecost points)" after, plus "View Bio Avatar Gallery". The lodge points list gets a description line.
 - **Purchase/change page:** shows the player's own race and gender image from every set side by side (three per row) with radio buttons. If the player has enough unspent donator points, a Purchase/Change button appears; choosing a set deducts the points and saves the set.

@@ -6,9 +6,9 @@
 - ✅ **Converted** (413)
 - ✨ **New or Rewritten** (3)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (763)
+- ➖ **Not Started** (759)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (593)
+- ❌ **Not Planned** (597)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -456,7 +456,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Avatars in PvP](modules/pvpavatars.md) (`pvpavatars`) | Shows the defender's validated avatar picture at the top of the PvP fight page. |
+| ❌ | 🔴 | ❌ | [Avatars in PvP](modules/pvpavatars.md) (`pvpavatars`) | Shows the defender's validated avatar picture at the top of the PvP fight page. **Not planned:** It needs `avatar`, which is not planned. |
 | ❌ | 🟢 | ✅ | [Clan Admin Functions](modules/clanadmin.md) (`clanadmin`) | Lets clan leaders close their clan to new applications, and blocks applications to closed clans. |
 | ❌ | 🔴 | ➖ | [Clan Approval](modules/clanadminapproval.md) (`clanadminapproval`) | Requires staff approval before a newly founded clan can use its clan hall. |
 | ❌ | 🔴 | ➖ | [Clan Automatic DK Rewards](modules/clandkrewards.md) (`clandkrewards`) | Pays clan members a reward of gold and/or gems from the clan vault (clanvault module) after each dragon kill, with an optional extra bonus for fast DKs. |
@@ -1140,7 +1140,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Alternate Currencies](modules/altcurrency.md) (`altcurrency`) | Adds admin-defined extra currencies (for example "Salt") that players find in the forest and in battle, trade at the bank, and that other modules can price items in. |
 | ❌ | 🔴 | ❌ | [Alternate Titles](modules/atitles.md) (`atitles`) | Lets admins define dragon-kill titles (and in theory shop weapons and armour) that depend on the player's alignment and race. **Not planned:** The weapon part does not work and the armor part ignores its conditions. |
 | ❌ | 🟡 | ✅ | [AutoResurrection](modules/autoresurrection.md) (`autoresurrection`) | Marks dead characters as alive again after a number of real-time days, even if the player has not logged in, so they come back as PvP targets. |
-| ❌ | 🔴 | ➖ | [Avatars](modules/avatars.md) (`avatars`) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. |
+| ❌ | 🔴 | ❌ | [Avatars](modules/avatars.md) (`avatars`) | Lets players show an avatar picture in their bio, either by entering an image URL in preferences or by uploading a GIF/JPG/PNG to the server, with optional admin approval. **Not planned:** It has serious security holes in its uploads and image URLs, and player avatar pictures are not planned. |
 | ❌ | 🔴 | ❌ | [Background Music](modules/background_music.md) (`background_music`) | Plays a looping music file on the login (home) page via an HTML `<embed>` tag. **Not planned:** It plays music automatically on the login page. |
 | ❌ | 🟡 | ❌ | [Battlepics](modules/battlepics.md) (`battlepics`) | Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. **Not planned:** The bundled set has only about 45 old, low-resolution creature pictures, so most fights would show a default picture. |
 | ❌ | 🟢 | ✅ | [Bio: Last On](modules/bio_laston.md) (`bio_laston`) | Adds a "Last On" line to player bios showing when that player was last online, as a relative date (e.g. |
@@ -1188,7 +1188,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Lays](modules/lays.md) (`lays`) | In the spirit of LoRD, counts how many times each player has "got laid" with their lover. **Not planned:** A joke counter. |
 | ❌ | 🔴 | ➖ | [Liver Cirrhosis](modules/cirrhosis.md) (`cirrhosis`) | A long-term consequence for heavy drinking at the inn (drinks module): accumulated drunkenness can give the player cirrhosis, which slowly eats max hitpoints until a donor liver is found or bought from a shady dealer in the forest. |
 | ❌ | 🔴 | ❌ | [LoGD Store](modules/store.md) (`store`) | lotgd.net's old merchandise page: a "LoGD Merchandise" link that shows a table of CafePress T-shirts, mugs and similar items. The hardcoded items are lotgd.net's own old CafePress links, so it has little use on another server. **Not planned:** It has old lotgd.net merchandise links. |
-| ❌ | 🔴 | ➖ | [LotGD Forum](modules/forum.md) (`forum`) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. |
+| ❌ | 🔴 | ❌ | [LotGD Forum](modules/forum.md) (`forum`) | A message-board forum inside the game: category parents containing forums, threads with replies, signatures, tag-lines, post counts and optional avatars, with admin tools for creating, locking, moving, deleting and pruning. **Not planned:** An unfinished in-game message board, and its post form is not otherwise restricted. |
 | ❌ | 🔴 | ❌ | [Magic Mirror](modules/magicmirror.md) (`magicmirror`) | A small AJAX "chat room" that opens in a popup window from the character stats panel. **Not planned:** The core chat areas already cover it. |
 | ❌ | 🟡 | ✅ | [Map](modules/mapmodule.md) (`mapmodule`) | Shows an admin-supplied map image of the game world on its own page, linked from the village and the login page. |
 | ❌ | 🔴 | ❌ | [Market Place](modules/marketplace.md) (`marketplace`) | A German-language cross-server chat area ("Marktplatz von Renais"): several chat rooms whose comments are stored on a central remote server shared by multiple LotGD games. **Not planned:** Its chat rooms are on a remote server that no longer exists. |
@@ -1576,7 +1576,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟡 | ✅ | [Amulet of Fingol](modules/fingol.md) (`fingol`) | A Hunter's Lodge item: an amulet bought with donation points that, for a few game days, gives extra forest fights and a small attack/defence buff each morning. |
 | ❌ | 🟡 | ❌ | [Amulet of Ru](modules/amuletru.md) (`amuletru`) | A Hunter's Lodge item bought with donation points. **Not planned:** A renamed rework of `fingol`, the original Lodge amulet. |
-| ❌ | 🔴 | ➖ | [Bio Avatars](modules/avatar.md) (`avatar`) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. |
+| ❌ | 🔴 | ❌ | [Bio Avatars](modules/avatar.md) (`avatar`) | Hunter's Lodge purchase that lets players pay donator points for a race/gender portrait shown at the top of their bio page. **Not planned:** Player avatar pictures are not planned; this one sells portraits from three bundled image sets for donator points. |
 | ❌ | 🔴 | ➖ | [Buy a blog](modules/buyablog.md) (`buyablog`) | Lets players buy blogging permission for the MightyE Blogs module with donator points in the Hunter's Lodge, and set a blog signature. |
 | ❌ | 🟡 | ❌ | [Buy Attack](modules/buyattack.md) (`buyattack`) | Sells +1 attack for donation points in the Hunter's Lodge, meant to be limited to five per dragon kill. The author's own header comment calls it unbalancing and advises against installing it. **Not planned:** The author warns it is unbalancing, and the bonus is lost at the next dragon kill. |
 | ❌ | 🔴 | ➖ | [Buy non-expiration account](modules/lodgenonexpiration.md) (`lodgenonexpiration`) | A Hunter's Lodge purchase that makes the player's account never expire, by setting the core "never expire" superuser flag. Also shows an "Eternal Ninja" label on the MoTD link. |
