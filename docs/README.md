@@ -4,15 +4,15 @@
 
 - 📦 **Resurrection Enhanced** (26)
 - ✅ **Converted** (344)
-- ✨ **New or Rewritten** (6)
+- ✨ **New or Rewritten** (7)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (730)
+- ➖ **Not Started** (728)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (695)
+- ❌ **Not Planned** (697)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts and The Wishing Fountain), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain and The Twin Rats), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -934,7 +934,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ❌ | [Jail Tease](modules/jailinator.md) (`jailinator`) | A joke forest event: a retired sheriff offers to jail any player for a day, but if the player names someone, the sheriff only reports the attempt in the news and the player loses alignment. **Not planned:** Needs the `jail` system, which is not converted. |
 | ❌ | 🔴 | ➖ | [Jewelry Monster](modules/jewelmonster.md) (`jewelmonster`) | A forest special fight against a Gorgon-like monster that is weaker the more jewelry (from `jeweler`) the player wears. |
 | ❌ | 🔴 | ❌ | [Keeper of the Keys](modules/keykeeper.md) (`keykeeper`) | A forest event in castle ruins where the player can fight the Keeper of the Keys to win one of seven coloured key items, or explore a side room for small rewards or a curse. Needs the inventory module and key items set up. **Not planned:** Only matters with the Inventory system (`inventory`), which is not converted. |
-| ❌ | 🔴 | ➖ | [Lady Erwin - The White Rat](modules/ladyerwin.md) (`ladyerwin`) | A forest event in which the player meets a white rat, "Lady Erwin", and can pet, feed, kick or walk away from her. |
+| ❌ | 🔴 | ❌ | [Lady Erwin - The White Rat](modules/ladyerwin.md) (`ladyerwin`) | A forest event in which the player meets a white rat, "Lady Erwin", and can pet, feed, kick or walk away from her. **Not planned:** Replaced by the clean-room rewrite [The Twin Rats](modules/twinrats.md) (`twinrats`). |
 | ❌ | 🟢 | ✅ | [LadyLake](modules/ladylake.md) (`ladylake`) | A forest event at a sacred lake: the player can gaze at their reflection, which tells them their charm and may raise or lower it, or toss in a gold coin for a small random reward or penalty. |
 | ❌ | 🟢 | ❌ | [Leprechaun](modules/lep.md) (`lep`) | A one-page forest event: the player finds a leprechaun's unattended pot of gold and takes some. **Not planned:** A one-page forest event that only gives some gold. |
 | ❌ | 🟢 | ✅ | [Lightning Rod](modules/lightningrod.md) (`lightningrod`) | A harsh forest event: lightning strikes the player's weapon. |
@@ -955,7 +955,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Money Tree](modules/moneytree.md) (`moneytree`) | A forest event with a tree of "golden leaves": low-level players usually get some gold, higher-level players are more likely to be ambushed by slavers. **Incompatible:** Losing to the slavers leaves the player alive (1 hitpoint, gold and charm taken); Resurrection's forest fights always kill on a loss. |
 | ❌ | 🟢 | ✅ | [Morna, a Sandeman W'woman](modules/morna.md) (`morna`) | A forest encounter with a warrior woman grooming a "black unicorn". |
 | ❌ | 🔴 | ❌ | [Mount Feeder](modules/mount_feeder.md) (`mount_feeder`) | A creepy old man who sells "Mount Feed" inventory items, in the forest as a random event and in the stables. Feeding the item restores the mount's buff, usually. **Not planned:** Only matters with the Inventory system (`inventory`), which is not converted. |
-| ❌ | 🔴 | ➖ | [Mr. Black - The Black Rat](modules/mrblack.md) (`mrblack`) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. |
+| ❌ | 🔴 | ❌ | [Mr. Black - The Black Rat](modules/mrblack.md) (`mrblack`) | A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. **Not planned:** Replaced by the clean-room rewrite [The Twin Rats](modules/twinrats.md) (`twinrats`). |
+| ❌ | — | ✨ | [The Twin Rats](modules/twinrats.md) (`twinrats`) | A new forest special in two linked parts that takes its idea from the Lady Erwin and Mr. Black pair above: a small white rat can be petted, fed, kicked or left alone, and her twin, a great black rat, answers later with a blessing, a gift, a long look, or a hunt that ends in a fight or a curse. What the player did is remembered until the next dragon kill. |
 | ❌ | 🔴 | ❌ | [Mushroom Forest Event](modules/mushrooms.md) (`mushrooms`) | A rewrite of the Mushroom Strength event: the player finds a mushroom patch and may take a bite. **Not planned:** A rewrite of `mushstrength`, which is not planned. |
 | ❌ | 🟢 | ✅ | [mysteriousfighter](modules/mysteriousfighter.md) (`mysteriousfighter`) | A comic forest event parodying the 8-bit Theater web comic: a dim red-armoured fighter is looking for his lost friends. |
 | ❌ | 🟢 | ✅ | [Mystischer See (Mystic Lake)](modules/mysticsea.md) (`mysticsea`) | A German-language forest event: the player finds a mysterious lake and can swim, skip a stone, or look at the weeping willows, each with random rewards or penalties. |

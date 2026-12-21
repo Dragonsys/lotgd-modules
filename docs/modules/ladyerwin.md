@@ -7,6 +7,9 @@
 ## Summary
 A forest event in which the player meets a white rat, "Lady Erwin", and can pet, feed, kick or walk away from her. Petting and feeding give random small rewards or curses; kicking starts a hard fight with her protector.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Twin Rats](twinrats.md) (`twinrats`), replaces it together with its companion [mrblack](mrblack.md): a new module for Resurrection Enhanced with the same idea, in [enhanced/twinrats/](../../enhanced/twinrats/README.md).
+
 ## What it does
 Forest event with weight 100 and no daily limit. With the alignment module, evil players get a worse roll (+1 on a 1–10 scale) and good players a better one (-1).
 - **Pet**: 10% – invulnerability buff for `bufflast` rounds, full heal, +1..`maxhp` max HP, +5 alignment. 10% – 1..`maxgems` gems. 30% – full heal and a +20% attack/regeneration buff. 20% – nothing. 10% – -20% attack curse. 20% – -1 turn, 50% chance to lose a gem, and the -20% curse.
