@@ -545,7 +545,7 @@ function mapmaker_layout(array $places): array {
 	$signature = array(MAPMAKER_LAYOUT_VERSION, array());
 	foreach ($ids as $id) $signature[1][] = array($id, $places[$id]['capital'] ? 1 : 0, mb_strlen($places[$id]['name']));
 	$signature[] = $edges;
-	$hash = md5((string)json_encode($signature));
+	$hash = hash('sha256', (string)json_encode($signature));
 	$stored = json_decode((string)get_module_setting('layout', 'mapmaker'), true);
 	if (is_array($stored) && ($stored['hash'] ?? '') === $hash && is_array($stored['pos'] ?? null)) {
 		$pos = array();
