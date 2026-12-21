@@ -7,6 +7,9 @@
 ## Summary
 A Hall of Fame page listing the 20 "Aris' Stones" and which player currently owns each one. Only useful together with the Aris Stones forest module that creates and fills the `stones` table.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Rune Stones](runestones.md) (`runestones`), replaces it: a new module for Resurrection Enhanced with the same idea, in [enhanced/runestones/](../../enhanced/runestones/README.md).
+
 ## What it does
 - Adds an "Aris Stones" section with a "Stone Owners" link to the Hall of Fame.
 - The page shows a table of stones 1–20 (Poker's Stone, Love's Stone, ... Diamond's Stone). For each stone it looks up the owner in the `stones` table; unowned stones show as "Unknown" / "Available".

@@ -4,15 +4,15 @@
 
 - 📦 **Resurrection Enhanced** (26)
 - ✅ **Converted** (344)
-- ✨ **New or Rewritten** (7)
+- ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (728)
+- ➖ **Not Started** (726)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (697)
+- ❌ **Not Planned** (699)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain and The Twin Rats), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -831,8 +831,9 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Annoying Kid](modules/annoyingkid.md) (`annoyingkid`) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. **Not planned:** A one-screen event with one small effect and no real choice. |
 | ❌ | 🔴 | ➖ | [Anti-Acronymist Movement](modules/antiacronym.md) (`antiacronym`) | A humorous forest event: a mob of scholars is about to launch a chat-speak (or leet-speak) user into the sky on a giant firework. |
 | ❌ | 🔴 | ❌ | [Aris Stones](modules/stones.md) (`stones`) | A forest event at "Aris' Spring" where players can win one of 20 unique magic stones; each stone gives its owner a daily new-day effect (mostly good, one cursed). **Not planned:** An older version of `aris_stones`, MarcTheSlayer's rewrite of the same Magic Stones with settings, a Hall of Fame and bug fixes. |
-| ❌ | 🔴 | ➖ | [Aris Stones HoF](modules/stones_hof.md) (`stones_hof`) | A Hall of Fame page listing the 20 "Aris' Stones" and which player currently owns each one. |
-| ❌ | 🔴 | ➖ | [Aris' Stones](modules/aris_stones.md) (`aris_stones`) | Twenty unique magic stones found at a forest/travel spring, each owned by one player at a time and giving a bonus every new day (one is cursed). |
+| ❌ | 🔴 | ❌ | [Aris Stones HoF](modules/stones_hof.md) (`stones_hof`) | A Hall of Fame page listing the 20 "Aris' Stones" and which player currently owns each one. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [The Rune Stones](modules/runestones.md) (`runestones`), a new module with the same idea: twenty unique stones found at a spring, each held by one player at a time. |
+| ❌ | 🔴 | ❌ | [Aris' Stones](modules/aris_stones.md) (`aris_stones`) | Twenty unique magic stones found at a forest/travel spring, each owned by one player at a time and giving a bonus every new day (one is cursed). **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [The Rune Stones](modules/runestones.md) (`runestones`), a new module with the same idea: twenty unique stones found at a spring, each held by one player at a time. |
+| ❌ | — | ✨ | [The Rune Stones](modules/runestones.md) (`runestones`) | A new forest and travel special that takes its idea from Aris' Stones and its Hall of Fame add-on above: twenty unique rune stones lie in a spring, each held by one player at a time and giving its holder a small gift on every new day, two of them cursed, with a Hall of Fame page that lists the stones and their holders. |
 | ❌ | 🔴 | ➖ | [Assassins](modules/assassins.md) (`assassins`) | A forest event with a wandering ninja who will, for gold and gems, hunt down another player. Marked players are attacked by the ninja on their next encounter and receive the buyer's note. Contains a serious price-tampering and SQL injection problem. |
 | ❌ | 🔴 | ❌ | [Bankai](modules/bankai.md) (`bankai`) | A one-time flavour forest event: a Bleach-style swordsman shouts the player's name and "Ban Kai!", and the player wakes up thinking it was a dream. Almost no game effect. **Not planned:** A one-time shout with almost no effect. |
 | ❌ | 🟢 | ✅ | [Battered Shrine](modules/batteredshrine.md) (`batteredshrine`) | A forest event where a knight at a dragon-ravaged shrine asks for a gem; in return a squire archer accompanies the player for a number of combat rounds. |
