@@ -7,6 +7,9 @@
 ## Summary
 A companion event to Lady Erwin: a black rat in the forest who can bless, reward or curse the player, and who hunts down anyone who once kicked Lady Erwin. Kicking him starts a very hard fight.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Twin Rats](twinrats.md) (`twinrats`), replaces it together with its companion [ladyerwin](ladyerwin.md): a new module for Resurrection Enhanced with the same idea, in [enhanced/twinrats/](../../enhanced/twinrats/README.md).
+
 ## What it does
 Forest special event (chance 100).
 - **If the player kicked Lady Erwin before** (`kicked` pref of the ladyerwin module): Mr. Black attacks; the flag is cleared and the player must fight.
