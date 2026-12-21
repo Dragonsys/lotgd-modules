@@ -4,7 +4,7 @@
 
 - 📦 **Resurrection Enhanced** (26)
 - ✅ **Converted** (418)
-- ✨ **New or Rewritten** (2)
+- ✨ **New or Rewritten** (3)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (763)
 - 📋 **Planned** (0)
@@ -12,7 +12,7 @@
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall and The Lost Bean), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean and Cartographer), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -1663,7 +1663,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ❌ | [Cartographer](modules/cartographer.md) (`cartographer`) | An empty village shop that other map modules plug into. **Not planned:** No map module plugs into it, so it is not planned as a conversion. A clean-room rewrite that lets players draw maps of the game world is an idea for later. |
+| ❌ | 🟡 | ❌ | [Cartographer](modules/cartographer.md) (`cartographer`) | An empty village shop that other map modules plug into. **Not planned:** No map module plugs into it, so it is not planned as a conversion. Replaced by [Cartographer](modules/mapmaker.md) (`mapmaker`), a new module that lets players find villages and roads, see them on a map and buy and sell maps. |
+| ❌ | — | ✨ | [Cartographer](modules/mapmaker.md) (`mapmaker`) | A new module that takes its idea from the Cartographer above: players find the villages and roads of the game by going there, see them on a map drawn by the server, and buy and sell maps of places in a shop in every village. Needs the Villages module. |
 | ❌ | 🔴 | ❌ | [template Map](modules/templatemap.md) (`templatemap`) | A template for writing map add-ons for the Cartographer module, not a finished module. **Not planned:** A coding template for `cartographer` add-ons, which are not planned. |
 
 ## Market
