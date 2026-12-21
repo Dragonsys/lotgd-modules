@@ -1,5 +1,17 @@
 # Security and data-damage summary
 
+## Reporting a vulnerability
+
+Found a security problem in a module in `converted/` or `enhanced/`? Report it privately: open this repository's
+**Security** tab and choose **Report a vulnerability**. Please do not open a public issue or pull request for it until
+it is fixed.
+
+The archived originals in `classic-lotgd/` and `improbable-island/` are kept exactly as published and are never patched,
+so their problems are not reported that way. They are listed below and on each module's page; see
+[CONTRIBUTING.md](../CONTRIBUTING.md#rules-for-every-pull-request) for how to add a new one.
+
+## Known problems in the archived modules
+
 This page collects the most serious problems found while documenting the modules in this repo. Each module's own page (`docs/modules/<module>.md`) has the details under **Notes**. These are third-party modules written for PHP 5-era servers; none of them has been patched here. The Improbable Island modules in `improbable-island/` have their own list in [improbable-island/docs/SECURITY.md](../improbable-island/docs/SECURITY.md).
 
 How findings were judged:

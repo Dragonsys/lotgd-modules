@@ -192,8 +192,11 @@ the module's README. The compatible list only names versions that were tested, s
   not have. The list names each tested module's version and the SHA-256 of every PHP file, so the game installs a
   module only while its files are exactly the tested ones. For that reason a change to a tested module's PHP means a new
   version, and the maintainer makes the list again from the merged commit.
-- **Security.** Read [docs/SECURITY.md](docs/SECURITY.md) to see the problems already known in the archived modules. If you
-  find a new problem in an archived module, add it to the module's Notes on its page. Do not fix the archived file.
+- **Security.** If you find a security problem in a module in `converted/` or `enhanced/`, report it privately: open the
+  repository's **Security** tab and choose **Report a vulnerability**. Do not open a public issue or pull request for
+  it until it is fixed. The archived originals in `classic-lotgd/` and `improbable-island/` are never patched, so their
+  problems are not reported this way: read [docs/SECURITY.md](docs/SECURITY.md) for the ones already known, and add a
+  new one to the module's Notes on its page. Do not fix the archived file.
 - **Removal requests.** If you wrote a module and do not want it shared here, open an issue; see [LICENSE](LICENSE).
 
 ## Checks your pull request must pass
