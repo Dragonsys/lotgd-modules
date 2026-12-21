@@ -2,11 +2,17 @@ name: Checks
 # Checks our own work on every pull request and every push to master: the modules converted for Resurrection Enhanced
 # (converted/), the new modules written only for it (enhanced/), the tools (scripts/) and the docs that count them. The
 # original modules in classic-lotgd/ and improbable-island/ are kept as they were published, for an old PHP, and are
-# never checked.
+# never checked: a pull request or push that changes only those folders does not start this workflow (paths-ignore).
 on:
   push:
     branches: [master]
+    paths-ignore:
+      - 'classic-lotgd/**'
+      - 'improbable-island/**'
   pull_request:
+    paths-ignore:
+      - 'classic-lotgd/**'
+      - 'improbable-island/**'
   workflow_dispatch:
 permissions:
   contents: read

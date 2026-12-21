@@ -44,8 +44,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'compatible-modules.json'
 FORMAT = 1
 MIN_GAME = '1.5.0'
-# Modules that need a newer game than MIN_GAME, by module name.
-MIN_GAME_BY_MODULE = {}
+# Modules that need a newer game than MIN_GAME, by module name. The Quest Hall needs Resurrection Enhanced 1.8.0 (its
+# scene, faq-entries and action-token features), and The Lost Bean needs it through Quest Hall 1.2.0. '1.8.0-dev' lets
+# the 1.8.0 development game install them too: by SemVer 1.8.0-dev is below 1.8.0, and every 1.8.0 or later release is
+# above it.
+MIN_GAME_BY_MODULE = {'questhall': '1.8.0-dev', 'lostbean': '1.8.0-dev'}
 ROW = re.compile(r'^\| ❌ \| [^|]* \| (✅|✨) \| \[[^\]]*\]\(modules/([A-Za-z][A-Za-z0-9_]*)\.md\)')
 # The folder that holds a module's files, by the icon in the row's Conversion column.
 FOLDERS = {'✅': 'converted', '✨': 'enhanced'}

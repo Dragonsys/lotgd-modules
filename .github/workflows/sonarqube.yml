@@ -1,11 +1,18 @@
 name: SonarQube Cloud
 # A SonarQube Cloud scan of every pull request and every push to master, for the project in the dragonsys organization.
 # The settings are in .github/sonar-project.properties: only converted/, enhanced/ and scripts/ are scanned, never the
-# original modules. Without the SONAR_TOKEN secret the scan is skipped with a notice.
+# original modules, and a pull request or push that changes only classic-lotgd/ or improbable-island/ does not start
+# this workflow (paths-ignore). Without the SONAR_TOKEN secret the scan is skipped with a notice.
 on:
   push:
     branches: [master]
+    paths-ignore:
+      - 'classic-lotgd/**'
+      - 'improbable-island/**'
   pull_request:
+    paths-ignore:
+      - 'classic-lotgd/**'
+      - 'improbable-island/**'
   workflow_dispatch:
 permissions:
   contents: read
