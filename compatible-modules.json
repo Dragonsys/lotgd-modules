@@ -3694,6 +3694,16 @@
         }
       }
     ],
+    "lostbean": [
+      {
+        "version": "1.0.0",
+        "commit": "113550cc31fc28b97f9873183909edd8edc7d305",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lostbean.php": "8d8f0ee14b6b071d2e474f3054e371647d37607bb58e72356408cc372f3dccef"
+        }
+      }
+    ],
     "lostsorceress": [
       {
         "version": "3.0.1",
@@ -4754,6 +4764,15 @@
       }
     ],
     "questhall": [
+      {
+        "version": "1.2.0",
+        "commit": "113550cc31fc28b97f9873183909edd8edc7d305",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/questhall.php": "5cce59963fb58492618c3c4968b77b7a906a6dd2e830cde752a92baebe561e53",
+          "modules/questhall.php": "4c380263fffdda435000c9650115524b13c1544f76f0808fb1da6b84f9f93dce"
+        }
+      },
       {
         "version": "1.1.0",
         "commit": "dbbf61a5e8090906ce79dd020eaf576690918c8b",
