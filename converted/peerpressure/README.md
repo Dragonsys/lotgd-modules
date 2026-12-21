@@ -72,7 +72,7 @@ without its cave intro. The player also gets the "Heroic Valor" buff for 20 roun
   forest towns from the Cities module (the bundled race modules answer the `validforestloc` hook only while Cities is active).
 - The Run in the dragon's cave never succeeds on Resurrection ("The creature's tail blocks the only exit"); this
   event does not offer to flee, as in the original. The event does not set `seendragon`, as the original did not.
-- The `dragonattack` forest module works in a similar way.
+- The `dragonhunt` forest module works in a similar way.
 - The chance shown in the module's event list is the registered 100; the chance used is set by the `collect-events`
   hook.
 

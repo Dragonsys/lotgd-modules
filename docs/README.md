@@ -3,16 +3,16 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (412)
-- ✨ **New or Rewritten** (4)
+- ✅ **Converted** (411)
+- ✨ **New or Rewritten** (5)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (759)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (598)
+- ❌ **Not Planned** (599)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer and The Mount Swap), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap and The Dragon Hunts), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -1016,7 +1016,8 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ❌ | [Team Samui](modules/samui.md) (`samui`) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) (`balrog`) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
 | ❌ | 🔴 | ➖ | [The Corpse in the Forest](modules/forestcorpse.md) (`forestcorpse`) | A forest event with a freshly killed animal by the trail. |
-| ❌ | 🟡 | ✅ | [The Dragon Attacks](modules/dragonattack.md) (`dragonattack`) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. |
+| ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) (`dragonattack`) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. **Not planned:** A clean-room rewrite replaces it, so the conversion is withdrawn. Replaced by [The Dragon Hunts](modules/dragonhunt.md) (`dragonhunt`), a new module that warns players first, with signs of the dragon in the village and the forest, and then has the dragon swoop down and carry them to its cave. |
+| ❌ | — | ✨ | [The Dragon Hunts](modules/dragonhunt.md) (`dragonhunt`) | A new module that takes its idea from The Dragon Attacks above: players who stay at level 15 without facing the Green Dragon are pushed into it. After a grace period the dragon shows signs of itself in the village and the forest, and when the signs are over a forest or travel special event has it swoop down and carry the player to its cave, where the normal Green Dragon fight begins and cannot be fled. |
 | ❌ | 🔴 | ❌ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) (`evil_punishers`) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
 | ❌ | 🟢 | ✅ | [the Flower](modules/theflower.md) (`theflower`) | A tiny forest event: the player finds wild flowers and either gains or loses 1 charm. |
 | ❌ | 🟡 | ❌ | [The Flu](modules/theflu.md) (`theflu`) | Players can catch the flu in the forest, while travelling, or from a sick clan member. **Not planned:** An older version of `getflu`, a rewrite that adds PvP spread, a Hall of Fame and a cure with tissues. |
