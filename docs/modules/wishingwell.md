@@ -7,6 +7,9 @@
 ## Summary
 A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Wishing Fountain](fountain.md) (`fountain`), replaces it, together with [Well of Enutorf](wellenutorf.md): a new module for Resurrection Enhanced with the same idea, in [enhanced/fountain/](../../enhanced/fountain/README.md).
+
 ## What it does
 Forest event (chance 100). Choices and outcomes:
 - **Power** (1–5): 1–3 "Well Power" buff, attack x1.2 for 15–25 rounds; 4–5 lose 70% of current hitpoints (only if that leaves at least 1).

@@ -7,6 +7,9 @@
 ## Summary
 A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. More gems give better odds; the best results include equipment upgrades and Hunter's Lodge points.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Wishing Fountain](fountain.md) (`fountain`), replaces it, together with [Wishingwell](wishingwell.md): a new module for Resurrection Enhanced with the same idea, in [enhanced/fountain/](../../enhanced/fountain/README.md).
+
 ## What it does
 Forest event (weight 100). Choices: Throw 1/2/3 Gems, Throw Rare Coin (only if the player bought the coin from the `salesman` module), or Leave. Without enough gems the player just walks away. The gems are always spent. Results by roll:
 

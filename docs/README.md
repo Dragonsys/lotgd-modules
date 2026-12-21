@@ -3,16 +3,16 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (346)
-- ✨ **New or Rewritten** (5)
+- ✅ **Converted** (344)
+- ✨ **New or Rewritten** (6)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (730)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (693)
+- ❌ **Not Planned** (695)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap and The Dragon Hunts), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts and The Wishing Fountain), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -1050,9 +1050,10 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🟢 | ✅ | [Waterfall](modules/waterfall.md) (`waterfall`) | A forest special where a hidden trail leads to a waterfall. |
 | ❌ | 🔴 | ➖ | [Weapons based on alignment](modules/alignmentbasedweapon.md) (`alignmentbasedweapon`) | A forest/travel event with a sword in a stone that only a player of the matching alignment and demeanor can draw. Winning a fight against a ghostly monk gives a strong permanent weapon (until the next dragon kill), and a garden shrine lets the owner meditate on it for a daily combat buff. |
 | ❌ | 🟢 | ❌ | [Weather Plus](modules/weatherplus.md) (`weatherplus`) | A forest special (modelled on Stonehenge) where the player finds a weather-control staff with a button. **Not planned:** A forest gamble with buffs, permanent hitpoints or death, much like `stonehenge`, which is not planned. |
-| ❌ | 🟢 | ✅ | [Well of Enutorf](modules/wellenutorf.md) (`wellenutorf`) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. |
+| ❌ | 🟢 | ❌ | [Well of Enutorf](modules/wellenutorf.md) (`wellenutorf`) | A forest special where the player finds a golden wishing well and can throw in 1, 2 or 3 gems (or the salesman's rare gold coin) for a random good or bad result. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [The Wishing Fountain](modules/fountain.md) (`fountain`), a new module with the same idea, which also takes the place of Wishingwell: a wishing fountain where a player makes a wish (one for each game day by default), with gems thrown in to improve the odds. |
 | ❌ | 🟡 | ✅ | [White Screen of Death](modules/whitesod.md) (`whitesod`) | A joke forest encounter: the "White Screen of Death" (a nod to blank-page server errors) attacks as a monster matched to the player's stats and may steal forest turns during the fight. |
-| ❌ | 🟢 | ✅ | [Wishingwell](modules/wishingwell.md) (`wishingwell`) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. |
+| ❌ | 🟢 | ❌ | [Wishingwell](modules/wishingwell.md) (`wishingwell`) | A simple forest special: the player finds a wishing well with a slide and wishes for power, speed, experience or wealth, with a mix of small rewards and penalties. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [The Wishing Fountain](modules/fountain.md) (`fountain`), a new module with the same idea, which also takes the place of the Well of Enutorf: a wishing fountain where a player makes a wish (one for each game day by default), with gems thrown in to improve the odds. |
+| ❌ | — | ✨ | [The Wishing Fountain](modules/fountain.md) (`fountain`) | A new forest and travel special that takes its idea from the Wishingwell and Well of Enutorf modules: the player finds a wishing fountain and may make a wish (one for each game day by default), for power, speed, experience or wealth, with one to three gems thrown in first to improve the odds. A wish can give a good, a neutral or a bad result, scaled to the player's level. |
 | ❌ | 🔴 | ➖ | [Witches Garden](modules/witchgarden.md) (`witchgarden`) | Forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. |
 | ❌ | 🔴 | ➖ | [Zombie Outbreak](modules/zombie.md) (`zombie`) | A zombie infection: infected players get a weakening debuff and the title "Zombie", can pass it on to anyone who beats them in PvP, and can buy a cure from a figure at the gypsy. The forest event that starts the outbreak is installed with chance 0, so an admin must change it to start one. |
 | ❌ | 🟡 | ✅ | [Zork](modules/zork.md) (`zork`) | A once-per-day forest special parodying the Zork text adventure: in the growing dark the player must make three right choices before a Grue finds them. |
