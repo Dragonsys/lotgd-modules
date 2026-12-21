@@ -7,6 +7,9 @@
 ## Summary
 A once-per-day forest event with a mad dwarf in a giant hat. The player can try to edge away (mostly bad outcomes), fight him for gold, or, if the Haberdasher module is active, pay him all their gold to enlarge their hat.
 
+## Resurrection compatibility
+**Not planned for conversion.** A once-per-day forest event with little to it; its hat enlargement needs `haberdasher`, which is not planned.
+
 ## What it does
 - Forest event with chance 100 until the player has seen him today (`hatter` pref, reset at new day).
 - Choices:

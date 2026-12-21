@@ -7,6 +7,9 @@
 ## Summary
 Players can raise a personal "bonus interest rate" on their bank gold by donating to Elessa the Banker when they meet her in the forest. The bonus is paid on top of normal bank interest each (system) new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds a bonus to bank interest through a forest encounter.
+
 ## What it does
 - **Forest event** (chance `forest`, at most once per game day): if the player has at least `help` gold and is below the `max` rate, Elessa asks for `help` gold.
   - **Give** – pay `help` gold, bonus rate +1% (news item).

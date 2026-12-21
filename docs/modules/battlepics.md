@@ -7,6 +7,9 @@
 ## Summary
 Shows a picture of the opponent at the top of battle pages, chosen by creature name and level, with default pictures for forest, graveyard, master and PvP fights. Players can turn it off.
 
+## Resurrection compatibility
+**Not planned for conversion.** The bundled set has only about 45 old, low-resolution creature pictures, so most fights would show a default picture.
+
 ## What it does
 - On every battle page it looks for an image file in the `battlepicdir` folder (default `./battlepics/` in the game root) named `<level>_<creaturename>.<jpg|png|gif>`, where the name is lowercased with spaces and non-word characters removed (e.g. `2_scarecrow.jpg`). Graveyard fights use `grave_<name>`, and any fight also matches `special_<name>`.
 - If no match, it shows a default: `defaultgravepic` in the graveyard, `defaultmasterpic` in training, `defaultpvppic` in PvP, otherwise `defaultbattlepic`.
