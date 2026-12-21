@@ -496,16 +496,6 @@
         }
       }
     ],
-    "battlepics": [
-      {
-        "version": "2.0.1",
-        "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/battlepics.php": "7b6beb703affac90928ac27adbd66619140ad4da7a7ca5d469fbfc5d33eaeced"
-        }
-      }
-    ],
     "beehive": [
       {
         "version": "2.0.1",
@@ -2356,16 +2346,6 @@
         }
       }
     ],
-    "foursword": [
-      {
-        "version": "2.0.1",
-        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/foursword.php": "6cd25aa3408334234648bb52ea504242cd356158865c151104201200b8540d8d"
-        }
-      }
-    ],
     "frogpond": [
       {
         "version": "2.1.0",
@@ -2607,24 +2587,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/gemverkauf.php": "12ec66742d8657486575801f5d161b0b53e955fceb40c4caf5033aa12047a05b"
-        }
-      }
-    ],
-    "getflu": [
-      {
-        "version": "2.1.0",
-        "commit": "a2a8bc77ebf42e9d80337410a8b454954f556822",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/getflu.php": "6d924fd2bb779d59fcb5a8f37686e4c5119fcd519d37aa63771907a70df4d962"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "8fdf8852e3c4cfa8006b1744585a01a7c31f2298",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/getflu.php": "94250a343fe6e286c88a30b463159586b4deb210725c9d6dd0ee8372cb6f4707"
         }
       }
     ],
@@ -3366,16 +3328,6 @@
         }
       }
     ],
-    "interest": [
-      {
-        "version": "2.0.1",
-        "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/interest.php": "36ac03ab7275edd95d060ebbb19fa5626d79509b9fdf1b9ac3b9aa8263308199"
-        }
-      }
-    ],
     "itemdrop": [
       {
         "version": "2.0.1",
@@ -3747,24 +3699,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/lutze.php": "dd509edb6c9e5c84c2a9904fcca8b07478953407cbf3eeab18243d2c5a1e15cb"
-        }
-      }
-    ],
-    "madhatter": [
-      {
-        "version": "2.0.2",
-        "commit": "71df6f486e7b5475b144408f07dafb12e41f1d3f",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/madhatter.php": "ea6f876af1db1b1d658fe6000380c142a882d2f850ceaa4727f234fa9a2b9eea"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "0d4d7a57d39dcb575c8aaeb308bf274c96e29099",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/madhatter.php": "505dc4b931bdc6f33df55f691c2eeb6cf72d8c209ad5dfac614d049be4b510bd"
         }
       }
     ],
