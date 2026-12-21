@@ -37,6 +37,10 @@ Send a module here only if:
 
 If it is neither, it will not be accepted.
 
+A newer version **replaces** the archived copy: it does not sit beside it, so the folder never holds two versions of
+one module. It replaces the old copy only once the maintainer has verified it, for example that it matches the
+download source you gave. Until then the old copy stays, and your pull request waits.
+
 You must state:
 
 - **The download source.** Give the URL, or say exactly where the module came from (a repository and folder, an
@@ -117,8 +121,14 @@ Version and download link:
 Also in the same pull request:
 
 - Add the page `docs/modules/<module>.md` if it does not exist, and set the module's Conversion column in
-  [docs/README.md](docs/README.md) to ✅ once it has passed its test. Update the legend counts at the top of that file
-  and the "modules converted" count in [README.md](README.md); the checks fail when they do not match.
+  [docs/README.md](docs/README.md) to 🚧 Converted - Not Tested (also on the module's page, on its Conversion status
+  line). Update the legend counts at the top of that file and the "modules converted" count in
+  [README.md](README.md); the checks fail when they do not match.
+
+Only the maintainer marks a module ✅ Converted. The ✅ in the Conversion column of [docs/README.md](docs/README.md)
+means the maintainer has verified the module, and it is what puts the module on the compatible list. Do not set ✅
+yourself, in the table or on the module's page. The maintainer changes 🚧 to ✅, and the counts with it, once the
+module is verified.
 
 ## enhanced
 
@@ -152,9 +162,14 @@ work on Resurrection, and its download link is
 
 Also in the same pull request:
 
-- Add the page `docs/modules/<module>.md` and a row in the table in [docs/README.md](docs/README.md) with ✨ New or
-  Rewritten in the Conversion column. Update the legend counts at the top of that file.
+- Add the page `docs/modules/<module>.md` and a row in the table in [docs/README.md](docs/README.md) with 🚧 (not yet
+  verified) in the Conversion column, and the same on the module's page. Update the legend counts at the top of that
+  file.
 - Raise the module's version in its info whenever you change its PHP after it has been tested.
+
+Only the maintainer marks a module ✨ New or Rewritten. Like ✅ for a converted module, ✨ means the maintainer has
+verified the module, and it is what puts the module on the compatible list. Do not set ✨ yourself, in the table or on
+the module's page. The maintainer changes 🚧 to ✨, and the counts with it, once the module is verified.
 
 ## Tested with
 
@@ -187,8 +202,8 @@ the module's README. The compatible list only names versions that were tested, s
   the pull request. Pictures that came with an archived original are kept as they were.
 - **Do not edit the compatible list.** [compatible-modules.json](compatible-modules.json) and
   `compatible-modules.json.sig` are made and signed by the maintainer, with
-  [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py), after a pull request that marks a module
-  tested has been merged. Do not edit them, and do not run the build in your pull request: it needs a secret key you do
+  [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py), once the maintainer has verified a module
+  and marked it ✅ or ✨. Do not edit them, and do not run the build in your pull request: it needs a secret key you do
   not have. The list names each tested module's version and the SHA-256 of every PHP file, so the game installs a
   module only while its files are exactly the tested ones. For that reason a change to a tested module's PHP means a new
   version, and the maintainer makes the list again from the merged commit.
@@ -236,6 +251,7 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
 ### For classic-lotgd and improbable-island
 
 - [ ] The module is missing from the archive, or is a newer version than the one archived (version archived: )
+- [ ] If it is a newer version, I know it replaces the archived copy only after the maintainer has verified it
 - [ ] Download source (URL or where it came from):
 - [ ] Version of the module:
 - [ ] The files are exactly as released, with every readme, image and SQL file that came with them
@@ -251,7 +267,8 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
 - [ ] `converted/<module>/` has `<module>.php`, `README.md` (with every change from the original) and `<module>.zip`
 - [ ] The version is raised and the download link is set to the module's zip
 - [ ] Original authors' credits are kept; credit is in the README and docs only, not in the in-game text
-- [ ] I added or updated `docs/modules/<module>.md`, set the Conversion column to ✅, and updated the counts
+- [ ] I added or updated `docs/modules/<module>.md`, set the Conversion column to 🚧 (not ✅: only the maintainer sets
+  ✅, once the module is verified), and updated the counts
 - [ ] `php -l` passes on every PHP file I added, and `python3 scripts/check-converted.py` reports 0 problems
 
 ### For enhanced
@@ -263,7 +280,8 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
   - PHP version(s):
   - Database (MySQL or MariaDB) and version(s):
 - [ ] `enhanced/<module>/` has `<module>.php`, `README.md` and `<module>.zip`
-- [ ] I added `docs/modules/<module>.md` and a table row marked ✨, and updated the counts
+- [ ] I added `docs/modules/<module>.md` and a table row marked 🚧 (not ✨: only the maintainer sets ✨, once the
+  module is verified), and updated the counts
 - [ ] `php -l` passes on every PHP file I added, and `python3 scripts/check-converted.py` reports 0 problems
 
 ### For every pull request
