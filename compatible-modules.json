@@ -3812,6 +3812,17 @@
         }
       }
     ],
+    "mapmaker": [
+      {
+        "version": "1.0.0",
+        "commit": "d57efd797289430daf6c4f3ae963359aadd78b14",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/mapmaker.php": "1f98154288d4a05e7d9f9e3e21409a2073c73349e38494b0d88eddbb24f6b762",
+          "modules/mapmaker.php": "6deaef781788159819e1a0553105b667a31c44327de09c60cea876e7a4313987"
+        }
+      }
+    ],
     "mapmodule": [
       {
         "version": "2.0.1",
