@@ -13,11 +13,12 @@ writes an optional note; the price is paid in gold and the recipient gets a "You
 gift and the note (worded as the card's text when the gift's name contains "card"). No daily limit.
 
 ## Installing on Resurrection
-1. Copy `pqgiftshop3.php` into the game's `modules/` folder, and `lib/pqgiftshop.php` into `modules/lib/` (the
-   original keeps its page code in the shared `modules/lib/pqgiftshop.php`; the layout is kept). This converted
-   `lib/pqgiftshop.php` replaces the original shared file. The other PQ gift shops (`pqgiftshop`, `pqgiftshop2`,
-   `elvingiftshop`) are not planned for conversion: their gifts are on this shop's shelves.
-   Also copy the `assets/pqgiftshop3` folder into the game's `assets/` folder.
+1. Unzip `pqgiftshop3.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `pqgiftshop3.php` in `modules/`, `lib/pqgiftshop.php` in `modules/lib/`, its banner and `LICENSE` in
+   `assets/pqgiftshop3/` and this README in `docs/pqgiftshop3/`. The original keeps its page code in the shared
+   `modules/lib/pqgiftshop.php`; the layout is kept. This converted `lib/pqgiftshop.php` replaces the original shared
+   file. The other PQ gift shops (`pqgiftshop`, `pqgiftshop2`, `elvingiftshop`) are not planned for conversion: their
+   gifts are on this shop's shelves.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pqgiftshop3` 3.2.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

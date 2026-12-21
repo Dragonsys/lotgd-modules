@@ -12,7 +12,8 @@ player may try to bribe him). While beaten or accused, the old man refuses to pl
 day. Players who never gambled just see him resting and gain a charm point or a forest fight.
 
 ## Installing on Resurrection
-1. Copy `gewtom.php` into the game's `modules/` folder.
+1. Unzip `gewtom.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `gewtom.php` in
+   `modules/` and this README in `docs/gewtom/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gewtom` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

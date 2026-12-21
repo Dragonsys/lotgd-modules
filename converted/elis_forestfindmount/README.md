@@ -11,7 +11,8 @@ gives that mount and its buff; a miss costs a forest fight. Saying no, already h
 behind it sends the player back to the forest, one forest fight poorer.
 
 ## Installing on Resurrection
-1. Copy `elis_forestfindmount.php` into the game's `modules/` folder.
+1. Unzip `elis_forestfindmount.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `elis_forestfindmount.php` in `modules/` and this README in `docs/elis_forestfindmount/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `elis_forestfindmount` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

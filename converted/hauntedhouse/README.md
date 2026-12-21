@@ -12,7 +12,9 @@ House modules: Casper's rock-paper-scissors in the cellar (`casperhh`), the tric
 itself has no costs or rewards; a room's link only shows while its module is active.
 
 ## Installing on Resurrection
-1. Copy `hauntedhouse.php` into the game's `modules/` folder, and the `assets/hauntedhouse` folder into the game's `assets/` folder.
+1. Unzip `hauntedhouse.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `hauntedhouse.php` in `modules/`, its banner and `LICENSE` in `assets/hauntedhouse/` and this README in
+   `docs/hauntedhouse/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `hauntedhouse` 1.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -12,7 +12,8 @@ the days are up the amulet vanishes and the player can buy another. The amulet d
 has no effect on the day it is bought.
 
 ## Installing on Resurrection
-1. Copy `fingol.php` into the game's `modules/` folder, and the `assets/fingol` folder into the game's `assets/` folder.
+1. Unzip `fingol.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `fingol.php` in
+   `modules/`, its banner and `LICENSE` in `assets/fingol/` and this README in `docs/fingol/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `fingol` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

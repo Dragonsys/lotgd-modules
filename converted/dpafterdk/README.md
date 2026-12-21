@@ -11,7 +11,8 @@ The points are added to the player's lifetime donation total and a line on the d
 text was translated from German.
 
 ## Installing on Resurrection
-1. Copy `dpafterdk.php` and the `dpafterdk/` folder into the game's `modules/` folder.
+1. Unzip `dpafterdk.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dpafterdk.php` in `modules/`, the `dpafterdk/` folder in `modules/` and this README in `docs/dpafterdk/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dpafterdk` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

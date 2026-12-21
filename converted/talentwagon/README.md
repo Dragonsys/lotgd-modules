@@ -10,7 +10,9 @@ days). The player must be charming enough (charm 4 to 40). A player who is charm
 may gain a charm point; one who is not loses gold and hitpoints. A second job the same day costs 2 forest fights.
 
 ## Installing on Resurrection
-1. Copy `talentwagon.php` into the game's `modules/` folder, and the `assets/talentwagon` folder into the game's `assets/` folder.
+1. Unzip `talentwagon.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `talentwagon.php` in `modules/`, its banner and `LICENSE` in `assets/talentwagon/` and this README in
+   `docs/talentwagon/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `talentwagon` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

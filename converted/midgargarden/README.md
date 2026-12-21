@@ -12,7 +12,9 @@ benches, which hold a 30-line commentary area (section `midgargarden`). The rock
 source.
 
 ## Installing on Resurrection
-1. Copy `midgargarden.php` and the `midgargarden/` folder into the game's `modules/` folder, and the `assets/midgargarden` folder into the game's `assets/` folder.
+1. Unzip `midgargarden.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `midgargarden.php` in `modules/`, the `midgargarden/` folder in `modules/`, its banner and `LICENSE` in
+   `assets/midgargarden/` and this README in `docs/midgargarden/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `midgargarden` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

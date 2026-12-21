@@ -8,7 +8,8 @@
 A winter village event in the configured village. A crying girl asks the player to rebuild her melted snowman. Helping costs a turn and pays one of: two extra forest fights, a gem or 20 gold per level. Not helping can bring a bobsled hit, the loss of a turn (or a charm if there are no turns), the loss of 40% of the gold carried, or nothing. Ignoring the girl has a one in four chance of a slip on the ice for 10% of the current hitpoints. A player who already rebuilt Frosty today only sees the girl dancing.
 
 ## Installing on Resurrection
-1. Copy `frosty.php` into the game's `modules/` folder.
+1. Unzip `frosty.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `frosty.php` in
+   `modules/` and this README in `docs/frosty/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `frosty` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

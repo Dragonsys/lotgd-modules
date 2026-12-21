@@ -11,7 +11,8 @@ had 6 or more (1 in 13), or loses all their gold and 10% of their gems (2 in 13)
 returns the player to the forest.
 
 ## Installing on Resurrection
-1. Copy `bubble.php` into the game's `modules/` folder.
+1. Unzip `bubble.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `bubble.php` in
+   `modules/` and this README in `docs/bubble/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bubble` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

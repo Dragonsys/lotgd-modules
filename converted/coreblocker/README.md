@@ -11,7 +11,8 @@ Inn, List of Players, FAQ, Mercenary Camp, PvP) its village link disappears. Lin
 are not affected.
 
 ## Installing on Resurrection
-1. Copy `coreblocker.php` into the game's `modules/` folder.
+1. Unzip `coreblocker.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `coreblocker.php` in `modules/` and this README in `docs/coreblocker/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `coreblocker` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

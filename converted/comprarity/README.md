@@ -10,7 +10,8 @@ companion; a roll above the companion's rarity makes it unavailable for that gam
 cannot be hired, and is either hidden or listed as "unavailable today".
 
 ## Installing on Resurrection
-1. Copy `comprarity.php` into the game's `modules/` folder.
+1. Unzip `comprarity.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `comprarity.php` in `modules/` and this README in `docs/comprarity/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `comprarity` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

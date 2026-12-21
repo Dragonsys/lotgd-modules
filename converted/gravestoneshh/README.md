@@ -10,7 +10,9 @@ Shows one of 64 joke epitaphs, picked at random, with a link to read another. De
 game effect.
 
 ## Installing on Resurrection
-1. Copy `gravestoneshh.php` into the game's `modules/` folder, and the `assets/gravestoneshh` folder into the game's `assets/` folder.
+1. Unzip `gravestoneshh.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gravestoneshh.php` in `modules/`, its banner and `LICENSE` in `assets/gravestoneshh/` and this README in
+   `docs/gravestoneshh/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravestoneshh` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

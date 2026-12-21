@@ -10,7 +10,8 @@ Makes the game a little easier for new players. At each new day, characters with
 by a set percentage (10% each by default). It works in training fights, and in PvP only if `pvpapply` is on.
 
 ## Installing on Resurrection
-1. Copy `farmiehelp.php` into the game's `modules/` folder.
+1. Unzip `farmiehelp.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `farmiehelp.php` in `modules/` and this README in `docs/farmiehelp/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `farmiehelp` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

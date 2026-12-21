@@ -8,7 +8,8 @@
 While it is active, the login page (the game's front page) shows a large "Merry Christmas!" banner, or "Merry Christmas, <name>!" when a signed-in player's name is known to the page. Every letter has its own colour.
 
 ## Installing on Resurrection
-1. Copy `merry_xmas.php` into the game's `modules/` folder.
+1. Unzip `merry_xmas.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `merry_xmas.php` in `modules/` and this README in `docs/merry_xmas/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `merry_xmas` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -10,7 +10,8 @@ gives it, one of three squire archers joins them as an attack buff (x1.2) for 16
 having the gems, changes nothing. The module counts how many times each player donated.
 
 ## Installing on Resurrection
-1. Copy `batteredshrine.php` into the game's `modules/` folder.
+1. Unzip `batteredshrine.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `batteredshrine.php` in `modules/` and this README in `docs/batteredshrine/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `batteredshrine` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

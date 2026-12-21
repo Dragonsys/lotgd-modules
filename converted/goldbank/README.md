@@ -9,7 +9,8 @@ Shows the player's bank balance in brackets after their gold under Personal Info
 `120 (5000)`. Nothing is added for dead players or for a bank balance of 0 or less.
 
 ## Installing on Resurrection
-1. Copy `goldbank.php` into the game's `modules/` folder.
+1. Unzip `goldbank.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `goldbank.php` in `modules/` and this README in `docs/goldbank/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `goldbank` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

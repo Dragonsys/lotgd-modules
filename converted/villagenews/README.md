@@ -10,7 +10,8 @@ between the lines. A player can turn this off in the module's preferences. The a
 on the login (home) page, above or below the login form.
 
 ## Installing on Resurrection
-1. Copy `villagenews.php` into the game's `modules/` folder.
+1. Unzip `villagenews.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `villagenews.php` in `modules/` and this README in `docs/villagenews/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `villagenews` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

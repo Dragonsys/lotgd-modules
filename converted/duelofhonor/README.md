@@ -14,7 +14,8 @@ until the next new day. With the Alignment Core module, sparing raises alignment
 ## Installing on Resurrection
 The Alignment Core (`alignment`) is optional; without it, alignment is simply not changed.
 
-1. Copy `duelofhonor.php` into the game's `modules/` folder.
+1. Unzip `duelofhonor.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `duelofhonor.php` in `modules/` and this README in `docs/duelofhonor/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `duelofhonor` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

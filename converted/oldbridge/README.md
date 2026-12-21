@@ -11,7 +11,8 @@ experience (and 1 attack point lost if attack is 32 or more), or give 5% more ex
 always saved but loses 2 forest turns.
 
 ## Installing on Resurrection
-1. Copy `oldbridge.php` into the game's `modules/` folder.
+1. Unzip `oldbridge.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `oldbridge.php` in `modules/` and this README in `docs/oldbridge/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oldbridge` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

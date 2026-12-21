@@ -12,7 +12,8 @@ one soul point), a guide's bag of gold, buried gold and gems, a skull that frigh
 two gems from a skull's eye sockets, or nothing.
 
 ## Installing on Resurrection
-1. Copy `graveofdragons.php` into the game's `modules/` folder.
+1. Unzip `graveofdragons.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `graveofdragons.php` in `modules/` and this README in `docs/graveofdragons/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `graveofdragons` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

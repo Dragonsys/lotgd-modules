@@ -12,7 +12,9 @@ names, recipes, levels and prices are settings, and the profession works as soon
 `gpskinning.php`, so this module has no support folder.
 
 ## Installing on Resurrection
-1. Copy `gpskinning.php` into the game's `modules/` folder. Copy the `assets/gpskinning` folder into the game's `assets/` folder.
+1. Unzip `gpskinning.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gpskinning.php` in `modules/`, its banner and `LICENSE` in `assets/gpskinning/` and this README in
+   `docs/gpskinning/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gpskinning` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

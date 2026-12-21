@@ -10,7 +10,9 @@ sets the uses to the number the player's skill gives plus one extra. A player ma
 when the uses are below that number; the count restarts at each new day.
 
 ## Installing on Resurrection
-1. Copy `skillshop.php` into the game's `modules/` folder, and the `assets/skillshop` folder into the game's `assets/` folder.
+1. Unzip `skillshop.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `skillshop.php` in `modules/`, its banner and `LICENSE` in `assets/skillshop/` and this README in
+   `docs/skillshop/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `skillshop` 3.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

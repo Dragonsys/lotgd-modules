@@ -9,7 +9,8 @@ Adds a "Last On" line to every character's bio, showing when the player was last
 Yesterday, N days) from the core `relativedate()`.
 
 ## Installing on Resurrection
-1. Copy `bio_laston.php` into the game's `modules/` folder.
+1. Unzip `bio_laston.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bio_laston.php` in `modules/` and this README in `docs/bio_laston/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bio_laston` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

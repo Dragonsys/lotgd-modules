@@ -11,7 +11,8 @@ new day, rock, stables, dragon kill), with a separate "drunk" picture when the p
 preferences. No images are included: you supply your own.
 
 ## Installing on Resurrection
-1. Copy `addimages.php` into the game's `modules/` folder.
+1. Unzip `addimages.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `addimages.php` in `modules/` and this README in `docs/addimages/`.
 2. Put your own GIFs in the game's `images/` folder, named `village-desc`, `dragonkill`, `forestsearch`, `gardens`,
    `graveyard`, `gypsy`, `inn-desc`, `lodge`, `newday`, `rock` and `stables-desc`, each with a `...drunk.gif`
    variant (for example `gardens.gif` and `gardensdrunk.gif`).

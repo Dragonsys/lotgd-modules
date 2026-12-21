@@ -10,7 +10,8 @@ means they step in dragon dung and lose 1 charm (only if they have any); otherwi
 and gain 1 charm.
 
 ## Installing on Resurrection
-1. Copy `theflower.php` into the game's `modules/` folder.
+1. Unzip `theflower.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `theflower.php` in `modules/` and this README in `docs/theflower/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `theflower` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -10,7 +10,8 @@ points wins (ties score nothing) and the gnome picks at random. Winning pays `e_
 costs the same amount, capped at the gold on hand.
 
 ## Installing on Resurrection
-1. Copy `rspgnome.php` into the game's `modules/` folder.
+1. Unzip `rspgnome.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `rspgnome.php` in `modules/` and this README in `docs/rspgnome/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `rspgnome` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -106,7 +106,11 @@ Layout of `converted/<module>/`:
 - an optional `assets/<module>/` folder for the module's banner picture (see [Images](#images));
 - `README.md`: what it does, how to install it, settings, every change from the original, and what does not work on
   Resurrection. Copy the layout of an existing module's README, such as [converted/abigail/README.md](converted/abigail/README.md);
-- `<module>.zip`: everything in `converted/<module>/`, rebuilt whenever anything in the folder changes.
+- `<module>.zip`: everything in `converted/<module>/`, rebuilt whenever anything in the folder changes. It is laid out
+  like the game's folder, so an administrator unzips it straight into the game's folder: `<module>.php` is
+  `modules/<module>.php`, `lib/<file>` is `modules/lib/<file>`, `<module>/...` is `modules/<module>/...`, `assets/...`
+  and `images/...` stay where they are, and `README.md` is `docs/<module>/README.md`. The README's install step 1 says
+  so (copy it from an existing module's README), and nothing else may sit at the top of the zip.
 
 Version and download link:
 
@@ -155,9 +159,9 @@ refused by Resurrection, and every value in SQL bound as a parameter. A module t
 here.
 
 Layout of `enhanced/<module>/` is the same as for `converted/<module>/` above: `<module>.php`, optional `lib/`,
-optional `<module>/` and `assets/<module>/`, a `README.md` and `<module>.zip`. [enhanced/questhall/](enhanced/questhall/)
-is the model. Its README says what the module does, how to install it, its settings and preferences, and what does not
-work on Resurrection, and its download link is
+optional `<module>/` and `assets/<module>/`, a `README.md` and `<module>.zip` (laid out like the game's folder, as
+above). [enhanced/questhall/](enhanced/questhall/) is the model. Its README says what the module does, how to install
+it, its settings and preferences, and what does not work on Resurrection, and its download link is
 `https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/<module>/<module>.zip`.
 
 Also in the same pull request:

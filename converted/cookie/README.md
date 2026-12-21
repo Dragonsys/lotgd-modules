@@ -11,7 +11,8 @@ is not enough gold, or gain 1 charm if the player has neither), gain 1-3 forest 
 does nothing. The flavour of the cookie is picked at random for the text only.
 
 ## Installing on Resurrection
-1. Copy `cookie.php` into the game's `modules/` folder.
+1. Unzip `cookie.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `cookie.php` in
+   `modules/` and this README in `docs/cookie/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `cookie` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

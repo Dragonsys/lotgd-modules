@@ -12,7 +12,9 @@ living player, named in a news line. Beating the Undead Warrior pays level x 45 
 experience. The event happens once a day or once per dragon kill.
 
 ## Installing on Resurrection
-1. Copy `staggeringwarrior.php` and the `staggeringwarrior/` folder into the game's `modules/` folder.
+1. Unzip `staggeringwarrior.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `staggeringwarrior.php` in `modules/`, the `staggeringwarrior/` folder in `modules/` and this README in
+   `docs/staggeringwarrior/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `staggeringwarrior` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

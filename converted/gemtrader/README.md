@@ -12,7 +12,8 @@ than `max_times` times today, the trader (default "Don") offers a random `min_go
 Readme: `gemtrader/gemtrader.txt`.
 
 ## Installing on Resurrection
-1. Copy `gemtrader.php` and the `gemtrader/` folder into the game's `modules/` folder.
+1. Unzip `gemtrader.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gemtrader.php` in `modules/`, the `gemtrader/` folder in `modules/` and this README in `docs/gemtrader/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gemtrader` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

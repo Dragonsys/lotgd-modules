@@ -12,7 +12,9 @@ recipes, levels and prices are settings, and the profession works as soon as it 
 `gpwoodcutting.php`, so this module has no support folder.
 
 ## Installing on Resurrection
-1. Copy `gpwoodcutting.php` into the game's `modules/` folder. Copy the `assets/gpwoodcutting` folder into the game's `assets/` folder.
+1. Unzip `gpwoodcutting.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gpwoodcutting.php` in `modules/`, its banner and `LICENSE` in `assets/gpwoodcutting/` and this README in
+   `docs/gpwoodcutting/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gpwoodcutting` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

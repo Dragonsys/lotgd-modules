@@ -25,10 +25,11 @@ The default rewards are 100 experience plus 25 for each level, 100 gold plus 50 
 ## Installing on Resurrection
 Needs Resurrection Enhanced 1.8.0 or later.
 
-1. Install and activate [Quest Hall](../questhall/README.md) 1.2.0 first.
-2. Copy `lostbean.php` into the game's `modules/` folder and the `assets/lostbean` folder into the game's `assets/` folder.
-3. Leave the file exactly as it is. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
-4. In the game, open the Modules page and its Not installed list, install the module, then activate it.
+1. Unzip `lostbean.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `lostbean.php` in `modules/`, its banner and `LICENSE` in `assets/lostbean/` and this README in
+   `docs/lostbean/`.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+3. In the game, open the Modules page and its Not installed list. Install and activate [Quest Hall](../questhall/README.md) 1.2.0 first, then install this module and activate it.
 
 The banner picture is shown through the game's `scene` hook.
 

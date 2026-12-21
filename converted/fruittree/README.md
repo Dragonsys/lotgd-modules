@@ -10,7 +10,8 @@ follow them (two buffs: Fruit Fly, 40 rounds, defence x0.9; Annoying Fly, 50 rou
 wounded, they gain about 10% of their current hitpoints.
 
 ## Installing on Resurrection
-1. Copy `fruittree.php` into the game's `modules/` folder.
+1. Unzip `fruittree.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `fruittree.php` in `modules/` and this README in `docs/fruittree/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `fruittree` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

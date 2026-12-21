@@ -9,7 +9,8 @@ A short forest event: the forest is on fire and the player runs for their life, 
 one left. There are no choices.
 
 ## Installing on Resurrection
-1. Copy `forestfire.php` into the game's `modules/` folder.
+1. Unzip `forestfire.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `forestfire.php` in `modules/` and this README in `docs/forestfire/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forestfire` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

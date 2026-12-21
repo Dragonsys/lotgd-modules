@@ -11,7 +11,8 @@ are added, and its picture and description are shown (players can turn these off
 player may find the extra gem.
 
 ## Installing on Resurrection
-1. Copy `creatureaddon.php` into the game's `modules/` folder.
+1. Unzip `creatureaddon.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `creatureaddon.php` in `modules/` and this README in `docs/creatureaddon/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `creatureaddon` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

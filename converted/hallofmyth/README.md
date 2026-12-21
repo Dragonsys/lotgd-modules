@@ -11,7 +11,8 @@ gems while keeping the gold), or sacrifice themselves (one in four get a randoml
 hitpoints, with a news line; the rest are left with 1 hitpoint and no forest fights). Running away does nothing.
 
 ## Installing on Resurrection
-1. Copy `hallofmyth.php` into the game's `modules/` folder.
+1. Unzip `hallofmyth.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `hallofmyth.php` in `modules/` and this README in `docs/hallofmyth/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `hallofmyth` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

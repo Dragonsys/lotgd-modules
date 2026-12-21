@@ -10,7 +10,8 @@ costing 1 forest fight (if they have one); otherwise the player walks around the
 by its author from the "Rabbit Hole" module; the text mentions unpaid drugs, which may not suit every server.
 
 ## Installing on Resurrection
-1. Copy `hoodlems.php` into the game's `modules/` folder.
+1. Unzip `hoodlems.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `hoodlems.php` in `modules/` and this README in `docs/hoodlems/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `hoodlems` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

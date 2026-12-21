@@ -9,7 +9,8 @@ Hands out free donation points, for servers that use donation points as an in-ga
 Each new day the player gets a few points (default 1), and each dragon kill gives more (default 20) with a message.
 
 ## Installing on Resurrection
-1. Copy `donationday.php` and the `donationday/` folder into the game's `modules/` folder.
+1. Unzip `donationday.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `donationday.php` in `modules/`, the `donationday/` folder in `modules/` and this README in `docs/donationday/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `donationday` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

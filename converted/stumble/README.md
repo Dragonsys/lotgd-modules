@@ -10,7 +10,8 @@ rock and loses a share of their maximum hitpoints. If that kills them they lose 
 a news line is posted; otherwise they find some gems in the grass (or, with the reward set to 0, just a laughing bunny).
 
 ## Installing on Resurrection
-1. Copy `stumble.php` into the game's `modules/` folder.
+1. Unzip `stumble.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `stumble.php`
+   in `modules/` and this README in `docs/stumble/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `stumble` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

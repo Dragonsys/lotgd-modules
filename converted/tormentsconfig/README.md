@@ -10,7 +10,8 @@ range. On each new day, for players with at least `mindk` dragon kills and fewer
 it adds `torments` - 10 to the player's grave fights. With the default of 10 nothing changes.
 
 ## Installing on Resurrection
-1. Copy `tormentsconfig.php` into the game's `modules/` folder.
+1. Unzip `tormentsconfig.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `tormentsconfig.php` in `modules/` and this README in `docs/tormentsconfig/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `tormentsconfig` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

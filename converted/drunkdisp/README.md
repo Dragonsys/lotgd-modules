@@ -10,7 +10,8 @@ Adds "Sobriety" under Extra Info in the character stats. The bundled drinks modu
 of -1 shows the `sober` text. Installing refuses if the drinks module is not installed.
 
 ## Installing on Resurrection
-1. Copy `drunkdisp.php` into the game's `modules/` folder.
+1. Unzip `drunkdisp.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `drunkdisp.php` in `modules/` and this README in `docs/drunkdisp/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `drunkdisp` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

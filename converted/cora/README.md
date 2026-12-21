@@ -12,7 +12,8 @@ against a foe one level above the player ("little Cora" below level 5, "mighty C
 `fightexp` percent more experience and a news line, a loss is death in the forest. The text was translated from German.
 
 ## Installing on Resurrection
-1. Copy `cora.php` into the game's `modules/` folder.
+1. Unzip `cora.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `cora.php` in
+   `modules/` and this README in `docs/cora/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `cora` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

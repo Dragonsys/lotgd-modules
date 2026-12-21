@@ -11,7 +11,9 @@ Shades show "Speak to the Living" under Places, which opens the village's chat (
 pass is used up by one visit. The pass is gone at the next new day either way.
 
 ## Installing on Resurrection
-1. Copy `gravespeak.php` into the game's `modules/` folder, and the `assets/gravespeak` folder into the game's `assets/` folder.
+1. Unzip `gravespeak.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gravespeak.php` in `modules/`, its banner and `LICENSE` in `assets/gravespeak/` and this README in
+   `docs/gravespeak/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravespeak` 1.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

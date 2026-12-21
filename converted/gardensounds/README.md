@@ -10,7 +10,8 @@ one of ten lines (a bird, the wind, a squirrel, children playing and so on), pic
 choices, costs or effects.
 
 ## Installing on Resurrection
-1. Copy `gardensounds.php` into the game's `modules/` folder.
+1. Unzip `gardensounds.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gardensounds.php` in `modules/` and this README in `docs/gardensounds/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gardensounds` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

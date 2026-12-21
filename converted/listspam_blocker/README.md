@@ -11,7 +11,8 @@ hits, visitors from it who are not signed in get a "Too many accesses... try aga
 are never blocked. About one hit in 50 clears out subnets first seen more than a day ago.
 
 ## Installing on Resurrection
-1. Copy `listspam_blocker.php` into the game's `modules/` folder.
+1. Unzip `listspam_blocker.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `listspam_blocker.php` in `modules/` and this README in `docs/listspam_blocker/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `listspam_blocker` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

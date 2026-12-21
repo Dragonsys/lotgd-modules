@@ -9,7 +9,8 @@ Adds a mount's dragon-kill requirement ("DK", its `mountdkcost`) and its databas
 the mount editor's list, each controlled by a setting.
 
 ## Installing on Resurrection
-1. Copy `mountdkdisplay.php` into the game's `modules/` folder.
+1. Unzip `mountdkdisplay.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `mountdkdisplay.php` in `modules/` and this README in `docs/mountdkdisplay/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mountdkdisplay` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

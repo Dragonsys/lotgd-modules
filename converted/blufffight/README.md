@@ -11,7 +11,8 @@ may climb up or leave. At the cave they can fight, grab some gold and run, or ju
 with level and dragon kills. Grabbing sets the player's gold to a small amount and hurts them; losing the fight kills.
 
 ## Installing on Resurrection
-1. Copy `blufffight.php` into the game's `modules/` folder.
+1. Unzip `blufffight.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `blufffight.php` in `modules/` and this README in `docs/blufffight/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `blufffight` 1.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

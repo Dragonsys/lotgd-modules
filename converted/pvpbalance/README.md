@@ -10,7 +10,8 @@ outside the allowed range is left off the PvP list, and a line names the ones sl
 "a frightening foe"). The allowed range is a fixed number of dragon kills, widened by a percentage of the attacker's own kills.
 
 ## Installing on Resurrection
-1. Copy `pvpbalance.php` into the game's `modules/` folder.
+1. Unzip `pvpbalance.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `pvpbalance.php` in `modules/` and this README in `docs/pvpbalance/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `pvpbalance` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

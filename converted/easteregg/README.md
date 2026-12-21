@@ -11,7 +11,8 @@ gems, otherwise the Easter Bunny thanks the player with `mingold`–`maxgold` go
 egg. The event can turn up all year; only the reward is limited to the window.
 
 ## Installing on Resurrection
-1. Copy `easteregg.php` into the game's `modules/` folder.
+1. Unzip `easteregg.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `easteregg.php` in `modules/` and this README in `docs/easteregg/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `easteregg` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

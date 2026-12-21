@@ -12,7 +12,8 @@ and a full heal), a lonely troll, an old hag, a clumsy fop, death, a retreat wit
 all gold on hand.
 
 ## Installing on Resurrection
-1. Copy `distress.php` into the game's `modules/` folder.
+1. Unzip `distress.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `distress.php` in `modules/` and this README in `docs/distress/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `distress` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

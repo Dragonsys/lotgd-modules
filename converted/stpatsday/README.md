@@ -8,7 +8,8 @@
 A short three-step forest quest. Over three sightings a player meets a young leprechaun who lost his pot of gold, finds the pot, and returns it. The leprechaun then offers a wish of gold or gems. Four times in six he pays the chosen reward; otherwise he runs off and drops a smaller amount. News lines are posted. One sighting in four is only a glimpse of a leprechaun and does not move the quest on.
 
 ## Installing on Resurrection
-1. Copy `stpatsday.php` into the game's `modules/` folder.
+1. Unzip `stpatsday.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `stpatsday.php` in `modules/` and this README in `docs/stpatsday/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `stpatsday` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

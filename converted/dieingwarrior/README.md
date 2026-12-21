@@ -10,7 +10,8 @@ and the underworld lord, displeased by the mercy, takes away some favour; one ti
 gains favour; otherwise nothing happens. The amount is random between `minfavor` and `maxfavor` (5-10 by default).
 
 ## Installing on Resurrection
-1. Copy `dieingwarrior.php` into the game's `modules/` folder.
+1. Unzip `dieingwarrior.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dieingwarrior.php` in `modules/` and this README in `docs/dieingwarrior/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dieingwarrior` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

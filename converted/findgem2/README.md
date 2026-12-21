@@ -9,7 +9,8 @@ A replacement for the core Find Gem forest event: the player finds one gem, show
 texts (a pouch under a shrub, a sparkling stone, a wizard's stick, a corpse and so on). Logged in the debug log.
 
 ## Installing on Resurrection
-1. Copy `findgem2.php` into the game's `modules/` folder.
+1. Unzip `findgem2.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `findgem2.php` in `modules/` and this README in `docs/findgem2/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `findgem2` 3.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

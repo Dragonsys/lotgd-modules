@@ -11,7 +11,8 @@ who fights at their side as a buff for 3 to 18 rounds. Hiring is limited per day
 has too few gems is attacked and loses 9% of their hitpoints (never below 1).
 
 ## Installing on Resurrection
-1. Copy `mercs.php` into the game's `modules/` folder.
+1. Unzip `mercs.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `mercs.php` in
+   `modules/` and this README in `docs/mercs/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mercs` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

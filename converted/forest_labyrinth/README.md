@@ -11,7 +11,9 @@ there is a chance they get lost and permanently lose a random part of the excess
 hitpoints, with a news line and a debug log entry. Otherwise they find the way out and nothing happens.
 
 ## Installing on Resurrection
-1. Copy `forest_labyrinth.php` and the `forest_labyrinth/` folder into the game's `modules/` folder.
+1. Unzip `forest_labyrinth.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `forest_labyrinth.php` in `modules/`, the `forest_labyrinth/` folder in `modules/` and this README in
+   `docs/forest_labyrinth/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forest_labyrinth` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

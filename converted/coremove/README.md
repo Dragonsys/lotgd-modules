@@ -11,7 +11,8 @@ Boulevard, Market Street or Tavern Street. For each location switched on, the or
 under the chosen heading as `<file>.php?1`, so the block does not catch the new link.
 
 ## Installing on Resurrection
-1. Copy `coremove.php` into the game's `modules/` folder.
+1. Unzip `coremove.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `coremove.php` in `modules/` and this README in `docs/coremove/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `coremove` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

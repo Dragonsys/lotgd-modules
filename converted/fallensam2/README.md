@@ -9,7 +9,8 @@ A more generous variant of Fallen Samurai, with no choices: the player finds a d
 to level × `maxgold` gold from his pouch, and reads his journal for +2 attack, +2 defence and +1000 experience.
 
 ## Installing on Resurrection
-1. Copy `fallensam2.php` into the game's `modules/` folder.
+1. Unzip `fallensam2.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `fallensam2.php` in `modules/` and this README in `docs/fallensam2/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `fallensam2` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

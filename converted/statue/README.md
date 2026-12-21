@@ -11,7 +11,8 @@ newest hero, by name. If `showonindex` is on, the login page says "The most rece
 time any player slays the dragon they become the hero. The module has no page of its own.
 
 ## Installing on Resurrection
-1. Copy `statue.php` into the game's `modules/` folder.
+1. Unzip `statue.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `statue.php` in
+   `modules/` and this README in `docs/statue/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `statue` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

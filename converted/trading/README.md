@@ -11,9 +11,10 @@ items and making a limited number of trades a day. The goods are shown in the ch
 Robbers", can take goods, gold or gems. Dragon kills empty the pack.
 
 ## Installing on Resurrection
-1. Copy `trading.php` into the game's `modules/` folder. (The original is split into `trading.php` and the support files
-   `lib/trading.php` and `lib/trading_event.php`; they are merged into this one file, so there is no support folder.)
-   Also copy the `assets/trading` folder into the game's `assets/` folder.
+1. Unzip `trading.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `trading.php`
+   in `modules/`, its banner and `LICENSE` in `assets/trading/` and this README in `docs/trading/`. The original is
+   split into `trading.php` and the support files `lib/trading.php` and `lib/trading_event.php`; they are merged into
+   this one file, so there is no support folder.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `trading` 3.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

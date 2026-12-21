@@ -12,7 +12,8 @@ level, either the player's own or (with `aug`) a random one of the game's specia
 A player with no specialty cannot read them.
 
 ## Installing on Resurrection
-1. Copy `madmonk.php` into the game's `modules/` folder.
+1. Unzip `madmonk.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `madmonk.php`
+   in `modules/` and this README in `docs/madmonk/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `madmonk` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

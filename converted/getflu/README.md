@@ -11,7 +11,8 @@ spreads to clan members at the new day and between players in PvP, and a cured p
 Hall of Fame page lists everyone who has the flu.
 
 ## Installing on Resurrection
-1. Copy `getflu.php` into the game's `modules/` folder, and the `assets/getflu` folder into the game's `assets/` folder.
+1. Unzip `getflu.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `getflu.php` in
+   `modules/`, its banner and `LICENSE` in `assets/getflu/` and this README in `docs/getflu/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `getflu` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

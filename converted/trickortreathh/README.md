@@ -13,7 +13,9 @@ charm, protection, and bonus experience on the next forest wins. The monster nam
 ## Installing on Resurrection
 Install and activate **Haunted House** (`hauntedhouse`) first.
 
-1. Copy `trickortreathh.php` into the game's `modules/` folder, and the `assets/trickortreathh` folder into the game's `assets/` folder.
+1. Unzip `trickortreathh.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `trickortreathh.php` in `modules/`, its banner and `LICENSE` in `assets/trickortreathh/` and this README in
+   `docs/trickortreathh/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `trickortreathh` 2.1.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

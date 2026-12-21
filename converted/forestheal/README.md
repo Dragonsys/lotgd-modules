@@ -10,7 +10,8 @@ healer who takes a random number of hitpoints, never killing. Otherwise she heal
 maximum; a player already at full health loses a forest fight instead.
 
 ## Installing on Resurrection
-1. Copy `forestheal.php` into the game's `modules/` folder.
+1. Unzip `forestheal.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `forestheal.php` in `modules/` and this README in `docs/forestheal/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forestheal` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

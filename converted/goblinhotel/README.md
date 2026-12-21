@@ -10,7 +10,9 @@ A Halloween bar in the village, the seasonal version of the Holiday Hotel. "The 
 It needs the `drinks` module (1.1), which Resurrection bundles. Leave the Holiday Hotel module as it is; this one is the seasonal copy.
 
 ## Installing on Resurrection
-1. Copy `goblinhotel.php` into the game's `modules/` folder, and the `assets/goblinhotel` folder into the game's `assets/` folder.
+1. Unzip `goblinhotel.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `goblinhotel.php` in `modules/`, its banner and `LICENSE` in `assets/goblinhotel/` and this README in
+   `docs/goblinhotel/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `goblinhotel` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

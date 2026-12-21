@@ -11,7 +11,8 @@ some of their bank gold. Either a percentage of the balance (default 5%) or a ra
 Ye Olde Mail from "Bank Management" or directly in the event text, and the loss is written to the debug log.
 
 ## Installing on Resurrection
-1. Copy `losebankgold.php` into the game's `modules/` folder.
+1. Unzip `losebankgold.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `losebankgold.php` in `modules/` and this README in `docs/losebankgold/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `losebankgold` 4.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

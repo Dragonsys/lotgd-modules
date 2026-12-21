@@ -11,10 +11,11 @@ the player drowns and loses all gold on hand. Refusing costs a forest fight and 
 alignment module active, rescuing raises the player's alignment and refusing lowers it.
 
 ## Installing on Resurrection
-The `drowning/` folder holds only the original's readme; copying it is optional. For the alignment effects, install
+The `drowning/` folder holds only the original's readme. For the alignment effects, install
 the converted Alignment Core module (`alignment`) as well; without it the event works and skips them.
 
-1. Copy `drowning.php` (and the `drowning/` folder, if there is one) into the game's `modules/` folder.
+1. Unzip `drowning.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `drowning.php` in `modules/`, the `drowning/` folder in `modules/` and this README in `docs/drowning/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `drowning` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

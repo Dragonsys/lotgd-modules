@@ -8,7 +8,8 @@
 During a date window (default December 15 to 25) the game text is re-themed for Christmas: the forest becomes the Winter Wonderland, the dragon the Abominable Snowman, the Bank Scrooge's House, the inn an Igloo, the village and the capital the North Pole, and so on. Players can opt out with a preference.
 
 ## Installing on Resurrection
-1. Copy `holiday_xmas.php` into the game's `modules/` folder.
+1. Unzip `holiday_xmas.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `holiday_xmas.php` in `modules/` and this README in `docs/holiday_xmas/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_xmas` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

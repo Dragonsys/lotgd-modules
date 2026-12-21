@@ -12,7 +12,8 @@ and shows only the picks (unblocked), so the village looks a little different ev
 page.
 
 ## Installing on Resurrection
-1. Copy `vmodswitch.php` into the game's `modules/` folder.
+1. Unzip `vmodswitch.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `vmodswitch.php` in `modules/` and this README in `docs/vmodswitch/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `vmodswitch` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

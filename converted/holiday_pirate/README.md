@@ -8,7 +8,8 @@
 On September 19 (Talk Like a Pirate Day, configurable) the game text is rewritten into pirate speak: you/your become ye/yer, "the" becomes "th'", "-ing" becomes "-in'", is/am become "be", he/she become "that scalliwag", gold and money become "pieces o' eight", hello becomes ahoy. Some additions are random (", arr.", ", matey,", ". Avast,"). Players can opt out with a preference.
 
 ## Installing on Resurrection
-1. Copy `holiday_pirate.php` into the game's `modules/` folder.
+1. Unzip `holiday_pirate.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `holiday_pirate.php` in `modules/` and this README in `docs/holiday_pirate/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_pirate` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

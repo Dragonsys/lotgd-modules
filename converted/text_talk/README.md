@@ -10,7 +10,9 @@ Lets each player pick a way of speaking: normal, "Elflike" or "Trollike". Their 
 Other modules can add speech styles through the `texttalk-str`, `texttalk-preg`, and `texttalk-cline` hooks.
 
 ## Installing on Resurrection
-1. Copy `text_talk.php` and the `text_talk/` folder (it holds the original `readme.txt`) into the game's `modules/` folder.
+1. Unzip `text_talk.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `text_talk.php` in `modules/`, the `text_talk/` folder in `modules/` and this README in `docs/text_talk/`. The
+   `text_talk/` folder holds the original `readme.txt`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `text_talk` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

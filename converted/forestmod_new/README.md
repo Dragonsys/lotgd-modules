@@ -11,7 +11,9 @@ original also added three "till the end" search links (Slumber, Seek out, Thrill
 automatically to the finish; on Resurrection those are gone (see Limits).
 
 ## Installing on Resurrection
-1. Copy `forestmod_new.php` into the game's `modules/` folder, and the `assets/forestmod_new` folder into the game's `assets/` folder.
+1. Unzip `forestmod_new.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `forestmod_new.php` in `modules/`, its banner and `LICENSE` in `assets/forestmod_new/` and this README in
+   `docs/forestmod_new/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `forestmod_new` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

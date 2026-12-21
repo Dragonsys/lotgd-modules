@@ -13,7 +13,8 @@ good. The event only happens to players with at least `dkprot` dragon kills, no 
 left, and more than `dayprot` days since their last fall.
 
 ## Installing on Resurrection
-1. Copy `quicksand.php` into the game's `modules/` folder.
+1. Unzip `quicksand.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `quicksand.php` in `modules/` and this README in `docs/quicksand/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `quicksand` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ race (Elf, Troll and Dwarf get modifiers) and range from charm and buffs to losi
 the weapon or armour destroyed.
 
 ## Installing on Resurrection
-1. Copy `elessasfall.php` into the game's `modules/` folder.
+1. Unzip `elessasfall.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `elessasfall.php` in `modules/` and this README in `docs/elessasfall/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `elessasfall` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

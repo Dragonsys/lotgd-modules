@@ -10,7 +10,8 @@ a reason the administrator writes. The number of players who get it can be limit
 gift once on 10 May each year (the author's birthday); that is built into the code.
 
 ## Installing on Resurrection
-1. Copy `gforadate.php` and the `gforadate/` folder into the game's `modules/` folder.
+1. Unzip `gforadate.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gforadate.php` in `modules/`, the `gforadate/` folder in `modules/` and this README in `docs/gforadate/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gforadate` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

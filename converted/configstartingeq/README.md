@@ -10,7 +10,8 @@ the configured names, and so do players after a dragon kill. Only the names chan
 the core sets them. The original was released under CC BY-NC-SA 2.5; this conversion is released under CC BY-NC-SA 4.0.
 
 ## Installing on Resurrection
-1. Copy `configstartingeq.php` into the game's `modules/` folder.
+1. Unzip `configstartingeq.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `configstartingeq.php` in `modules/` and this README in `docs/configstartingeq/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `configstartingeq` 2.0.1 is on the
    game's compatible module list, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On

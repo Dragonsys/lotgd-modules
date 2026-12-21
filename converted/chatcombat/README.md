@@ -10,7 +10,9 @@ the Main Arena, the Space Arena and the Alternate Dimension. Each has a short de
 (20 lines, "yells"). There are no game mechanics.
 
 ## Installing on Resurrection
-1. Copy `chatcombat.php` into the game's `modules/` folder, and the `assets/chatcombat` folder into the game's `assets/` folder.
+1. Unzip `chatcombat.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `chatcombat.php` in `modules/`, its banner and `LICENSE` in `assets/chatcombat/` and this README in
+   `docs/chatcombat/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `chatcombat` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

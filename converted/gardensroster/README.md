@@ -10,7 +10,8 @@ viewer is shown as "Yourself"). Entering the gardens marks the player as there; 
 Only players marked, signed in and active within the login timeout are listed; nothing is shown if nobody is there.
 
 ## Installing on Resurrection
-1. Copy `gardensroster.php` into the game's `modules/` folder.
+1. Unzip `gardensroster.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gardensroster.php` in `modules/` and this README in `docs/gardensroster/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gardensroster` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

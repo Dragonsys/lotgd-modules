@@ -10,7 +10,8 @@ player's specialty uses for the day are restored (instead of the specialty level
 specialty are turned away by fairies. The event happens at most once a day.
 
 ## Installing on Resurrection
-1. Copy `foilwench2.php` into the game's `modules/` folder.
+1. Unzip `foilwench2.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `foilwench2.php` in `modules/` and this README in `docs/foilwench2/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `foilwench2` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

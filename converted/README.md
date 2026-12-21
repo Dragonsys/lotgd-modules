@@ -52,7 +52,8 @@ Every converted module also gets these changes to its module info:
   module. Once the conversion has passed its test, the version's last part goes up by one (2.0 becomes 2.0.1) and the
   link is set to the module's zip in the public GitHub copy of this repository,
   `https://github.com/Dragonsys/lotgd-modules/raw/master/converted/<module>/<module>.zip`. That zip holds everything
-  in `converted/<module>/` and is rebuilt whenever the module changes;
+  in `converted/<module>/`, laid out like the game's folder (see [Installing one](#installing-one)), and is rebuilt
+  whenever the module changes;
 - "Converted by Eric Baugh" is added to its author.
 
 The version in a module's file is the version a server checks: Dragonsys/lotgd-resurrection-enhanced's compatible
@@ -74,9 +75,11 @@ A change to a README, an image or another file that is not PHP does not affect t
 
 ## Installing one
 
-1. Copy the module's files into the game's folders as its README says: the `.php` file (and its folder of the same
-   name, if it has one) into `modules/`, any `lib/` files into `modules/lib/`, and any `images/` folder into the
-   game's `images/`. Leave the files exactly as they are.
+1. Unzip the module's zip into the game's folder (the folder that holds `modules/` and `assets/`). The zip is laid out
+   like the game's folder, so nothing needs sorting: `<module>.php` goes into `modules/`, any `lib/` files into
+   `modules/lib/`, the module's own folder (if it has one) into `modules/<module>/`, and any `assets/` and `images/`
+   folders into the game's `assets/` and `images/`. The module's README goes into `docs/<module>/README.md`, so it
+   never replaces the game's own README. Leave the files exactly as they are.
 2. On Dragonsys/lotgd-resurrection-enhanced there is nothing else to add: a tested module whose files match is on its
    compatible module list, and an edited file is listed under Not installed with the reason, and never loaded. On
    Resurrection itself, which installs only its bundled modules, add the module's name to

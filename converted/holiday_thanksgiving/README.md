@@ -8,7 +8,8 @@
 On Thanksgiving (default November 24, configurable) the game words are swapped for Thanksgiving jokes: Dragon becomes Turkey, Forest the Place of Thanks, the village and the capital Plymouth Rock, Bank Squanto's TeePee, the inn a cornucopia, ale cranberry juice, kill and Slay harvest. "Gobble." is added after every sentence and "gobble gobble," after every comma. Players can opt out with a preference.
 
 ## Installing on Resurrection
-1. Copy `holiday_thanksgiving.php` into the game's `modules/` folder.
+1. Unzip `holiday_thanksgiving.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `holiday_thanksgiving.php` in `modules/` and this README in `docs/holiday_thanksgiving/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `holiday_thanksgiving` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

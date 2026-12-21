@@ -8,7 +8,8 @@
 A Valentine's Day random event in the forest and the village. A figure in a red cloak asks the player to be their valentine. Saying yes reveals a beautiful man or woman with random hair and eyes, and the two spend the day together. On the next new day the player finds a thank-you note with 1 to 5 gems in it. Saying no does nothing.
 
 ## Installing on Resurrection
-1. Copy `valentine.php` into the game's `modules/` folder.
+1. Unzip `valentine.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `valentine.php` in `modules/` and this README in `docs/valentine/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `valentine` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

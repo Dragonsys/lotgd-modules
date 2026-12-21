@@ -11,7 +11,8 @@ the Shades: the Talisman tries to bring them back. There is a chance (`max`, def
 way the Talisman is used up. A player holds one Talisman at a time.
 
 ## Installing on Resurrection
-1. Copy `abc.php` into the game's `modules/` folder, and the `assets/abc` folder into the game's `assets/` folder.
+1. Unzip `abc.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `abc.php` in
+   `modules/`, its banner and `LICENSE` in `assets/abc/` and this README in `docs/abc/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `abc` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

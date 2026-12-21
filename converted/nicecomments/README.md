@@ -10,7 +10,9 @@ Rewrites chat lines as they are posted. Short chat words become emotes or full w
 lowered, keeping the first letter of each word. Each of the three groups can be switched off.
 
 ## Installing on Resurrection
-1. Copy `nicecomments.php` and the `nicecomments/` folder (it holds `dohook.php`) into the game's `modules/` folder.
+1. Unzip `nicecomments.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `nicecomments.php` in `modules/`, the `nicecomments/` folder in `modules/` and this README in `docs/nicecomments/`.
+   The `nicecomments/` folder holds `dohook.php`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `nicecomments` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

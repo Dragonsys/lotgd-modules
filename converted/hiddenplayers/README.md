@@ -10,7 +10,8 @@ of it. It lists logged-in, unlocked accounts active within the login timeout, hi
 whose `hidden` preference is set. Admins mark accounts as hidden in the Accounts editor (module preferences).
 
 ## Installing on Resurrection
-1. Copy `hiddenplayers.php` into the game's `modules/` folder.
+1. Unzip `hiddenplayers.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `hiddenplayers.php` in `modules/` and this README in `docs/hiddenplayers/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `hiddenplayers` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

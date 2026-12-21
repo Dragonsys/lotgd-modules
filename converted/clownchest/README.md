@@ -11,7 +11,8 @@ armor upgrade, or some gold). Otherwise the chest either gives a reward (charm, 
 Ramius) or springs the guessed trap: a poison cloud, an explosion that leaves 1 hitpoint, or a weakening charm.
 
 ## Installing on Resurrection
-1. Copy `clownchest.php` into the game's `modules/` folder.
+1. Unzip `clownchest.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `clownchest.php` in `modules/` and this README in `docs/clownchest/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `clownchest` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

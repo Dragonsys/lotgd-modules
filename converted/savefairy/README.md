@@ -9,7 +9,8 @@ A tiny forest event: the player hears a squeal, finds a fairy caught in a spider
 the player with pixie dust, giving 1 charm. Text only, no choices.
 
 ## Installing on Resurrection
-1. Copy `savefairy.php` into the game's `modules/` folder.
+1. Unzip `savefairy.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `savefairy.php` in `modules/` and this README in `docs/savefairy/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `savefairy` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

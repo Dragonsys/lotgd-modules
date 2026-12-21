@@ -10,7 +10,8 @@ gems angers her, and the player's soul points and grave fights drop to 0. Asking
 (one time in four all three): 2-4 gems, 300-1500 gold, and a "Continue" link to `newday.php` ("A new life").
 
 ## Installing on Resurrection
-1. Copy `oasis.php` into the game's `modules/` folder.
+1. Unzip `oasis.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `oasis.php` in
+   `modules/` and this README in `docs/oasis/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `oasis` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

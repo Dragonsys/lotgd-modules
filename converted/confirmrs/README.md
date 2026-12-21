@@ -10,7 +10,9 @@ or a character after a dragon kill) the new day page shows "I don't want this ra
 A button takes the choice back and sends the player to the matching choice page to pick again. Each choice can be taken back once per life.
 
 ## Installing on Resurrection
-1. Copy `confirmrs.php` (and the `confirmrs/` folder, which holds the original read-me) into the game's `modules/` folder.
+1. Unzip `confirmrs.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `confirmrs.php` in `modules/`, the `confirmrs/` folder in `modules/` and this README in `docs/confirmrs/`. The
+   `confirmrs/` folder holds the original read-me.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `confirmrs` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

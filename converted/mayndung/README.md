@@ -12,7 +12,8 @@ and enjoy it** (one forest fight lost, hitpoints cut to 10%). Hitpoints never dr
 choice, **Fight**, is not part of this conversion (see below).
 
 ## Installing on Resurrection
-1. Copy `mayndung.php` into the game's `modules/` folder.
+1. Unzip `mayndung.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `mayndung.php` in `modules/` and this README in `docs/mayndung/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mayndung` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

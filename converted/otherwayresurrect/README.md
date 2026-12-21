@@ -11,7 +11,9 @@ combat buff that weakens attack and defence ("Resurrection Side Effects"), and, 
 forest or fight other players for the rest of the day. The admin can also hide the game's normal resurrection.
 
 ## Installing on Resurrection
-1. Copy `otherwayresurrect.php` into the game's `modules/` folder, and the `assets/otherwayresurrect` folder into the game's `assets/` folder.
+1. Unzip `otherwayresurrect.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `otherwayresurrect.php` in `modules/`, its banner and `LICENSE` in `assets/otherwayresurrect/` and this README in
+   `docs/otherwayresurrect/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `otherwayresurrect` 2.1.0 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

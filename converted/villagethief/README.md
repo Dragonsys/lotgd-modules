@@ -11,7 +11,8 @@ bumps into them, a stranger drops a basket, a brush against the sleeve, a woman 
 has at least that many), or nothing. There are no choices; the player gets a link back to the village.
 
 ## Installing on Resurrection
-1. Copy `villagethief.php` into the game's `modules/` folder.
+1. Unzip `villagethief.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `villagethief.php` in `modules/` and this README in `docs/villagethief/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `villagethief` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

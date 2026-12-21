@@ -13,7 +13,8 @@ With the Alignment Core module some outcomes depend on, and change, the player's
 ## Installing on Resurrection
 The Alignment Core (`alignment`) is optional. Without it the player is treated as evil in the events that ask.
 
-1. Copy `dwarfpak.php` into the game's `modules/` folder.
+1. Unzip `dwarfpak.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dwarfpak.php` in `modules/` and this README in `docs/dwarfpak/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dwarfpak` 3.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

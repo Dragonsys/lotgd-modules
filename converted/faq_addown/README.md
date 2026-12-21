@@ -11,7 +11,8 @@ is on, a "Site Rules" link on the login page shows the `randg` text. Line breaks
 Both pages can be viewed without logging in.
 
 ## Installing on Resurrection
-1. Copy `faq_addown.php` into the game's `modules/` folder.
+1. Unzip `faq_addown.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `faq_addown.php` in `modules/` and this README in `docs/faq_addown/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `faq_addown` 1.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

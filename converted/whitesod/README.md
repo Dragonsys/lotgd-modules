@@ -12,7 +12,8 @@ lower). While the fight goes on it may steal forest fights. Winning pays experie
 `levellimit`.
 
 ## Installing on Resurrection
-1. Copy `whitesod.php` into the game's `modules/` folder.
+1. Unzip `whitesod.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `whitesod.php` in `modules/` and this README in `docs/whitesod/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `whitesod` 4.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

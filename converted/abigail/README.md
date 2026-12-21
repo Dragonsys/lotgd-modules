@@ -11,7 +11,8 @@ next new day the partner's note arrives: the gift was liked (+2 charm) or not (-
 Abigail sends her away for 10 game days. Other modules can add gift names through the `abigail-gifts` hook.
 
 ## Installing on Resurrection
-1. Copy `abigail.php` into the game's `modules/` folder.
+1. Unzip `abigail.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `abigail.php`
+   in `modules/` and this README in `docs/abigail/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `abigail` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ survive but lose all remaining forest turns; in High spirits they survive with 5
 above 95% health, otherwise they die; in Very High spirits they find level × 25–75 gold and lose one turn.
 
 ## Installing on Resurrection
-1. Copy `lightningrod.php` and the `lightningrod/` folder into the game's `modules/` folder.
+1. Unzip `lightningrod.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `lightningrod.php` in `modules/`, the `lightningrod/` folder in `modules/` and this README in `docs/lightningrod/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lightningrod` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

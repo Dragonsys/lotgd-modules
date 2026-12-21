@@ -11,7 +11,8 @@ carries them off to its cave, and the only way on is "Attack the Dragon", the ga
 cave intro.
 
 ## Installing on Resurrection
-1. Copy `dragonattack.php` into the game's `modules/` folder.
+1. Unzip `dragonattack.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `dragonattack.php` in `modules/` and this README in `docs/dragonattack/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dragonattack` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

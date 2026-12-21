@@ -16,7 +16,7 @@ A forest special where the player mixes three of six coloured chemicals into a p
   - 25-29: +4-9 charm; 30-34: +1-2 turns; 35-39: attack or defence x1.25 buff for 100 rounds; 40-44: +2-4 turns
   - 45-49: x1.33 buff for 150 rounds; 50-54: +1 max HP or +50 HP; 55-59: x1.5 buff for 200 rounds
   - 60-64: HP cut to 75%; 65-69: small explosion, HP cut to 5%; 70+: explosion, player dies (morgue module records the cause if active).
-- **Install:** the module expects its images in the game's `images/` folder. Copy `modules/secretlab/images/*.gif` there.
+- **Install:** the module expects its images in the game's `images/` folder; the download puts them there.
 
 ## Settings
 None declared. Hidden settings `jar1`-`jar6` hold the current jar strengths (shared by all players).
@@ -29,7 +29,7 @@ None declared. Hidden prefs used: `oldjar` (last picture shown), `mix` (bottles 
 - `dohook` is an empty stub; no other hooks.
 
 ## Database & files
-No tables. Code is split into `modules/lib/secretlab.php` (page logic) and `modules/lib/secretlab_func.php` (display helpers). Images bundled in `modules/secretlab/images/`.
+No tables. Code is split into `modules/lib/secretlab.php` (page logic) and `modules/lib/secretlab_func.php` (display helpers). Images bundled in `images/`.
 
 ## Notes
 - The jar strengths are module settings, so players in the lab at the same time affect each other's jars (the author says this is intended).

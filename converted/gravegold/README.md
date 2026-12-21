@@ -10,7 +10,8 @@ The reward is a random amount per level (10 to 40 gold by default, times the pla
 and the page says how much was found.
 
 ## Installing on Resurrection
-1. Copy `gravegold.php` into the game's `modules/` folder.
+1. Unzip `gravegold.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `gravegold.php` in `modules/` and this README in `docs/gravegold/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `gravegold` 2.0.2 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

@@ -11,7 +11,8 @@ are added (negative values subtract); gold cannot go below 0, and hit points, at
 chance field is also offered (see Limits).
 
 ## Installing on Resurrection
-1. Copy `creaturestats.php` into the game's `modules/` folder.
+1. Unzip `creaturestats.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `creaturestats.php` in `modules/` and this README in `docs/creaturestats/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `creaturestats` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection

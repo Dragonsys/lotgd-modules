@@ -10,7 +10,8 @@ A forest event for players who have already challenged their master today. Once 
 chance, default 50%), they may challenge their master again today. Otherwise only a rustle in the bushes.
 
 ## Installing on Resurrection
-1. Copy `bluspring.php` into the game's `modules/` folder.
+1. Unzip `bluspring.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
+   `bluspring.php` in `modules/` and this README in `docs/bluspring/`.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `bluspring` 2.0.1 is on the game's
    compatible module list, and the Modules page installs it only while each of its PHP files is the tested one (line
    ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection
