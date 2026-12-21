@@ -134,8 +134,11 @@ function questhall_dohook($hookname,$args){
 		db_query("DELETE FROM " . db_prefix("questhall_log"));
 		break;
 	case "faq-entries":
-		// Asked for visitors too: nothing per player is read here, only the hall's settings.
+		// Asked for visitors too: nothing per player is read here, only the hall's settings. 'page' => true gives the
+		// module its own F.A.Q. page (petition.php?op=faqmodules&module=questhall), titled by 'pagetitle'.
 		$args['entries'] = questhall_faq_entries();
+		$args['page'] = true;
+		$args['pagetitle'] = "Quest Hall: Frequently Asked Questions";
 		break;
 	}
 	return $args;
@@ -163,11 +166,13 @@ function questhall_faq_entries(): array {
 		$buys[] = "experience, " . $percent . " percent of what you still need for the next level, never enough to level up (" . $cost . " " . ($cost === 1 ? "point" : "points") . ")";
 	}
 	if (($cost = questhall_cost("cost_fight")) > 0) $buys[] = "one extra forest fight, once a day (" . $cost . " " . ($cost === 1 ? "point" : "points") . ")";
-	$text = "Quest points are earned only by finishing quests. They cannot be bought. You keep them through every dragon you slay, and spend them in the Quest Hall. ";
-	if (count($buys) > 0) $text .= "Right now they buy: " . implode("; ", $buys) . ". ";
-	else $text .= "Nothing is on sale for them at the moment. ";
-	$text .= "Other modules may also put rewards on sale in the hall.";
-	$entries[] = array('title' => "What are quest points, and what can I buy with them?", 'section' => 'Money and items', 'order' => 0, 'text' => $text);
+	$entries[] = array('title' => "What are quest points?", 'section' => 'Money and items', 'order' => 0,
+		'text' => "Every quest you finish and put to the ledger can earn you quest points. They cannot be bought or begged, only earned by deeds. What you have earned is yours to keep through every dragon you slay. You spend them in the Quest Hall, which shows how many you have earned, spent and still have.");
+	$text = "";
+	if (count($buys) > 0) $text .= "Right now quest points buy: " . implode("; ", $buys) . ". ";
+	else $text .= "Nothing is on sale for quest points at the moment. ";
+	$text .= "Other modules may also put rewards on sale in the hall. Everything on sale, with its price, is listed in the Quest Hall.";
+	$entries[] = array('title' => "What can I buy with quest points?", 'section' => 'Money and items', 'order' => 10, 'text' => $text);
 	$entries[] = array('title' => "Can I do a quest again?", 'section' => 'Game play', 'order' => 10,
 		'text' => "That depends on the quest. Some can be done only once; others come back after a wait. A quest you failed or abandoned can be started again at once.");
 	if (questhall_abandon_allowed()) {
@@ -523,7 +528,7 @@ function questhall_run(){
 	require_once("lib/player_mutation.php");
 	require_once("modules/lib/questhall.php");
 	$op = (string)httpget('op');
-	if (!in_array($op, array('info', 'log', 'buy', 'accept', 'act', 'abandon', 'abandonyes'), true)) $op = 'hall';
+	if (!in_array($op, array('log', 'buy', 'accept', 'act', 'abandon', 'abandonyes'), true)) $op = 'hall';
 	$hall = "runmodule.php?module=questhall";
 	$post = (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST');
 	$welcome = false;
@@ -600,15 +605,9 @@ function questhall_run(){
 		questhall_page_action($ran[0], $ran[1]);
 		addnav("Quest Hall");
 		addnav("Back to the hall", $hall);
-	} elseif ($op !== 'info' && questhall_earned() < 1 && count(questhall_quests()) === 0 && count(questhall_board()) === 0) {
+	} elseif (questhall_earned() < 1 && count(questhall_quests()) === 0 && count(questhall_board()) === 0) {
 		output("`7At the edge of the village stands a quiet hall of weathered stone. A robed keeper looks up from his ledger and studies you for a moment.`n`n");
 		output("\"`&There is nothing under your name in my ledger,`7\" he says kindly. \"Come back when you have done a quest, and we shall see what the hall can do for you.`7\"`n`n");
-		addnav("Quest Hall");
-		addnav("What are quest points?", $hall . "&op=info");
-	} elseif ($op === 'info') {
-		questhall_page_info();
-		addnav("Quest Hall");
-		addnav("Back to the hall", $hall);
 	} elseif ($op === 'log') {
 		questhall_page_log();
 		addnav("Quest Hall");
@@ -617,7 +616,6 @@ function questhall_run(){
 		questhall_page_hall($report);
 		addnav("Quest Hall");
 		addnav("Your quest log", $hall . "&op=log");
-		addnav("What are quest points?", $hall . "&op=info");
 	}
 	villagenav();
 	page_footer();
@@ -696,20 +694,6 @@ function questhall_page_hall(string $report){
 		$i++;
 	}
 	rawoutput('</table>');
-}
-
-function questhall_page_info(){
-	output("`7The keeper lays down his quill. \"`&Every quest that is finished and put to the ledger can earn you quest points,`7\" he says. \"`&They cannot be bought or begged, only earned by deeds, and what you have earned is yours to keep through every dragon you slay. Spend them here, in the hall.`7\"`n`n");
-	$offers = questhall_offers();
-	if (count($offers) === 0) {
-		output("`7Nothing is on sale at the moment.`n");
-		return;
-	}
-	output("`^Quest points buy:`n");
-	foreach ($offers as $offer) {
-		output_notl("`7- %s`0 (`^%s`0 ", $offer['label'], number_format($offer['cost']));
-		output($offer['cost'] == 1 ? "point)`n" : "points)`n");
-	}
 }
 
 /** The text the quest log shows for one line: a named event, else the default for the step. */
