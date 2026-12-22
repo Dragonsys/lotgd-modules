@@ -6,6 +6,9 @@
 ## Summary
 A spooky village location run by a shady priest. Players can donate gold for a combat blessing (or a curse if they are stingy), or drink a potion in a "dark ritual" for a free blessing at a cost in HP and turns.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 Adds "The Old Church" to the tavern section of the village nav in the configured village. While the `belltoll` counter is above 0, each village view in that town prints a bell-tolling message and lowers the counter by 1 (a server-wide counter, default 100).
 

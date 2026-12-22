@@ -6,6 +6,9 @@
 ## Summary
 A seasonal shop ("Haunter's Lodge" for Halloween, or "Costume Shop" with Christmas text) where players rent a costume for a few game days. The costume replaces their custom title and renames their weapon and armour, then everything is restored when the rental ends.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - When `open` is on, the village set by `shoploc` (default capital) gets a market nav ("Haunter's Lodge", or "Costume Shop" if `christmastxt`) and a line in the village description.
 - Renting costs `cost` x player level gold (default 10 per level). A player can only have one costume at a time.

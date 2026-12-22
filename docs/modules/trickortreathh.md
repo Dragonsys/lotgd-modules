@@ -7,6 +7,9 @@
 ## Summary
 A Halloween room inside the Haunted House: the player knocks on a locked door, meets one of nine monsters and gets a random "trick" (bad) or "treat" (good) outcome. Several outcomes are harsh (death, losing all gold) and there is no daily limit.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Entered from `hauntedhouse` (second floor, "Knock on the Locked Door", `op=knockdoor`). The exit goes back to `hauntedhouse&op=hauntedfloor2`. Each knock is announced in the news.
 - One of nine monsters (names from settings `staff1`–`staff9`) appears; then a 50/50 roll decides trick or treat:

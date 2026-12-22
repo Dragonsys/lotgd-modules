@@ -6,6 +6,9 @@
 ## Summary
 A village special where the player spots a dark alley with a gem or gold coin lying in it. Usually a tiny reward, with small chances of a big cache, a monster fight, or embarrassment for running.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Village event with chance `rawchance`, until the player has made `visitmax` visits today (visits reset at new day).
 - The player can go down the alley or ignore it (ignoring counts as a visit).

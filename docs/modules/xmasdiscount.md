@@ -7,6 +7,9 @@
 ## Summary
 Lowers the gold and gem price of mounts at the stables during a configurable date window (by default December 24–27).
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - When the stables compute mount prices (`mount-modifycosts`), and today falls between `start` and `end`, the gold cost is reduced by `discount_gold` percent and the gem cost by `discount_gems` percent (default 25% each, rounded, never below 0), and a "Merry X-mas" discount message is printed.
 - Outside the window prices are unchanged.

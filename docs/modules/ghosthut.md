@@ -6,6 +6,9 @@
 ## Summary
 A Halloween "trick or treat" hut in a village. Players take bags of sweets: modest amounts heal a little, greed is punished.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 Adds "Villager's Hut" to the tavern section of the village nav in the configured village. The player chooses to eat 1–4 bags:
 - **1 bag:** HP becomes the larger of +3 or +2%. Can return for more.

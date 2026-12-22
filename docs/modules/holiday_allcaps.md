@@ -7,6 +7,9 @@
 ## Summary
 A holiday text filter that turns all game text into capital letters on one day of the year (default October 22, "Caps Lock Day"). Uses `split()`, so it crashes on PHP 7 and later.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - On the activation date (server date), all text passed through the core `holiday` hook is upper-cased.
 - Formatting codes `` `n ``, `` `b ``, `` `c ``, `` `i ``, `` `q `` and `/me` are turned back to lower case so they still work.

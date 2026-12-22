@@ -6,6 +6,9 @@
 ## Summary
 A seasonal clan event: clans buy a Christmas tree for their hall and members decorate it with turns, gold and gems. Once a tree is decorated enough, members get a daily defence buff; optionally the best tree is announced in the village.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Everything is off until the admin turns on `treebuy`.
 - **Village:** a line says the salesman (`salesman`, default "Sativ") is selling trees outside the Clan Halls; if `competitive` is on and a best tree exists, the best clan is named.

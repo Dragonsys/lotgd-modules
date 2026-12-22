@@ -6,6 +6,9 @@
 ## Summary
 A Halloween-style "trick or treat" village encounter with a child in a sheet. Small buffs, charm losses or a minor robbery depending on the player's choice.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 Random village event, only in the village set by `azraelloc` (default the capital); there its event weight is 100, elsewhere 0. It is not limited to a season. The player chooses:
 - **Treat** (only if carrying gold) – pay 1 gold; gain "Feelgood Vibes": attack x1.03 for 60 rounds, survives new day.

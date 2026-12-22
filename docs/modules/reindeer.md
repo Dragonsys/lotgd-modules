@@ -7,6 +7,9 @@
 ## Summary
 A Christmas scavenger hunt: Santa in the village asks the player to find his nine reindeer, which turn up one per day at fixed places around the game. Each find pays gold, and finding them all pays a bonus.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - A **Santa** link is added to every village. The first visit starts the quest (`number` = 1). Later visits show how many reindeer have been found.
 - The reindeer must be found in a fixed order, at most one per game day (`seen` blocks further finds until the next new day). Each find gives `gold` gold (default 50) and a news line:

@@ -7,6 +7,9 @@
 ## Summary
 The core holiday gift shop, in Shinobi Legends' copy: before Christmas players buy gifts for other players, and from Christmas Day they open their presents at the `stocking` module's fireplace, plus an optional free gift from "Santa". This copy only shows the shop in the village Sunagakure, and it trusts prices sent back in the form.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Village**: from `daysprior` (14) days before `date` (12-25) until the day itself, "Ye Olde Gifte Shoppe" appears in the market section, but only when the player is in **Sunagakure** (hard-coded). From Christmas Day to 2 days after, the village and new-day pages show "Merry Christmas!!!".
 - **Shop**: lists the gifts from the gift list with gold/gem prices. Choosing one checks the player can afford it, then asks for a recipient name (fuzzy match; up to 100 matches give a drop-down), then a note and an "anonymous" checkbox. Sending takes the payment, stores the gift and increments `allpresents`.

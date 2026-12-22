@@ -6,6 +6,9 @@
 ## Summary
 A cross-world chat gimmick: living players in one village get an "Old Cemetery" where they can whisper to the dead, and dead players in the Shades can "haunt" that village. Intended for the Ghost Town.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Village:** in the village set by `cemeteryloc` (default the capital; normally set to the Ghost Town), a gate nav "The Old Cemetery" opens a page whose commentary uses the `shade` section, i.e. the same chat the dead see in the Shades. Living players' lines appear as "whispers".
 - **Shades:** every dead player gets "Haunt <village>" under Places. It opens a page describing the ghost town with the commentary section `village-ghosttown` (the Ghost Town's village chat); lines appear as "eerily moans". "Return to the Shades" goes back.

@@ -6,6 +6,9 @@
 ## Summary
 Seasonal ticketed transport to the Ice Town. During a configurable window (default 21 days from December 15), players holding a day ticket can ride a caravan from any village to the Ice Town and back.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Season:** once per game day (`newday-runonce`), works out whether the caravan is running (from `activate` for `days` days) and whether tickets can be handed out (from 4 days before opening through the whole run). Stores these in `canvisit` / `canticket`. If the caravan isn't running and `icetown`'s standard travel is off, every account located in the Ice Town is moved back to the capital.
 - **Tickets:** this module doesn't sell tickets itself; `calletrader` sells them (for `ticketcost`, default 5 gold) and `calleman` hands them out at random, when `canticket` is on.

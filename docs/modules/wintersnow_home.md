@@ -7,6 +7,9 @@
 ## Summary
 Decorates the login (home) page with falling snow during a date window, and with fireworks on the day after it ends (New Year's Day with the defaults). Purely cosmetic.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - On the home page (`index` hook):
   - Between `start` and `end` (default 12-1 to 12-31): a full-screen snow animation (100 white snowflakes).

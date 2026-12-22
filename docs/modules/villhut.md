@@ -6,6 +6,9 @@
 ## Summary
 A small seasonal village stop (trick-or-treat style): take bags of sweets from an unattended porch for a little healing, but greed is punished. Up to 3 bags per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "Villager's Hut" to the tavern nav section of the village set in `villhutloc`.
 - Choices on the porch:

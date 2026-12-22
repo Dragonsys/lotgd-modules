@@ -6,6 +6,9 @@
 ## Summary
 A winter-holiday extra village ("Polareia Borealis" by default) with its own village text, renamed nav headings and a ski-slope PvP area. Reached by normal (dangerous) travel if allowed, or by the Ice Caravan.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Registers the town with `cities` when visitable: `icecaravan` season running, standard travel allowed (`allowtravel`, default on), or the per-player `allow` pref.
 - Travel: adds a "More Dangerous Travel" link to the town for allowed players, and a superuser link for Edit Users staff.
