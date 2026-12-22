@@ -18,7 +18,7 @@ English translation of the German `burg` module: a castle above one village with
   - Spring water (8 × level): 20% heal 2.5 × level HP.
   - Grape juice (10 × level): 20% hitpoints to max × 1.01 (see Notes).
   - Milk (12 × level): 20% drunkenness -5.
-- The readme (`modules/castle/readme.txt`) mentions a `cloud.php` module that is not in this repo.
+- The readme (`classic-lotgd/castle/readme.txt`) mentions `cloud.php`. That is [The cloudisland](cloud.md), which is in this repo and adds a garden to the castle through the `castle` hook.
 
 ## Settings
 | Setting | Description | Default |
