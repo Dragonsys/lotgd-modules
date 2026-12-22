@@ -2017,6 +2017,15 @@
     ],
     "fountain": [
       {
+        "version": "1.0.1",
+        "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/fountain.php": "46b197459bb22638300d7560fa113757b36e8c99545d68128769b3b67df3ed3f",
+          "modules/lib/fountain.php": "4f0ca76c4e616d6193b04bc382fbe6c4039d9c3408f550faa9400bd7fb6b7ed0"
+        }
+      },
+      {
         "version": "1.0.0",
         "commit": "382aa0819accf61815f718753c246312c53c0a66",
         "min_game": "1.8.0-dev",
@@ -4326,6 +4335,15 @@
     ],
     "runestones": [
       {
+        "version": "1.0.1",
+        "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/runestones.php": "449fedb02ac6fe1cd3ef560f0de8a5e3ae0b03aac28d415fa35f33c8c6c7b90f",
+          "modules/runestones.php": "337cfd1f17f0d1d54bbc56ad7ad0ff1ca48e4e6e4145edbee703b038410edae7"
+        }
+      },
+      {
         "version": "1.0.0",
         "commit": "382aa0819accf61815f718753c246312c53c0a66",
         "min_game": "1.8.0-dev",
@@ -5148,6 +5166,15 @@
       }
     ],
     "twinrats": [
+      {
+        "version": "1.0.1",
+        "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/twinrats.php": "49de7f443f3f0e4eebe3c8e4828a1eca043f8ab2351696b1444ba72cdeef8f2b",
+          "modules/twinrats.php": "6951b070348d4beac5df39636be89d6cb78373ac0b3d826dcc17a99797034fa5"
+        }
+      },
       {
         "version": "1.0.0",
         "commit": "382aa0819accf61815f718753c246312c53c0a66",
