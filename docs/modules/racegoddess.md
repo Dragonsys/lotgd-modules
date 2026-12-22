@@ -8,7 +8,7 @@
 Intended as the female-only counterpart of `racegod` (+30% attack, high DK requirement). Because of a copy-paste bug its selection link sets the race "God", so the Goddess race itself can never be chosen.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Picking this race would lock a player out of the new day. `chooserace`/`setrace` store a race that is not one of the four bundled ones in `accounts.race`, and `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for every race but Human, Elf, Dwarf and Troll.
 
 ## What it does
 - **Race choice:** shown to non-male characters with at least `mindk` dragon kills (default 100). The text, nav label and link are the God ones: `newday.php?setrace=God`.

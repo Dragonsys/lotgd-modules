@@ -25,5 +25,5 @@ Inserts rows into the core `news` table (`newstext`, `newsdate` only).
 
 ## Notes
 - The POSTed news text is put into the INSERT without escaping, so quotes break the insert and a staff member could inject SQL. Any superuser flag is enough to see the link.
-- The run page does not check superuser rights itself (nav flow only).
+- The run page does not check superuser rights itself; only the game's forced navigation keeps other players out.
 - The news text is also used as an `output()` format string, so `%` characters can break the preview.

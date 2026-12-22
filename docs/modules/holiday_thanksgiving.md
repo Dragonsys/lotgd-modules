@@ -8,7 +8,7 @@
 A holiday text filter that swaps game words for Thanksgiving jokes on one day (default November 24). Uses `split()`, so it crashes on PHP 7 and later.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided not to offer holiday modules such as this Thanksgiving filter on Resurrection Enhanced.
 
 ## What it does
 On the activation date (server date), text passed through the core `holiday` hook is rewritten, for example:

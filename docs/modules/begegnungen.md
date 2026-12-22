@@ -8,7 +8,7 @@
 Random flavour encounters ("Begegnungen") on the Platz der Völker, the festival square of the German skills/competition system. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not bringing the Begegnungen encounters across.
 
 ## What it does
 - When the Platz der Völker page is shown (not on commentary scrolling, refresh or posting), with `pdvchance` percent (default 25) it prints a "~~ Etwas Besonderes! ~~" box with one random scene.

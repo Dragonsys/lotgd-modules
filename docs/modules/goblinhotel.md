@@ -7,7 +7,7 @@
 A Halloween-themed bar in a village selling two cheap novelty drinks that heal a little, add drunkenness and give a short attack buff.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided to leave Halloween modules out of Resurrection Enhanced, and this bar is one of them.
 
 ## What it does
 Adds "The Goblin Hotel" to the tavern section of the village nav in the configured village. The bartender (randomly costumed) offers drinks unless the player's `drinks` drunkenness is above the `drinks` module's max:
@@ -34,6 +34,6 @@ None (uses the `drinks` module's `drunkeness` pref).
 None.
 
 ## Notes
-- Hardening: drunkenness is only checked on the menu page; the drink ops rely on the nav flow rather than re-checking.
+- Hardening: drunkenness is only checked on the menu page. The drink ops don't check it again and depend on the links that lead to them.
 - HP multipliers can push HP above max.
 - `$city` (Ghost Town name) is read but never used.

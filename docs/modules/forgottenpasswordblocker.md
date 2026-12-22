@@ -8,7 +8,7 @@
 Enforces the "max players online" limit in places core does not: it blocks logins and account e-mail validation while the server is full, and blocks self-referral sign-ups. Contains an SQL injection on the account-creation page.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert it.
 
 ## What it does
 - **Login:** on `check-login`, if the online count has reached `maxonline` (core setting; 0 = no limit), the session is cleared and the player is sent back to `home.php`, unless the login form posted `force=1`.

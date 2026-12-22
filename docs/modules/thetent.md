@@ -8,7 +8,7 @@
 A joke "dance show" stall on the Amusement Park midway. The player pays gold to pick a curtain and usually regrets it; backing out gives a small chance of a permanent hitpoint.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this dance-show stall.
 
 ## What it does
 - Appears on the Amusement Park's first street (`amusementpark-street1`) under the stall name (default "The Tent").

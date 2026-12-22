@@ -8,7 +8,7 @@
 German festival stall where two travelling smiths permanently improve the player's current weapon or armor once. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the smiths' stall.
 
 ## What it does
 - Appears on the Platz der Voelker during a festival when the daily roll against `chance` (default 75%) succeeds, or when `appear` is forced on.

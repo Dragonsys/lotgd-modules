@@ -8,7 +8,7 @@
 The original CortalUX marriage system: players propose, marry, divorce and (optionally) flirt in a "Loveshack" before they may propose. Married couples get daily buffs and are listed in the gardens. It works, but it disables LotGD's forced-navigation protection and has several serious, easy-to-abuse holes (see Notes); do not run it on a public server without fixing them.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided not to convert the marriage system.
 
 ## What it does
 - **Chapel** (village nav, in every village or only `chapelloc`; replaced by a "Marriage Wing" link inside the Old Church when `oc` is on). Options:
@@ -16,7 +16,10 @@ The original CortalUX marriage system: players propose, marry, divorce and (opti
   - **View Proposals** – marry or reject anyone who proposed. Marrying sets both accounts' `marriedto`, posts news and gives a 100-round "Marriage" buff (defense x1.83). Rejecting mails the suitor, may cost them 1 charm (`flirtCharis`), posts news, and (with `counsel`) entitles the suitor to counselling. The rejecter may sell the ring back for `cost` gold or keep it.
   - **Get a Divorce!** – clears both partners' `marriedto`; with `dmoney` all gold on hand goes to the ex. Gives a 100-round "Divorce Guilt" buff (defense x0.83).
   - **Talk to Others** – a commentary area (`marriage`).
-- **Loveshack** (village nav when `flirttype` is on, in all villages or only `loveloc`): bartender `bname` runs a bar with its own commentary (`loveshack`) and drinks from the `drinks` module. Flirt actions, limited to `maxDayFlirt` per day: buy a drink (`prdrink` gold, +`podrink` points), roses (`prroses` gold, +`poroses`), kiss (+`pokiss`, only from the flirt list), slap (−`poslap`), ignore (wipes flirts). Each sends a system mail to the target. "Talk to the bartender" shows flirt points received and sent; once someone has `flirtmuch` points with you a Propose link appears. Flirting with anyone other than your spouse mails the spouse, counts as unfaithful (`flirtsfaith`), and with `flirtCharis` costs 1 charm. With `flirtAutoDiv`, reaching `flirtAutoDivT` unfaithful acts forces a divorce on the next village visit.
+- **Loveshack** (village nav when `flirttype` is on, in all villages or only `loveloc`): bartender `bname` runs a bar with its own commentary (`loveshack`) and drinks from the `drinks` module.
+  - Flirt actions are limited to `maxDayFlirt` per day: buy a drink (`prdrink` gold, +`podrink` points), roses (`prroses` gold, +`poroses`), kiss (+`pokiss`, only from the flirt list), slap (−`poslap`) and ignore (wipes flirts). Each sends a system mail to the target.
+  - "Talk to the bartender" shows flirt points received and sent, and once someone has `flirtmuch` points with you a Propose link appears.
+  - Flirting with anyone other than your spouse mails the spouse and counts as unfaithful (`flirtsfaith`); with `flirtCharis` it also costs 1 charm. With `flirtAutoDiv`, reaching `flirtAutoDivT` unfaithful acts forces a divorce on the next village visit.
 - **Newly Weds** (gardens nav): a paged list of married players (online ones by default) with spouse names.
 - **Social Counselling** (village nav after a rejection with `counsel` on): a short story ending with one random reward: 1 gem, `counsGold` x level gold, `counsExp`% more experience, `counsFor` forest fights, or a level.
 - **New day**: married players get a 60-round defense x1.03 buff named after the spouse. If the spouse's account is gone or locked, `marriedto` is reset and an 80-round "Sorrow" buff (defense x1.10) is given. Flirt lists are pruned and `flirtsToday` reset.

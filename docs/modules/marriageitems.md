@@ -8,7 +8,7 @@
 Adds up to ten admin-configurable flirt items or actions (gifts, serenades, punches, and so on) to the Loveshack of DaveS's "Marriage Expanded" module. It cannot be installed alongside the CortalUX marriage 3.2 in this repo, because it requires marriage 5.03.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+**Not planned for conversion.** I chose not to convert the flirt items. They only plug into a marriage module, and the marriage modules are not planned.
 
 ## What it does
 - For each slot 1–10 with a non-empty name, adds a nav under "Flirt Actions" in the Loveshack: "Buy <name>" for items that cost gold, or just "<name>" for actions and free items. The marriage module handles the gold charge and flirt points; this module supplies the cost, the point change (can be negative), the mail title/text sent to the target and the text shown to the player, worded according to whether it is an item or action, free or paid, and positive, negative or zero points.

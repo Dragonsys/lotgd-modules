@@ -46,4 +46,4 @@ No tables; uses module objprefs on `clans`, reads `clans`, deletes from `mail`. 
 - "Toggle Auto Accept" computes the new value from `officersUse` instead of `autoAc`, so it does not reliably flip the setting; the auto-accept status line also prints the wrong variable.
 - On the apply page the "you pass it" / "you don't pass it" messages are reversed (`$dks >= dragonkills` is reported as passing).
 - The fountain always shows the poster author as "Anonymous" (`$authID` vs `$authid` typo); after changing the poster, `$author` is undefined.
-- The run function does not re-check clan rank; it relies on the nav links only being offered to leaders and officers.
+- The run function does not check clan rank again; it trusts that the nav links are only offered to leaders and officers.

@@ -10,7 +10,7 @@ A gold gambling machine in the Kittania pub: bet 10 gold on any of five mechanic
 ## What it does
 - **Pub nav** (Kittania pub, `pub_kittania` hook): Games > **Play Mouse Racing**.
 - The board shows five mice with checkboxes; the player ticks one or more and presses **Bet!**. Each ticked mouse costs 10 gold; the player must have enough gold for all bets.
-- The race: repeatedly a random mouse moves forward by a random step based on its speed (mouse 1 fastest, mouse 5 slowest: base 42, 34, 30, 28, 20, each step 50–200% of base / 10); the first to 30 wins. The board is redrawn at 5, 10, 15, 20 and 25.
+- The race runs in steps. Each step a random mouse moves forward by an amount that depends on its speed: mouse 1 is fastest and mouse 5 slowest, with base values of 42, 34, 30, 28 and 20, and each step is 50–200% of the base divided by 10. The first mouse to reach 30 wins, and the board is redrawn at 5, 10, 15, 20 and 25.
 - Payouts if the winning mouse was bet on: mouse 1 = 20, 2 = 40, 3 = 60, 4 = 80, 5 (purple) = current jackpot, which then resets to 200.
 - Every paid race adds 5 to the jackpot. Totals played and won are tracked in settings.
 

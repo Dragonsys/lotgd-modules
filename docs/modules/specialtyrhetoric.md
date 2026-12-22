@@ -8,7 +8,7 @@
 A comic "power of words" specialty (code `RH`, "Rhetoric Skills"). Free within a dragon-kill range (46–65 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code RH); core accepts only DA/MP/TS from the bundled modules. Details: (S): code RH is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I am not planning a conversion. Resurrection takes only the three bundled specialties (`DA`, `MP`, `TS`), and the code `RH` belongs to none of them. Players are never offered it (`specialty_onboarding.php:14,98,111`), combat refuses its abilities (`specialty_combat.php:21-24`), and a character holding it fails at new day (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
@@ -53,4 +53,4 @@ No tables. Uninstall clears `RH`.
 ## Notes
 - The level-1 skill has no damage settings and has no effect.
 - Big Words (2 points) gives full immunity for 5 rounds, which is cheap.
-- `lodge` condition lacks parentheses; `op=yes` relies on the nav flow rather than re-checking points.
+- The `lodge` condition lacks parentheses, and `op=yes` does not check points again.

@@ -8,7 +8,7 @@
 A daily gold gamble at the Beach Resort (a reskin of the Pumpkin Carving Contest), plus an option to trample other people's sandcastles.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday or seasonal modules on Resurrection Enhanced, and this contest falls under that.
 
 ## What it does
 - **Beach nav**: "Sandcastle Contest". The judge Guy offers a build for `cost` gold (default 40), `perday` times per day.

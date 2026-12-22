@@ -16,7 +16,7 @@ A weary stranger leading a mount hidden under a blanket offers to swap it for th
 - **Which mounts:** switched on, flagged swappable, not the player's own and, with `respectdk` on, not needing more dragon kills than the player has. Equal chances.
 - **Chance:** the settings `forestchance` and `travelchance` are weights among the special events of each place (0 turns the event off). The game takes only a plain number as an event's chance, so the module's `collect-events` hook applies them on every draw, and gives 0 when no swap is possible for the player.
 - **F.A.Q. page:** its own page in the game's F.A.Q., `petition.php?op=faqmodules&module=mountswap`, with three questions whose answers follow the settings.
-- **Safety:** the choices are POST forms with the game's form token and a one-use action token bound to the player, the choice, the place, the player's mount and the mount held. The change is made in the game's player mutation, which locks the account and the mount and checks everything again. A link, a stale form or a repeated form changes nothing.
+- **Safety:** the choices are POST forms with the game's form token and a one-use action token bound to the player, the choice, the place, the player's mount and the mount held. The change itself happens in the game's player mutation, which locks the account and the mount and checks everything again. A link, a stale form or a repeated form changes nothing.
 
 ## Settings
 | Setting | Description | Default |

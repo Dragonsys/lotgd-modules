@@ -8,7 +8,7 @@
 A race_creator add-on that limits which created races a player can pick, based on dragon kills, alignment, charm, gender or available donation points. It also lets players buy permanent access to a race ("race blood") in the Hunter's Lodge.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Add-on that only works for race_creator races, which cannot be used. Details: Requires race_creator, whose created races fail lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll; the add-on has no purpose without them. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. As an add-on for `race_creator`, it can only act on that module's races, and none of them can be used here. A created race fails `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source), which throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll, so there is nothing for this add-on to restrict.
 
 ## What it does
 - **Race choice (`raceprerequisite`):** for each race offered at newday, it loads that race's conditions and sets `blocked` if any condition fails:

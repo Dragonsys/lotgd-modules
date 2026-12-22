@@ -32,5 +32,5 @@ Reads `accounts` (two queries per account id).
 
 ## Notes
 - Only shows the first matching account per IP; missing ids still produce a row. Core's own user editor already offers better IP/ID matching.
-- The run page does not re-check the `allowed` pref; it relies on the Grotto nav.
+- The run page ignores the `allowed` pref and leaves the check to the Grotto nav.
 - Two queries per id make large `maxid` values slow.

@@ -8,7 +8,7 @@
 A one-screen forest/travel event in which the player simply finds donation (Lodge) points. A free-points giveaway; consider the effect on the Hunter's Lodge economy before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** This event isn't on my conversion list.
 
 ## What it does
 - Random event in the forest (weight 100) and while travelling (weight 20).

@@ -7,7 +7,7 @@
 On April 28 (JCP's birthday, configurable), rewrites game text into "l33t speak" with deliberate typos. Players can opt out.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** Holiday text filters like this one are not something I'm offering on Resurrection Enhanced.
 
 ## What it does
 On the activation date, text is split into words and punctuation and:

@@ -31,5 +31,5 @@ None.
 
 ## Notes
 - Writes the `nutrition` pref of Improbable Island's `staminafood` module for Zombies; harmless if that module is absent.
-- Gold is deducted without re-checking the balance; it relies on the bar menu (forced navigation) only offering affordable drinks.
+- Gold is taken without a second look at the balance, because the bar menu (with forced navigation) only offers drinks the player can afford.
 - Stamina effects are commented out. Otherwise stock-compatible.

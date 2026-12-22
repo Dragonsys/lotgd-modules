@@ -8,7 +8,7 @@
 German-language popup showing the players with the highest open bounties, linked from the character stats sidebar.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the bounty popup out.
 
 ## What it does
 - Adds "Kopfgeldliste: Anzeigen" to the Vital Info section of the stats bar; it opens a popup window.

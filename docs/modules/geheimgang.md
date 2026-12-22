@@ -8,7 +8,7 @@
 German-language add-on for the Stadttor (city gate) module: while sneaking along the city wall, the player may find a secret passage and walk it step by step, finding gold, gems, treasure chests, a wall ghost to fight, or a deadly rolling boulder. It has a PHP 8 fatal error and a bug that permanently raises the player's attack and defence by 5 every time the ghost fight starts.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It is an add-on for the Stadttor pack, which is not planned either.
+**Not planned for conversion.** I'm leaving this one out. It is an add-on for the Stadttor pack, which is not planned either.
 
 ## What it does
 - **Entry**: on the Stadttor wall-sneaking page (`mauer_nav`), a 1-in-4 chance per view of "a loud click" with a link **Näher untersuchen** (investigate), once per day. The player can step in (**Weiter im Gang**) or back out to the wall.

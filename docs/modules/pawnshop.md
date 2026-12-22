@@ -8,7 +8,7 @@
 A village shop where players sell gems for a random amount of gold, a few per day. Two of its settings (days between visits, DK requirement) do not work.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the pawn shop.
 
 ## What it does
 - **Village nav** (tavern section) in the city set by `storeloc`.

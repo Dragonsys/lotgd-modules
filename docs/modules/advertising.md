@@ -7,9 +7,9 @@
 Framework for showing banner ads on every page, with an approval queue for user-submitted banners and a Hunter's Lodge option for players to pay donator points to opt out of ads. The user ad-purchasing part is unfinished and has serious security problems; most sites should use it only as the host for the provider modules, if at all.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+**Not planned for conversion.** It only shows ad banners and has no gameplay, and ad code can go in the template.
 
-**Works on Resurrection v1.1.0, with one part lost.** Framework works; external ad provider codes and remote banners are blocked by the page policy. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Ad slots, approval queue and Lodge opt-out can be ported; any remote banner image/script it shows is refused by `src/Http/SecurityHeaders.php:19` unless the host turns CSP off. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The framework itself works, but external ad provider codes and remote banners are blocked by the page security policy. The host can lift that block by turning the policy off (the `csp_mode` setting), though it is on by default. The ad slots, the approval queue and the Lodge opt-out can all be ported; what the core refuses is any remote banner image or script the module shows (`src/Http/SecurityHeaders.php:19`).
 
 ## What it does
 - **Ad display (every page footer):** picks up to `totalads` ad slots (0–4, default 1) from the enabled banner sizes. Each size maps to a template slot: `headerad`, `navad`, `verticalad`, `bodyad`. Approved user banners with remaining impressions win by priority; banners with real start/end dates are paced evenly over their run. Otherwise a generic banner of a random enabled size is requested from other modules via the `mod_ad_banner` hook (e.g. advertising_google, advertising_amazon, advertising_splitreason). Vertical and body slots are only used when a user banner exists for them. Each ad is rendered as an iframe to `runmodule.php?module=advertising&op=getbanner`, wrapped in the `adwrapper` template.

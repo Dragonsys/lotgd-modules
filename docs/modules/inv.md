@@ -8,7 +8,7 @@
 The core of Gary Hartzell's "Earth Gone Wrong" inventory system: a backpack page that lists items, plus shared include files that each item module uses for buy, take, use and drop pages. Each item is its own module (e.g. `item_bottle_water`). It was built for the author's own server and calls an EGW library that is not included, so the backpack page fails on a stock server.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Part of a rival item system that calls a library that is not included.
+**Not planned for conversion.** This is the core of a rival item system, and it calls a library that is not included.
 
 ## What it does
 - Adds "Open your backpack" under an "Inventory" nav header in the village, the forest and the castle great hall (`castle_greathall` hook).

@@ -61,4 +61,4 @@ Provides hooks `ruinworld2-continue`, `ruinworld2-hill`, `ruinworld2-plain`, `ru
 - Rock throwing never advances the counter (`pterothrow` always set to 1), so it can be repeated without limit.
 - Selling a pterodactyl egg "for gems" adds the amount to gold instead.
 - The retreat's turn changes use `turn` (typo), so they do nothing. The cave's left branch sets a stray `cavefind` pref, so its find can repeat.
-- The superuser editor op relies on forced navigation for access control.
+- The superuser editor op has no access check of its own; it depends on the game letting players follow only the links it offered.

@@ -8,12 +8,12 @@
 An old (0.9.8-era) German-language lizard-folk race ("Echse", from LoGD ext GER) with its own underground cave city, Zachazzas, and a "Zoo" stable. Its only bonus is +1 permanent max HP.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. `racesaur` is a new playable race, and Resurrection refuses to start a new day for anyone who has chosen it. The module sets `accounts.race` via `chooserace`/`setrace` to a race outside the bundled set, and `resurrection_newday_validate()` throws "Invalid bundled identity" at `lib/newday_daily.php:96-97` (Resurrection v1.1.0 source) unless the race is Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Race choice:** always offered (German text about hatching from an egg in a hole in the wasteland). Race name stored as "Echse". Sets the `cities` home city and moves the player there.
 - **Setrace:** +1 max hit point each time the race is chosen.
-- **New day:** only re-checks the home city; no buff.
+- **New day:** only checks the home city again, and there is no buff.
 - **Mine:** `minedeathchance`% (default 80).
 - **Character stats:** "Rasse: Echse".
 - **Village (with `cities`):** cave-city description, body-temperature clock for Echsen (activity-based clock for others), "zischt" (hisses) say line, navs renamed "Kämpferhöhle", "Markthöhle", "Gemeinschaft"; chat section `village-Echse`; stables unblocked and re-themed as a "Zoo" (all stable texts in German).

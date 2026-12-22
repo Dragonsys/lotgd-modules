@@ -8,7 +8,7 @@
 German-language additions to the inn: buy a round of free ale for everyone, die of alcohol poisoning when too drunk, and a paid bulletin board ("Schwarzes Brett") shown in the inn description. As shipped, the action pages are probably broken on PHP 5 and later (see Notes).
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided against converting these inn additions.
 
 ## What it does
 - **Buy a round** (on the drinks/ale page): 5–30 ales at 10 gold × level each. The number of free ales becomes the server-wide stock (`bezahlt`), with a message in the inn chat (and a news line for 30).

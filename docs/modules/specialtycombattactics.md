@@ -8,7 +8,7 @@
 A modern-military specialty (code `CT`) built on the core Dark Arts template: backup troops, a knife ambush, disarm and a flashbang. Available to everyone, no settings.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code CT); core accepts only DA/MP/TS from the bundled modules. Details: (S): code CT is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The core offers and runs only `DA`, `MP` and `TS` from the bundled modules, and the module's `CT` is turned away at each step. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to any player without a specialty.

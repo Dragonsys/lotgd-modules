@@ -54,6 +54,6 @@ None (posts to the `gardens` commentary section).
 
 ## Notes
 - The gardens text uses `$partycouple` without loading the setting in that function, so the couple's name is blank there.
-- The buy step re-checks gold but not the daily limit; it relies on the nav only being offered under the limit.
+- The buy step checks gold a second time but not the daily limit; that depends on the nav only being offered under the limit.
 - Running it alongside core `gardenparty` gives two similar party blocks; set the dates so they do not overlap.
 - Comments are passed through `addslashes()` before `injectcommentary()`, which can leave stray backslashes on servers that escape again.

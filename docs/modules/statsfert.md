@@ -8,7 +8,7 @@
 Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. Part of the German Fertigkeiten package.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It only displays skills from the German Fertigkeiten package, which is not planned either.
 
 ## What it does
 - Adds a "Fertigkeiten" section to the stats with Bogen (archery), Klettern (climbing), Kochen (cooking), Musizieren (music), Reiten (riding), Schleichen (sneaking) and Schwimmen (swimming).

@@ -10,10 +10,19 @@ A large expansion for players past a set number of dragon kills: they get a few 
 ## What it does
 - **Who**: players with at least `mindk` (1) dragon kills. With `notice` on they get a system mail the first new day they qualify.
 - **Research turns**: `research` (4) per day, shown in the character stats ("Dragon Egg Searches", with an info link in the village). All players' counters are reset on each server new day; with `reset` set to "Newdays" they are also reset on each player new day.
-- **Locations**: a "Search ..." nav is added to each place, coloured by access (green = can search, yellow = need more DKs, blue = need a Lodge pass, orange = both, white = open to everyone today). Core places: Healer, Bank, Warrior Training, Inn, Hall of Fame, Weapons, Armor, Gypsy tent, Stables, Gardens, Curious Looking Rock, Daily News and the capital's village square. Optional places when the module exists: Old House (`oldhouse`), Jail (`jail`/`djail`), Bakery (`bakery`), Heidi's (`heidi`), Library (`library`/`dlibrary`), Jeweler (`jeweler`), Petra's (`petra`), Gift Shop (`pqgiftshop`), Old Church (`oldchurch`), Docks (`docks`/`oceanquest`), Outhouse (`outhouse`), Inner Sanctum (`sanctum`, members only, replaces the Inn).
+- **Locations**: a "Search ..." nav is added to each place, coloured by access (green = can search, yellow = need more DKs, blue = need a Lodge pass, orange = both, white = open to everyone today).
+  - Core places: Healer, Bank, Warrior Training, Inn, Hall of Fame, Weapons, Armor, Gypsy tent, Stables, Gardens, Curious Looking Rock, Daily News and the capital's village square.
+  - Optional places, when the module exists: Old House (`oldhouse`), Jail (`jail`/`djail`), Bakery (`bakery`), Heidi's (`heidi`), Library (`library`/`dlibrary`), Jeweler (`jeweler`), Petra's (`petra`), Gift Shop (`pqgiftshop`), Old Church (`oldchurch`), Docks (`docks`/`oceanquest`), Outhouse (`outhouse`) and Inner Sanctum (`sanctum`, members only, replaces the Inn).
   - Each location has a `<place>min` (extra DKs above `mindk`), a `<place>lodge` (Lodge points for a pass that lasts until the next dragon kill, bought from the Lodge) and a daily `<place>open` flag. Defaults range from 0 extra DKs (Healer, Bank, Old House) to 50 (Library); passes cost 0–50 points (e.g. Old House 10, Jail 25, Armor 35, Heidi/Stables/HoF/Docks 50).
   - Each server new day, every restricted location has a small chance (1 in min + lodge/10, clamped 5–50) to open for everyone, announced in the news. `allopen` forces all locations open for that many days, and `randomallopen` gives a random 1-in-N chance of an all-open day.
-- **Encounters** (roll 1–35, or 1–36 when the `rumors` module applies): typical results are fights with themed monsters (Fire Hound, Wraith, Rat, Heat Vampire, Zombie, Green Slime, Newsboy, etc.; win = experience and sometimes gems; lose = death or experience loss), finding and destroying an egg (+1 Dragon Egg Point, sometimes for a gem or gold cost), meeting one of 12 allies who join as a buff that survives new day (only one ally at a time; first meetings are recorded for the Dragon Egg Library), blessings/curses (a buff that survives the new day, cancelling each other), a daily "retainer" stipend, a marble-jar guessing game at the weapon shop, an antique lantern, a missing puzzle piece for Heidi (the forest event below), and two multi-step delivery quests across locations. Case 36 starts a rumor from the `rumors` module.
+- **Encounters** (roll 1–35, or 1–36 when the `rumors` module applies). Typical results:
+  - Fights with themed monsters (Fire Hound, Wraith, Rat, Heat Vampire, Zombie, Green Slime, Newsboy, etc.): a win gives experience and sometimes gems, and a loss means death or experience loss.
+  - Finding and destroying an egg (+1 Dragon Egg Point, sometimes for a gem or gold cost).
+  - Meeting one of 12 allies, who join as a buff that survives the new day (only one ally at a time; first meetings are recorded for the Dragon Egg Library).
+  - Blessings and curses, which are buffs that survive the new day and cancel each other.
+  - A daily "retainer" stipend, a marble-jar guessing game at the weapon shop, an antique lantern, and a missing puzzle piece for Heidi (the forest event below).
+  - Two multi-step delivery quests across locations.
+  - Case 36 starts a rumor from the `rumors` module.
 - **Retainer**: once gained, each server day it may pay `retainerpay` (100) gold, 1.5× that, nothing, or (1 in 8) be lost.
 - **Gem Exchange**: if a player triggers it at the Daily News, a shop named after them opens in the capital for `open` (24) days, buying gems for `minvalue` + 50 × (level − `minlevel`) gold, capped at `maxvalue` (100–500), up to `maxperday` (3) gems per player per day, levels `minlevel` (5) to 14.
 - **Deserted egg**: one encounter can leave a "Destroy Deserted Egg" nav in the capital for the rest of the day.
@@ -94,4 +103,4 @@ Undeclared prefs used: `marblecheck`, and `rumor`/`progress` (cleared at DK).
 - The Lodge hook checks `dlibrary` twice, so with only the original `library` module the Library pass is not offered.
 - `dragoneggs_install()` does not return the include's `true`.
 - The `reset` setting definition is malformed (`enum,...,bool|1`).
-- Most result pages rely on nav flow (e.g. the Lodge confirm page does not re-check points).
+- Most result pages trust the links that lead to them (for example, the Lodge confirm page does not check points again).

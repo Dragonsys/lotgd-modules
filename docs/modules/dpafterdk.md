@@ -8,7 +8,7 @@
 A German module that gives a random number of donation points for every dragon kill, with bigger amounts for veterans.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this donation points reward.
 
 ## What it does
 On each dragon kill the player receives donation points and a German message ("Du erhälst auch N DonationPoints..."):

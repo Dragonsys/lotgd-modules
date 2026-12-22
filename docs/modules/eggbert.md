@@ -37,5 +37,5 @@ Uses `modules/inventory/lib/itemhandler.php` (`get_inventory_item`, `remove_item
 ## Notes
 - `datedifference_events()` is not a standard core function (Shinobi Legends core addition); without it the village page fails while the module is active.
 - The egg item and its id 201 must exist in your inventory module; nothing in this module hands out eggs.
-- `reallysell` does not re-check that the player still has the egg or has not sold this year; it relies on the nav flow.
+- `reallysell` doesn't check again that the player still has the egg or hasn't already sold this year; it trusts that players only arrive through the game's navigation.
 - `basechance` is never read.

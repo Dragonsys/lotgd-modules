@@ -52,5 +52,5 @@ Clan preferences (`prefs-clans`):
 ## Notes
 - Uploads are only checked by file name extension, not by content. The saved extension is the last four characters of the name, so a `.jpeg` file is stored without a dot or extension (e.g. `clan-1-...jpeg`), which the web server may serve with a sniffed content type. The settings note itself recommends protecting the folder; consider checking with `getimagesize()` and forcing a known extension.
 - The file is stored before payment; declining or re-uploading leaves orphaned files, and old avatars are never deleted.
-- `run()` does not call `check_su_access()` for the validation page and does not re-check clan rank for uploads; it relies on the links (grotto link, leader-only clan hall link) and forced navigation.
+- `run()` does not call `check_su_access()` for the validation page, and it does not check clan rank again for uploads. It trusts the links (the grotto link and the leader-only clan hall link) and forced navigation.
 - The preview/confirm links include an undefined `$cost` (empty `cost=` parameter, unused).

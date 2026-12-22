@@ -8,7 +8,7 @@
 Adds a ranged second weapon (bow, crossbow or sling) bought with gems. In fights the player can fire ammunition for extra damage based on a trainable skill; ammo is bought in shops or found in the forest.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Firing the ranged weapon is a fight action; core fights accept no module actions. Details: lib/fightnav.php:8-11 and lib/forest_combat.php:62-71 replace forest nav with fixed forms (no fightnav hook); forest_combat.php:143-144 refuse any extra GET/POST field; pvp.php:48-51 refuses skill/l; graveyard.php:5-10 refuses skill/l. Only module-owned fights could offer it. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Firing the ranged weapon is a fight action, and core fights accept no module actions. Forest fights replace the navigation with fixed forms and have no fightnav hook (`lib/fightnav.php:8-11`, `lib/forest_combat.php:62-71`), `forest_combat.php:143-144` refuses any extra GET or POST field, and `pvp.php:48-51` and `graveyard.php:5-10` refuse `skill` and `l`. Only a module-owned fight could offer it.
 
 ## What it does
 - **Shops:** bow, crossbow and sling shops and a weapons trainer, each in its own configurable village (market section).

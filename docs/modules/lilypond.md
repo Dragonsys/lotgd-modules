@@ -8,7 +8,7 @@
 A once-a-day spot in the gardens where a sober player can relax by a pond for a small random bonus. Drunk players fall asleep in the flowerbed and lose charm.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the lily pond out.
 
 ## What it does
 - "The Lily Pond" nav in the gardens (Explore section).

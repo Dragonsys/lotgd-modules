@@ -8,7 +8,7 @@
 A Circulum Vitae rebirth benefit for Shinobi Legends: the player becomes a Hyouton (ice release) user. The module itself only tracks how often it was chosen, shows a bio rank and adds a trainer (Haku) who chats and can change the player's gender; the actual jutsu come from a separate specialty module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** The Hyouton benefit is part of the Circulum Vitae rebirth system, which I'm leaving unconverted along with its other add-ons.
 
 ## What it does
 - **Circulum hidden cave**: offered as "Hyouton" in the category "Elemental Jutsus". Choosing it raises the player's `stack` by 1.

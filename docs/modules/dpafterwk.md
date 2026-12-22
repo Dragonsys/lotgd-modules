@@ -8,7 +8,7 @@
 A tiny German module that grants donation points for a flawless ("perfect") thrill-seeking forest fight. "WK" is German shorthand for Waldkampf (forest fight).
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this forest fight reward out of the conversion.
 
 ## What it does
 - On every battle victory, if the enemy did no damage (`diddamage != 1`) and the current request has `type=thrill`, the player gets `dp` donation points (default 1) and sees "Du erhälst N DP's" ("You receive N DP").

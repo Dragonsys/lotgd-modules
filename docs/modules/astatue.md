@@ -8,7 +8,7 @@
 An extended version of the core village statue: each village shows a statue of its latest dragon slayer, which takes several days to build. Players can examine it and may clumsily break it, with penalties.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The statue stays in the archive; I'm not converting it.
 
 ## What it does
 - **Village description**: in the capital the statue is of the last player to kill the dragon (`hero`); in other villages (with cities) it is of the last dragon slayer whose home city is that village. With no hero it is the "ancient hero MightyE".

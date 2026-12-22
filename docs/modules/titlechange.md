@@ -7,7 +7,7 @@
 A Hunter's Lodge reward that lets donors set a custom title (the prefix before their name). It can be a free unlock at a points threshold or an actual purchase that spends points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this Hunter's Lodge title reward.
 
 ## What it does
 - In the Lodge, shows "Set Custom Title (cost)" once the player's total donation points reach `initialpoints` + (titles bought x `extrapoints`).

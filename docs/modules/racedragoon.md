@@ -8,7 +8,7 @@
 A donator race bought in the Hunter's Lodge and usable after enough dragon kills. Dragoons get an attack bonus and more often avoid being ambushed, but their dragon blood burns them for a few HP each round.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Picking this race would lock a player out of the new day. `chooserace`/`setrace` store a race that is not one of the four bundled ones in `accounts.race`, and `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for every race but Human, Elf, Dwarf and Troll.
 
 ## What it does
 - **Buying (Lodge):** players who have not bought it see "Acquire the secrets of Dragoon (N points)". With `cost` (1000) unspent points, confirming spends them and sets `bought`. If the player already has `mindk` (15) dragon kills the race changes immediately; otherwise it becomes available once they reach that many.
@@ -47,5 +47,5 @@ None. Uninstall resets Dragoons to unknown race.
 ## Notes
 - The hook's city lookup checks `is_module_active("racedwarf")` but reads the Elf village name, so the home city set at race choice is the Elf village only if Dwarves are active, otherwise the capital; `checkcity` (Elf-based) then changes it on the next encounter or new day.
 - `goldloss` is not a setting, so the gold "loss" multiplier is 1 (no change), contrary to the header comment.
-- `op=yes` does not re-check points; it relies on the nav from `op=start`. Hardening only.
+- `op=yes` does not check points again and depends on the navigation from `op=start`. A check there would be hardening only.
 - The self-damage minion can kill a low-HP player, as the header comment warns.

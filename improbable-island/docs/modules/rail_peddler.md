@@ -32,4 +32,4 @@ Uses `modules/iitems/lib/lib.php` and `modules/rail/lib.php`. The `cardcase` ite
 
 ## Notes
 - Needs Improbable Island's improbablehousing and iitems; the location is a live-game dwelling id.
-- The buy step does not re-check gems or whether the player already has a case; it relies on the offer only being shown when both are true (forced navigation).
+- The buy step does not check gems or whether the player already has a case. The offer only appears when both are fine, and forced navigation keeps players from skipping ahead.

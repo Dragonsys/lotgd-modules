@@ -8,7 +8,7 @@
 Adds two buttons to the Ye Olde Mail inbox: one to mark the checked messages as read, and one to delete every message already read. Small convenience module, but the "mark as read" handler has an SQL injection hole.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting these two mail buttons.
 
 ## What it does
 - **Mail form**: adds "Mark Checked As Seen" and "Delete All Read" submit buttons next to the core mail buttons.

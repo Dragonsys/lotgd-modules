@@ -8,7 +8,7 @@
 A chatter NPC ("market woman Petra") based on Lonny Luberts's Violet NPC: a real account that appears online in one village and now and then posts a random line into the village commentary. Purely cosmetic, but install is fiddly and the code has several bugs.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the market woman out.
 
 ## What it does
 - On install the admin is asked for a password; the module then creates a character account `MarktfrauPetra` (name "`Marktfrau Petra`", level 15, attack/defense 1000, 1000 HP) and stores its acctid in `npcid`. If `whoshere` is active it sets her location pref.

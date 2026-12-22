@@ -8,7 +8,7 @@
 A "Training School" where players rent a room for the day and trade forest fights for experience, meant to help with the early levels (up to about level 4).
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert the Training School.
 
 ## What it does
 - Village link (under the market section) named by `name` (default "Training School") for players with at least `traindk` dragon kills.

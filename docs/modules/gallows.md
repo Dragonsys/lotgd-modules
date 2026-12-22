@@ -35,6 +35,6 @@ Creates table `gallows` (`id`, `name`, `reason`) on install; uninstall leaves it
 ## Notes
 - The CREATE TABLE uses `TYPE = InnoDB`, which MySQL 5.5+ rejects (needs `ENGINE=`), so the table will not be created on modern servers.
 - The editor saves the POSTed name and reason straight into SQL (double-quoted, unescaped). Only staff can reach the form, but any quote character breaks the query and it is injectable by an editor.
-- The editor op itself does not re-check superuser rights; it relies on the Grotto link being the only way in.
+- The editor op itself doesn't check superuser rights; it counts on the Grotto link being the only way in.
 - Entries are output with HTML enabled, so editors can insert markup.
 - `translate_inline("$name")` on the listing page uses an undefined variable (harmless).

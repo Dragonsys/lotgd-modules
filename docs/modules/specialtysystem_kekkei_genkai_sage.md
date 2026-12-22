@@ -8,7 +8,7 @@
 The toad summoning and Sage Mode (Senjutsu) bloodline for the Shinobi Legends specialty system. Hidden and not selectable; players who earned it through `circulum_sage` can summon toad companions in combat, use toad combination jutsu, and enter Sage Mode.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Players earn this bloodline through `circulum_sage`, and the Circulum Vitae rebirth system is left unconverted.
 
 ## What it does
 - Registered as "Kekkei Genkai Sage Mode" with DK minimum -1 and `noaddskillpoints` (uses total chakra). "stack" below is `circulum_sage`'s `stack` pref; DK = dragon kills.

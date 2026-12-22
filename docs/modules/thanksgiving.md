@@ -8,7 +8,7 @@
 A seasonal village event: the player suddenly finds themselves at a Thanksgiving table and is healed to full HP. Meant to be activated only around Thanksgiving.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not planning to offer holiday modules like this Thanksgiving event on Resurrection Enhanced.
 
 ## What it does
 - Random village event with weight max(5, 50 − dragon kills) + 50, i.e. 100 for new characters down to 55 for players with 45+ dragon kills (high compared with most events).

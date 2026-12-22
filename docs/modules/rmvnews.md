@@ -24,5 +24,5 @@ None.
 Deletes from the `news` table.
 
 ## Notes
-- The run page does not re-check superuser rights; it relies on forced navigation (only superusers are ever offered the link).
+- The run page does not check superuser rights again. It is protected only because the game lets a player follow just the links it offered, and only superusers are offered this one.
 - Deletion is permanent and has no undo.

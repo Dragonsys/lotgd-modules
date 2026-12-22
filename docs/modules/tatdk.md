@@ -8,7 +8,7 @@
 Gives players bonus charm, gems and/or gold after a dragon kill, scaled by how many tattoos they have from the Petra module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+**Not planned for conversion.** It builds on the tattoos from Petra's parlour, and Petra is not planned either.
 
 ## What it does
 - Eligibility: at least `reqtatnumber` tattoos, and (if `boolreqtattoo` is on) a tattoo named `reqtattoo`.

@@ -8,7 +8,7 @@
 Embeds the Shinobi Legends Discord server widget at the bottom of the login page.
 
 ## Resurrection compatibility
-**Not planned for conversion.** One Discord widget line.
+**Not planned for conversion.** The whole module is a single Discord widget line.
 
 ## What it does
 - Outputs a 350×500 sandboxed iframe of `https://discord.com/widget?id=419477377349845014&theme=dark` on the index page.

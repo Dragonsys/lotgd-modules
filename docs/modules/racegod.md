@@ -5,10 +5,10 @@
 **Source:** godandgoddess race.zip from dragonprime-reborn.ca
 
 ## Summary
-A male-only, high-DK "God" race with a flat +30% attack buff. A sister module, `racegoddess`, is meant to be the female version. Minimal module: no village of its own.
+A male-only, high-DK "God" race with a flat +30% attack buff. A sister module, `racegoddess`, is meant to be the female version. It is a minimal module with no village of its own.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. New day would fail for anyone who picked this race. `racegod` adds the race by setting `accounts.race` through `chooserace`/`setrace`, but Resurrection only accepts Human, Elf, Dwarf and Troll: `resurrection_newday_validate()` throws "Invalid bundled identity" for the rest (`lib/newday_daily.php:96-97`, Resurrection v1.1.0 source).
 
 ## What it does
 - **Race choice:** offered only to male characters with at least `mindk` dragon kills (default 100).

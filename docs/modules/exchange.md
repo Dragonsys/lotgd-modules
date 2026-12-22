@@ -8,7 +8,7 @@
 A "forge" where players pay gold and gems to rename their current weapon or armour to any text they type. Stats are unchanged. As shipped the shop link never appears.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert it.
 
 ## What it does
 - Shop "The Forge" (setting `shopname`) for players with at least `mindk` dragon kills.

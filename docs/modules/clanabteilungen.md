@@ -45,4 +45,4 @@ A German-language module that adds two rooms to the clan hall: a suggestion room
 - The suggestion board uses one fixed section name, so all clans share the same board, and it is visible to any member of any clan.
 - **Recess bugs:** several "else" branches use assignment instead of comparison (`elseif ($x = 0)`), which sets the value to 0 and then falls through into the next case (there is no `break` in the false branch). Results 8/9 test `hitpoints = maxhitpoints` (assignment), so the player is first fully healed and then loses 80%. Result 4 prints the bank loss before computing it (empty number). The "gain charm" branch adds a turn instead.
 - Deposited gold can never be withdrawn; this is by design but players are not asked to confirm the amount.
-- The rooms rely on the clan-hall link for the rank check; the run function does not re-check clan membership.
+- The rooms depend on the clan-hall link for the rank check; the run function does not check clan membership again.

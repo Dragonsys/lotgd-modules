@@ -8,7 +8,7 @@
 A short three-step forest quest: meet a leprechaun who lost his pot of gold, find the pot, return it and choose gold or gems as a reward. Intended as a seasonal event.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** St. Patrick's Day is a holiday, and I'm not offering holiday modules on Resurrection Enhanced.
 
 ## What it does
 - Forest special with event chance 100 (it stays in the forest event pool permanently once active).

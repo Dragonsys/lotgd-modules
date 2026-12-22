@@ -12,7 +12,7 @@ Anti-bot check: after a random number of page hits (about 75) the player's page 
 
 ## What it does
 - Every logged-in page view (except form submissions) counts down the player's `hitsleft`. The count is set to `pagehits` ± 25%.
-- When it reaches 0 the page is intercepted with a "Bot detection" page: intro story, a PNG of `length` random characters drawn in random TrueType fonts, sizes and rotations, and an answer box. The original destination is remembered.
+- When it reaches 0 the page is intercepted with a "Bot detection" page: intro story, a PNG of `length` random characters rendered in random TrueType fonts, sizes and rotations, and an answer box. The original destination is remembered.
 - Characters come from `ABCDEFGHJKMNPQRSTUVWXYZ!@#$%&?23456789` (I, L, 1, O, 0 are excluded); duplicates are avoided unless `allowdupes`. Answers are case-insensitive. `mistakes` allows that many wrong characters (only substitutions; missing or extra characters fail).
 - **Correct:** counters reset; with `reward` on, +1 gem once per real day; then the player is sent to the page they were going to (or a success page with a Continue nav if `storysuccess` is set).
 - **Wrong:** "Please try again" with a new captcha. After `maxfailures` wrong answers in a row the player is locked out for `lockouttime` hours and offered only Logout; logging in during the lockout shows a "Lockout" page.

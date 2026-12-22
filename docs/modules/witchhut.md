@@ -41,4 +41,4 @@ None. Writes prefs of `drinks`, `lovers`, `outhouse` and `lottery`.
 - **Source download:** the file starts with `if ($_GET['op']=="download") { echo file("witchhut.php") }`. Requesting `modules/witchhut.php?op=download` directly prints the module source; when the game includes the module during a request whose `op` is `download`, the module's functions are not defined, causing fatal errors on that page.
 - Bareword keys (`$session[user][gold]`) are used throughout: fatal Errors on PHP 8.
 - `witchhut_install()` returns nothing instead of `true`.
-- "Dragon search" resets `seendragon` but the witch still requires the player to be level 15; the master reset subtracts a gem without re-checking the balance on the action page (it relies on the nav only being offered when the player has a gem).
+- "Dragon search" resets `seendragon` but the witch still requires the player to be level 15; the master reset subtracts a gem without checking the balance again on the action page; that depends on the nav only being offered when the player has a gem.

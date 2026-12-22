@@ -8,7 +8,7 @@
 A player specialty (chosen at new day) with four combat skills themed on soul/elemental power. Generated with Lonny Luberts' Module Builder; it has the template's bugs and uses the plain number "7" as its specialty code.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code 7); core accepts only DA/MP/TS from the bundled modules. Details: (S): code 7 is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The core accepts only the bundled Dark Arts, Mystical Powers and Thieving Skills (`DA`, `MP`, `TS`), and this module would add `7` as a fourth. Nobody is ever offered it (`specialty_onboarding.php:14,98,111`), combat refuses its abilities (`specialty_combat.php:21-24`), and a player who held it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - Available at specialty choice for players with at least `mindk` dragon kills (default 10). Choosing it charges `cost` lodge points (default 0).

@@ -8,7 +8,7 @@
 Adds healing potions (from Lonny's `potions` module) to CortalUX's Magical Potion Shoppe. Price scales with level and max HP, but is zero at level 1.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this potion add-on out.
 
 ## What it does
 - Adds a "Healing Potions" entry to the potion shop list.
@@ -31,5 +31,5 @@ None. Readme: `modules/healpotions/readme.txt`.
 
 ## Notes
 - At level 1, ln(1) = 0 so the price is 0 and potions are free. The fallback meant for this case assigns `$potioncost` (dragon kills x 5), which is never used.
-- The purchase page does not re-check the 5-potion limit; it relies on the shop only offering the link when in stock.
+- The purchase page doesn't check the 5-potion limit again; it counts on the shop only offering the link when the potion is in stock.
 - `healpotions_form()` is dead code copied from a spy potion (never called); it would put unescaped POST input into SQL.

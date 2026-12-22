@@ -47,7 +47,7 @@ Records per-dragon-kill statistics for each player (fights, flawless rate, PvP r
 No tables; everything is stored as serialized arrays in module prefs. Reads `accounts`.
 
 ## Notes
-- `id` is put into SQL unquoted (`WHERE acctid=$id`) in `stattracker_run`, and the run page does no permission check of its own; it relies on the link only being offered from `bioinfo` (core nav enforcement), so this is a code-quality issue rather than a player exploit.
+- `id` is put into SQL unquoted (`WHERE acctid=$id`) in `stattracker_run`, and the run page does no permission check of its own; it counts on the link only being offered from `bioinfo` (core nav enforcement), so this is a flaw in the code rather than a player exploit.
 - In `bioinfo`, `numentries` is read for the viewer, not the viewed character, so a superuser viewing someone else gets wrong page bounds.
 - `static $runonce` is declared in both the victory and defeat cases of the same function; they share one variable, and PHP 8.3+ rejects duplicate static declarations as a compile error.
 - The init check uses `$session['loggedin']` rather than `$session['user']['loggedin']`.

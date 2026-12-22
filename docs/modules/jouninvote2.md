@@ -8,7 +8,7 @@
 A one-off yes/no poll from a Shinobi Legends story event: Sound players vote on whether to offer mercenary support to Water Country.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only useful on Shinobi Legends (a Naruto-themed server): a one-off story poll hard-coded to that server's villages and countries.
+**Not planned for conversion.** This is a one-off story poll for Shinobi Legends (a Naruto-themed server), hard-coded to that server's villages and countries.
 
 ## What it does
 - In the "Rice Field Country" village, players of race Sound with more than 7 DKs see "<name>'s Sound Meeting".

@@ -8,7 +8,7 @@
 Private role-play duel arenas for the Shinobi Legends `fightingzone` module: a player pays gold to book a commentary-based arena against a chosen opponent, with optional spectators, a terrain description and dice rolls.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not bringing the duel arenas over.
 
 ## What it does
 - Adds "Invite for Battle" and "Browse fights" to the fighting zone page.

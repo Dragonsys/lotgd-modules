@@ -42,4 +42,4 @@ Reads `items_player` (IItems' per-player item table) and `accounts`. Uses `modul
 - Needs the whole Improbable Rail set plus Improbable Island's iitems and staminasystem.
 - The rumour query is written `db_prefix(items_player)` with a bare word instead of a string; this is an "undefined constant" error on PHP 8 and a warning before that.
 - The typed item name is only compared against IItems definitions; the SQL uses the internal item key, so the form input does not reach SQL. The bribe page takes the owner id from its own URL, which forced navigation protects.
-- The bribe step charges the gem without re-checking the balance (the offer is only shown to players with at least one).
+- The bribe step takes the gem without checking the balance again, because the offer only appears for players who have at least one.

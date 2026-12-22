@@ -8,7 +8,7 @@
 A Circulum Vitae rebirth benefit for Shinobi Legends: the player becomes a taijutsu fighter trained by Maito Gai (the Eight Gates). Weapons are blocked and fist damage is raised by training.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** Like the rest of the Circulum Vitae add-ons, this taijutsu benefit is left unconverted with the rebirth system.
 
 ## What it does
 - **Circulum hidden cave**: "Hachimon Tonkō" in category "Taijutsu". Choosing it raises `stack` by 1. The text says one pick unlocks 5 gates and the second unlocks all.

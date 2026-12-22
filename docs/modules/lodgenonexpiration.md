@@ -8,7 +8,7 @@
 A Hunter's Lodge purchase that makes the player's account never expire, by setting the core "never expire" superuser flag. Also shows an "Eternal Ninja" label on the MoTD link.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided against converting the account-never-expires purchase.
 
 ## What it does
 - **Lodge:** "Account Non-Expiration (N points)" under "Permanency!", or "(already bought)".
@@ -39,4 +39,4 @@ Updates `accounts.superuser` directly.
 ## Notes
 - The SQL uses the table name `accounts` without `db_prefix()`, so it fails on servers with a table prefix.
 - Buyers now have `superuser > 0`; code that treats any superuser value as staff (e.g. `inactivemods`) will list them.
-- The confirm step does not re-check donation points or whether it was already bought; it relies on the nav flow.
+- The confirm step never checks donation points or whether the perk was already bought; it leaves that to the navigation leading up to it.

@@ -8,7 +8,7 @@
 A one-time migration tool for upgrading the old Jobs module (before 5.0) to DaveS's "Jobs Plus" 5.0, which stores player data in a single serialized `allprefs` pref. Not needed unless you are doing that upgrade; uninstall it afterwards.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+**Not planned for conversion.** It only migrates data from the old Jobs module, and a fresh game has none to migrate.
 
 ## What it does
 Upgrade procedure (from `modules/jobsconvert/readme.txt`):

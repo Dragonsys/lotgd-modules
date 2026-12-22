@@ -8,7 +8,7 @@
 A charm/seduction specialty (code `SE`). Free within a dragon-kill range (22–41 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code SE); core accepts only DA/MP/TS from the bundled modules. Details: (S): code SE is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The bundled `DA`, `MP` and `TS` are the only specialties the core accepts, so `SE` never gets offered (`specialty_onboarding.php:14,98,111`). Its abilities would be refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
@@ -54,4 +54,4 @@ No tables. Uninstall clears `SE`.
 ## Notes
 - `specialtymodules` returns `specialtyarcanerunes` for code `SE` (copy-paste error).
 - Dancing likely deals no damage because it sets no `minioncount`.
-- `lodge` condition lacks parentheses; `op=yes` relies on the nav flow rather than re-checking points.
+- The `lodge` condition lacks parentheses, and `op=yes` never repeats the points check.

@@ -28,6 +28,6 @@ None.
 Reads `translations` (joined to `accounts` on `author = login`). No tables created.
 
 ## Notes
-- The run page itself does not re-check the megauser flag; it relies on the nav link only being offered to megausers.
+- The run page never tests the megauser flag itself; the only protection is that the nav link is offered to megausers alone.
 - The "sum" view groups by author but still selects `a.language`, which is non-deterministic and fails under MySQL's `ONLY_FULL_GROUP_BY` mode (default since MySQL 5.7).
 - A commented-out commentary section ("TransDiscussions") is dead code.

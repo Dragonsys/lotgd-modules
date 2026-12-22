@@ -8,7 +8,7 @@
 A demonic specialty (code `DP`) that summons daemons and lowers the player's alignment when chosen and every day after. Free to choose within a dragon-kill range (9–28 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code DP); core accepts only DA/MP/TS from the bundled modules. Details: (S): code DP is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I am not planning a conversion. Resurrection takes only the three bundled specialties (`DA`, `MP`, `TS`), and the code `DP` belongs to none of them. Players are never offered it (`specialty_onboarding.php:14,98,111`), combat refuses its abilities (`specialty_combat.php:21-24`), and a character holding it fails at new day (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it. When chosen there, alignment drops by `loss` (40) if the alignment module is active.
@@ -55,5 +55,5 @@ A demonic specialty (code `DP`) that summons daemons and lowers the player's ali
 No tables. Writes the `alignment` pref of the alignment module. Uninstall clears `specialty` for accounts with `DP`.
 
 ## Notes
-- `lodge` condition lacks parentheses (link shows at or above `maxdk` even after buying; the run page refuses via `bought`). `op=yes` relies on nav flow rather than re-checking points.
+- `lodge` condition lacks parentheses (link shows at or above `maxdk` even after buying; the run page refuses via `bought`). `op=yes` does not repeat the points check and trusts the navigation instead.
 - Winged Slayer's wear-off text mentions a rune (copy/paste).

@@ -8,7 +8,7 @@
 An add-on specialty ("Genjutsu", illusions) for the Shinobi Legends specialty system. Its fight skills weaken the enemy's attack and defence or make the player untouchable for a few rounds, paid from the daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is an add-on for `specialtysystem`, and that module is not planned.
 
 ## What it does
 - Registers as **Genjutsu** (colour `` `% ``, "Prey on weak minds!") with no dragon-kill or stat requirement, so it can be picked by new characters.
@@ -44,4 +44,4 @@ Uses the core's `specialtysystem` table; uninstall removes this module's row.
 - Needs the Shinobi Legends `specialtysystem` core; after installing, a megauser must click **Refresh Specialty System Add-Ons** in the grotto to register it.
 - Every skill uses the same buff key `genjutsu1`, so casting a second genjutsu replaces the first rather than stacking.
 - Registration uses the misspelt key `dragonkill-active` (harmless).
-- The charged cost comes from the fight link's `cost` value; the apply step does not re-check chakra and relies on the nav flow.
+- The charged cost comes from the fight link's `cost` value; the apply step does not check the chakra again and trusts the menu.

@@ -8,9 +8,9 @@
 A village blood bank: non-vampires donate blood once a day for a defence buff; players of the Vampire race drink donated blood for an attack buff. Includes Hall of Fame lists.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting Blood Donations.
 
-**Works on Resurrection v1.1.0, with one part lost.** Vampire "drink blood" side cannot be used: a Vampire race cannot exist. Details: Drink Blood requires race `Vampire`; `lib/newday_daily.php:96-97` refuses any race but Human/Elf/Dwarf/Troll. Blood donation for the defence buff and HoF lists still work. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The Vampire "drink blood" side cannot be used, because a Vampire race cannot exist: Drink Blood requires the race `Vampire`, and `lib/newday_daily.php:96-97` refuses any race but Human, Elf, Dwarf or Troll. Donating blood for the defence buff and the Hall of Fame lists still work.
 
 ## What it does
 - **Village nav** (market section): the bank name (default "Ye Blood Bank") in `bankloc`. Shows the pints in stock.

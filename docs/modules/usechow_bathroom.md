@@ -38,4 +38,4 @@ None. `modules/usechow_bathroom/readme.txt` has standard install steps (and misl
 
 ## Notes
 - Writes to the bladder module's pref even if bladder is not installed (harmless).
-- The run page does not recheck `maxtimes`; it relies on the nav only being shown when allowed.
+- The run page never checks `maxtimes` itself; the nav is only shown when the visit is allowed.

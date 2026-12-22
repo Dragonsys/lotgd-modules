@@ -7,7 +7,7 @@
 Seasonal ticketed transport to the Ice Town. During a configurable window (default 21 days from December 15), players holding a day ticket can ride a caravan from any village to the Ice Town and back.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** The caravan only runs for a holiday season, and I decided not to offer holiday or seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - **Season:** once per game day (`newday-runonce`), works out whether the caravan is running (from `activate` for `days` days) and whether tickets can be handed out (from 4 days before opening through the whole run). Stores these in `canvisit` / `canticket`. If the caravan isn't running and `icetown`'s standard travel is off, every account located in the Ice Town is moved back to the capital.
@@ -44,4 +44,4 @@ No tables. Updates `accounts.location` directly when the season ends.
 - Uses `split()`, removed in PHP 7; the daily status update will fatal on modern PHP.
 - `icetown` reads `canvisit` from this module to decide whether the town is a valid location.
 - The evacuation SQL uses the Ice Town name unescaped (admin setting).
-- Hardening: the ride op doesn't re-check the ticket or season; it relies on the village link only being shown to ticket holders while the caravan runs.
+- Hardening: the ride op checks neither the ticket nor the season. It counts on the village link being shown only to ticket holders while the caravan runs.

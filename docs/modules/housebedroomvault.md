@@ -8,7 +8,7 @@
 Moves the House System's gold/gem chest (and optionally the Sleep/logout link) into the bedroom as a "Vault".
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+**Not planned for conversion.** This vault is an add-on for the House System, which I decided not to convert; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)).
 
 ## What it does
 - **Bedroom:** if `blockbed` is on, a "Catch Some Z's" nav logs the player out using the house module's sleep. Always shows the Vault navs: withdraw/deposit gold, withdraw/deposit gems.

@@ -8,7 +8,7 @@
 Adds "The Market", a village location for out-of-character chatter that also shows the latest Message of the Day (rendered as Markdown) and the latest news line above its chat. Simple, but the MoTD part needs the league/commonmark library, which stock 1.1.x does not ship.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting The Market.
 
 ## What it does
 - Adds a nav (name from `nav_name`, default "Market") in the village market section.

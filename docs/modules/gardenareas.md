@@ -8,7 +8,7 @@
 German-language module that adds four extra roleplay chat areas to the gardens, each with a short description and its own commentary section.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the garden areas out.
 
 ## What it does
 - Adds four links under "Wandern" (Wander) in the gardens:

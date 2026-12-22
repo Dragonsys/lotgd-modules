@@ -8,7 +8,7 @@
 A shared village shop that lists potions supplied by CortalUX's potion modules (movepotion, homepotions, marriagepotion, dartpotion, deathdoorpotion, etc.). On its own it shows an empty list and a commentary area.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Potion Shop.
 
 ## What it does
 - Adds "Magical Potion Shoppe" to the village market nav, either in every village or only in the `place` village when `hook` is on. With `pMove` on, the shop moves to a random valid village each new game day.

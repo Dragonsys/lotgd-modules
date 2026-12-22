@@ -35,5 +35,5 @@ A Hunter's Lodge purchase: for donator points, the player's mount buff lasts lon
 None.
 
 ## Notes
-- The confirm step does not re-check the point balance (relies on the confirm nav only being offered when affordable).
+- The confirm step doesn't check the point balance; the confirm nav is only offered when the player can afford it.
 - The extension only applies to a buff with the exact name `mount`, the core mount buff key.

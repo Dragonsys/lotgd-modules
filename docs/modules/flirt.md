@@ -8,7 +8,7 @@
 Player-to-player flirting at the Inn: send one flirt a day to an unmarried player of the opposite sex, who can accept or ignore it for an experience gain or loss. A proposal that is accepted marries the two players. Also adds a village "Conjugality List" of married players and a divorce option that costs half of everything.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+**Not planned for conversion.** I'm leaving this one out. It only plugs into a marriage module, and the marriage modules are not planned either.
 
 ## What it does
 - **Inn > Flirt with Others** (once per day, `hasflirted`):

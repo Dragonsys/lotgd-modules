@@ -8,7 +8,7 @@
 A healing-focused D&D Cleric specialty (code `CL`). Free to choose within a dragon-kill range (12–31 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code CL); core accepts only DA/MP/TS from the bundled modules. Details: (S): code CL is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Specialty `CL` would be a fourth choice, and the core allows only `DA`, `MP` and `TS` from the bundled modules. The specialty choice never lists it (`specialty_onboarding.php:14,98,111`); a player who somehow had it would find combat refusing its abilities (`specialty_combat.php:21-24`) and the new-day check failing (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
@@ -55,4 +55,4 @@ No tables. Uninstall clears `specialty` for accounts with `CL`.
 
 ## Notes
 - `lodge` condition lacks parentheses, so players at or above `maxdk` see the link even after buying; the run page still refuses via the `bought` check.
-- `op=yes` relies on the nav flow from `op=start` rather than re-checking points.
+- `op=yes` takes it that `op=start` already checked the points and does not check them again.

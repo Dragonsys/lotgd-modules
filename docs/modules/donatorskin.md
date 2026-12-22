@@ -8,7 +8,7 @@
 Restricts any display skin whose file name contains "donator" to players who have bought access in the Hunter's Lodge, either per game day or permanently. Intended for ad-free skins for supporters.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Sells access to "donator" skins; Resurrection has one template and no skin choice. Details: lib/template.php:35-36: skins and skin selection are gone (only templates/resurrection.htm exists; cookie and defaultskin are not read), so there is no skin to restrict or sell. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It sells access to "donator" skins, but Resurrection has one template and no skin choice. Skins and skin selection are gone from the Resurrection v1.1.0 source (`lib/template.php:35-36`): only `templates/resurrection.htm` exists, and the cookie and `defaultskin` are not read. There is no skin left to restrict or sell.
 
 ## What it does
 - **Lodge**: "Donator-Only Skins" nav (hidden once the player has permanent access). Options:
@@ -44,6 +44,6 @@ None. Works on the `template` cookie.
 
 ## Notes
 - Enforcement only clears the browser cookie on three page types; the skin is cosmetic, so a player can keep using it on other pages or by setting the cookie again.
-- The day-purchase pages check lifetime `donation` rather than points available; the navs are only offered when enough points are available, so this relies on nav flow.
+- The day-purchase pages check lifetime `donation` rather than points available; the navs are only offered when enough points are available, and the pages trust that.
 - Permanent purchase needs strictly more available points than the price.
 - `download` is set to the placeholder "fix_this".

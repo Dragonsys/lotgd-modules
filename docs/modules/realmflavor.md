@@ -8,7 +8,7 @@
 A text-only forest event that shows one of 20 short atmospheric scenes (noises, tracks, a raiding party, fairies playing). It has no effect on the player; the names used in the scenes are configurable to fit your realm.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A text-only forest event with no rewards or penalties.
+**Not planned for conversion.** This text-only forest event has no rewards or penalties.
 
 ## What it does
 - Forest event, weight 10. No choices and no rewards or penalties.

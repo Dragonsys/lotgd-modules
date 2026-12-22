@@ -8,7 +8,7 @@
 Moves key handling of the House System into the lounge as a "Keycutter": the owner can give and withdraw house keys there.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+**Not planned for conversion.** This is an add-on for the House System, which I decided not to convert, and the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)).
 
 ## What it does
 - In the lounge the owner sees "Cut a Key" and "Withdraw Key"; visitors only see the description.

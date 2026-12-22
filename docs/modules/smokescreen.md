@@ -36,5 +36,5 @@ None. Logs escape attempts with `debuglog`.
 
 ## Notes
 - Works with the `thieves` module (in this repo) for the escape option.
-- The "Yes" purchase op does not recheck donation points; it relies on the nav flow (Yes is only offered after the check).
+- The "Yes" purchase step does not check donation points again, because the Yes link is only offered after the check has passed.
 - The battle fail roll uses `e_rand(1,100) < chancefail` (19% at the default) while the thieves roll uses `>` (20%), a small inconsistency.

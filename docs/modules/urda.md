@@ -8,7 +8,7 @@
 A random event in the Valhalla module's Ancient Hall (the afterlife for good-aligned players). A sprite offers gold, gems or wisdom; asking for riches is punished, asking for wisdom is rewarded, often including a free resurrection.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this Valhalla sprite event.
 
 ## What it does
 - Event in the `ancienthall` location (chance 60), shown while a dead player searches the Ancient Hall.

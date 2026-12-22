@@ -27,7 +27,7 @@ None.
 Updates the core `modules` table directly.
 
 ## Notes
-- `run()` does not re-check SU_MEGAUSER; it relies on the Grotto nav being the only way in.
+- `run()` has no SU_MEGAUSER check of its own; the Grotto nav is the only way in.
 - The category name (`op2`) is put into SQL without escaping (`category='$op2'`). It only comes from offered navs, but a category name containing an apostrophe would break the query.
 - Writing `0000-00-00 00:00:00` fails on MySQL in strict mode (NO_ZERO_DATE), so reinstall may silently do nothing there.
 - Activating everything also activates modules that were deliberately left off, and the category actions run on the first click.

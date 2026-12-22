@@ -8,7 +8,7 @@
 A German forest-ranger specialty (code `WA`) from the "Fertigkeiten" package. It needs minimum Archery (Bogen) and Sneaking (Schleichen) skill values and a non-evil alignment. All text is in German.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WA); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. A new specialty with the code `WA` has no place in the core, which accepts only `DA`, `MP` and `TS`. The checks that stop it are in `lib/newday_daily.php:96-97`, `lib/specialty_onboarding.php:13-21` and `lib/specialty_combat.php:58-62`.
 
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` dragon kills, `bogen` at least `minbogen`, `schleichen` at least `minschleichen`, and (with alignment active) alignment not below the alignment module's `evilalign` threshold. The same checks gate `specialtynames`, so the specialty only appears elsewhere (e.g. Cedrik's specialty change) when eligible.
@@ -47,5 +47,5 @@ A German forest-ranger specialty (code `WA`) from the "Fertigkeiten" package. It
 No tables. Needs `lib/fert.php` from the fertigkeiten package (in this repo at `modules/fertigkeiten/lib/fert.php`). Uninstall clears `WA`.
 
 ## Notes
-- `apply-specialties` does not re-check alignment; it relies on the hidden links.
+- `apply-specialties` never checks alignment itself; it counts on the links being hidden.
 - The new-day message mentions `specialtybonus` uses, but only 1 is added.

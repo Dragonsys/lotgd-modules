@@ -8,7 +8,7 @@
 A one-time scavenger hunt: players sign up at a village booth, then find up to 11 coloured eggs hidden around the game and cash them in for a share of a gold and gem prize. Works on its own; Dag Durnick and the Dark Horse Tavern add one extra egg each.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided against offering holiday and seasonal modules on Resurrection Enhanced, and this egg hunt is one of them.
 
 ## What it does
 - **Booth**: "The Egg Hunt" under the market nav in the `egghuntloc` village. Players join (random scoresheet number), view progress, or end the hunt.

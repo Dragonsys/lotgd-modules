@@ -8,7 +8,7 @@
 A Valhalla version of Talk to Ramius: in the Ancient Halls the player chats with Odin and gains grave fights and favor.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this Valhalla chat with Odin.
 
 ## What it does
 - Event in the Valhalla `ancienthall`, chance 100, no choices.

@@ -8,7 +8,7 @@
 A staff-only "book" in the Library where the admin can write an introduction and up to eleven staff rules.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the Staff Primer unconverted.
 
 ## What it does
 - Adds **Staff Primer** under "Book Shelf" in the library, only for users with any superuser flag other than SU_DOESNT_GIVE_GROTTO.
@@ -31,4 +31,4 @@ None.
 
 ## Notes
 - Part of Sichae's "librarypack"; the repo's `modules/library.php` is a different file but still fires the `library` hook and has `op=shelves`.
-- The run function does not re-check staff status; access relies on the nav only being offered to staff.
+- The run function does not check staff status itself; the nav is only offered to staff.

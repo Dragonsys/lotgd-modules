@@ -8,7 +8,7 @@
 A graveyard random event where a dead player may pray to Ramius for favor, with a one-in-three chance of losing favor instead.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A graveyard event that only gives or takes a little favor.
+**Not planned for conversion.** It is a graveyard event that only gives or takes a little favor.
 
 ## What it does
 - Graveyard event, weight 100.

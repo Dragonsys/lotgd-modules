@@ -31,4 +31,4 @@ None.
 - Install fails unless the `darkalley` module is installed.
 - The greeting uses an undefined `$skills` array, so the player's specialty name is printed blank.
 - Uses bare `$session[user][gold]` style keys (unquoted constants); on PHP 8 this is a fatal "undefined constant" error, so the purchase pages break.
-- `type` is not validated against the specialty list; relies on nav flow.
+- `type` is not validated against the specialty list, so the page trusts the links that lead to it.

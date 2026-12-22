@@ -8,7 +8,7 @@
 A Dwarf variant whose attack bonus is meant to grow with the gold on hand, and which earns extra creature gold. As written the buff function is broken (it uses undefined variables) and on PHP 8 likely crashes for players of this race.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. `racegreedydwarf` is a new playable race, and Resurrection refuses to start a new day for anyone who has chosen it. The module sets `accounts.race` via `chooserace`/`setrace` to a race outside the bundled set, and `resurrection_newday_validate()` throws "Invalid bundled identity" at `lib/newday_daily.php:96-97` (Resurrection v1.1.0 source) unless the race is Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 5). Home city is the Dwarf village (`racedwarf`) or the capital; the player is moved there.

@@ -8,7 +8,7 @@
 Sells single-use "Motion Potions", each tied to a destination city; drinking one teleports the player there instantly from a village, skipping normal travel.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Motion Potions.
 
 ## What it does
 - **Buying**: listed in the potion shop (potionshop module) as "Motion Potions" for `pCost` gold (default 1000). The player picks a destination from all valid cities (excluding Newbie Island and any in `notAllowed`). Free potions (`freepot`) are used first if the player has any.

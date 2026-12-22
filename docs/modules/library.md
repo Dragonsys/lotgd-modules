@@ -8,7 +8,7 @@
 A village library: players can read books provided by other modules ("library" add-on books) and novels written by veteran players, which staff must validate first. It also has a chat lounge and optional paid library cards.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided not to bring the library over.
 
 ## What it does
 - "<Village> Public Library" in the tavern section of the village set by `libraryloc`, or in every village if `looa` is on.
@@ -56,4 +56,4 @@ Creates table `librarybooks` (bookid, authid, title, content, validated); it is 
 - "Add Book" from the staff page posts the author ID as a form field but the insert uses the URL `id` (empty), so the book gets author 0 and does not show in lists.
 - `library_add_book()` in `lib.php` inserts into a non-existent column `author` (should be `authid`).
 - Bulk validate/unvalidate with no boxes ticked passes null to `join()` (error on PHP 8). Checkbox keys from POST go into the SQL `IN (...)` unescaped (staff-only).
-- The validation pages do not re-check `libaccess` and rely on the Grotto nav. `$status` is undefined in the table header.
+- The validation pages don't check `libaccess` themselves and depend on the Grotto nav. `$status` is undefined in the table header.

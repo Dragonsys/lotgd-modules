@@ -8,7 +8,7 @@
 A "Newday machine" in the village market that sells an immediate new day for gold. Players who cannot afford it lose all gold and gems.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Sells an immediate extra new day; core allows one new day per game day. Details: Run page takes gold and links to `newday.php` (`newday.php:67`). Core `lib/newday_daily.php:126-131` `resurrection_newday_eligible()` uses the `lastnewday` marker; `newday.php` then only says "Your normal New Day is already complete for this game day" (`lib/newday_daily.php:193-199`). (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**; I'm leaving it unconverted. It sells an immediate extra new day, and the core allows only one new day per game day. The module's run page takes the gold and links to `newday.php` (`newday.php:67`), but `resurrection_newday_eligible()` (`lib/newday_daily.php:126-131`) goes by the `lastnewday` marker, and `newday.php` then only says "Your normal New Day is already complete for this game day" (`lib/newday_daily.php:193-199`).
 
 ## What it does
 - Village market nav "Newday machine (N gold)", shown to players whose `allow` pref is on.

@@ -8,7 +8,7 @@
 A Circulum Vitae rebirth benefit for Shinobi Legends: the Rinnegan and the Six Paths of Pain. It gives a permanent combat buff, lets the player switch chakra specialty at will, and adds a "Human Path" spy ability in the dwellings. The Paths themselves are fought with through a separate specialty module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** The Rinnegan benefit comes with the Circulum Vitae rebirth system, none of which is being converted.
 
 ## What it does
 - **Circulum hidden cave**: "Rinnegan" in category "Sage Arts". Choosing it raises `stack` by 1; each pick unlocks another Path.

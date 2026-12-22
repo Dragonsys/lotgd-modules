@@ -8,7 +8,7 @@
 A village gem shop (G.E.M.) where players buy cheap magic stones that give a random good, bad or terrible effect on hitpoints, gems, turns, experience, mount or favor. The shop can wander between villages.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the gem shop out.
 
 ## What it does
 - Adds "Gem's Eternal Mysteries" to the village market nav section. Location: fixed at `mgloc`, or (with `move`) a random valid village picked either once per system day for everyone (`runoncemove`) or per player on each new day.

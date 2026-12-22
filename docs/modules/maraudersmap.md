@@ -65,7 +65,7 @@ None.
 - Helpers: `modules/maraudersmap/maraudersmap_run.php` (all pages: editor, tunnels, shades, lodge) and `maraudersmap_runevent.php` (events).
 
 ## Notes
-- **Hardening:** the tunnel page (`op=footer<door>&sop=<n>&top=<m>`) and the editor do not re-check ownership or superuser rights. They rely on forced navigation only offering the links to the owner or superuser.
+- **Hardening:** the tunnel page (`op=footer<door>&sop=<n>&top=<m>`) and the editor never check ownership or superuser rights themselves. They depend on forced navigation offering the links only to the owner or a superuser.
 - `newday-runonce` checks `get_module_pref('check_willing','pvpimmunity')` for whichever player triggers the run-once, not the owner. With `pvpimmunity` active, the map can be taken from an owner because of someone else's preference.
 - In the `footer-*` handler, a tunnel with a query string overwrites `$count` (the tunnel count) with the number of query pairs, which can cut the tunnel loop short so some tunnel links don't appear.
 - The Shades tunnel takes 5 gems only if the player has them, otherwise it is free.

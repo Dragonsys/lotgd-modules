@@ -8,7 +8,7 @@
 Shinobi Legends' framework for "chakra" specialties. All characters on it have the core specialty code `SS`; the actual specialties are small add-on modules (`specialtysystem_*`) that register with it. A character can hold skill points in several add-ons and spends one shared chakra pool on all of them. It is a base module: it does nothing visible without add-ons, and parts of it depend on Shinobi Legends core changes.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is the Shinobi Legends chakra framework, and parts of it depend on changes to that game's core.
 
 ## What it does
 - **Registering add-ons**: add-on modules answer the `specialtysystem-register` hook. A megauser clicks "Refresh Specialty System Add-Ons" in the grotto (Mechanics), which empties the `specialtysystem` table and re-inserts every registered add-on.

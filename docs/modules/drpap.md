@@ -38,4 +38,4 @@ A village shop where players can pay to switch their character's gender, a limit
 Uses the `commentary` table (section `drpap`); uninstall deletes those comments.
 
 ## Notes
-The confirm step (`dec=yes`) does not re-check money or the visit limit; it relies on the nav only being offered when the player qualifies.
+The confirm step (`dec=yes`) does not check money or the visit limit again; it trusts that the nav is only offered when the player qualifies.

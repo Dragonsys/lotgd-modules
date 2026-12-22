@@ -8,7 +8,7 @@
 During a set date range, replaces the names, weapons and messages of forest enemies with Halloween monsters (ghosts, zombies, witches and so on), with a picture for each. The default dates make it never activate until the admin sets them.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** Seasonal modules such as this Halloween monster set are not on my list for Resurrection Enhanced.
 
 ## What it does
 - When a forest fight starts and today is between `start` and `end` (current year), every enemy keeps its stats but gets a random monster's name, weapon, death message and an image path.

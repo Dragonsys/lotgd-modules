@@ -33,5 +33,5 @@ Updates `accounts` (hitpoints, gold, gems).
 ## Notes
 - **The escalation counts the wrong player.** `used` is read and raised on the admin's own prefs, not the target's, so it measures how often that admin has used the hammer.
 - Updates go straight to the database. If the target is online, their next page save can overwrite the change with their session values.
-- The run page does not re-check superuser access; it relies on the bio nav.
+- The run page does not check superuser access itself and counts on the bio navigation.
 - Nothing is written to the debug log.

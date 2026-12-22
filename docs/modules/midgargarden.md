@@ -8,7 +8,7 @@
 A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. Mostly flavour.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the garden out of the conversion.
 
 ## What it does
 - Adds "Garden of Honor" to the fight nav section of the village set in `midgargardenloc`.

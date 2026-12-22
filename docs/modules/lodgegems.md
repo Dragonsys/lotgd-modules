@@ -34,4 +34,4 @@ None (changes account fields only).
 
 ## Notes
 - **Bug:** `$config = array_push($config, ...)` stores the *return value* of `array_push` (an integer) in `donationconfig`. Every purchase overwrites the account's `donationconfig` with a number. That erases whatever the core Lodge and other lodge modules had stored there (for example records of earlier purchases).
-- The purchase page does not re-check the point balance; it relies on the Lodge nav only being shown when the player can afford it.
+- The purchase page doesn't look at the point balance again, because the Lodge nav is only shown when the player can afford it.

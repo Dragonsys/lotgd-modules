@@ -8,7 +8,7 @@
 A reward for the Circulum Vitae rebirth system that gives the player a permanent in-combat regeneration buff, stronger with each pick and with level.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** This regeneration reward belongs to Circulum Vitae, which I'm not converting along with its add-ons.
 
 ## What it does
 - In the Secret Cave reward list it offers "Restoration Blessing" (inactive once `stack` reaches `maxstack`, default 5).

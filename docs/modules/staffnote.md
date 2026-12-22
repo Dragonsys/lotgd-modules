@@ -32,7 +32,7 @@ None.
 Reads `accounts` to look up the player; the note is stored as a module pref.
 
 ## Notes
-- The edit page itself does not check permissions; it relies on the link only being offered to staff (forced navigation).
+- The edit page itself does not check permissions; it counts on the link only being offered to staff (forced navigation).
 - `$session[user][acctid]` uses bare constants as array keys, a fatal error on PHP 8.
 - The player's name is put unescaped into the form's `action` URL.
 - The note field is a single-line input, though notes can be any length.

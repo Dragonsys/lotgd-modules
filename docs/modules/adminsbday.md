@@ -8,7 +8,7 @@
 On one set date each year (the admin's birthday), every player gets a one-time gift of donation points, gems and gold.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It only does anything on one date a year, and I'm not offering holiday or seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - On a new day or a village visit on the date `date` (mm-dd, server time), a player who has not had the gift gets `givepoints` donation points, `givegems` gems and `givegold` gold. Each part is logged.

@@ -40,4 +40,4 @@ No tables; clan objprefs and prefs. Run code in `modules/clanwarvault/clanwarvau
 - The default prices of 500,000,000 gold per point make purchases practically impossible; lower them.
 - `cdef` is declared with type `ont` instead of `int`.
 - POST amounts are run through `abs((int)...)`, so negative donations or purchases are not possible.
-- The War Room is only reachable through Clan Options; it does not re-check rank on purchase.
+- The War Room can only be reached through Clan Options; it does not check rank again on purchase.

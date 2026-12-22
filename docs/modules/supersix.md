@@ -8,7 +8,7 @@
 A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this scratch-off card.
 
 ## What it does
 - Inn nav "Play Six's Super Six". Buying a card costs `cost` gold (100).
@@ -39,4 +39,4 @@ None.
 ## Notes
 - `totalplays` is never incremented, so `maxplays` has no effect.
 - `get_module_pref(scratch1)` etc. use bare constants: fatal on PHP 8.
-- The number of matches is passed to the payout page in the query string; this relies on the nav flow rather than recomputing.
+- The number of matches goes to the payout page in the query string, and that page trusts it rather than counting again.

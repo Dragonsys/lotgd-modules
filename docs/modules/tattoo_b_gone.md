@@ -8,7 +8,7 @@
 Lets players pay gems at the healer to have one of their Petra tattoos removed, at the cost of some charm and a healing period before the next removal. This copy is the Shinobi Legends version (the healer is "Sakura").
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+**Not planned for conversion.** It builds on the tattoos from Petra's parlour, and Petra is not planned either.
 
 ## What it does
 - At the healer's hut (via the `potion` hook), players who have at least one tattoo and no healing scar see "Tattoo Removal" under Special Services.

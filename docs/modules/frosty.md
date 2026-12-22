@@ -7,7 +7,7 @@
 Seasonal (winter) village event: a crying girl asks the player to help rebuild her melted snowman. Helping costs a turn and gives a small reward; refusing can bring small penalties.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** A winter event like this one falls under my decision not to offer seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - Village event in the village set by `frostyloc`, with event chance `rawchance` (0 elsewhere).

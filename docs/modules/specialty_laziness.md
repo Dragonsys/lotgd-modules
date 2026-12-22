@@ -8,7 +8,7 @@
 A joke player specialty about doing nothing, with four combat skills (Wait, Con, Daydream, Make Excuses). Generated with Lonny Luberts' Module Builder and shares that template's bugs.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code lazy); core accepts only DA/MP/TS from the bundled modules. Details: (S): code lazy is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Resurrection recognises only three specialties from the bundled modules, `DA`, `MP` and `TS`, so a new one with the code `lazy` has nowhere to go. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the check at new day (`newday_daily.php:96-97`).
 
 ## What it does
 - Available at specialty choice for players with at least `mindk` dragon kills (default 10). Choosing it charges `cost` lodge points (default 0). Specialty code `lazy`.

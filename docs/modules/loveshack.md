@@ -8,7 +8,7 @@
 A flirting bar reached from the Gardens, where players can send each other drinks, roses, kisses or slaps by system mail, and chat at the bar. This is a cut-down version of CortalUX's marriage-module Loveshack, and much of its flirt-point logic is commented out.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+**Not planned for conversion.** I'm not converting it. It only plugs into a marriage module, and the marriage modules are not planned either.
 
 ## What it does
 - **Gardens nav** ("Funny Noises" section): "The Loveshack" link, in every village when `lall` is on (default), otherwise "<village> Loveshack" only in `loveloc`.

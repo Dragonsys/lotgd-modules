@@ -8,7 +8,7 @@
 Written for a Bleach-themed server: at each new day, players are given free companion "subordinates" (fighters, healers and kidou/magic casters) according to their dragon-kill rank, up to a cap based on dragon kills.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+**Not planned for conversion.** It is Naruto or Bleach content for a system that is not converted or not planned.
 
 ## What it does
 - On every new day, the player's command limit is min(8, dragon kills / 7). If they have fewer companions than that, new ones are added until the limit is reached:

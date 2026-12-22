@@ -31,5 +31,5 @@ A Hunter's Lodge purchase that resets all of a player's spent dragon-kill points
 Needs core `lib/serverfunctions.class.php` with `ServerFunctions::resetAllDragonkillPoints()`; that file is not part of every 1.1.x release.
 
 ## Notes
-- The confirm step does not re-check available donation points; it relies on the lodge link only being active when affordable.
+- The confirm step never checks the available donation points; the lodge link is only active when the player can afford it.
 - An expired time-limited offer (December 2008) remains as commented-out code.

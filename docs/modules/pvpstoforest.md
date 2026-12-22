@@ -8,7 +8,7 @@
 A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this PvP-for-forest-fights trade unconverted.
 
 ## What it does
 - Forest event, weight 100.

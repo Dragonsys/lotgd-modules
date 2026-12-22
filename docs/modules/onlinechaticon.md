@@ -8,7 +8,7 @@
 Puts a small status icon in front of every commentary line showing whether the poster is offline, online elsewhere, or online in the same chat area. Purely cosmetic.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving these status icons out of Resurrection Enhanced.
 
 ## What it does
 - When a player views a commentary area, the module remembers that section as the player's "last section".

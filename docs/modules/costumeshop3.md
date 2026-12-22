@@ -8,7 +8,7 @@
 A copy of Booger's costume shop ("Haunter's Lodge" / Count Nesretep) that can be placed in another village. Players rent a costume that replaces their custom title, weapon name and armor name for a few game days. It is identical to `costumeshop2` apart from the module name.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A copy of `costumeshop` that only adds a third village placement (identical to `costumeshop2`).
+**Not planned for conversion.** This copy of `costumeshop` only adds a third village placement and is identical to `costumeshop2`.
 
 ## What it does
 - When `open` is on, a "Haunter's Lodge" link (or "Costume Shop" when `christmastxt` is on) appears in the Market Street section of the village set in `shoploc`, with a line in the village description.

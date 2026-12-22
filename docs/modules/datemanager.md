@@ -8,7 +8,7 @@
 A helper library with no game content. Seasonal modules (Halloween Ghosts, Winter Snow on HP) use it to check whether today falls inside a yearly date window. Install and activate it if one of those modules is used.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A content-free date helper that only unconverted seasonal modules use.
+**Not planned for conversion.** It is a date helper with no content of its own, and only unconverted seasonal modules use it.
 
 ## What it does
 Provides functions for other modules; players and admins see nothing.

@@ -26,4 +26,4 @@ Reads `accounts` and mutemod's rows in `module_userprefs`. Uses the core `commen
 
 ## Notes
 - Only players with a `whomuted` pref are listed. That pref comes from Oliver Brendel's extended mutemod; the repo's `mutemod.php` (v1.1) has `tempmute` but not `whomuted`, so with it the list is always empty.
-- The run page does not re-check superuser flags; it relies on the nav being offered only to staff.
+- The run page never checks superuser flags itself and depends on only staff being offered the link.

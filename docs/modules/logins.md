@@ -8,7 +8,7 @@
 An unfinished stub from Legend of the Blue Dragon meant to let players see their recent logins. Only module info and hook registration exist. Do not enable it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Unfinished stub that does nothing.
+**Not planned for conversion.** A stub that was never finished and does nothing.
 
 ## What it does
 Nothing. Comments describe the plan: record each login's time, location, IP and device type, and show the last five in the Account section of preferences.

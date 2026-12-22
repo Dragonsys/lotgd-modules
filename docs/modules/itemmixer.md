@@ -33,6 +33,6 @@ None.
 ## Notes
 - Needs the `inventory` module (not declared in "requires") and recipe items in class "Recipes" whose `customvalue` is the result item id.
 - The ingredient query uses the table name `itemmixer_components` without `db_prefix()`, so it fails on servers with a table prefix.
-- The forge step does not re-check ingredients, gold or DKs; it relies on the nav from the check page.
+- The forge step doesn't check ingredients, gold or DKs again; the nav from the check page is the only guard.
 - The recipe viewer accepts any recipe id from the form, so a player can view the ingredients of recipes they do not own (information only).
 - The `cost` value in the forge link is ignored (cost is recomputed).

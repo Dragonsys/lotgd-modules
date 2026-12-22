@@ -7,7 +7,7 @@
 A seasonal clan event: clans buy a Christmas tree for their hall and members decorate it with turns, gold and gems. Once a tree is decorated enough, members get a daily defence buff; optionally the best tree is announced in the village.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** Christmas trees are seasonal, and I'm not offering seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - Everything is off until the admin turns on `treebuy`.
@@ -54,6 +54,6 @@ None.
 ## Notes
 - **Exploit:** the amount on the tinsel/bauble/turns forms (a POST field the player types) is not checked for being negative. Entering a negative number passes the "do you have enough" check and then adds gold, gems or turns to the player.
 - The gold and gem forms are plain integers with no upper bound beyond what the player holds; the turns form is a 0–current-turns slider.
-- `op=tree` does not re-check the player's gold/gems or whether the clan already has a tree; it relies on the nav links shown.
+- `op=tree` does not check the player's gold and gems, or whether the clan already has a tree, again; it trusts the links that are shown.
 - Nothing resets trees after the season; the admin must clear the clan prefs or turn `treebuy` off.
 - Empty `clantrees_runevent()` is dead code.

@@ -5,7 +5,7 @@
 **Source:** wildpets.zip from dragonprime-reborn.ca
 
 ## Summary
-Add-on for Eth's pet shop: a forest event where the player meets a wild animal and may tame it as a free pet. Installs seven wild animals into the pet table.
+An add-on for Eth's pet shop: a forest event where the player meets a wild animal and may tame it as a free pet. Installs seven wild animals into the pet table.
 
 ## What it does
 - Forest event with chance `petchance` (default 20). A random "wild" pet (breed 2) the player's dragon kills qualify for is described in one of four scenes. Choices: **Approach Animal** or **Leave Alone**.

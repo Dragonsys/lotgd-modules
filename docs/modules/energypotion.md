@@ -37,4 +37,4 @@ None.
 
 ## Notes
 - The hook is installed as `pointsdesc` but the code handles `pointsdescr`, so the description never appears in the Lodge's points list. If fixed, it would also increment the count twice.
-- The "Yes" step does not re-check available points; it relies on nav flow.
+- The "Yes" step doesn't check the available points again and trusts the navigation links that lead to it.

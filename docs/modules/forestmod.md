@@ -31,4 +31,4 @@ Reads `creatures`. Includes core `lib/forest.php`, `lib/events.php`, `battle.php
 - The fight code is a copy of 1.1.0's forest.php, so it does not follow later core or module changes to the forest search (and its handling of things like multiple enemies differs from 1.1.1+).
 - After a defeat it still calls `forest(true)`, so forest navs are added on the same page as the death message.
 - A "suicide" fight branch exists but no nav uses it (and `$extrabuf` vs `$extrabuff` is a typo there).
-- The healing step does not re-check gold; it relies on the nav only being shown when the player can pay.
+- The healing step doesn't check the gold again; it counts on the link only being shown when the player can pay.

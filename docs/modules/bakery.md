@@ -8,7 +8,7 @@
 A village bakery selling one pastry per day with random, mostly positive effects, plus an expensive "special cake" with a file baked in that can be eaten for a strong buff or smuggled to a jailed player (jail module).
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I won't be converting the bakery.
 
 ## What it does
 - **Village** (only in `bakeryloc`, follows village renames): "Hara's Bakery" under the market nav.
@@ -57,6 +57,6 @@ No tables. Reads `module_userprefs` (jail's `injail` pref) and `accounts` for th
 - **Strudel bug:** the roll is stored in `$eattart` but `$eatstrudel` is tested, so every strudel takes the last branch and sets the player to 1 HP.
 - The croissant charges the Danish price.
 - The prisoner-list SQL contains a stray `$` and an unprefixed `accounts.level` (line break inside `$accounts`), so it errors (`or die`) and the jail visit list does not load; it also does not filter by module name.
-- `op=superuser` saves POSTed prefs for any `userid` without its own superuser check (relies on the nav) and requires `modules/allprefseditor.php`, which fails if that module is missing.
+- `op=superuser` saves POSTed prefs for any `userid` without its own superuser check (it counts on the navigation) and requires `modules/allprefseditor.php`, which fails if that module is missing.
 - Poor players (under 40 gold) get a free gem from the Day Old option once per day.
 - Buying the cake can push forest turns below 0.

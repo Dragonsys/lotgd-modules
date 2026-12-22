@@ -44,7 +44,7 @@ Hunter's Lodge purchase that lets players pay donator points for a race/gender p
 
 ## Notes
 - **Bug:** the lodge link for a first purchase passes `cost=changecost`, so a new avatar costs 25 points instead of 500 from that link (the gallery link uses the right price).
-- Hardening: the price travels in the URL (`cost` query parameter) instead of being read from settings at the save step, and `op=yes` does not re-check available points. Core only allows the exact URLs offered, so players cannot change the price; the real problem is the wrong first-purchase price above.
+- Hardening: the price travels in the URL (`cost` query parameter) instead of being read from settings at the save step, and `op=yes` never checks the available points again. Core only allows the exact URLs offered, so players cannot change the price; the real problem is the wrong first-purchase price above.
 - The chosen set comes from POST (player-controlled) without checking it is a real set folder; the value is used in an image path and in `require("modules/avatar/$set/setinfo.php")`, guarded only by a `file_exists` check on the image.
 - Pref `bought` is declared `bool,0` instead of `bool|0` (default ends up blank, which still reads as false).
 - Uses `each()`, removed in PHP 8.

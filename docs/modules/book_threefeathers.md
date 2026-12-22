@@ -8,7 +8,7 @@
 One of the "Grimms Fairy Tales" add-on books for the Library module. It adds a book to the library shelves that prints the Brothers Grimm tale "The Three Feathers" and has a 1-in-3 chance to grant a little experience.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not bringing this book to Resurrection Enhanced.
 
 ## What it does
 - On the Library's Shelves page, players who own a library card see a "Grimms Fairy Tales" nav heading with a "The Three Feathers" link.

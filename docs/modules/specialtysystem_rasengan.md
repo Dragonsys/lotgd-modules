@@ -8,7 +8,7 @@
 A hidden add-on for the Shinobi Legends specialty system that gives the Rasengan attacks to players who learned them from `erosennin_rasengan` (training with Jiraiya). It cannot be picked as a specialty.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Players get these attacks from `erosennin_rasengan`, which is not planned, and the add-on sits on the unconverted specialty system as well.
 
 ## What it does
 - Registered as "Rasengan" with DK minimum -1 (never on the choice page) and `noaddskillpoints`. A player gets Rasengan skill points only when `erosennin_rasengan` grants them.

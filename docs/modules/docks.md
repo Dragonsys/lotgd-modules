@@ -8,13 +8,16 @@
 Part of the Dragon Eggs expansion: a fishing area reached from the forest, with a bait shop, dock fishing, a deep-sea fishing ship with a map, fishing leaderboards and a server-wide record fish. It also adds a forest event where players dig up bait.
 
 ## Resurrection compatibility
-**Not planned for conversion.** An older, cut-down copy of the docks in `oceanquest`; the two use the same forest nav and cannot run together.
+**Not planned for conversion.** It is an older, cut-down copy of the docks in `oceanquest`, and the two use the same forest nav, so they cannot run together.
 
 ## What it does
 - **Access**: "The Docks" nav in the forest for players with at least `dockdks` dragon kills (default 1), in every forest or only in `oceanloc` if `limitloc` is on.
 - **Bait and Tackle Shack** (Hoglin): buy a fishing pole (`fishingpole`, 500 gold; lost at each dragon kill), a fishing book (125 gold; explains how gauge readings affect catches), a daily box of nightcrawlers (`fishingbait`, 25 gold; bait expires at each new day), or sell your nightcrawlers back (75% of the price, scaled by casts left; selling ends fishing for the day). Also notices/joke ads and leaderboards (biggest fish, most weight, most fish).
-- **Dock fishing**: needs pole and bait; 5 casts per day shared with the ship. Each cast (roll 1–50) can catch nothing, fish of various sizes (bigger fish also give 1–4 extra forest turns), a gold piece, a talking "wishing fish" (take a gem or weigh it), lose the pole, lose a little HP or charm, or start a fight with a burly fisherman (win: experience; lose: experience and down to 1 HP). Catching a new dock record stores the angler's name; the top record (100 oz) gives +10 turns.
-- **The Corinth (deep-sea expedition)**: needs at least `fishmin` ounces (500) caught in total, pole and bait, and no more than 1 cast used today; costs 1 forest turn. The player sails a 6×5 grid map (images in `modules/docks/images/`, or a text-only version if the interface is disabled) to four fishing spots. Each spot has random temperature, depth and wind (check with "Check Gauges"); the combination decides catch quality. Outcomes include big fish, a bag of gold on deck (keep: +200 gold but drop to 1 HP; ignore: 50% chance of a gem; return it: +100 gold; adjusts `alignment` if active), fights with a crew member or a shark, paying for damage (wood, a gem, 300 gold or turns), searching a body, and a very rare catch of **Captain Crouton** (`croutongold` 100000 gold and `croutongems` 25 gems, once per server; later catches of "Baby Crouton" give a tenth of the gold and a fifth of the gems).
+- **Dock fishing**: needs a pole and bait, and the 5 casts per day are shared with the ship. Each cast (roll 1–50) can catch nothing, fish of different sizes (bigger fish also give 1–4 extra forest turns), or a gold piece. It can also hook a talking "wishing fish" (take a gem or weigh it), lose the pole, cost a little HP or charm, or start a fight with a burly fisherman (win: experience; lose: experience and down to 1 HP). A new dock record stores the angler's name, and the top record (100 oz) gives +10 turns.
+- **The Corinth (deep-sea expedition)**: needs at least `fishmin` ounces (500) caught in total, a pole and bait, and no more than 1 cast used today, and it costs 1 forest turn. The player sails a 6×5 grid map (images in `modules/docks/images/`, or a text-only version if the interface is disabled) to four fishing spots. Each spot has a random temperature, depth and wind (check them with "Check Gauges"), and the combination decides the catch quality.
+  - Outcomes include big fish, fights with a crew member or a shark, paying for damage (wood, a gem, 300 gold or turns), and searching a body.
+  - A bag of gold on deck can be kept (+200 gold but drop to 1 HP), ignored (50% chance of a gem) or returned (+100 gold; adjusts `alignment` if active).
+  - A very rare catch is **Captain Crouton** (`croutongold` 100000 gold and `croutongems` 25 gems, once per server). Later catches of "Baby Crouton" give a tenth of the gold and a fifth of the gems.
 - **Forest event** (weight 100): the player finds soft soil and can spend a turn digging up nightcrawlers (gives bait if they have none) and also finds tin foil (57%), 100 gold (21%), a gem (14%) or both (7%).
 
 ## Settings
@@ -76,4 +79,4 @@ Undeclared pref `fishmaze` stores the map layout.
 - The forest event uses `case forest:` (bare constant) and the map code uses `implode($maze, ",")` (reversed arguments); both are fatal errors on PHP 8.
 - Dock fishing "pulled into the water" says you lose 2 charm but adds 1 charm.
 - The Captain Crouton news lines have no `%s` placeholder, so the catcher's name is missing from the news; the debuglog uses an undefined `$gem`.
-- The bait sell price travels in the nav URL; this relies on nav flow rather than re-checking.
+- The bait sell price travels in the nav URL, and nothing checks it again.

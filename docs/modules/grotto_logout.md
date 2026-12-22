@@ -8,7 +8,7 @@
 Adds a "Log Out" link in the Superuser Grotto so staff can log out directly from there and come back to the Grotto at next login.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A staff helper that is a single link.
+**Not planned for conversion.** It is only a single link for staff.
 
 ## What it does
 - For megausers and for accounts whose `allow` pref is set, the Grotto gets "Log Out" under Navigation (`login.php?op=logout&grotto=1`).

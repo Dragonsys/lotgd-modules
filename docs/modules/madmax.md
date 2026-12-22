@@ -40,7 +40,7 @@ None.
 
 ## Notes
 - The `parlorgames` hook only passes module and name, so `fee`, `minplayers` and `maxplayers` have no effect unless `playergames` reads them itself; `gamename` is only used in log text for 2-1 announcements.
-- Only `resume` checks that it is the player's turn; the other steps rely on nav flow.
+- Only `resume` checks that it is the player's turn; the other steps assume the navigation only offered them at the right time.
 - `showflow()` uses `$session` without `global`, so the "End this game forcefully" link never appears.
 - When a player loses by believing or wrongly disbelieving, the win mail goes to an undefined `$prevplayer` and is never delivered.
 - Uses `each()` throughout (removed in PHP 8); helper files use short open tags (`<?`).

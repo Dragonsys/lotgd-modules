@@ -8,7 +8,7 @@
 A replacement creature editor for the superuser grotto that understands City Themed Creatures: it lists creatures by level and by city location, and edits creature fields and all modules' creature prefs on one form.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+**Not planned for conversion.** The editor is only useful together with Cities (`cities`), which is not planned because the Villages module replaces it.
 
 ## What it does
 - Users with SU_EDIT_CREATURES get "Themed Creatures Editor" under Editors. If `block` is on, the core creature editor link is hidden.

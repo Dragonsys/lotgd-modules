@@ -28,4 +28,4 @@ Creates table `gm_log` (id, gm_name, ipfilter, uniqueid, reason, date, expiratio
 - The ban POST fields (`ip`, `id`, `reason`) go into SQL unescaped inside double quotes. Only staff with ban rights can post them, but a quote in the reason breaks the insert.
 - The reason is shown on the log page without HTML escaping.
 - `ipfilter` is `varchar(15)`, too short for IPv6.
-- The run page uses the `userid` from the URL unquoted in SQL; it is staff-only and relies on the nav flow.
+- The run page uses the `userid` from the URL unquoted in SQL; it is staff-only, and it counts on the navigation links to keep everyone else out.

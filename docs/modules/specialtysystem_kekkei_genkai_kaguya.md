@@ -8,7 +8,7 @@
 The Kaguya bloodline (Shikotsumyaku, bone manipulation) for the Shinobi Legends specialty system. Hidden and not selectable; its fight skills appear for players who earned the bloodline through `circulum_kaguya`, with extra combo skills for players who also have the Hyuuga or Uchiha bloodline.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Players only get this bloodline through `circulum_kaguya`, part of the Circulum Vitae rebirth system that stays unconverted.
 
 ## What it does
 - Registered as "Shikotsumyaku" with DK minimum -1 and `noaddskillpoints` (draws on total chakra).

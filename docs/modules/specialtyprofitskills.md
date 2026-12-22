@@ -8,7 +8,7 @@
 A gold-and-greed themed specialty (code `PS`) built as a reskin of the core Dark Arts module. Available to everyone, but its code clashes with Psionic Skills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code PS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I am not planning a conversion. Only `DA`, `MP` and `TS` from the bundled modules are accepted as specialties, which rules out the code `PS`. Players are never offered it (`specialty_onboarding.php:14,98,111`), the fight code refuses its abilities (`specialty_combat.php:21-24`), and anyone who did end up with it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** always offered at new day.

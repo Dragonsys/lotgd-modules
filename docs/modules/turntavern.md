@@ -8,7 +8,7 @@
 A village tavern that sells extra forest turns for gold, with a daily limit. It can optionally move between villages, and can sometimes give bonus turns at the cost of hit points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert this tavern.
 
 ## What it does
 - Adds a nav (named by `name`, default "Turn Tavern") under the village's tavern heading. Where it appears:
@@ -62,4 +62,4 @@ No tables. `modules/turntavern/readme.txt` has the standard install steps only.
 ## Notes
 - The `candie` = No branch is broken: `$hploss = $session['user']['hitpoints'] -= 1` followed by subtracting `$hploss` leaves the player at 0 HP, the opposite of the intended "set to 1". With `candie` on, HP can go to 0 or below, but the player is not marked dead.
 - Bonus turns count toward `drinks`, so a lucky drink can push the player past `drinksallowed`.
-- The purchase step does not recheck gold or the limit; it relies on only showing affordable options.
+- The purchase step never checks gold or the limit again; it counts on the tavern only showing affordable options.

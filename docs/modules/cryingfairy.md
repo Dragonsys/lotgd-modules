@@ -8,7 +8,7 @@
 A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. Players who research the machine turn the spell on her and get a "Wisp" mount that grows with the mountupgrade module. Needs many other modules and an SQL import.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs eight other unconverted modules (Materials, Beach, Library and more).
+**Not planned for conversion.** It needs eight other modules that are not converted (Materials, Beach, Library and more).
 
 ## What it does
 - **Start (forest event):** players with at least `mindk` dragon kills (default 25) meet Lexa at `chance`% (default 30), at most once a day. Saying yes starts the quest; saying no sets "Declined" (she can be met again). While the quest is in progress later encounters show hints; after the materials phase they just give a gem.

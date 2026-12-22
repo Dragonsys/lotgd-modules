@@ -5,10 +5,10 @@
 **Source:** Races__racefiend0.zip from dragonprime-reborn.ca
 
 ## Summary
-A fire-and-brimstone race with a small defense bonus and its own village, Pythirian. Same author and code base as `racecelestial`.
+A fire-and-brimstone race with a small defense bonus and its own village, Pythirian. It shares its author and code base with `racecelestial`.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. `racefiend` is a new playable race, and Resurrection refuses to start a new day for anyone who has chosen it. The module sets `accounts.race` via `chooserace`/`setrace` to a race outside the bundled set, and `resurrection_newday_validate()` throws "Invalid bundled identity" at `lib/newday_daily.php:96-97` (Resurrection v1.1.0 source) unless the race is Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (default 0). With `cities`, home city and location become Pythirian.

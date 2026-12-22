@@ -5,10 +5,10 @@
 **Source:** Races__racearchdemon_city.zip from dragonprime-reborn.ca
 
 ## Summary
-A high-level "evil" race with its own village (Vicus Nefastus). Archdemons get a demon minion, random healing, charm and hitpoint bonuses on new days, all tied to staying at low (evil) alignment. Optionally costs donation points. Mirror image of `racearchangel_city`.
+A high-level "evil" race with its own village (Vicus Nefastus). Archdemons get a demon minion, random healing, charm and hitpoint bonuses on new days, all tied to staying at low (evil) alignment. Optionally costs donation points. It mirrors `racearchangel_city`.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race with its own village; new day refuses that race. Details: Sets accounts.race to a non-bundled race; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The new race and its village are no use here, because the new day refuses that race. It sets `accounts.race` to a non-bundled race, and `resurrection_newday_validate()` throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source).
 
 ## What it does
 - **Install:** refuses unless `racevamp` or `racedemon` is installed and `alignment` is active.

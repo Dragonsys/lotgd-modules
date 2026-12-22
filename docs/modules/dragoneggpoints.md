@@ -41,6 +41,6 @@ Reads `module_userprefs` joined with `accounts` for the HoF.
 ## Notes
 - **Bug:** the training exchange uses `if ($op2="2")` (assignment), so choosing "Dragon Egg Point for a Gem" also gives 2 gems and charges 5 lodge points, which can push available donation points negative.
 - The `footer-oldchurch` hook is only registered if `oldchurch` was active when this module was installed.
-- The spending pages do not re-check that the player has a point; they rely on the navs only being shown when they do.
+- The spending pages do not check again that the player has a point; they trust that the navs are only shown when they do.
 - The explanation page reads an undeclared setting `level` (unused).
 - Does not declare `dragoneggs` as a requirement even though it uses its `mindk` setting.

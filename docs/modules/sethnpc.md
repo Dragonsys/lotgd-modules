@@ -8,7 +8,7 @@
 Creates a fake player account for Seth the Bard that appears online in a chosen village and occasionally posts random (German) lines into the village chat, including teasing remarks aimed at the player who triggered it. This copy has been translated into German.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Seth is a fake-player NPC with German chat lines, and I am leaving him in the archive.
 
 ## What it does
 - **Install:** on first install the module page asks for a password for the NPC; on submit it inserts an `accounts` row with login `sethnpc`, name "Bard Seth", level 15, 1000 attack/defense/HP, and stores its id in `npcid`.

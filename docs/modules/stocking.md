@@ -7,7 +7,7 @@
 A seasonal inn fireplace with its own chat area. In the weeks before a set holiday date it shows a countdown, hands out a small daily buff just before the day, and gives each player one stocking present on or just after the day.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday modules on Resurrection Enhanced, and a Christmas fireplace is exactly that.
 
 ## What it does
 - Adds a fireplace line to the inn description and "Walk over to the Fireplace" under "Things to do". The fireplace page has a commentary section ("Chat around the fire", 25 lines).

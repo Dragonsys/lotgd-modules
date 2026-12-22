@@ -8,7 +8,7 @@
 A set of role-play chat rooms where players describe their fights in text ("zone fighting"). One main zone plus themed arenas, with extra arenas unlocked by dragon kills. Naruto-themed descriptions.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert the fighting zone.
 
 ## What it does
 - "Fighting Zone" link in the village's fight nav section (hook priority 50), reachable from every village.
@@ -39,5 +39,5 @@ Hook it fires: `fightingzones` (lets other modules add zones).
 
 ## Notes
 - Ground #8 is labelled "Font of Darkness" in the nav but shows the Death Valley text and picture (shared with #11).
-- The DK-gated zones are only hidden in the nav; access relies on the nav flow.
+- The zones gated by dragon kills are only hidden in the navigation; access itself is not checked.
 - The rules URL points to the defunct Shinobi Legends wiki.

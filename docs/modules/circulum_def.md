@@ -8,7 +8,7 @@
 A reward for the Circulum Vitae rebirth system: each time the player picks it, they get extra defense after every dragon kill or rebirth.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** As an add-on to the Circulum Vitae rebirth system, this defense reward stays unconverted along with it.
 
 ## What it does
 - In the Secret Cave reward list it offers "Additional Defense", showing the bonus per pick, the stack limit and how often the player has chosen it. It becomes inactive once `stack` reaches `maxstack` (default 5).

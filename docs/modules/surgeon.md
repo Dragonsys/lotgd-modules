@@ -44,4 +44,4 @@ None.
 
 ## Notes
 - Charm can go below 0 on failure.
-- The operation runs on any op other than the listed ones; it relies on the nav flow (the "Pay" link is only shown when the player has enough gems).
+- The operation runs on any op other than the listed ones; it depends on the "Pay" link only being shown when the player has enough gems.

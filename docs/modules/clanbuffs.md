@@ -60,7 +60,7 @@ Clan preferences (`prefs-clans`): `buffactive`, `gems` (buff bank), `atkactive`/
 Module objprefs of type `clans`. Helper files: `modules/clanbuffs/clanbuffs.php` (run pages), `modules/clanbuffs/clanbuffs_func.php` (buff, cost and level functions). `modules/clanbuffs/clanbuffs/` is an empty archive folder.
 
 ## Notes
-- The activate/upgrade steps do not re-check leader rank or maximum level; they rely on the nav flow from the main page.
+- The activate and upgrade steps do not check leader rank or maximum level again; they trust the links from the main page.
 - Players who leave a clan keep the current aura until it runs out or the next new day.
 - The Hall of Fame reuses `$total` for the coloured percentage string, so the page-count navigation does not work beyond the first page.
 - On PHP 8 the "Total Strength" colouring compares a string like "45.5%" with numbers and may pick the wrong colour (cosmetic).

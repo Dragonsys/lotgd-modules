@@ -54,5 +54,5 @@ Reads `cities` and `module_objprefs`; uses the data cache. No tables of its own.
 
 ## Notes
 - **Bug:** the "Between" checks for DKs and alignment are written `mode == 2 && x < lo || x > hi` without brackets, so the `x > hi` test also applies in "Below Low" mode; with the high value left blank this blocks everyone with more than 0 DKs (or positive alignment).
-- The `yes` purchase step does not re-check the point balance; it relies on the nav flow from the default step, which does.
+- The `yes` purchase step does not check the point balance again; it trusts the default step, which does.
 - For a cost of exactly 1 the Lodge nav uses an undefined `$point` variable, so the word "point" is missing.

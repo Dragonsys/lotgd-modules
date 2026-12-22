@@ -8,7 +8,7 @@
 A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. Rewards gold, gems and optionally a title. Works alone or as an extra quiz inside Quiz Loader's Quiz HQ.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this exam.
 
 ## What it does
 - **Access**: without quizload, a nav in the market section of `quizgame1loc`; with quizload, a link on the Quiz HQ page. Hidden once the player has won.

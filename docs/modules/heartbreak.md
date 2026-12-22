@@ -8,7 +8,7 @@
 A Valentine-themed village event: a little girl sings about stolen hearts and the player can give her a gold piece, beat her up, or ignore her. Outcomes range from small buffs and poems to robbery, charm loss and sudden death.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering Valentine or other seasonal modules on Resurrection Enhanced.
 
 ## What it does
 Random village event (weight 100 in every village; the location check is overridden in the code).

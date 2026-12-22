@@ -46,4 +46,4 @@ None.
 
 ## Notes
 - Opens with the short tag `<?`; it does not run on servers with `short_open_tag` off.
-- Same lib behaviour as pqgiftshop2: gift name and price are carried in the query string and the price is deducted at the end without re-checking the player's gold (relies on the nav flow); gift names are not URL/HTML encoded, so names with quotes or `&` break the links. The recipient search text is `addslashes`'d.
+- Same lib behaviour as pqgiftshop2: gift name and price are carried in the query string and the price is deducted at the end without checking the player's gold again (it depends on forced navigation); gift names are not URL/HTML encoded, so names with quotes or `&` break the links. The recipient search text is `addslashes`'d.

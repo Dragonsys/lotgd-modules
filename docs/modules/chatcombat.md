@@ -8,7 +8,7 @@
 Three role-play chat rooms for "typed" combat. No game mechanics, only commentary areas.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Chat Combat rooms.
 
 ## What it does
 - Village nav "Chat Combat" (gate section) in every village.

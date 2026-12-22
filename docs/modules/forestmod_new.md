@@ -8,7 +8,7 @@
 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. Do not run it together with `forestmod`.
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** One-click "search and fight till the end" links no longer work; core only auto-fights after the search. Details: Links forest.php?op=search&auto=full (forestmod_new.php:46-48). Core: a GET search only shows the search form (lib/forest_combat.php:127-131), and `rounds` is refused on a search POST, allowed only on op=fight (lib/forest_combat.php:144-148). Core itself offers "Until current enemy dies" when `autofightfull`=1. The "Complete Healing" link works. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The one-click "search and fight till the end" links no longer work, because the core only auto-fights after the search. The module links to `forest.php?op=search&auto=full` (`forestmod_new.php:46-48`). In the core, a GET search only shows the search form (`lib/forest_combat.php:127-131`), and `rounds` is refused on a search POST and allowed only on `op=fight` (`lib/forest_combat.php:144-148`). The core itself offers "Until current enemy dies" when `autofightfull` is 1. The "Complete Healing" link still works.
 
 ## What it does
 - Adds an "Actions" section to the forest navs:
@@ -28,4 +28,4 @@ None.
 None.
 
 ## Notes
-- The healing step does not re-check gold; it relies on the nav only being shown when the player can pay.
+- The healing step doesn't check gold again and relies on the link only being shown when the player can pay.

@@ -8,7 +8,7 @@
 A seasonal village shop where players pay a small fee to cook a Thanksgiving feast and may win gold; the best result puts the player's name on a display in the village. Based on the core Pumpkin contest, but the payouts in the code are far larger than the description says.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering Thanksgiving or other holiday modules on Resurrection Enhanced.
 
 ## What it does
 - **Village** set by `turkeyloc`: "Thanksgiving Feast" link under the market section. The village description shows the current winner's feast.

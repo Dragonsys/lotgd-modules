@@ -47,7 +47,7 @@ None. `modules/tourneylock/README.TXT` repeats the warnings in the source.
 
 ## Notes
 - `blocknav("gardens.php")` runs at the top of every hook, so the Gardens are blocked for the whole life of the module, not just during the tourney.
-- `tourneylock_run()` never reads `op` (undefined variable), so a dead player with 0 forest fights who clicks the torments link gets 10 forest fights instead of torments. The run page also does not re-check that the tourney is on.
+- `tourneylock_run()` never reads `op` (undefined variable), so a dead player with 0 forest fights who clicks the torments link gets 10 forest fights instead of torments. The run page also never checks that the tourney is on.
 - Uses `each()` (removed in PHP 8) in the post-DK reset.
 - If no server new day happens within 10 minutes of the start time, the start is detected late by the "in progress" branch.
 - Leftover `debug()` lines in the reset.

@@ -8,7 +8,7 @@
 Part of the German "Der kleine Angler" set: on random village page views it adds a made-up news item about Der kleine Angler to the daily news, often naming (and insulting) the player who triggered it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Made-up Angler news in German.
+**Not planned for conversion.** It only adds made-up Angler news, in German.
 
 ## What it does
 - On every village page view, with chance 20 in `howmuch` (1500–3000), one of the news lines is added via `addnews()`: the Angler hits, kicks, mocks or steals the weapon of the viewing player, is "seen in <city>", destroys the inn door, is "Terrorist of the year", and so on.

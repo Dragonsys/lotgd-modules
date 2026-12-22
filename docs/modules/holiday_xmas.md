@@ -7,7 +7,7 @@
 During a date window (default December 15–25), re-themes game text for Christmas: the forest becomes the Winter Wonderland, the dragon the Abominable Snowman, and so on. Players can opt out.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided not to offer holiday modules like this Christmas theme on Resurrection Enhanced.
 
 ## What it does
 Replacements include: ale → egg nog, hi/hello → Ho Ho Ho, Forest → Winter Wonderland, (Green) Dragon → Abominable Snowman, Hall o' Fame → Santa's List, MightyE → FrostE, Bluspring → Rudolph, Bank → Scrooge's House, inn → Igloo, garden → Ice Rink, Merick → Santa, bounty → Naughty Points, dead → coal recipient(s), Village and the capital's name → North Pole, Farmboy/Farmgirl → Snowman/Snowgirl, Pony/Stallion/Gelding → reindeer, "thick mold" → "heavy snowfall".

@@ -40,6 +40,6 @@ No tables. The peruse page loops over every row in `accounts` and reads three pr
 - **Security (all shelves):** the quantity (`number`) and price (`gold`) POST fields are not validated. A negative quantity passes the "do you have that many" check and then *adds* the goods to the player while lowering the stall stock, so a player can create unlimited gems, favor, currency or items. A negative price lets a second account buy from the stall and *receive* gold, while the seller's negative revenue is never collected (only `revenue > 0` is paid out).
 - The `enabled` setting is never checked; the nav always shows.
 - The sale mail is sent even when the buyer could not afford the item.
-- Buy functions in the shelves do not re-check stock, so two buyers can drive a stall's stock negative.
+- Buy functions in the shelves do not check stock again, so two buyers can drive a stall's stock negative.
 - The shop name is free text from a POST form.
 - Leaving a shelf module uninstalled while players have stock on it loses that stock (the settings note warns about this).

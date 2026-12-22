@@ -85,4 +85,4 @@ The module also provides many hooks for add-ons: `dwellings`, `dwellings-inside`
 - The run files are stored with old Mac (CR-only) line endings.
 - Many SQL statements use `httpget('dwid')` unquoted and the player's location string unescaped; these rely on forced navigation and admin-set village names.
 - Buying checks `get_module_objpref("dwelling", …)` (singular) for build turns, which is always 0, so every newly paid dwelling goes to construction.
-- Name, ownership and sale actions rely on the nav flow rather than re-checking that the player owns the dwelling.
+- Name, ownership and sale actions trust the links instead of checking again that the player owns the dwelling.

@@ -8,7 +8,7 @@
 A Harry Potter themed specialty (code `CH`) with four charm spells. Available to everyone. It is a copy of the core Mystical Powers specialty, and its install and uninstall routines still act on Mystical Powers players (code `MP`), so it is unsafe to install alongside that core specialty as is.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty; core offers and runs only the three bundled specialty modules. Details: (S). Reuses code MP so newday_daily.php:96-97 passes, but specialty_onboarding.php:14 maps MP only to specialtymysticpower, so this module is never chosen nor used in combat (specialty_combat.php:21-24). (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. This is a new specialty, and the core offers and runs only the three bundled specialty modules. It reuses the code `MP`, so the new-day check passes (`newday_daily.php:96-97`), but `specialty_onboarding.php:14` maps `MP` only to `specialtymysticpower`. This module is therefore never chosen and never used in combat (`specialty_combat.php:21-24`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to any player without a specialty.

@@ -29,6 +29,6 @@ No tables of its own. Item images are expected in `images/items/`. Furniture ite
 ## Notes
 - Needs improbablehousing (its lib functions and sleep-slot hook) and II core item functions not in this repo: `get_items_with_settings`, `get_items_with_prefs`, `get_item_setting`, `get_item_pref`, `set_item_pref`, `give_item`, `use_item`.
 - An item priced only in gems is displayed as "0 Cigarettes" (the else branch prints `goldcost`).
-- The purchase and customisation confirm steps do not re-check the player's gold/gems; they rely on the nav only being offered when affordable.
+- The purchase and customisation confirm steps do not check the player's gold or gems again; the links are only offered when the player can afford them.
 - Defines a global function `sortbyprice()`, which can collide with another module using the same name.
 - The custom title is written into a form `value='...'` attribute unescaped, so a title containing a single quote breaks the form field.

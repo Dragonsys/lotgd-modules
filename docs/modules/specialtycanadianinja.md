@@ -8,7 +8,7 @@
 A joke specialty (code `CN`) built around Tim Hortons coffee shop gags: timbit companions, stale coffee and an attack beaver. Available to everyone, no settings. Its install routine is a sloppy copy of the core Dark Arts migration and should be checked before use.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code CN); core accepts only DA/MP/TS from the bundled modules. Details: (S): code CN is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I am not planning a conversion. Only `DA`, `MP` and `TS` from the bundled modules are accepted as specialties, which rules out the code `CN`. Players are never offered it (`specialty_onboarding.php:14,98,111`), the fight code refuses its abilities (`specialty_combat.php:21-24`), and anyone who did end up with it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to any player without a specialty.

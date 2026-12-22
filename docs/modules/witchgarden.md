@@ -5,7 +5,7 @@
 **Source:** arena.zip from dragonprime-reborn.ca
 
 ## Summary
-Forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. Ingredients are shown in the character stats.
+A forest special from Kalazaar's arena package where players collect potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale) from a witch's walled garden, either by asking politely or by stealing. Ingredients are shown in the character stats.
 
 ## What it does
 - Forest event (chance 100). The player finds a walled cottage and can **Climb the wall**, **Search for a Gate** or return to the forest.

@@ -36,6 +36,6 @@ Reads `accounts`, `modules`; reads and updates `module_userprefs`.
 ## Notes
 - **Bug:** the "Put Back > Continue" link points to `op=find&subop=push&subop2=return`, but the write-back code is in the `subop=pop` branch. The push branch then finds no POST data and shows an error, so edited arrays are never saved back.
 - **Bug:** a typo `stipslashes()` causes a fatal error when a new key with a value is added; `$message` vs `$messages` means the "saved" confirmation never shows.
-- The run function does not re-check superuser flags; it relies on only superusers being offered the link.
+- The run function never checks superuser flags itself; it counts on only superusers being offered the link.
 - POSTed module name, user id and array data go into SQL unescaped (admin-only, but breaks on quotes). The edited array is stored with `stripslashes`, which can corrupt serialized strings containing backslashes.
 - Defines a global function `display_array()` with no module prefix, which could collide with another module.

@@ -45,4 +45,4 @@ No tables. Uses `modules/cityprefs/lib.php` (`get_cityprefs_cityid`) and module 
 - Needs improbablestuff and the Improbable Island cityprefs module.
 - The daily re-roll reads min/max with an undefined `$cityid`, so every town gets prices from the default min/max rather than its own configured range; it also hard-codes city ids 0–7.
 - Until the first daily re-roll, every item sells at the default 50, far below the intended minimum for items like teleporters (800) or power pills (500).
-- Buy and sell do not re-check the player's gold or item count; they rely on the navs only being offered when valid.
+- Buy and sell do not check the player's gold or item count again; the links are only offered when the trade is valid.

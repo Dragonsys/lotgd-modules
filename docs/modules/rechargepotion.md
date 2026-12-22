@@ -8,7 +8,7 @@
 Adds a "Recharge Potion" to CortalUX's Potion Shop. Drinking one (by clicking its icon in the character stats) gives the player one level in their current specialty.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the recharge potion out of Resurrection Enhanced.
 
 ## What it does
 - **Potion Shop:** lists "Recharge Potions" for `pCost` gold (default 1500) with the effect "Recharges your innate skills." Buying adds one to `recPot`.
@@ -41,6 +41,6 @@ Expects images `images/rechargepotion/potion.gif` and `potionclear.gif` in the g
 
 ## Notes
 - With `recbuyloc` off, the availability condition is never true, so the potion shows as "Only available in …" everywhere, including the configured city.
-- Marked `allowanonymous`; the `use` and `shop` ops rely on nav flow and do not re-check potion count or location.
+- Marked `allowanonymous`; the `use` and `shop` ops trust the navigation that led to them and do not check the potion count or location again.
 - Using a potion from the forest during a fight shows only a village nav; the fight state remains in the session.
 - Specialty levels are permanent progress, so this is effectively buying skill levels with gold.

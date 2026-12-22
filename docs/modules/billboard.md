@@ -37,4 +37,4 @@ A notice board in the inn where each player can pin one short offer per game day
 
 ## Notes
 - POST data is sanitised and escaped before insert, and output goes through the colour-code encoder.
-- The take-down `id` from the URL goes into SQL unquoted; only offered links pass the nav check, so this relies on nav flow rather than re-checking ownership.
+- The take-down `id` from the URL goes into SQL unquoted; only links the page offers pass the navigation check, so ownership is not checked a second time.

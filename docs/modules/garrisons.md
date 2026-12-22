@@ -8,7 +8,7 @@
 A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. With default settings the lessons are free and unlimited, which is a steady stat boost every day. The lobby uses bare constants that crash on PHP 8.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert the gym.
 
 ## What it does
 - Adds **Garrison's Training Center** to the fight nav section of the village `gtcloc`, for players with between `min_dk` and `max_dk` dragon kills (0 = no upper limit).

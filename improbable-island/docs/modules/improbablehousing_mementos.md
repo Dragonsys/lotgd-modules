@@ -30,4 +30,4 @@ Reads `items_prefs` (II item tables, not created here). A `purchaselog` insert i
 - Needs improbablehousing, II core item functions (`get_items_with_prefs`, `load_item_prefs`, `get_item_pref(s)`, `set_item_pref`, `previewfield_countup`) and the II mementos system (`memento_author`, `memento_originalitem` item prefs).
 - The purchase log query is assigned to `$sql` and then overwritten before it is executed, so purchases are not logged.
 - The chosen text is carried to the buy step in the URL (`&text=`), so very long texts may hit URL length limits. The cost is recomputed from it at buy time.
-- The buy step does not re-check that the player still has enough points; it relies on the nav only being shown when affordable.
+- The buy step does not check again that the player still has enough points; the link is only shown when they can afford it.

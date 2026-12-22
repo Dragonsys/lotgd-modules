@@ -8,7 +8,7 @@
 A joinable guild shop in one village. Members earn "merits" for forest kills of creatures flagged as graveyard souls and spend them on specialty uses, gems, or one-time attack/defense/max HP boosts per dragon kill. Killing "innocent" creatures costs hitpoints and can kill the player.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I chose to leave the guild out.
 
 ## What it does
 - **Village nav** "Holy Redeemer's Guild" (market nav section) in the `holyloc` village for players with at least `mindk` dragon kills. Hidden if the player is a member of the Slayer Guild (`slayerguild` module).

@@ -7,7 +7,7 @@
 On September 19 (Talk Like a Pirate Day, configurable), rewrites game text into pirate speak. Players can opt out.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm leaving this holiday filter out, along with the other seasonal modules, on Resurrection Enhanced.
 
 ## What it does
 On the activation date, text replacements are applied: you/your → ye/yer, the → th', "-ing " → "-in' ", it's → it be, is/am → be, he/she → "that scalliwag", gold/money → "pieces o' eight", hello → ahoy, and so on. Some additions are random (1 in 5 each): ", arr.", ", matey,", ". Avast,".

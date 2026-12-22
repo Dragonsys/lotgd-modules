@@ -8,7 +8,7 @@
 A short beginner's guide "book" for the Library module with six gameplay tips.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the beginner's guide.
 
 ## What it does
 - Adds **Farmies' Guide To The Lands** under "Book Shelf" in the library.

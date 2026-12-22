@@ -7,7 +7,7 @@
 A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. A simple "trade resources for max HP" sink.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this one.
 
 ## What it does
 - Adds "The Gauntlet" to the fight section of the village nav in the configured village.
@@ -56,4 +56,4 @@ None.
 
 ## Notes
 - The entry check uses the *maximum* charm and turn costs, so a player can't go negative on those. Gold is checked against the fixed cost.
-- Hardening: the `enter` step relies on the nav flow (the link is only offered when the checks pass) rather than re-checking gold, charm, turns and visit limits itself.
+- Hardening: the `enter` step does not check gold, charm, turns and visit limits itself. It counts on the link only being offered when those checks pass.

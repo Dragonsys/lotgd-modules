@@ -8,7 +8,7 @@
 A seasonal quest offered by Dag Durnick in the inn during the Lunar New Year: hunt a Kirin in the forest for gold, gems, experience and Dag quest reputation. Written for the ninja-themed Shinobi Legends game.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday quests on Resurrection Enhanced, so the Kirin Hunt stays out.
 
 ## What it does
 - **Offer:** when a player asks Dag for a job (dagquests' "askquest" page in the inn), a masked figure offers the mission if it is currently the Lunar New Year (as defined by the lunarnewyear module's dates and `pre_days`/`post_days`), the player's level is between `minlevel` and `maxlevel`, and the player has not done this quest since their last dragon kill.

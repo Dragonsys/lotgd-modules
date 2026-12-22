@@ -68,6 +68,6 @@ Updates `accounts.location` on rename/uninstall. No tables.
 
 ## Notes
 - **Bug:** the per-player `counter` is not reset when a mode-3 pass is bought or expires, so a second pass expires on the very next new day.
-- The purchase `confirm` step does not re-check points or DKs; it relies on the nav flow. Its debuglog line uses an undefined `$city` variable, so the city name is missing from the log.
+- The purchase `confirm` step does not check points or DKs again; it trusts the links that lead to it. Its debuglog line uses an undefined `$city` variable, so the city name is missing from the log.
 - The city name is put into travel URLs without `urlencode()`.
 - The announcement banner is shown in other villages whenever `announce` is on, even on days the city is not open.

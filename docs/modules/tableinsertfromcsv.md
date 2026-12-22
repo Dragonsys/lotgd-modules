@@ -32,6 +32,6 @@ Writes to whatever table is named. Fetches the given URL with core `pullurl()`.
 
 ## Notes
 - The `description` in getmoduleinfo ("YOMs for help in a comment section to all online moderators") is copied from another module and wrong.
-- Security: the posted table name goes into `DESCRIBE` and `INSERT` unescaped (SQL injection, though only by permitted staff). `pullurl()` uses PHP `file()`, so a local path such as `dbconnect.php` is accepted, and the module prints the built SQL, which reveals that file's contents (database credentials) to the user. It also lets the server fetch arbitrary URLs. The run function does not re-check access; only the grotto link is restricted.
+- Security: the posted table name goes into `DESCRIBE` and `INSERT` unescaped (SQL injection, though only by permitted staff). `pullurl()` uses PHP `file()`, so a local path such as `dbconnect.php` is accepted, and the module prints the built SQL, which reveals that file's contents (database credentials) to the user. It also lets the server fetch arbitrary URLs. The run function never checks access itself; only the grotto link is restricted.
 - Uses `each()`, removed in PHP 8; the module fails there.
 - Any table can be written to, including `accounts`; with REPLACE rights existing rows can be overwritten.

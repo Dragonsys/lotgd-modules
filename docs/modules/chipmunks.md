@@ -8,7 +8,7 @@
 A one-screen joke event in which a chipmunk steals a small amount of gold from the player. The closing text ("Lirpa Loof", April Fool backwards) suggests it was meant to be switched on for April 1st.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+**Not planned for conversion.** The event fits on one screen, has one small effect and gives the player no real choice.
 
 ## What it does
 - Random event in the forest and in the village (event weight 100 each, no conditions).

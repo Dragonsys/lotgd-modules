@@ -47,4 +47,4 @@ Prefs only. Page code `modules/signet/signetd1.php`, fight and misc ops `modules
 - On completion it reads `get_module_pref('allprefssale','signetsale')`, a pref that does not exist (should be `allprefs`), so the HoF status value ignores the completion count.
 - `exitsave` "Require" (2) behaves the same as "No" in the exit menu, and with "No" the start location is reset to the main entrance on entry, so the "you will re-enter at this location" message is wrong.
 - Monster "defense" values are computed from the player's attack stat.
-- The allprefs editor (`op=superuser`) saves POSTed values without re-checking superuser flags; it relies on the link only being shown to editors.
+- The allprefs editor (`op=superuser`) saves POSTed values without checking superuser flags again; it counts on the link only being shown to editors.

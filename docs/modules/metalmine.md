@@ -20,7 +20,7 @@ A large forest-side mining mini-game. Players travel to a mine, buy equipment, s
 **Inside the mine.** Each day the player has `mineturnset` mine turns (reset on the player's new day, or on the server day if `runonce`). Without a helmet or oil the player wanders and loses all turns; otherwise travelling costs 1–3 turns depending on helmet quality. The metal section is random, weighted by alignment if `alignbase` and the alignment module are used, or fixed per entrance in 3-mine mode. Each "Work the Mine" rolls 1–100 plus 3 x pickaxe quality across about 46 events, including:
 - ordinary veins (grams scaled by 1/`mineturnset`), broken/found pickaxes, sandstone, gems, gold;
 - fights with a Burly Miner, a bear, a random real player (who gets a system mail and news), a Cave Troll, a mummy, Toothy McPicker's ghost and the Under the Well Troll;
-- three "secret chamber" mazes drawn with images, a magic black ball, a wishing well (take/leave/give gold, with alignment changes), an elevator with a gnome and the multi-step "Search for Toothy McPicker" story;
+- three "secret chamber" mazes built from images, a magic black ball, a wishing well (take/leave/give gold, with alignment changes), an elevator with a gnome and the multi-step "Search for Toothy McPicker" story;
 - canary events (the bird warns of gas or dies; the player may save it);
 - free wood or stone if the lumberyard/quarry modules are active;
 - a race-based collapse check using the `raceminedeath` hook (see metalmine_raceminedeath);

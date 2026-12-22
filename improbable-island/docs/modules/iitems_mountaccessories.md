@@ -34,6 +34,6 @@ None.
 ## Notes
 - **Free items and gem farming**: the `buy` op gives the accessory without deducting `goldcost` or `gemcost`. Combined with the 60% gem refund on mount change, a player can buy an accessory for nothing, change mounts and collect gems, repeatedly.
 - The strip function does not treat `formount = "all"` as compatible, so "all" accessories are always stripped (and refunded) on a mount change.
-- The buy op does not check compatibility, location or prior ownership; it relies on the browse page links.
+- The buy op does not check compatibility, location or prior ownership. It only behaves because the browse page offers the right links.
 - The intro text is stored under `mountaccessores_starttext` (typo) but output from `mountaccessories_starttext`, so it is blank unless a `stabletext` hook supplies it. The image tag uses an undefined `$central`.
 - `stables_footer`, `boughtmount`, `soldmount` and `stabletext` are Improbable Island stable hooks; stock `stables.php` would need edits.

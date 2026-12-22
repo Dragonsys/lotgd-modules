@@ -8,7 +8,7 @@
 For servers that do not want races or specialties: forces every player's race and specialty to fixed values (default "Human" and a dummy specialty code `AA`), so the race and specialty choice screens are skipped. Meant as a base for other custom game-wide settings.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Its whole purpose is to force every player to one race and a dummy specialty (`AA`), skipping the choice screens. Resurrection's new day accepts only the bundled races (Human, Elf, Dwarf, Troll) and specialties (DA, MP, TS): `resurrection_newday_validate()` in `lib/newday_daily.php` throws "Invalid bundled identity" otherwise, so the forced specialty would stop every player's new day.
+**Incompatible with Resurrection v1.1.0**, so I have no plans to convert it. Its whole purpose is to force every player to one race and a dummy specialty (`AA`) and skip the choice screens. Resurrection's new day accepts only the bundled races (Human, Elf, Dwarf, Troll) and specialties (DA, MP, TS). Anything else makes `resurrection_newday_validate()` in `lib/newday_daily.php` throw "Invalid bundled identity", so the forced specialty would stop every player's new day.
 
 ## What it does
 - On login, if the player's race or specialty differs from the configured values, they are overwritten.

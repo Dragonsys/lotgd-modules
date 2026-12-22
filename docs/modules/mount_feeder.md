@@ -8,7 +8,7 @@
 A creepy old man who sells "Mount Feed" inventory items, in the forest as a random event and in the stables. Feeding the item restores the mount's buff, usually.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+**Not planned for conversion.** Mount Feed is an item of the Inventory system (`inventory`), and that system is not converted.
 
 ## What it does
 - **Forest event** (only for players with a mount, at most once per day; chance `chance`, default 25). Feed costs level × mount feed cost × 1.1 gold.

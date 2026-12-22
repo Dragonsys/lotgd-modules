@@ -8,7 +8,7 @@
 An evil-aligned village guild: members collect the souls of "graveyard" creatures they kill in the forest and trade them for specialty uses, gems, and permanent attack/defense/max HP. Killing ordinary ("innocent") creatures costs members HP, and held souls cost them bank gold each day.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I am leaving the Dark Slayer's Guild in the archive.
 
 ## What it does
 - **Joining:** **Dark Slayer's Guild** in the market section of `slayerloc` (players with at least `mindk` DKs, not members of holyguild). Joining requires at least 2 gems and takes half of the player's gems (alignment -50 if active).

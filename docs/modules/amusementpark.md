@@ -8,7 +8,7 @@
 The hub of the Amusement Park package: a village location with an entry fee, a chat area and three "streets" that other park modules (archery, rides, food stalls, prizes) hang their attractions on. On its own it is only an empty square.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Amusement Park hub.
 
 ## What it does
 - **Village**: a link (park name, under the market nav) when `parkopen` is on, either in every village or only in `loc` if `oneloc` is set.

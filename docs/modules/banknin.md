@@ -33,6 +33,6 @@ Adds a forest nav to deposit all gold on hand into the bank for a percentage fee
 None.
 
 ## Notes
-- The deposit is processed inside the forest hook based on the URL and does not re-check uses left; it relies on the nav flow.
+- The deposit is processed inside the forest hook based on the URL and never checks the uses left again; it counts on the navigation.
 - `banknin_run()` is leftover dead code copied from another module (undefined `$days`, `$cost`, typo `$depost`, a "healing discount" text and a link to the lodge). Nothing links to it.
 - The greyed "No service left" label is missing its closing parenthesis.

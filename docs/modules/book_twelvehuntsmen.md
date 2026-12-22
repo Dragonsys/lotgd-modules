@@ -8,7 +8,7 @@
 One of the "Grimms Fairy Tales" add-on books for the Library module. It adds a book to the library shelves that prints the Brothers Grimm tale "The Twelve Huntsmen" and has a 1-in-3 chance to grant a little experience.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I won't be bringing The Twelve Huntsmen across.
 
 ## What it does
 - On the Library's Shelves page, players who own a library card see a "Grimms Fairy Tales" nav heading with a "The Twelve Huntsmen" link.

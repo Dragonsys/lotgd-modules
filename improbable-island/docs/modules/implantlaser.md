@@ -43,5 +43,5 @@ None.
 - **Balance**: power has no cap and drain is charged only after rounds are fought, then clamped at 0. A player can raise power to just below their total battery, switch on and fight a whole battle at very high damage for at most the battery they had.
 - After the battle the drain overflow logic differs from the in-fight logic: it subtracts the full power×rounds from the secondary battery instead of only the shortfall.
 - After a dragon kill both batteries are 0 until the player picks a specialty again; the new-day recharge refills only the primary.
-- The `dec` op does not stop power going below 1; it relies on the nav only being shown above 1.
+- The `dec` op does not stop power going below 1; the link is simply not shown at 1 or lower.
 - Text calls it "Head-Mounted Laser" in places.

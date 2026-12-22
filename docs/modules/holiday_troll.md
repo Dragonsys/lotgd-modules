@@ -8,7 +8,7 @@
 A holiday text filter that rewrites game text in "troll speak" on one day (default September 19). Uses `split()` and `eregi_replace()`, so it crashes on PHP 7 and later.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It is a holiday module, and I'm not offering those on Resurrection Enhanced.
 
 ## What it does
 On the activation date (server date), text passed through the core `holiday` hook is rewritten, for example:

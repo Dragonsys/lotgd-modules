@@ -8,7 +8,7 @@
 A joke fast-food restaurant for Gary Hartzell's sci-fi "Earth Gone Wrong" server where players buy meals for gold to restore stamina in the EGW `stamina` module. As shipped the file has a syntax error (missing brace) and will not load.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Part of a rival item system that calls a library that is not included.
+**Not planned for conversion.** It is one more part of the rival item system, and it needs the library that is not included.
 
 ## What it does
 - Village (tavern nav section): "McMacs".

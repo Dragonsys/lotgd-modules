@@ -28,6 +28,6 @@ None.
 Reads `accounts.emailaddress`.
 
 ## Notes
-- The page itself (`runmodule.php?module=esc`) does not re-check SU_MEGAUSER; it relies on the grotto link only being offered to megausers (forced navigation blocks others).
+- The page itself (`runmodule.php?module=esc`) never checks SU_MEGAUSER. It counts on the grotto link being offered only to megausers, with forced navigation turning everyone else away.
 - The POSTed `limit` is put into the SQL `LIMIT` unescaped (megauser-only input), and the full SQL is echoed with `debug()`.
 - Displays all player e-mail addresses on screen; consider privacy rules before using.

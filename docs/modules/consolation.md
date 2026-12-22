@@ -8,7 +8,7 @@
 A small graveyard extra for players who end up with exactly 99 favor with Ramius and no torments left.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A case too narrow to matter.
+**Not planned for conversion.** It only helps in one very narrow case.
 
 ## What it does
 - **Ramius's favors menu**: if the player has exactly 99 favor and 0 torments, adds "Ask for a Consolation Prize".

@@ -8,7 +8,7 @@
 A village temple where a priestess sells a small blessing buff or, for a much higher price, removes curse buffs left by other modules and fully heals the player.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this village temple unconverted.
 
 ## What it does
 - "Temple of Suimar" in the tavern section of the village set in `templesuimarloc`. Players more drunk than the drinks module's `maxdrunk` are turned away.

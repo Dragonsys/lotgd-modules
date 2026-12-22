@@ -8,7 +8,7 @@
 A village shop where players buy and sell permanent stat points (attack, defense, hit points, forest fights, charm) for gold, with daily limits and a shared stock. It is very generous by default and has exploitable input handling; review before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving Derek's Stat Shop out of Resurrection Enhanced.
 
 ## What it does
 - "Derek's Stat Shop" link in the village market section.

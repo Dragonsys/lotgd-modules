@@ -33,5 +33,5 @@ No tables. Reads `accounts` for the name search.
 ## Notes
 - **Small Medkits are destroyed, not gifted:** giving one decrements the recipient's `item1` queue (`-1`) instead of incrementing it, so the giver loses the item and the recipient's queue goes negative.
 - **Kitten Card duplication:** the new-day loops run `item0`..`item12`, so `item13` (Kitten Cards) is neither counted nor cleared. Kitten Cards are only delivered when some other gift arrives, and then they are delivered again every time later gifts arrive.
-- The give action does not re-check that the giver still has the item; it relies on the nav only being shown when the count is above 0.
+- The give action does not check that the giver still has the item; the link only appears while the count is above 0.
 - `msg` is declared but never used (the "tell them who it's from" text points to a feature that is not implemented here).

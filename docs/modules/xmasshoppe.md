@@ -8,7 +8,7 @@
 The core holiday gift shop, in Shinobi Legends' copy: before Christmas players buy gifts for other players, and from Christmas Day they open their presents at the `stocking` module's fireplace, plus an optional free gift from "Santa". This copy only shows the shop in the village Sunagakure, and it trusts prices sent back in the form.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday modules on Resurrection Enhanced, and this is a Christmas gift shop.
 
 ## What it does
 - **Village**: from `daysprior` (14) days before `date` (12-25) until the day itself, "Ye Olde Gifte Shoppe" appears in the market section, but only when the player is in **Sunagakure** (hard-coded). From Christmas Day to 2 days after, the village and new-day pages show "Merry Christmas!!!".
@@ -48,7 +48,7 @@ Calls `xmasshoppe` on shop pages for other modules.
 ## Notes
 - **Price taken from hidden form fields:** the final `send` step charges `goldcost` and `gemcost` from POST data, not from the gift list. A player can edit them to 0 (free gifts) or to negative numbers, which *adds* gold and gems to their account.
 - **SQL injection:** the `send` step inserts the POSTed `recip`, `anonymous`, `gift` and `note` values into the `INSERT` without escaping (the note is even `urldecode`d, so encoded quotes get through). On PHP 5.4+ without magic quotes this is exploitable by any player while the shop is open.
-- The gifts editor's `del`/`edit` queries use `giftid` from the URL; access relies on the nav being offered only to `canedit` users (the run function does not re-check the pref).
+- The gifts editor's `del`/`edit` queries use `giftid` from the URL; access depends on the nav being offered only to `canedit` users, because the run function never checks the pref itself.
 - Install uses `each()`, removed in PHP 8, so installing on PHP 8 fails.
 - The Sunagakure check is a Shinobi Legends change; edit it (or remove it) for other servers.
 - The Christmas date is built as `mm/dd/yyyy` of the current year, so the opening window after Christmas does not carry into January correctly.

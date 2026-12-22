@@ -7,7 +7,7 @@
 Hunter's Lodge purchase that lets players spend donator points to give their weapon and armour custom names. The admin chooses whether the names last forever, until the next dragon kill, or until the next equipment purchase.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert the custom equipment names.
 
 ## What it does
 - **Lodge:** "Custom Weapon (X points)" and "Custom Armor (X points)". The first rename costs `weaponcost`/`armorcost` (default 100 each). If names are kept forever (`keep` = Never) and `extraweapon`/`extraarmor` are above 0, later renames cost those amounts instead.
@@ -48,7 +48,7 @@ Hunter's Lodge purchase that lets players spend donator points to give their wea
 None.
 
 ## Notes
-- The confirm step reads the name from the URL and does not re-check available points (it relies on the earlier check and nav restrictions). There is no length limit on names.
+- The confirm step reads the name from the URL and does not check available points again (it counts on the earlier check and the navigation restrictions). There is no length limit on names.
 - In the points description, the armour line checks `extraweapon` instead of `extraarmor`.
 - The armour purchase debug log entry records the weapon cost.
 - `keep` has no declared default.

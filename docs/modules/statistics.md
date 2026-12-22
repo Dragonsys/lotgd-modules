@@ -34,6 +34,6 @@ Creates table `statistics` (type, value, date as `Ymd`, count; primary key type+
 ## Notes
 - The queries use the bare table name `statistics` while install creates `db_prefix("statistics")`, so the module breaks on installs with a table prefix.
 - Counts are triggered on any page load with the parameter, not only on a successful purchase (for example a "not enough gold" page still counts).
-- Values from the query string (`id`, `op`, `act`, `date`) go into SQL unescaped; forced navigation limits them to links the game offered, but escaping would be safer. The run page does not re-check superuser rights.
+- Values from the query string (`id`, `op`, `act`, `date`) go into SQL unescaped; forced navigation limits them to links the game offered, but escaping would be safer. The run page does not check superuser rights again.
 - Umlauts in nav texts ("Zurück", "wählen") are in Latin-1 and display garbled on a UTF-8 server; the nav "Statisken" is a typo for "Statistiken".
 - `footer-wayofthehero` and `footer-kitchen` refer to modules from German servers that may not be installed.

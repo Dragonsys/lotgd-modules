@@ -68,6 +68,6 @@ Undeclared prefs `village` and `daysin` are also written.
 - The "bail out a friend" list selects every `injail` pref without filtering by module name, so prisoners of other modules can appear, but bailing only clears this module's pref.
 - Bailing out a friend is not capped by `maxbail`, unlike paying your own bail.
 - The `wakeup` page sets `alive = 1`.
-- Bail amounts and the player id travel in nav URLs; this relies on nav flow rather than re-checking. `player` is used unquoted in SQL.
+- Bail amounts and the player id travel in nav URLs, and nothing checks them again. `player` is used unquoted in SQL.
 - All files except `footer-jail.php` use the short `<?` open tag, which fails where `short_open_tag` is off.
 - Becoming deputy permanently replaces the player's title with "Deputy".

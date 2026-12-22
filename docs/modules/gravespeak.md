@@ -36,5 +36,5 @@ Lets dead players buy, for favor, the ability to read and post in a living villa
 Uses the core commentary table (village sections).
 
 ## Notes
-- The purchase and speak pages do not re-check favor or `access`; they rely on nav flow.
+- The purchase and speak pages don't check favor or `access` again and trust the links that lead to them.
 - With `cities` active and `take` on, access is only removed after choosing a city (op `speak`), not on the city list.

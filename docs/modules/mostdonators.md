@@ -8,7 +8,7 @@
 Publicly honours the players who have donated the most real money: a top-10 "Stone of Legends" in the gardens and the single top donor named at the Veterans' Lounge fire.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Ranks donors by PayPal payment totals; payments are disabled, so the core records none. Details: It sums amount minus fee from the paylog table. Resurrection removed payment.php and paylog.php (payments disabled, docs/CHANGES-FROM-1.1.2.md), and nothing in the core writes paylog rows any more, so the list only ever shows payments typed in by hand. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0.** I'm not planning a conversion, because the ranking is built from PayPal payment totals and payments are disabled, so the core records none. The module sums amount minus fee from the `paylog` table. Resurrection removed `payment.php` and `paylog.php` (payments are disabled; see `docs/CHANGES-FROM-1.1.2.md`), and nothing in the core writes `paylog` rows any more, so the list would only ever show payments typed in by hand.
 
 ## What it does
 - **Gardens**: a description line and "Stone of Legends > Investigate", showing the names (no amounts) of the 10 accounts with the highest total net donations (amount minus fee from `paylog`).

@@ -8,7 +8,7 @@
 A village flower shop. Each flower gives a random effect (buffs, charm, experience, gems or a bad buff). Flowers can also be bought as gifts that another player collects later and gets the random effect.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this flower shop.
 
 ## What it does
 - Nav **Velle's Flower Shop** under the market heading in the village set in `shoploc`, for players with at least `mindk` dragon kills.

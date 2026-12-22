@@ -46,5 +46,5 @@ A village shop where players pay gold and gems for a random elixir: combat buffs
 None.
 
 ## Notes
-- `op=elixir` does not re-check gold, gems or the daily limit; it relies on the enter/browse pages and forced navigation.
+- `op=elixir` never checks gold, gems or the daily limit again; it counts on the enter and browse pages and on forced navigation.
 - The text includes mild adult (BDSM-flavoured) themes.

@@ -92,8 +92,8 @@ A large quest area reached from the forest: the Docks, with fishing, a pub, a tr
 - PHP 8: the forest event uses `case forest:` (bare constant, fatal on PHP 8), and the sea, fishing and throne maps call `implode($maze, ",")` with the old argument order (fatal on PHP 8).
 - `op=explore` requires `modules/oceanquest/oceanquest_explore.php`, which is not in the package (dead link target; nothing visible links to it).
 - Performance: `newday-runonce` loads and re-saves the prefs of every account, and each fishing leaderboard view unserializes every account's prefs. Slow on large servers.
-- The superuser prefs editor (`op=superuser`) has no rights check of its own (nav flow only) and needs `modules/allprefseditor.php`.
+- The superuser prefs editor (`op=superuser`) has no rights check of its own, so only the game's forced navigation keeps players out, and it needs `modules/allprefseditor.php`.
 - The Captain Crouton news lines have no `%s`, so the catcher's name is missing.
 - Traders HoF: `$total` is overwritten by a label before the paging check and `$session` is not global, so paging and own-row highlighting do not work; `nosuper` is never used.
-- Pilinoria checks `dktrades > tradeperdk` while the Luckstar uses `>=`, allowing one extra trade per DK. The pier purchase page does not re-check gold.
+- Pilinoria checks `dktrades > tradeperdk` while the Luckstar uses `>=`, allowing one extra trade per DK. The pier purchase page never checks the player's gold again.
 - The Envoy title replaces the player's dragon-kill title. Xavicon's wand/robe give 20 attack/defense at any level.

@@ -8,7 +8,7 @@
 An arena-fighter specialty (code `GL`) based on the core Mystical Powers module. Available to everyone, no settings.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code GL); core accepts only DA/MP/TS from the bundled modules. Details: (S): code GL is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**; a conversion is not planned. It would add a specialty with the code `GL`, and the core accepts only `DA`, `MP` and `TS` from the bundled modules. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused (`specialty_combat.php:21-24`), and a player who held it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to any player without a specialty.

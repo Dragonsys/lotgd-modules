@@ -33,6 +33,6 @@ None.
 
 ## Notes
 - **Change `adminmail` before enabling**, or staff calls go to the module's author.
-- Visible to any superuser value above 0, including flags such as SU_NEVER_EXPIRE that are not real staff. The run page does not re-check permissions (relies on the grotto nav).
+- Visible to any superuser value above 0, including flags such as SU_NEVER_EXPIRE that are not real staff. The run page does not check permissions itself and counts on the grotto navigation.
 - Subject and body go straight to `mail()` without filtering line breaks.
 - The text is written for one admin named Neji; translate it for your own staff.

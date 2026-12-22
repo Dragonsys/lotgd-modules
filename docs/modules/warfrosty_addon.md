@@ -8,7 +8,7 @@
 A clanwar add-on for the Frosty the Snowman village event. During a clan war, helping the girl rebuild her snowman earns "Christmas Spirit Points" for the player's clan side, while ignoring her or leaving costs points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It belongs to the Frosty the Snowman holiday event, and I'm not offering holiday modules on Resurrection Enhanced.
 
 ## What it does
 Only while a clan war is running (clanwar `warstat` = 2) and the player is in the frosty event:

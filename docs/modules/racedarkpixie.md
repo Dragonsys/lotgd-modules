@@ -8,7 +8,7 @@
 A small attack-bonus race that lives in the Draconis village. Dark Pixies find occasional gems in the forest but get less gold.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. A player who chose this new race would be unable to get a new day. Its `chooserace`/`setrace` handling stores a race that is not bundled, and `resurrection_newday_validate()` (lines 96-97 of `lib/newday_daily.php` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for everything except Human, Elf, Dwarf and Troll.
 
 ## What it does
 - **Install:** refuses unless `racedraconis` is installed.

@@ -45,6 +45,6 @@ Reads the `drunkeness` pref of the drinks module. No tables.
 
 ## Notes
 - **Bug:** in the payment code all three price cases are written as `case 1`, so only the normal-price liver is charged; the 130% (type 2) and 60% (type 3) livers are free.
-- The `operate` step does not re-check gold and gems; it relies on the link only being shown when the player can pay.
+- The `operate` step does not check gold and gems again; it trusts that the link is only shown when the player can pay.
 - The death outcome sets hitpoints to 0 but does not set `alive` to false before sending the player to `shades.php`.
 - Calls `require_once("common.php")` at file load, which is unusual for a module but harmless.

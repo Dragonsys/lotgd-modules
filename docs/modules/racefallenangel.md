@@ -5,10 +5,10 @@
 **Source:** Races__racefallenangel.zip from dragonprime-reborn.ca
 
 ## Summary
-A German high-level donator race, "Fallen Angel", living in the Vampire village. Strong attack/defense buff and extra experience, with alignment-based daily HP bonus or penalty, and a harsh death rule that wipes favor. Player text is German.
+A German high-level donator race, "Fallen Angel", living in the Vampire village. It gets a strong attack and defense buff and extra experience, with an alignment-based daily HP bonus or penalty, and a harsh death rule wipes its favor. Player text is German.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. New day would fail for anyone who picked this race. `racefallenangel` adds the race by setting `accounts.race` through `chooserace`/`setrace`, but Resurrection only accepts Human, Elf, Dwarf and Troll: `resurrection_newday_validate()` throws "Invalid bundled identity" for the rest (`lib/newday_daily.php:96-97`, Resurrection v1.1.0 source).
 
 ## What it does
 - **Race choice:** offered with at least `mindk` dragon kills (25) and at least `cost` unspent donation points (1000). The points are checked but not spent. Home city is the `racevamp` village (capital if inactive); new characters (age 0) are moved there.

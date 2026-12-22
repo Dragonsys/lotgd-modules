@@ -8,7 +8,7 @@
 A reward for the Circulum Vitae rebirth system that gives the player a permanent damage-shield buff, stronger with each pick.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** The damage shield reward is another Circulum Vitae add-on, and the rebirth system as a whole stays unconverted.
 
 ## What it does
 - In the Secret Cave reward list it offers "Damage Shield Blessing" (inactive once `stack` reaches `maxstack`, default 5).

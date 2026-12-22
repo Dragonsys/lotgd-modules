@@ -8,7 +8,7 @@
 A small flavour module that shows a gravestone naming the player with the most resurrections as "Ramius' Darling" (Ramius Liebling). Text is German.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A decoration with no gameplay.
+**Not planned for conversion.** It is only a decoration, with no gameplay.
 
 ## What it does
 - In the Shades and at the Veterans' Club (rock), it prints a German gravestone inscription: "As the most suicidal warrior, <name> has earned the title 'Ramius' Darling' for <n> resurrections."

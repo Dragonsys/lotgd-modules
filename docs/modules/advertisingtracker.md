@@ -35,4 +35,4 @@ None.
 - After a wipe the message prints the name from the wrong variable, so it is blank.
 - Mail bodies stored as arrays are printed with `sprintf($array)`, which is wrong and a TypeError on PHP 8.
 - All search input (POST) goes into SQL unescaped, including the `LIMIT` value. Only staff can reach it.
-- The run page re-checks no flags; access relies on the navs shown.
+- The run page checks no flags of its own; access depends on which navs are shown.

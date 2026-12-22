@@ -27,6 +27,6 @@ None.
 None.
 
 ## Notes
-- The run page does not re-check the point balance or that the player is dead; it relies on the nav from the favours menu.
+- The page itself never checks the point balance or whether the player is dead. It trusts that the player arrived through the favours menu.
 - `debug()` prints the points left in the favours menu.
 - Text uses Island names ("The Watcher", "FailBoat"); otherwise stock-compatible.

@@ -8,7 +8,7 @@
 A village gallery where players with enough dragon kills can spend gems to commission a statue of themselves (or a pet or object) with a custom name and inscription, shown in a public gallery. A pure vanity gem sink, with a lobby chat. Has a negative-number exploit that creates free gems.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It has a negative-number exploit that creates free gems, and otherwise it is a vanity gem sink.
 
 ## What it does
 - **Village:** a link named `shopname` in the market section of `statuegalleryloc`.

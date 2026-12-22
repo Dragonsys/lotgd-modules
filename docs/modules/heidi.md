@@ -7,7 +7,7 @@
 "Heidi's Place", a village hut where players can trade PvP fights for forest fights, donate gold for a small buff, and (optionally) pay gems to re-choose their dragon point allocation. Also randomly gives players an "anonymous" gold gift at new day.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert Heidi's Place.
 
 ## What it does
 - **Access:** "Heidi's Place" appears in the market section of the configured village for players with at least 1 DK or level 10+, if any feature is enabled.

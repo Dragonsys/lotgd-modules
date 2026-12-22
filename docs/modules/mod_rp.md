@@ -8,7 +8,7 @@
 Tools for roleplay moderators: they can post "system" narration lines into any commentary area under a blank NPC account, and add a custom description text to each village. Requires a core file edit and creates an extra account.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided not to convert the roleplay tools.
 
 ## What it does
 - **Install** creates an NPC account with login `blank_char`, empty name, race "TheVoice", and superuser flags `2097408`. On first install the admin is asked for its password in a form on the module install page; the account id is stored in setting `id`. Uninstall deletes that account.

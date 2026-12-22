@@ -29,6 +29,6 @@ Reads `accounts`; writes mail via `systemmail`.
 ## Notes
 - The "superuser is greater than" box is never read from the form: `$su_gt` is only set when the field is empty, so "Admins" always means superuser > 0.
 - "Everyone" mails every id from 1 to the max, including ids of deleted accounts. The admin/non-admin/clan modes run one query per account id, which is slow on large servers.
-- "From: Other" lets the sender impersonate any account. The run function does not re-check `su_mail`; it relies on the grotto link.
+- "From: Other" lets the sender impersonate any account. The run function does not check `su_mail` again; it counts on the grotto link being the only way in.
 - Subject and body are fed through `translate_inline` and echoed into the form's HTML attributes/textarea unescaped.
 - `require_once("common.php")` at the top of a module file is unusual and unnecessary.

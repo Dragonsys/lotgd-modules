@@ -27,5 +27,5 @@ Commentary section `clanlog-<clanid>`, written with `injectrawcomment()`.
 ## Notes
 - The source says it needs 1.1.1 or later (uses `commentdisplay()`, `injectrawcomment()` and the `clanranks` hook).
 - The log entry is written whenever the request carries those parameters, without checking whether core actually allowed the change, so a refused change can still be logged.
-- The run page does not check the viewer's rank or clan; it relies on the nav flow.
+- The run page does not check the viewer's rank or clan; it trusts the links that lead to it.
 - In the removal branch the name is not passed through `addslashes()` (the rank-change branch is), so a name containing a quote would break the insert on cores that do not escape `injectrawcomment()`.

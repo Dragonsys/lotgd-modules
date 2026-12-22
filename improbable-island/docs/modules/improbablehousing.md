@@ -62,7 +62,7 @@ The module raises `improbablehousing_interior` (used by furnitureshop, mementos,
 - `run/stakeclaim.php` checks the 4-houses limit with `$loc` before `$loc` is set, so the "someone nicked your spot" re-check does not work.
 - Stake-claim inserts the player's name into SQL without escaping; a name with an apostrophe breaks the insert.
 - In `run/store.php` the "give half"/"take half" options do not work: `$givehalf`/`$takehalf` are never set (the `givehalf`/`takehalf` values are overwritten by `giveall`/`takeall`), so they move a single item.
-- Lock, key, kick-out and decorate actions are only offered to the right key holders, but the run files do not re-check key level; they rely on nav flow.
+- Lock, key, kick-out and decorate actions are only offered to the right key holders, but the run files do not check the key level again when they run.
 - `run/cheat.php` (free stamina, blank house) is still present; its nav is commented out, so it is not reachable through normal navigation.
 - The error page writes the raw legacy data into a textarea without escaping.
 - `improbablehousing_itemlinks()` and links to `op=useitem`/`op=pickupitem` refer to run files that do not exist (unfinished furniture code, not called).

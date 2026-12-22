@@ -8,7 +8,7 @@
 A general store for the "Earth Gone Wrong" inventory system. It is only a shell: the page shows the store name and lets item modules add their own buy navs through a hook.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Part of a rival item system that calls a library that is not included.
+**Not planned for conversion.** It belongs to a rival item system and calls a library that is not included.
 
 ## What it does
 - Adds "The In-and-Out" (link `runmodule.php?module=inout&store=s1`) to the village fight-nav section.

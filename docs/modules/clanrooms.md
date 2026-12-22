@@ -24,4 +24,4 @@ None.
 Commentary section `clanrooms-<clanid>`.
 
 ## Notes
-- The run page does not re-check rank; it relies on the nav flow.
+- The run page does not check rank again; it trusts the links that lead to it.

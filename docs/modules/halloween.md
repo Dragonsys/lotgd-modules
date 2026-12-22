@@ -8,7 +8,7 @@
 A Halloween PvP free-for-all: everyone gets at least 30 PvP fights a day, every player can be attacked from anywhere, and some PvP attacks turn into a fight against a Halloween monster. There is no date check, so it is active whenever the module is enabled.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering Halloween modules on Resurrection Enhanced, so this one is staying out.
 
 ## What it does
 - **New day:** raises the player's PvP fights to 30 if they have fewer.

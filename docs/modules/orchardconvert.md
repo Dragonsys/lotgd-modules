@@ -8,7 +8,7 @@
 One-time migration tool for upgrading from the old Fruit Orchard (pre-5.0, like the `orchard` 2.0 in this repo) to DaveS's "Orchard XL" 5.x, which stores all player data in a single serialized `allprefs` pref. Install, run once, uninstall. The XL orchard itself is not in this archive.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+**Not planned for conversion.** It is a one-time migration tool for old installs, and a fresh game has nothing to migrate.
 
 ## What it does
 1. On **install** it loops over every account, reads the old orchard prefs (seed, found, tree, treegrowth, monster data, and XL-era prefs such as dietreehit, pegstory, bankkey, hadfruittoday...) and stores them serialized in its own `allprefs` pref, plus `user_stat`. It also copies the old orchard's settings into its own settings.

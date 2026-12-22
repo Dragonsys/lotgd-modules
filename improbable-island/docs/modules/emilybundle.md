@@ -37,5 +37,5 @@ No tables. Writes prefs of the modules listed above and calls `medals_award_meda
 
 ## Notes
 - Depends on Improbable Island modules `medals`, `specialcomments`, `commentaryicons_customrace` (in this repo) and `titlechange`, `namedmount`, `namecolor`, `avatar`, `customeq`, `daysave` (not in this repo); prefs for missing modules are simply written and ignored.
-- The buy step does not re-check points, stock or `bought`; it relies on the nav flow. The "Yes!" label says 2,500 regardless of `cost`.
+- The buy step never checks points, stock or `bought` again, and counts on the offer only appearing when all three are fine. The "Yes!" label always says 2,500, whatever `cost` is set to.
 - Bug: the `daysave` `days` pref is set to slots + 2 instead of days + 2.

@@ -8,7 +8,7 @@
 A forest special where the player finds a painted egg. During the configured Easter window it pays gold (or rarely gems); outside it, nothing happens.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It is a seasonal module, and I decided not to offer those on Resurrection Enhanced.
 
 ## What it does
 - Forest special event (weight 100, all year round – only the reward is date-limited).

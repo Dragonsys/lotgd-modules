@@ -34,4 +34,4 @@ No tables. Writes the `traveltoday` pref of the core `cities` module. Commentary
 
 ## Notes
 - Only useful with the `cities` module and a village called Konohagakure (Shinobi Legends city name); rename the hook for other servers.
-- The drink step does not re-check the PvP count; it relies on the nav only being offered when the player can afford it.
+- The drink step doesn't check the PvP count again; it counts on the link only being offered when the player can afford it.

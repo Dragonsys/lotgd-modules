@@ -8,7 +8,7 @@
 A roleplaying guide "book" for the Library module, in seven short chapters.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The roleplay guide stays archived; I'm not converting it.
 
 ## What it does
 - Adds **The Art of Roleplay** under "Book Shelf" in the library.

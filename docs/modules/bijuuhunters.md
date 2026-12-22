@@ -57,4 +57,4 @@ Mount preferences (`prefs-mounts`):
 - The `erosennin_favours` hook and the `erosennin` pref `favour` come from the Shinobi Legends `erosennin` module; the repo's `modules/erosennin.php` does not fire that hook, so seal removal is unavailable with it.
 - Non-Bijuu defeats leave the player at 0 HP without setting `alive` to false, then link to the shades (which redirects living players to the village).
 - Bounties collected on defeat are paid to nobody (winner 0).
-- The bounty value from the database and `$favour` from the URL go into SQL/prefs unescaped; they come from the game itself and the nav flow.
+- The bounty value from the database and `$favour` from the URL go into SQL/prefs unescaped; they come from the game itself and the links it offers.

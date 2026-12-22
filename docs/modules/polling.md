@@ -34,5 +34,5 @@ No tables.
 
 ## Notes
 - Only users who can reach the Grotto can vote; it is not a player poll.
-- The vote ops do not re-check `hasvote` (rely on the nav only being shown to non-voters).
+- The vote ops do not check `hasvote` again; they rely on the navigation only being shown to players who have not voted.
 - Typo `%s3` prints a literal "3" after option one when three options exist.

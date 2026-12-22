@@ -8,7 +8,7 @@
 A short Halloween forest event, active only between set dates, about the ghosts of a brother and sister who died apart in the "Third Great Ninja War". Meeting both peacefully reunites them; attacking one is a very hard fight. The text is written for the Naruto-themed Shinobi Legends game.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday or seasonal events like this Halloween one on Resurrection Enhanced.
 
 ## What it does
 - **When:** forest event, only while the date is between `start` and `end` (default 10-31 to 11-02, checked with datemanager). Event chance is `ghostchance` (default 20), only in `ghostlocation` unless `locall` is on.

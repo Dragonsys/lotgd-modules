@@ -28,5 +28,5 @@ Reads `accounts`.
 
 ## Notes
 - Shows IPs and unique IDs to moderators who may not otherwise have user-editor access; decide whether that suits your staff policy.
-- The run page does not re-check superuser flags; it relies on the nav being offered only to staff.
+- The run page does not check superuser flags again; it counts on the link being offered only to staff.
 - `superusernav()` is called before `page_header()`; it still works but is out of the usual order.

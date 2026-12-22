@@ -7,7 +7,7 @@
 "Oliver's Jewelry", a village shop selling five pieces of jewelry for gems, with sell-back at a reduced price. Jewelry is cosmetic (shown in the bio) but is used by `jewelmonster`.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I chose not to convert the jewelry shop.
 
 ## What it does
 "Oliver's Jewelry" appears in the market section of the configured village. The player can examine and buy any piece they don't own (one of each), or sell back owned pieces for `sellpercent`% (50%) of the price, rounded.
@@ -52,5 +52,5 @@ Owned jewelry is listed in the player's bio.
 None.
 
 ## Notes
-- Hardening: `op=buy` and `op=confirm` don't re-check gems or ownership, and `type` isn't validated against the item list; they rely on the nav flow (buy only offered when affordable and not owned, sell/confirm only for owned items).
+- Hardening: `op=buy` and `op=confirm` don't check gems or ownership again, and `type` isn't validated against the item list. They trust the nav links, which offer a purchase only when the player can afford it and doesn't own the piece, and a sale or confirmation only for pieces the player owns.
 - Uses `each()`, removed in PHP 8.

@@ -8,7 +8,7 @@
 A cotton candy stall on the Refreshments street of Kalazaar's Amusement Park, plus a small random park event. Part of the Amusement Park package; useless without it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the cotton candy stall unconverted.
 
 ## What it does
 - **Stall** (Refreshments street, link named by the `name` setting): the owner sells cotton candy for `gold` (default 100). Each purchase rolls 1–6:

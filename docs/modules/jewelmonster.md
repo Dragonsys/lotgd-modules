@@ -7,7 +7,7 @@
 A forest special fight against a Gorgon-like monster that is weaker the more jewelry (from `jeweler`) the player wears. Winning gives experience; losing costs gold, possibly gems and experience, but doesn't kill.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The Gorgon fight is one I left out.
 
 ## What it does
 - The player meets the monster (name setting, default "Gorgon") and must fight.

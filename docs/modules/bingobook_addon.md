@@ -32,5 +32,5 @@ None.
 ## Notes
 - The `bartenderbribe` hook is not fired by the stock 1.1.x inn bartender code in this workspace; it was likely a Shinobi Legends core addition, so the entry nav may never appear.
 - **Security:** the player-typed search name (POST `user`) goes unescaped into a `LIKE` clause (SQL injection).
-- `ac` from the URL goes unquoted into SQL; it comes from offered links (nav flow).
+- `ac` from the URL goes unquoted into SQL; it comes from the links the page offers.
 - Its helper functions are named `bingobook_showform` etc., in the `bingobook_` namespace of the other module.

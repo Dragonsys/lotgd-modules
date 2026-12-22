@@ -8,7 +8,7 @@
 Shows a big rainbow-animated "Merry Christmas, <player name>!" banner on the login (index) page while active.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm leaving out Christmas along with every other holiday or seasonal module on Resurrection Enhanced.
 
 ## What it does
 - On the `index` hook, it outputs a centered heading "Merry Christmas, <name>!" (the name is only included when a session user exists). A JavaScript RainbowSpan effect cycles the letter colours.

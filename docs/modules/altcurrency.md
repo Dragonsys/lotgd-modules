@@ -56,6 +56,6 @@ Hidden setting `currencylist` caches the currency list for other modules.
 - **PvP defeat is backwards:** the loser's message names the winner's amount, the winner's own holding is doubled, and the loser's is zeroed.
 - The file header warns the battle hooks may not work on 1.1.1 because `$badguy['type']` changed.
 - The HoF query uses unprefixed table names (`module_userprefs`, `accounts`), so it breaks on servers with a DB prefix.
-- Editor input (POST) goes into SQL unescaped. Only `moderate` users can reach it, but the run page does not re-check the pref; it relies on the nav.
+- Editor input (POST) goes into SQL unescaped. Only `moderate` users can reach it, but the run page never checks the pref itself and counts on the navigation.
 - Exchange amounts are POST values without an integer cast. Negatives are refused; fractional amounts are accepted.
 - Currency names become pref names. Renaming a currency orphans players' balances.

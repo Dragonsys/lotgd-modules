@@ -8,7 +8,7 @@
 A short joke encounter with MightyE (the LotGD author) who either ties the player to a tree, costing turns, or wanders off, sometimes handing over a turn.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-screen event with one small effect and no real choice.
+**Not planned for conversion.** It is a single screen with one small effect and no real choice for the player.
 
 ## What it does
 - Random event in the forest and on travel between cities (weight 100 each).

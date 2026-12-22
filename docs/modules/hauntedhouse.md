@@ -8,7 +8,7 @@
 A Halloween hub area reached from the village gates: a set of descriptive rooms with chat sections that link out to other Halloween modules (gravestones, pumpkin patch, trick-or-treat door, Casper's games). On its own it is mostly text and commentary.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** This Halloween hub falls under my decision not to offer holiday or seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - **Village:** prints a line about a spooky house and adds "Haunted House" under Village Gates (every village, no date limit).

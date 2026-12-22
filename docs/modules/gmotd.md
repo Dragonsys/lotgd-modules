@@ -31,5 +31,5 @@ A message of the day for staff, shown from the Superuser Grotto, with a "NEW" ma
 Updates `module_userprefs` directly to reset `seen` on a major edit.
 
 ## Notes
-- The setup page itself does not re-check `SU_EDIT_CONFIG`; it relies on the link only being shown to those staff.
+- The setup page itself doesn't check `SU_EDIT_CONFIG`; it counts on the link only being shown to those staff.
 - The `id` setting is inserted unquoted into SQL (admin-controlled value).

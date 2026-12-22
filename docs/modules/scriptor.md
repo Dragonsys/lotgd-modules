@@ -27,4 +27,4 @@ Read-only queries on `accounts` and `mounts`.
 - The file starts with a short open tag `<?`; with `short_open_tag` off it will not load.
 - Players without a mount are not counted (the join drops `hashorse` = 0).
 - Race names are printed raw; the `racenames` lookup is built but not used.
-- The run page does not re-check superuser rights (relies on forced navigation).
+- The run page does not check superuser rights again; it depends on the game letting players follow only the links it offered.

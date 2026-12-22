@@ -7,7 +7,7 @@
 A Halloween-themed extra village ("Esoterra" by default) with its own village text and nav section names. Access is restricted: players need a per-player permission flag or the admin must open standard travel.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided not to offer Halloween modules like this village on Resurrection Enhanced.
 
 ## What it does
 - Registers a city (default name "Esoterra") with `cities`, but only for players allowed in (pref `allow`, the `allowtravel` setting, or the `caravan` module's `canvisit` setting).

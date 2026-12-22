@@ -5,10 +5,10 @@
 **Source:** quizgame2.zip from dragonprime-reborn.ca
 
 ## Summary
-A mythology quiz of up to 8 riddles about gods from various pantheons, for players with at least 10 dragon kills. Rewards gold, gems and the title "TheDivine". Works alone or as an extra quiz inside Quiz Loader.
+A mythology quiz of up to 8 riddles about gods from different pantheons, for players with at least 10 dragon kills. Rewards gold, gems and the title "TheDivine". Works alone or as an extra quiz inside Quiz Loader.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert the mythology quiz.
 
 ## What it does
 - **Access**: players with at least `dkmin` dragon kills (default 10). Without quizload, "<quizname> Quiz" in the market nav of `quizgame2loc`; with quizload, a link on the Quiz HQ page. Hidden once riddle 8 is solved (see Notes).

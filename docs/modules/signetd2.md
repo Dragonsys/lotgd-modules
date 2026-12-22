@@ -45,6 +45,6 @@ Prefs only. Code in `modules/signet/signetd2.php` and `modules/signet/signetd2_f
 ## Notes
 - `implode($maze, ",")` uses the old reversed argument order, which throws a TypeError on PHP 8 when a player enters the dungeon.
 - On completion it reads `get_module_pref('allprefssale','signetsale')`, a pref that does not exist (should be `allprefs`), so the HoF status value ignores the completion count.
-- The allprefs editor (`op=superuser`) saves POSTed values without re-checking superuser flags; it relies on the link only being shown to editors.
+- The allprefs editor (`op=superuser`) saves POSTed values with no second look at the superuser flags; it counts on the link only being shown to editors.
 - Map images are loaded from `modules/signetimg/`.
 - The settings note warns not to make `costalign` too expensive, since the donation gate must be passed to finish the temple.

@@ -8,7 +8,7 @@
 Adds a "Reverse Potion" to CortalUX's potion shop. Drinking one lets the player jump between villages for a few real-time minutes; when it wears off they are pulled back to their home city and lose half their hitpoints.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is an add-on for CortalUX's potion shop, which is not planned either.
 
 ## What it does
 - **Buying:** listed in the potion shop (`potionshop-list`) when `revbuy` is on, for `pCost` gold (default 1500). Each purchase adds one potion.

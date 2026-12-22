@@ -7,9 +7,9 @@
 Ad provider for the `advertising` module that supplies two SplitReason (merchandise store) affiliate banners.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+**Not planned for conversion.** It only shows ad banners and has no gameplay, and ad code can go in the template.
 
-**Works on Resurrection v1.1.0, with one part lost.** Remote banner images blocked by page policy; images can be copied to the server instead. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: Hard-coded `<img src="http://www.splitreason.com/...">`; `img-src 'self'` at `src/Http/SecurityHeaders.php:19`. Plain affiliate links with local copies of the banners work. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The page policy blocks the remote banner images, though you can copy the images to the server instead. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. The banners are hard-coded as `<img src="http://www.splitreason.com/...">`, and `src/Http/SecurityHeaders.php:19` only allows images from the site itself (`img-src 'self'`). Plain affiliate links with local copies of the banners work.
 
 ## What it does
 For 468x60 banner slots only, adds two linked SplitReason banner images using your affiliate tracking ID. Other sizes get nothing.

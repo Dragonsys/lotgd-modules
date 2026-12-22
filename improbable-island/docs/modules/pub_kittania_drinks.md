@@ -29,6 +29,6 @@ None.
 None.
 
 ## Notes
-- Gold is deducted without re-checking the balance; it relies on the bar menu only offering affordable drinks as active links (forced navigation enforces this).
+- Gold is taken without checking the balance again. The bar menu only shows affordable drinks as active links, and forced navigation keeps players from going around it.
 - Commented-out code shows the drinks once added stamina through Improbable Island's staminasystem; as written the module only needs stock buff functions plus `pub_kittania`.
 - Race names (`Robot`, `KittyMorph`) are Improbable Island races.

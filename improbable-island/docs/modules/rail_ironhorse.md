@@ -37,5 +37,5 @@ Raises `ironhorse-onboard` (args `hid`, `rid`).
 - `requestfinish` uses `ereg_replace()`, removed in PHP 7, so the First Class stop fails on modern PHP.
 - The "Request Stop" link is built with `rid=fromrid` (missing `$`), so the room id is wrong when returning from that page.
 - On the hidden-stop bonus, the stamina gain sits inside the "already at full HP" branch, apparently by mistake.
-- If `op=board` is reached with no pass at all, the code falls through to activating a First Class pass and gives `railpassfirst_active` without removing anything. It is only reachable through nav links (boarding is offered only to pass holders), so this is a robustness issue rather than an exploit.
+- If `op=board` is reached with no pass at all, the code falls through to activating a First Class pass and gives `railpassfirst_active` without removing anything. It is only reachable through nav links (boarding is offered only to pass holders), so it is a sloppy fall-through rather than an exploit.
 - The player's location string is set to "House: <name>, Room <n>" directly.

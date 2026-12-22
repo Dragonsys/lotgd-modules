@@ -24,5 +24,5 @@ None.
 Writes to `news` through core `addnews()`.
 
 ## Notes
-- The run page does not re-check the superuser flag; it relies on the nav.
+- The run page does not check the superuser flag itself and counts on the navigation.
 - `admnews_run` ends with `return($args)` on an undefined variable (harmless notice).

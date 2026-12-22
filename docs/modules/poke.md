@@ -8,7 +8,7 @@
 Adds a "Poke User" link to player bios that sends the target a "You have been poked" mail. Limited per day; optional poke counter in bios.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only flavour or a joke, with no gameplay.
+**Not planned for conversion.** A poke is only flavour, with no gameplay.
 
 ## What it does
 - **Bio** nav "Poke User". Poking sends a system mail from the poker and increases the target's "been poked" count.

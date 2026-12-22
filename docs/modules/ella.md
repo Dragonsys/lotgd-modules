@@ -7,7 +7,7 @@
 A village shop where players trade forest turns and permanent max hit points for charm by taking dance lessons, with a cooldown of several days between lessons.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the dance studio out of the conversion.
 
 ## What it does
 - **Where:** "Ella's Dance Studio" in the market nav of the village set by `ellaloc` (follows renames of the capital).

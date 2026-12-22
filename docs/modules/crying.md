@@ -7,7 +7,7 @@
 An inn event that pays off the diamond ring found by breaking into the inn (`breakin` module). Returning the ring to its owner earns a tiger tooth bracelet, which other modules (`calleman`, High City) look for.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Dead without the unconverted `breakin` ring and its event chain.
+**Not planned for conversion.** It does nothing without the unconverted `breakin` ring and its event chain.
 
 ## What it does
 - The event can only happen in the capital's inn, for players who hold the ring from `breakin`, have not got the bracelet, and have not seen her today. Its chance is `rawchance` (default 25); otherwise 0.

@@ -8,7 +8,7 @@
 A Lodge shop where players spend donation points on permanent stat boosts, gold, experience, favor, items for other modules, a level-20 weapon/armor, and extra new days. Also shows a PayPal donate button and snail-mail donation address at the top of the Lodge. The main file uses a short open tag.
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** Lodge points shop works; its "New Day" stored extra new days and its PayPal donate button do not. Details: Stored new days redirect to `newday.php` (`pointparlor.php:49-51,95-99`), refused by `resurrection_newday_eligible()` (`lib/newday_daily.php:126-131`). PayPal is disabled (payments removed, `docs/CHANGES-FROM-1.1.2.md` "Removed or disabled surfaces"). The other perks are unaffected. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The Lodge points shop works, but its "New Day" item and its PayPal donate button do not. Stored extra new days send the player to `newday.php` (`pointparlor.php:49-51,95-99`), and `resurrection_newday_eligible()` (`lib/newday_daily.php:126-131`) refuses them. PayPal is disabled because payments were removed (`docs/CHANGES-FROM-1.1.2.md`, "Removed or disabled surfaces"). The other perks are unaffected. The core paths are in the Resurrection v1.1.0 source.
 
 ## What it does
 - **Lodge nav** "Point Parlor". Prices (donation points):

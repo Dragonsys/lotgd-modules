@@ -8,7 +8,7 @@
 Sells a potion in CortalUX's potion shop that teleports a married player to the village their (online) spouse is in. Needs a marriage module that sets `accounts.marriedto` and the `potionshop` module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the spouse-teleport potion out.
 
 ## What it does
 - In the potion shop list (married players only, when `marbuy` is on): "Buy a Marriage Potion" for `pCost` gold (minimum 1). Buying adds one potion.
@@ -41,6 +41,6 @@ Sells a potion in CortalUX's potion shop that teleports a married player to the 
 - `modules/marriagepotion/readme.txt` – original readme.
 
 ## Notes
-- The `use` page does not re-check that the player has a potion; it relies on the link only being offered when `marPot > 0`.
+- The `use` page doesn't verify that the player has a potion; the link only appears when `marPot > 0`.
 - The admin check `get_module_setting('adminPotion')==1&&$session['user']['superuser']&~SU_DOESNT_GIVE_GROTTO` is mis-parenthesised; in effect any non-zero superuser flag gets free potions.
 - Tooltips call `ddrivetip()`/`hideddrivetip()`, JavaScript that must be supplied by the skin or another module.

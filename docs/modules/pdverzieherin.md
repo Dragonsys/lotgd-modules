@@ -8,7 +8,7 @@
 German festival stall where a governess teaches manners: players trade gems for charm points, up to 250 charm. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The governess's stall stays unconverted.
 
 ## What it does
 - Appears as a stall on the Platz der Voelker during a festival when the daily roll against `chance` succeeds (or when `appear` is forced on).
@@ -37,5 +37,5 @@ No tables. Code in `modules/pdverzieherin/`.
 
 ## Notes
 - Unlike the other PdV stalls, this module registers no `newday-runonce` hook, so it never rolls `appear` itself; it only shows when `appear` is set manually (or by another module).
-- `pdverzieherin_unterricht.php` reads the gem price with `$_GET[subop]` (bare word, fatal on PHP 8). The price comes from the URL; changing it is blocked only by core's forced navigation. The lesson page does not re-check the 250 cap.
+- `pdverzieherin_unterricht.php` reads the gem price with `$_GET[subop]` (bare word, fatal on PHP 8). The price comes from the URL; changing it is blocked only by core's forced navigation. The lesson page never checks the 250 cap again.
 - The hook-name umlaut (`pdvstände`) is Latin-1 in the source; see pdvapfelschuss for the file-name encoding issue (this module compares the name in code rather than including a file, so it is not affected).

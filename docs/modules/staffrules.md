@@ -37,4 +37,4 @@ None.
 ## Notes
 - The top, middle and bottom blurb settings are never loaded into their variables, so they are never shown.
 - The "Notes" heading only appears if Note 1 is filled in.
-- The page has no permission check of its own; it relies on the link being in the grotto.
+- The page has no permission check of its own; it counts on the link only appearing in the grotto.

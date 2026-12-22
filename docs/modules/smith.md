@@ -33,5 +33,5 @@ None.
 None.
 
 ## Notes
-- The `op` parameter is used directly as a key into `$session['user']` without checking it is `weapon` or `armor`. Only the offered weapon/armor navs are reachable (core nav enforcement), so this is a robustness issue, not a player exploit.
+- The `op` parameter is used directly as a key into `$session['user']` without checking it is `weapon` or `armor`. Only the offered weapon/armor navs are reachable (core nav enforcement), so it is a weakness in the code, not something a player can exploit.
 - Does not check `wayofthehero` item levels (the salesman module does).

@@ -8,7 +8,7 @@
 A donator-only race bought in the Hunter's Lodge. Demonic Angels get a damaging magic minion and a defense bonus, and live in the `towndonate` donator town.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The module adds a playable race, but a player who picks it could never finish a new day. It writes the race to `accounts.race` through `chooserace`/`setrace`, and `resurrection_newday_validate()` (`lib/newday_daily.php`, lines 96-97 of the Resurrection v1.1.0 source) throws "Invalid bundled identity" for anything except Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Buying (Lodge):** players whose lifetime donation points are at least `requiredpoints` (1000) and who have not bought it see "Acquire Demon and Angel blood (N points)". Confirming costs `cost` (100) spendable points, sets `bought` and changes the player's race immediately.
@@ -43,6 +43,6 @@ A donator-only race bought in the Hunter's Lodge. Demonic Angels get a damaging 
 None. Uninstall resets Demonic Angels to unknown race (the `bought` pref is removed with the module).
 
 ## Notes
-- `op=yes` does not re-check points; it relies on the nav flow from `op=start`, which does check. Hardening only.
+- `op=yes` does not check points again and depends on the navigation from `op=start`, which does check. A check there would be hardening only.
 - The purchase sets the race directly without running `setrace`, so the home city is fixed on the next new day.
 - Race name contains a space ("Demonic Angel") and is put unencoded in the `setrace` URL.

@@ -41,4 +41,4 @@ None.
 ## Notes
 - `tloss` is never used, so a resurrection costs no turns beyond what the core resurrection new day does.
 - On a malfunction, the page blocks `village.php` and adds no Shades link, so the dead player has no nav out. Players can get stuck there.
-- `op=res` does not re-check that the player is dead or owns a Talisman. It relies on nav flow.
+- `op=res` never checks that the player is dead or owns a Talisman; it trusts that only the right links are offered.

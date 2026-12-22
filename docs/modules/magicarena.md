@@ -8,7 +8,7 @@
 An add-on to the Arena module that adds a second, potion-based player-vs-player arena. Players mix potions from Witches Garden ingredients, level up their potion skill, trade ingredients and potions in a clan shop, and challenge online players to turn-based magic duels with a win ranking in the Hall of Fame.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the potion arena out.
 
 ## What it does
 - **Forest event** (chance 100, no limit): the player finds half of a potion recipe note, one of 28 fragments (two per potion). Nothing else happens.
