@@ -694,7 +694,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ❌ | [EGW Stamina System](modules/stamina.md) (`stamina`) | EarthGoneWrong's stamina system, meant to replace forest turns with a stamina pool that fights use up, plus daily fullness and intoxication counters for food and drink modules. Marked beta, and several parts do not work as written. **Not planned:** An unfinished (beta) system to replace forest turns: it needs the `afterlife` and autolevel modules, which are not in this repo, its forest check does not stop the fight, and every battle gets a drunkenness debuff until an admin sets a value. |
+| ❌ | 🟢 | ❌ | [EGW Stamina System](modules/stamina.md) (`stamina`) | EarthGoneWrong's stamina system, meant to replace forest turns with a stamina pool that fights use up, plus daily fullness and intoxication counters for food and drink modules. Marked beta, and several parts do not work as written. **Not planned:** An unfinished (beta) system to replace forest turns. Its forest check does not stop the fight, and every battle gets a drunkenness debuff until an admin sets a value. Its resurrection penalty and level-up bonus also stay idle without EGW's `afterlife` module and an add-on that fires an `autolevel` hook, neither of which is in this repo. |
 
 ## Eliwoods Module
 
