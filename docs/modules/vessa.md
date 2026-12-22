@@ -7,6 +7,9 @@
 ## Summary
 A village gem exchange where players buy gems for gold and sell gems back, with daily limits, a level range and a shared stock of gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Nav **Vessa's Gem Shop** under the market heading in every village.
 - Only players from level `enterlevel` (8) to `maxlevel` (14) can trade; lower levels are told to come back later, higher levels see `maxmessage`.

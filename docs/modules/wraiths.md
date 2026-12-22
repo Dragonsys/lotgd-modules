@@ -7,6 +7,9 @@
 ## Summary
 A risqué-humour village shop, "Wraiths House of Spanking": players pay gold once per day to spank (male characters) or be spanked by (female characters) one of five NPCs, for a small random bonus of forest fights, hitpoints or charm. Consider whether the theme suits your server.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Wrongful Wraiths" link in the market section of the village set by `wraithloc`.
 - Entering shows the shop text; if the player has at least `spankcost` gold (default 100) and has not reached `spanksperday` visits (default 1) they can pay.

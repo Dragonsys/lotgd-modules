@@ -7,6 +7,9 @@
 ## Summary
 The dead-player version of the Fighting Zone: role-play fight chat rooms in the Shades. It also lets dead clan members visit their clan hall.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Shades: "Battlefield → Undead Fighting Zone" link. Players with a clan rank also get "Places → Visit Clanhall" (`clan.php`).
 - Main undead zone (commentary section `fightingzone_shades`) plus seven grounds: Fresh Meat, Vengeance, Fire Forest, Nature Calls, Volcano, Rain, Spooky (sections `fight_shades-1` to `-7`), each with a short description and a 20-line commentary area.

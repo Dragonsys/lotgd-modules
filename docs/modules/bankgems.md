@@ -7,6 +7,9 @@
 ## Summary
 Adds gem deposits and withdrawals to the bank, daily gem interest, and a flat extra gold interest. The default gem interest is extremely generous (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Bank**: "Gems > Withdraw Gems / Deposit Gems" navs, and a line showing gems in the bank.
   - Deposit or withdraw any number of gems (0 or blank = all). Amounts are cast to positive integers and checked against what the player has.

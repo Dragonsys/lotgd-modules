@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Grab checked as PDF" button to the mailbox (and the mail archive) that downloads the checked messages as a PDF file.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Inbox and mail archive forms get a "Grab checked as PDF" button.
 - When pressed, the checked message ids (`msg[]`) are loaded with sender and recipient names. A PDF with one page per message (From/To/Date heading, plain-text body) is sent as the download `Shinobimails.pdf`, and the script stops.

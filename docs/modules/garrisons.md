@@ -7,6 +7,9 @@
 ## Summary
 A village gym where players can take one lesson a day each from two trainers for permanent attack, defence or max hitpoint gains, and get a daily massage for a random bonus. With default settings the lessons are free and unlimited, which is a steady stat boost every day. The lobby uses bare constants that crash on PHP 8.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Garrison's Training Center** to the fight nav section of the village `gtcloc`, for players with between `min_dk` and `max_dk` dragon kills (0 = no upper limit).
 - **Court** (once per day): costs `c_cost` gold or gems, or nothing (`c_curr`, default Neither). Costs `c_turns` turns (default 0). Lesson gives +1 attack, +1 defence or +1 max HP (player's choice). Total lessons per DK capped by `c_lessons` (0 = unlimited). If a paid lesson is chosen without enough money, Court knocks the player down to 1 HP.

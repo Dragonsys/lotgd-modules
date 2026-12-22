@@ -7,6 +7,9 @@
 ## Summary
 A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. Rewards gold, gems and optionally a title. Works alone or as an extra quiz inside Quiz Loader's Quiz HQ.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Access**: without quizload, a nav in the market section of `quizgame1loc`; with quizload, a link on the Quiz HQ page. Hidden once the player has won.
 - One riddle attempt per day. Riddles 1–7 each have 10 answers; the correct answer gives a letter position (`letterN`) to remember. When all seven are solved, riddle 8 lists the seven answers and letters and asks for the anagram (hard-coded answer "Durnick").

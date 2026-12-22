@@ -7,6 +7,9 @@
 ## Summary
 A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Inn nav "Play Six's Super Six". Buying a card costs `cost` gold (100).
 - Six target numbers and six scratched numbers are rolled (1–6 each); each position has a 1 in 6 chance to match.

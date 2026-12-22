@@ -7,6 +7,9 @@
 ## Summary
 A village tavern that sells extra forest turns for gold, with a daily limit. It can optionally move between villages, and can sometimes give bonus turns at the cost of hit points.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds a nav (named by `name`, default "Turn Tavern") under the village's tavern heading. Where it appears:
   - `move` off: only in the village set in `mloc`.

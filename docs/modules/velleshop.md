@@ -7,6 +7,9 @@
 ## Summary
 A village flower shop. Each flower gives a random effect (buffs, charm, experience, gems or a bad buff). Flowers can also be bought as gifts that another player collects later and gets the random effect.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Nav **Velle's Flower Shop** under the market heading in the village set in `shoploc`, for players with at least `mindk` dragon kills.
 - Players may buy up to `stemsallowed` flowers per day (default 3). Every flower costs level x `mult` gold (default 20 per level). Seven flowers are offered (Rose, Lily, Amaryllis, Sweet Pea, Bird of Paradise, Iris, Black Nasturtium); they differ only in text.

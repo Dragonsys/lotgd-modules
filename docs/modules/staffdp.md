@@ -7,6 +7,9 @@
 ## Summary
 A megauser tool that gives the same number of donation points to every staff member at once and sends each of them a system mail about it.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Donation Points for Staff** under Mechanics in the grotto, visible to megausers only.
 - The page lists staff (name and position): accounts with any superuser flag, without the "never expire" and "give grotto" flags, and with a `desc` pref from the `stafflist` module.

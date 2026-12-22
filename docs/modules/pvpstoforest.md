@@ -7,6 +7,9 @@
 ## Summary
 A forest event where a hobbit woman trades the player's remaining PvP fights for extra forest fights.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Forest event, weight 100.
 - Offers three deals: 1 PvP for `onepvp` forest fights (default 1), 2 PvPs for `twopvps` (default 3), 3 PvPs for `threepvps` (default 5), or "Forget it".

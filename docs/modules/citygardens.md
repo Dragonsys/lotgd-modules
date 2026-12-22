@@ -7,6 +7,9 @@
 ## Summary
 Adds one extra chat area to the gardens in each race city and the capital. German-language texts; purely a roleplay/commentary module.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the gardens (`gardens.php`) a nav under "Herumlaufen" (walk around) appears, depending on the city the player is in:
   - Dwarf city: **Zwerggarten** (dwarf garden).

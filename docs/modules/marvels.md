@@ -7,6 +7,9 @@
 ## Summary
 A village shop where an old merchant sells five items for gems, each giving a small random boost (attack, defence, turns, hitpoints or charm). Limited to a number of purchases per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Far East Marvels" appears in the village market nav section, only in the `marvelsloc` city and only for players with at least `mindk` dragon kills.
 - On entering, if the player has already bought `marvelsperday` items today (default 1) they are told to come back tomorrow. Otherwise five items are offered (all default 10 gems):

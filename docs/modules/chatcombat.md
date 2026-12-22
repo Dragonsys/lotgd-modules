@@ -7,6 +7,9 @@
 ## Summary
 Three role-play chat rooms for "typed" combat. No game mechanics, only commentary areas.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Village nav "Chat Combat" (gate section) in every village.
 - Three arenas, each with a short description and its own commentary area (20 lines, "yells"):

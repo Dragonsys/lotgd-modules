@@ -6,6 +6,9 @@
 ## Summary
 Hunter's Lodge (donation points) item: spend points for one extra forest fight per game day for a set number of days. Players can stack several purchases.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Lodge:** adds "Forest Fights (N points)". The buy page lists current purchases and days left, then offers to buy if the player has at least `points` unspent donation points and fewer than `maxactive` active purchases.
 - **Buying** records a purchase dated today with `length` days left. Fights start the next game day.

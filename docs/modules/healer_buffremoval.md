@@ -7,6 +7,9 @@
 ## Summary
 Lets the healer's hut remove listed harmful buffs (poisons and similar) for gold. The admin lists which buff names count as "bad".
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - At the bottom of the healer page, for each listed buff the player currently has, the healer offers to cure it.
 - Cost: `price` × player level gold per buff (default 100 per level). If the player cannot afford it the nav is shown greyed out.

@@ -7,6 +7,9 @@
 ## Summary
 A village shop where players buy and sell permanent stat points (attack, defense, hit points, forest fights, charm) for gold, with daily limits and a shared stock. It is very generous by default and has exploitable input handling; review before enabling.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Derek's Stat Shop" link in the village market section.
 - Only players from level `enterlevel` (5) to `maxlevel` (14) can trade; below that Derek sends them away, above it `maxmessage` is shown. The buy/sell links are shown at every level but do nothing outside the range.

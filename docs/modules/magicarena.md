@@ -7,6 +7,9 @@
 ## Summary
 An add-on to the Arena module that adds a second, potion-based player-vs-player arena. Players mix potions from Witches Garden ingredients, level up their potion skill, trade ingredients and potions in a clan shop, and challenge online players to turn-based magic duels with a win ranking in the Hall of Fame.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Forest event** (chance 100, no limit): the player finds half of a potion recipe note, one of 28 fragments (two per potion). Nothing else happens.
 - **Mixing** (nav "Potions" on the clan forge page, op `mixp`): with at least 5 ingredients and fewer than 20 potions in total, the player picks 5 ingredients in order from monkhood, basilisk venom, hemlock, mandrake and obsidian dragon scale. A correct sequence creates one of 14 potions (Vires, Valde Vires, Tutaminis, Navitas, Confuto Navitas, Navi, Diligo, Abominor, Fragilitas, Parum Nex, Propinquus ut Nex, Levo ut Sublimitas, Umbra, Flamma of Abyssus). A wrong sequence still uses up the chosen ingredients. Every 20 potions of a kind made raises that potion's level by 1, up to 20; potion strength scales with level.

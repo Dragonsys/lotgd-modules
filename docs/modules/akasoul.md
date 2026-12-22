@@ -7,6 +7,9 @@
 ## Summary
 A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Random village event. Weight is `max(1, dragonkills * 5)`, so it becomes more common the more dragon kills the player has (5 at 1 DK, 100 at 20 DK, and so on with no cap).
 - If the player has joined the Slayer Guild (`slayerguild` pref `apply`) and has room (`holding + souls <= slayerguild maxhold`), they gain 1 to `maxsouls` souls (default up to 5), added to the guild's `holding` pref.

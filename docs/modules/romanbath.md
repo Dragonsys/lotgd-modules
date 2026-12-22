@@ -7,6 +7,9 @@
 ## Summary
 An exclusive chat room for the top dragon killers (and players an admin grants access to), linked from the gardens or the inn.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Once per system new day the top `howmany` players by dragon kills (default 10; unlocked, non-superuser, at least 1 DK) are stored as the allowed list.
 - Allowed players and those with `bathoverride` see "Roman Bath" in the gardens (all villages, or only `bathloc` if `allvil` is off) or, if `village` is off, in the inn.

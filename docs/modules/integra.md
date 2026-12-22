@@ -7,6 +7,9 @@
 ## Summary
 A village shop where players pay gems to rename their current weapon or armour. The name does not carry over when the item is replaced (by design).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Village nav** "Integra's Tailoring" (market section) in `integraloc` for players with at least `mindk` dragon kills.
 - With at least `cost` gems the player can choose "Tailor: <weapon>" or "Tailor: <armor>". While Integra works, his fox cubs do one of (1/3 each): steal level × dragon kills gold, scratch for level HP, or give a "Fox Fluffballs" buff (defense ×1.05 for 10 rounds, +5 rounds if already active).

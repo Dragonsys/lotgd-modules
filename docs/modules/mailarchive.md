@@ -7,6 +7,9 @@
 ## Summary
 Gives each player a personal mail archive with seven nameable categories. Archived messages are moved into a separate table, so they are safe from normal mail expiry.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Mailbox**: a "Move Checked To Archive" button moves checked messages from the inbox into the archive, up to `archivesize` messages in total (default 200). They are copied into `mailarchive` with category 1 and deleted from the inbox.
 - **"Mail Archive" tab** (popup, `runmodule.php?module=mailarchive`): lists archived messages grouped by category. The player can:

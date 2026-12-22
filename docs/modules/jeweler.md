@@ -6,6 +6,9 @@
 ## Summary
 "Oliver's Jewelry", a village shop selling five pieces of jewelry for gems, with sell-back at a reduced price. Jewelry is cosmetic (shown in the bio) but is used by `jewelmonster`.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 "Oliver's Jewelry" appears in the market section of the configured village. The player can examine and buy any piece they don't own (one of each), or sell back owned pieces for `sellpercent`% (50%) of the price, rounded.
 

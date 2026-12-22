@@ -7,6 +7,9 @@
 ## Summary
 A village bakery ("Gizmo's Goodies") with a shop cat. Players can pet the cat for a tiny defence buff and buy up to three baked goods a day, each giving a random good or bad effect (hitpoints, gold, gems, turns, buffs).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Gizmo's Goodies** to the market nav in the village `shoploc` (subject to the DK limits below).
 - **Pet Gizmo** (`petsallowed` per day, default 1; 0 = unlimited): 5-round buff, defence x1.05.

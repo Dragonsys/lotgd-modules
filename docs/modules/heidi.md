@@ -6,6 +6,9 @@
 ## Summary
 "Heidi's Place", a village hut where players can trade PvP fights for forest fights, donate gold for a small buff, and (optionally) pay gems to re-choose their dragon point allocation. Also randomly gives players an "anonymous" gold gift at new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Access:** "Heidi's Place" appears in the market section of the configured village for players with at least 1 DK or level 10+, if any feature is enabled.
 - **Blue candle** (if `changeallowed` > 0): lose 1 PvP fight, gain ceil(newday turns × `turnmult`/100) + `turnadd` forest fights (newday turns = base turns setting + spirits + "ff" DK points; defaults 10% + 3). Limited to `changeallowed` per day (default 1); each further burn uses 75% of the previous base.

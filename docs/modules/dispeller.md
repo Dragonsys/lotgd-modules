@@ -7,6 +7,9 @@
 ## Summary
 A village shop where Retsac the Dispeller removes any active buff from the player (good or bad) for gold or a gem, and gives a rough verdict on how helpful or harmful each buff is.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Retsac the Dispeller" appears in the tavern section of the village in the city set by `city`. In other villages there is a 1 in 20 chance per village view of a sign advertising him.
 - The shop lists each active buff as a nav, with a price and a judgement ("amazing", "pretty good", "beneficial", "nothing special", "harmful", "rather nasty", "terrible"). The judgement is computed from the buff's fields (attack/defense/damage modifiers, regen, damage shield, lifetap, invulnerability, minions, temp stats) and remaining rounds. Race, specialty and mount buffs get special remarks instead.

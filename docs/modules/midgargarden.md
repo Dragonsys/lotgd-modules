@@ -7,6 +7,9 @@
 ## Summary
 A small decorative village location with a commentary area for players to chat, plus a stone plaque honouring the village chief. Mostly flavour.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Garden of Honor" to the fight nav section of the village set in `midgargardenloc`.
 - Pages: an entrance, the garden, the "white rock" (a fixed inscription that ends with the placeholder text "Enter name of village chief"), and the benches, which show a 30-line commentary section `midgargarden`.

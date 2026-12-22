@@ -7,6 +7,9 @@
 ## Summary
 German-language popup showing the players with the highest open bounties, linked from the character stats sidebar.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Kopfgeldliste: Anzeigen" to the Vital Info section of the stats bar; it opens a popup window.
 - The popup lists up to `max` players with open bounties (status 0), sorted by total bounty. Columns: name, bounty, level, DKs, sex, location, alive/dead, online/offline. A button refreshes the list.

@@ -7,6 +7,9 @@
 ## Summary
 Replaces the core weapon and armor shops with a blacksmith who gives each player one personally named weapon and armor that improve through kills and gems, in five tiers. Equipment persists across dragon kills.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Blocks** the core `weapons.php` and `armor.php` navs in every village.
 - **Village nav** (market section): the shop name (default "Blacksmith's Shoppe") in `bsloc`.
