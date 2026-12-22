@@ -3,10 +3,10 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (344)
+- ✅ **Converted** (342)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (726)
+- ➖ **Not Started** (728)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (699)
 
@@ -52,7 +52,7 @@ The Port effort column estimates how much work it would take to make each non-bu
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
 
-Some modules with other grades are also marked ❌ Not Planned: unfinished stubs, modules that only work with another module that is not planned, and a few that are not worth converting. Their Summary gives the reason after **Not planned:**, and their page's "Resurrection compatibility" section says the same. Modules whose Summary says **Needs game core changes:** stay ➖ Not Started until the game itself supports what they need. A few ➖ Not Started modules carry a **Not started:** note instead: they would need a complete rewrite, or a rewrite to work with the bundled Villages module, and that is not planned yet.
+Some modules with other grades are also marked ❌ Not Planned: unfinished stubs, modules that only work with another module that is not planned, and a few that are not worth converting. Their Summary gives the reason after **Not planned:**, and their page's "Resurrection compatibility" section says the same. Modules whose Summary says **Needs game core changes:** stay ➖ Not Started until the game itself supports what they need. A few ➖ Not Started modules carry a **Not started:** note instead: they would need a complete rewrite, a rewrite to work with the bundled Villages module, or a rewrite on the game's shared race helper (the two race modules, whose earlier conversions were removed, are waiting on that), and that is not planned yet.
 
 
 ## About
@@ -1954,14 +1954,14 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | ⚪ | ❌ | [Race - Demonic Angel](modules/racedemonangel.md) (`racedemonangel`) | A donator-only race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Deryni](modules/racederyni.md) (`racederyni`) | A Human-style race (one extra forest fight a day) with its own forest village, Cor Culdi, whose stables are rebranded as "Pandora's Ranch". **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Donator only Dragon Rider](modules/racedragonr.md) (`racedragonr`) | A donator race bought in the Hunter's Lodge. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ✅ | [Race - Drachen](modules/racedrachen.md) (`racedrachen`) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. |
+| ❌ | 🟡 | ➖ | [Race - Drachen](modules/racedrachen.md) (`racedrachen`) | A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module. **Not started:** to be rewritten on Resurrection Enhanced's shared race helper ([#221](https://github.com/Dragonsys/lotgd-resurrection-enhanced/issues/221)); the earlier conversion was removed. |
 | ❌ | ⚪ | ❌ | [Race - Draconis (city)](modules/racedraconis.md) (`racedraconis`) | A half-dragon race whose power grows the more evil the player's alignment is, with its own village, Cecrops. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Draconus](modules/racedraconus.md) (`racedraconus`) | A late-game, female-only dragon-folk race living in the Human village, adapted from a Succubus race. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Dragon Rider](modules/racedrider.md) (`racedrider`) | The original, free version of the Dragon Rider race (living in the Elf village). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Dragoon](modules/racedragoon.md) (`racedragoon`) | A donator race bought in the Hunter's Lodge and usable after enough dragon kills. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drakling](modules/racedrakling.md) (`racedrakling`) | A "dragon-blooded" race built on the same configurable race-pack template as `racecyclops`: every bonus is a setting and the race levels up through forest and PvP wins. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Race - Drow](modules/racedrow.md) (`racedrow`) | A dark-elf race that lives in the Elf village and gets extra hitpoints each day based on its favor with Ramius. **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
-| ❌ | 🟡 | ✅ | [Race - Dunkelelf](modules/racedunkelelf.md) (`racedunkelelf`) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. |
+| ❌ | 🟡 | ➖ | [Race - Dunkelelf](modules/racedunkelelf.md) (`racedunkelelf`) | Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German. **Not started:** to be rewritten on Resurrection Enhanced's shared race helper ([#221](https://github.com/Dragonsys/lotgd-resurrection-enhanced/issues/221)); the earlier conversion was removed. |
 | ✅ | — | 📦 | [Race - Dwarf](modules/racedwarf.md) (`racedwarf`) | The core Dwarf player race. |
 | ❌ | ⚪ | ❌ | [Race - Elemental](modules/raceelemental.md) (`raceelemental`) | A race with its own village, Elemenia, that gets one of four random elemental buffs each day (flame shield, healing, stone skin or wind blades). **Incompatible:** Adds a new playable race; a player who picks it cannot get a new day. |
 | ✅ | — | 📦 | [Race - Elf](modules/raceelf.md) (`raceelf`) | The core Elf player race. |

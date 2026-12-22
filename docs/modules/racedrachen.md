@@ -7,6 +7,9 @@
 ## Summary
 A German-language playable race "Drachen" (dragons) with its own hidden village, Drachenberg. Drachen get a strong permanent attack and defence bonus that grows with level, but a 90% chance of dying in the mine. Although it came from the anpera 0.9.7 archive, it is a 1.x module.
 
+## Resurrection compatibility
+**Not started.** It is to be rewritten on Resurrection Enhanced's shared race helper (issue #221); the earlier conversion was removed.
+
 ## What it does
 - **Race choice:** "Im Dunklen Wald von Drachenberg …" (grew up in the dark forest of Drachenberg, the city of the dragons, and learned to despise and murder elves). No dragon-kill requirement.
 - **On choosing:** a German flavour text (despised by all, related to the Green Dragon, very strong but slow); with `cities` active, the home city is set to Drachenberg and new characters start there.
