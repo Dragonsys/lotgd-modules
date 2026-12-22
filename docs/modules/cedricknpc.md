@@ -7,6 +7,9 @@
 ## Summary
 Creates a fake player account, "Barkeep Cedrick", that always appears online and occasionally posts random chat lines (many of them insults aimed at the current player) in the village. Uses removed `mysql_*` functions, so it does not work on PHP 7 or later.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Install:** asks for a password, then inserts an account with login `cedricknpc` (level 15, attack/defence 1000, 1000 HP) and stores its id in `npcid`.
 - **Every village page view:**

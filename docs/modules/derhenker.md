@@ -7,6 +7,9 @@
 ## Summary
 A German forest special ("The Hangman in the Forest"): each game day a list of random players is drawn, and if a listed player meets the hangman in the forest they are hanged and die. Text is in German.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Forest special event with fixed weight 100.
 - Once per game day (`newday-runonce`) the module picks `opferzahl` (default 5) distinct random character names and stores them as a space-separated list.

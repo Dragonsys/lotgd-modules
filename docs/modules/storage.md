@@ -7,6 +7,9 @@
 ## Summary
 Adds a purchasable storage room to a player's house where they can swap a stored weapon/armor and stash trade goods from the trading module. Very buggy; review the notes before enabling.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+
 ## What it does
 - When the owner views their own house (`runmodule.php?module=house&lo=house&id=<own acctid>`), a "Buy Storage Room" nav appears (default 150,000 gold and 750 gems). After buying, a "Storage Room" nav appears instead.
 - **Store Weapon / Store Armor**: swaps the equipped weapon (or armor) with the one in storage, adjusting attack/defense. The storage starts with "Hands" (damage 1) and "t-shirt" (defense 1).

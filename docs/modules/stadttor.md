@@ -7,6 +7,9 @@
 ## Summary
 A German module that puts a guarded city gate and city wall between the village and the outside world (forest, travel). Players with a bounty on their head risk being caught, wounded, killed, jailed or forced to fight the gate commander. It also adds a "fields" camp with its own chat. All text is in German.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Arriving in a city** (all cities if `alle` is on, otherwise only `ort`): the first village view after coming from elsewhere shows an "outside the gate" page instead of the village, with most village navs blocked and two choices: **Das Stadttor** (gate) or **Die Stadtmauer** (wall). Once inside, the village nav gets gate/wall links, and the forest, PvP, travel (`cities`/`worldmapen`) and logout links are removed from the village.
 - **Forest / travel / world map:** the "back to village" links are replaced by gate and wall links.

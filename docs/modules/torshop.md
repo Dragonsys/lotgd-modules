@@ -7,6 +7,9 @@
 ## Summary
 A German-language potion shop at the town gate (`stadttor`) selling multi-day combat buffs and extra forest fights for gold.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one. It is an add-on for the Stadttor pack, which is not planned either.
+
 ## What it does
 - Adds **Torshop** under "Läden" (shops) at the town gate, plus a line in the gate description naming the trader (`name`, default Luzius).
 - Buff potions, each costing (dragon age + 10) × `cost` gold (default 500, so 5,000 gold at dragon age 0):

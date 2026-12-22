@@ -6,6 +6,9 @@
 ## Summary
 A village tattoo parlour where players spend gems on tattoos. Tattoos are cosmetic (shown in the bio) but are counted into `tatnumber`/`tatpower`, which other modules (e.g. `tatmonster`, `additionaltattoos`) use.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Petra's Tattoo Parlor" to the market section of the village nav in the configured village.
 - Tattoos on offer: heart, daisy, rose, skull, symbol, star, swan, snake, tiger, plus one admin-defined custom tattoo (default "hummingbird"), plus any added by other modules via `petraavail`. Each can be bought once.

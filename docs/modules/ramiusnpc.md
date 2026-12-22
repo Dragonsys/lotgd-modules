@@ -7,6 +7,9 @@
 ## Summary
 Creates a real player account for Ramius that always appears online in the Shades and occasionally posts taunting lines in the Shades commentary. Uses the removed `mysql_*` functions, so it does not run on PHP 7+.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Install:** the first install shows a form in the Superuser module manager asking for a password for the NPC account (login `ramiusnpc`). Submitting it inserts an account named "`$God of the Underworld Ramius" (level 15, attack/defence 1000, 1000 HP, race "God") and stores its id in `npcid`. If `whoshere` is active, the NPC's location is set to the Shades.
 - **Every Shades page view** (`footer-shades`):

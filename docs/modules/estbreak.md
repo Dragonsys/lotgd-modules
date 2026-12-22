@@ -7,6 +7,9 @@
 ## Summary
 Add-on for the `house` estate system that lets players break into estates: either PvP-attack players sleeping in their estates or steal gold/gems from estate treasure chests, usually after beating an Estate Guardian. Also adds an "Estate Sizes" Hall of Fame page.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+
 ## What it does
 - **Estate page** (`housenavs`, main view only): "Attack Residents" (if `attack`) and "Plunder Estates" (if `plunder`), while the player's daily plunder count is within `times`; otherwise "the Guardian is more wary today".
 - **Guardian** (if `guardian`): before either action you fight the "Guardian of the Estates" (your level + 5, attack × `atk`, defence × `def`, HP × `hp` of yours). Your mount is suspended during the fight. Losing costs 10% experience and all gold on hand (news entry, link to the Shades).

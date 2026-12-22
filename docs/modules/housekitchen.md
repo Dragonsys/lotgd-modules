@@ -7,6 +7,9 @@
 ## Summary
 Fills the House Rooms kitchen with meals that reduce hunger (Lonny Luberts' usechow module) at the cost of forest fights, and a jar of risky "Power Cookies".
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+
 ## What it does
 - **Fix a Snack:**
   - Sandwich – hunger −20, bladder +2, −1 forest fight.

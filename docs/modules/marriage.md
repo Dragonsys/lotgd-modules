@@ -7,6 +7,9 @@
 ## Summary
 The original CortalUX marriage system: players propose, marry, divorce and (optionally) flirt in a "Loveshack" before they may propose. Married couples get daily buffs and are listed in the gardens. It works, but it disables LotGD's forced-navigation protection and has several serious, easy-to-abuse holes (see Notes); do not run it on a public server without fixing them.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Chapel** (village nav, in every village or only `chapelloc`; replaced by a "Marriage Wing" link inside the Old Church when `oc` is on). Options:
   - **Propose** (only when flirting is off) – the player must first buy a ring for `cost` gold (default 1500; 0 = free). They search for an unmarried player by name and send a proposal by system mail.

@@ -8,7 +8,7 @@
 A player housing system: players build a house in a village, extend it, store gold and gems in a chest, give keys to friends, chat inside and log out ("sleep") there. It is the base module for the "house pack" add-ons (bathroom, bedroom vault, kitchen, lounge/keys, rooms, cellar) and Home Potions.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Would need a full rewrite: form values go straight into SQL in three places, it uses PHP functions removed in PHP 7 (`mysql_*`, `ereg_replace`), and it creates MyISAM tables.
+**Not planned for conversion.** Would need a full rewrite: form values go straight into SQL in three places, it uses PHP functions removed in PHP 7 (`mysql_*`, `ereg_replace`), and it creates MyISAM tables. The best ideas from it and its add-ons are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)).
 
 ## What it does
 - **Village nav** "<village> Estates" (gate nav section) opens the residential area of the current village.

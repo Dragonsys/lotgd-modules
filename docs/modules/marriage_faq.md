@@ -7,6 +7,9 @@
 ## Summary
 A small add-on that moves the marriage FAQ out of Oliver Brendel's "overhauled" marriage module into its own module, linked from the petition FAQ page. It has a serious file-inclusion hole (see Notes) and should not be enabled as shipped.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+
 ## What it does
 - Adds "Frequently Asked Questions on Marriage" to the FAQ table of contents (petition.php?op=faq).
 - The FAQ popup answers six fixed questions (what marriage is, where to marry, divorce, same-gender marriage, wedding rings and their price, where to see married couples), reading the `marriage` module's settings (`all`, `oc`, `chapelloc`, `flirttype`, `lall`, `loveloc`, `sg`, `gvica`, `cost`) and the Old Church location from `oldchurch`.

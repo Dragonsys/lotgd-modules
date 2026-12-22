@@ -7,6 +7,9 @@
 ## Summary
 The framework of the "house pack": adds Bedroom, Bathroom, Kitchen, Lounge, Cellar and Garden rooms to houses of the House System. The room contents come from the add-on modules (housebathroom, housebedroomvault, housekitchen, houseloungekeys, housecellar); this module provides the navigation, an empty-room fallback and a garden chat area.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+
 ## What it does
 - Inside a house (`runmodule.php?module=house...&id=N`) it adds a "Rooms" nav section with each room whose navs pref is on and whose build rank is reached, plus "Building Status" if any room has a build rank.
 - **Room pages:** each shows the room title and either the add-on's content (via `<room>contents` hooks) or "spartan and there's simply nothing here". 
