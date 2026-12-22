@@ -8,7 +8,7 @@
 A German-language village shop run by the elf Yueki that sells five combat buffs for gold and gems. A precedence bug means buyers are charged only 1 gold, and the shop only appears with the `villagekioto` module installed.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Needs the unconverted `villagekioto`.
+**Not planned for conversion.** A module it requires, `villagekioto`, can't be found anywhere: it isn't in this repo or any archive I have searched, so the shop can never be reached.
 
 ## What it does
 - **Village**: "Yueki's kleines Waffenlädchen" in the market section, shown only when the player's location equals the `villagename` setting of the `villagekioto` module.
