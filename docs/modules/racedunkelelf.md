@@ -7,6 +7,9 @@
 ## Summary
 Adds the playable race "Dunkelelf" (dark elf) with its own home village, Ositia by default. Dark elves get a small permanent attack and defence bonus that grows with level. Player-facing text is mostly German.
 
+## Resurrection compatibility
+**Not started.** It is to be rewritten on Resurrection Enhanced's shared race helper (issue #221); the earlier conversion was removed.
+
 ## What it does
 - **Race choice** (new character / race reset): offers "Dunkelelf". The German blurb says the player grew up in the dark forest of the race's city and learned to despise and murder elves.
 - **On choosing**: a message about knowing the darkest techniques. With the `cities` module active, the player's home city is set to the race village, and brand-new characters start there and are recorded as that city's newest resident.
