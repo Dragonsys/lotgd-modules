@@ -7,6 +7,9 @@
 ## Summary
 A once-a-day spot in the gardens where a sober player can relax by a pond for a small random bonus. Drunk players fall asleep in the flowerbed and lose charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "The Lily Pond" nav in the gardens (Explore section).
 - **Sober (drunkenness < 60) and not yet visited today**: "Enjoy the Scenery" gives one random outcome (1 in 10 each, last 2 in 10):

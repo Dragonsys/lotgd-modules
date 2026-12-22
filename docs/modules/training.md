@@ -7,6 +7,9 @@
 ## Summary
 A "Training School" where players rent a room for the day and trade forest fights for experience, meant to help with the early levels (up to about level 4).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Village link (under the market section) named by `name` (default "Training School") for players with at least `traindk` dragon kills.
 - Renting a room costs `cost` gold (default 1000) and lasts until the next new day.

@@ -7,6 +7,9 @@
 ## Summary
 A "Battlegrounds" in the village where registered players challenge each other to turn-based, real-time duels that do not affect their real hitpoints or kill them. Wins and losses are tracked in a Hall of Fame. The Magical Arena side is supplied by the companion `magicarena` module.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Village**: "Battlegrounds" nav (gate section). While a player has a pending challenge, an "Arena Challenge" nav and a "You have been challenged" line appear.
 - **Battlegrounds** page: links to the PvP Arena (`name`) and the Magical Arena (`name2`); "viewing areas" are announced as coming soon.

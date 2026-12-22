@@ -7,6 +7,9 @@
 ## Summary
 Tools for roleplay moderators: they can post "system" narration lines into any commentary area under a blank NPC account, and add a custom description text to each village. Requires a core file edit and creates an extra account.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Install** creates an NPC account with login `blank_char`, empty name, race "TheVoice", and superuser flags `2097408`. On first install the admin is asked for its password in a form on the module install page; the account id is stored in setting `id`. Uninstall deletes that account.
 - **System comments**: for players with the `mod` pref, every commentary area shows an extra "Moderate:" input box with a live colour preview. Its text is posted as an emote (`:`) by the blank NPC, so it appears as unattributed narration. The module provides a global function `system_commentary($section, $comment)` that other modules can call too.

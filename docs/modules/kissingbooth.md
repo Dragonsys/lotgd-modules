@@ -6,6 +6,9 @@
 ## Summary
 A once-per-day booth (in a village or the gardens) where players pay a small level-based donation to kiss a named NPC for a random small bonus or mishap.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Appears as "The Kissing Booth" in the market section of the configured village, or in the gardens if `gardens` is on.
 - Each day the player gets a random kissee (opposite-sex NPC names such as the barkeep, bard, barmaid, MightyE, Heidi, Violet, etc.).

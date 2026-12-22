@@ -7,6 +7,9 @@
 ## Summary
 Replaces the page-reload commentary with a JavaScript (AJAX) chat that shows the current section's roleplay chat plus a global OOC chat, with inline edit and delete. Written for Legend of the Blue Dragon; it relies on core functions, hooks and an API endpoint that stock 1.1.x does not have, and the client-side JavaScript is not included.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Wherever a commentary area is shown (except `moderate.php`), the core commentary is hidden in a `div` and replaced by a "Loading the commentary" box plus its own post form (`previewfield` textarea, "Add" button). The player's current section is stored in the `section` pref.
 - Through the Blue Dragon `api` hook it exposes these calls: `getChatSection`, `setChatSection`, `postMessage`, `editMessage`, `removeMessage`, `getLastMessage`, `getChatMessages`, `getAllChatData`.

@@ -7,6 +7,9 @@
 ## Summary
 A village temple that heals for gold and gives a random blessing for gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "The Sanctuary" appears in the tavern section of `sanctuaryloc`.
 - **Heal:** full heal for `healingcost` x level gold, or (if 0) the healer's hut formula (log(level) x missing HP + log(level) x 10; 2 gold at level 1).

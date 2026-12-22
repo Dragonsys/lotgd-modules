@@ -7,6 +7,9 @@
 ## Summary
 Forest/travel event in which the player finds a coupon worth Lodge (donation) points. Forest twin of Find Lodge Coupons.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Random event in the forest (weight 100) and while travelling (weight 20).
 - 80% chance: the player gets between `minlpoints` and `maxlpoints` donation points (default 10–50). Logged in the debug log.

@@ -7,6 +7,9 @@
 ## Summary
 A set of role-play chat rooms where players describe their fights in text ("zone fighting"). One main zone plus themed arenas, with extra arenas unlocked by dragon kills. Naruto-themed descriptions.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Fighting Zone" link in the village's fight nav section (hook priority 50), reachable from every village.
 - Each zone shows a short rules reminder (fight with words only, no rude language), a scene description, and a commentary area ("Shout out your actions", 20 lines).

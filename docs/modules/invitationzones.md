@@ -7,6 +7,9 @@
 ## Summary
 Private role-play duel arenas for the Shinobi Legends `fightingzone` module: a player pays gold to book a commentary-based arena against a chosen opponent, with optional spectators, a terrain description and dice rolls.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Invite for Battle" and "Browse fights" to the fighting zone page.
 - **Invite:** fee is `goldcost` × player's dragon kills (default 150 per DK). Search an opponent by name, then choose a fight name, length (1 to `timeout_days`-1 days), start delay (now or 1–48 days), terrain (Desert, Wetlands, Lightning Plains, Fire Valley, Green Lands, Plains, Icelands, Death Valley) and whether spectators may watch and post. Paying stores the booking and sends the opponent a system mail.

@@ -7,6 +7,9 @@
 ## Summary
 An add-on for the Streets Plus module that turns its fifth street into a private chat area for veteran players (many dragon kills) or players an admin lets in.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - When a player visits Streets Plus's fifth street (named by streetsplus's `f5name` setting):
   - if they are not banned and have at least `adks` dragon kills (default 31) or the `allowed` pref, they see a welcome text, any content added through the `arcadia` hook, and a commentary area (`arcadia`, 25 lines);

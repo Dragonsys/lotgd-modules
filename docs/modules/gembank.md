@@ -7,6 +7,9 @@
 ## Summary
 Tiny display add-on for Spider's bank module: shows the number of gems the player has stored in the bank next to their gems in the character stats.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - While the player is alive, the "Gems" line under Personal Info becomes e.g. `5 (12)`, where the number in brackets is the `gemsinbank` pref of the `bankmod` module. Nothing is added when no gems are banked.
 

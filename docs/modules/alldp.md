@@ -7,6 +7,9 @@
 ## Summary
 A megauser tool that gives every regular player the same number of donation points in one go and sends each of them a system mail about it.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Grotto:** megausers see "Donation Points for Everybody" under "Mechanics". The run page also checks the megauser flag itself.
 - **Main page:** lists the recipients (name and account id) and a form with Subject, Body and "How many points" (prefilled 200). The page header reads "Give out DP to staff", but the recipient list is everyone with no superuser flags, or with only the "never expire" and/or "give Grotto" flags, i.e. ordinary players, not staff.

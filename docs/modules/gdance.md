@@ -7,6 +7,9 @@
 ## Summary
 A village shop where the player can learn one dance per day for a small buff, extra hitpoints or charm. A price is calculated and checked but never actually charged, so the dances are free.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Aura's Gypsy Dance Hut** to the market nav of the village `gdanceloc`.
 - Price shown/checked: player level x (DKs + 1) + 250 gold. If the player has at least that much gold and has not danced today, four dances are offered:

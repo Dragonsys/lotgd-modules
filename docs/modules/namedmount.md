@@ -6,6 +6,9 @@
 ## Summary
 A Hunter's Lodge item that lets donators give their mount a personal name, shown as "Name the Mountname".
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 Adds "Name Your Mount (N points)" to the Lodge. The first naming costs `initialpoints` (default 300), later renames `extrapoints` (default 50). The player types a name (max 25 characters, comment colour codes allowed, trailing backticks removed), previews it and confirms. Points are deducted and the name is saved. Players without a mount are told they need one.
 

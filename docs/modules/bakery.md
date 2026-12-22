@@ -7,6 +7,9 @@
 ## Summary
 A village bakery selling one pastry per day with random, mostly positive effects, plus an expensive "special cake" with a file baked in that can be eaten for a strong buff or smuggled to a jailed player (jail module).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Village** (only in `bakeryloc`, follows village renames): "Hara's Bakery" under the market nav.
 - **Pastries** (one per day; paying is refused and the visit used up if the player lacks the gold). Each rolls 1–4 (Day Old 1–5):

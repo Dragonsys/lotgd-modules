@@ -7,6 +7,9 @@
 ## Summary
 A village event from Kalazaar's arena package: an old hermit gives a random hint about the potion-brewing ingredients and recipes used by the arena/witch garden modules.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Village event (chance 100). The player sees a cave on a mountainside and can **Climb up to the cave** or **Ignore it**.
 - The wise man offers three topics, each giving one of four random answers (roll 1–4):

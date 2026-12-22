@@ -8,6 +8,8 @@
 A German-language module meant to add race-only roleplay gardens (Elves, Humans, Dwarves, Trolls, Dark Elves) to the Gardens, each with its own description and commentary. As shipped it does not work: install always fails and the garden links point to non-existent modules.
 
 ## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 **Works on Resurrection v1.1.0, with one part lost.** The Dark Elf garden is for a race that cannot exist; the four bundled-race gardens work. Details: Dark Elf is not a bundled race (lib/newday_daily.php:96-97), so that one garden is unreachable; Elf/Human/Dwarf/Troll gardens are fine. (Core file paths are in the Resurrection v1.1.0 source.)
 
 ## What it does (as intended)

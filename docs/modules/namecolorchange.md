@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge perk that lets donators recolor their character name (same letters, new color codes) once they reach a donation threshold, and again every additional block of points. It does not spend points.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Custom Name Colors" appears in the Lodge when total donation points >= `ninitialpoints` + (changes bought so far x `nextrapoints`).
 - The player types the name with color codes (max 25 characters in the form). The preview rejects it unless, with colors stripped, it equals the current base name. On confirm the name is set via `change_player_name()` (title kept) and the purchase counter goes up.

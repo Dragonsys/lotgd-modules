@@ -7,6 +7,9 @@
 ## Summary
 A village shop selling magic apples for a small, level-based gold price. Every apple gives a random bonus, so it is a cheap daily buff source; check the balance before enabling.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Village market nav **Sichae's Apple Shop** in `shoploc`, for players with at least `mindk` dragon kills.
 - **Peruse the Selection** offers six apple colours (green, red, blue, brown, white, black). Each costs level x `mult` gold (default 20 x level). The colour only changes the flavour text; the effect is the same random roll for all:

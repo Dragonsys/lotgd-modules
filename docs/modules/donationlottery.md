@@ -7,6 +7,9 @@
 ## Summary
 A version of the core village lottery that is bought with gold but pays out donation points. Players pick four digits; if their digits match the daily draw (in any order) they share the jackpot.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Inn**: "<barkeep>'s Donation Lottery" nav. The page shows today's numbers, the current jackpot, last winners and the player's ticket.
 - **Buying**: one ticket per draw for `ticketcost` gold (default 100). The player picks four digits 0–9; they are stored sorted, so order does not matter.

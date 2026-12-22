@@ -7,6 +7,9 @@
 ## Summary
 An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. Content is suggestive (no explicit text); consider your audience before enabling.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Village nav (tavern section) in `brothloc`, for players with at least `mindk` dragon kills. Shop name is `shoppe`, owner `owner`.
 - Entry requires `gemcost` gems (default 2) and fewer than `times` visits today (default 2). The player picks one of four female and/or four male staff (all eight if `allow` is on, otherwise only the opposite sex).

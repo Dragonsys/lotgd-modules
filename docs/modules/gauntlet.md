@@ -6,6 +6,9 @@
 ## Summary
 A village building where players pay gold and take random losses in charm, turns and health in exchange for a small permanent maximum hitpoint increase. A simple "trade resources for max HP" sink.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "The Gauntlet" to the fight section of the village nav in the configured village.
 - The keeper only lets you in if you have at least the gold cost (default 250), at least the *maximum* charm cost in charm, at least the *maximum* turn cost in turns, and you are under the daily and per-dragonkill visit limits. Otherwise you are told to go away.

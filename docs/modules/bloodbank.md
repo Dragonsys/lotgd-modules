@@ -6,6 +6,9 @@
 ## Summary
 A vampire-themed copy of the core bank for a second village (written for Esoterra). Players can withdraw, borrow, optionally deposit and transfer, and give blood once a day for a small defence buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "The Blood Bank" under the market nav in the village set by `bankloc` (default the capital).
 - Uses the player's normal bank balance (`goldinbank`), so it is another branch of the same account, not a separate bank.

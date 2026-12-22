@@ -7,6 +7,9 @@
 ## Summary
 A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. It also acts as a hub for add-on quizzes (Quiz Game 1, Quiz Game 2). On PHP 8 its hook code crashes (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "Quiz HQ" in the market nav of `quizloadloc` (hidden while `quizhold` is on). First visit shows an intro by two staff characters (`introperson1`, `introperson2`) and the rules.
 - The main quiz is listed while the player has not solved it, the winner limit (`limitwin`) and day limit (`limitlong`) have not been reached, and `quizhold` is off. Other quiz modules add their own links through the `quiznav-quizload` hook.

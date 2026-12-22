@@ -7,6 +7,9 @@
 ## Summary
 Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the forest, if Golinda's `paidtoday` pref is set, the core `healer.php` nav is blocked and **Visit Golinda** (`runmodule.php?module=golinda&op=healer`) is added under "Heal".
 - Players who have not paid see the normal healer link.

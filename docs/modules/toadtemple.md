@@ -7,6 +7,9 @@
 ## Summary
 A Naruto-themed temple in one village where players can buy a strong combat buff with gold or gems, trade forest fights for an even stronger "Sage Mode" buff, chat, and get a random fortune.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **The Temple of Toads** under Village Gates in the village set by `toadtemplelocation` (default the capital).
 - **Explore the Toad Temple** opens the main hall with a commentary area (section "Temple of Toads") and these options:

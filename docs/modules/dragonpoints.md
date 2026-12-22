@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge purchase that clears a player's spent dragon points so they can redistribute them, for donation points.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Lodge, players with at least `cost` (1000) available donation points see "Reset Dragon points". The Lodge points list describes it (marked "Limited time only" if `limited` is on; the setting does nothing else).
 - The reset is only allowed at level 15. It empties the player's dragon-point list, charges `cost`, counts the reset in `times`, and sets the last-hit time to zero so the next page is a new day where the points are spent again.

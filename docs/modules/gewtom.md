@@ -7,6 +7,9 @@
 ## Summary
 A forest event tied to the Dark Horse Tavern's dice game: players who have gambled may catch the old man with cheating gear and beat him to recover part of their dice losses, or wrongly accuse him and be shut out of his games for the day.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Loss tracking**: while the player plays `game_dice` (keep with a bet), their gold before and after is compared and losses are added to `losses`.
 - **Forest event** (chance 100):

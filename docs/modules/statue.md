@@ -6,6 +6,9 @@
 ## Summary
 Flavor module that honours the most recent dragon slayer with a statue in the capital and, optionally, a line on the login page.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the capital's village description: if no one has killed the dragon yet, shows a statue of "MightyE"; otherwise says a statue is being built for the newest hero, by name.
 - On the home/login page (if `showonindex`): "The most recent hero of the realm is: <name>".

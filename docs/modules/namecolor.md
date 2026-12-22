@@ -6,6 +6,9 @@
 ## Summary
 A Hunter's Lodge item that lets donators add colour codes (and optionally bold/italics) to their character name for donation points.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 Adds "Colorize Name (N points)" to the Lodge. The first change costs `initialpoints` (default 300), later ones `extrapoints` (default 25). The player enters their name with colour codes and previews it. The preview is rejected if:
 - the name without codes differs from the current name (case changes are allowed);

@@ -7,6 +7,9 @@
 ## Summary
 A German-language Lodge option meant to let players change their character name (and login) for donation points. As written it does not work: the confirmation step always rejects the input.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Namen ändern (N Punkte)" to the Lodge, N = `cost`.
 - Players with at least 1000 total donation points (hard-coded, not `cost`, and not points still available) get a form with a colored-name field (if `allowcolor`) and a plain-name field.

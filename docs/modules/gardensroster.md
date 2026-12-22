@@ -7,6 +7,9 @@
 ## Summary
 Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see...").
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Entering the gardens marks the player as in the gardens; visiting the village clears the mark.
 - The gardens page lists all players who are marked, logged in, and active within the login timeout. The viewer appears as "Yourself".

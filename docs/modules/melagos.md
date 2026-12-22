@@ -7,6 +7,9 @@
 ## Summary
 A village smith who, once per dragon kill, reforges the player's weapon (+1 attack) and/or armor (+1 defense) for a gem fee.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Melagos the Smith" to the market nav of `smithloc` for players with at least `mindk` dragon kills.
 - The player can reforge the weapon and the armor once each per dragon kill, each costing `gemcost` gems (default 3).

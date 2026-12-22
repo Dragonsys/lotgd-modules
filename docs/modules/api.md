@@ -7,6 +7,9 @@
 ## Summary
 A small JSON endpoint framework from Legend of the Blue Dragon: other modules register functions through an `api` hook and JavaScript can call them at `runmodule.php?module=api&mod=<module>&act=<action>`. On its own it does nothing useful; in this repo `jQueryCommentary` and `ngchat` register API functions.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Superuser Grotto: "Read the API" nav under Mechanics, which lists every registered module/action with its description.
 - Any other request: calls the function registered for `mod`/`act` and prints its return array as pretty-printed JSON, then exits. Unknown pairs return `{"status": false, "errorMessage": "No such module and action pairing exists!"}`.

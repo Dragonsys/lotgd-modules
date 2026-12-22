@@ -7,6 +7,9 @@
 ## Summary
 Lets players buy a "never expire" flag with Lodge (donation) points, and awards it automatically to big spenders and veteran dragon slayers. A flagged character is protected from deletion.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Buying:** in the Hunter's Lodge a "Use Points" nav "Character Never Expires (N points)" appears for players who do not have the flag (and do not already have the core `SU_NEVER_EXPIRE` superuser flag). Confirming costs `cost` points (default 2000) if the player has that many unspent points.
 - **Spending award:** whenever a player without the flag views the Lodge and their total points spent (`donationspent`) reaches `award` (default 20000), they get the flag and a thank-you system mail.

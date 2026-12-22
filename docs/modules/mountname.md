@@ -7,6 +7,9 @@
 ## Summary
 A Hunter's Lodge donation-point perk that lets players give their mount a personal name, shown in the stats bar and in bios (e.g. "Thunder the Pony").
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Lodge, players with a mount and enough unspent donation points see "Name your Mount (X Points)". The first naming costs `forecost` points, later renames `aftercost`.
 - The player types a name of up to `maxchars` characters (colour codes allowed and counted). On success the points are spent.
