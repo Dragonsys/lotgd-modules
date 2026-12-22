@@ -6,6 +6,9 @@
 ## Summary
 Seasonal travel to the Ghost Town: for a window each year (by default from 24 October for 14 days, i.e. around Halloween) players holding a ticket can ride a caravan from any village to the Ghost Town and back. Can optionally also open when moons are new.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Status (checked once per game day and whenever a moon cycle changes):**
   - `canvisit` is on from the `activate` date (mm-dd, default 10-24) for `days` days (default 14).

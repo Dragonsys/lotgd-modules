@@ -7,6 +7,9 @@
 ## Summary
 A Christmas reskin of the pumpkin-carving contest: players pay gold to make an ornament and may win gold prizes and a display spot in the village. The prize multipliers in the code are far higher than the header comment says, which turns it into a large gold source.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Village nav** "Ornament Contest" under the market heading, in every village (the location check is commented out).
 - Costs `cost` gold (default 30) per attempt, `perday` attempts per day (default 5).

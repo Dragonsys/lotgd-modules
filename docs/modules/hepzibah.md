@@ -6,6 +6,9 @@
 ## Summary
 A Halloween village event: a creepy old woman hands the player a free pizza voucher for the Marquee.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 In the configured village only, the event may fire. If `marquee` is installed and the player has no voucher yet, she gives one (sets `marquee`'s `voucher` pref to 1). Otherwise she just asks if you're enjoying your visit. No choices.
 

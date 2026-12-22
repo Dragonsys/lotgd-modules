@@ -6,6 +6,9 @@
 ## Summary
 On April 28 (JCP's birthday, configurable), rewrites game text into "l33t speak" with deliberate typos. Players can opt out.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 On the activation date, text is split into words and punctuation and:
 - Known words are swapped (their/there/they're shuffled, "kill" → "pwn"/"ownzor", "dragon" → "hax0r", "MightyE" → "Teh 1337 hax0r in da sky", "the" → "teh"/"da"/nothing, etc.); punctuation gets "OMG!!1!1", "LOL.", "?? ne1??" and similar.

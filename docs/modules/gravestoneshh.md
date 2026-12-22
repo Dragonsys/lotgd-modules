@@ -7,6 +7,9 @@
 ## Summary
 A flavour page that shows a random humorous epitaph. Linked from the Shades and from the Haunted House gardens.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "Read Gravestones" under Places in the Shades; the `hauntedhouse` module's spooky garden also links here.
 - Each visit shows one of 64 joke epitaphs at random ("I told you I was sick!" and the like). "Read another gravestone" picks a new one.

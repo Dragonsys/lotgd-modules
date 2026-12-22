@@ -6,6 +6,9 @@
 ## Summary
 A haunted-house village location for a holiday/Halloween town. Players explore rooms for a random small reward or scare.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 Adds "The Old House" to the tavern section of the village nav in the configured village. The player enters and picks a room (door/parlor, archway/kitchen, corridor, or upstairs to the chamber's bed or bureau, or the study's chest or desk). Every room uses the same random table (1–10):
 

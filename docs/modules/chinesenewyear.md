@@ -7,6 +7,9 @@
 ## Summary
 A seasonal forest event: the player finds a scale and is attacked by the Kirin, a legendary beast. Win for a red-packet reward. It is once per character and has no date check, so it runs all year until every player has had it.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Forest event, chance 100 until the player has had it (`hadevent`).
 - **Leave** at either of the first two steps ends it with no effect (and it can come back).

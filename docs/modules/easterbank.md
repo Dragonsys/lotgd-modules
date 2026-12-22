@@ -7,6 +7,9 @@
 ## Summary
 "Whitton's Egg Bank", a reskinned copy of the core bank (based on Shannon Brown's icebank) for the Easter Town village, where the core bank is blocked. It works on the same `goldinbank` balance as the normal bank.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "The Egg Bank" under the market nav in the village set by `bankloc`. If Easter Town is active, `bankloc` is forced to Easter Town's village name on every village visit.
 - Options (all operate on the player's normal bank balance):

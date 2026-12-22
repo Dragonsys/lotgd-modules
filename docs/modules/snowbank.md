@@ -6,6 +6,9 @@
 ## Summary
 A holiday-themed copy of the core bank, run by one of Santa's elves, placed in one village. It works on the same `goldinbank` balance as the real bank and adds a free daily "Give Gift" buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "The Snow Bank" to the market nav section of the village chosen in `bankloc`.
 - Shows the player's balance or debt. Available actions:

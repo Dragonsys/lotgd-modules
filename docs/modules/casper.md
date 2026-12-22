@@ -8,7 +8,7 @@
 A rock-paper-scissors game against a spirit, for dead players in the Shades. Purely for fun: nothing is won or lost.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The same rock-paper-scissors game is already converted as `casperhh`, which runs it in the Haunted House.
+**Not planned for conversion.** The same rock-paper-scissors game as `casperhh`, which runs it in the Haunted House, and I decided not to offer holiday modules on Resurrection Enhanced.
 
 ## What it does
 - Shades: "Spirit Game" nav under Places.

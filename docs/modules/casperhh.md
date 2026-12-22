@@ -7,6 +7,9 @@
 ## Summary
 A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Reached from the `hauntedhouse` module's "Speak To Casper" link (`op=playgame`).
 - The player picks Rock, Paper or Scissors (or reads the rules); Casper picks at random. Win, lose or draw is shown, and "Return to Casper" goes back to the haunted house room.

@@ -7,6 +7,9 @@
 ## Summary
 A long, multi-day forest quest chasing a leprechaun through fairy-tale scenes (an old witch, a basilisk, a friendly giant, a castle, Pegasus). Catching him gives a charm; players who also found a bracelet gain attack and defence from their charms at every dragon kill. It has several balance problems, including a repeatable free-experience loop.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Forest event** (weight 100, once per day; the `today` pref blocks it after it is seen). Progress is saved in the `section`/`runaway` prefs, so each day's encounter continues where the player left off. All quest pages run through `runmodule.php?module=rainbowquest`.
 - **Start:** chase the leprechaun or give up. Repeatedly giving up has escalating pranks: −2 charm ("Kick Me" sign), −2 forest fights (slingshot), −1 gem (tripwire), then green paint and a news item.

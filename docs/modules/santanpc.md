@@ -7,6 +7,9 @@
 ## Summary
 Creates a "Santa Clause" NPC account that always appears online in one village and randomly posts Christmas comments, gossip about players and news lines into the village chat.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Install:** asks the admin for a password, then creates an account `santanpc` (level 15, 1000 attack/defense/HP, "Jolly Ol'e Santa Clause") and stores its id in `npcid`. Uninstall deletes the account.
 - **On every village page:** keeps Santa's account marked as logged in and alive in `npcloc` (laston 5 minutes in the future), heals him and deletes his mail. With odds 20 in `howmuch`, when the viewer is in `npcloc`, Santa posts one of ~50 lines into the village commentary, e.g. the custom comments, remarks about the viewer, a random player's charm, job (jobs module) or naughty/nice (lonnycastle), or adds a news line.

@@ -6,6 +6,9 @@
 ## Summary
 A winter attraction (shown as "The Ice Palace") in a village: the player wanders through coloured ice rooms and gets a random small reward or scare. A scare ends visits for the day.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 "The Ice Castle" appears in the tavern section of the village nav in the configured village. The player picks a route through coloured rooms (Blue, Yellow→Amber/Violet, Green, Red, etc.); every route ends in the same random outcome, rolled 1–10:
 - 1 (10%): +1 gem.

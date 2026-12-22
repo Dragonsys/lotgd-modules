@@ -6,6 +6,9 @@
 ## Summary
 A scheduled event for the Gardens: during a set time window the barkeep runs a party (default: a birthday party) selling cake and drinks. Buying one posts an emote in the Gardens chat and gives a harmless flavour buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - While the current time is between `partystart` and `partystart` + `partyduration`, the Gardens show "There's a party going on!" with the barkeep wearing `cedrikclothes`, and a "Party Treats!" nav section.
 - Cake costs `cakecost` x level gold (max `maxcake` per day); drink costs `drinkcost` x level gold (max `maxdrink` per day). The navs only show when you have the gold and are under the daily limit.

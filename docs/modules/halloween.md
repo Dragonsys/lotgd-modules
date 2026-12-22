@@ -7,6 +7,9 @@
 ## Summary
 A Halloween PvP free-for-all: everyone gets at least 30 PvP fights a day, every player can be attacked from anywhere, and some PvP attacks turn into a fight against a Halloween monster. There is no date check, so it is active whenever the module is enabled.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **New day:** raises the player's PvP fights to 30 if they have fewer.
 - **PvP target list:** replaces the normal list with every unlocked account that has at least 1 dragon kill or player kill, from all locations, ignoring the usual "alive", "logged out" and "not yourself" filters. Every row gets `pvpflag=0` and `anylocation=1`.

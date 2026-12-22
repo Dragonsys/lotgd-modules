@@ -8,7 +8,7 @@
 A Halloween village feature: a hidden door sometimes appears in the village, and behind it a randomly chosen staff member (names set by the admin) plays trick or treat with the player, with big good or bad effects.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The same trick-or-treat door is already converted as `trickortreathh`, which runs it in the Haunted House.
+**Not planned for conversion.** The same trick-or-treat door as `trickortreathh`, which runs it in the Haunted House, and I decided not to offer holiday modules on Resurrection Enhanced.
 
 ## What it does
 - Each time the village description is shown there is a `villagepercent` chance (default 10%) that "A strange door has appeared" with a **Hidden Door** link in the gates section.

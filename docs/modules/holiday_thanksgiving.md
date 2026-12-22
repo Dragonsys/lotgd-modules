@@ -7,6 +7,9 @@
 ## Summary
 A holiday text filter that swaps game words for Thanksgiving jokes on one day (default November 24). Uses `split()`, so it crashes on PHP 7 and later.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 On the activation date (server date), text passed through the core `holiday` hook is rewritten, for example:
 - Dragon / Green Dragon → Turkey / Fat Turkey, Forest → Place of Thanks, Village and the capital's name → Plymouth Rock, Bank → Squanto's TeePee, inn → cornucopia, garden → dining table;

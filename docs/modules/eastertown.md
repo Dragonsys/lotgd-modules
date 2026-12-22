@@ -7,6 +7,9 @@
 ## Summary
 Adds an extra village (default "Haystable", "the town of Easter"), based on Shannon Brown's icetown. It is a peaceful country village where several normal facilities are blocked; pair it with Easter Bank.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Travel**: adds "Go to Haystable" under "More Dangerous Travel" in the cities travel menu, plus a superuser direct link for players with SU_EDIT_USERS.
 - **Village**: custom village text, title, clock/calendar lines, nav section names (Shop Street, The Local Brewery, The Donkey Fighter, The Nest, Village Gates) and its own commentary section `village-eastertown`. Blocks the Lodge, weapon shop, PvP, gypsy, core bank, and modules `tynan`, `spookygold`, `caravan`, `clantrees`, `peerpressure`.

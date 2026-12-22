@@ -6,6 +6,9 @@
 ## Summary
 A winter village minigame: pay gold to build a snowman and possibly win prize money; the latest first-prize winner is named in the village description. A reskin of the pumpkin-carving contest.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "Snowman Building" to the market nav section in the village set by `snowbuildloc`.
 - The player may build `perday` times per day, paying `cost` gold each time (needs the gold on hand).

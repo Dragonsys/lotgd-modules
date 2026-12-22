@@ -6,6 +6,9 @@
 ## Summary
 A seasonal (Hanukkah) village stall where players buy sugared peanuts and play dreidel against three NPC children for small attack buffs. Peanuts have no value outside the stall and are thrown away each day.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Where:** "Peanut Stall" in the tavern nav section of the village set by `dreidelloc` (follows renames of the capital).
 - **Buy Peanuts:** `cost` gold for a bag of 10 peanuts.

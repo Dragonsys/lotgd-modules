@@ -6,6 +6,9 @@
 ## Summary
 On April 1 (configurable), rewrites game text into Swedish-Chef style "bork bork" speech. Players can opt out.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 On the activation date, the `holiday` text hook passes page text through simple string replacements: ". " gets "Bork bork.", ", " gets "bork,", and several letter patterns are stretched (" h" → " hoor", " v" → " veer", "e " → "eer ", "s " → "ses ", etc.).
 

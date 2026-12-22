@@ -6,6 +6,9 @@
 ## Summary
 A seasonal shop where players buy gifts for other players, which recipients open under the tree at the `stocking` module's fireplace on the holiday. Optionally everyone gets one free gift from "Santa".
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Shop:** "Ye Olde Gifte Shoppe" appears in the market section of the village from `daysprior` days (default 14) before the holiday date (default 12-25) until the day itself. Players pick an item from the gift list (priced in gold and/or gems), enter a recipient name (fuzzy search; a dropdown if 2–100 matches), write a note and choose whether to send anonymously. Payment is taken and the gift is stored.
 - **Fireplace (stocking module):** within 30 days of the holiday, shows how many gifts have your name on them (including the free extra gift if enabled and not yet taken). From the holiday day through 2 days after (days-remaining between -2 and 0), an "Open A Present" link appears. Player gifts open first (random order), then the free gift, which is a random item from the gift list from `extragiver` with a fixed holiday note. Opened gifts are deleted.

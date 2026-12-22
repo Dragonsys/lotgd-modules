@@ -7,6 +7,9 @@
 ## Summary
 A Lunar New Year module: during the festival players get a "Lucky Red Envelope" of gold every new day and can meet the legendary Kirin once in the forest for a random reward. It uses a +nb/NB-Core class (`Lotgd\Battle`) and will not run unchanged on a DragonPrime 1.1.x core.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - **Festival dates:** Lunar New Year dates for 2024–2043 are hard-coded; the festival runs from `pre_days` before (default 5) to `post_days` after (default 14) each date.
 - **New day during the festival:** a "Lunar New Year!" banner and a red envelope of gold: random 1–25 x max(100, level x ln(dragon kills)), so in practice 100–2,500 gold per new day for nearly everyone.

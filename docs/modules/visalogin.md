@@ -7,6 +7,9 @@
 ## Summary
 Adds a separate "Entry for staff members" login page so staff, and players given a "visa" pref, can log in when the home page hides the login form because the server is full.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Home page**: a "Staff Entry" nav section with "Entry for staff members".
 - That page (reachable while logged out) shows a copy of the standard login form posting to `login.php`, with two hidden fields: `visalogin` and `force=1` (the latter for the forgottenpasswordblocker module).

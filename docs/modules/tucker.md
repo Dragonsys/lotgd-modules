@@ -6,6 +6,9 @@
 ## Summary
 A holiday-themed village version of the RSP gnome: play "candy cane, latke, rasgulla" (rock-paper-scissors) against a dwarf prince for a gem and a small attack buff.
 
+## Resurrection compatibility
+**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+
 ## What it does
 - Adds "Tucker Prince" to the tavern nav section of the village set in `tuckerloc`.
 - The player can talk to him and play. A match is first to 2 points; the prince picks at random each round (fair odds), ties score nothing.
