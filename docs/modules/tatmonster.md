@@ -6,6 +6,9 @@
 ## Summary
 A forest fight against a three-headed beast whose strength depends on how many tattoos the player has bought from Petra: more tattoos make it weaker. Winning gives a share of the player's experience; losing costs gold, experience and possibly charm, but not life.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+
 ## What it does
 - Forest event (chance 30). If `petra` is inactive, it only shows a rustling-bush message.
 - The player can **Run** (lose 2x`mincharmloss` to 2x`maxcharmloss` charm, min 0, "scared by a cat") or **Wait**, which forces a fight with the monster (name from `name`, default Cerberus).

@@ -7,6 +7,9 @@
 ## Summary
 Creates an NPC account, "Barmaid Violet", who appears online and occasionally says things in village chat: greetings, gossip about random players, references to other installed modules, and insults aimed at the player viewing the page.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Install:** asks the admin for a password and creates the account `violetnpc` (level 15, 1000 HP/attack/defence), storing its id in `npcid`. If whoshere is active, sets her location there. Uninstall deletes the account.
 - **On every village page view:**

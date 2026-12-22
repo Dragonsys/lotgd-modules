@@ -7,6 +7,9 @@
 ## Summary
 Sells three extra tattoo designs in the Hunter's Lodge for donation points. Once bought, Petra the tattoo artist can ink them, and each finished tattoo gives a small permanent bonus. Note that the Purple Dragon gold bonus is miscalculated and is far larger than the setting says.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+
 ## What it does
 - **Lodge:** navs for each design not yet bought, "Purple Dragon Tattoo (N points)", "$100 Bill Tattoo (N points)", "Mystical Pentacle Tattoo (N points)". J. C. Petersen shows the sketch, checks the player has enough unspent donation points, and asks Yes/No. Yes spends the points and unlocks the design.
 - **Petra's parlour:** unlocked designs appear in her list of available tattoos (`petraavail`). Petra charges her normal fee to ink them.
