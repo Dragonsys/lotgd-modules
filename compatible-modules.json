@@ -3978,24 +3978,6 @@
         }
       }
     ],
-    "pumpkinhouse": [
-      {
-        "version": "2.1.0",
-        "commit": "a2a8bc77ebf42e9d80337410a8b454954f556822",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/pumpkinhouse.php": "85c437843a3942a51c4efd4f0fbe24c01599aa0caaa2156d61d048038d18609c"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "8a31ffb9af04022388db454ee5bf28c7161411e5",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/pumpkinhouse.php": "a7a55f3631c40501ec0375c6a4e8fc4dcc7c84752cd716d8b27c120cacf3e992"
-        }
-      }
-    ],
     "pvpbalance": [
       {
         "version": "2.0.1",
