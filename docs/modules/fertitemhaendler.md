@@ -7,6 +7,9 @@
 ## Summary
 An unfinished (version 0.1) trader stall for the Platz der Voelker festival that sells items giving permanent bonuses to the Fertigkeiten skills. Texts and item names are German placeholders ("xyz, der Spezialitätenhändler", "klettern +1").
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - While a festival is running (`fest` setting of wettkampf), each game day there is a `chance`% chance (default 40) that the stall is present. Wettkampf lists it through the `pdvstände` hook.
 - The trader shows a table of items for all seven skills. The maximum bonus level a player can buy is min(5, floor(DKs/20)+1): +1 at 0–19 DKs up to +5 at 80+. Only items above the bonus the player already has for that skill are listed.

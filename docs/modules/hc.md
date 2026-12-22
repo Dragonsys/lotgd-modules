@@ -7,6 +7,9 @@
 ## Summary
 A city reached from the Valhalla Ancient Hall for players with enough dragon kills. Hiring a Valkyrie guide for favor unlocks a well with a random daily boon or penalty, a chat area and a free tavern. Adapted from the "Dead City" module.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Ancient Hall**: "Journey to Asgard" (name from `cname`) for players with at least `dk` dragon kills (default 5).
 - **Hire a Valkyrie** for `vcost` favor (default 5). Without one only the hire link is shown. The Valkyrie leaves at every new day.

@@ -7,6 +7,9 @@
 ## Summary
 A lore book for the Crying Fairy quest: a four-chapter guide "All About Fairies" in the Library, visible only to players who have accepted the Crying Fairy's quest. Pure flavour text; no rewards.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds "All About Fairies" under "Book Shelf" when the player's `cryingfairy` pref `agreed` is greater than 0 (any "Yes" stage of that quest; declined or not asked hides it).
 - Chapters (navs under "Chapters"): Introduction (the five fairy races and their wing types), Magic, Development (wisps and growth), Alignment (good and dark fairies).

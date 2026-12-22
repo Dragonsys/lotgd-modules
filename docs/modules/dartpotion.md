@@ -8,7 +8,7 @@
 Players buy dart vials in CortalUX's potion shop and "fire" them at other players for prank or helpful effects: talk in a giant or pixie voice, rainbow-coloured chat, Swedish-Chef text, farting in the village chat, extra turns, healing, buffs, resurrection and more. Each hit is announced in the news and by system mail.
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** Ghost Dart resurrection link is refused; the other darts are fine. Details: redirect('newday.php?resurrection=true&type=ghostdart') fails lib/ramius_resurrection.php:26-28 (extra key 'type' -> 400) and the Ramius path needs 100 favor (src/Game/RamiusState.php:57). (Core file paths are in the Resurrection v1.1.0 source.)
+**Not planned for conversion.** I decided not to convert this one. It would have worked on Resurrection v1.1.0 apart from the Ghost Dart resurrection link, which the core refuses (the redirect to `newday.php?resurrection=true&type=ghostdart` fails `lib/ramius_resurrection.php:26-28`, and the Ramius path needs 100 favor).
 
 ## What it does
 - **Potion shop:** "Buy a Dart Vial" for `pCost` gold (200), and optionally an "Anti-Dart" for `pCost` + `pCost15` gold, which the buyer injects immediately to clear all dart effects on themselves.

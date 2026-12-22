@@ -7,6 +7,9 @@
 ## Summary
 A Library add-on that puts the Brothers Grimm tale "The Seven Ravens" on the Library shelves. Reading it has a 1-in-3 chance to raise the reader's experience by 5%. One of a set of near-identical Grimm book modules by Lonny Luberts.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds a "The Seven Ravens" link under a "Grimms Fairy Tales" nav heading, but only if the player's `card` pref in the `library` module is 1 (they own a library card).
 - Opening the book shows the full text of the tale on a single page, credited "Written by The Brothers Grimm".

@@ -7,6 +7,9 @@
 ## Summary
 A Valhalla version of Ramius' Blessing: dead players spend a large amount of favor to have Odin bless their weapon or armor until their next dragon kill, with a small chance it is cursed instead.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In Valhalla's Odin favors menu, "Seek a Blessing (N favor)" appears if the player has at least `blesscost` favor, at least `minrez` resurrections, and has not been blessed or cursed this DK.
 - The player picks armor or weapon; `blesscost` favor is taken. With `cursechance`% it is a curse.

@@ -7,6 +7,9 @@
 ## Summary
 A roleplaying guide "book" for the Library module, in seven short chapters.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **The Art of Roleplay** under "Book Shelf" in the library.
 - Chapters (navs): Starting Off, Acquiring an Alignment, Developing a Back Story, Generating a Personality, Customizing a Character, Weaving of Words, Examples of Word Weaving. The first page shows only the title.

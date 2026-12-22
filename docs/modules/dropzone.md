@@ -7,6 +7,9 @@
 ## Summary
 A paid drop-tower ride on the Amusement Park's "Rides N Stuff" street, plus a random park event involving falling cages.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Ye Olde DropZone** nav on park street 2. The player climbs the tower and rides for `gold` (default 1000), up to `maxvisit` (default 3) times a day. Each ride rolls 1–3:
   1. The rope snaps: lose `hp` × current hitpoints (default 14%).

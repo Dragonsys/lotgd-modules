@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Genjutsu", illusions) for the Shinobi Legends specialty system. Its fight skills weaken the enemy's attack and defence or make the player untouchable for a few rounds, paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Genjutsu** (colour `` `% ``, "Prey on weak minds!") with no dragon-kill or stat requirement, so it can be picked by new characters.
 - In combat it adds a "Genjutsu" block to the specialty navs. Usable chakra is the smaller of remaining chakra and the player's Genjutsu skill points.

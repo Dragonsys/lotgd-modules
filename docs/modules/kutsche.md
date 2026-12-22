@@ -7,6 +7,9 @@
 ## Summary
 A German-language forest event for the "Fertigkeiten" skill system: a runaway coach comes down the road. The player can jump on and try to control the horses with a series of Riding skill checks, made harder by the current weather.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Forest event, weight 100, at most once a day (`kutsche_gehabt`).
 - The current weather (weather module) sets difficulty, required successes and experience reward: sunny (no modifier, 2 checks, +2.5% exp) through fog (-30, 3 checks, +7% exp).

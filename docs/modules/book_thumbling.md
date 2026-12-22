@@ -7,6 +7,9 @@
 ## Summary
 One of the "Grimms Fairy Tales" add-on books for the Library module. It adds a book to the library shelves that prints the Brothers Grimm tale "Thumbling" and has a 1-in-3 chance to grant a little experience.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - On the Library's Shelves page, players who own a library card see a "Grimms Fairy Tales" nav heading with a "Thumbling" link.
 - Reading the book shows the full text of the tale. Each read rolls 1–3; on a 3 the player's experience is multiplied by 1.05 (+5%) with a "filled you with wisdom" message.

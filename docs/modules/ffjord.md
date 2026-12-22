@@ -7,6 +7,9 @@
 ## Summary
 A flavour-only location for the Valhalla afterlife: a "Freya's Fjord" link in the Ancient Hall leads to a page of nine idle activities with no game effect. A Valhalla reskin of the "something to amuse players while dead" graveyard modules.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds "Freya's Fjord" under "Places" in the Valhalla Ancient Hall.
 - Nine options, each just prints a text: finger wrestle, grab a shovel, flip a coin, hum a tune, pick up rocks, read etchings, read another etching ("Kilroy wuz here"), sit down, walk around.

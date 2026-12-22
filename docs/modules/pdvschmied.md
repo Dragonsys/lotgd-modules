@@ -7,6 +7,9 @@
 ## Summary
 German festival stall where two travelling smiths permanently improve the player's current weapon or armor once. Text is German only.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Appears on the Platz der Voelker during a festival when the daily roll against `chance` (default 75%) succeeds, or when `appear` is forced on.
 - **Improve weapon**: costs `goldcost` x weapon damage gold (default 200 x dmg). Adds `improvement` (default 2) to weapon damage and attack, appends " (verbessert)" to the weapon name, and adds the price to the weapon's resale value. A weapon already marked "(verbessert)" is refused. Bare fists (damage 0) are refused with a joke.

@@ -7,6 +7,9 @@
 ## Summary
 Random flavour encounters ("Begegnungen") on the Platz der Völker, the festival square of the German skills/competition system. Text is German only.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - When the Platz der Völker page is shown (not on commentary scrolling, refresh or posting), with `pdvchance` percent (default 25) it prints a "~~ Etwas Besonderes! ~~" box with one random scene.
 - During a festival (`pdv-desc`): 16 scenes, e.g. elves going to the archery contest, trolls leaving the mud pool, a pickpocket, a famous competitor parading. One scene gives the player 1 gold.

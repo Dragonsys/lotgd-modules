@@ -7,6 +7,9 @@
 ## Summary
 Adds healing potions (from Lonny's `potions` module) to CortalUX's Magical Potion Shoppe. Price scales with level and max HP, but is zero at level 1.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds a "Healing Potions" entry to the potion shop list.
 - Price = ln(level) x max HP + ln(level) x 10 gold, rounded.

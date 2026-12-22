@@ -7,6 +7,9 @@
 ## Summary
 The toad summoning and Sage Mode (Senjutsu) bloodline for the Shinobi Legends specialty system. Hidden and not selectable; players who earned it through `circulum_sage` can summon toad companions in combat, use toad combination jutsu, and enter Sage Mode.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Kekkei Genkai Sage Mode" with DK minimum -1 and `noaddskillpoints` (uses total chakra). "stack" below is `circulum_sage`'s `stack` pref; DK = dragon kills.
 - **Kuchiyose (stack ≥1)**: summon toad companions that stay between fights until killed (each only if not already present): Gamatatsu (1), Gamakichi (2), Gamahiro (6, DK >4), Gamaken (6, DK >4), Gamabunta (10, DK >9). Toad stats scale with level, DK and stack.

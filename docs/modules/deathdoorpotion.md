@@ -7,6 +7,9 @@
 ## Summary
 An expensive potion sold in CortalUX's potion shop that lets a dead player resurrect themselves immediately from the Shades.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Potion shop:** "Buy a Death's Door Potion" for `pCost` gold (default 15,000). With `limit` on, a player can hold only one and use only one per system new day. With `expire` on, unused potions vanish at the next system new day.
 - **Using it:** while dead (and not in a fight), the potion appears as a clickable icon in the character stats. Drinking it sends the player to `newday.php?resurrection=true`, i.e. a normal resurrection, and posts a news line.

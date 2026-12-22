@@ -7,6 +7,9 @@
 ## Summary
 The ice-mirror bloodline (Haku's Makyō Hyōshō) for the Shinobi Legends specialty system. It is not a selectable specialty: its fight skills appear only for players who earned the Hyouton bloodline through the `circulum_hyouton` module.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Kekkei Genkai Hyouton" with DK minimum -1, so it never shows on the specialty choice page, and with `noaddskillpoints`, so it draws on the player's total chakra rather than its own skill points.
 - The fight block appears only if the player has chakra left and `circulum_hyouton`'s `stack` pref is above 0 (the bloodline level). Skills:

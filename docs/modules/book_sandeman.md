@@ -7,6 +7,9 @@
 ## Summary
 A Library lore book describing the Sandeman race (a genetically engineered warrior people by Ann Wilson), intended as background for a Sandeman race module. Flavour text only; no rewards.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds "Sandemans: A brief look at their race and culture" under "Book Shelf" for every player (no library card check).
 - Opening the book shows only the title and byline ("by Ann Wilson"); seven chapter navs show: Sandemans (overview), Warriors, Warriors'-Women, Clan Prefixes, Clans, War Dogs, and Unicorns.

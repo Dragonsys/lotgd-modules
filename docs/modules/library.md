@@ -7,6 +7,9 @@
 ## Summary
 A village library: players can read books provided by other modules ("library" add-on books) and novels written by veteran players, which staff must validate first. It also has a chat lounge and optional paid library cards.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - "<Village> Public Library" in the tavern section of the village set by `libraryloc`, or in every village if `looa` is on.
 - **Main hall**: Help Desk; Lounge (commentary section `clibrary`, only in `loungeloc`); Shelves (needs a library card if `ca` is on).

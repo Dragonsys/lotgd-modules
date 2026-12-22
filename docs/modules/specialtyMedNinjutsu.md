@@ -7,6 +7,9 @@
 ## Summary
 A healing-focused specialty (code `MN`) in the classic one-module-per-specialty style. On Shinobi Legends it was retired: players can no longer pick it at the new day, but existing characters keep its skills.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Choosing**: the `choose-specialty` handler starts with `break`, so it is never offered. Only characters whose specialty is already `MN` use it.
 - **Skill and uses**: each specialty level-up adds a skill point; every 3rd point gives an extra use. At each new day uses = skill / 3, plus the `specialtybonus` game setting for players with this specialty.

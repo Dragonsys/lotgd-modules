@@ -7,6 +7,9 @@
 ## Summary
 Part of the Amusement Park package: the stall where players trade vouchers won at the park's games for toy prizes, kept or mailed to a friend, plus a "prizes won" ranking. It also owns the `entered` pref that the whole park uses to know whether a player has a ticket today, and a forest event that gives a free ticket.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Midway nav** "Prize Stall": lists prizes and their voucher cost. Default prizes: Stuffed Penguin Small (1), Stuffed Penguin Large (5), Teddy Bear Small (1), Teddy Bear Large (5), Giant Panda (10).
 - Choosing a prize the player can afford: **Keep** it (vouchers deducted, `won` +1) or enter a recipient name to **send** it with a note; the recipient gets a system mail.

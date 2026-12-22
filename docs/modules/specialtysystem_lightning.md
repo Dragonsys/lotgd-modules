@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Rai Ninjutsu", lightning) for the Shinobi Legends specialty system, adding lightning jutsu to the fight menu paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Rai Ninjutsu** (colour `` `t ``, "The shocking technique!"). Selectable with at least 9 dragon kills; no stat requirements.
 - In combat it adds a "Rai Ninjutsu (Lightning)" block. Usable chakra is the smaller of remaining chakra and the player's Lightning skill points. DK = dragon kills.

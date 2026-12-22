@@ -7,6 +7,9 @@
 ## Summary
 An add-on skill tree ("Fuuton Ninjutsu", air jutsu) for Oliver Brendel's Specialty System, from a Naruto-themed server. It registers seven air attacks that draw on the system's shared skill points (chakra).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers with `specialtysystem` as "Fuuton Ninjutsu" ("The cutting air!"), available from 12 dragon kills and only to players with intelligence 14, wisdom 12 and dexterity 15.
 - **Combat skills** (shown when enough uses are available; cost in uses):

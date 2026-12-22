@@ -7,6 +7,9 @@
 ## Summary
 Sells a potion in CortalUX's potion shop that teleports a married player to the village their (online) spouse is in. Needs a marriage module that sets `accounts.marriedto` and the `potionshop` module.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the potion shop list (married players only, when `marbuy` is on): "Buy a Marriage Potion" for `pCost` gold (minimum 1). Buying adds one potion.
 - Potions appear as clickable icons in the character stats under "Click and use Items" while the player is married to a real player. They are greyed out (with a tooltip) during a fight, on module pages, during a special event, or when the spouse is not logged in.

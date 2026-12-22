@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Fuuton Ninjutsu", wind) for the Shinobi Legends specialty system, adding wind attack jutsu to the fight menu paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Fuuton Ninjutsu** (colour `` `2 ``, "The cutting wind!"). Selectable with at least 12 dragon kills, intelligence 14, wisdom 12 and dexterity 15.
 - In combat it adds a "Fuuton Ninjutsu (Wind)" block. Usable chakra is the smaller of remaining chakra and the player's Wind skill points. DK = dragon kills.

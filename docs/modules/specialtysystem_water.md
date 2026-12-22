@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Suiton Ninjutsu", water) for the Shinobi Legends specialty system, adding water jutsu to the fight menu paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Suiton Ninjutsu** (colour `` `1 ``, "The power that has no form!"). Selectable with at least 1 dragon kill and intelligence 11.
 - In combat it adds a "Suiton Ninjutsu (Water)" block. Usable chakra is the smaller of remaining chakra and the player's Water skill points.

@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Recharge Potion" to CortalUX's Potion Shop. Drinking one (by clicking its icon in the character stats) gives the player one level in their current specialty.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Potion Shop:** lists "Recharge Potions" for `pCost` gold (default 1500) with the effect "Recharges your innate skills." Buying adds one to `recPot`.
 - **Character stats:** under "Click and use Items", one potion icon per potion owned. In the village, forest or superuser pages the icons are clickable; elsewhere a greyed icon says they cannot be used here.

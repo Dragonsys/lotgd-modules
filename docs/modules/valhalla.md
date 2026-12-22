@@ -7,6 +7,9 @@
 ## Summary
 An alternative afterlife for good-aligned players. Instead of the Shades and Graveyard, dead players with high enough alignment go to Valhalla and its Ancient Hall, ruled by Odin, which mirrors the core graveyard: fight spirits for favour, restore the soul, haunt players, or be resurrected.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - A dead player whose alignment is at least `howgood` (default 66) and whose race is not Vampire:
   - On the news page, gets "Ascend to Valhalla" instead of the shades/graveyard links.

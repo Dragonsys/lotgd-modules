@@ -7,6 +7,9 @@
 ## Summary
 German festival stall where a governess teaches manners: players trade gems for charm points, up to 250 charm. Text is German only.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Appears as a stall on the Platz der Voelker during a festival when the daily roll against `chance` succeeds (or when `appear` is forced on).
 - Each lesson costs `preis` gems (default 1), doubled once charm is 150 or more, and gives +1 charm.

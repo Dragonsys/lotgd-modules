@@ -7,6 +7,9 @@
 ## Summary
 German skill-based forest event: players find mushrooms, herbs or berries, try to identify them with their cooking/herbalism skill, and either eat them in battle for buffs (or poison) or sell them to the lizard Phsela in the Küchenhaus on the Platz der Voelker. Text is German only.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Forest event** (chance 100): a random plant type (mushroom, herb, berry) of a random hidden category (good, neutral, poisonous). Options:
   - **Identify** with the cooking skill (`kochen`), modified by specialty code (MO -10, TS -5, WA +5, DR +10). Roll below -30: random guess; -30 to +10: unsure (good and poisonous can be confused, neutral may look good); +10 or more: correct. Then keep or throw away.

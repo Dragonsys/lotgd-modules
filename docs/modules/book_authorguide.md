@@ -7,6 +7,9 @@
 ## Summary
 A one-page "book" for the Library module telling players they can submit their own stories or poems by petition.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Author's Alcove** under "Book Shelf" in the library.
 - Shows a notice from "Lord Gelting, Librarian" inviting players to submit stories or poems via "Petition for Help", then a link back to the shelves.

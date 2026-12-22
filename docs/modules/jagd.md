@@ -7,6 +7,9 @@
 ## Summary
 A German-language forest event for the "Fertigkeiten" (skills) system: the player stalks a game animal and shoots it with a bow, using their Bogen (bow) and Schleichen (sneaking) skills. A good shot pays gold for the pelt.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Random forest event (weight 100). A random animal is chosen: deer, boar, fox (value ×1.2) or stag (×1.5), starting at a distance of 25 (shown as about 56–64 m).
 - **Shoot (Schiessen):** a bow skill check with the distance as a penalty (`probe(bogen, -distance)` from `lib/fert.php`: skill + modifier − roll of 0–100).
