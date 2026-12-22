@@ -1,6 +1,6 @@
 # The Mount Swap
 
-`mountswap.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`mountswap.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -72,7 +72,7 @@ weight among the place's special events: `100` is about as likely as most of the
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mountswap` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'mountswap'` to
-   `resurrection_bundled_modules()` and `'mountswap' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'mountswap' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Then flag the mounts
    in the Mount Editor.
@@ -82,9 +82,9 @@ I used the game's `collect-events` hook for the chance, `mountfeatures` for the 
 ## Settings
 | Setting | Description | Type | Default |
 |---|---|---|---|
-| forestchance | Chance of the stranger among the forest's special events (0 turns it off; 100 is as likely as most of them) | int 0 to 100 | 25 |
-| travelchance | Chance of the stranger among the special events on the roads between villages (0 turns it off) | int 0 to 100 | 25 |
-| reveal | When a player declines the swap the stranger shows what was under the blanket | bool | on |
+| forestchance | How likely the stranger is among the forest's special events (0 turns him off; 100 is about as likely as most of the others) | int 0 to 100 | 25 |
+| travelchance | How likely the stranger is among the special events on the roads between villages (0 turns him off) | int 0 to 100 | 25 |
+| reveal | After a player declines the stranger lifts the blanket to show what was under it | bool | on |
 | respectdk | A swap never gives a mount that needs more dragon kills than the player has | bool | on |
 
 ## Mount preferences
@@ -95,6 +95,9 @@ I used the game's `collect-events` hook for the chance, `mountfeatures` for the 
 ## Tables
 None. The module stores its flags in the game's object preferences of mounts, and the mount held for an open offer in the
 player's `specialmisc` while the event is open. Uninstalling the module removes the settings and the flags with it.
+
+## Changes in 1.0.1
+- I cleaned up the wording of the setting descriptions, the F.A.Q. answers and the code comments. Nothing else changed.
 
 ## Limits on Resurrection
 - A dragon kill changes nothing the module keeps: the player's mount stays, and a swap respects the dragon kill rule of the

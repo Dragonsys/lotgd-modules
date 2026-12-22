@@ -1,6 +1,6 @@
 # The Twin Rats
 
-`twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -108,7 +108,7 @@ rats by the same two numbers.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `twinrats` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'twinrats'` to
-   `resurrection_bundled_modules()` and `'twinrats' => '1.0.1'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'twinrats' => '1.0.2'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -117,18 +117,18 @@ I used the game's `collect-events` hook for the chance, `newday` and `dragonkill
 ## Settings
 | Setting | Description | Type | Default |
 |---|---|---|---|
-| whitechance | Chance of the white rat among the forest's special events (0 turns it off; 100 is as likely as most of them) | int 0 to 100 | 25 |
-| blackchance | Chance of the black rat among the forest's special events (0 turns it off) | int 0 to 100 | 25 |
+| whitechance | How likely the white rat is among the forest's special events (0 turns her off; 100 is about as likely as most of the others) | int 0 to 100 | 25 |
+| blackchance | How likely the black rat is among the forest's special events (0 turns him off) | int 0 to 100 | 25 |
 | feedgold | Gold it costs to buy the white rat a meal (0 takes this choice away) | int 0 to 10000 | 10 |
 | feedturns | Forest fights it costs to share your own ration with the white rat (0 takes this choice away) | int 0 to 5 | 1 |
-| rewardgold | Gold of the black rat's gift per level of the player (0 for no gold) | int 0 to 500 | 25 |
+| rewardgold | Gold in his gift per level of the player (0 for no gold) | int 0 to 500 | 25 |
 | blessrounds | Rounds of fighting his blessing lasts (0 for no blessing) | int 0 to 500 | 30 |
 | blessbonus | Percent his blessing adds to attack and defense | int 0 to 100 | 10 |
 | escapechance | Chance in percent that a player who runs from him gets away (0 for never) | int 0 to 100 | 50 |
 | curserounds | Rounds of fighting his curse lasts (0 for no curse) | int 0 to 500 | 30 |
 | cursepenalty | Percent his curse takes off attack and defense | int 0 to 90 | 15 |
 | sootstrength | How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder) | int 50 to 200 | 100 |
-| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts | bool | on |
+| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or fights a player | bool | on |
 
 ## Player preferences
 All three are view only and kept by the module.
@@ -143,6 +143,9 @@ All three are view only and kept by the module.
 None. The module keeps what the rats remember in the game's player preferences, and the rat of an open event in the player's
 `specialmisc` (`twinrats:white` or `twinrats:black`) while the event is open. Uninstalling the module removes the settings and the
 preferences with it.
+
+## Changes in 1.0.2
+- I cleaned up the wording of the setting descriptions and the code comments. Nothing else changed.
 
 ## Changes in 1.0.1
 - The settings page no longer fails with "Invalid or stale settings." Two settings and one preference had commas in their texts, and the game reads a comma in the text as the start of its type. I removed the commas from the texts of `sootstrength`, `news` and the preference `treat`. The settings, their limits and their defaults are unchanged, and nothing needs to be reinstalled.

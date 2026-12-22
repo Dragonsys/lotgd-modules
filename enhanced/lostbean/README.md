@@ -1,6 +1,6 @@
 # Quest - The Lost Bean
 
-`lostbean.php` · **Category:** Quest · **Version:** 1.0.0 · **Author:** Eric Baugh
+`lostbean.php` · **Category:** Quest · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -28,7 +28,7 @@ Needs Resurrection Enhanced 1.8.0 or later.
 1. Unzip `lostbean.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
    `lostbean.php` in `modules/`, its banner and `LICENSE` in `assets/lostbean/` and this README in
    `docs/lostbean/`.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list. Install and activate [Quest Hall](../questhall/README.md) 1.2.0 first, then install this module and activate it.
 
 The banner picture is shown through the game's `scene` hook.
@@ -37,8 +37,8 @@ The banner picture is shown through the game's `scene` hook.
 | Setting | Description | Type | Default |
 |---|---|---|---|
 | village | Village where the farmer and the peddler are (empty for any village) | text | empty |
-| startchance | Share, in percent, of the village's events that is the farmer, while the quest can be offered to the player | 0 to 100 | 25 |
-| findchance | Share, in percent, of the forest's events that is the squirrel's hoard, while the player is at step 2 | 0 to 100 | 50 |
+| startchance | Percent of the village's events that become the farmer while the quest can be offered to the player | 0 to 100 | 25 |
+| findchance | Percent of the forest's events that become the squirrel's hoard while the player is at step 2 | 0 to 100 | 50 |
 | bitechance | Chance that the squirrel bites when the bean is taken, in percent | 0 to 100 | 20 |
 | req_min_lev | Minimum level | int | 1 |
 | req_max_lev | Maximum level (0 for none) | int | 3 |
@@ -67,6 +67,9 @@ Kept by the module (administrators can see them on the Accounts page).
 | Preference | Description |
 |---|---|
 | queststep | Step of the quest, kept by the Quest Hall (view only) |
+
+## Changes in 1.0.1
+- I went through the module's wording and fixed two run-on sentences in the farmer's lines, tidied the setting descriptions and cleaned up some code comments. Nothing else changed, so there is nothing to reinstall.
 
 ## Limits
 - The Quest Hall decides who may start the quest. The player must be on fewer quests than the hall's `maxquests` setting allows (1 by default), must not be on this one or have finished it (unless `repeatable` is on and `repeat_days` days have passed since), must be within the level and dragon kill limits above, and must have finished the quest named in `req_quest` (if any). By default that means levels 1 to 3, with no limit on dragon kills (a limit of 0 means none). A superuser may skip the level, dragon kill and `req_quest` limits while `req_superuser` is on, to test it, but never the finished or waiting rule.

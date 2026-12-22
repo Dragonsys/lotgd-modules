@@ -1,6 +1,6 @@
 # Quest - The Lost Bean
 
-`enhanced/lostbean/lostbean.php` · **Category:** Quest · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/lostbean/lostbean.php` · **Category:** Quest · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later, and `questhall` 1.2.0
 
 > **New for Resurrection Enhanced.** The Lost Bean is a clean-room rewrite of the quest pack's `quest_beanquest` module. I wrote it from a description of what that module does, without using its code or text. It lives in [enhanced/lostbean/](../../enhanced/lostbean/README.md), is tested and listed like a converted module, and installs only from the compatible module list.
@@ -22,8 +22,8 @@ A short beginner quest on [Quest Hall](questhall.md): a bean farmer has lost the
 | Setting | Description | Default |
 |---|---|---|
 | village | Village where the farmer and the peddler are (empty for any village) | empty |
-| startchance | Share of the village's events that is the farmer, in percent, while the quest can be offered (0 to 100) | 25 |
-| findchance | Share of the forest's events that is the squirrel's hoard, in percent, while the player is at step 2 (0 to 100) | 50 |
+| startchance | Percent of the village's events that become the farmer while the quest can be offered (0 to 100) | 25 |
+| findchance | Percent of the forest's events that become the squirrel's hoard while the player is at step 2 (0 to 100) | 50 |
 | bitechance | Percent chance that the squirrel bites (0 to 100) | 20 |
 | req_min_lev | Minimum level | 1 |
 | req_max_lev | Maximum level (0 for none) | 3 |
@@ -34,9 +34,9 @@ A short beginner quest on [Quest Hall](questhall.md): a bean farmer has lost the
 | repeatable | The quest can be done again after it is completed; off means never offered again | off |
 | repeat_days | Days after completing before it is offered again (only when repeatable; 0 is no wait) | 7 |
 | reward_exp | Experience | 100 |
-| reward_explevel | More experience for each level | 25 |
+| reward_explevel | More experience per level | 25 |
 | reward_gold | Gold | 100 |
-| reward_goldlevel | More gold for each level | 50 |
+| reward_goldlevel | More gold per level | 50 |
 | reward_gems | Gems | 1 |
 | reward_quest | Quest points | 3 |
 

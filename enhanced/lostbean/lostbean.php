@@ -2,7 +2,7 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: Quest - The Lost Bean
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed.
 Translation Ready
 */
@@ -14,7 +14,7 @@ const LOSTBEAN_OFFER = 'farmer';
 function lostbean_getmoduleinfo(){
 	$info = array(
 		"name"=>"Quest - The Lost Bean",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Quest",
 		"description"=>"A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed. Find out who took it, search the forest for it and bring it back.",
@@ -23,8 +23,8 @@ function lostbean_getmoduleinfo(){
 		"settings"=>array(
 			"The Lost Bean - Places and chances,title",
 			"village"=>"Village where the farmer and the peddler are (empty for any village),text|",
-			"startchance"=>"Share in percent of the village's events that is the farmer while the quest can be offered (0 for never),int,0,100|25",
-			"findchance"=>"Share in percent of the forest's events that is the squirrel's hoard while a player looks for the bean (0 for never),int,0,100|50",
+			"startchance"=>"Percent of the village's events that become the farmer while the quest can be offered (0 for never),int,0,100|25",
+			"findchance"=>"Percent of the forest's events that become the squirrel's hoard while a player looks for the bean (0 for never),int,0,100|50",
 			"bitechance"=>"Percent chance that the squirrel bites when the bean is taken,int,0,100|20",
 			"The Lost Bean - Requirements,title",
 			"req_min_lev"=>"Minimum level,int,0,15|1",
@@ -37,9 +37,9 @@ function lostbean_getmoduleinfo(){
 			"repeat_days"=>"Days after completing before it is offered again (only when repeatable; 0 is no wait),int,0,3650|7",
 			"The Lost Bean - Rewards,title",
 			"reward_exp"=>"Experience,int,0,1000000|100",
-			"reward_explevel"=>"More experience for each level,int,0,100000|25",
+			"reward_explevel"=>"More experience per level,int,0,100000|25",
 			"reward_gold"=>"Gold,int,0,1000000|100",
-			"reward_goldlevel"=>"More gold for each level,int,0,100000|50",
+			"reward_goldlevel"=>"More gold per level,int,0,100000|50",
 			"reward_gems"=>"Gems,int,0,1000|1",
 			"reward_quest"=>"Quest points,int,0,1000|3",
 		),
@@ -61,8 +61,8 @@ function lostbean_install(){
 	module_addhook("questhall-act");
 	module_addhook("questhall-steptext");
 	module_addhook("scene");
-	// Resurrection accepts only a plain number as an event chance, so the two events are registered with 100 and the
-	// collect-events hook gives them the share lostbean_chance() works out on every draw.
+	// Resurrection takes only a plain number as an event chance, so both events are registered with 100. The
+	// collect-events hook then gives them the share lostbean_chance() works out on every draw.
 	module_addhook("collect-events");
 	module_addeventhook("village", "return 100;");
 	module_addeventhook("forest", "return 100;");
@@ -86,9 +86,9 @@ function lostbean_at_step(int $step): bool {
 }
 
 /**
- * The share (0 to 100 percent) of the page's events that is the quest's event of this type for this player now. 0 unless
- * the quest's conditions hold: the village event needs a player who may start the quest, in the quest's village; the
- * forest event a player at step 2.
+ * The share (0 to 100 percent) of the page's events that goes to the quest's event of this type for this player right now.
+ * It is 0 unless the quest's conditions hold: the village event needs a player who may start the quest, in the quest's
+ * village, and the forest event needs a player at step 2.
  */
 function lostbean_chance($type): int {
 	if ($type === "village") {
@@ -183,9 +183,9 @@ function lostbean_dohook($hookname, $args){
 }
 
 /**
- * Gives the quest's event the share of the page's events that the setting says, and the others the rest in proportion to
- * the chances they have now. A share of 0 takes the event out, and the others are shared out as the game does without it.
- * The chances are cut to three decimals downwards, so they never add up to more than 100.
+ * Gives the quest's event the share of the page's events that the setting asks for, and splits the rest among the other
+ * events in proportion to the chances they have now. A share of 0 removes the event, and the others are shared out as the
+ * game would without it. The chances are cut to three decimals downwards, so they never add up to more than 100.
  */
 function lostbean_share_events(array $events, int $percent): array {
 	$percent = max(0, min(100, $percent));
@@ -255,12 +255,12 @@ function lostbean_runevent($type, $link = "village.php?"){
 
 /** What the farmer says when he asks for help: the same in the village event and on the Quest Hall's board. */
 function lostbean_say_request(): void {
-	output("\"`&Pardon me, friend! I grow beans, and I have lost the last of my seed: a big speckled one that I meant to plant for next year's crop. Would you help me look for it? A peddler's cart passed my stall this morning, he might have seen something.`7\"`n");
+	output("\"`&Pardon me, friend! I grow beans, and I have lost the last of my seed: a big speckled one that I meant to plant for next year's crop. Would you help me look for it? A peddler's cart passed my stall this morning, and he might have seen something.`7\"`n");
 }
 
 /** What the farmer says when the player takes the quest: the same in the village event and on the Quest Hall's board. */
 function lostbean_say_started(): void {
-	output("`7\"`&Bless you!`7\" says the farmer. \"`&Ask the peddler for me, you can check the Quest Hall for him. I will wait at my stall.`7\"`n`n");
+	output("`7\"`&Bless you!`7\" says the farmer. \"`&Ask the peddler for me. You will find him through the Quest Hall. I will wait at my stall.`7\"`n`n");
 	output("`^Your quest has begun: you must find the lost bean.`n");
 }
 

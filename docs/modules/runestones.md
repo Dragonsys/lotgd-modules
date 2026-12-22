@@ -1,6 +1,6 @@
 # The Rune Stones
 
-`enhanced/runestones/runestones.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`enhanced/runestones/runestones.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Rune Stones is a new module, not a conversion. It takes its idea from the old [Aris' Stones](aris_stones.md) module and its [Hall of Fame add-on](stones_hof.md), twenty unique stones found at a spring, and I wrote it from a short description of that idea alone, without using their code, text, names or numbers. It lives in [enhanced/runestones/](../../enhanced/runestones/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `runestones`, because `aris_stones` and `stones_hof` belong to the originals.
@@ -21,16 +21,16 @@ Twenty unique rune stones lie in a spring that players find as a forest and trav
 ## Settings
 | Setting | Description | Default |
 |---|---|---|
-| forestchance | Chance of the spring among the forest's special events (0 turns it off; 100 is as likely as most of them) | 25 |
-| travelchance | Chance among the special events on the roads between villages (0 turns it off) | 25 |
+| forestchance | How likely the spring is among the forest's special events (0 turns it off; 100 is about as likely as most of the others) | 25 |
+| travelchance | How likely the spring is among the special events on the roads between villages (0 turns it off) | 25 |
 | perday | Times a player can find the spring in one new day (0 for no limit) | 1 |
-| idledays | Days a player may stay away before the stone goes back to the spring (0 never) | 30 |
+| idledays | Days a player may stay away before the stone goes back to the spring (0 for never) | 30 |
 | dkreturn | A stone goes back to the spring when its holder kills the Green Dragon | on |
 | cursedays | New days a cursed stone stays with its holder (0 for no end) | 5 |
-| curseprice | Gold for each level that casts a cursed stone back at once (0 so it cannot be bought off) | 25 |
+| curseprice | Gold per level to cast a cursed stone back into the spring at once (0 means it cannot be bought off) | 25 |
 | giftstrength | How strong the gifts are in percent (0 to 300) | 100 |
 | cursestrength | How strong the curses are in percent (0 to 300) | 100 |
-| warncursed | The spring warns a finder, before they take a stone, that it is cursed | off |
+| warncursed | The spring warns a finder before they take a stone that it is cursed | off |
 | news | A line in the daily news when a stone is taken or a cursed stone is cast back | on |
 
 ## Player preferences

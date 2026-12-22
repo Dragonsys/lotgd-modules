@@ -2,7 +2,7 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: Cartographer
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: A map shop in every village. Each player's map fills in as they find villages and roads; places can be bought from
 and sold to the cartographer. It works on top of the Villages module.
 Translation Ready
@@ -10,7 +10,7 @@ Translation Ready
 function mapmaker_getmoduleinfo(){
 	$info = array(
 		"name"=>"Cartographer",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Village",
 		"description"=>"A map shop in every village. Each player has a map that fills in as they visit villages and travel the roads between them, drawn automatically from the villages the game has. The cartographer sells maps of places a player has not found and buys the first notes on places he has no map of. It needs the Villages module.",
@@ -18,9 +18,9 @@ function mapmaker_getmoduleinfo(){
 		"settings"=>array(
 			"Cartographer - Prices,title",
 			"buyprice"=>"Gold a map of one place costs,int,0,1000000|150",
-			"sellprice"=>"Gold the first notes on a place the cartographer has no map of pay (never more than a map costs),int,0,1000000|75",
+			"sellprice"=>"Gold paid for the first notes on a place the cartographer has no map of (never more than a map costs),int,0,1000000|75",
 			"Cartographer - Stock and links,title",
-			"startall"=>"The cartographer starts with a map of every place (nothing to sell to him),bool|0",
+			"startall"=>"The cartographer starts with a map of every place (so players have nothing to sell him),bool|0",
 			"travellink"=>"Show a link to the map on the Villages travel page,bool|1",
 		),
 		"prefs"=>array(

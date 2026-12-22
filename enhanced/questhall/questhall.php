@@ -2,7 +2,7 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: Quest Hall
 Author: Eric Baugh
-Version: 1.2.0
+Version: 1.2.1
 About: A shared base for quest modules, and a hall in the village where players pick up quests, follow their steps,
 read their quest log and spend the quest points they earn.
 Translation Ready
@@ -10,14 +10,14 @@ Translation Ready
 function questhall_getmoduleinfo(){
 	$info = array(
 		"name"=>"Quest Hall",
-		"version"=>"1.2.0",
+		"version"=>"1.2.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Village",
 		"description"=>"A hall in the village where players pick up quests, take each step, read their quest log and spend the quest points they earn on rewards. Also the shared base that quest modules are built on.",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/questhall/questhall.zip",
 		"settings"=>array(
 			"Quest Hall - Rewards,title",
-			"goldper"=>"Gold the gold reward gives for each level of the player,int,1,100000|100",
+			"goldper"=>"Gold the gold reward gives per level of the player,int,1,100000|100",
 			"cost_gold"=>"Quest points the gold reward costs (0 turns it off),int,0,1000|1",
 			"cost_gem"=>"Quest points the gem reward costs (0 turns it off),int,0,1000|2",
 			"cost_exp"=>"Quest points the experience reward costs (0 turns it off),int,0,1000|3",
@@ -73,7 +73,7 @@ function questhall_install(){
 	if (is_array($columns) && count($columns) === 0) {
 		db_query("ALTER TABLE " . $table . " ADD COLUMN `event` varchar(100) NOT NULL default '' AFTER step");
 	}
-	// Versions before 1.2.0 wrote a line for each change of quest points; 1.2.0 does not, so those lines go.
+	// Versions before 1.2.0 logged every change of quest points. Version 1.2.0 does not, so those old lines are deleted.
 	db_query("DELETE FROM " . $table . " WHERE quest='*points'");
 	return true;
 }
@@ -88,7 +88,7 @@ function questhall_dohook($hookname,$args){
 	global $session;
 	switch ($hookname) {
 	case "scene":
-		// A quest whose accept or step action runs on this page may show its own banner (it answers the hook too).
+		// A quest whose accept or step action runs on this page may show its own banner, because it answers this hook too.
 		if ($args['script'] === 'runmodule.php' && ($_GET['module'] ?? '') === 'questhall' && empty($args['file'])) {
 			$args['file'] = 'assets/questhall/scene.webp';
 			$args['alt'] = translate_inline("The Quest Hall");
@@ -120,8 +120,8 @@ function questhall_dohook($hookname,$args){
 		}
 		break;
 	case "charstats":
-		// A card for the quests in progress. The panel draws the rows a module adds after the Buffs card, and the same
-		// label for the section and the row makes the game draw a card, as it draws Buffs.
+		// A card for the quests in progress. The panel draws the rows a module adds after the Buffs card, and giving the section
+		// and the row the same label makes the game draw a card, as it does for Buffs.
 		if (empty($session['user']['loggedin'])) break;
 		require_once("modules/lib/questhall.php");
 		$card = questhall_stat_card();
@@ -134,7 +134,7 @@ function questhall_dohook($hookname,$args){
 		db_query("DELETE FROM " . db_prefix("questhall_log"));
 		break;
 	case "faq-entries":
-		// Asked for visitors too: nothing per player is read here, only the hall's settings. 'page' => true gives the
+		// Visitors are asked too, so nothing about the player is read here, only the hall's settings. 'page' => true gives the
 		// module its own F.A.Q. page (petition.php?op=faqmodules&module=questhall), titled by 'pagetitle'.
 		$args['entries'] = questhall_faq_entries();
 		$args['page'] = true;
@@ -145,9 +145,9 @@ function questhall_dohook($hookname,$args){
 }
 
 /**
- * The questions the hall adds to the F.A.Q. (hook faq-entries): plain data, texts in English (the
- * game translates them in the schema of this module), and the settings of the hall read now, so the answers match the
- * game. Nothing about a player is read: the hook is asked for visitors too.
+ * The questions the hall adds to the F.A.Q. (hook faq-entries). They are plain English data, which the game translates in
+ * this module's schema, and the hall's current settings are read so the answers match the game. Nothing about a player is
+ * read, because visitors are asked too.
  */
 function questhall_faq_entries(): array {
 	require_once("modules/lib/questhall.php");
@@ -159,7 +159,7 @@ function questhall_faq_entries(): array {
 		'text' => "Accept a quest in the Quest Hall, or someone may stop you in the village and ask for your help. Each step of a quest gives you an action, shown as a button in the hall under your quest; some steps happen in the forest instead. The Quests card in your character panel shows where you are in each quest. "
 			. ($max === 1 ? "You can be on one quest at a time." : "You can be on up to " . $max . " quests at once."));
 	$buys = array();
-	if (($cost = questhall_cost("cost_gold")) > 0) $buys[] = "gold, " . number_format((int)get_module_setting("goldper", "questhall")) . " for each of your levels (" . $cost . " " . ($cost === 1 ? "point" : "points") . ")";
+	if (($cost = questhall_cost("cost_gold")) > 0) $buys[] = "gold, " . number_format((int)get_module_setting("goldper", "questhall")) . " per level (" . $cost . " " . ($cost === 1 ? "point" : "points") . ")";
 	if (($cost = questhall_cost("cost_gem")) > 0) $buys[] = "a gem (" . $cost . " " . ($cost === 1 ? "point" : "points") . ")";
 	if (($cost = questhall_cost("cost_exp")) > 0) {
 		$percent = max(1, min(50, (int)get_module_setting("exppct", "questhall")));
@@ -185,9 +185,9 @@ function questhall_faq_entries(): array {
 }
 
 /**
- * The text of the Quests card of the character panel: each quest in progress, its title and the text of its current
+ * The text of the Quests card in the character panel: each quest in progress with its title and the text of its current
  * step (cut to 60 characters, colour codes dropped), or "" when the player is on no quest. Text from other modules is
- * made safe for the panel, which accepts markup.
+ * escaped first, because the panel accepts markup.
  */
 function questhall_stat_card(): string {
 	$safe = static fn (string $text): string => htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
@@ -223,7 +223,7 @@ function questhall_cost(string $setting): int {
 }
 
 /**
- * The rewards other modules put on sale in the hook questhall-rewards, each array('module'=>, 'id'=>, 'label'=>,
+ * The rewards other modules put on sale through the questhall-rewards hook, each array('module'=>, 'id'=>, 'label'=>,
  * 'cost'=>), checked and cleaned. The first entry for a module and id wins.
  */
 function questhall_hook_offers(): array {
@@ -247,15 +247,15 @@ function questhall_hook_offers(): array {
 }
 
 /**
- * Everything on sale now, the built-in rewards first. Each entry has key, label, cost, and blocked: "" when it can be
- * bought, else why not (the hall shows that in place of the button). Hook entries also have module and id.
+ * Everything on sale now, the built-in rewards first. Each entry has key, label, cost and blocked, where blocked is "" when
+ * it can be bought and otherwise says why not (the hall shows that in place of the button). Hook entries also have module and id.
  */
 function questhall_offers(): array {
 	global $session;
 	$offers = array();
 	if (($cost = questhall_cost("cost_gold")) > 0) {
 		$offers[] = array('key' => 'gold', 'cost' => $cost, 'blocked' => '',
-			'label' => sprintf_translate("Gold: %s for each of your levels (%s now)", number_format((int)get_module_setting("goldper", "questhall")), number_format(questhall_gold_amount())));
+			'label' => sprintf_translate("Gold: %s per level (%s now)", number_format((int)get_module_setting("goldper", "questhall")), number_format(questhall_gold_amount())));
 	}
 	if (($cost = questhall_cost("cost_gem")) > 0) {
 		$offers[] = array('key' => 'gem', 'cost' => $cost, 'blocked' => '', 'label' => translate_inline("One gem"));
@@ -285,12 +285,12 @@ function questhall_buy_url(array $offer): string {
 	return $url;
 }
 
-/** The name of a purchase's action token: one for each reward, as the game keeps one token for each name. */
+/** The name of a purchase's action token: one per reward, because the game keeps one token per name. */
 function questhall_buy_scope(array $offer): string {
 	return "questhall-" . $offer['key'] . ($offer['key'] === 'hook' ? "-" . $offer['module'] . "-" . $offer['id'] : "");
 }
 
-/** What a purchase's token is bound to: the player, the reward, its price and the points spent so far. */
+/** What a purchase's token is tied to: the player, the reward, its price and the points spent so far. */
 function questhall_buy_context(array $offer): string {
 	global $session;
 	return (int)$session['user']['acctid'] . ":" . $offer['key'] . ":" . $offer['cost'] . ":" . questhall_spent();
@@ -307,7 +307,7 @@ function questhall_fresh(): array {
 }
 
 /**
- * Buys one reward for the player, all or nothing: the points, the reward and the debuglog line are written in one
+ * Buys one reward for the player, all or nothing. The points, the reward and the debuglog line are written together in one
  * player mutation. Returns the text to show. Throws a DomainException when nothing was bought.
  */
 function questhall_buy(array $offer): string {
@@ -374,7 +374,7 @@ function questhall_buy(array $offer): string {
 	return (string)$message;
 }
 
-/** The text of a quest's current step: what the quest module sets in the hook questhall-steptext, else "Step N.". */
+/** The text of a quest's current step. It is what the quest module sets in the questhall-steptext hook, or "Step N." if it sets nothing. */
 function questhall_step_text(string $quest): string {
 	$step = questhall_step($quest);
 	$shown = modulehook("questhall-steptext", array('quest' => $quest, 'step' => $step, 'text' => ''));
@@ -388,9 +388,9 @@ function questhall_valid_id($id): bool {
 }
 
 /**
- * The quests other modules put on the board with the hook questhall-offers, each array('module'=>, 'id'=>, 'title'=>,
+ * The quests other modules put on the board through the questhall-offers hook, each array('module'=>, 'id'=>, 'title'=>,
  * 'text'=>), checked and cleaned. An entry counts only while its module is switched on, its id is valid, it has a title
- * and the player may start the module's quest now (questhall_can_start()); the first entry for a module and id wins.
+ * and the player may start the module's quest now (questhall_can_start()). The first entry for a module and id wins.
  * The list is empty when the player is on as many quests as the hall allows.
  */
 function questhall_board(): array {
@@ -413,9 +413,9 @@ function questhall_board(): array {
 }
 
 /**
- * The step actions the quest $quest, a quest the player is on, offers for its current step with the hook
- * questhall-actions (only that module is asked), each array('module'=>, 'id'=>, 'label'=>), checked and cleaned. An entry
- * counts only when its module is the quest itself and it has a valid id and a label; the first entry for an id wins.
+ * The step actions that $quest, a quest the player is on, offers for its current step through the questhall-actions hook
+ * (only that module is asked), each array('module'=>, 'id'=>, 'label'=>), checked and cleaned. An entry counts only when its
+ * module is the quest itself and it has a valid id and a label. The first entry for an id wins.
  */
 function questhall_step_actions(string $quest): array {
 	if (!questhall_on_quest($quest)) return array();
@@ -440,18 +440,18 @@ function questhall_find_entry(array $list, string $module, string $id) {
 	return false;
 }
 
-/** The name of the action token of a board entry ("accept") or a step action ("act"): one for each entry. */
+/** The name of the action token of a board entry ("accept") or a step action ("act"), one per entry. */
 function questhall_entry_scope(string $op, array $entry): string {
 	return "questhall-" . $op . "-" . $entry['module'] . "-" . $entry['id'];
 }
 
-/** What that token is bound to: the player, the entry and, for a step action, the step it was offered at. */
+/** What that token is tied to: the player, the entry and, for a step action, the step it was offered at. */
 function questhall_entry_context(string $op, array $entry, int $step): string {
 	global $session;
 	return (int)$session['user']['acctid'] . ":" . $op . ":" . $entry['module'] . ":" . $entry['id'] . ":" . $step;
 }
 
-/** The form with one button for a board entry ($op "accept") or a step action ($op "act"), a POST with a one-use token. */
+/** The form with one button for a board entry ($op "accept") or a step action ($op "act"). It is a POST with a one-use token. */
 function questhall_button_form(array $entry, string $op, int $step): string {
 	$label = $op === 'accept' ? translate_inline("Accept") : $entry['label'];
 	$url = "runmodule.php?module=questhall&op=" . $op . "&from=" . $entry['module'] . "&id=" . $entry['id'];
@@ -460,8 +460,8 @@ function questhall_button_form(array $entry, string $op, int $step): string {
 }
 
 /**
- * Runs an accepted quest ($op "accept") or a step action ($op "act") after its token was consumed. The module named in
- * the entry answers the hook questhall-accept or questhall-act with its own text and sets accepted or done to true; if it
+ * Runs an accepted quest ($op "accept") or a step action ($op "act") after its token has been used up. The module named in
+ * the entry answers the questhall-accept or questhall-act hook with its own text and sets accepted or done to true. If it
  * does not, or the entry is false (not on offer now), the page says that nothing happens.
  */
 function questhall_page_action(string $op, $entry): void {
@@ -478,18 +478,18 @@ function questhall_page_action(string $op, $entry): void {
 	if (!$done) output("`7Nothing happens.`n");
 }
 
-/** The name of the action token of "Abandon quest" ($op "abandon") or its confirmation ($op "abandonyes"): one for each quest. */
+/** The name of the action token of "Abandon quest" ($op "abandon") or its confirmation ($op "abandonyes"), one per quest. */
 function questhall_abandon_scope(string $op, string $quest): string {
 	return "questhall-" . $op . "-" . $quest;
 }
 
-/** What that token is bound to: the player, the operation and the quest. */
+/** What that token is tied to: the player, the operation and the quest. */
 function questhall_abandon_context(string $op, string $quest): string {
 	global $session;
 	return (int)$session['user']['acctid'] . ":" . $op . ":" . $quest;
 }
 
-/** The form with one button for "Abandon quest" ($op "abandon") or its confirmation "Abandon" ($op "abandonyes"): a POST with a one-use token. */
+/** The form with one button for "Abandon quest" ($op "abandon") or its confirmation "Abandon" ($op "abandonyes"). It is a POST with a one-use token. */
 function questhall_abandon_form(string $quest, string $op): string {
 	$label = $op === 'abandon' ? translate_inline("Abandon quest") : translate_inline("Abandon");
 	$url = "runmodule.php?module=questhall&op=" . $op . "&quest=" . $quest;
@@ -498,9 +498,9 @@ function questhall_abandon_form(string $quest, string $op): string {
 }
 
 /**
- * The page of "Abandon quest" ($op "abandon": asks, with "Abandon" and "Keep it") and of its confirmation ($op "abandonyes":
- * drops the quest). $quest is "" when the request was not a valid one (see questhall_run()), and the page says that
- * nothing happens.
+ * The page for "Abandon quest" ($op "abandon", which asks with "Abandon" and "Keep it") and for its confirmation ($op
+ * "abandonyes", which drops the quest). $quest is "" when the request was not valid (see questhall_run()), and the page then
+ * says that nothing happens.
  */
 function questhall_page_abandon(string $op, string $quest): void {
 	if ($quest === '') {
@@ -564,8 +564,8 @@ function questhall_run(){
 	}
 	if ($op === 'buy') $op = 'hall';
 
-	// A quest accepted from the board, or a step action: the entry must be on offer now. The token is consumed first, so a
-	// reloaded or forged form stops here; the module answers the hook after the page is open, so its text is on the page.
+	// A quest accepted from the board, or a step action. The entry must be on offer now. The token is used up first, so a
+	// reloaded or forged form stops here, and the module answers the hook after the page is open so its text lands on the page.
 	$ran = null;
 	if (($op === 'accept' || $op === 'act') && $post) {
 		$from = (string)httpget('from');
@@ -583,9 +583,9 @@ function questhall_run(){
 	}
 	if ($op === 'accept' || $op === 'act') $op = 'hall';
 
-	// Abandoning a quest, in two POSTs: "Abandon quest" opens a page that asks, and its "Abandon" button does it. Each has its
-	// own one-use token, bound to the player and the quest. A GET, a setting that is off or a quest the player is not on
-	// changes nothing and the page says that nothing happens; a stale token is refused like the other actions.
+	// Abandoning a quest takes two POSTs: "Abandon quest" opens a page that asks, and its "Abandon" button does it. Each has its
+	// own one-use token, tied to the player and the quest. A GET, a setting that is off or a quest the player is not on
+	// changes nothing and the page says that nothing happens. A stale token is refused like the other actions.
 	$abandon = null;
 	if ($op === 'abandon' || $op === 'abandonyes') {
 		$quest = (string)httpget('quest');
@@ -714,8 +714,8 @@ const QUESTHALL_LOG_LINES = 100;
  * What the quest log page shows (1.2.0), worked out from the player's log lines, oldest first, and the quests in
  * progress (module => title, in the order they were started). The tabs are the quests in progress first, then the other
  * quests by their newest line, newest first (at most QUESTHALL_LOG_TABS), and "All". Lines of the old quest
- * QUESTHALL_POINTS_EVENT (written by versions before 1.2.0) are ignored. $quest is the quest asked for and $show 'all';
- * anything else, or a quest with no line for this player, gives the first tab. Returns array(
+ * QUESTHALL_POINTS_EVENT (written by versions before 1.2.0) are ignored. $quest is the quest asked for, and $show is 'all'
+ * for the All tab. Anything else, or a quest with no line for this player, gives the first tab. Returns array(
  *   'tabs' => list of array('key' => module or 'all', 'title' => label without colour codes),
  *   'view' => 'quest' | 'all' | 'none', 'key' => the selected tab's key,
  *   'rows' => the lines to show (a quest: its newest QUESTHALL_LOG_LINES, oldest first; all: the newest 20, newest first),
@@ -807,7 +807,7 @@ function questhall_page_log(){
 	$active = questhall_quests();
 	$view = questhall_log_view(array_reverse($rows), $active, httpget("quest"), httpget("show"));
 
-	// The game's tab row (.rz-tabs is a flex row); no list, so no bullets (inline styles are blocked by the CSP).
+	// This uses the game's tab row (.rz-tabs is a flex row). It is not a list, so there are no bullets, because the CSP blocks inline styles.
 	rawoutput("<div class='rz-tabs' role='tablist' aria-label='" . htmlspecialchars(translate_inline("Your quest log"), ENT_QUOTES, 'UTF-8') . "'>");
 	foreach ($view['tabs'] as $tab) {
 		$url = questhall_log_url($tab['key']);

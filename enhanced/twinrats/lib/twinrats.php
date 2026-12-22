@@ -5,28 +5,28 @@ The Twin Rats: the functions of the module twinrats. Load them with
     require_once("modules/lib/twinrats.php");
 Every function starts with twinrats_. The module is one forest special event with two faces: the small white rat (Pearl), who sits
 by the path and is petted, fed, kicked or left alone, and her twin, the great black rat (Soot), who comes by later and answers to
-how she was treated. What the player did is kept in the player's preference treat until the next dragon kill. The notes in
-README.md describe the rules.
+how she was treated. What the player did is kept in the player's preference treat until the next dragon kill. README.md
+describes the rules.
 */
 
-/** The module's name, as the game keeps its settings and the players' preferences under it. */
+/** The module's name, which the game files its settings and the players' preferences under. */
 const TWINRATS_MODULE = 'twinrats';
-/** The chance the module registers for its event; the chance that counts is worked out by the collect-events hook. */
+/** The chance the module registers for its event. The collect-events hook works out the chance that counts. */
 const TWINRATS_MARK = 10;
 /** What the player did to the white rat, as kept in the preference treat. */
 const TWINRATS_TREATS = array('petted', 'fed', 'walked', 'kicked', 'settled');
 /**
- * What marks Soot's fight in the stored fight (its createdby), so the hooks of the fight know it, and the creatureid his fight
- * carries: the number of no creature of the game, so the fight page has no portrait of a stock creature for him.
+ * The mark Soot's fight carries in the stored fight (its createdby), so the fight's hooks can recognise it, and the creatureid
+ * his fight uses. That number belongs to no creature in the game, so the fight page does not show a stock creature's portrait for him.
  */
 const TWINRATS_FIGHT_MARK = 'twinrats';
 const TWINRATS_FIGHT_ID = 2000000000;
 
 /**
- * How Soot is toughened at the setting sootstrength of 100 percent: the share of the way he moves up to the creature of the next level
- * (attack, defense and hitpoints), and the share of hitpoints he has on top. Both grow and shrink with the setting. Tuned with
- * lotgd-modules-tools/testgame/simTR.php, which plays the fight with the game's own damage rolls: a player with a weapon and armor fit
- * for their level wins about four fights in five at every level.
+ * How Soot is toughened when the setting sootstrength is 100 percent. The first number is how far he moves up toward the creature of
+ * the next level (attack, defense and hitpoints), and the second is the share of extra hitpoints on top. Both grow and shrink with
+ * the setting. They were tuned with lotgd-modules-tools/testgame/simTR.php, which plays the fight with the game's own damage
+ * rolls: a player with a weapon and armor fit for their level wins about four fights in five at every level.
  */
 const TWINRATS_SOOT_LIFT = 0.4;
 const TWINRATS_SOOT_HEALTH = 0.15;
@@ -36,7 +36,7 @@ function twinrats_h(string $text): string {
 	return htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-/** True while the event page is being drawn in this request, so the scene hook can show the module's banner. */
+/** True while this request is showing the event page, so the scene hook knows to add the module's banner. */
 function twinrats_scene(?bool $set = null): bool {
 	static $on = false;
 	if ($set !== null) $on = $set;
@@ -58,7 +58,7 @@ function twinrats_news(): bool {
 
 /**
  * How the player of this request treated the white rat since the last dragon kill: one of TWINRATS_TREATS, or "" for never met.
- * "settled" is a player who kicked her and then beat Soot in the fight: the grudge is over until the next dragon kill.
+ * "settled" means the player kicked her and then beat Soot in the fight, so the grudge is over until the next dragon kill.
  */
 function twinrats_treat(): string {
 	$value = (string)get_module_pref('treat', TWINRATS_MODULE);
@@ -82,12 +82,12 @@ function twinrats_hunted(): bool {
 	return (int)get_module_pref('hunted', TWINRATS_MODULE) === 1;
 }
 
-/** The hook newday: the black rat may hunt a player again. */
+/** The newday hook. The black rat may hunt a player again. */
 function twinrats_newday(): void {
 	if ((int)get_module_pref('hunted', TWINRATS_MODULE) !== 0) set_module_pref('hunted', 0, TWINRATS_MODULE);
 }
 
-/** The hook dragonkill: what the rats remember is wiped, the grudge with it. */
+/** The dragonkill hook. What the rats remember is wiped, and the grudge with it. */
 function twinrats_forget(): void {
 	set_module_pref('treat', '', TWINRATS_MODULE);
 	set_module_pref('soot', '', TWINRATS_MODULE);
@@ -100,8 +100,8 @@ function twinrats_white_ready(): bool {
 }
 
 /**
- * The black rat has something to do with this player: a player who has been unkind is hunted once a day, until the dragon kill;
- * any other player gets his one answer to what they did (or to not having met her), until what they did changes. A player who
+ * The black rat has something to do with this player. A player who has been unkind is hunted once a day until the dragon kill.
+ * Any other player gets his one answer to what they did (or to not having met her), until what they did changes. A player who
  * has beaten him (settled) is left alone until the dragon kill.
  */
 function twinrats_black_ready(): bool {
@@ -112,8 +112,8 @@ function twinrats_black_ready(): bool {
 }
 
 /**
- * What each rat weighs among the forest's events for this player of this request: the setting for a rat that has something to do,
- * else 0.
+ * What each rat weighs among the forest's events for the player of this request: the setting's value for a rat that has something
+ * to do, and 0 for one that has not.
  * @return array{white: int, black: int}
  */
 function twinrats_weights(): array {
@@ -124,10 +124,10 @@ function twinrats_weights(): array {
 }
 
 /**
- * The hook collect-events: gives the module's event the chance its settings say on every draw (the two rats' chances together, up
- * to 100), and 0 when neither rat has anything to do with this player, then shares the draw out among the events again as the
- * game's module_collect_events() does. The game takes only a plain number as an event's chance, so the settings cannot be the
- * registered chance. An event a staff setting has blocked (chance 0) stays at 0.
+ * The collect-events hook. On every draw it gives the module's event the chance its settings say (the two rats' chances added
+ * together, up to 100), or 0 when neither rat has anything to do with this player. It then recalculates each event's share of the
+ * draw, as the game's module_collect_events() does. The game takes only a plain number as an event's chance, so the settings
+ * cannot be the registered chance. An event that is already blocked (chance 0) stays at 0.
  * @param array<int, mixed> $events
  * @return array<int, mixed>
  */
@@ -165,9 +165,9 @@ function twinrats_collect_events(array $events): array {
 // The event.
 
 /**
- * Which rat the event is about: "white" or "black", kept in the player's specialmisc as "twinrats:<rat>" while the event is open, so
- * a page reloaded or a choice made on it is about the same rat. A new draw chooses by the rats' weights; "" when neither rat has
- * anything to do with the player any more (the settings changed between the draw and the page).
+ * Which rat the event is about, "white" or "black". It is kept in the player's specialmisc as "twinrats:<rat>" while the event is
+ * open, so a reloaded page or a choice made on it is about the same rat. A new draw picks by the rats' weights. The result is ""
+ * when neither rat has anything to do with the player any more (the settings changed between the draw and the page).
  */
 function twinrats_pick(): string {
 	global $session;
@@ -179,25 +179,25 @@ function twinrats_pick(): string {
 	return e_rand(1, $total) <= $weights['white'] ? 'white' : 'black';
 }
 
-/** The event is over: nothing stays open. */
+/** Ends the event, so nothing stays open. */
 function twinrats_close(): void {
 	global $session;
 	$session['user']['specialinc'] = '';
 	$session['user']['specialmisc'] = '';
 }
 
-/** The name of the one-use action token of a choice. */
+/** The name of the one-use action token for a choice. */
 function twinrats_token_scope(string $op): string {
 	return "twinrats-" . $op;
 }
 
-/** What that token is bound to: the player, the choice, the place the event runs under, the rat and what the rats remember now. */
+/** What that token is tied to: the player, the choice, where the event runs, the rat and what the rats remember now. */
 function twinrats_context(string $op, string $baseLink, string $rat): string {
 	global $session;
 	return hash('sha256', json_encode(array((int)($session['user']['acctid'] ?? 0), $op, $baseLink, $rat, twinrats_treat(), twinrats_seen(), twinrats_hunted()), JSON_THROW_ON_ERROR));
 }
 
-/** The form with the button of one choice: a POST with the game's form token and the one-use action token. */
+/** The form with the button for one choice. It is a POST carrying the game's form token and the one-use action token. */
 function twinrats_form(string $op, string $baseLink, string $rat, string $label, bool $primary = false): string {
 	$url = $baseLink . "op=" . $op;
 	addnav("", $url);
@@ -212,7 +212,7 @@ function twinrats_is_choice(array $ops): bool {
 	return in_array((string)httpget('op'), $ops, true) && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST';
 }
 
-/** The event: $type is "forest", $baseLink the address the game runs it under (the module's _runevent() passes both). */
+/** The event. $type is "forest" and $baseLink is the address the game runs it under; the module's _runevent() passes both. */
 function twinrats_event(string $type, string $baseLink): void {
 	twinrats_scene(true);
 	$rat = twinrats_pick();
@@ -229,7 +229,7 @@ function twinrats_event(string $type, string $baseLink): void {
 	else twinrats_visit($baseLink);
 }
 
-/** The white rat, Pearl: the offer, or the choice made on it. */
+/** The white rat, Pearl. This shows the offer, or handles the choice made on it. */
 function twinrats_white(string $baseLink): void {
 	global $session;
 	require_once("lib/http.php");
@@ -242,7 +242,7 @@ function twinrats_white(string $baseLink): void {
 		twinrats_choose_white((string)httpget('op'), $baseLink);
 		return;
 	}
-	// The offer. The event stays open until a choice is made, so a reload shows it again.
+	// The offer. The event stays open until the player chooses, so reloading the page shows it again.
 	$session['user']['specialinc'] = 'module:' . TWINRATS_MODULE;
 	$session['user']['specialmisc'] = 'twinrats:white';
 	output("`7Where the path bends round an old oak, a small white rat sits on a mossy root, washing her whiskers with both paws. She is no bigger than your fist, with eyes like two pink beads. She sees you and does not run. Her nose twitches, and she looks at your hands.`n`n");
@@ -266,9 +266,9 @@ function twinrats_white(string $baseLink): void {
 }
 
 /**
- * A choice made on the white rat. The form's tokens are checked first (a POST with the player's form token, and the one-use action
- * token the offer's form carried: a link, a stale form or a repeated one is refused and changes nothing). The change is then made in
- * one player mutation, which locks the account and checks everything again.
+ * Handles the player's choice on the white rat. The form's tokens are checked first: it must be a POST with the player's form token
+ * and the one-use action token from the offer's form. A link, a stale form or a repeated one is refused and changes nothing. The
+ * change itself then runs in one player mutation, which locks the account and checks everything again.
  */
 function twinrats_choose_white(string $op, string $baseLink): void {
 	global $session;
@@ -305,9 +305,10 @@ function twinrats_choose_white(string $op, string $baseLink): void {
 }
 
 /**
- * The change of a choice on the white rat, inside the player mutation: checked again under the account's lock (the player has not
- * met her since the last dragon kill, and has the gold or the forest fights a meal costs), then paid, then remembered in the
- * preference treat, and the event is over. Returns what was paid. Throws a DomainException when nothing may be done.
+ * The change a choice on the white rat makes, run inside the player mutation. Under the account's lock it first checks again that
+ * the player has not met her since the last dragon kill and has the gold or forest fights a meal costs. It then takes the payment,
+ * remembers the choice in the preference treat and ends the event. Returns what was paid. Throws a DomainException when nothing
+ * may be done.
  * @return array{gold: int, turns: int}
  */
 function twinrats_do_white(string $op): array {
@@ -348,8 +349,8 @@ function twinrats_do_white(string $op): array {
 }
 
 /**
- * The black rat, Soot, for a player who has not kicked her twin: he answers once to what the player did (or did not do), as a
- * change of state in one player mutation, and the event is over at once, so a reload has nothing to repeat.
+ * The black rat, Soot, visiting a player who has not kicked her twin. He answers once to what the player did (or did not do), in
+ * one player mutation, and the event ends at once, so a reload has nothing to repeat.
  */
 function twinrats_visit(string $baseLink): void {
 	global $session;
@@ -381,10 +382,10 @@ function twinrats_visit(string $baseLink): void {
 }
 
 /**
- * Soot's answer to a player who has not been unkind, inside the player mutation: the answer is recorded (he gives each answer once
- * until what the player did changes). For petting there is one reward, picked at random from the gold, a gem and the blessing; for
- * feeding the blessing and one of the gold or the gem. A reward the settings switch off is not picked. Returns what was given.
- * Throws a DomainException when this answer was already given, or when the player is hunted instead.
+ * Soot's answer to a player who has not been unkind, run inside the player mutation. The answer is recorded, because he gives each
+ * answer only once until what the player did changes. Petting earns one reward, picked at random from the gold, a gem and the
+ * blessing. Feeding earns the blessing plus either the gold or the gem. A reward the settings switch off is not picked. Returns
+ * what was given. Throws a DomainException when this answer was already given or when the player is hunted instead.
  * @return array{gold: int, gems: int, blessing: bool}
  */
 function twinrats_do_visit(string $key): array {
@@ -442,7 +443,7 @@ function twinrats_curse_buff(): ?array {
 		'activate' => 'offense,defense', 'schema' => 'module-twinrats');
 }
 
-/** Soot hunting a player who kicked his twin: the offer of a fight or a run, or the choice made on it. */
+/** Soot hunting a player who kicked his twin. This shows the offer of a fight or a run, or handles the choice made on it. */
 function twinrats_hunt(string $baseLink): void {
 	global $session;
 	require_once("lib/http.php");
@@ -450,7 +451,7 @@ function twinrats_hunt(string $baseLink): void {
 		twinrats_choose_black((string)httpget('op'), $baseLink);
 		return;
 	}
-	// The offer. The event stays open until a choice is made, so a reload shows it again.
+	// The offer. The event stays open until the player chooses, so reloading the page shows it again.
 	$session['user']['specialinc'] = 'module:' . TWINRATS_MODULE;
 	$session['user']['specialmisc'] = 'twinrats:black';
 	output("`7The track ahead is blocked. A rat as big as a hound sits in it, black as a burnt log, with whiskers like knitting needles and yellow teeth as long as your fingers. Behind him, half hidden in the bracken, you see a small white rat with pink eyes, and you know where you have seen her before.`n`n");
@@ -461,7 +462,7 @@ function twinrats_hunt(string $baseLink): void {
 	addnav("R?Run for it", $baseLink . "op=flee");
 }
 
-/** A choice made on the hunt: the tokens first, then the change in one player mutation. */
+/** Handles a choice on the hunt: the tokens are checked first, then the change runs in one player mutation. */
 function twinrats_choose_black(string $op, string $baseLink): void {
 	global $session;
 	require_once("lib/player_mutation.php");
@@ -497,10 +498,10 @@ function twinrats_choose_black(string $op, string $baseLink): void {
 }
 
 /**
- * The change of a choice on the hunt, inside the player mutation: Soot hunts the player at most once a day. Standing to fight stores
- * a forest fight with him (the game's own fight page runs it); running away gets away with the chance of the setting escapechance,
- * else the curse is laid on the player. Returns "fight", "escaped", "cursed" or "mauled" (running away failed and the settings give
- * no curse). Throws a DomainException when the hunt is not on any more.
+ * The change a choice on the hunt makes, run inside the player mutation. Soot hunts the player at most once a day. Standing to
+ * fight stores a forest fight with him, which the game's own fight page runs. Running away succeeds with the chance set in
+ * escapechance, and otherwise the curse is laid on the player. Returns "fight", "escaped", "cursed" or "mauled" (running away
+ * failed and the settings give no curse). Throws a DomainException when the hunt is not on any more.
  */
 function twinrats_do_black(string $op): string {
 	if (twinrats_key() !== 'kicked' || ($op !== 'face' && $op !== 'flee')) throw new DomainException('Not hunted.');
@@ -511,7 +512,7 @@ function twinrats_do_black(string $op): string {
 			debuglog('was caught by a great black rat and fought him (The Twin Rats)');
 			return 'fight';
 		}
-		// The game has no creature to take his strength from: he curses instead.
+		// The game has no creature to take his strength from, so he curses instead.
 	} elseif (e_rand(1, 100) <= twinrats_int_setting('escapechance', 0, 100)) {
 		return 'escaped';
 	}
@@ -523,9 +524,9 @@ function twinrats_do_black(string $op): string {
 }
 
 /**
- * Stores a forest fight with Soot in the player's account, as the forest does for its own fights (type "forest"): the strength of
- * a creature of the game of the player's level, toughened as the setting sootstrength says, with his own name and words and no gold.
- * The game's fight page (forest.php?op=fight) runs it, with the fight's rewards and losses as for any forest fight. Returns false
+ * Stores a forest fight with Soot in the player's account, the way the forest does for its own fights (type "forest"). He gets the
+ * strength of a game creature of the player's level, toughened as the setting sootstrength says, with his own name and words and
+ * no gold. The game's fight page (forest.php?op=fight) runs it, with the same rewards and losses as any forest fight. Returns false
  * when the game has no forest creature to take the strength from.
  */
 function twinrats_start_fight(): bool {
@@ -533,15 +534,15 @@ function twinrats_start_fight(): bool {
 	require_once("lib/forestoutcomes.php");
 	$level = max(1, (int)$session['user']['level']);
 	$table = db_prefix('creatures');
-	// The base is a forest creature of the player's level (or the nearest one below it), with the game's own buff for dragon kills.
+	// The base is a forest creature of the player's level (or the nearest one below it), with the game's own boost for dragon kills.
 	$rows = db_query("SELECT * FROM $table WHERE forest=1 AND creatureattack>0 AND creaturelevel<=? ORDER BY creaturelevel DESC, RAND() LIMIT 1", true, array($level));
 	if (count($rows) === 0) $rows = db_query("SELECT * FROM $table WHERE forest=1 AND creatureattack>0 ORDER BY creaturelevel, RAND() LIMIT 1");
 	if (count($rows) === 0) return false;
 	$base = $rows[0];
 	$badguy = buffbadguy($base + array('playerstarthp' => $session['user']['hitpoints'], 'diddamage' => 0));
-	// Then he is toughened by the setting sootstrength (100 percent is the plan, tuned so that a player with gear fit for their level wins
-	// about four fights in five): he moves a share of the way up to the creature of the next level (none above the highest one of the
-	// game), and has more hitpoints.
+	// Then the setting sootstrength toughens him. At 100 percent, which is tuned so that a player with gear fit for their level wins
+	// about four fights in five, he moves part of the way up to the creature of the next level (not above the game's highest) and
+	// gets more hitpoints.
 	$strength = twinrats_int_setting('sootstrength', 50, 200) / 100;
 	$next = db_query("SELECT creaturehealth, creatureattack, creaturedefense FROM $table WHERE forest=1 AND creatureattack>0 AND creaturelevel=? ORDER BY creatureid LIMIT 1", true, array((int)$base['creaturelevel'] + 1));
 	$lift = count($next) > 0 ? min(1, TWINRATS_SOOT_LIFT * $strength) : 0;
@@ -556,8 +557,8 @@ function twinrats_start_fight(): bool {
 	$badguy['creaturelose'] = "Soot sits down in the leaves and licks a paw. \"Well fought,\" he says. \"We are quits.\"";
 	$badguy['creaturewin'] = "Soot sits on your chest, counts your ribs, and leaves you there to think it over.";
 	$badguy['creaturegold'] = 0;
-	// Marked as Soot's, so the hooks of the fight know him, and given an ID no creature of the game has, so the fight page does not show
-	// the stock creature's picture (the creatureportrait hook then gives him a picture of his own).
+	// He is marked as Soot's so the fight's hooks recognise him, and given an ID no game creature has, so the fight page does not show
+	// the stock creature's picture (the creatureportrait hook then gives him his own).
 	$badguy['createdby'] = TWINRATS_FIGHT_MARK;
 	$badguy['creatureid'] = TWINRATS_FIGHT_ID;
 	$badguy['playerstarthp'] = $session['user']['hitpoints'];
@@ -568,8 +569,8 @@ function twinrats_start_fight(): bool {
 }
 
 /**
- * The hook battle-victory, called for every foe the player has beaten: when it is Soot (marked in his fight), the grudge is settled
- * and the player is left alone until the next dragon kill. Only a player who is hunted can have this fight.
+ * The battle-victory hook, called for every foe the player beats. When the foe is Soot (marked in his fight), the grudge is settled
+ * and the player is left alone until the next dragon kill. Only a hunted player can have this fight.
  * @param array<string, mixed> $badguy
  * @return array<string, mixed>
  */
@@ -581,14 +582,14 @@ function twinrats_battle_victory(array $badguy): array {
 }
 
 /**
- * The hook creatureportrait: the fight page asks for the kind of picture a foe with no picture of its own gets. Soot is a beast.
+ * The creatureportrait hook. The fight page asks what kind of picture a foe with none of its own should get, and Soot is a beast.
  * @param array<string, mixed> $args
  * @return array<string, mixed>
  */
 function twinrats_creature_portrait(array $args): array {
 	if (is_array($args['creature'] ?? null) && ($args['creature']['createdby'] ?? '') === TWINRATS_FIGHT_MARK) {
 		$args['type'] = 'beast';
-		// His own picture, for a game that lets a module name one; a game that does not simply ignores the key.
+		// His own picture, for a game that lets a module name one. A game that does not will simply ignore the key.
 		$args['src'] = 'assets/twinrats/soot.webp';
 	}
 	return $args;
@@ -598,8 +599,8 @@ function twinrats_creature_portrait(array $args): array {
 // The F.A.Q.
 
 /**
- * The questions the Twin Rats add to the F.A.Q. (hook faq-entries): plain data in English (the game translates them in the schema of
- * the module), the rules read from the settings now. Nothing about a player is read: the hook is asked for visitors too.
+ * The questions the Twin Rats add to the F.A.Q. (hook faq-entries). They are plain English data, which the game translates in the
+ * module's schema, and the rules are read from the current settings. Nothing about a player is read, because visitors are asked too.
  */
 function twinrats_faq_entries(): array {
 	$entries = array();

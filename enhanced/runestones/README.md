@@ -1,6 +1,6 @@
 # The Rune Stones
 
-`runestones.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`runestones.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -123,7 +123,7 @@ the event off.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `runestones` is on the game's compatible module
    list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends
    aside). On Resurrection itself, which installs only its bundled modules, add `'runestones'` to `resurrection_bundled_modules()`
-   and `'runestones' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   and `'runestones' => '1.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 I used the game's `collect-events` hook for the chance, `newday` for the gifts, `delete_character`, `dragonkill`, `game-reset` and
@@ -133,16 +133,16 @@ I used the game's `collect-events` hook for the chance, `newday` for the gifts, 
 ## Settings
 | Setting | Description | Type | Default |
 |---|---|---|---|
-| forestchance | Chance of the spring among the forest's special events (0 turns it off; 100 is as likely as most of them) | int 0 to 100 | 25 |
-| travelchance | Chance of the spring among the special events on the roads between villages (0 turns it off) | int 0 to 100 | 25 |
+| forestchance | How likely the spring is among the forest's special events (0 turns it off; 100 is about as likely as most of the others) | int 0 to 100 | 25 |
+| travelchance | How likely the spring is among the special events on the roads between villages (0 turns it off) | int 0 to 100 | 25 |
 | perday | Times a player can find the spring in one new day (0 for no limit) | int 0 to 20 | 1 |
-| idledays | Days a player may stay away before the stone goes back to the spring (0 never) | int 0 to 3650 | 30 |
+| idledays | Days a player may stay away before the stone goes back to the spring (0 for never) | int 0 to 3650 | 30 |
 | dkreturn | A stone goes back to the spring when its holder kills the Green Dragon | bool | on |
 | cursedays | New days a cursed stone stays with its holder before it goes back to the spring (0 for no end) | int 0 to 365 | 5 |
-| curseprice | Gold per level that casts a cursed stone back into the spring at once (0 so it cannot be bought off) | int 0 to 10000 | 25 |
+| curseprice | Gold per level to cast a cursed stone back into the spring at once (0 means it cannot be bought off) | int 0 to 10000 | 25 |
 | giftstrength | How strong the gifts are in percent (100 is the normal amount; 0 turns the gifts off) | int 0 to 300 | 100 |
 | cursestrength | How strong the curses are in percent (100 is the normal amount; 0 turns the curses off) | int 0 to 300 | 100 |
-| warncursed | The spring warns a finder, before they take a stone, that it is cursed | bool | off |
+| warncursed | The spring warns a finder before they take a stone that it is cursed | bool | off |
 | news | Add a line to the daily news when a stone is taken or a cursed stone is cast back | bool | on |
 
 ## Player preferences
@@ -155,6 +155,9 @@ I used the game's `collect-events` hook for the chance, `newday` for the gifts, 
 None. The holders are in the game's object preferences (see "Who holds which stone"), the two counters in the players'
 preferences, and the stone shown for an open event in the player's `specialmisc` while the event is open. Uninstalling the module
 removes the settings, the preferences and the stone rows with it, and every stone goes back to the spring.
+
+## Changes in 1.0.2
+- I cleaned up the wording of the setting descriptions, the F.A.Q. answers and the code comments. Nothing else changed.
 
 ## Changes in 1.0.1
 - The settings page no longer fails with "Invalid or stale settings." Two settings had commas in their text, and the game reads a comma in a setting as the start of its type. I removed the commas from the texts of `giftstrength` and `cursestrength`. The settings, their limits and their defaults are unchanged, and nothing needs to be reinstalled.

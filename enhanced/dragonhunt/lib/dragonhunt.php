@@ -33,7 +33,7 @@ function dragonhunt_warn(): int {
 	return dragonhunt_setting("warndays", 5, 0, 60);
 }
 
-/** Share in percent of the special events that is the swoop, once the signs are over. */
+/** Percent of the special events that become the swoop, once the signs are over. */
 function dragonhunt_chance(): int {
 	return dragonhunt_setting("swoopchance", 30, 0, 100);
 }
@@ -109,10 +109,10 @@ function dragonhunt_event_type(): string {
 }
 
 /**
- * Gives the swoop the share (0 to 100 percent) of the page's special events that the setting says, and the other events the
- * rest, in proportion to the chances they have now (so a share another module worked out before is kept in proportion). A share
- * of 0 takes the swoop out, and the others are shared out as the game does without it. The chances are cut to three decimals
- * downwards, so they never add up to more than 100, and no event gets more than it asked for.
+ * Gives the swoop the share (0 to 100 percent) of the page's special events that the setting asks for, and splits the rest
+ * among the other events in proportion to the chances they have now, so a share another module worked out earlier stays in
+ * proportion. A share of 0 removes the swoop, and the others are shared out as the game would without it. The chances are cut
+ * to three decimals downwards, so they never add up to more than 100 and no event gets more than it asked for.
  */
 function dragonhunt_share_events(array $events, int $percent): array {
 	$percent = max(0, min(100, $percent));
@@ -251,7 +251,7 @@ function dragonhunt_faq_entries(): array {
 	$entries[] = array('title' => "What happens if I stay at level 15 and never face the Green Dragon?", 'section' => 'Game play', 'order' => 0,
 		'text' => "The dragon notices. The game counts the new days you spend at level 15 or more without having entered the dragon's cave. After " . $days($grace)
 			. " it begins to show signs of itself. " . ($warn > 0 ? "The signs last " . $days($warn) . ". " : "")
-			. ($chance > 0 ? "After that it hunts you, and it will come for you sooner or later." : "After that it keeps hunting you, but the game does not send it for you.")
+			. ($chance > 0 ? "After that it hunts you, and it will come for you sooner or later." : "After that it keeps hunting you, but it never comes for you.")
 			. " The count starts again when you face the dragon, and when you are below level 15.");
 	$entries[] = array('title' => "What are the signs of the dragon?", 'section' => 'Game play', 'order' => 10,
 		'text' => ($warn > 0 ? "They get worse from one day to the next: a vast shadow over the forest, scorched fields, rumours in the market, a burned farm and then a roar that shakes the village. " : "With the signs switched off there is nothing to see before the hunt begins. ")
