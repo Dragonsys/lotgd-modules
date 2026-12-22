@@ -1,6 +1,6 @@
 # The Wishing Fountain
 
-`enhanced/fountain/fountain.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`enhanced/fountain/fountain.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Wishing Fountain is a new module, not a conversion. It takes its idea from two old modules, [Wishingwell](wishingwell.md) and [Well of Enutorf](wellenutorf.md), forest specials in which the player finds a well and makes a wish for power, speed, experience or wealth, or throws gems into it for a good or a bad result, and I wrote it from that description alone, without using their code or text. It lives in [enhanced/fountain/](../../enhanced/fountain/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `fountain`, because `wishingwell` and `wellenutorf` belong to the originals.
@@ -21,10 +21,10 @@ The player finds an old wishing fountain in the forest or on the roads and may m
 ## Settings
 | Setting | Description | Default |
 |---|---|---|
-| forestchance | Chance of the fountain among the forest's special events (0 turns it off; 100 is as likely as most of them) | 25 |
+| forestchance | Chance of the fountain among the forest's special events (0 turns it off; 100 makes it as likely as most other events) | 25 |
 | travelchance | Chance among the special events on the roads between villages (0 turns it off) | 25 |
-| waitdays | Game days between wishes (1 = one wish per game day; 1 to 30) | 1 |
-| gemshift | Percentage points each gem moves from a bad result to a good one (0 to 15; 0 makes gems useless) | 8 |
+| waitdays | Game days between wishes (1 means one wish per game day; 1 to 30) | 1 |
+| gemshift | Percentage points each gem thrown in moves from a bad result to a good one (0 to 15; 0 makes gems useless) | 8 |
 | news | Add a line to the daily news when a wish is granted in full | on |
 
 ## Player preferences

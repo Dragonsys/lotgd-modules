@@ -1,6 +1,6 @@
 # The Mount Swap
 
-`enhanced/mountswap/mountswap.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/mountswap/mountswap.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Mount Swap is a new module, not a conversion. It takes its idea from the old [Exhausted Traveller](extrav.md) module, a forest and travel special in which a traveller offers to swap a blanket-covered mount for the player's own, and I wrote it from that description alone, without using its code or text. It lives in [enhanced/mountswap/](../../enhanced/mountswap/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `mountswap`, because `extrav` belongs to the original.
@@ -21,9 +21,9 @@ A weary stranger leading a mount hidden under a blanket offers to swap it for th
 ## Settings
 | Setting | Description | Default |
 |---|---|---|
-| forestchance | Chance of the stranger among the forest's special events (0 turns it off; 100 is as likely as most of them) | 25 |
-| travelchance | Chance among the special events on the roads between villages (0 turns it off) | 25 |
-| reveal | After a decline, the stranger shows what was under the blanket | on |
+| forestchance | How likely the stranger is among the forest's special events (0 turns him off; 100 is about as likely as most of the others) | 25 |
+| travelchance | How likely the stranger is among the special events on the roads between villages (0 turns him off) | 25 |
+| reveal | After a player declines the stranger lifts the blanket to show what was under it | on |
 | respectdk | A swap never gives a mount that needs more dragon kills than the player has | on |
 
 ## Mount preferences

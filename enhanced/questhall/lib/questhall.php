@@ -3,15 +3,15 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 /*
 Quest Hall: the functions a quest module calls. Load them with
     require_once("modules/lib/questhall.php");
-Every function starts with questhall_. The state is kept in the preferences of the module questhall and in the
-preference queststep of the quest module. The notes in README.md describe each call.
+Every function starts with questhall_. The state is kept in the questhall module's preferences and in the queststep
+preference of each quest module. README.md describes each call.
 */
 
 /** The largest number of experience, gold or gems one reward may add to a player (the columns are 32 bit). */
 const QUESTHALL_MAX_AMOUNT = 2147483647;
 /** The most quest points a single reward may give. */
 const QUESTHALL_MAX_POINTS = 1000000;
-/** The quest of the quest log lines that versions before 1.2.0 wrote for quest points. Only used to skip old rows; nothing writes it now. */
+/** The quest name that versions before 1.2.0 gave the quest log lines they wrote for quest points. It is only used to skip those old rows, and nothing writes it now. */
 const QUESTHALL_POINTS_EVENT = '*points';
 
 /** True for a name a module can have: a letter, then letters, digits or underscores. */
@@ -62,8 +62,8 @@ function questhall_max_quests(): int {
 /**
  * Every quest the player is on, switched-off quest modules included, as array(module => title), in the order they were
  * started. They are kept in the preference quests (JSON). A player from before 1.2.0 has the single preferences quest
- * and title instead; they are read here as one more quest, so nobody loses a quest in progress, and the next change
- * (start, complete, fail) stores them in quests and clears the old two.
+ * and title instead. They are read here as one more quest, so nobody loses a quest in progress, and the next change
+ * (start, complete or fail) stores them in quests and clears the old two.
  */
 function questhall_quests_raw($acctid = false): array {
 	$list = array();
@@ -151,13 +151,13 @@ function questhall_finished_at($quest, $acctid = false): int {
 }
 
 /**
- * Whether the player may start this quest now. The player is not on it already, is on fewer quests than the hall's
- * maxquests setting allows (1 by default), and meets the quest module's own optional settings. A finished quest is
- * closed for good unless its module has repeatable switched on, and then it opens again once repeat_days real days (0
- * is no wait) have passed since the player finished it; a failed quest may be tried again at once. The other settings
- * are req_min_lev, req_max_lev, req_min_dk, req_max_dk (0 or missing is no limit) and req_quest, the name of a quest
- * that must be finished first. A superuser may skip those three limits for a quest that has req_superuser switched on,
- * to test it; the limit of quests and the finished or waiting rule stop even a superuser.
+ * Whether the player may start this quest now. The player must not be on it already, must be on fewer quests than the
+ * hall's maxquests setting allows (1 by default), and must meet the quest module's own optional settings. A finished quest
+ * stays closed unless its module has repeatable switched on. In that case it opens again once repeat_days real days (0 means
+ * no wait) have passed since the player finished it. A failed quest may be tried again at once. The other settings are
+ * req_min_lev, req_max_lev, req_min_dk and req_max_dk (0 or missing means no limit), and req_quest, the name of a quest that
+ * must be finished first. A superuser may skip those three limits for a quest that has req_superuser switched on, so it can
+ * be tested. The limit on the number of quests and the finished or waiting rule stop even a superuser.
  */
 function questhall_can_start($quest): bool {
 	global $session;
@@ -187,7 +187,7 @@ function questhall_can_start($quest): bool {
 }
 
 /**
- * One line of text for the quest log or the hall: control characters become spaces, the text is trimmed and cut to
+ * One line of text for the quest log or the hall. Control characters become spaces, and the text is trimmed and cut to
  * $length characters. Returns "" for anything that is not a string or is empty afterwards.
  */
 function questhall_clean_text($text, int $length): string {
@@ -198,11 +198,11 @@ function questhall_clean_text($text, int $length): string {
 }
 
 /**
- * Writes one line of a quest log and keeps only the newest 50. The player is the one of this request, or the account
- * $acctid.
- * $event is the text the log shows for the line instead of its default ("Reached step 3", ...): cleaned and cut to 100
- * characters, and "" for the default. A table from before 1.2.0 has no column for it until the module is upgraded; the
- * line is then written without it.
+ * Writes one line of a quest log and keeps only the newest 50. The line is for the player of this request, or for the
+ * account $acctid.
+ * $event is the text the log shows for the line instead of its default ("Reached step 3" and so on). It is cleaned and
+ * cut to 100 characters, and "" means the default. A table from before 1.2.0 has no column for it until the module is
+ * upgraded, and the line is then written without it.
  */
 function questhall_log_event(string $quest, int $step, string $title, ?int $acctid = null, string $event = ''): void {
 	global $session;
@@ -226,8 +226,8 @@ function questhall_log_event(string $quest, int $step, string $title, ?int $acct
 }
 
 /**
- * Starts a quest at step 1 (also again after finishing it, for a repeatable quest) and stores its title. Returns false, and changes nothing, when the player may not start it
- * (questhall_can_start() is checked here too).
+ * Starts a quest at step 1 (a repeatable quest can start again after it is finished) and stores its title. Returns false
+ * and changes nothing when the player may not start it (questhall_can_start() is checked here too).
  */
 function questhall_start($quest, $title): bool {
 	if (!questhall_can_start($quest)) return false;
@@ -244,8 +244,8 @@ function questhall_start($quest, $title): bool {
 
 /**
  * Moves the quest on to the next step, or to the given step (1 to 999). Returns the new step, or false when the player
- * is not on this quest. $event is optional (1.2.0): the text the quest log shows for this step instead of "Reached step
- * N", for example "Found the bean". It is cleaned like other log text and cut to 100 characters; empty means the default.
+ * is not on this quest. $event is optional (1.2.0). It is the text the quest log shows for this step instead of "Reached
+ * step N", for example "Found the bean". It is cleaned like other log text and cut to 100 characters, and empty means the default.
  */
 function questhall_advance($quest, $step = null, $event = '') {
 	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
@@ -265,9 +265,9 @@ function questhall_clear_progress($quest = ''): void {
 }
 
 /**
- * Finishes the quest: step -1 and the time of the finish stored, one more quest completed, the quest in progress
- * cleared, the rewards given when asked and, with the hall's shownews setting on, a news line. Returns false when the player is not on this quest, so a
- * reloaded page never pays twice.
+ * Finishes the quest. It stores step -1 and the time of the finish, counts one more quest completed, clears the quest in
+ * progress, gives the rewards when asked and, with the hall's shownews setting on, adds a news line. Returns false when the
+ * player is not on this quest, so a reloaded page never pays twice.
  */
 function questhall_complete($quest, $reward = true): bool {
 	global $session;
@@ -288,9 +288,9 @@ function questhall_complete($quest, $reward = true): bool {
 }
 
 /**
- * Ends the quest as failed: step -2 and the quest in progress cleared. Returns false when the player is not on it.
- * $event is optional (1.2.0): the text the quest log shows instead of "Failed" (cleaned and cut like the text of
- * questhall_advance()), "" for the default.
+ * Ends the quest as failed: it sets step -2 and clears the quest in progress. Returns false when the player is not on it.
+ * $event is optional (1.2.0). It is the text the quest log shows instead of "Failed", cleaned and cut like the text of
+ * questhall_advance(), and "" means the default.
  */
 function questhall_fail($quest, $event = ''): bool {
 	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
@@ -307,10 +307,10 @@ function questhall_abandon_allowed(): bool {
 }
 
 /**
- * Drops a quest the player is on (1.2.0). The hook questhall-abandon is fired first, for that quest's module only, so
- * the quest can clear its own data; then the quest ends as with questhall_fail() (no rewards, the slot is free, the
- * step is -2 so the quest may be started again at once), and the quest log says "Abandoned". Returns false when the
- * player is not on the quest. It does not check the allowabandon setting: the hall's page does.
+ * Drops a quest the player is on (1.2.0). The questhall-abandon hook fires first, for that quest's module only, so the
+ * quest can clear its own data. Then the quest ends as it does with questhall_fail(): no rewards, the slot is free, the
+ * step is -2 so the quest may be started again at once, and the quest log says "Abandoned". Returns false when the
+ * player is not on the quest. It does not check the allowabandon setting, because the hall's page does.
  */
 function questhall_abandon($quest): bool {
 	if (!questhall_valid_name($quest) || !questhall_on_quest($quest)) return false;
@@ -326,7 +326,7 @@ function questhall_amount($value, int $cap): int {
 /**
  * Gives the quest module's rewards: reward_exp plus reward_explevel times the level, reward_gold plus
  * reward_goldlevel times the level, reward_gems and reward_quest (quest points). Settings the quest does not have
- * count as 0. Other modules may change the amounts in the hook questhall-reward. Prints a line for each reward above
+ * count as 0. Other modules may change the amounts in the questhall-reward hook. It prints a line for every reward above
  * 0 and writes one debuglog line. Returns the amounts given, as array('exp'=>, 'gold'=>, 'gems'=>, 'points'=>).
  */
 function questhall_reward($quest): array {
@@ -372,13 +372,13 @@ function questhall_reward($quest): array {
 
 /**
  * Changes a player's quest points by $sign times $amount, all or nothing, and returns the points available afterwards,
- * or false when nothing was changed. The player's points are read again from the database, under a lock on the
- * account, so a stale copy from earlier in the request (or a second request) can never be spent twice. Called by
- * questhall_add() and questhall_spend(); call those instead.
+ * or false when nothing was changed. The player's points are read again from the database under a lock on the
+ * account, so a stale copy from earlier in the request (or from a second request) can never be spent twice. This is
+ * called by questhall_add() and questhall_spend(), so call those instead.
  */
 function questhall_change_points(int $sign, $amount, $reason, $acctid) {
 	global $session, $dbinfo, $mostrecentmodule, $module_prefs;
-	// The module that is running now. Read it before any other call can change it.
+	// The module that is running now. Read it first, before any other call can change it.
 	$caller = questhall_valid_name($mostrecentmodule) ? (string)$mostrecentmodule : 'unknown';
 	if (!is_int($amount) || $amount < 1 || $amount > QUESTHALL_MAX_POINTS) return false;
 	if (!is_string($reason)) return false;
@@ -435,11 +435,11 @@ function questhall_change_points(int $sign, $amount, $reason, $acctid) {
 }
 
 /**
- * Takes quest points from the player of this request, or from the account $acctid. $amount must be a whole number of
- * 1 to QUESTHALL_MAX_POINTS (an int: a float, a string, 0, a negative or a bool is refused). $reason is a short text
- * for the debuglog (trimmed, 100 characters at most, not empty). The points are taken only when the
- * player has that many available (earned minus spent), so they never go below 0. Returns true when they were taken,
- * false when nothing was changed. The debuglog line names the calling module. The hook questhall-points follows.
+ * Takes quest points from the player of this request, or from the account $acctid. $amount must be a whole number from
+ * 1 to QUESTHALL_MAX_POINTS, as an int (a float, a string, 0, a negative or a bool is refused). $reason is a short text
+ * for the debuglog, trimmed, not empty and at most 100 characters. The points are taken only when the player has that
+ * many available (earned minus spent), so they never go below 0. Returns true when they were taken and false when
+ * nothing was changed. The debuglog line names the calling module, and the questhall-points hook follows.
  */
 function questhall_spend($amount, $reason, $acctid = null): bool {
 	return questhall_change_points(-1, $amount, $reason, $acctid) !== false;

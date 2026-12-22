@@ -1,6 +1,6 @@
 # The Dragon Hunts
 
-`enhanced/dragonhunt/dragonhunt.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/dragonhunt/dragonhunt.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Dragon Hunts is a new module, not a conversion. It takes its idea from the old [The Dragon Attacks](dragonattack.md) module, which pushes players who linger at level 15 into fighting the Green Dragon, and I wrote it from a description of that idea alone, without using its code or text. It lives in [enhanced/dragonhunt/](../../enhanced/dragonhunt/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `dragonhunt`, because `dragonattack` belongs to the original.
@@ -20,7 +20,7 @@ Players who stay at level 15 without facing the Green Dragon are pushed into it,
 |---|---|---|
 | gracedays | New days at level 15 without facing the dragon before the first sign | 3 |
 | warndays | New days the signs last before the hunt begins (0 for no signs) | 5 |
-| swoopchance | Share in percent of the forest's and the road's special events that is the swoop once the signs are over (0 for never) | 30 |
+| swoopchance | Percent of the forest's and the road's special events that become the swoop once the signs are over (0 for never) | 30 |
 | news | Daily news line for each sign and for the swoop | on |
 
 ## Player preferences

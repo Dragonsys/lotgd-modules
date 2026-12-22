@@ -11,8 +11,8 @@ notes in README.md describe the rules.
 /** The module's name, as the game keeps its settings and the players' preferences under it. */
 const FOUNTAIN_MODULE = 'fountain';
 /**
- * The chances the module registers for its two events. The game's event list shows them, and the collect-events hook knows by
- * them which of the two it is looking at; the chance that counts is the setting forestchance or travelchance.
+ * The chances the module registers for its two events. They show in the game's event list, and the collect-events hook uses
+ * them to tell the two events apart. The chance that counts is the setting forestchance or travelchance.
  */
 const FOUNTAIN_FOREST_MARK = 10;
 const FOUNTAIN_TRAVEL_MARK = 20;
@@ -175,10 +175,10 @@ function fountain_newday(array $args): array {
 // The chance (hook collect-events).
 
 /**
- * The hook collect-events: gives the module's event the chance of its setting (forestchance or travelchance) on every draw, and 0
- * for a player who still has to wait for the next wish (the fountain is not drawn for them again until the days are over), then
- * shares the draw out among the events again as the game's module_collect_events() does. The game takes only a plain number as an
- * event's chance, so the setting cannot be the registered chance. An event a staff setting has blocked (chance 0) stays at 0.
+ * The hook collect-events: on every draw it gives the module's event the chance from its setting (forestchance or travelchance),
+ * or 0 for a player who still has to wait for the next wish (the fountain is not drawn for them until the days are over). It then
+ * splits the draw among the events again, as the game's module_collect_events() does. The game takes only a plain number as an
+ * event's chance, so the setting cannot be the registered chance. An event the staff have blocked (chance 0) stays at 0.
  * @param array<int, mixed> $events
  * @return array<int, mixed>
  */
@@ -218,7 +218,7 @@ function fountain_collect_events(array $events): array {
 // ---------------------------------------------------------------------------------------------------------------------------
 // The event.
 
-/** The name of the one-use action token of one choice (each button on the page has its own, the game keeps one token for each name). */
+/** The name of the one-use action token of one choice (each button has its own, since the game keeps one token per name). */
 function fountain_scope(string $op): string {
 	return "fountain-" . $op;
 }
@@ -239,9 +239,9 @@ function fountain_form(string $op, string $baseLink, string $label, bool $primar
 }
 
 /**
- * The page a player sees who has to wait for the next wish ($days new game days still to go): no choice, and the event ends. The
- * hook collect-events keeps the fountain out of the draw for such a player, so this is only a fallback (an event drawn before the
- * wish, a reload).
+ * The page for a player who has to wait for the next wish ($days new game days still to go): no choice, and the event ends. The
+ * hook collect-events keeps the fountain out of the draw for such a player, so this is only a fallback (an event drawn before
+ * the wish, or a reload).
  */
 function fountain_quiet(int $days): void {
 	global $session;
@@ -252,7 +252,7 @@ function fountain_quiet(int $days): void {
 	else output("`7Come back in %s game days.`n", $days);
 }
 
-/** The first page: the fountain, and one link for each wish and one to walk on. The page changes nothing. */
+/** The first page: the fountain, with one link per wish and one to walk on. The page changes nothing. */
 function fountain_offer(string $baseLink): void {
 	global $session;
 	$session['user']['specialinc'] = 'module:' . FOUNTAIN_MODULE;
@@ -267,7 +267,7 @@ function fountain_offer(string $baseLink): void {
 	addnav("L?Walk on", $baseLink . "op=leave");
 }
 
-/** The second page: one button for each number of gems the player can throw in, 0 to 3. The page changes nothing. */
+/** The second page: one button per number of gems the player can throw in, 0 to 3. The page changes nothing. */
 function fountain_gems_page(string $kind, string $baseLink): void {
 	global $session;
 	$session['user']['specialinc'] = 'module:' . FOUNTAIN_MODULE;
@@ -325,9 +325,9 @@ function fountain_event(string $baseLink): void {
 }
 
 /**
- * A wish made on the second page. The form's tokens are checked first (a POST with the player's form token, and the one-use action
- * token the page's form carried: a link, a stale form or a repeated one is refused and changes nothing). The wish is then made in
- * one player mutation, which locks the account and checks everything again.
+ * A wish made on the second page. The form's tokens are checked first: the player's form token in a POST, and the one-use action
+ * token the page's form carried. A link, a stale form or a repeated one is refused and changes nothing. The wish itself then
+ * runs in one player mutation, which locks the account and checks everything again.
  */
 function fountain_choose(string $op, string $kind, int $gems, string $baseLink): void {
 	global $session;
@@ -350,8 +350,8 @@ function fountain_choose(string $op, string $kind, int $gems, string $baseLink):
 
 /**
  * The wish, inside the player mutation: refused when the player still has to wait (read from the database under the
- * account's lock) or cannot pay the gems. The gems go first, the result is drawn, its changes are made, today's wish is marked as
- * made and the event is closed. A debuglog line records it. Returns the result and what it changed.
+ * account's lock) or cannot pay the gems. The gems go first, then the result is drawn and applied, today's wish is marked as
+ * used and the event is closed. A debuglog line records it. Returns the result and what it changed.
  * @return array{tier: string, plan: array<string, mixed>}
  */
 function fountain_do_wish(string $kind, int $gems): array {

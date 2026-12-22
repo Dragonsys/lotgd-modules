@@ -1,6 +1,6 @@
 # Quest Hall
 
-`questhall.php` · **Category:** Village · **Version:** 1.2.0 · **Author:** Eric Baugh
+`questhall.php` · **Category:** Village · **Version:** 1.2.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -57,7 +57,7 @@ Quest Hall is a shared base that quest modules build on, plus a place where play
 1. Unzip `questhall.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
    `questhall.php` in `modules/`, `lib/questhall.php` in `modules/lib/`, its banner and `LICENSE` in
    `assets/questhall/` and this README in `docs/questhall/`.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `questhall` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'questhall'` to `resurrection_bundled_modules()` and `'questhall' => '1.2.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `questhall` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'questhall'` to `resurrection_bundled_modules()` and `'questhall' => '1.2.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it. Install the quest modules after it.
 
 The banner picture is shown by the game's `scene` hook.
@@ -222,7 +222,7 @@ function quest_lamp_getmoduleinfo(){
 			"repeat_days"=>"Days after completing before it is offered again,int,0,3650|7",
 			"Rewards,title",
 			"reward_exp"=>"Experience,int|200",
-			"reward_explevel"=>"More experience for each level,int|20",
+			"reward_explevel"=>"More experience per level,int|20",
 			"reward_gold"=>"Gold,int|100",
 			"reward_gems"=>"Gems,int|1",
 			"reward_quest"=>"Quest points,int|2",
@@ -288,6 +288,9 @@ function quest_lamp_dohook($hookname, $args){
 }
 ```
 A quest that fails calls `questhall_fail("quest_lamp")`. A player may drop the quest from the hall ("Abandon quest"); a quest that keeps data of its own answers the hook `questhall-abandon` to clear it. A quest may keep other ways in next to the board, such as an event (`module_addeventhook`) whose `_runevent()` calls the same functions. A quest from before 1.2.0 that adds links to the village still works.
+
+## Changes in 1.2.1
+- I cleaned up the wording of the setting description, the F.A.Q. answers, the shop labels and the code comments. Nothing else changed.
 
 ## Changes in 1.2.0
 - Changes to quest points are no longer written to the quest log; the debuglog keeps them. The quest log page has no "Quest points" tab, and the old `*points` rows are deleted when the module is upgraded.

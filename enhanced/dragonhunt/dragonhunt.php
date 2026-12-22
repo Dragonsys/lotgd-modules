@@ -2,14 +2,14 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Dragon Hunts
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: A warrior who stays at level 15 and keeps away from the Green Dragon is warned, then hunted: signs of the dragon show in the village and the forest, and in the end it swoops down and carries the warrior to its cave.
 Translation Ready
 */
 function dragonhunt_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Dragon Hunts",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
 		"description"=>"Players who stay at level 15 without facing the Green Dragon are pushed into it. After a grace period the dragon shows signs of itself in the village and the forest (a vast shadow, scorched fields, rumours, burned farms), and when the signs are over a forest or travel special event has it swoop down and carry the player to its cave, where the normal Green Dragon fight begins and cannot be fled.",
@@ -19,7 +19,7 @@ function dragonhunt_getmoduleinfo(){
 			"gracedays"=>"New days at level 15 without facing the Green Dragon before the first sign,int,0,365|3",
 			"warndays"=>"New days the signs last before the dragon starts to hunt (0 for no signs),int,0,60|5",
 			"The Dragon Hunts - The swoop,title",
-			"swoopchance"=>"Share in percent of the forest's and the road's special events that is the dragon's swoop once the signs are over (0 for never),int,0,100|30",
+			"swoopchance"=>"Percent of the forest's and the road's special events that become the dragon's swoop once the signs are over (0 for never),int,0,100|30",
 			"The Dragon Hunts - News,title",
 			"news"=>"Add a line to the daily news for each sign and for the swoop,bool|1",
 		),
@@ -40,10 +40,10 @@ function dragonhunt_install(){
 	module_addhook("forest-desc");
 	module_addhook("scene");
 	module_addhook("faq-entries");
-	// Resurrection accepts only a plain number as an event chance, so the two events are registered with 100 and the
-	// collect-events hook gives the swoop the share the setting says, and only to a player the dragon hunts now.
-	// Late (priority 90, the default is 50), so the share of another module's event that was worked out before is scaled in proportion and
-	// the swoop's own share is the one the setting says.
+	// Resurrection takes only a plain number as an event chance, so both events are registered with 100. The
+	// collect-events hook then gives the swoop the share from the setting, and only for a player the dragon is hunting.
+	// The hook runs late (priority 90; the default is 50), so a share another module worked out earlier is scaled in
+	// proportion and the swoop keeps the percentage from the setting.
 	module_addhook_priority("collect-events", 90);
 	module_addeventhook("forest", "return 100;");
 	module_addeventhook("travel", "return 100;");
@@ -70,7 +70,7 @@ function dragonhunt_dohook($hookname,$args){
 		break;
 	case "buffdragon":
 	case "dragonkill":
-		// The dragon's fight is made (buffdragon) or won (dragonkill): the player has faced the dragon, and the count starts again.
+		// The fight with the dragon has started (buffdragon) or been won (dragonkill). Either way the player has faced it, so the count starts again.
 		require_once("modules/lib/dragonhunt.php");
 		dragonhunt_reset();
 		break;
@@ -106,13 +106,13 @@ function dragonhunt_dohook($hookname,$args){
 }
 
 /**
- * The swoop, drawn as a forest or travel special event for a player the dragon hunts. The event never changes the player's
- * gold, gems or fights: it records the swoop and shows one link, into the game's own Green Dragon page, which runs the fight.
+ * The swoop, shown as a forest or travel special event to a player the dragon is hunting. It never touches the player's
+ * gold, gems or fights. It records the swoop and shows one link to the game's own Green Dragon page, which runs the fight.
  */
 function dragonhunt_runevent($type, $link = "forest.php?"){
 	require_once("modules/lib/dragonhunt.php");
 	if (!dragonhunt_swoop_ready()) {
-		// The player is not hunted any more (the event was drawn, then the state changed): a harmless line, no link.
+		// The player is no longer hunted (the event was drawn, then things changed), so show a harmless line and no link.
 		output("`7A vast shadow slides over you and is gone. You look up, but the sky is empty.`n");
 		return;
 	}

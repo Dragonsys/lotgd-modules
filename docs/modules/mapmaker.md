@@ -1,6 +1,6 @@
 # Cartographer
 
-`enhanced/mapmaker/mapmaker.php` · **Category:** Village · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/mapmaker/mapmaker.php` · **Category:** Village · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later, and the Villages module
 
 > **New for Resurrection Enhanced.** The Cartographer is a new module, not a conversion. It takes its idea from the old [Cartographer](cartographer.md) module, an empty map shop, and I wrote it from that idea alone, without using its code or text. It lives in [enhanced/mapmaker/](../../enhanced/mapmaker/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `mapmaker`, because `cartographer` belongs to the original.

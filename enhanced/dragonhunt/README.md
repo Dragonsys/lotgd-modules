@@ -1,6 +1,6 @@
 # The Dragon Hunts
 
-`dragonhunt.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`dragonhunt.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -94,7 +94,7 @@ to a player who was carried there.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `dragonhunt` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'dragonhunt'` to
-   `resurrection_bundled_modules()` and `'dragonhunt' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'dragonhunt' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -116,6 +116,9 @@ to a player who was carried there.
 Used: `newday`, `buffdragon`, `dragonkill`, `village-desc`, `forest-desc`, `collect-events`, `scene`, `faq-entries`, and
 the event hooks `forest` and `travel`. The module installs and uninstalls cleanly: it has no table of its own, and its
 settings and preferences go with it.
+
+## Changes in 1.0.1
+- I went through the module's wording and cleaned up a few stiff setting descriptions, code comments and one F.A.Q. sentence. Nothing else changed, so there is nothing to reinstall.
 
 ## Limits on Resurrection
 - The swoop is drawn on the forest and on the road of the Villages module. Another module's own events (a village event, the

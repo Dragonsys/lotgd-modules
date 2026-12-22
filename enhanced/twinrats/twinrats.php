@@ -2,27 +2,27 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Twin Rats
 Author: Eric Baugh
-Version: 1.0.1
-About: A pair of linked forest events. A small white rat sits by the path and may be petted, fed, kicked or left alone; later the great black rat, her twin, comes looking and answers in kind: a blessing for kindness, a curse or a fight for cruelty. The memory lasts until the next dragon kill.
+Version: 1.0.2
+About: A pair of linked forest events. A small white rat sits by the path and may be petted, fed, kicked or left alone. Later the great black rat, her twin, comes looking and answers in kind, with a blessing for kindness and a curse or a fight for cruelty. The memory lasts until the next dragon kill.
 Translation Ready
 */
 function twinrats_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Twin Rats",
-		"version"=>"1.0.1",
+		"version"=>"1.0.2",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
 		"description"=>"Two linked forest events. In the first a small white rat sits by the path, and the player may pet it, feed it, kick it or walk away. In the second, some time later, the great black rat that guards her comes by and acts on how she was treated: a blessing, some gold or a gem for kindness, a long look for indifference, and for cruelty a hunt, where he forces a fight or curses the player; beating him in the fight settles the grudge. The game remembers the treatment until the player's next dragon kill.",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/twinrats/twinrats.zip",
 		"settings"=>array(
 			"The Twin Rats - Chances,title",
-			"whitechance"=>"Chance of the white rat among the forest's special events (0 turns it off; 100 is as likely as most of them),int,0,100|25",
-			"blackchance"=>"Chance of the black rat among the forest's special events (0 turns it off),int,0,100|25",
+			"whitechance"=>"How likely the white rat is among the forest's special events (0 turns her off; 100 is about as likely as most of the others),int,0,100|25",
+			"blackchance"=>"How likely the black rat is among the forest's special events (0 turns him off),int,0,100|25",
 			"The Twin Rats - The white rat,title",
 			"feedgold"=>"Gold it costs to buy the white rat a meal (0 takes this choice away),int,0,10000|10",
 			"feedturns"=>"Forest fights it costs to share your own ration with the white rat (0 takes this choice away),int,0,5|1",
 			"The Twin Rats - The black rat's reward,title",
-			"rewardgold"=>"Gold of his gift for each level of the player (0 for no gold),int,0,500|25",
+			"rewardgold"=>"Gold in his gift per level of the player (0 for no gold),int,0,500|25",
 			"blessrounds"=>"Rounds of fighting his blessing lasts (0 for no blessing),int,0,500|30",
 			"blessbonus"=>"Percent his blessing adds to attack and defense,int,0,100|10",
 			"The Twin Rats - The black rat's anger,title",
@@ -31,7 +31,7 @@ function twinrats_getmoduleinfo(){
 			"cursepenalty"=>"Percent his curse takes off attack and defense,int,0,90|15",
 			"sootstrength"=>"How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder),int,50,200|100",
 			"The Twin Rats - News,title",
-			"news"=>"Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts,bool|1",
+			"news"=>"Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or fights a player,bool|1",
 		),
 		"prefs"=>array(
 			"The Twin Rats,title",
@@ -44,8 +44,8 @@ function twinrats_getmoduleinfo(){
 }
 
 function twinrats_install(){
-	// The game takes only a plain number as an event's chance, so the one forest event is registered with 10 and the collect-events
-	// hook gives it the share the settings say, and 0 when neither rat has anything to do with this player.
+	// The game accepts only a plain number as an event's chance, so the one forest event is registered with 10. The collect-events
+	// hook then gives it the share the settings say, or 0 when neither rat has anything to do with this player.
 	module_addeventhook("forest", "return 10;");
 	module_addhook("collect-events");
 	module_addhook("newday");
@@ -58,7 +58,7 @@ function twinrats_install(){
 }
 
 function twinrats_uninstall(){
-	// The module keeps no table of its own. The players' preferences and the settings go with the module.
+	// The module has no table of its own. The players' preferences and the settings go when it is uninstalled.
 	return true;
 }
 
@@ -69,27 +69,27 @@ function twinrats_dohook($hookname,$args){
 		$args = twinrats_collect_events(is_array($args) ? $args : array());
 		break;
 	case "newday":
-		// A new day: the black rat may hunt the player again.
+		// A new day, so the black rat may hunt the player again.
 		require_once("modules/lib/twinrats.php");
 		twinrats_newday();
 		break;
 	case "dragonkill":
-		// The dragon is slain: both rats forget how the player treated the white one, and the grudge is gone.
+		// The dragon is slain, so both rats forget how the player treated the white one, and the grudge is gone.
 		require_once("modules/lib/twinrats.php");
 		twinrats_forget();
 		break;
 	case "battle-victory":
-		// A foe the player beat: if it is Soot, the fight settles the grudge.
+		// The player beat a foe. If it was Soot, the fight settles the grudge.
 		require_once("modules/lib/twinrats.php");
 		$args = twinrats_battle_victory(is_array($args) ? $args : array());
 		break;
 	case "creatureportrait":
-		// The fight page asks what picture a foe with none of its own gets: Soot gets a beast's.
+		// The fight page asks which picture to give a foe that has none of its own. Soot gets a beast's.
 		require_once("modules/lib/twinrats.php");
 		$args = twinrats_creature_portrait(is_array($args) ? $args : array());
 		break;
 	case "scene":
-		// The event's page shows its banner when the picture is there; the module works without it.
+		// The event page shows its banner if the picture is there. The module works without it.
 		require_once("modules/lib/twinrats.php");
 		if (twinrats_scene() && empty($args['file']) && is_file(__DIR__ . '/../assets/twinrats/scene.webp')) {
 			$args['file'] = 'assets/twinrats/scene.webp';
@@ -97,8 +97,8 @@ function twinrats_dohook($hookname,$args){
 		}
 		break;
 	case "faq-entries":
-		// Asked for visitors too: nothing per player is read here, only the module's settings. 'page' => true gives the module
-		// its own F.A.Q. page (petition.php?op=faqmodules&module=twinrats), titled by 'pagetitle'.
+		// Visitors are asked too, so nothing about the player is read here, only the module's settings. 'page' => true gives the
+		// module its own F.A.Q. page (petition.php?op=faqmodules&module=twinrats), titled by 'pagetitle'.
 		require_once("modules/lib/twinrats.php");
 		$args['entries'] = array_merge(is_array($args['entries'] ?? null) ? $args['entries'] : array(), twinrats_faq_entries());
 		$args['page'] = true;
@@ -109,7 +109,7 @@ function twinrats_dohook($hookname,$args){
 }
 
 function twinrats_runevent($type, $link = false){
-	// $type is "forest"; $link is the address the game runs the event under (it ends in "?" or "&").
+	// $type is "forest". $link is the address the game runs the event under, and it ends in "?" or "&".
 	require_once("modules/lib/twinrats.php");
 	if (!is_string($link) || $link === '') $link = "forest.php?";
 	twinrats_event((string)$type, $link);

@@ -1,6 +1,6 @@
 # Cartographer
 
-`mapmaker.php` · **Category:** Village · **Version:** 1.0.0 · **Author:** Eric Baugh
+`mapmaker.php` · **Category:** Village · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -95,7 +95,7 @@ is never offered for sale.
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `mapmaker` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'mapmaker'` to
-   `resurrection_bundled_modules()` and `'mapmaker' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'mapmaker' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it. The Villages module
    must be active.
@@ -107,7 +107,7 @@ I used the game's `pre-travel` hook for the "Your map" link, which Villages fire
 |---|---|---|---|
 | buyprice | Gold a map of one place costs | int | 150 |
 | sellprice | Gold the cartographer pays for a place nobody has sold yet (never more than a map costs) | int | 75 |
-| startall | The cartographer starts with a map of every place (nothing to sell) | bool | off |
+| startall | The cartographer starts with a map of every place (so players have nothing to sell him) | bool | off |
 | travellink | Add a link "Your map" to the Villages travel page | bool | on |
 
 The module also keeps the cached layout of the picture in a setting `layout` that it sets itself (see "Layout of the picture"); do not edit it.
@@ -116,6 +116,9 @@ The module also keeps the cached layout of the picture in a setting `layout` tha
 | Preference | Description |
 |---|---|
 | lastvillage | ID of the village the player was last seen in (view only) |
+
+## Changes in 1.0.1
+- I went through the module's wording and tidied two setting descriptions and a couple of code comments. Nothing else changed, so there is nothing to reinstall.
 
 ## Tables
 `mapmaker_known` (acctid, villageid, how `visit` or `bought`, found), `mapmaker_roads` (acctid, a, b) and `mapmaker_atlas`

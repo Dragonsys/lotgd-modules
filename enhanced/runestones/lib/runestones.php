@@ -4,21 +4,21 @@ if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_cod
 The Rune Stones: the functions of the module runestones. Load them with
     require_once("modules/lib/runestones.php");
 Every function starts with runestones_. The module has twenty unique rune stones, two of them cursed. A stone is found at a
-spring (a forest and a travel special event); each stone belongs to one player at a time and gives that player a small bonus
-(the cursed ones a penalty) on every new day. Who holds which stone is kept in the game's object preferences of the module
-(object type "stones", one row for each stone, the setting "owner": the account ID of the holder, 0 while the stone lies in the
-spring). The notes in README.md describe the rules.
+spring (a forest and a travel special event). Each stone belongs to one player at a time and gives that player a small bonus
+(the cursed ones a penalty) every new day. Who holds which stone is kept in the module's object preferences: the object type
+is "stones", there is one row per stone, and the setting "owner" holds the holder's account ID (0 while the stone lies in the
+spring). README.md describes the rules.
 */
 
-/** The module's name, as the game keeps its settings and preferences under it. */
+/** The module's name, which the game files its settings and preferences under. */
 const RUNESTONES_MODULE = 'runestones';
 /** The number of stones. They are numbered 1 to RUNESTONES_COUNT. */
 const RUNESTONES_COUNT = 20;
 /** The object type under which the module keeps who holds each stone. */
 const RUNESTONES_OBJTYPE = 'stones';
 /**
- * The chances the module registers for its two events. The game's event list shows them, and the collect-events hook knows by
- * them which of the two it is looking at; the chance that counts is the setting forestchance or travelchance.
+ * The chances the module registers for its two events. The collect-events hook tells the forest event from the travel event
+ * by them. The chance that counts is the forestchance or travelchance setting.
  */
 const RUNESTONES_FOREST_MARK = 10;
 const RUNESTONES_TRAVEL_MARK = 20;
@@ -30,7 +30,7 @@ function runestones_h(string $text): string {
 	return htmlspecialchars($text, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
-/** True while the module's page or event is being drawn in this request, so the scene hook can show the module's banner. */
+/** True while this request is showing the module's page or event, so the scene hook knows to add the module's banner. */
 function runestones_scene(?bool $set = null): bool {
 	static $on = false;
 	if ($set !== null) $on = $set;
@@ -57,16 +57,16 @@ function runestones_flag(string $name): bool {
 const RUNESTONES_SPRING_LOOK = "a smooth grey stone with a rune cut into it";
 
 /**
- * The twenty stones. Each has a name, a look (both shown only once the stone is taken) and an effect: a kind and its numbers, which
- * runestones_plan() turns into what a new day gives, and runestones_describe() into the text the holder reads. All text is English and
- * goes through the game's translation. Stones 19 and 20 are the cursed ones.
+ * The twenty stones. Each has a name, a look (both shown only once the stone is taken) and an effect, which is a kind plus its
+ * numbers. runestones_plan() turns the effect into what a new day gives, and runestones_describe() into the text the holder reads.
+ * All text is English and goes through the game's translation. Stones 19 and 20 are the cursed ones.
  *
- * Kinds: fights (a number of forest fights), fightchance (the same, one new day in "in"), pvp (player fights), gold (a base
- * plus a sum for each level), goldchance (a sum for each level, one new day in "in"), gem (a gem, one new day in "in"), charm
- * (a point of charm, one new day in "in"), exp (experience: base plus a sum for each level), hp (extra hitpoints for the
- * day: a share of the maximum, plus a sum for each level), buff (a buff for the day's fights, with "say" for the sentence that
- * describes it) and the two curses cursefight (loses forest fights) and cursehp (loses a share of the hitpoints). The settings
- * giftstrength and cursestrength scale the amounts (never the chances).
+ * The kinds are: fights (a number of forest fights), fightchance (the same, one new day in "in"), pvp (player fights), gold (a
+ * base plus an amount per level), goldchance (an amount per level, one new day in "in"), gem (a gem, one new day in "in"),
+ * charm (a point of charm, one new day in "in"), exp (experience: a base plus an amount per level), hp (extra hitpoints for the
+ * day: a share of the maximum plus an amount per level) and buff (a buff for the day's fights, with "say" holding the sentence
+ * that describes it). The two curses are cursefight (loses forest fights) and cursehp (loses a share of the hitpoints). The
+ * settings giftstrength and cursestrength scale the amounts but never the chances.
  *
  * @return array<int, array{name: string, look: string, cursed: bool, effect: array<string, mixed>}>
  */
@@ -138,7 +138,7 @@ function runestones_name(int $id): string {
 // ---------------------------------------------------------------------------------------------------------------------------
 // Who holds which stone.
 
-/** Makes sure the twenty rows exist (a stone with no holder has the owner 0). Safe to run again; it never changes a holder. */
+/** Makes sure the twenty rows exist (a stone with no holder has the owner 0). It is safe to run again and never changes a holder. */
 function runestones_ensure_rows(): void {
 	for ($id = 1; $id <= RUNESTONES_COUNT; $id++) {
 		db_query("INSERT IGNORE INTO " . db_prefix("module_objprefs") . " (modulename,objtype,setting,objid,value) VALUES (?,?,?,?,?)", true,
@@ -147,8 +147,8 @@ function runestones_ensure_rows(): void {
 }
 
 /**
- * The holder of each stone, read from the database now (never from a cache, so a second player in the same request is seen):
- * stone number => account ID, 0 while the stone lies in the spring.
+ * The holder of each stone, read fresh from the database every time (never from a cache, so a second player in the same request
+ * is seen): stone number => account ID, 0 while the stone lies in the spring.
  * @return array<int, int>
  */
 function runestones_owners(): array {
@@ -172,8 +172,8 @@ function runestones_stone_of(int $acctid): int {
 }
 
 /**
- * Gives a stone to a player if it lies in the spring: one statement that changes the row only while its holder is still 0, so two
- * players who reach for the same stone at the same time cannot both get it. Returns whether this player got it.
+ * Gives a stone to a player if it lies in the spring. One statement changes the row only while its holder is still 0, so two
+ * players who reach for the same stone at the same moment cannot both get it. Returns whether this player got it.
  */
 function runestones_claim(int $id, int $acctid): bool {
 	if ($id < 1 || $id > RUNESTONES_COUNT || $acctid < 1) return false;
@@ -209,8 +209,8 @@ function runestones_release_all(): void {
 }
 
 /**
- * Puts back in the spring the stones whose holder is gone (the account does not exist any more) or has not played for the number of
- * days in the setting idledays (0 turns that off). Run whenever the stones are looked at and on every new day, so no stone is held by
+ * Puts back in the spring the stones whose holder is gone (the account no longer exists) or has not played for as many days as the
+ * setting idledays says (0 turns that off). It runs whenever the stones are looked at and on every new day, so no stone stays with
  * somebody who is not there. Returns the stones' numbers.
  * @return list<int>
  */
@@ -249,7 +249,7 @@ function runestones_curse_days(): int {
 	return runestones_int_setting('cursedays', 0, 365);
 }
 
-/** The gold for each level of the player that buys a cursed stone off at the spring (0: it cannot be bought off). */
+/** The gold per level of the player that buys a cursed stone off at the spring (0 means it cannot be bought off). */
 function runestones_curse_price_per_level(): int {
 	return runestones_int_setting('curseprice', 0, 10000);
 }
@@ -259,7 +259,7 @@ function runestones_curse_price(int $level): int {
 	return runestones_curse_price_per_level() * max(1, $level);
 }
 
-/** The times a player may find the spring in a new day (0: no limit). */
+/** How many times a player may find the spring in a new day (0 means no limit). */
 function runestones_per_day(): int {
 	return runestones_int_setting('perday', 0, 20);
 }
@@ -284,8 +284,8 @@ function runestones_num(int $n): string {
 }
 
 /**
- * A buff with its amounts scaled by a strength in percent: the attack, defense and enemy damage multipliers move away from 1 in
- * proportion, the damage shield and the regeneration are scaled directly. Returns null when the strength leaves nothing of the buff.
+ * A buff with its amounts scaled by a strength in percent. The attack, defense and enemy damage multipliers move away from 1 in
+ * proportion, while the damage shield and the regeneration are scaled directly. Returns null when the strength leaves nothing of the buff.
  * @param array<string, mixed> $buff
  * @return ?array<string, mixed>
  */
@@ -308,11 +308,11 @@ function runestones_buff_shown(array $buff): int {
 }
 
 /**
- * What a stone gives on a new day, worked out without changing anything: the fights, player fights, gold, gems, charm, experience
- * and hitpoints to add (or take away, a negative number), the buff to apply (or null), and the line the player reads.
- * $roll is called with N and answers true one time in N; the new day hook passes a draw of the game's random numbers. The amounts
- * are scaled by $strength in percent (default: the setting giftstrength, or cursestrength for a cursed stone) and rounded; an
- * amount that rounds to nothing gives nothing. The chance of a gift is never scaled.
+ * What a stone gives on a new day, worked out without changing anything. The result holds the fights, player fights, gold, gems,
+ * charm, experience and hitpoints to add (or take away, as a negative number), the buff to apply (or null) and the line the
+ * player reads. $roll is called with N and answers true one time in N; the new day hook passes a draw of the game's random
+ * numbers. The amounts are scaled by $strength in percent (by default the setting giftstrength, or cursestrength for a cursed
+ * stone) and rounded, and an amount that rounds to nothing gives nothing. The chance of a gift is never scaled.
  *
  * @param callable(int): bool $roll
  * @return array{fights: int, pvp: int, gold: int, gems: int, charm: int, exp: int, hp: int, buff: ?array<string, mixed>, line: string}
@@ -378,8 +378,8 @@ function runestones_plan(int $id, int $level, int $maxhp, callable $roll, ?int $
 }
 
 /**
- * What a stone does, as a sentence for its holder, with the amounts for this player's level and hitpoints and the strength of the
- * settings (the chances are named, the amounts are what the player would get). Shown once the stone is taken, never before.
+ * What a stone does, as a sentence for its holder. It uses the amounts for this player's level and hitpoints and the strength set
+ * in the settings, and it names the chances. It is shown once the stone is taken, never before.
  */
 function runestones_describe(int $id, int $level, int $maxhp, ?int $strength = null): string {
 	$stone = runestones_stone($id);
@@ -413,8 +413,8 @@ function runestones_turns_note(array $plan): string {
 }
 
 /**
- * The hook newday: gives the holder the stone's bonus (or the cursed stone's penalty), counts the day, and lets a cursed stone go
- * when its time is up. Ramius's early resurrection (the argument resurrection is 'true') is not a new day. The finds of the day start again.
+ * The newday hook. It gives the holder the stone's bonus (or the cursed stone's penalty), counts the day, and lets a cursed stone go
+ * when its time is up. Ramius's early resurrection (the argument resurrection is 'true') is not a new day. The day's finds start again.
  * @param array<string, mixed> $args
  * @return array<string, mixed>
  */
@@ -460,7 +460,7 @@ function runestones_newday(array $args): array {
 	return $args;
 }
 
-/** The hook dragonkill: with the setting dkreturn on, the killer's stone goes back to the spring. */
+/** The dragonkill hook. With the setting dkreturn on, the killer's stone goes back to the spring. */
 function runestones_dragonkill(): void {
 	global $session;
 	if (!runestones_flag('dkreturn') || empty($session['user']['acctid'])) return;
@@ -476,8 +476,7 @@ function runestones_dragonkill(): void {
 // The chance of the event (hook collect-events).
 
 /**
- * True when this player may be given a spring find now: signed in and alive, and under the limit of finds for the new day
- * (the setting perday).
+ * True when this player may find the spring now: signed in, alive and under the day's limit of finds (the setting perday).
  */
 function runestones_find_possible(): bool {
 	global $session;
@@ -487,10 +486,10 @@ function runestones_find_possible(): bool {
 }
 
 /**
- * The hook collect-events: gives the module's event the chance of its setting (forestchance or travelchance) on every draw, and 0
- * when the player has found the spring as often as the setting perday allows today, then shares the draw out among the events
- * again as the game's module_collect_events() does. The game takes only a plain number as an event's chance, so the setting cannot
- * be the registered chance.
+ * The collect-events hook. On every draw it gives the module's event the chance from its setting (forestchance or travelchance),
+ * or 0 when the player has already found the spring as often as the setting perday allows today. It then recalculates each
+ * event's share of the draw, as the game's module_collect_events() does. The game takes only a plain number as an event's chance,
+ * so the setting cannot be the registered chance.
  * @param array<int, mixed> $events
  * @return array<int, mixed>
  */
@@ -531,10 +530,10 @@ function runestones_collect_events(array $events): array {
 // The event: the spring.
 
 /**
- * The stone the spring shows this player, kept in the player's specialmisc as "runestones:<number>" while the event is open, so a
- * page reloaded or a choice made on it is about the same stone. A held number that is not a stone, or is the player's own stone
- * (or, for a player with a cursed stone, is not that stone), is drawn again. A new draw counts as a find of the day. A player who
- * holds a cursed stone is shown that stone: the spring is where it can be got rid of.
+ * The stone the spring shows this player. It is kept in the player's specialmisc as "runestones:<number>" while the event is open,
+ * so a reloaded page or a choice made on it is about the same stone. If the kept number is not a stone, or is the player's own
+ * stone (or, for a player with a cursed stone, is not that stone), a new one is drawn. A new draw counts as a find of the day.
+ * A player who holds a cursed stone is shown that stone, because the spring is where it can be got rid of.
  */
 function runestones_shown(int $mine): int {
 	global $session;
@@ -557,18 +556,18 @@ function runestones_shown(int $mine): int {
 	return $id;
 }
 
-/** The name of the one-use action token of a choice ("take", "cast" or "leave"). */
+/** The name of the one-use action token for a choice ("take", "cast" or "leave"). */
 function runestones_token_scope(string $op): string {
 	return "runestones-" . $op;
 }
 
-/** What that token is bound to: the player, the choice, the place the event runs under, the stone the player holds and the stone shown. */
+/** What that token is tied to: the player, the choice, where the event runs, the stone the player holds and the stone shown. */
 function runestones_token_context(string $op, string $baseLink, int $stone, int $mine): string {
 	global $session;
 	return hash('sha256', json_encode(array((int)($session['user']['acctid'] ?? 0), $op, $baseLink, $stone, $mine), JSON_THROW_ON_ERROR));
 }
 
-/** The form with the button of one choice: a POST with the game's form token and the one-use action token. */
+/** The form with the button for one choice. It is a POST carrying the game's form token and the one-use action token. */
 function runestones_form(string $op, string $baseLink, int $stone, int $mine, string $label, bool $primary): string {
 	$url = $baseLink . "op=" . $op;
 	addnav("", $url);
@@ -584,7 +583,7 @@ function runestones_close(): void {
 	$session['user']['specialmisc'] = '';
 }
 
-/** The event: $type is "forest" or "travel", $baseLink the address the game runs it under (the module's _runevent() passes both). */
+/** The event. $type is "forest" or "travel" and $baseLink is the address the game runs it under; the module's _runevent() passes both. */
 function runestones_event(string $type, string $baseLink): void {
 	global $session;
 	require_once("lib/http.php");
@@ -602,7 +601,7 @@ function runestones_event(string $type, string $baseLink): void {
 	}
 	output("`7You come across a spring bubbling up between mossy rocks. The water is so clear you can count every pebble on the bottom. Odd marks are carved into the stones around its rim, and something glints beneath the surface.`n`n");
 	if ($mine > 0 && runestones_cursed($mine)) {
-		// The cursed stone cannot be put down. At the spring it can be cast back for a price, or kept until the curse ends.
+		// A cursed stone cannot be put down. At the spring it can be cast back for a price, or kept until the curse ends.
 		output("`7The `&%s`7 in your pack has gone heavy and cold. You can't put it down, and you know why: it's cursed, and this spring is the one place that can take it back.`n`n", runestones_name($mine));
 		$price = runestones_curse_price((int)$session['user']['level']);
 		$limit = runestones_curse_days();
@@ -644,9 +643,9 @@ function runestones_event(string $type, string $baseLink): void {
 }
 
 /**
- * A choice made at the spring. The form's tokens are checked first (a POST with the player's form token, and the one-use action token
- * the page's form carried: a link, a stale form or a repeated one is refused and changes nothing). The change is then made in one
- * player mutation, which locks the account and checks everything again.
+ * Handles the player's choice at the spring. The form's tokens are checked first: it must be a POST with the player's form token and
+ * the one-use action token from the page's form. A link, a stale form or a repeated one is refused and changes nothing. The
+ * change itself then runs in one player mutation, which locks the account and checks everything again.
  */
 function runestones_choose(string $op, string $baseLink, int $stone, int $mine): void {
 	global $session;
@@ -685,9 +684,9 @@ function runestones_choose(string $op, string $baseLink, int $stone, int $mine):
 }
 
 /**
- * Taking the stone, inside the player mutation (the account is locked, so a second request of the same player waits): the stone is
- * claimed in one statement that works only while it lies in the spring, and the stone the player had goes back to the spring. A player
- * who holds a cursed stone cannot take another. Throws a DomainException when nothing may be changed.
+ * Taking the stone, run inside the player mutation (the account is locked, so a second request from the same player waits). The
+ * stone is claimed in one statement that works only while it lies in the spring, and the stone the player had goes back to the
+ * spring. A player who holds a cursed stone cannot take another. Throws a DomainException when nothing may be changed.
  * @return array{old: int}
  */
 function runestones_do_take(int $stone, int $mine): array {
@@ -706,8 +705,8 @@ function runestones_do_take(int $stone, int $mine): array {
 }
 
 /**
- * Casting a cursed stone back, inside the player mutation: the player must hold it, it must be cursed and the player must have the gold
- * (the setting curseprice gold for each level). Throws a DomainException when nothing may be changed.
+ * Casting a cursed stone back, run inside the player mutation. The player must hold it, it must be cursed and the player must have
+ * the gold (the setting curseprice, per level). Throws a DomainException when nothing may be changed.
  * @return array{price: int}
  */
 function runestones_do_cast(int $stone, int $mine): array {
@@ -726,7 +725,7 @@ function runestones_do_cast(int $stone, int $mine): array {
 	return array('price' => $price);
 }
 
-/** Putting the stone back, inside the player mutation: the event is over and nothing else changes. */
+/** Putting the stone back, run inside the player mutation. The event ends and nothing else changes. */
 function runestones_do_leave(): array {
 	runestones_close();
 	return array();
@@ -781,8 +780,9 @@ function runestones_held_label(int $acctid): string {
 // The F.A.Q.
 
 /**
- * The questions the Rune Stones add to the F.A.Q. (hook faq-entries): plain data in English (the game translates them in the
- * schema of the module), the rules read from the settings now. Nothing about a player is read: the hook is asked for visitors too.
+ * The questions the Rune Stones add to the F.A.Q. (hook faq-entries). They are plain English data, which the game translates in
+ * the module's schema, and the rules are read from the current settings. Nothing about a player is read, because visitors
+ * are asked too.
  */
 function runestones_faq_entries(): array {
 	$entries = array();
@@ -796,7 +796,7 @@ function runestones_faq_entries(): array {
 	$text = "Two of the twenty stones are cursed. A cursed stone costs you something every new day, and the spring won't tell you which ones they are" . (runestones_flag('warncursed') ? ", except that it warns you when you lift one out of the water" : "") . ". You can't put a cursed stone down or swap it for another.";
 	$entries[] = array('title' => "What is a cursed stone, and how do I get rid of it?", 'section' => 'Game play', 'order' => 20, 'text' => $text
 		. (runestones_curse_days() > 0 ? " The curse wears off after " . runestones_curse_days() . (runestones_curse_days() === 1 ? " new day" : " new days") . ", and the stone goes back to the spring by itself." : "")
-		. (runestones_curse_price_per_level() > 0 ? " You can also find the spring again and cast the stone back for " . runestones_curse_price_per_level() . " gold for each level you have." : ""));
+		. (runestones_curse_price_per_level() > 0 ? " You can also find the spring again and cast the stone back for " . runestones_curse_price_per_level() . " gold per level you have." : ""));
 	$text = "A stone goes back to the spring when its holder is deleted";
 	if ($idle > 0) $text .= ", when its holder hasn't played for " . $idle . " days";
 	if (runestones_flag('dkreturn')) $text .= " and when its holder slays the Green Dragon";

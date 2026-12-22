@@ -683,9 +683,9 @@ function mapmaker_key_height(int $rows): int {
 }
 
 /**
- * The key in the top left corner of the picture, as SVG markup (an empty string when it would have no rows): a box with a row
- * for each shape on the map, drawn in the same shapes and colours as the picture, each with its meaning in words. The group
- * has the id mapmaker-key.
+ * The key in the top left corner of the picture, as SVG markup (an empty string when it would have no rows): a box with one row
+ * per shape on the map, drawn in the same shapes and colours as the picture, each with its meaning in words. The group has the
+ * id mapmaker-key.
  */
 function mapmaker_key_svg(array $places, array $view, int $here, int $home): string {
 	$rows = mapmaker_key_rows($places, $view, $here, $home);
@@ -745,7 +745,7 @@ function mapmaker_show_map(array $places): void {
 // ---------------------------------------------------------------------------------------------------------------------------
 // The pages.
 
-/** The name of one purchase's or sale's action token: one for each place, as the game keeps one token for each name. */
+/** The name of one purchase's or sale's action token: one per place, since the game keeps one token per name. */
 function mapmaker_scope(string $op, int $villageid): string {
 	return "mapmaker-" . $op . "-" . $villageid;
 }

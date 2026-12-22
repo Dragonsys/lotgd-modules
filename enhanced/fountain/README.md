@@ -1,6 +1,6 @@
 # The Wishing Fountain
 
-`fountain.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`fountain.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -100,7 +100,7 @@ player who still has to wait for the next wish gets `0`, and the quiet scene sta
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `fountain` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'fountain'` to
-   `resurrection_bundled_modules()` and `'fountain' => '1.0.1'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'fountain' => '1.0.2'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -110,16 +110,19 @@ for the F.A.Q.
 ## Settings
 | Setting | Description | Type | Default |
 |---|---|---|---|
-| forestchance | Chance of the fountain among the forest's special events (0 turns it off; 100 is as likely as most of them) | int 0 to 100 | 25 |
+| forestchance | Chance of the fountain among the forest's special events (0 turns it off; 100 makes it as likely as most other events) | int 0 to 100 | 25 |
 | travelchance | Chance of the fountain among the special events on the roads between villages (0 turns it off) | int 0 to 100 | 25 |
-| waitdays | Game days between wishes (1 = one wish per game day; after a wish the player can wish again only after this many new game days) | range 1 to 30 | 1 |
-| gemshift | Percentage points that each gem thrown in moves from a bad result to a good one (0 makes gems useless) | int 0 to 15 | 8 |
+| waitdays | Game days between wishes (1 means one wish per game day; after a wish the player must wait this many new game days before wishing again) | range 1 to 30 | 1 |
+| gemshift | Percentage points each gem thrown in moves from a bad result to a good one (0 makes gems useless) | int 0 to 15 | 8 |
 | news | Add a line to the daily news when a wish is granted in full | bool | on |
 
 ## Player preferences
 | Preference | Description |
 |---|---|
 | wait | The new game days the player must still wait before the next wish. A wish sets it to `waitdays`, every new day counts it down by one. Staff can set it to 0 in the user editor to give a player another wish. |
+
+## Changes in 1.0.2
+- I went through the module's wording and cleaned up a few stiff setting descriptions and code comments. Nothing else changed, so there is nothing to reinstall.
 
 ## Changes in 1.0.1
 - The user editor no longer fails with "Invalid or stale settings." The text of the preference `wait` contained a comma, which the game reads as the start of the preference's type. I removed the comma. The preference and its default are unchanged, and nothing needs to be reinstalled.

@@ -1,6 +1,6 @@
 # The Twin Rats
 
-`enhanced/twinrats/twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
+`enhanced/twinrats/twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.2 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Twin Rats is a new module, not a conversion. It takes its idea from the old [Lady Erwin - The White Rat](ladyerwin.md) and [Mr. Black - The Black Rat](mrblack.md) modules, a pair of linked forest events, and I wrote it from a short description alone, without using their code, text or names. It lives in [enhanced/twinrats/](../../enhanced/twinrats/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `twinrats`, because `ladyerwin` and `mrblack` belong to the originals.
@@ -32,18 +32,18 @@ A forest special in two linked parts. A small white rat sits by the path, and th
 ## Settings
 | Setting | Description | Default |
 |---|---|---|
-| whitechance | Chance of the white rat among the forest's special events (0 turns it off; 100 is as likely as most of them) | 25 |
-| blackchance | Chance of the black rat among the forest's special events (0 turns it off) | 25 |
+| whitechance | How likely the white rat is among the forest's special events (0 turns her off; 100 is about as likely as most of the others) | 25 |
+| blackchance | How likely the black rat is among the forest's special events (0 turns him off) | 25 |
 | feedgold | Gold it costs to buy the white rat a meal (0 takes this choice away) | 10 |
 | feedturns | Forest fights it costs to share your own ration with the white rat (0 takes this choice away) | 1 |
-| rewardgold | Gold of the black rat's gift for each level of the player (0 for no gold) | 25 |
+| rewardgold | Gold in his gift per level of the player (0 for no gold) | 25 |
 | blessrounds | Rounds of fighting his blessing lasts (0 for no blessing) | 30 |
 | blessbonus | Percent his blessing adds to attack and defense | 10 |
 | escapechance | Chance in percent that a player who runs from him gets away (0 for never) | 50 |
 | curserounds | Rounds of fighting his curse lasts (0 for no curse) | 30 |
 | cursepenalty | Percent his curse takes off attack and defense | 15 |
 | sootstrength | How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder) | 100 |
-| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts | on |
+| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or fights a player | on |
 
 ## Player preferences
 All three are view only and kept by the module.

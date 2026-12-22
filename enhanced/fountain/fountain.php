@@ -2,38 +2,38 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Wishing Fountain
 Author: Eric Baugh
-Version: 1.0.1
-About: A special event for the forest and the roads: the player finds a wishing fountain and may make a wish, one for each game day or one every few game days as the staff set, for power, speed, experience or wealth, with up to three gems thrown in first to improve the odds. The wish can go well or badly.
+Version: 1.0.2
+About: A special event for the forest and the roads: the player finds a wishing fountain and may make a wish, one per game day or one every few game days as the staff set, for power, speed, experience or wealth, with up to three gems thrown in first to improve the odds. The wish can go well or badly.
 Translation Ready
 */
 function fountain_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Wishing Fountain",
-		"version"=>"1.0.1",
+		"version"=>"1.0.2",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
-		"description"=>"A forest and travel special event. The player finds an old wishing fountain and may make a wish (one for each game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed.",
+		"description"=>"A forest and travel special event. The player finds an old wishing fountain and may make a wish (one per game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed.",
 		"download"=>"https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/fountain/fountain.zip",
 		"settings"=>array(
 			"The Wishing Fountain - Chances,title",
-			"forestchance"=>"Chance of the fountain among the forest's special events (0 turns it off; 100 is as likely as most of them),int,0,100|25",
+			"forestchance"=>"Chance of the fountain among the forest's special events (0 turns it off; 100 makes it as likely as most other events),int,0,100|25",
 			"travelchance"=>"Chance of the fountain among the special events on the roads between villages (0 turns it off),int,0,100|25",
 			"The Wishing Fountain - Rules,title",
-			"waitdays"=>"Game days between wishes (1 = one wish for each game day; after a wish the player can wish again only after this many new game days),range,1,30,1|1",
-			"gemshift"=>"Percentage points that each gem thrown in moves from a bad result to a good one (0 makes gems useless; 8 is the tested balance),int,0,15|8",
+			"waitdays"=>"Game days between wishes (1 means one wish per game day; after a wish the player must wait this many new game days before wishing again),range,1,30,1|1",
+			"gemshift"=>"Percentage points each gem thrown in moves from a bad result to a good one (0 makes gems useless; 8 is the tested balance),int,0,15|8",
 			"news"=>"Add a line to the daily news when a wish is granted in full,bool|1",
 		),
 		"prefs"=>array(
 			"The Wishing Fountain,title",
-			"wait"=>"New game days the player must still wait before the next wish (set by a wish and counted down at each new day; set to 0 to give the player another wish),int|0",
+			"wait"=>"New game days the player must still wait before the next wish (a wish sets it and each new day counts it down; set it to 0 to allow another wish),int|0",
 		),
 	);
 	return $info;
 }
 
 function fountain_install(){
-	// The two events carry the chances 10 and 20 only to be told apart: the chance that counts is the setting forestchance or
-	// travelchance, which the collect-events hook applies (the game takes only a plain number here).
+	// The game takes only a plain number here, so the two events carry the chances 10 and 20 just to tell them apart. The
+	// chance that counts comes from the setting forestchance or travelchance, which the collect-events hook applies.
 	module_addeventhook("forest", "return 10;");
 	module_addeventhook("travel", "return 20;");
 	module_addhook("collect-events");

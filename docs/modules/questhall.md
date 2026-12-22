@@ -1,6 +1,6 @@
 # Quest Hall
 
-`enhanced/questhall/questhall.php` · **Category:** Village · **Version:** 1.2.0 · **Author:** Eric Baugh
+`enhanced/questhall/questhall.php` · **Category:** Village · **Version:** 1.2.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** Quest Hall is a clean-room rewrite of the quest pack's `questbasics` module. I wrote it from a description of what that module does, without using its code or text. It lives in [enhanced/questhall/](../../enhanced/questhall/README.md), is tested and listed like a converted module, and installs only from the compatible module list.
@@ -19,7 +19,7 @@ A shared base for quest modules, and a hall in the village where players spend t
 - **Repeatable quests (since 1.2.0):** a quest module may have the settings `repeatable` (off by default: a finished quest is never offered again) and `repeat_days` (real days after completing before it is offered again, 0 for no wait). The hall stores when each quest was last completed. A superuser may skip the level, dragon kill and required-quest limits of a quest, never the finished or waiting rule or the limit of quests.
 - **F.A.Q. page (since 1.2.0):** the hall has its own page in the game's F.A.Q., `petition.php?op=faqmodules&module=questhall` ("Quest Hall: Frequently Asked Questions"), with a table of contents, linked from the F.A.Q.'s contents page and open to visitors too. Seven questions: the hall, how quests work, what quest points are, what they buy (read from the settings), doing a quest again, giving up a quest (only while `allowabandon` is on) and the dragon. They are not on the shared page of module questions.
 - **Rewards on sale (built in):** each has a price in quest points, and a price of 0 turns it off.
-  - 1 point: gold, 100 for each level of the player;
+  - 1 point: gold, 100 per level of the player;
   - 2 points: one gem;
   - 3 points: 5 percent of the experience the player still needs for the next level (never enough to level up);
   - 5 points: one extra forest fight, once a game day.
@@ -36,7 +36,7 @@ A shared base for quest modules, and a hall in the village where players spend t
 ## Settings
 | Setting | Description | Default |
 |---|---|---|
-| goldper | Gold the gold reward gives for each level | 100 |
+| goldper | Gold the gold reward gives per level of the player | 100 |
 | cost_gold | Points the gold reward costs (0 is off) | 1 |
 | cost_gem | Points the gem reward costs (0 is off) | 2 |
 | cost_exp | Points the experience reward costs (0 is off) | 3 |
