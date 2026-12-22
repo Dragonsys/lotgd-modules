@@ -8,8 +8,9 @@
 A Halloween area off the village gates. A "Haunted House" link leads to an iron gate and into the house: a hall with a
 chat area, an upstairs hallway, a cellar and a dead garden with its own chat area. The rooms link to the other Haunted
 House modules: Casper's rock-paper-scissors in the cellar (`casperhh`), the trick-or-treat door upstairs
-(`trickortreathh`), and the cemetery (`gravestoneshh`) and pumpkin patch (`pumpkinhouse`) in the garden. The house
-itself has no costs or rewards; a room's link only shows while its module is active.
+(`trickortreathh`), and the cemetery (`gravestoneshh`) in the garden. The garden also has a pumpkin patch link for
+`pumpkinhouse`, but that module is not available on Resurrection Enhanced because its settings are incompatible, so the
+link never shows. The house itself has no costs or rewards; a room's link only shows while its module is active.
 
 ## Installing on Resurrection
 1. Unzip `hauntedhouse.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
@@ -23,8 +24,8 @@ itself has no costs or rewards; a room's link only shows while its module is act
    That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
-Install the room modules after it: `casperhh`, `pumpkinhouse` and `trickortreathh` need it, and `gravestoneshh`
-works with or without it.
+Install the room modules after it: `casperhh` and `trickortreathh` need it, and `gravestoneshh` works with or without
+it.
 
 ## Settings
 None.

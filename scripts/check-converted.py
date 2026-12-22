@@ -78,9 +78,9 @@ def check_php(path):
 # The types the game's settings form accepts after the label. This mirrors SettingDescriptor::declare() in
 # lotgd-resurrection-enhanced (src/Http/SettingDescriptor.php), which splits "label,type,...|default" on every comma:
 # a comma inside the label turns the next word into the type and the settings page fails with "Invalid or stale
-# settings.". 'location' is a type the game's form draws but declare() does not list yet.
+# settings.". The 'location' type is left out on purpose: the game's form draws it but declare() rejects it.
 SETTING_TYPES = {"", "text", "string", "textarea", "bool", "int", "range", "floatrange", "amount", "enum", "enumpretrans",
-                 "title", "note", "viewonly", "invisible", "hidden", "bitfield", "locked", "location"}
+                 "title", "note", "viewonly", "invisible", "hidden", "bitfield", "locked"}
 DECLARATION_START = re.compile(r"""["'](?:settings|prefs)[\w-]*["']\s*=>\s*array\s*\(""")
 STRING_LITERAL = re.compile(r"""^\s*(?:"((?:[^"\\]|\\.)*)"|'((?:[^'\\]|\\.)*)')\s*$""", re.S)
 

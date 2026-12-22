@@ -7,6 +7,9 @@
 ## Summary
 A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village.
 
+## Resurrection compatibility
+**Incompatible with Resurrection Enhanced**, so it is not planned for conversion. Its `pumpkinloc` setting is declared with the `location` type (`"Village the pumpkin carving is in, location|"`). The game's settings form can draw that type, but its settings check (`SettingDescriptor::declare()` in `src/Http/SettingDescriptor.php`) rejects it, so the module's settings page answers "Invalid or stale settings." and `cost`, `perday` and the village could never be saved. The game will not be changed for this. An earlier conversion was removed.
+
 ## What it does
 - Entered at `runmodule.php?module=pumpkinhouse`. The only exit nav is "Return to the Haunted Gardens" (`hauntedhouse` module), and this module adds no entry nav of its own.
 - **Carve a Pumpkin** costs `cost` gold (default 25), `perday` times per day (default 1). The roll is 1–30:
