@@ -1,6 +1,6 @@
 # The Wishing Fountain
 
-`enhanced/fountain/fountain.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/fountain/fountain.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Wishing Fountain is a new module, not a conversion. It takes its idea from two old modules, [Wishingwell](wishingwell.md) and [Well of Enutorf](wellenutorf.md), forest specials in which the player finds a well and makes a wish for power, speed, experience or wealth, or throws gems into it for a good or a bad result, and I wrote it from that description alone, without using their code or text. It lives in [enhanced/fountain/](../../enhanced/fountain/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `fountain`, because `wishingwell` and `wellenutorf` belong to the originals.

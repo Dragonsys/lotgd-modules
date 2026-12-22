@@ -10,7 +10,9 @@ For every PHP file under converted/ and enhanced/:
 - the first statement after <?php is the entry guard Resurrection requires;
 - the file does not end with a closing ?> (whitespace after it would be output);
 - none of the PHP removed in PHP 8 or refused by Resurrection is used: each(), create_function(), ereg*(), split(),
-  mysql_*(), and no inline script, event attribute, javascript: link, style attribute, <font> or bgcolor.
+  mysql_*(), and no inline script, event attribute, javascript: link, style attribute, <font> or bgcolor;
+- every setting and preference that getmoduleinfo() declares as a plain string has one of the types the game knows
+  (see check_declarations()).
 
 For the docs:
 - each module folder in converted/ and enhanced/ has its README.md and its <module>.php, and a page in docs/modules/
@@ -70,6 +72,74 @@ def check_php(path):
         for name, rx in FORBIDDEN:
             if rx.search(line):
                 problem(f"{rel}:{n}", f"uses {name}")
+    check_declarations(rel, text)
+
+
+# The types the game's settings form accepts after the label. This mirrors SettingDescriptor::declare() in
+# lotgd-resurrection-enhanced (src/Http/SettingDescriptor.php), which splits "label,type,...|default" on every comma:
+# a comma inside the label turns the next word into the type and the settings page fails with "Invalid or stale
+# settings.". 'location' is a type the game's form draws but declare() does not list yet.
+SETTING_TYPES = {"", "text", "string", "textarea", "bool", "int", "range", "floatrange", "amount", "enum", "enumpretrans",
+                 "title", "note", "viewonly", "invisible", "hidden", "bitfield", "locked", "location"}
+DECLARATION_START = re.compile(r"""["'](?:settings|prefs)[\w-]*["']\s*=>\s*array\s*\(""")
+STRING_LITERAL = re.compile(r"""^\s*(?:"((?:[^"\\]|\\.)*)"|'((?:[^'\\]|\\.)*)')\s*$""", re.S)
+
+
+def array_elements(text, start):
+    """The top-level elements of the PHP array whose "(" ends just before start, as source text with comments removed."""
+    elements, current, depth, i = [], [], 1, start
+    while i < len(text):
+        c = text[i]
+        if c in "\"'":
+            j = i + 1
+            while j < len(text) and text[j] != c:
+                j += 2 if text[j] == "\\" else 1
+            current.append(text[i:j + 1])
+            i = j + 1
+            continue
+        if text.startswith("//", i) or c == "#":
+            i = text.find("\n", i)
+            i = len(text) if i < 0 else i
+            continue
+        if text.startswith("/*", i):
+            i = text.find("*/", i)
+            i = len(text) if i < 0 else i + 2
+            continue
+        if c in "([":
+            depth += 1
+        elif c in ")]":
+            depth -= 1
+            if depth == 0:
+                break
+        if c == "," and depth == 1:
+            elements.append("".join(current))
+            current = []
+        else:
+            current.append(c)
+        i += 1
+    elements.append("".join(current))
+    return [e.strip() for e in elements if e.strip()]
+
+
+def check_declarations(rel, text):
+    """Fails a literal setting or preference declaration whose type (the second comma-separated part before the "|") is
+    not one the game knows. Only entries with a name ("name"=>"label,type|default") are declared by the game; titles
+    have none. Values built with concatenation or a variable cannot be checked here and are skipped."""
+    for m in DECLARATION_START.finditer(text):
+        for element in array_elements(text, m.end()):
+            pair = re.match(r"""^(?:"[^"\\]*"|'[^'\\]*')\s*=>\s*(.*)$""", element, re.S)
+            literal = STRING_LITERAL.match(pair.group(1)) if pair else None
+            if not literal:
+                continue
+            value = literal.group(1) if literal.group(1) is not None else literal.group(2)
+            if "$" in value:
+                continue
+            parts = [p.strip() for p in value.split("|", 1)[0].split(",")]
+            kind = parts[1] if len(parts) > 1 else ""
+            if kind not in SETTING_TYPES:
+                line = text.count("\n", 0, max(text.find(element[:60], m.end()), 0)) + 1
+                problem(f"{rel}:{line}", f"setting \"{element.split('=>')[0].strip(chr(34) + chr(39) + ' ')}\" has the type "
+                        f"'{kind}', which the game does not know (a comma in the label counts as the start of the type)")
 
 
 def module_folders(folder):

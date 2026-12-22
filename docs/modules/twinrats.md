@@ -1,6 +1,6 @@
 # The Twin Rats
 
-`enhanced/twinrats/twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`enhanced/twinrats/twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 **Requires:** Legend of the Green Dragon Resurrection Enhanced 1.8.0 or later
 
 > **New for Resurrection Enhanced.** The Twin Rats is a new module, not a conversion. It takes its idea from the old [Lady Erwin - The White Rat](ladyerwin.md) and [Mr. Black - The Black Rat](mrblack.md) modules, a pair of linked forest events, and I wrote it from a short description alone, without using their code, text or names. It lives in [enhanced/twinrats/](../../enhanced/twinrats/README.md), is tested and listed like a converted module, and installs only from the compatible module list. Its module name is `twinrats`, because `ladyerwin` and `mrblack` belong to the originals.
@@ -31,8 +31,8 @@ A forest special in two linked parts. A small white rat sits by the path, and th
 | escapechance | Chance in percent that a player who runs from him gets away (0 for never) | 50 |
 | curserounds | Rounds of fighting his curse lasts (0 for no curse) | 30 |
 | cursepenalty | Percent his curse takes off attack and defense | 15 |
-| sootstrength | How hard Soot fights, in percent (100 is meant to be a fair fight; 50 is easier, 200 much harder) | 100 |
-| news | Add a line to the daily news when a rat is kicked, when the black rat blesses or curses, and when he hunts | on |
+| sootstrength | How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder) | 100 |
+| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts | on |
 
 ## Player preferences
 All three are view only and kept by the module.

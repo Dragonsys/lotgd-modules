@@ -1,6 +1,6 @@
 # The Twin Rats
 
-`twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`twinrats.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -103,7 +103,7 @@ the game does. The chance is a weight among the special events of the forest: `1
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `twinrats` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'twinrats'` to
-   `resurrection_bundled_modules()` and `'twinrats' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'twinrats' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -122,8 +122,8 @@ I used the game's `collect-events` hook for the chance, `newday` and `dragonkill
 | escapechance | Chance in percent that a player who runs from him gets away (0 for never) | int 0 to 100 | 50 |
 | curserounds | Rounds of fighting his curse lasts (0 for no curse) | int 0 to 500 | 30 |
 | cursepenalty | Percent his curse takes off attack and defense | int 0 to 90 | 15 |
-| sootstrength | How hard Soot fights, in percent (100 is meant to be a fair fight; 50 is easier, 200 much harder) | int 50 to 200 | 100 |
-| news | Add a line to the daily news when a rat is kicked, when the black rat blesses or curses, and when he hunts | bool | on |
+| sootstrength | How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder) | int 50 to 200 | 100 |
+| news | Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts | bool | on |
 
 ## Player preferences
 All three are view only and kept by the module.
@@ -138,6 +138,9 @@ All three are view only and kept by the module.
 None. The module keeps what the rats remember in the game's player preferences, and the rat of an open event in the player's
 `specialmisc` (`twinrats:white` or `twinrats:black`) while the event is open. Uninstalling the module removes the settings and the
 preferences with it.
+
+## Changes in 1.0.1
+- The settings page no longer fails with "Invalid or stale settings." The texts of two settings and one preference had commas in them, and the game reads a comma in the text as the start of its type. I took the commas out of the texts of `sootstrength`, `news` and the preference `treat`; the settings, their limits and their defaults are the same, and nothing needs to be reinstalled.
 
 ## Limits on Resurrection
 - Forest only. The module has no event on the roads between villages.

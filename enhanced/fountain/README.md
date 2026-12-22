@@ -1,6 +1,6 @@
 # The Wishing Fountain
 
-`fountain.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`fountain.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -99,7 +99,7 @@ event off, and the hook gives it chance `0` for a player who still has to wait f
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `fountain` is on the game's compatible
    module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one
    (line ends aside). On Resurrection itself, which installs only its bundled modules, add `'fountain'` to
-   `resurrection_bundled_modules()` and `'fountain' => '1.0.0'` to `resurrection_bundled_module_versions()` in
+   `resurrection_bundled_modules()` and `'fountain' => '1.0.1'` to `resurrection_bundled_module_versions()` in
    `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
@@ -119,6 +119,9 @@ for the F.A.Q.
 | Preference | Description |
 |---|---|
 | wait | The new game days the player must still wait before the next wish. A wish sets it to `waitdays`, every new day counts it down by one. Staff can set it to 0 in the user editor to give a player another wish. |
+
+## Changes in 1.0.1
+- The user editor no longer fails with "Invalid or stale settings." The text of the preference `wait` had a comma in it, and the game reads a comma in the text as the start of its type. I took the comma out; the preference and its default are the same, and nothing needs to be reinstalled.
 
 ## Tables
 None. The module keeps the days to wait in a preference of the player. Uninstalling the module removes the settings and the

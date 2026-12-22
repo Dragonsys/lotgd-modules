@@ -2,14 +2,14 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Twin Rats
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: A pair of linked forest events. A small white rat sits by the path and may be petted, fed, kicked or left alone; later the great black rat, her twin, comes looking and answers in kind: a blessing for kindness, a curse or a fight for cruelty. The memory lasts until the next dragon kill.
 Translation Ready
 */
 function twinrats_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Twin Rats",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
 		"description"=>"Two linked forest events. In the first a small white rat sits by the path, and the player may pet it, feed it, kick it or walk away. In the second, some time later, the great black rat that guards her comes by and acts on how she was treated: a blessing, some gold or a gem for kindness, a long look for indifference, and for cruelty a hunt, where he forces a fight or curses the player; beating him in the fight settles the grudge. The game remembers the treatment until the player's next dragon kill.",
@@ -29,13 +29,13 @@ function twinrats_getmoduleinfo(){
 			"escapechance"=>"Chance in percent that a player who runs from him gets away (0 for never),int,0,100|50",
 			"curserounds"=>"Rounds of fighting his curse lasts (0 for no curse),int,0,500|30",
 			"cursepenalty"=>"Percent his curse takes off attack and defense,int,0,90|15",
-			"sootstrength"=>"How hard Soot fights, in percent (100 is meant to be a fair fight; 50 is easier, 200 much harder),int,50,200|100",
+			"sootstrength"=>"How hard Soot fights in percent (100 is meant to be a fair fight; 50 is easier and 200 much harder),int,50,200|100",
 			"The Twin Rats - News,title",
-			"news"=>"Add a line to the daily news when a rat is kicked, when the black rat blesses or curses, and when he hunts,bool|1",
+			"news"=>"Add a line to the daily news when a rat is kicked and when the black rat blesses or curses or hunts,bool|1",
 		),
 		"prefs"=>array(
 			"The Twin Rats,title",
-			"treat"=>"How the player treated the white rat since the last dragon kill (petted, fed, walked, kicked or settled; kept by the module),viewonly|",
+			"treat"=>"How the player treated the white rat since the last dragon kill (petted or fed or walked or kicked or settled; kept by the module),viewonly|",
 			"soot"=>"What the black rat last answered to (kept by the module),viewonly|",
 			"hunted"=>"The black rat hunted the player today (kept by the module),viewonly|0",
 		),
