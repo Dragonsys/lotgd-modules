@@ -30,7 +30,7 @@ None.
 No tables. Commentary sections `TheHauntedHouse` and `hauntedgarden`.
 
 ## Notes
-- The linked modules `gravestoneshh`, `pumpkinhouse`, `trickortreathh` and `casperhh` exist in this repo and should be installed with it; the "Halloween Party", "Corn Maze" and `applebobhh` links are commented out.
+- The linked modules `gravestoneshh`, `pumpkinhouse`, `trickortreathh` and `casperhh` exist in this repo and should be installed with it. On Resurrection Enhanced, `pumpkinhouse` is Not Planned (incompatible: its `location` setting is rejected by the settings check), so the Pumpkin Patch link stays hidden there; the "Halloween Party", "Corn Maze" and `applebobhh` links are commented out.
 - The hook is registered as `Village`; it works only if the hook-name lookup is case-insensitive (MySQL default collation), otherwise register `village`.
 - An unknown or empty `op` calls `page_footer()` without `page_header()`.
 - Typo in the village text ("The is a very spooky looking ...").

@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (342)
+- ✅ **Converted** (341)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (728)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (699)
+- ❌ **Not Planned** (700)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -47,8 +47,8 @@ The Port effort column estimates how much work it would take to make each non-bu
 
 - 🟢 **Easy** (297): no SQL that pastes values into the query, no forms or POST input, no inline script or style, no game state changed from its own run page, and an event chance that is a plain number. Usually only the entry guard line Resurrection requires at the top of each file, plus small fixes.
 - 🟡 **Medium** (301): runs on its own but needs real changes, such as SQL rewritten with bound values, forms converted to POST with CSRF and action tokens, state changes on its run page moved behind a POST, HTML or inline styles reworked, an event chance worked out in code (Resurrection only accepts a plain number, so the chance has to become fixed or be added to the core game), a race or specialty choice made by link (Resurrection only accepts a form), or PHP that no longer parses on PHP 8.
-- 🔴 **Hard** (957): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
-- ⚪ **Incompatible** (214): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
+- 🔴 **Hard** (956): blocked or a large job. It needs another module that Resurrection does not have (most often Cities, Dwellings, Alignment or Amusement Park), calls functions that only exist in such a module, uses hooks or event types Resurrection never fires, sends mail or opens network connections, uses `eval`, loads content from other sites, has a serious problem listed in [SECURITY.md](SECURITY.md), or adds up to a lot of Medium-type work.
+- ⚪ **Incompatible** (215): cannot work on Resurrection v1.1.0 even after conversion, because the core refuses what the module exists to do (a second new day in one game day, custom creature AI, races or specialties outside the bundled ones, and so on). Each one is marked Not planned, its Summary says why in brief, and its page has a "Resurrection compatibility" section with the details.
 
 Every port also needs play-testing whatever its grade: Resurrection turns every PHP warning or notice into a fatal error, so an undefined variable or array key that old servers ignored stops the page.
 
@@ -1310,7 +1310,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ✅ | [Casper RPS Game - Haunted House](modules/casperhh.md) (`casperhh`) | A rock-paper-scissors game against the ghost Casper, played from a room of the Haunted House module. No stakes. |
-| ❌ | 🔴 | ✅ | [Pumpkin Carving - Haunted Castle](modules/pumpkinhouse.md) (`pumpkinhouse`) | A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village. |
+| ❌ | ⚪ | ❌ | [Pumpkin Carving - Haunted Castle](modules/pumpkinhouse.md) (`pumpkinhouse`) | A Halloween pumpkin-carving contest in the Haunted House garden. Pay a little gold to carve, with a chance to win gold back and a 1-in-30 chance to have your pumpkin displayed in the village. **Incompatible:** Its `pumpkinloc` setting uses the `location` type, which Resurrection Enhanced's settings check does not accept, so its settings page always answers "Invalid or stale settings.". |
 | ❌ | 🔴 | ✅ | [Trick or Treat - Haunted House](modules/trickortreathh.md) (`trickortreathh`) | A Halloween room inside the Haunted House: the player knocks on a locked door, meets one of nine monsters and gets a random "trick" (bad) or "treat" (good) outcome. Several outcomes are harsh (death, losing all gold) and there is no daily limit. |
 
 ## Holiday Texts
@@ -2555,7 +2555,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 | ❌ | 🔴 | ➖ | [Petra the Tattoo Artist](modules/petra.md) (`petra`) | A village tattoo parlour where players spend gems on tattoos. |
 | ❌ | 🔴 | ➖ | [Plastic surgeon](modules/surgeon.md) (`surgeon`) | A village clinic ("Black Jack's Clinic") where players pay gems for an operation that raises or lowers charm, followed by a multi-day healing period with hitpoint loss. |
 | ❌ | 🔴 | ➖ | [Prankatorium](modules/prankstore.md) (`prankstore`) | A village shop that sometimes appears and sells one prank per day against another player: a mass mail, a news line, a scrolling village banner, a silly weapon or title for a day, or fake "vital info". |
-| ❌ | 🔴 | ❌ | [Pumpkin Carving Contest](modules/pumpkin.md) (`pumpkin`) | A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. **Not planned:** The same carving contest is already converted as `pumpkinhouse`, which runs it in the Haunted House. |
+| ❌ | 🔴 | ❌ | [Pumpkin Carving Contest](modules/pumpkin.md) (`pumpkin`) | A Halloween village attraction: pay gold to carve a pumpkin and maybe win gold back. **Not planned:** Its `pumpkinloc` setting uses the `location` type, which Resurrection Enhanced's settings check does not accept, so it cannot be converted. The same contest in the Haunted House, `pumpkinhouse`, has the same problem. |
 | ❌ | 🟡 | ✅ | [Quiz Game 1](modules/quizgame1.md) (`quizgame1`) | A "New Player Exam": seven riddles about core game locations, plus a final anagram riddle built from one letter of each answer. |
 | ❌ | 🔴 | ➖ | [Quiz Game 2: Gods and Goddesses](modules/quizgame2.md) (`quizgame2`) | A mythology quiz of up to 8 riddles about gods from various pantheons, for players with at least 10 dragon kills. |
 | ❌ | 🟡 | ✅ | [Quiz Loader](modules/quizload.md) (`quizload`) | A village "Quiz HQ" where players answer up to 8 multiple-choice riddles, one attempt per day, and win gold, gems and an optional title when all are solved. |
