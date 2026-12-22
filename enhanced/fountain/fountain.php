@@ -2,14 +2,14 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Wishing Fountain
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: A special event for the forest and the roads: the player finds a wishing fountain and may make a wish, one for each game day or one every few game days as the staff set, for power, speed, experience or wealth, with up to three gems thrown in first to improve the odds. The wish can go well or badly.
 Translation Ready
 */
 function fountain_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Wishing Fountain",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
 		"description"=>"A forest and travel special event. The player finds an old wishing fountain and may make a wish (one for each game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed.",
@@ -25,7 +25,7 @@ function fountain_getmoduleinfo(){
 		),
 		"prefs"=>array(
 			"The Wishing Fountain,title",
-			"wait"=>"New game days the player must still wait before the next wish (set by a wish, counted down at each new day; set to 0 to give the player another wish),int|0",
+			"wait"=>"New game days the player must still wait before the next wish (set by a wish and counted down at each new day; set to 0 to give the player another wish),int|0",
 		),
 	);
 	return $info;

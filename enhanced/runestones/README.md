@@ -1,6 +1,6 @@
 # The Rune Stones
 
-`runestones.php` · **Category:** Forest Specials · **Version:** 1.0.0 · **Author:** Eric Baugh
+`runestones.php` · **Category:** Forest Specials · **Version:** 1.0.1 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -120,7 +120,7 @@ of the place: `100` is as likely as most of the other events, `0` turns the even
 2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `runestones` is on the game's compatible module
    list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends
    aside). On Resurrection itself, which installs only its bundled modules, add `'runestones'` to `resurrection_bundled_modules()`
-   and `'runestones' => '1.0.0'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
+   and `'runestones' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead.
 3. In the game, open the Modules page and its Not installed list, install the module, then activate it.
 
 I used the game's `collect-events` hook for the chance, `newday` for the gifts, `delete_character`, `dragonkill`, `game-reset` and
@@ -137,8 +137,8 @@ I used the game's `collect-events` hook for the chance, `newday` for the gifts, 
 | dkreturn | A stone goes back to the spring when its holder kills the Green Dragon | bool | on |
 | cursedays | New days a cursed stone stays with its holder before it goes back to the spring (0 for no end) | int 0 to 365 | 5 |
 | curseprice | Gold for each level that casts a cursed stone back into the spring at once (0 so it cannot be bought off) | int 0 to 10000 | 25 |
-| giftstrength | How strong the gifts are, in percent (100 is the normal amount, 0 turns the gifts off) | int 0 to 300 | 100 |
-| cursestrength | How strong the curses are, in percent (100 is the normal amount, 0 turns the curses off) | int 0 to 300 | 100 |
+| giftstrength | How strong the gifts are in percent (100 is the normal amount; 0 turns the gifts off) | int 0 to 300 | 100 |
+| cursestrength | How strong the curses are in percent (100 is the normal amount; 0 turns the curses off) | int 0 to 300 | 100 |
 | warncursed | The spring warns a finder, before they take a stone, that it is cursed | bool | off |
 | news | Add a line to the daily news when a stone is taken or a cursed stone is cast back | bool | on |
 
@@ -152,6 +152,9 @@ I used the game's `collect-events` hook for the chance, `newday` for the gifts, 
 None. The holders are in the game's object preferences (see "Who holds which stone"), the two counters in the players'
 preferences, and the stone shown for an open event in the player's `specialmisc` while the event is open. Uninstalling the module
 removes the settings, the preferences and the stone rows with it, and every stone goes back to the spring.
+
+## Changes in 1.0.1
+- The settings page no longer fails with "Invalid or stale settings." The text of two settings had commas in it, and the game reads a comma in a setting as the start of its type. I took the commas out of the texts of `giftstrength` and `cursestrength`; the settings, their limits and their defaults are the same, and nothing needs to be reinstalled.
 
 ## Limits on Resurrection
 - A stone's gift is added when the new day is made. Hitpoints above the maximum last only for the day, as with other modules that add

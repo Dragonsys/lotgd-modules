@@ -2,14 +2,14 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: The Rune Stones
 Author: Eric Baugh
-Version: 1.0.0
+Version: 1.0.1
 About: Twenty unique rune stones lie in a spring that players find in the forest and on the roads. A player holds one at a time and gets a small gift from it on every new day; two of the stones are cursed. A Hall of Fame page lists the stones and their holders.
 Translation Ready
 */
 function runestones_getmoduleinfo(){
 	$info = array(
 		"name"=>"The Rune Stones",
-		"version"=>"1.0.0",
+		"version"=>"1.0.1",
 		"author"=>"Eric Baugh",
 		"category"=>"Forest Specials",
 		"description"=>"Twenty unique rune stones lie in a spring that players find as a forest and travel special event. Each stone belongs to one player at a time and gives its holder a small gift on every new day (an extra fight, gold, a gem, a buff and so on); a player holds only one, and taking another puts the first back. Two of the stones are cursed and cost their holder something each day until the curse runs out or is paid off at the spring. A stone goes back to the spring when its holder is deleted, stays away too long or kills the Green Dragon. A Hall of Fame page lists the twenty stones and who holds them.",
@@ -24,8 +24,8 @@ function runestones_getmoduleinfo(){
 			"dkreturn"=>"A stone goes back to the spring when its holder kills the Green Dragon,bool|1",
 			"cursedays"=>"New days a cursed stone stays with its holder before it goes back to the spring (0 for no end),int,0,365|5",
 			"curseprice"=>"Gold for each level that casts a cursed stone back into the spring at once (0 so it cannot be bought off),int,0,10000|25",
-			"giftstrength"=>"How strong the gifts are, in percent (100 is the normal amount, 0 turns the gifts off),int,0,300|100",
-			"cursestrength"=>"How strong the curses are, in percent (100 is the normal amount, 0 turns the curses off),int,0,300|100",
+			"giftstrength"=>"How strong the gifts are in percent (100 is the normal amount; 0 turns the gifts off),int,0,300|100",
+			"cursestrength"=>"How strong the curses are in percent (100 is the normal amount; 0 turns the curses off),int,0,300|100",
 			"warncursed"=>"The spring warns a finder before they take a stone that it is cursed,bool|0",
 			"The Rune Stones - News,title",
 			"news"=>"Add a line to the daily news when a stone is taken or a cursed stone is cast back,bool|1",
