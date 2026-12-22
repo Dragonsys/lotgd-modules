@@ -57,4 +57,4 @@ Uses `module_userprefs` and `accounts` (HoF). Page code in `modules/signet/signe
 - **Bug:** the allprefs editor uses old pre-5.0 key names (`paidturna`, `airsigmap`, `dkopena`...) that the 5.x code no longer reads, tests `$allprefse['']` for the defaults, and only saves `completednum` and `dksince`; the other fields have no effect.
 - The replay formula reads an undeclared setting `dkfinal` (always 0).
 - "Signet Quest Status" page links point to `op=hof` instead of `op=hof2`. The replay-mode Vanquishers HoF loads every account's prefs one by one.
-- The editor page (`op=superuser`) does not check superuser flags itself; it relies on the links being shown only to editors.
+- The editor page (`op=superuser`) does not check superuser flags itself; it counts on the links being shown only to editors.

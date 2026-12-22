@@ -8,7 +8,7 @@
 A village shop where players trade forest turns for experience at a reduced rate, for players short on time.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this turns-for-experience shop.
 
 ## What it does
 - Nav **Vypera the Gainer** under the market heading in the village set in `shoploc`, for players with at least `mindk` dragon kills.

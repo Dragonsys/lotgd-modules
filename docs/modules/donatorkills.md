@@ -8,7 +8,7 @@
 Gives players donation points for every fight they win.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert donation points for won fights.
 
 ## What it does
 - After every battle victory, `pointsperkill` donation points (default 1) are added and the player is told their new total.

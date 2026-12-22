@@ -7,7 +7,7 @@
 A once-per-day booth (in a village or the gardens) where players pay a small level-based donation to kiss a named NPC for a random small bonus or mishap.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the kissing booth.
 
 ## What it does
 - Appears as "The Kissing Booth" in the market section of the configured village, or in the gardens if `gardens` is on.
@@ -48,4 +48,4 @@ None.
 
 ## Notes
 - Bug in `changesetting`: uses `=` instead of `==`, so any change to any module's `villagename` setting moves the booth to that new name.
-- Hardening: `op=stay` doesn't re-check `kissedtoday` or gold; it relies on the donation link only being offered when both checks pass.
+- Hardening: `op=stay` checks neither `kissedtoday` nor gold. The donation link is offered only when both checks pass, and that is the only guard.

@@ -8,7 +8,7 @@
 A one-page "book" for the Library module telling players they can submit their own stories or poems by petition.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Author's Alcove.
 
 ## What it does
 - Adds **Author's Alcove** under "Book Shelf" in the library.

@@ -90,4 +90,4 @@ No tables; clan objprefs and module prefs, plus direct `UPDATE accounts` for sti
 - Withdrawing with amount 0 ("all") does not add to `withdrawgoldtoday`, bypassing the daily gold limit (still capped by level). The gem limit check compares against `withdrawgoldtoday`.
 - The "Cancel all of your Requests" nav never appears (`$temp` is never filled in `clanvault_run_enter.php`).
 - Deposit/withdraw amounts are not cast to integers; fractions are accepted.
-- Withdraw/stipend pages do not re-check rank; they rely on the nav only being shown to officers.
+- The withdraw and stipend pages do not check rank again; they trust that the nav is only shown to officers.

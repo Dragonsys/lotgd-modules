@@ -10,13 +10,24 @@ A forest special in two linked parts. A small white rat sits by the path, and th
 
 ## What it does
 - **The white rat (Pearl):** one forest event with up to five buttons: pet her, buy her a meal (costs the setting `feedgold` gold), share your ration (costs `feedturns` forest fights), kick her or walk away. The choice is remembered in the player preference `treat` (`petted`, `fed`, `kicked` or `walked`). She is met once between two dragon kills. Kicking her puts a line in the daily news.
-- **The black rat (Soot):** the same event, drawn later. Every player can meet him, and he answers to `treat`: never met her, or walked away, he only looks the player over and nothing changes; if the player petted her he gives one reward at random (gold of the player's level times `rewardgold`, a gem, or a blessing); if the player fed her he gives the blessing and one more gift; if the player kicked her, he hunts. He gives each answer once, until what the player did changes.
+- **The black rat (Soot):** the same event, met later. Every player can meet him, and what he does depends on `treat`.
+  - If the player never met the white rat, or walked away, he only looks them over and nothing changes.
+  - If the player petted her, he gives one reward at random: gold of the player's level times `rewardgold`, a gem, or a blessing.
+  - If the player fed her, he gives the blessing and one more gift.
+  - If the player kicked her, he hunts.
+  - He gives each answer once, until what the player did changes.
 - **The blessing and the curse** are buffs: "Soot's Blessing" adds `blessbonus` percent attack and defense for `blessrounds` rounds; "Soot's Curse" takes `cursepenalty` percent off both for `curserounds` rounds. A rounds or percent setting of 0 switches the buff off.
-- **The hunt:** Soot bars the track, once a day at most, for a player who kicked her twin. "Stand and fight" stores a forest fight with Soot in the game's own forest fight format and offers the game's fight page (`forest.php?op=fight`): Soot starts from a forest creature of the player's level (with the game's buff for dragon kills), moves 40% of the way up to the creature of the next level in attack, defense and hitpoints, gets 15% more hitpoints on top and has no gold; the setting `sootstrength` scales that extra. In a simulation with the game's own damage rolls, a player with a weapon and armor fit for their level wins about four fights in five at every level. The fight page shows him with his own picture (`assets/twinrats/soot.webp`) on a game that supports pictures for a module's foes (game issue #212), where the `creatureportrait` hook names it in the `src` key, and with the game's beast picture otherwise. "Run for it" gets the player away with the chance `escapechance`; otherwise the curse falls. The grudge stays until the dragon kill, unless the player beats Soot: the module's `battle-victory` hook then sets `treat` to `settled` and neither rat troubles the player again until then. Losing the fight settles nothing.
+- **The hunt:** once a day at most, Soot bars the track for a player who kicked her twin.
+  - "Stand and fight" stores a forest fight with Soot in the game's own forest fight format and offers the game's fight page (`forest.php?op=fight`).
+  - Soot starts from a forest creature of the player's level (with the game's buff for dragon kills). He moves 40% of the way up to the creature of the next level in attack, defense and hitpoints, gets 15% more hitpoints on top and has no gold. The setting `sootstrength` scales that extra.
+  - In a simulation with the game's own damage rolls, a player with a weapon and armor fit for their level wins about four fights in five at every level.
+  - The fight page shows him with his own picture (`assets/twinrats/soot.webp`) on a game that supports pictures for a module's foes (game issue #212), where the `creatureportrait` hook names it in the `src` key, and with the game's beast picture otherwise.
+  - "Run for it" gets the player away with the chance `escapechance`; otherwise the curse falls.
+  - The grudge stays until the dragon kill, unless the player beats Soot: the module's `battle-victory` hook then sets `treat` to `settled`, and neither rat troubles the player again until then. Losing the fight settles nothing.
 - **The dragon kill** (the `dragonkill` hook) clears what the rats remember, and the new day (`newday`) lets Soot hunt again.
 - **Chance:** the settings `whitechance` and `blackchance` are weights among the special events of the forest (0 turns a rat off). The game takes only a plain number as an event's chance, so the module's `collect-events` hook gives the event the two chances added up on every draw, counting a rat only while it has something to do with the player, and 0 when neither has.
 - **F.A.Q. page:** its own page in the game's F.A.Q., `petition.php?op=faqmodules&module=twinrats`, with four questions whose answers follow the settings.
-- **Safety:** the choices are POST forms with the game's form token and a one-use action token bound to the player, the choice, the place, the rat and what the rats remember. Each change is made in the game's player mutation, which locks the account and checks everything again. A link, a stale form or a repeated form changes nothing.
+- **Safety:** the choices are POST forms with the game's form token and a one-use action token bound to the player, the choice, the place, the rat and what the rats remember. Each change goes through the game's player mutation, which locks the account and checks everything again. A link, a stale form or a repeated form changes nothing.
 
 ## Settings
 | Setting | Description | Default |
@@ -48,7 +59,7 @@ Used: `collect-events`, `newday`, `dragonkill`, `battle-victory`, `creatureportr
 
 ## Database & files
 - No tables. The memory is the game's player preferences, and the rat of an open event is kept in the player's `specialmisc` while the event is open. A fight with Soot is stored in the player's `badguy`, as for any forest fight.
-- `modules/twinrats.php`, `modules/lib/twinrats.php` the banner `assets/twinrats/scene.webp` and Soot's portrait `assets/twinrats/soot.webp`.
+- `modules/twinrats.php`, `modules/lib/twinrats.php`, the banner `assets/twinrats/scene.webp` and Soot's portrait `assets/twinrats/soot.webp`.
 
 ## Replaces
 - Nothing is converted. The old [Lady Erwin - The White Rat](ladyerwin.md) (`ladyerwin`) and [Mr. Black - The Black Rat](mrblack.md) (`mrblack`) stay Not planned; this module is the rewrite of their idea, as one module.

@@ -67,5 +67,5 @@ Prefs; reads `accounts` and `creatures`; sends system mail. Code in `modules/sig
 - `implode($maze, ",")` uses the old reversed argument order, which throws a TypeError on PHP 8.
 - The keypad trap in Percentage mode skips the clamp and debuglog that Amount mode has (harmless, as a percentage cannot exceed the balance).
 - `frsystemmail` sends a mail to every account in a loop.
-- The allprefs editor (`op=superuser`) saves POSTed values without re-checking superuser flags; it relies on the link only being shown to editors.
+- The allprefs editor (`op=superuser`) saves POSTed values with no second look at the superuser flags, so only the link being shown to editors protects it.
 - Map images are loaded from `modules/signetimg/`.

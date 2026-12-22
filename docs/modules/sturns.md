@@ -8,7 +8,7 @@
 Lets players "bank" game days they missed: if the server has had more new days than the player has taken, a "Newday" link lets them take the missed ones later. Optionally capped.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It lets players bank missed game days and take them later through a "Newday" link. Resurrection allows one normal new day per game day: `resurrection_newday_eligible()` in `lib/newday_daily.php` checks the `lastnewday` marker, so the link only shows "Your normal New Day is already complete". Taking a banked day would mean rewinding that marker, which works around one of the core's daily safeguards.
+**Incompatible with Resurrection v1.1.0**, and not planned for conversion. It lets players bank missed game days and take them later through a "Newday" link. Resurrection allows one normal new day per game day: `resurrection_newday_eligible()` in `lib/newday_daily.php` checks the `lastnewday` marker, so the link only shows "Your normal New Day is already complete". Taking a banked day would mean rewinding that marker, which works around one of the core's daily safeguards.
 
 ## What it does
 - A global counter (`count`) goes up once per game day (`newday-runonce`). Each player's `turns` pref goes up on each of their new days (not on resurrection).

@@ -8,7 +8,7 @@
 A monthly PvP "capture the item" contest: one unique Crimson Leaf Clover item exists, it changes hands in PvP, and whoever holds it at the end of the month is recorded as winner. In the last week of the month the holder can be attacked even when normally protected.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+**Not planned for conversion.** It only matters with the Inventory system (`inventory`), which is not converted.
 
 ## What it does
 - **Install**: inserts the quest item "Crimson Leaf Clover" into the inventory `item` table (unique for server and player).
@@ -49,4 +49,4 @@ Inserts into `item`; reads `inventory`, `item`, `accounts`. Uses `modules/invent
 - The module turns itself off at month end; an admin must reactivate it (and normally reset the clover) for the next month.
 - The install insert uses the bare table name `item` (no `db_prefix()`), and reinstalling inserts a second item row.
 - `array_shift(modulehook(...))` passes a function result by reference (notice on PHP 7+).
-- The reset op does not re-check superuser rights; it relies on the nav flow.
+- The reset op does not check superuser rights again; it trusts the links that lead to it.

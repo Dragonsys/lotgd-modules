@@ -8,7 +8,7 @@
 A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes).
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday modules on Resurrection Enhanced, and this one is built around Valentine's Day.
 
 ## What it does
 - Random event in the forest and the village.

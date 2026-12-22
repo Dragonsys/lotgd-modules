@@ -8,7 +8,7 @@
 A rune-magic specialty (code `AR`) with four combat skills. Free to choose within a dragon-kill range (26–45 by default); outside that range it can be bought in the Hunter's Lodge for donation points and lasts a set number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. Details: (S): code AR is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The core accepts only the specialties of the bundled modules (`DA`, `MP` and `TS`), and `AR` is not one of them. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
@@ -56,4 +56,4 @@ No tables. Uninstall clears `specialty` for accounts with `AR` or `AS`.
 ## Notes
 - Uninstall also wipes the code `AS`, which belongs to other specialty modules (e.g. Arcanist Skills) – players with that specialty lose it too.
 - The `lodge` condition lacks parentheses, so players at or above `maxdk` see the link even after buying; the run page still refuses via the `bought` check.
-- `op=yes` does not re-check points; relies on the nav flow from `op=start`.
+- `op=yes` does not check points again; it trusts that `op=start` already did.

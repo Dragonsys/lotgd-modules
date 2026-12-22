@@ -42,7 +42,7 @@ No tables. Helper `backup/mountaccessories/lib.php` (list, give, take money, app
 
 ## Notes
 - This is a backup copy: `require_once "modules/mountaccessories/lib.php"` does not match its location in `modules/backup/`. The current Improbable Island equivalent is iitems_mountaccessories.
-- The admin ops do not check superuser flags; they rely on the grotto nav, which any superuser sees. Buff fields such as `buffregen` and damage values are evaluated as expressions by the core buff code, so anyone with grotto access can effectively inject code through them.
+- The admin ops do not check superuser flags; they depend on the grotto link, which any superuser sees. Buff fields such as `buffregen` and damage values are evaluated as expressions by the core buff code, so anyone with grotto access can effectively inject code through them.
 - `strip_accessories()` uses an undefined `$userid`; it works only because it falls back to the current player.
 - The editor's Save `<input>` tags are missing their closing `>`, and editing an accessory whose key contains a space turns it into an underscore in the form field (the save converts underscores back to spaces, so keys with real underscores are changed).
 - Accessory buffs are applied without a translation schema and with empty fields for anything not set.

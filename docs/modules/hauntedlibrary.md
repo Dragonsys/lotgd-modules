@@ -7,7 +7,7 @@
 A once-per-day village building where a ghostly librarian offers the player a random book with a small good or bad effect.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It belongs with the seasonal modules I decided not to offer on Resurrection Enhanced.
 
 ## What it does
 "The Library" appears in the tavern section of the village nav in the configured village. The player rings the bell and can take the book or flee (fleeing has no effect). Taking it uses the daily read and rolls 1–20:
@@ -46,6 +46,6 @@ Resets on new day.
 None.
 
 ## Notes
-- Hardening: the daily limit is checked only on the entry page; `op=stay` relies on the nav flow rather than re-checking.
+- Hardening: the daily limit is checked only on the entry page, so `op=stay` does not check it again and depends on the links that lead to it.
 - The librarian greets the player by their login name, not their display name.
 - Header comment says version 1.1; getmoduleinfo says 0.5.

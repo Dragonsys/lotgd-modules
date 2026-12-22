@@ -8,7 +8,7 @@
 A recurring server-wide "Cluedo"-style mystery. Every few days one of the king's aides is assaulted; players gather clues at shops around the game to deduce the assailant, weapon and location, submit one answer, and a random correct solver wins gold and gems.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A mystery that needs six other unconverted shops.
+**Not planned for conversion.** The mystery needs six other shops that are not converted.
 
 ## What it does
 - **Cycle** (server new day): a mystery runs for `days` game days (default 20). When it ends, a winner is drawn at random from players with the correct answer: they get `gold` gold (to the bank) and `gems` gems; other correct players get `token` gold in the bank. Everyone correct gets a mail, and there is a news line. After a gap of `between` days a new mystery starts, picking a random victim plus assailant, weapon and location from the first `involved` (6–10) entries of each list, and resetting player progress. It can be announced by news, a mail to every player (respecting `user_yom`), and/or a scrolling banner in the village (`announce`).
@@ -65,4 +65,4 @@ No tables; module settings/prefs, with bulk `UPDATE module_userprefs` resets and
 - The six required modules provide the first six locations; Hall of Fame, Training, Bank and Gardens are core pages (Gardens is core `gardens.php`).
 - The "Return to..." navs after researching at the Hall of Fame and Training point to `runmodule.php?module=hof` / `module=train`, which do not exist; Gardens points to `module=gardens`. Players have to use the village link.
 - The daily +1 inquiry is a bulk SQL update of existing pref rows, so a player who has never used an inquiry stays at the default 1 instead of saving up to 3.
-- The submit page relies on the form being shown only to players who have not answered; it does not re-check `solved`.
+- The submit page counts on the form being shown only to players who have not answered; it does not check `solved` again.

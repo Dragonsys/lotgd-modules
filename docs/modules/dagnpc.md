@@ -8,7 +8,7 @@
 Creates a real player account for "Dag Durnik" that always appears online in a chosen village and randomly posts lines in the village chat, many of them insults aimed at the player who triggered them by name. A novelty NPC; it uses removed `mysql_*` functions.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm skipping the Dag NPC account.
 
 ## What it does
 - **Install:** on first install the module shows a form asking for a password, then inserts an account with login `dagnpc` (name `3Dag `#Durnik, level 15, 1000 attack/defence/HP, 10 gems, title Dag, Switch Blade / Body Guards, Human) and stores its id in `npcid`. If `whoshere` is active it sets Dag's location pref there.

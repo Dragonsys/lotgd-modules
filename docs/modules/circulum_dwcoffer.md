@@ -8,7 +8,7 @@
 A helper for the Circulum Vitae rebirth system that empties the gold and gems in all dwellings the player owns when they are reborn, so wealth cannot be parked in a house across a reset. The dwellings themselves are kept.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** This helper only makes sense inside the Circulum Vitae rebirth system, which is left unconverted with all its add-ons.
 
 ## What it does
 - Whenever the player confirms any reward in the Secret Cave, it sets `gold = 0, gems = 0` on every row in the `dwellings` table whose `ownerid` is the player.

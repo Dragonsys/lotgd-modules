@@ -8,7 +8,7 @@
 A joke computer-geek specialty (code `GK`) made by re-texting Lexington's White Knight. Its buffs are very strong (10-round x2–x3 attack boosts), it raises alignment daily, and it shares its code with the Grey Knight specialty.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code GK); core accepts only DA/MP/TS from the bundled modules. Details: (S): code GK is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The core offers and runs only `DA`, `MP` and `TS` from the bundled modules, and the module's `GK` is turned away at each step. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty, at least `mindk` dragon kills and `cost` unspent points. The `alignment` setting is never checked.

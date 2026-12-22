@@ -44,4 +44,4 @@ Uses `module_objprefs`, `dwellings`, `dwellingkeys`, `cityprefs`.
 ## Notes
 - When `cost` is 1, the code uses an undefined `$point` array, so the "point" label is empty.
 - The policy page reads a `dwellings` city pref `allow` that the Dwellings core does not define, so "Build Here" may always show No.
-- The purchase confirmation does not re-check that the player owns the dwelling; it relies on the nav flow.
+- The purchase confirmation doesn't check that the player owns the dwelling. It trusts that players only get there through the game's navigation.

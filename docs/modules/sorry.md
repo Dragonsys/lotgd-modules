@@ -8,7 +8,7 @@
 A one-off village event the Shinobi Legends owner used to hand out compensation items after server outages. It gives specific inventory item IDs from that server, so it is not usable elsewhere without editing.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+**Not planned for conversion.** It hands out item IDs that only exist on Shinobi Legends, so it is no use on another server.
 
 ## What it does
 - Village event, weight 100, while the player has not seen it.

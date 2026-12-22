@@ -8,7 +8,7 @@
 An add-on specialty ("Taijutsu", hand-to-hand combat) for the Shinobi Legends specialty system, with kicks, counters and a two-step combo, paid from the daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is a skill tree for the Shinobi Legends specialty system, which is not planned.
 
 ## What it does
 - Registers as **Taijutsu** (colour `` `@ ``, "Power of the body!") with no dragon-kill or stat requirement, so new characters can pick it.

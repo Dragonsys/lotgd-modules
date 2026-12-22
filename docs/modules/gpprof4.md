@@ -81,5 +81,5 @@ No tables; the HoF reads `module_userprefs` joined to `accounts`. Shared code: `
 - Buying a weapon checks the player's gold against the **armor** price of the same slot, not the weapon price, so gold can go negative. Armor purchases also allow negative gold, because the check counts the full old-armor value but only 75% is refunded.
 - Custom item names come from POST without a length limit or filtering.
 - The HoF heading is hardcoded "Highest Mining Level"; "Back to the forest" is shown even when the gathering place is in the village.
-- Crafting, buying and selling rely on nav flow (`id`/`item` in the URL) rather than re-checking stock or level.
+- Crafting, buying and selling take the `id` or `item` from the URL without checking stock or level again, and rely on the navigation links.
 - Unknown ops show an "Abyss ... Are you a hacker?" page.

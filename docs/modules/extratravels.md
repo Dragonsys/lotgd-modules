@@ -43,4 +43,4 @@ None.
 ## Notes
 - Uses `each()`, removed in PHP 8; the new-day and shop code fail on PHP 8.
 - The `extend` setting is written `bool,0` instead of `bool|0`, so it has no proper default.
-- `confirm` and `extend` deduct points without re-checking the balance or the purchase limit; they rely on the nav flow.
+- `confirm` and `extend` deduct points without checking the balance or the purchase limit again; they trust the navigation links that lead to them.

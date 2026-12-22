@@ -8,7 +8,7 @@
 An add-on specialty ("Suna Ninjutsu", sand) for the Shinobi Legends specialty system, mixing sand attacks and strong defensive buffs, paid from the daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** This sand skill tree needs `specialtysystem`, which is not planned.
 
 ## What it does
 - Registers as **Suna Ninjutsu** (colour `` `6 ``, "The sand that smells of blood!"). Selectable with at least 6 dragon kills and constitution 16.
@@ -43,4 +43,4 @@ Uses the core's `specialtysystem` table; uninstall removes this module's row.
 ## Notes
 - Needs the Shinobi Legends `specialtysystem` core; a megauser must click **Refresh Specialty System Add-Ons** in the grotto after installing. The constitution requirement relies on Shinobi Legends' extra stats.
 - Registration uses the misspelt key `dragonkill-active` (harmless).
-- The charged cost comes from the fight link; the apply step does not re-check chakra and relies on the nav flow.
+- The charged cost comes from the fight link; the apply step makes no second chakra check; the menu is trusted.

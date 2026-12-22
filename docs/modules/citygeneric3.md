@@ -8,7 +8,7 @@
 A configurable extra city (default name Teserac) for the cities travel system, with optional DK and Lodge-point access rules, optional "open to everyone" days, and per-service blocking. citygeneric1, citygeneric2 and citygeneric3 are identical apart from their module name and default village name (Corinvale, Geneva, Teserac).
 
 ## Resurrection compatibility
-**Not planned for conversion.** Identical to `citygeneric1` apart from the default city name; only `citygeneric1` will be converted.
+**Not planned for conversion.** Apart from its default city name it matches `citygeneric1`, which is the only one that will be converted.
 
 ## What it does
 - **Travel**: the city appears under More Dangerous Travel for players with at least `mindk` DKs who also have access. Access is granted when `points` is 0, when `points` is 1 and the player's total donation points are at least `cost`, when the player has bought a pass, or when the city is "open" today. If `travel` is Restricted, the link only appears in the `travelfrom` city. SU_EDIT_USERS users always get a superuser travel link.
@@ -71,6 +71,6 @@ Updates `accounts.location` on rename/uninstall. No tables.
 
 ## Notes
 - **Bug:** the per-player `counter` is not reset when a mode-3 pass is bought or expires, so a second pass expires on the very next new day.
-- The purchase `confirm` step does not re-check points or DKs; it relies on the nav flow. Its debuglog line uses an undefined `$city` variable, so the city name is missing from the log.
+- On purchase, the `confirm` step takes points and DKs for granted instead of checking them again. Its debuglog line uses an undefined `$city` variable, so the city name is missing from the log.
 - The city name is put into travel URLs without `urlencode()`.
 - The announcement banner is shown in other villages whenever `announce` is on, even on days the city is not open.

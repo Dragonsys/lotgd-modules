@@ -8,7 +8,7 @@
 A megauser tool that gives the same number of donation points to every staff member at once and sends each of them a system mail about it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is a megauser tool for handing out donation points to the staff, and it stays in the archive.
 
 ## What it does
 - Adds **Donation Points for Staff** under Mechanics in the grotto, visible to megausers only.

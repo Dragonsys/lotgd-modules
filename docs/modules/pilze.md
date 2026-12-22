@@ -8,7 +8,7 @@
 German skill-based forest event: players find mushrooms, herbs or berries, try to identify them with their cooking/herbalism skill, and either eat them in battle for buffs (or poison) or sell them to the lizard Phsela in the Küchenhaus on the Platz der Voelker. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the mushroom event.
 
 ## What it does
 - **Forest event** (chance 100): a random plant type (mushroom, herb, berry) of a random hidden category (good, neutral, poisonous). Options:
@@ -46,4 +46,4 @@ No tables. Helpers in `modules/pilze/` (`pilze_lib.php` has the buffs and the Ge
 ## Notes
 - The plant is chosen in combat by the `key` URL value; any other module that uses a `key` parameter on fight links would also consume a plant.
 - Inventory size is unlimited.
-- The identify and sell steps do not re-check gold or the item; they rely on core's nav checks.
+- The identify and sell steps do not check gold or the item again, and depend on the core's navigation checks.

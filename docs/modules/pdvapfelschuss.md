@@ -8,7 +8,7 @@
 A German player-versus-player festival stall for the Platz der Voelker: one player pays to shoot an arrow at an apple on another player's head (or deliberately at the head). The outcome uses the shooter's archery skill and can kill the volunteer. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the apple-shooting stall unconverted.
 
 ## What it does
 - Appears as a stall ("Schiessstand") on the Platz der Voelker during a festival, when the daily roll against `chance` succeeds (or if `appear` is forced on).

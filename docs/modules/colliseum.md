@@ -50,5 +50,5 @@ Table `colliseum` (battleid, type, id1–id10 fighters, clan, creature, chp, cat
 - Slot 8's `cbattleid` is saved to an undefined account (`$id1`). `if ($idno=10)` in Skip Player is an assignment, so the turn always goes back to slot 1.
 - The start check compares dates using `date("Y-m-d h:m:s")` against an undefined `$row`, so the 1-day wait is not enforced as intended.
 - Victory points use the member count of the largest clan in the game, not the fighting clan.
-- The attack page does not check whose turn it is; it relies on nav flow.
+- The attack page does not check whose turn it is; it trusts the links that lead to it.
 - Battles that never fill are not cancelled, despite the rules text.

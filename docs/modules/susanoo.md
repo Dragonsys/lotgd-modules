@@ -57,6 +57,6 @@ A Shinobi Legends add-on for Uchiha bloodline players: a risky eye transplant (t
 ## Notes
 - Needs the Shinobi Legends Vampire Lord (version 1.1 with the `vampirelord_offering` hook and a `lifecost` setting). The repo's `modules/vampirelord.php` is a different module (by genmac, version 1.0) without that hook, so the transplant offer never appears with it. Also needs `circulum_uchiha` and `specialtysystem`.
 - The "one out of N survive" number shown to the player is random text; the real odds are 1 in `survival`.
-- The `lifeordie` page does not re-check eligibility; it relies on the nav flow from the offer.
+- The `lifeordie` page never checks eligibility itself and trusts that the player got there from the offer.
 - The "changing clothes" outcome clears the event but adds no navigation, unlike the bathing one (which calls `forest()`), so the player may be left without links.
 - The forest event can raise the seal to level 4 (it runs while the level is below 4); the Uchiha module uses levels 1–4 for its Susanoo forms.

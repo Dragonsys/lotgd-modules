@@ -29,4 +29,4 @@ Reads `items_prefs` (II item tables). Helper `mementos_feelgood/attributes.php` 
 - Needs the mementos module (raises `mementos`, provides the forge and `memento_author` / `memento_originalitem` prefs; not included in this repo) and II core item functions (`load_inventory`, `get_item_pref`, `set_item_pref`).
 - Attributes are stored by their numeric position in the list, so inserting or reordering entries in `attributes.php` changes the meaning of existing attributes.
 - The choose page wraps each link's opening `<a>` in `<strong>` but closes `</strong>` before the link text, producing malformed HTML.
-- The confirm steps rely on nav flow to ensure the mould belongs to the player; `confirmfinal` does not check ownership itself.
+- The confirm steps count on the links to make sure the mould belongs to the player, and `confirmfinal` does not check ownership itself.

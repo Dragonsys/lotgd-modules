@@ -5,7 +5,7 @@
 **Source:** lotgd-archivist/Improbable-Island
 
 ## Summary
-A pachinko-style gambling machine in the inn. Each play costs 20 gold ("Requisition") for one token, which can trigger chains of bonus coins; each coin landing in the centre pays back 20 gold. Text version, drawn with images that are not included here.
+A pachinko-style gambling machine in the inn. Each play costs 20 gold ("Requisition") for one token, which can trigger chains of bonus coins; each coin landing in the centre pays back 20 gold. It is a text version; the images it expects are not included here.
 
 ## What it does
 - **Inn:** the first time, the player sees the machine and an "Ask about the funny-looking machine" nav that tells the barkeep's story (with an image). After that, "Play Clatter" appears in the inn.

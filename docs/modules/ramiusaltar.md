@@ -8,7 +8,7 @@
 A simple graveyard event: the dead player relights a candle at an altar to Ramius and gains a little favour. Dark Arts specialists can get double.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A simple graveyard event that only gives a little favor.
+**Not planned for conversion.** It is a simple graveyard event that only gives a little favor.
 
 ## What it does
 - Random graveyard event (weight 75). No choices.

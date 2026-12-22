@@ -41,4 +41,4 @@ A Hunter's Lodge item bought with donation points. For a few game days it gives 
 None.
 
 ## Notes
-- The `yes` step does not re-check points; it relies on the nav flow from `start`.
+- The `yes` step does not check points again; it counts on the navigation leading from `start`.

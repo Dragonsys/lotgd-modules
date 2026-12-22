@@ -81,5 +81,5 @@ Module prefs/objprefs; commentary sections `clanbarracks-<clanid>` and `clanbarr
 - The private wing, rooms, chests and furniture are unfinished: all purchase links for them are commented out and the room buy/room pages are empty, so the related settings and prefs have no effect.
 - The Five Sixes and Single Dice links in the bar check `is_module_active('game_stones')` instead of their own modules.
 - `clanbarracks_synch()` only writes a pref when `isset($x[$val])` (the value used as a key), so it almost never saves; the "chucked out" flag from unpaid rent is not stored.
-- The purchase `stage=1` steps do not re-check gold/gems or leader rank; they rely on the nav flow (the cost is subtracted after the purchase is recorded).
+- The purchase `stage=1` steps do not check gold, gems or leader rank again; they trust the links that lead to them (the cost is subtracted after the purchase is recorded).
 - The credit link to an external site appears on most module pages by default; set `pshiftlink` to 1 to reduce it (it cannot be turned off entirely).

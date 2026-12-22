@@ -42,6 +42,6 @@ None.
 - Includes `modules/staminasystem/lib/lib.php`.
 
 ## Notes
-- The buy page does not re-check gold or fullness; it relies on the menu only offering affordable items (forced navigation blocks other requests). Gold is subtracted without a floor.
+- The buy page does not check gold or fullness again. The menu only offers affordable items and forced navigation blocks other requests. Gold is subtracted without a floor.
 - `op=sellmeat` picks the price by current location, not by which café the player came from.
 - The fullness cap only hides the menu; one large meal can take fullness well above 100.

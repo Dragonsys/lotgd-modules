@@ -8,7 +8,7 @@
 The Valhalla equivalent of Ramius' "restore soul": in the Ancient Halls, dead players can pay favour to Odin to refill their soul points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this Valhalla soul refill.
 
 ## What it does
 - In the Ancient Hall (`valhalla` module), when soul points are below maximum, a nav "Restore Your Soul (N favor)" appears. Max soul points = level × 5 + 50; cost = round(10 × missing / max), so at most 10 favour.

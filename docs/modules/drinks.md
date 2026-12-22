@@ -52,7 +52,7 @@ Core drinks and drunkenness system for the inn bar. Admins define drinks in an e
 
 ## Notes
 - The buy page and the editor put the `id`/`drinkid` URL values into SQL without escaping or casting. Core nav checking only allows offered links, so this is not player-exploitable as written, but it is fragile.
-- The buy page does not itself re-check that the drink is active, the hard-drink limit, or `drinks-check`; it relies on the bar only offering allowed drinks.
+- The buy page does not itself check again that the drink is active, the hard-drink limit, or `drinks-check`; it trusts that the bar only offers allowed drinks.
 - Bug in the `ale` hook: the "too many hard drinks" message uses `$drinktexts` (undefined) instead of `$drinktext`, and `$partner` is undefined, so the message prints empty. The hard-drink filter itself still works.
 - The hangover threshold is hard-coded at 66, not tied to `maxdrunk`.
 - When a drink save fails, the editor prints the SQL statement instead of the database error.

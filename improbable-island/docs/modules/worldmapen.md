@@ -83,5 +83,5 @@ Hooks provided: `worldnav`, `worldmap_belowmap`.
 - The `changesetting` handler reads `<old>X` but writes `worldmapen<new>X`, so renaming a town loses its coordinates.
 - Fleeing outside PvP only succeeds when `$free` is set, but that variable is no longer defined in `run.php`, so running away never works.
 - Merge conflict markers (`<<<<<<< HEAD` etc.) remain in `run.php` as comments.
-- `op=destination` sets the player's location from the URL (superuser link; relies on forced navigation).
+- `op=destination` sets the player's location from the URL (only a superuser link offers it, so forced navigation is what protects it).
 - Many Improbable Island modules depend on it: titans, tents, specificmaplocation, worldmapchat, testservermessage and others.

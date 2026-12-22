@@ -8,7 +8,7 @@
 A healing-focused specialty (code `MN`) in the classic one-module-per-specialty style. On Shinobi Legends it was retired: players can no longer pick it at the new day, but existing characters keep its skills.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Shinobi Legends has already retired this specialty, so I am not converting it.
 
 ## What it does
 - **Choosing**: the `choose-specialty` handler starts with `break`, so it is never offered. Only characters whose specialty is already `MN` use it.

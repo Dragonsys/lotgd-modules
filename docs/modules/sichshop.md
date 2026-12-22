@@ -8,7 +8,7 @@
 A village shop selling magic apples for a small, level-based gold price. Every apple gives a random bonus, so it is a cheap daily buff source; check the balance before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Sichae's apple shop stays in the archive.
 
 ## What it does
 - Village market nav **Sichae's Apple Shop** in `shoploc`, for players with at least `mindk` dragon kills.
@@ -47,4 +47,4 @@ None.
 
 ## Notes
 - Every outcome is a gain; at 20 gold per level the gold result alone (average 250) usually exceeds the price, and the max HP and gem results are permanent. Consider raising `mult` or lowering `eatsallowed`.
-- The run function does not check the shop location or `mindk`; it relies on the village link.
+- The run function does not check the shop location or `mindk`; it counts on the village link being the only way in.

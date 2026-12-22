@@ -7,7 +7,7 @@
 A Hunter's Lodge perk: for a daily donation-point fee, players can use Golinda, a healer charging a fraction of the normal healer's price, from the Lodge and (once paid) from the forest.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving Golinda out of the conversion.
 
 ## What it does
 - Lodge nav: "Visit Golinda (N points)" or "(already paid)". The receptionist turns you away if you have fewer available donation points than the fee and haven't paid today.

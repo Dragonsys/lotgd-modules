@@ -7,7 +7,7 @@
 Shows a monthly donation-goal indicator (text, bar or medallion graphic) next to the PayPal donation button in the page footer, based on donations recorded in the payment log.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Shows donation-goal progress from PayPal payments; payments are removed, so nothing is ever recorded. Details: Totals come from `paylog` (funddrive.php:97) and the bar sits beside the PayPal button via the `donation`/`everyfooter` `paypal` slot. Resurrection removed payment.php/paylog.php and the PayPal buttons (core docs/CHANGES-FROM-1.1.2.md:19); no core code inserts into `paylog` (only donators.php:89 and lib/admin_authority.php:144,245 read or mark existing rows), and the `{paypal}` tag is emptied (lib/pageparts.php:301-304). The indicator can only ever show the manual `baseamount`. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I'm not planning to convert it. It shows donation-goal progress from PayPal payments, but Resurrection removed payments, so nothing is ever recorded. The totals come from `paylog` (`funddrive.php:97`), and the bar sits beside the PayPal button in the `paypal` slot of the `donation` and `everyfooter` hooks. Resurrection removed `payment.php`, `paylog.php` and the PayPal buttons (core `docs/CHANGES-FROM-1.1.2.md:19`). No core code inserts into `paylog` (only `donators.php:89` and `lib/admin_authority.php:144,245` read or mark existing rows), and the `{paypal}` tag is emptied (`lib/pageparts.php:301-304`), so the indicator can only ever show the manual `baseamount`.
 
 ## What it does
 - Adds the indicator into the footer's PayPal area on every page.

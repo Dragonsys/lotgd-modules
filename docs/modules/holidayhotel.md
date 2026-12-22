@@ -7,7 +7,7 @@
 A generic, renameable version of the Goblin Hotel for any holiday town: a bar selling two novelty drinks that heal a little, add drunkenness and give a short attack buff. All names are settings.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I'm not offering holiday town modules on Resurrection Enhanced, and this hotel is one.
 
 ## What it does
 Adds the inn (default "Igloo Inn") to the tavern section of the village nav in the configured village. The bartender wears a random one of four costumes. Unless the player's `drinks` drunkenness is above the max:
@@ -41,6 +41,6 @@ None (uses `drinks`' `drunkeness` pref).
 None.
 
 ## Notes
-- Hardening: drunkenness is only checked on the menu page; the drink ops rely on the nav flow rather than re-checking.
+- Hardening: drunkenness is only checked on the menu page, so the drink ops never check it themselves and depend on the navigation to reach them.
 - HP multipliers can push HP above max.
 - Drink descriptions (raspberry with marshmallows, cherry-coconut) are hardcoded regardless of the configured names.

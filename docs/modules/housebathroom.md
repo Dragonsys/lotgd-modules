@@ -8,7 +8,7 @@
 Fills the House Rooms bathroom: a bath that removes body odour and a toilet that empties the bladder (for Lonny Luberts' odor and bladder modules) and shows the latest news.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+**Not planned for conversion.** I'm not converting the House System or its add-ons, and this bathroom is one of them. The best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)).
 
 ## What it does
 - In the bathroom: "Draw a Bath" and "Gottago!" navs.

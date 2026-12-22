@@ -8,7 +8,7 @@
 Sells three extra tattoo designs in the Hunter's Lodge for donation points. Once bought, Petra the tattoo artist can ink them, and each finished tattoo gives a small permanent bonus. Note that the Purple Dragon gold bonus is miscalculated and is far larger than the setting says.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+**Not planned for conversion.** I'm not converting this one: it builds on the tattoos from Petra's parlour, and Petra is not planned either.
 
 ## What it does
 - **Lodge:** navs for each design not yet bought, "Purple Dragon Tattoo (N points)", "$100 Bill Tattoo (N points)", "Mystical Pentacle Tattoo (N points)". J. C. Petersen shows the sketch, checks the player has enough unspent donation points, and asks Yes/No. Yes spends the points and unlocks the design.
@@ -55,4 +55,4 @@ No tables. Reads and normalises Petra's `tatname` pref (serialized array).
 ## Notes
 - **Bug:** the dragon gold bonus is `(100 - pdraggold) / 100` of the creature's gold, so the default gives +95% gold, not +5%.
 - The repo's `petra.php` (version 1.31) provides `petra_addnav()` and the `petraavail`, `petraadded`, `petradescr` and `petracolor` hooks this module uses.
-- The Yes step does not re-check points or whether the design was already bought; it relies on the nav flow from the purchase page.
+- The Yes step doesn't check points or whether the design was already bought; it leaves that to the purchase page that leads to it.

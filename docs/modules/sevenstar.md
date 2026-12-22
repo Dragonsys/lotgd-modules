@@ -8,7 +8,7 @@
 A long quest for good-aligned, experienced players: beat a masked Seven Star Warrior in the forest, earn a mark, and have Petra ink the seven-part tattoo one star at a time (10 gems, max HP and a "Special Ink" item per star). The finished tattoo gives a permanent combat buff and a once-per-day "chakra doubling" fight skill. Built for Shinobi Legends and tied to its versions of alignment, petra, inventory, curse_seal and the specialty system.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+**Not planned for conversion.** It is built for Shinobi Legends and tied to that server's versions of alignment, petra, inventory, curse_seal and the specialty system.
 
 ## What it does
 **Forest event (getting the mark)**

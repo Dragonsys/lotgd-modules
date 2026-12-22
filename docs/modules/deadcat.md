@@ -8,7 +8,7 @@
 A tiny graveyard event: the dead player squashes something with a tombstone; if it was a cat, Ramius is pleased.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A tiny graveyard event that only changes a little favor with Ramius.
+**Not planned for conversion.** This tiny graveyard event only changes a little favor with Ramius.
 
 ## What it does
 - Graveyard event, chance 100. No choices. On 1–5:

@@ -8,7 +8,7 @@
 An adaptation of the core Character Restorer for Circulum Vitae: it saves a snapshot of the character just before a rebirth reset, and lets admins restore a snapshot as a new account.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** This snapshot saver exists for Circulum Vitae, so it stays unconverted with the rest of the rebirth system.
 
 ## What it does
 - When circulum fires `circulum-prereset`, it reads the player's full `accounts` row and all `module_userprefs` rows, serializes them, and writes them to a file in `snapshot_dir` named `<login>|<YYYYMMDD>|DK_<dragonkills>`.

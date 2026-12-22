@@ -55,4 +55,4 @@ An unfinished Polish replacement for the dragon kill: at level 15 the player mus
 - The core green dragon is not blocked, so both paths to a dragon kill remain.
 - `while (list() = each())` is used three times; `each()` was removed in PHP 8. The module also does `require_once("common.php")` at file level.
 - Pref defaults contain Polish text in a broken legacy encoding.
-- The victory flow relies on nav flow (forced navigation); `flawless` comes from the link the fight page created.
+- The victory flow depends on forced navigation, and `flawless` comes from the link the fight page created.

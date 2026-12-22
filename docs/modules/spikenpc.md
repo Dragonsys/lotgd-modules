@@ -8,7 +8,7 @@
 Creates a fake player account, "Vampire Spike" (from Buffy), that appears online in a chosen village and randomly posts Buffy-style quips and insults into the village chat, or into the news. Old code that uses `mysql_*` functions and will not run on PHP 7+.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is old code built on `mysql_*` functions that will not run on PHP 7 or later.
 
 ## What it does
 - **Install:** asks the admin for a password for the NPC, then inserts an account with login `spikenpc` (level 15, 1000 HP/attack/defence, title "Vampire") and stores its account id in `npcid`. If the account already exists it is reused.

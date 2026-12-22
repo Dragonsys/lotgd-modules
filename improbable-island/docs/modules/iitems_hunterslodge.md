@@ -40,7 +40,7 @@ None.
 ## Notes
 - **Referral farming**: the new-day check compares the referrer's IP and ID with `$session['lastip']` and `$session['uniqueid']`, which are not set (the values live in `$session['user']`). The check always passes, so any referred account, including the referrer's own alt, earns the referrer 1 Supporter Point per game day.
 - The item list is fetched with `iitems_get_item_details("lodge")` (one item named "lodge") instead of the commented-out `get_items_with_settings("lodge")`, so the shop list is broken in this copy.
-- Buy confirmation does not re-check points, stock or single-buy status; it relies on the links offered.
-- The superuser op does not re-check `SU_EDIT_USERS`; only the grotto link does. Sort comparators return booleans (deprecated with `usort` in PHP 8) and are declared inside the `switch`.
+- The buy confirmation does not check points, stock or single-buy status again, so it depends on the page only offering valid links.
+- The superuser page does not check `SU_EDIT_USERS` itself; only the grotto link does. Sort comparators return booleans (deprecated with `usort` in PHP 8) and are declared inside the `switch`.
 - `$wrap` is undefined when logging; the `giftwrap` column is always empty.
 - The explain text hard-codes improbableisland.com URLs and PayPal details; edit them for another server.

@@ -7,7 +7,7 @@
 Adds three extra designs to Petra's tattoo parlor that unlock based on player achievements. Only useful if the `petra` module is installed.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It builds on the tattoos from Petra's parlour, and Petra is not planned either.
+**Not planned for conversion.** It builds on the tattoos from Petra's parlour, and Petra is not planned either.
 
 ## What it does
 Adds options to Petra's tattoo list when conditions are met:

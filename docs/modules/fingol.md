@@ -39,4 +39,4 @@ None.
 
 ## Notes
 - The amulet does nothing until the next new day, so it has no effect on the day it is bought.
-- The "Yes" step does not re-check points or ownership; it relies on nav flow.
+- The "Yes" step doesn't check points or ownership again and trusts the navigation that leads to it.

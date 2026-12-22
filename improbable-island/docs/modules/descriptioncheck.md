@@ -27,6 +27,6 @@ None.
 Reads `creatures` and `module_objprefs` (objtype `creatures`, module `creatureaddon`, key `description`).
 
 ## Notes
-- The run page does not re-check `access`; it relies on the grotto link. It is read-only, so the exposure is limited to creature text.
+- The page never looks at `access` itself; only the grotto link is hidden from other players. Since it only reads, anyone who types the URL can see nothing more than creature text.
 - Despite the intro, win/lose messages are not shown.
 - Runs on stock core; without `creatureaddon` every creature shows "No Description!".

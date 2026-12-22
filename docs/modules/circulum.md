@@ -8,9 +8,9 @@
 A "rebirth" system: once a player has enough dragon kills they can reset their character in a secret forest cave in exchange for a permanent bonus supplied by add-on modules (circulum_giveturns, circulum_atk, circulum_def, circulum_exp, circulumregen, circulumdmgshld). The core module only performs the reset and handles titles; it offers no bonuses on its own.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** None of the Circulum Vitae rebirth system or its add-ons is being converted.
 
-**Works on Resurrection v1.1.0, with one part lost.** Rebirth works, but its free new day right after the reset is refused (one new day per game day). Details: modules/circulum/run/hiddencave.php:20-26 sets lasthit to 0000-00-00 and links "It is a new day!" to newday.php. Core: lib/newday_daily.php:126-130 uses the lastnewday marker first, so no second new day that game day. The reset itself (dragon.php-like field reset, race/specialty re-chosen) is porting work. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** Rebirth works, but the free new day right after the reset is refused, because the core allows one new day per game day. The module sets `lasthit` to 0000-00-00 in `modules/circulum/run/hiddencave.php` (lines 20-26) and links "It is a new day!" to `newday.php`, but the Resurrection v1.1.0 source checks the `lastnewday` marker first (`lib/newday_daily.php:126-130`), so no second new day is given that game day. The reset itself (a field reset like `dragon.php`'s, with race and specialty chosen again) would be porting work.
 
 ## What it does
 - **Forest**: players with at least `dks` dragon kills (default 150) see "The Secret Cave" under "Secrets".
@@ -56,6 +56,6 @@ A "rebirth" system: once a player has enough dragon kills they can reset their c
 ## Notes
 - PHP compatibility: the editor uses `mysql_num_fields()`/`mysql_field_name()` (removed in PHP 7) and `each()` (removed in PHP 8); the helper files start with the `<?` short open tag, so they need `short_open_tag` enabled.
 - `run()` does `require("modules/circulum/run/$op.php")`; with no `op` it looks for `default.php`, which does not exist (fatal error). The op comes from links only, so this is not exploitable under forced navigation.
-- The cave steps do not re-check the DK requirement; they rely on the forest link.
+- The cave steps do not check the DK requirement again; they trust the forest link.
 - `circulum_get_maxgendertitle()` selects titles with `objid <= N` but has no `ORDER BY`, so it may return a lower-tier title instead of the highest one the player qualifies for.
 - The reset writes column defaults into the session and relies on the normal save; any column not marked keep is wiped, so review the reset editor before going live.

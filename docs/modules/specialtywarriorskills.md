@@ -8,7 +8,7 @@
 A joke "warrior" specialty (code `WS`) built from the core Dark Arts module. Free within a dragon-kill range (1–20 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WS); core accepts only DA/MP/TS. Details: lib/newday_daily.php:96-97; lib/specialty_onboarding.php:13-21; lib/specialty_combat.php:58-62. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The specialty code `WS` is not one of the three the core accepts, which are `DA`, `MP` and `TS`. The relevant code is in `lib/newday_daily.php:96-97`, `lib/specialty_onboarding.php:13-21` and `lib/specialty_combat.php:58-62`.
 
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it.
@@ -54,4 +54,4 @@ No tables. Uninstall clears `WS`.
 - Buffs are named `da1`–`da5`/`da0`, the same names the core Dark Arts uses, so they overwrite each other.
 - The Lodge "No" link is misspelled (`module=specialtywarriroskills`) and leads to a missing module.
 - The new-day message test is inverted (`$bonus == 2` prints "1 extra use").
-- `lodge` condition lacks parentheses; `op=yes` relies on the nav flow rather than re-checking points.
+- The `lodge` condition lacks parentheses, and `op=yes` takes the earlier points check on trust.

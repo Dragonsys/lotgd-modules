@@ -5,10 +5,10 @@
 **Source:** Races__racegreedy_samurai.zip from dragonprime-reborn.ca
 
 ## Summary
-A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. High DK requirement by default.
+A gold-and-gem-hungry variant of the Samurai race (`racesamu`): extra creature gold, a chance at gems in forest fights, and a defense buff that also makes enemies hit much harder. The DK requirement is high by default.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Picking this race would lock a player out of the new day. `chooserace`/`setrace` store a race that is not one of the four bundled ones in `accounts.race`, and `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for every race but Human, Elf, Dwarf and Troll.
 
 ## What it does
 - **Race choice:** offered once the player has `mindk` dragon kills (default 20). Home city is the Human village (`racehuman`) or the capital; brand-new characters are moved there.

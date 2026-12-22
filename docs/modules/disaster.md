@@ -8,7 +8,7 @@
 Lets a volcano or tornado strike one of the villages, either started by an admin or at random. While it lasts, the village is replaced by a disaster page where players can spend turns helping to rebuild, and they are paid gold and gems when the disaster ends.
 
 ## Resurrection compatibility
-**Not started.** Needs a rewrite to work with the bundled Villages module.
+**Not started.** It needs a rewrite to work with the bundled Villages module.
 
 ## What it does
 - **Starting a disaster**

@@ -8,7 +8,7 @@
 Gives a percentage experience bonus on forest victories during a date range and shows a "Happy Halloween" buff as a reminder.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** I decided not to offer seasonal modules like this Halloween bonus on Resurrection Enhanced.
 
 ## What it does
 - Only between `partystart` 00:00 and `partyend` 00:00 of the current year (so the end day itself is excluded).

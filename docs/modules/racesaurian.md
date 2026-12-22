@@ -8,7 +8,7 @@
 A lizard-folk player race that lives in the troll city. Saurians get a very large attack bonus and an extra PvP fight each day, but lose a quarter of their forest fights every day.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. New day would fail for anyone who picked this race. `racesaurian` adds the race by setting `accounts.race` through `chooserace`/`setrace`, but Resurrection only accepts Human, Elf, Dwarf and Troll: `resurrection_newday_validate()` throws "Invalid bundled identity" for the rest (`lib/newday_daily.php:96-97`, Resurrection v1.1.0 source).
 
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 5). Home city is the `racetroll` village (main village if that module is inactive); with `cities` active the home city is set on race selection and corrected every new day.

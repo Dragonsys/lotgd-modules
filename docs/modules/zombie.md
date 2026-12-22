@@ -43,6 +43,6 @@ None.
 ## Notes
 - **New-day cure charges the player:** `zombie_cure()` always subtracts the gold and gem price, so the automatic cure at new day takes 3000 gold and 3 gems from every infected player and can drive gold and gems negative. The commented-out code shows the original intent was to re-apply the debuff instead.
 - Curing (and the new-day cure) resets the title to the standard dragon-kill title, wiping any custom title.
-- The cure step does not re-check funds; it relies on the nav only being shown when the player can pay.
+- The cure step never checks funds itself; the nav is shown only when the player can pay.
 - The `gems` setting definition lacks a comma before `int`, and `atkmod`/`defmod` are declared `int` with 0.9 defaults.
 - Defines a global function `infect()` that could clash with other modules.

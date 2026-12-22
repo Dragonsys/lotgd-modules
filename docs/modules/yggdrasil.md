@@ -39,4 +39,4 @@ None.
 
 ## Notes
 - With `take` on, turns/grave fights are subtracted without a floor, so they can go negative.
-- The exchange step does not re-check the gem count or the daily limit; it relies on the link only being offered when allowed.
+- The exchange step never checks the gem count or the daily limit itself, and counts on the link being offered only when it is allowed.

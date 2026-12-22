@@ -5,10 +5,10 @@
 **Source:** whosthere_v0.0.2.zip from dragonprime-reborn.ca
 
 ## Summary
-Rewrite of "Who's Here" that lists the other players currently at a chat section, shown above that section's commentary. Staff can hide players so they appear offline. Needs several core file edits.
+A rewrite of "Who's Here" that lists the other players currently at a chat section, shown above that section's commentary. Staff can hide players so they appear offline. Needs several core file edits.
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** Who's-at-this-chat list is portable; hiding players from the warrior list/bio needs hooks core never fires. Details: Main display can use blockcommentarea/viewcommentary (lib/commentary.php:240,262,564). But list.php fires no modulehook at all (no `warriorlist`), bio.php:48 ignores the `biotop` return value, and no `sectionname` hook exists, so the "hide players as offline" feature in the warrior list and bio cannot work without core edits. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The list of who is at a chat section ports fine, but hiding players from the warrior list and bio needs hooks the core never fires. The main display can use `blockcommentarea` and `viewcommentary` (`lib/commentary.php:240,262,564`). The warrior list is the problem: `list.php` fires no module hook at all (there is no `warriorlist`), `bio.php:48` ignores the `biotop` return value, and no `sectionname` hook exists. So the "hide players as offline" feature cannot work in the warrior list or bio without core edits. The core paths are in the Resurrection v1.1.0 source.
 
 ## What it does
 - When a commentary section listed in `list` is displayed, the player's location is set to that section name, and "Who Else is here:" lists other logged-in players (active within the login timeout) at the same section, with links to their bios. In clan halls only clan members are listed.

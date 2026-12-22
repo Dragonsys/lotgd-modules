@@ -47,4 +47,4 @@ None.
 - Setting-specific text: the tent is in "Lost Angeles" and the return link is labelled that way.
 - Visiting from the forest still returns the player to the village, not the forest.
 - It sets a pref `where` on a module named `custom` before linking to `item_healing_potion`; this only makes sense with those EGW modules.
-- Purchases rely on the nav flow: the heal ops do not recheck the player's gold, so gold could go negative only if the player's gold changed between the offer and the click.
+- Purchases trust the menu: the heal operations do not check the player's gold again, so gold could go negative only if it changed between the offer and the click.

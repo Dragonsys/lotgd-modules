@@ -29,5 +29,5 @@ None (uses `addimages`' `user_addimages`).
 
 ## Notes
 - **Bug:** the second file check tests `.png` again instead of `.jpg`, so JPG images are never shown. Most of the bundled pictures are JPG only (e.g. Akamaru, Enma, Gamabunta, Pakkun), so they never appear; only the PNG and GIF ones do.
-- The `id` from the URL goes into SQL quoted but not escaped; it relies on the stables nav flow rather than re-checking.
+- The `id` from the URL goes into SQL quoted but not escaped; the page counts on the stables navigation only offering valid links.
 - The `<img>` tag uses a non-existent `length` attribute (should be `width`).

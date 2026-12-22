@@ -8,7 +8,7 @@
 A village event where someone hands out flyers that turn out to be coupons for Lodge (donation) points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm passing on this one.
 
 ## What it does
 - Random village event (weight 25).

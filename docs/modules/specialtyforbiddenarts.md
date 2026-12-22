@@ -8,7 +8,7 @@
 A mana-based specialty (code `FA`) for Thanatos's Mana Core. Instead of fixed skills and daily use points, its spells come from the `skills` table (type "Forbidden Arts") that an admin fills with the Skill Editor module; casting costs mana and slowly levels the specialty up.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code FA); core accepts only DA/MP/TS from the bundled modules. Details: (S): code FA is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The core accepts only the specialties of the bundled modules (`DA`, `MP` and `TS`), and `FA` is not one of them. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen ("Killing a lot of woodland creatures") to players with no specialty and at least `dkreq` dragon kills.
@@ -43,6 +43,6 @@ Reads the `skills` table created by the mana module (edited with skilleditor). R
 ## Notes
 - The level-up line calls `get_mdoule_pref()` (typo), which is an undefined function: the first time a player's exp passes `expreq` the fight page dies with a fatal error, and since exp was already saved, every later cast does the same until an admin resets the `exp` pref. The specialty can therefore never level past 0, so only `levelreq` 0 spells are ever usable.
 - The install conversion of specialty `'1'` reassigns any players still holding that old code (shared with the other mana specialties, which do the same).
-- `apply-specialties` does not check the `skill` parameter, mana or level again; it relies on the nav links. The spell id from the URL is put into SQL unescaped (quoted), which forced navigation keeps safe.
+- `apply-specialties` does not check the `skill` parameter, mana or level again; it counts on the nav links. The spell id from the URL is put into SQL unescaped (quoted); the game's forced navigation keeps that safe.
 - The pref migrated on install is `skill`, which this module never reads.
 - specialtydraconicmagic's uninstall also clears specialty `FA`.

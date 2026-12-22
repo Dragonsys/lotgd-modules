@@ -5,7 +5,7 @@
 **Source:** Clans__clanwarpack.zip from dragonprime-reborn.ca
 
 ## Summary
-Add-on to CortalUX's clan war pack. During a clan war, players can buy war potions at the potion shop; drinking one makes every forest victory add extra war points to their side for a limited real-time period, after which they lose half their hitpoints.
+An add-on to CortalUX's clan war pack. During a clan war, players can buy war potions at the potion shop; drinking one makes every forest victory add extra war points to their side for a limited real-time period, after which they lose half their hitpoints.
 
 ## What it does
 - Only active while the clanwar module's `warstat` setting is 2 (war running).

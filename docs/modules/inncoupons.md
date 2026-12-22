@@ -31,5 +31,5 @@ A Hunter's Lodge perk: spend donation points for ten free inn stays, then use th
 None.
 
 ## Notes
-- Hardening: `op=room` doesn't re-check that stays remain; it relies on the coupon link only being offered when the count is at least 1.
+- Hardening: `op=room` doesn't confirm that any stays remain. The coupon link is only offered when the count is at least 1, and the page leaves it at that.
 - `hitch` blocks this module at the inn while a player owes errands.

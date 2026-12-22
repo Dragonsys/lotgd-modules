@@ -31,4 +31,4 @@ Reads `accounts`; everything else is done by core `lib/charcleanup.php`.
 - Unlike the core expiration, it ignores the separate expiry settings for new and never-logged-in characters and treats all accounts the same. Staff accounts are only protected if they have the "account never expires" flag.
 - In the 1.1.x core, `char_cleanup()` cleans related data, and the caller then deletes the `accounts` row. This module never deletes from `accounts` itself, so check on a test copy whether accounts are actually removed on your core version.
 - The reported count is `db_affected_rows()` from the last query run, not the number of accounts processed.
-- The run function does not re-check the megauser flag; it relies on the grotto link.
+- The run function does not check the megauser flag itself and counts on the grotto link.

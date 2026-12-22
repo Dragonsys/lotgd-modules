@@ -8,7 +8,7 @@
 German forest special for the "Fertigkeiten" (skills) system: the player falls into a concealed pit and must climb out (a Climbing skill check), wait, shout for help or give up. Outcomes range from experience to an ogre fight or death. Once per day per player.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this pit event.
 
 ## What it does
 - Forest special (weight 100, at most once per game day). After a crack in the undergrowth, "walk on carefully":

@@ -25,5 +25,5 @@ Commentary sections `clsecretroom-1` and `clsecretroom-2`.
 
 ## Notes
 - Uses `commentdisplay()`, available in DragonPrime 1.1.x.
-- The run page does not re-check clan rank; it relies on the nav flow.
+- The run page does not check clan rank again; it trusts the links that lead to it.
 - Rank 30 is hard-coded rather than using `CLAN_LEADER`.

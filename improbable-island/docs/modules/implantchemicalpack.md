@@ -48,5 +48,5 @@ None.
 
 ## Notes
 - Charge is never reset at new day or dragon kill, only when the specialty is chosen again.
-- `apply-specialties` does not re-check that the player has enough charge; it relies on the fight navs offered (charge could go negative only by bypassing them).
+- `apply-specialties` does not check that the player has enough charge. The fight links are only offered when there is enough, so charge could go negative only by bypassing them.
 - The `endofround` hook runs for every player, not only Chemical Pack users, so all players accumulate charge in this module's prefs (harmless, but extra pref writes every round).

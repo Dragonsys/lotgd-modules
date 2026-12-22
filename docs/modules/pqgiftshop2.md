@@ -53,7 +53,7 @@ None.
 
 ## Notes
 - The file opens with the short tag `<?` instead of `<?php`; on servers with `short_open_tag` off the file is printed as text instead of run. The zip's original `pqgiftshop.php` uses `<?php`.
-- The gift name and price travel in the query string (`op2`, `price`) and the final step deducts `price` without re-checking that the player still has the gold; it relies on the nav flow (forced navigation stops editing those values).
+- The gift name and price travel in the query string (`op2`, `price`) and the final step deducts `price` without checking again that the player still has the gold. It depends on the game's forced navigation to stop anyone editing those values.
 - Gift names are put into URLs and HTML attributes unencoded; a gift name containing a quote or `&` breaks the links.
 - The recipient search text is `addslashes`'d before the query; the note is passed to `systemmail` as typed.
 - If the search finds nobody, "No on matching that name found." is shown but the "Choose who to send your gift to" header still appears.

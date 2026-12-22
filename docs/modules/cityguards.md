@@ -63,5 +63,5 @@ Module objprefs of type `city`; reads cityfunds and cityleaders objprefs; may in
 ## Notes
 - After hiring, the statistics reset is written to `$row['cityid']`, which is undefined there, so the reset goes to the wrong object and the city's old statistics remain.
 - The hire news line has no `%s` in its format, so the city name is not shown.
-- The hire step does not re-check that the player is the leader; it relies on the nav flow from the chambers.
+- The hire step does not check again that the player is the leader; it trusts the link from the chambers.
 - Guards always intercept: as long as a city has guards, no PvP attack there can reach its target.

@@ -8,7 +8,7 @@
 Adds a "Module Info" link to the login page that lists the server's installed modules.
 
 ## Resurrection compatibility
-**Not planned for conversion.** It lists installed modules on the login page.
+**Not planned for conversion.** It only adds a link to the core's own module list page, `about.php?op=listmodules`.
 
 ## What it does
 On the home (login) page, adds "Module Info" under "Other Info", linking to the core page `about.php?op=listmodules`.

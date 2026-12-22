@@ -8,7 +8,7 @@
 Small forest event where someone pokes the player and runs off. Meant to sometimes give charm, gold or cost HP, but a bug means it never changes anything.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A forest event that only pokes the player, with at most a small charm, hitpoint or gold change.
+**Not planned for conversion.** This forest event only pokes the player, with at most a small charm, hitpoint or gold change.
 
 ## What it does
 - Event chance 10. One of four outcomes (each 2 in 8):

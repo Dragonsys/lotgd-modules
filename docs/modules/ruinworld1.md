@@ -54,5 +54,5 @@ No tables. Helpers in `modules/ruinworld1/` (`ruinworld1.php`, `_continue`, `_ra
 
 ## Notes
 - The top-10 boards loop over every account and unserialize its prefs one by one, which is slow on large servers.
-- The superuser op does not check superuser rights itself; it relies on forced navigation.
+- The superuser op does not check superuser rights itself; it depends on the game letting players follow only the links it offered.
 - The new-day cleanup calls `apply_buff("gunbuff", array())` instead of `strip_buff`, leaving an empty buff entry.

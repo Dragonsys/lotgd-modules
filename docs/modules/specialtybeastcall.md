@@ -8,7 +8,7 @@
 A nature specialty (code `BC`) that summons animals in combat. Free to choose within a dragon-kill range (30–49 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code AR); core accepts only DA/MP/TS from the bundled modules. Details: (S): code AR is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The bundled `DA`, `MP` and `TS` are the only specialties the core accepts, so `AR` never gets offered (`specialty_onboarding.php:14,98,111`). Its abilities would be refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
@@ -56,4 +56,4 @@ No tables. Uninstall clears `specialty` for accounts with `BC` or `AR`.
 ## Notes
 - Uninstall also wipes code `AR` (Arcane Runes / Archer players lose their specialty).
 - Spirit Wolf calls `e_rand(2,3,4)`; the third argument is ignored. The Dragon buff's `minion` key is not a valid buff key; only `invulnerable` has an effect. Its wear-off text for Spirit Wolf mentions vines (copy/paste).
-- `lodge` condition lacks parentheses (link shows at or above `maxdk` even after buying; the run page refuses via `bought`). `op=yes` relies on nav flow rather than re-checking points.
+- `lodge` condition lacks parentheses (link shows at or above `maxdk` even after buying; the run page refuses via `bought`). `op=yes` trusts the menu rather than checking points a second time.

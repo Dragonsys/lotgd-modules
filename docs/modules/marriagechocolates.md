@@ -8,7 +8,7 @@
 An example plug-in that adds "Buy someone some chocolates" as a flirt action in the Loveshack of the overhauled marriage module. It does nothing with the CortalUX marriage 3.2 in this repo.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+**Not planned for conversion.** I decided against converting the chocolates plug-in. It only works with a marriage module, and none of those are planned.
 
 ## What it does
 - When the overhauled marriage module's Loveshack fires the `marriage-items` hook, this adds a "Buy someone some chocolates" nav (under Flirt Actions) and supplies the item's mail title, mail text, cost (`cost-chocolates` gold), flirt points (`points-chocolates`) and the text shown to the buyer. Optionally adds it to the JavaScript quick-select list.

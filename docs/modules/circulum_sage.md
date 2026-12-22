@@ -8,7 +8,7 @@
 A Circulum Vitae rebirth benefit for Shinobi Legends: a toad summoning contract and Sage Mode. This module handles the bio rank, daily cleanup of toad companions, and a training-grounds visit to Mount Myōboku where high-stack players can set up a "clone" that gathers natural chakra.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** Sage Mode is a Circulum Vitae add-on, and the whole rebirth system and its add-ons are left unconverted.
 
 ## What it does
 - **Circulum hidden cave**: "Sennin Mōdo" in category "Sage Arts". Choosing it raises `stack` by 1.

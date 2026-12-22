@@ -37,5 +37,5 @@ Creates table `mechanicalturk` (creatureid, creaturename, creatureweapon, creatu
 - **Stored XSS:** the Accept page prints the player-submitted description with `rawoutput()`, so HTML/JavaScript in a submission runs in the reviewing admin's browser.
 - **PHP 7:** saving a submission uses `mysql_real_escape_string()`, which no longer exists, so player submissions fail with a fatal error on PHP 7+.
 - The staff Edit/Update step writes POST fields into SQL without escaping (a quote breaks it; admin-only form).
-- The staff ops do not check superuser flags themselves; they rely on the grotto nav, which any superuser can see, so any staff member can accept monsters and grant donation points.
+- The staff ops do not check superuser flags themselves; they depend on the grotto link, which any superuser can see, so any staff member can accept monsters and grant donation points.
 - Accepting awards the points even if the staff member never saves the creature in `creatures.php`.

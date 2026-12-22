@@ -32,4 +32,4 @@ None.
 ## Notes
 - **Bug:** the run function does `$config = array_push($config, ...)`. `array_push` returns the new array length, so `$session['user']['donationconfig']` is overwritten with a plain integer, wiping the player's existing donation log on every purchase.
 - A `pointsdesc` handler exists but the hook is never registered, so the description never shows on the Lodge points page.
-- The run function does not re-check the point balance; it relies on the Lodge only offering links the player can afford (forced navigation stops direct requests).
+- The run function does not check the point balance again. The Lodge only offers links the player can afford, and forced navigation stops direct requests.

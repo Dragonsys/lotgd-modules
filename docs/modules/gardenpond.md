@@ -49,4 +49,4 @@ Uses the core `commentary` table (section `gardenwaterfallcave`). No tables of i
 - The file starts with the short open tag `<?`; on servers with `short_open_tag` off (the production php.ini default) the module will not load. It also has a trailing newline after `?>`.
 - The `goldgained` setting text says it is multiplied by player level, but the code gives the flat amount.
 - Charm loss from the frogs can take charm below 0.
-- The swim limit is checked only on the "Take a swim" page; the three swim choices rely on the nav flow.
+- The swim limit is checked only on the "Take a swim" page; so the three swim choices depend on the links that lead to them.

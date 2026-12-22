@@ -8,7 +8,7 @@
 Lets the admin add free text (with HTML and colour codes) to the game's About page without editing `about.php`.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The game's About page already has a text for the server operator.
+**Not planned for conversion.** The game's About page already has a field for the operator's own text.
 
 ## What it does
 - When `info` is not empty, its text is shown on the About page. Line breaks become `` `n``.

@@ -34,5 +34,5 @@ Stores stock, price and multiplier as item settings (`eboy_stock_<cityid>`, `ebo
 - Mixed item systems: the item list is fetched with `iitems_get_item_details("eboy")`, which looks up a single item whose local name is "eboy" rather than all items with the `eboy` flag (the intended `get_items_with_settings("eboy")` is commented out). As written the market lists nothing useful.
 - The new-day code compares `$settings['stock']` instead of `eboy_stock_<cityid>`, and adds `eboy_dailyadd` to the multiplier instead of to stock.
 - `$inventory` is only filled if II core already loaded it; the call meant to load it discards its return value.
-- Sell does not check the result of `has_item()` before paying; if the page's item list is stale, a player could be paid for an item they no longer have. Buy does not re-check gold; both rely on the links offered on the previous page.
+- Sell does not check the result of `has_item()` before paying; if the page's item list is stale, a player could be paid for an item they no longer have. Buy does not check gold again either. Both simply trust the links on the previous page.
 - Needs II core (`lib/cityprefs.php`, `lib/items` functions, `inventory.php`); not portable to stock without rewriting.

@@ -8,7 +8,7 @@
 A reward for the Circulum Vitae rebirth system that permanently raises the experience gained from creatures by a percentage per pick.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** The experience reward is one of the Circulum Vitae add-ons, and I'm leaving the whole rebirth system unconverted.
 
 ## What it does
 - In the Secret Cave reward list it offers "Additional Experience" (inactive once `stack` reaches `maxstack`, default 5).

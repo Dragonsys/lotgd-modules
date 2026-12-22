@@ -8,7 +8,7 @@
 Add-on for the core Jeweler module that lets players send a piece of jewelry they own to another player as a gift. Has a duplication bug and SQL injection; review before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I left the jewelry gift add-on out.
 
 ## What it does
 - At the bottom of the Jeweler page, for each item the player holds (ring, bracelet, necklace, amulet, choker), adds "Send <item> as a gift" (only if `jewels_as_gifts` is on).

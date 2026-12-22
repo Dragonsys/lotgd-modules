@@ -7,7 +7,7 @@
 A village tattoo parlour where players spend gems on tattoos. Tattoos are cosmetic (shown in the bio) but are counted into `tatnumber`/`tatpower`, which other modules (e.g. `tatmonster`, `additionaltattoos`) use.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting Petra's tattoo parlour.
 
 ## What it does
 - Adds "Petra's Tattoo Parlor" to the market section of the village nav in the configured village.

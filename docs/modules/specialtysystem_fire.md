@@ -8,7 +8,7 @@
 An add-on specialty ("Katon Ninjutsu", fire) for the Shinobi Legends specialty system. It adds a set of fire attack jutsu to the fight menu, paid for from the player's daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** This fire skill tree belongs to the Shinobi Legends specialty system, which stays unconverted.
 
 ## What it does
 - Registers itself with the specialty system as **Katon Ninjutsu** (colour `` `$ ``, "Flames of destruction!"). It can be chosen as the starting specialty only by players with at least 6 dragon kills and intelligence, strength and dexterity of 12 or more.
@@ -46,4 +46,4 @@ Uses the core's `specialtysystem` table; uninstall deletes this module's row fro
 - The Gamayu Endan skill assumes mount id 3 is Gamabunta, as on Shinobi Legends.
 - "Karyū Endan" applies buff key `fire6` and "Karyūdan" applies `fire7`, and both use the display name "Katon - Karyū Endan"; cosmetic only.
 - The registration uses the key `dragonkill-active` (hyphen) while the core reads `dragonkill_active`; harmless since the value is 0.
-- The cost charged comes from the `cost` value in the fight link, and the apply step does not re-check available chakra; it relies on the nav only offering affordable skills.
+- The cost charged comes from the `cost` value in the fight link, and the apply step does not check the available chakra again. It counts on the menu offering only affordable skills.

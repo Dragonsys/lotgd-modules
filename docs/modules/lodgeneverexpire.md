@@ -8,7 +8,7 @@
 Lets players buy a "never expire" flag with Lodge (donation) points, and awards it automatically to big spenders and veteran dragon slayers. A flagged character is protected from deletion.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I chose not to convert this Lodge perk.
 
 ## What it does
 - **Buying:** in the Hunter's Lodge a "Use Points" nav "Character Never Expires (N points)" appears for players who do not have the flag (and do not already have the core `SU_NEVER_EXPIRE` superuser flag). Confirming costs `cost` points (default 2000) if the player has that many unspent points.
@@ -48,4 +48,4 @@ Uses `accounts` and `module_userprefs` (read-only joins for the admin list). No 
 - Blocking `delete_character` stops every deletion that goes through the core cleanup, not only automatic expiry, so admins deleting a flagged character will also be refused until the prefs are cleared.
 - Bug: on purchase, `array_push()` returns a count, so `donationconfig` is overwritten with an integer instead of the updated array, wiping the player's existing donation config entries.
 - `$point[0]` (typo for `$points[0]`) is used when `cost` is 1, so the word "point" is blank in that case.
-- The `seeplayers` page does not re-check `SU_EDIT_USERS` itself; it relies on the Grotto nav. `$i` is never incremented, so table rows are not striped.
+- The `seeplayers` page has no `SU_EDIT_USERS` check of its own and depends on the Grotto nav. `$i` is never incremented, so table rows are not striped.

@@ -8,7 +8,7 @@
 A one-time admin tool for upgrading from CortalUX's marriage 3.0 to Oliver Brendel's overhauled marriage: it converts every player's old flirt points into the new storage format. Install it, run it once, then uninstall it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+**Not planned for conversion.** It is a one-off upgrade for existing marriage data, and a fresh game has none.
 
 ## What it does
 - Adds "Convert old Flirtpoints" under Editors in the superuser grotto.

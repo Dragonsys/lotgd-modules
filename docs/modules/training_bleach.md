@@ -37,5 +37,5 @@ No tables. Uses `modules/specialtysystem/datafunctions.php` and core `lib/battle
 ## Notes
 - **Specialty switch trusts POST:** `setspecialty` stores whatever `ssystem` value is posted without checking it against the offered list, so a player can edit the form to pick a specialty whose dragon-kill requirement they do not meet, one marked disabled, or an arbitrary string.
 - Training raises `weapondmg`/`armordef` directly. On a server with normal weapon/armor shops, buying new equipment resets those fields to the item's value, so the trained points are lost (and later trainings become cheap again). This fits Shinobi Legends' setup, not a stock game.
-- The train and summon steps do not re-check gold or the 25/30 caps; they rely on the nav only offering affordable/allowed links.
+- The train and summon steps never look at gold or the 25/30 caps again; they count on the nav offering only affordable, allowed links.
 - The defensive debuglog line says "+1 attack".

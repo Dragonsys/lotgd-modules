@@ -8,7 +8,7 @@
 A village temple that heals for gold and gives a random blessing for gems.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The temple that heals for gold and blesses for gems stays in the archive.
 
 ## What it does
 - "The Sanctuary" appears in the tavern section of `sanctuaryloc`.

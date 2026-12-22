@@ -8,7 +8,7 @@
 A Valhalla version of Ramius' Blessing: dead players spend a large amount of favor to have Odin bless their weapon or armor until their next dragon kill, with a small chance it is cursed instead.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Valhalla blessing.
 
 ## What it does
 - In Valhalla's Odin favors menu, "Seek a Blessing (N favor)" appears if the player has at least `blesscost` favor, at least `minrez` resurrections, and has not been blessed or cursed this DK.
@@ -48,6 +48,6 @@ None.
 
 ## Notes
 - The buff only appears from the next new day, not right after the blessing.
-- The run page does not re-check favor or prior use; it relies on the Odin menu having offered the link.
+- The run page never looks at favor or earlier use again; it trusts that the Odin menu only offered the link when it applied.
 - Returns to `runmodule.php?module=valhalla&location=ancienthall&op=enter`.
 - Leaves `debug()` output in the newday hook. The top of the file uses old Mac (CR) line endings.

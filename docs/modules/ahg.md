@@ -8,7 +8,7 @@
 An unfinished high-level hunting area meant to let veteran players level past 15. Its installer swaps out the core `lib/experience.php` with a file that is not in the archive, which would break the game. Do not install it.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Levels players past 15 by replacing a core file; Resurrection's experience table and training stop at level 15. Details: Its install renames the core lib/experience.php and puts its own file in its place (that file is missing from the archive). Changing a core file is outside what a module can do on Resurrection, and the core's own rules stop at level 15: lib/experience.php caps exp_for_next_level() at level 15 and lib/training_combat.php:41 refuses training above level 14. The module is also unfinished. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am not planning to convert it. It levels players past 15 by replacing a core file, and Resurrection's experience table and training both stop at level 15. The install renames the core `lib/experience.php` and puts its own file in its place, which is missing from the archive. A module cannot change a core file on Resurrection anyway, and the core's own rules stop at level 15: `lib/experience.php` caps `exp_for_next_level()` there, and `lib/training_combat.php:41` refuses training above level 14. The module is also unfinished.
 
 ## What it does
 - **Village nav** "Advanced Hunting Grounds" (other nav section) in `ahgloc` for players above `minlevel` (13) **and** above `mindks` (10). Both checks are "greater than".

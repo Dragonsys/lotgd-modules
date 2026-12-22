@@ -8,7 +8,7 @@
 An add-on specialty ("Medical Ninjutsu") for the Shinobi Legends specialty system. Its fight skills are mostly healing and enemy-weakening effects, paid from the daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It is an add-on for `specialtysystem`, the Shinobi Legends framework that is not being converted.
 
 ## What it does
 - Registers as **Medical Ninjutsu** (colour `` `! ``, "The power to give life!"). Selectable with at least 4 dragon kills, intelligence 14 and wisdom 12.
@@ -44,4 +44,4 @@ Uses the core's `specialtysystem` table; uninstall removes this module's row.
 ## Notes
 - Needs the Shinobi Legends `specialtysystem` core; a megauser must click **Refresh Specialty System Add-Ons** in the grotto after installing. The intelligence/wisdom requirements rely on Shinobi Legends' extra character stats.
 - Registration uses the misspelt key `dragonkill-active` (harmless).
-- The charged cost comes from the fight link; the apply step does not re-check chakra and relies on the nav flow.
+- The charged cost comes from the fight link; the apply step does not recheck the chakra and takes the menu's word for it.

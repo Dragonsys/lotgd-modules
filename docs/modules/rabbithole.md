@@ -8,7 +8,7 @@
 A one-page forest event: the player either trips in a rabbit hole and loses a forest fight, or avoids it, rests and gains one.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-page forest event that only gives or takes a forest fight.
+**Not planned for conversion.** It is a one-page forest event that only gives or takes a forest fight.
 
 ## What it does
 - Forest event, weight 100.

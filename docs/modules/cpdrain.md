@@ -8,7 +8,7 @@
 A small staff tool for roleplay-heavy servers: adds a form to the village page where staff can type a player's login to take 1 charm from them and announce it in the village chat and news.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A staff roleplay gag.
+**Not planned for conversion.** It is a gag that staff use in roleplay.
 
 ## What it does
 - Any user with any superuser flag sees, at the bottom of the village page (when not in a special event), a text box "Remove charm and respect for roleplaying poorly".

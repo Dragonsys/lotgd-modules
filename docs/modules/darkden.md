@@ -8,7 +8,7 @@
 A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. Dark purchases add "darkness", which brings daily penalties. Has a gem-duplication exploit and a negative-gold bug (see Notes).
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** "Gifts of Ramius" fight abilities cannot be used in core fights; the shop works. Details: fightnav-specialties/apply-specialties with skill=darkden; lib/fightnav.php:52-57 and forest.php:27-30 (also lib/forest_combat.php:96, pvp.php:51) refuse module abilities. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The "Gifts of Ramius" fight abilities cannot be used in core fights, but the shop works. The abilities go through `fightnav-specialties` and `apply-specialties` with `skill=darkden`, and the Resurrection v1.1.0 source refuses module abilities there: see `lib/fightnav.php:52-57` and `forest.php:27-30`, and also `lib/forest_combat.php:96` and `pvp.php:51`.
 
 ## What it does
 - **Sepulcher** (from the cemetery module's dead-speak page, while dead): costs 1 grave fight per action.

@@ -8,7 +8,7 @@
 A German-language forest event for the "Fertigkeiten" skill system: a runaway coach comes down the road. The player can jump on and try to control the horses with a series of Riding skill checks, made harder by the current weather.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the runaway coach.
 
 ## What it does
 - Forest event, weight 100, at most once a day (`kutsche_gehabt`).

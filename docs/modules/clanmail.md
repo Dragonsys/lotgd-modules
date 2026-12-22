@@ -28,7 +28,7 @@ None.
 Helper `modules/clanmail/case_run.php` holds the pages. Sends via core `systemmail()`.
 
 ## Notes
-- Gold is not re-checked when sending: the form posts back to itself, so a leader can send repeatedly and go into negative gold.
+- Gold is not checked again when sending: the form posts back to itself, so a leader can send repeatedly and go into negative gold.
 - The subject is echoed back into the form's `value='…'` attribute without escaping (self-only HTML injection in the preview).
 - The member count on the start page excludes `acctid != clanid` (should be the sender's acctid), so the shown price can differ slightly from what is charged.
-- The run pages do not re-check clan rank; they rely on the nav flow.
+- The run pages do not check clan rank again; they trust the links that lead to them.

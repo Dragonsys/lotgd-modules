@@ -8,7 +8,7 @@
 Gives players free donation points every N dragon kills, with an optional message on the dragon-kill screen.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this dragon kill donation reward out.
 
 ## What it does
 - When a player kills the dragon and their dragon-kill count is a multiple of `dks` (default every 10th kill), `numpoints` (default 100) is added to their total donation points.

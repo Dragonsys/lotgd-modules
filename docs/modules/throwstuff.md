@@ -36,5 +36,5 @@ Adds a produce peddler next to the core Village Stocks: players pay gems to thro
 No tables. Reads the `stocks` module's `victim` setting and the victim's name from `accounts` (cached under the key `stocks`).
 
 ## Notes
-- The throw step does not re-check gems; it relies on the look page only offering links the player can afford.
+- The throw step never looks at the player's gems again. It counts on the look page offering only links the player can afford.
 - Charm can go below 0 for the victim.

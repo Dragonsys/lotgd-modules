@@ -38,4 +38,4 @@ Reads `module_userprefs` and `accounts`; sends mail through `lib/systemmail.php`
 - The Moderators query uses `value <= '2'`, which also matches users whose position was explicitly set back to 0 ("Not On").
 - The Admins list query contains a stray backslash before a line break, which ends up in the SQL and makes the recipient list query fail (sending still works).
 - `isuser` is never used.
-- The module page does not re-check superuser flags; it relies on the Grotto nav.
+- The module page never checks the superuser flags itself; it trusts that only the Grotto link leads there.

@@ -8,7 +8,7 @@
 A potion sold in CortalUX's Potion Shop that lets a player spy on another player's stats (level, HP, gold, weapon, location, attack, defense, etc.), as an alternative to the Dark Horse Tavern.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not bringing this spying potion over to Resurrection Enhanced.
 
 ## What it does
 - Listed in the Potion Shop (`potionshop-list`) for `pCost` gold when `notbuy` is on. Buying adds one to the player's stock.

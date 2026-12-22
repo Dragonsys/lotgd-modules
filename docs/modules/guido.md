@@ -27,4 +27,4 @@ None.
 
 ## Notes
 - The pay-off check uses `>`, so a player with gold exactly equal to the debt cannot pay.
-- The pay-off page does not re-check gold; it relies on nav flow.
+- The pay-off page doesn't check gold again and trusts the navigation that leads to it.

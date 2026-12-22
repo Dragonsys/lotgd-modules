@@ -8,7 +8,7 @@
 A "Corona Support" bonus written during the 2020 lockdowns: on certain days players get extra forest fights at new day. The code was meant to rotate five weekend bonuses but, as shipped, only the forest-fight bonus is used, and it runs on weekdays.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A copy of `weekend_events` with bigger bonuses and the rotation stuck on forest fights.
+**Not planned for conversion.** It is a copy of `weekend_events` with bigger bonuses, and its rotation is stuck on forest fights.
 
 ## What it does
 - **New day**: removes any leftover "Weekend Warrior" companion. If the event is up, prints "Corona Support!" and gives `turnbonus` extra forest fights (default 30).

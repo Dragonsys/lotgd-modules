@@ -8,7 +8,7 @@
 An alternative afterlife for good-aligned players. Instead of the Shades and Graveyard, dead players with high enough alignment go to Valhalla and its Ancient Hall, ruled by Odin, which mirrors the core graveyard: fight spirits for favour, restore the soul, haunt players, or be resurrected.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving Valhalla's alternative afterlife out of the conversion.
 
 ## What it does
 - A dead player whose alignment is at least `howgood` (default 66) and whose race is not Vampire:
@@ -48,5 +48,5 @@ Reads `creatures` joined with `module_objprefs`, or `creatures2` when `useez` is
 ## Notes
 - At least one creature must be flagged `valhalla` (or exist in creatures2), otherwise searching starts a fight with an empty creature.
 - The haunt form escapes the POSTed name with `addslashes`; the haunt target login comes from links the page offers.
-- The haunt and resurrection steps subtract favour without rechecking the balance; they rely on the links only being shown when enough favour exists. The resurrection favour cost itself is left to core `newday.php`.
+- The haunt and resurrection steps subtract favour without checking the balance again; that depends on the links being shown only when enough favour exists. The resurrection favour cost itself is left to core `newday.php`.
 - Related modules from the same pack add Ancient Hall events (see urda).

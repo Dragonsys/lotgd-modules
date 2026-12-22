@@ -7,7 +7,7 @@
 "Saucy's Kitchen", a once-a-day village eatery with mystery meals that give random small bonuses (turns, charm, HP, a gem) or penalties. Paying a "tip" improves the odds.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I've left Saucy's Kitchen out.
 
 ## What it does
 "Saucy's Kitchen" appears in the market section of the configured village. Up to `eatsallowed` meals per day (default 1). Prices scale with level:

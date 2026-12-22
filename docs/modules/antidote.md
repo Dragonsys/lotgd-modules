@@ -29,5 +29,5 @@ None.
 
 ## Notes
 - The module file does `require_once("common.php")` and `lib/http.php` at load time, which is unnecessary inside the game.
-- The "agree" step does not re-check the price; it relies on the nav flow.
+- The "agree" step does not check the price again; it counts on the navigation that leads to it.
 - Download field reads "Auf Anfrage" (German: "on request").

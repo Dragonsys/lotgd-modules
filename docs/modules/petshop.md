@@ -55,5 +55,5 @@ Creates table `pets` (petid, petname, petbreed, prices, upkeep, petdk, petcharm,
 - **Install:** `CREATE TABLE ... TYPE = InnoDB` is rejected by MySQL 5.5+ (needs `ENGINE=`), so on a fresh install the table is not created. The upgrade path uses `mysql_query()`, removed in PHP 7.
 - `battle-defeat` reads `petdiechance` as a pref and an undefined `$battlelose`, so pets never die in battle regardless of the settings.
 - The editor's `$breed = array(0=>Common, ...)` uses bare words (fatal on PHP 8). `if ($op="editor")` is an assignment, so the editor block runs after every shop page (harmless because it re-reads `op`).
-- Editor and buy/gift-confirm steps do not re-check rights, DK requirement or money on the final page; they rely on core's nav checks.
+- Editor and buy/gift-confirm steps do not check rights, the DK requirement or money again on the final page and depend on the core's navigation checks.
 - The file does `require_once("common.php")` at load.

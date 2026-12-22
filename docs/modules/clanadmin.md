@@ -26,6 +26,6 @@ None. Per-clan object pref `clanclosed` (0/1).
 None beyond `module_objprefs`.
 
 ## Notes
-- The run page does not re-check the clan rank; it relies on the nav only being offered to leaders.
+- The run page does not check the clan rank again; it trusts that the nav is only offered to leaders.
 - The run function ends with `set_module_objpref("clans", <clanid>, "filename", $url)` using an undefined `$url`, writing an empty value into another module's objpref namespace. Leftover code.
 - Only the apply page is blocked; the clan list on other pages still shows closed clans.

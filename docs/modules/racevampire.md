@@ -8,7 +8,7 @@
 A fully configurable Vampire race with a race-level system: every `cre_req` wins raises the player's Vampire level, which increases the race bonuses. The defaults are extremely strong, and with the default `dk_req` of 0 the race is never offered at all (see Notes).
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. `racevampire` is a new playable race, and Resurrection refuses to start a new day for anyone who has chosen it. The module sets `accounts.race` via `chooserace`/`setrace` to a race outside the bundled set, and `resurrection_newday_validate()` throws "Invalid bundled identity" at `lib/newday_daily.php:96-97` (Resurrection v1.1.0 source) unless the race is Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Race choice:** offered only when the player's `race_on` pref is set (default yes) and the `dk_req` setting is non-zero. The player's dragon kills are not checked. Home city is `startloc` (default the main village).

@@ -8,7 +8,7 @@
 A boss fight add-on for the `chipmunks` module: follow a gold-stealing chipmunk to its hoard and fight the Giant Chipmunk Boss, whose AI gets angrier and acts more often as the fight goes on. Also shows a "most gold lost to chipmunks" list in the village and on the login page.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A boss for the `chipmunks` joke event, which is not planned.
+**Not planned for conversion.** It is a boss for the `chipmunks` joke event, and that event is not planned either.
 
 ## What it does
 - Forest event, chance 100. The player sees a chipmunk carrying gold:

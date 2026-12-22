@@ -34,4 +34,4 @@ None.
 ## Notes
 - The current `hokagevillage` code no longer checks `hasmap` (the map and DK checks there are commented out), so buying the map has no effect on travel; the 100 gems are effectively wasted.
 - The "Buy the map" link points to `village.php?op=buy` although this is a forest event. It still works through `specialinc`, but the player ends up in the village.
-- The buy step does not re-check the gem count; it relies on the nav only being offered when the player can pay.
+- The buy step doesn't check the gem count again; it counts on the link only being offered when the player can pay.

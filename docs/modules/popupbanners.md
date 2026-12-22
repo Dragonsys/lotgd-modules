@@ -8,7 +8,7 @@
 Adds an admin-supplied block of HTML/JavaScript (intended for a pop-under ad network) to the page header ad area on every page. Only useful if you run that kind of advertising.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+**Not planned for conversion.** It only shows ad banners, and ad code can go in the template instead.
 
 ## What it does
 - On every page footer it appends the `bannercode` setting to `$args['headerad']`, which the template prints in the header ad slot.

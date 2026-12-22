@@ -38,4 +38,4 @@ None. The current offer is kept in the player's `specialmisc` field between page
 
 ## Notes
 - `max_times`, `min_gold` and `max_gold` have no defaults. Until saved, `max_times` reads as 0, so the trader never appears and every trigger gives the alley result instead (including a free gem 1 time in 5).
-- The "Yes" step does not re-check that the player still has a gem; it relies on the nav flow.
+- The "Yes" step doesn't check again that the player still has a gem and trusts the navigation that leads to it.

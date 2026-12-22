@@ -10,7 +10,7 @@ Adds a friend list and ignore list to the Ye Olde Mail popup. Friends see each o
 ## Resurrection compatibility
 **Not planned for conversion.** Would need a full rewrite: it turns the navigation check off and puts URL and form values straight into SQL (see SECURITY.md), and uses inline script and style.
 
-**Works on Resurrection v1.1.0, with one part lost.** Ignore list can no longer block mail: core sends mail before the module's hook runs. Details: The block runs in `header-popup` on mail.php?op=send and dies before the send (friendlist.php:73-97). Resurrection sends mail at mail.php:20-22, before `popup_header()` (mail.php:52, which fires `header-popup` at lib/pageparts.php:468), and no hook fires in the send path (lib/mail/*.php, lib/player_mail.php). Friend list, online status and stats work. (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The ignore list can no longer block mail, because the core sends the mail before the module's hook runs. The block runs in `header-popup` on `mail.php?op=send` and stops the script before the send (`friendlist.php:73-97`). Resurrection sends the mail at `mail.php:20-22`, ahead of `popup_header()` (`mail.php:52`, which fires `header-popup` at `lib/pageparts.php:468`), and no hook fires anywhere in the send path (`lib/mail/*.php`, `lib/player_mail.php`). The friend list, online status and stats work.
 
 ## What it does
 - **Mail popup**: a "Friend List" link appears at the top of every mail page. The module pages (also popups) have links for Friend List, Friend Search and back to mail.

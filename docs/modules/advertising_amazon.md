@@ -7,7 +7,7 @@
 Ad provider for the `advertising` module that supplies Amazon Associates banners tagged with your tracking ID.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Ad banners with no gameplay; ad code can go in the template.
+**Not planned for conversion.** It only shows ad banners and has no gameplay, and ad code can go in the template.
 
 ## What it does
 When the advertising module asks for a generic banner, this module offers five Amazon iframe banners for the 468x60 size only: a generic Amazon banner and themed ones for computer games, fantasy/sci-fi DVDs, computer hardware and fantasy/sci-fi books. Other sizes get nothing from this module. Players see it only if the advertising module's 468x60 banner size is enabled.

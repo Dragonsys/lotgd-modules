@@ -33,4 +33,4 @@ Reads the setter's name from `accounts`.
 ## Notes
 - Every visit to the change page without `offset=1` in the URL resets the officer setting to off, so officers lose permission whenever anyone opens the editor normally.
 - After saving, the page shows the old description instead of the new one.
-- The run function does not re-check clan rank; it relies on the nav only being offered to the right ranks.
+- The run function doesn't check clan rank itself. It depends on the nav only being offered to the right ranks.

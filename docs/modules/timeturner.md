@@ -38,6 +38,6 @@ A Hunter's Lodge item bought with donation points that grants an extra new day. 
 None. Uses are logged with `debuglog`.
 
 ## Notes
-- The "Yes" purchase op does not recheck donation points; it relies on the nav flow.
+- The "Yes" purchase step does not look at donation points again and trusts the nav link that led there.
 - The "use" op calls `page_header()` a second time (harmless).
 - The Feeble buff has no `schema`, and its name is not translated.

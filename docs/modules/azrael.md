@@ -7,7 +7,7 @@
 A Halloween-style "trick or treat" village encounter with a child in a sheet. Small buffs, charm losses or a minor robbery depending on the player's choice.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It is a Halloween encounter, and I'm not offering holiday or seasonal modules on Resurrection Enhanced.
 
 ## What it does
 Random village event, only in the village set by `azraelloc` (default the capital); there its event weight is 100, elsewhere 0. It is not limited to a season. The player chooses:

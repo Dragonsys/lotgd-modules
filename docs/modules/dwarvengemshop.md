@@ -8,7 +8,7 @@
 A village gem exchange with a shared stock of gems. Players buy and sell gems for gold; prices move with how many gems the shop holds.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving the Dwarven Gem Shop out of the conversion.
 
 ## What it does
 - "Dwarven Gem Shop" appears in the market section of the village set by `holdloc`.

@@ -42,6 +42,6 @@ Prefs only; reads `creatures`. Code in `modules/signet/signetd4.php` and `module
 ## Notes
 - `implode($maze, ",")` uses the old reversed argument order, which throws a TypeError on PHP 8 when a player enters the dungeon.
 - On completion it reads `get_module_pref('allprefssale','signetsale')`, a pref that does not exist (should be `allprefs`), so the HoF status value ignores the completion count.
-- The allprefs editor (`op=superuser`) saves POSTed values without re-checking superuser flags; it relies on the link only being shown to editors.
+- The allprefs editor (`op=superuser`) saves POSTed values without checking superuser flags again; it counts on the link only being shown to editors.
 - Map images are loaded from `modules/signetimg/`.
 - If no forest creature exists at the chosen level, the creature query returns nothing and the fight starts with an empty monster.

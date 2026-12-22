@@ -8,7 +8,7 @@
 Adds an "Archive" link to the mail popup that lets a player download all of their in-game mail as a single mbox (mboxrd) text file readable by desktop mail clients.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I chose not to convert the mbox export.
 
 ## What it does
 - An "Archive" button appears in the mail window's function bar.

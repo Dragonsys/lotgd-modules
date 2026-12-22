@@ -8,7 +8,7 @@
 A Library add-on that puts a short untitled love poem ("How do you explain? How do you describe?...", credited to "Unknown") on the Library shelves under the "Grimms Fairy Tales" heading. Reading it has a 1-in-3 chance to raise the reader's experience by 5%.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this poem.
 
 ## What it does
 - In the Library's **Shelves** page, adds a "How Do You..." link under a "Grimms Fairy Tales" nav heading, but only if the player's `card` pref in the `library` module is 1 (they own a library card).

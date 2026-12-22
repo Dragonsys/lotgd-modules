@@ -8,7 +8,7 @@
 A combined race and specialty: a Reptile race with its own city (Sslyther) and stable, plus a "Reptile Powers" specialty only Reptiles may take, split into magic, melee and ranged sub-schools. It is also written as a template for making other race/specialty pairs (see `racespecialtylion`). The in-combat specialty skills never appear because of a bug (see Notes).
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new race and a new specialty; new day refuses both. Details: Sets a new race and specialty code; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll, and specialty must be DA/MP/TS (same lines). (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The module adds a new race and a new specialty, and the new day refuses both. It sets a new race and specialty code; `resurrection_newday_validate()` throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll, and accepts only DA, MP or TS as a specialty (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source).
 
 ## What it does
 - **Race:** offered to players with at least `dklimit` dragon kills (default 3). Reptiles get +1 forest fight every new day. Home city is the module's own village (`villagename`, default Sslyther); new characters start there.
@@ -59,4 +59,4 @@ No tables. Updates `accounts` (location, race, specialty) and `module_userprefs`
 - Uses `ereg()` in the weapon renaming (removed in PHP 7; fatal on modern PHP).
 - Uninstall selects Reptiles to mail after it has already reset their race, so no mail is ever sent.
 - A Reptile without a school chosen (`class` empty) makes `_texts()` loop over an undefined array (PHP warning).
-- The set-specialty step trusts the `mc`/`sc` query values; normal nav flow limits them to the offered links.
+- The set-specialty step trusts the `mc`/`sc` query values; normal navigation limits them to the offered links.

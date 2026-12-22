@@ -51,4 +51,4 @@ Commentary sections `hojsrest1`, `hojsrest2`, … (deleted daily). Bulk-updates 
 - `rprice` is not rounded, so prices can have decimals.
 - The bribe path checks `tabcount > tablenum`, allowing one table more than the limit.
 - Daily reset also writes junk settings `table1`, `table2`, … and `resertoday` as module settings.
-- Table pages rely on nav flow for access; anyone given the link can read and post.
+- Table pages rely on the navigation for access, so anyone given the link can read and post.

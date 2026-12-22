@@ -8,7 +8,7 @@
 Hands out free donation points: a few every new day and more for each dragon kill. Meant for servers that use donation points as an in-game currency without real donations.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the Donation Day handout.
 
 ## What it does
 - Each new day the player gets `donationnewday` donation points (default 1).

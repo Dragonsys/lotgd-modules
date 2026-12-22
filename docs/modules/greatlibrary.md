@@ -14,7 +14,7 @@ A village library where players write books, read other players' books and "chec
 - **Write:** a form with title and contents. On submit the book is stored with the author's id and name. With `discworld` on, the orangutan librarian (Terry Pratchett reference) shelves it and offers "Thank you Mr. Monkey!".
 - **Read:** shows title, author and text. The author can "Revise this book" (edit and resubmit). With `allowcheckout` on, readers can "Check out" or "Replace" a copy.
 - **Carried books:** each checked-out book appears under "Books Carried" in the stats panel with a "Read" link that works from anywhere.
-- **Burn all copies** (staff with superuser flag 16, SU_EDIT_COMMENTS): after a confirmation, deletes the book and all carried copies; optional news line (`publicburn`). Anyone else reaching the burn page is killed by the librarian (only reachable through the nav flow).
+- **Burn all copies** (staff with superuser flag 16, SU_EDIT_COMMENTS): after a confirmation, deletes the book and all carried copies; optional news line (`publicburn`). Anyone else reaching the burn page is killed by the librarian (the page can only be reached through the navigation links).
 - **Mr. Monkey:** each click on the monkey link costs 20% of max HP; the player can die (alive set to false, link to the news).
 
 ## Settings

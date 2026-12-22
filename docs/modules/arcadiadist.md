@@ -8,7 +8,7 @@
 An add-on for the Streets Plus module that turns its fifth street into a private chat area for veteran players (many dragon kills) or players an admin lets in.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this Streets Plus add-on.
 
 ## What it does
 - When a player visits Streets Plus's fifth street (named by streetsplus's `f5name` setting):

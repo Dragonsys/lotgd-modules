@@ -43,4 +43,4 @@ Reads and updates clanvault's `vaultgold`/`vaultgems` clan objprefs.
 - **The on/off toggle is never checked**: rewards are paid whenever amounts are set, even with AutoRewards turned off.
 - `lastdkctime` is updated on every new day, not only after a DK, so for an active player the "multiple DKs in 24 hours" bonus is paid on nearly every DK.
 - The bonus-gems value is only saved when the bonus-gold field is numeric (copy-paste typo).
-- The `save` step does not re-check leader rank; it relies on the clan hall link. Negative amounts are accepted but simply result in no payment.
+- The `save` step does not check leader rank again; it trusts the clan hall link. Negative amounts are accepted but simply result in no payment.

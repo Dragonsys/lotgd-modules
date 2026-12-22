@@ -8,7 +8,7 @@
 A way for dead players in the Valhalla afterlife to return to life: walk the Bifrost Bridge for 5 grave fights and get a random result, from instant resurrection to a fight with a monster. Several navigation links are broken.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Bifrost Bridge stays archived, with no conversion planned.
 
 ## What it does
 - **Ancient Hall nav** ("Things to do", from the valhalla module): "Take the Bifrost Bridge".

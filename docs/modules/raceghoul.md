@@ -5,10 +5,10 @@
 **Source:** Races__raceghoul.zip from dragonprime-reborn.ca
 
 ## Summary
-An undead race living in the Vampire village that gets extra hitpoints each day based on its favor with Ramius. Same code as `racedrow` apart from the home village and texts.
+An undead race living in the Vampire village that gets extra hitpoints each day based on its favor with Ramius. It uses the same code as `racedrow`, apart from the home village and texts.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The race it adds cannot be played here: once a player picks it, the new day stops working. The module puts a non-bundled race into `accounts.race` through `chooserace`/`setrace`, and the check at `lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source (`resurrection_newday_validate()`) throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Install:** refuses unless `racevamp` is installed.

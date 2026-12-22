@@ -8,7 +8,7 @@
 A village coffee shop (named "Starbucks" or "Tim Hortons") selling coffee and doughnuts that give extra forest turns and hit points, with a "Roll up the Rim" prize draw after buying coffee. Generous for its price.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the coffee shop.
 
 ## What it does
 - **Village** (market nav): "<name> Coffee Shop", in every village or only `shoploc` if `hook` is on.

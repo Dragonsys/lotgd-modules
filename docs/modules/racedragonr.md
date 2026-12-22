@@ -5,10 +5,10 @@
 **Source:** Races__Race - Dragon Rider 1.01.zip from dragonprime-reborn.ca
 
 ## Summary
-A donator race bought in the Hunter's Lodge. Dragon Riders fight with a fire-breathing dragon minion and a defense bonus, and live in the Elf village. Newer version of `racedrider`; enable only one.
+A donator race bought in the Hunter's Lodge. Dragon Riders fight with a fire-breathing dragon minion and a defense bonus, and live in the Elf village. It is a newer version of `racedrider`, so enable only one of them.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. New day would fail for anyone who picked this race. `racedragonr` adds the race by setting `accounts.race` through `chooserace`/`setrace`, but Resurrection only accepts Human, Elf, Dwarf and Troll: `resurrection_newday_validate()` throws "Invalid bundled identity" for the rest (`lib/newday_daily.php:96-97`, Resurrection v1.1.0 source).
 
 ## What it does
 - **Buying (Lodge):** players who have not bought it see "Acquire Dragon Rider blood (N points)". With at least `cost` (100) unspent points, confirming spends them, sets `bought` and changes the race immediately.
@@ -42,6 +42,6 @@ A donator race bought in the Hunter's Lodge. Dragon Riders fight with a fire-bre
 None. Uninstall resets Dragon Riders to unknown race.
 
 ## Notes
-- `op=yes` does not re-check points; it relies on the nav from `op=start`, which does. Hardening only.
+- `op=yes` does not check points again and depends on the navigation from `op=start`, which does check. A check there would be hardening only.
 - The purchase sets the race without running `setrace`; the home city is fixed on the next new day.
 - Same race name ("Dragon Rider") as `racedrider`.

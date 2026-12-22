@@ -39,7 +39,7 @@ Uses `commentary`, `moderatedcomments`, `accounts`, `clans`. The review queue is
 ## Notes
 - The source comments say junior moderators only handle public areas (not `clan-`, `pet-`, `special-`), but that filter is commented out; the list now comes from `commentarylocs()`, i.e. the core locations plus every section other modules add through the `moderate` hook (including this module's own "Helper Private Chat"). The grotto is only listed for staff with superuser flags.
 - The delete form's `commentid` (POST) goes into SQL unescaped, and any comment id is accepted, not only those shown. Only junior moderators reach that form, but it is an SQL injection on PHP 5.4+.
-- The delete and validate/restore actions run before the permission checks; access relies on the nav flow.
+- The delete and validate/restore actions run before the permission checks; access depends on who is shown the links.
 - The review nav is shown for SU_AUDIT_MODERATION but the page requires SU_EDIT_COMMENTS.
 - `toreview` keeps full comments in one module setting; a large backlog can exceed the column size and the queue is then lost when it no longer unserializes.
 - `juniormoderator_deputized()` checks a pref `area` that this module does not have (left over from deputymoderator).

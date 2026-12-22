@@ -8,7 +8,7 @@
 A cat-summoning specialty (code `NM`) with five skills, a "Class Proficiency" level that grows over time, and extra perks for Felyne-race players. Gated by dragon kills, donation points and (in practice) the alignment module.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code NM); core accepts only DA/MP/TS from the bundled modules. Details: (S): code NM is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The bundled `DA`, `MP` and `TS` are the only specialties the core accepts, so `NM` never gets offered (`specialty_onboarding.php:14,98,111`). Its abilities would be refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered at new day if the player has at least `mindk` dragon kills, at least `cost` unspent donation points, and the alignment module is active and the player's alignment matches `alignenum` (ignore / at or below `alignlo` / at or above `alignhi` / between the two). Choosing it deducts `cost2` donation points (capped at the player's total). If the `speed` module is active it also sets a speed bonus of 12 + proficiency (24 + proficiency for Felyne).

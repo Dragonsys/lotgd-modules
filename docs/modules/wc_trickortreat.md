@@ -8,7 +8,7 @@
 A winter re-skin of `trickortreathh`: in the Winter Castle the player knocks on a locked door and gets a random "Frosty Bite" (bad) or "Frosty Kiss" (good) from one of nine winter characters. Same harsh outcomes and no daily limit.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** Holiday modules stay off Resurrection Enhanced, and this winter version is no exception.
 
 ## What it does
 - Entered from `wintercastle` (second floor, "Knock on the Locked Door"); exit returns to `wintercastle&op=hauntedfloor2`. Each knock adds a news line.

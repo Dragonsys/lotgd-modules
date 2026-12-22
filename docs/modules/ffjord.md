@@ -8,7 +8,7 @@
 A flavour-only location for the Valhalla afterlife: a "Freya's Fjord" link in the Ancient Hall leads to a page of nine idle activities with no game effect. A Valhalla reskin of the "something to amuse players while dead" graveyard modules.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting Freya's Fjord.
 
 ## What it does
 - Adds "Freya's Fjord" under "Places" in the Valhalla Ancient Hall.

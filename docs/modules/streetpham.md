@@ -53,4 +53,4 @@ Reads `accounts` for the victim search. Uses `modules/lib/flu.php` and prefs/set
 - `plyInfect` and `poisinedtoday` are never checked: poisoning has no daily limit and cannot be disabled.
 - The "victim already sick/immune" check reads the buyer's own flu prefs, not the victim's.
 - `case root:` etc. use bare constants as case labels: fatal on PHP 8.
-- Prices are carried in the query string; this relies on the nav flow rather than recomputing the price.
+- The price travels in the query string, and the next page trusts it instead of working it out again.

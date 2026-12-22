@@ -49,4 +49,4 @@ Updates the dwellings module's `dwellings` and `dwellingkeys` tables. Provides t
 ## Notes
 - If a player owns an exempt dwelling, `return $args` inside the loop stops processing, so their other dwellings after it in the result are skipped that day.
 - Cycles only advance when the owner logs in for a new day; inactive owners do not lose value.
-- The invest step trusts the amount in the link and does not recheck the player's turns, gold or gems; it relies on the link only being shown when affordable.
+- The invest step trusts the amount in the link and never rechecks the player's turns, gold or gems, so it counts on the link only being shown when affordable.

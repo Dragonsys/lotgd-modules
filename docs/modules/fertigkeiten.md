@@ -8,7 +8,7 @@
 Base module of the German "Fertigkeiten" (skills) system. It stores seven skill values per player and handles daily/DK resets; other modules (Platz der Voelker/wettkampf, fluss, bellerophontes, jagd, kutsche and others) read the values and roll skill checks against them. On its own it has no visible content.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert this base module.
 
 ## What it does
 - Seven skills per player, each from 5 to 95 (stored as prefs): archery (bogen), climbing (klettern), cooking/herbalism (kochen), music and singing (musik), riding (reiten), sneaking and hiding (schleichen), swimming and diving (schwimmen).

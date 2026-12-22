@@ -8,7 +8,7 @@
 A village booth run by a chosen player (usually staff), who posts what the booth is "offering" while other players leave requests in its commentary. The module itself gives nothing out; the owner handles requests by hand.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A booth that the owner handles by hand.
+**Not planned for conversion.** It is a booth that the owner runs by hand.
 
 ## What it does
 - **Village** (market nav, in `staloc`, only while `open` is on): "<owner>'s Booth". The owner is the first account with the `back` pref set.

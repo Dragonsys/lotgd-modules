@@ -29,4 +29,4 @@ None.
 None.
 
 ## Notes
-- The teach action does not re-check the conditions when it runs; it relies on the link only being offered when they are met.
+- The teach action does not check the conditions again when it runs; the link is only offered when they are met.

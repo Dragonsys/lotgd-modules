@@ -41,5 +41,5 @@ On install it drops an old `clanbullet` table if one exists (from an earlier ver
 
 ## Notes
 - The `onm` pref is not cleared when a player leaves a clan; it only matters for the clan the player is currently in.
-- The send and officer-toggle ops do not re-check rank; they rely on the links only being shown to leaders/officers.
+- The send and officer-toggle ops do not check rank again; the links are only shown to leaders and officers.
 - Defines a global function `getname()`, which may collide with other modules that define the same name.

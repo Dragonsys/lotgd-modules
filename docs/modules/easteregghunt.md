@@ -8,7 +8,7 @@
 An unfinished letter-collecting competition: players gather lettered eggs and redeem words ("codes") at the Easter Bank for points shown in a Hall of Fame list. The bundled readme marks it UNSTABLE, and the code is broken in several core places; not recommended.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced. It is also unfinished and marked unstable, so it would need a complete rewrite.
+**Not planned for conversion.** I'm not offering seasonal modules like this Easter hunt on Resurrection Enhanced. It is also unfinished and marked unstable, so it would need a complete rewrite.
 
 ## What it does (as intended)
 - Players get letter eggs from: training victory/defeat (letter from "trainingwin"/"trainingdefeat"), PvP wins (two "P" eggs), and 1 in 10 forest victories. PvP losses and 1 in 10 forest defeats drop all eggs of one letter.

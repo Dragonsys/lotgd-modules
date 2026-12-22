@@ -30,6 +30,6 @@ None.
 Reads `accounts` (name, ctitle, title).
 
 ## Notes
-- `run()` does not re-check superuser flags; it relies on the Grotto nav.
+- `run()` doesn't check superuser flags and leaves that to the Grotto nav.
 - On a large server the conversion does one pref write and one output line per account on a single page.
 - Uses `mb_*` functions, so the mbstring extension is needed.

@@ -27,6 +27,6 @@ None.
 - Reads and updates `translations`.
 
 ## Notes
-- The run page does not check `access` or superuser flags itself; it relies on the grotto link (forced navigation).
+- The run page does not check `access` or superuser flags itself; it depends on the grotto link and forced navigation.
 - Translation texts are printed with `rawoutput()`, so any HTML in them is rendered.
 - Only rows with version `dragonbones` are listed.

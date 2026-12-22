@@ -8,7 +8,7 @@
 The Senju wood-release bloodline (Mokuton) for the Shinobi Legends specialty system. Hidden and not selectable; its fight skills appear for players who earned the Senju bloodline through `circulum_senju`.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** The Senju bloodline comes from `circulum_senju`, and the whole Circulum Vitae rebirth system is left unconverted.
 
 ## What it does
 - Registered as "Mokuton" with DK minimum -1 and `noaddskillpoints` (uses total chakra).
@@ -44,4 +44,4 @@ Uses the core's `specialtysystem` table. No files.
 - Bug: the uninstall function is misnamed (`specialtysystem_kekkei_genkai_mokutonspecialtysystem_kekkei_genkai_mokuton_uninstall`); on stock 1.1.x core uninstalling causes a fatal "undefined function" error.
 - The Jukai Kotan link is built as `cost=10active=...` (missing `&`); the cost still parses as 10, so it works by accident.
 - The kanji in the nav labels were lost in this copy and show as `??`.
-- The halved cost is carried in the link (`cost`, `active`) and not recomputed on apply; relies on the nav flow.
+- The halved cost is carried in the link (`cost`, `active`) and not worked out again when the skill is applied, so the menu is trusted.

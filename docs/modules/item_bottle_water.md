@@ -8,7 +8,7 @@
 A sample item for the EGW inventory system: a bottle of water that restores 1 stamina in the separate EGW stamina system. It is incomplete (there is no way to buy it) and, because of `override_forced_nav`, anyone can use it any number of times.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Part of a rival item system that calls a library that is not included.
+**Not planned for conversion.** It is a sample item for that rival item system, which depends on a library that is not included.
 
 ## What it does
 - **Backpack:** if the player owns any, it is listed as "Bottle of water (n)" with a nav under "Items".

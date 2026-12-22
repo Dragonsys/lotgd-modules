@@ -8,7 +8,7 @@
 A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-off repair tool.
+**Not planned for conversion.** It is a one-off repair tool.
 
 ## What it does
 - Grotto (megausers only): **Actions > Useless Pref Removal**.

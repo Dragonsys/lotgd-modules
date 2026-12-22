@@ -30,4 +30,4 @@ None.
 ## Notes
 - "Every section" includes everything that ever had a comment: clan halls, private or module sections, petition/moderation-type sections and so on, not just public chat.
 - Repeated submits (reloading the result page) post again to every section.
-- The posted text is passed on as typed; the module does no escaping or length check of its own, so safety depends on the core's `injectrawcomment()`. Only admins with `SU_EDIT_USERS` reach the page, and the run function does not re-check that flag (it relies on the grotto nav).
+- The posted text is passed on as typed; the module does no escaping or length check of its own, so safety depends on the core's `injectrawcomment()`. Only admins with `SU_EDIT_USERS` reach the page, and the run function doesn't check that flag again, relying on the grotto nav.

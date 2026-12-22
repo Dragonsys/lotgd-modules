@@ -32,4 +32,4 @@ Reads `accounts`. Bundled: `modules/allprefseditor/lib/allprefs.php` (to be plac
 ## Notes
 - Provides the `allprefs` hook.
 - The posted search name and the `userid` value go into SQL unescaped (staff-only).
-- The run page does not re-check Edit Users; it relies on the nav.
+- The run page does not check Edit Users itself and counts on the navigation.

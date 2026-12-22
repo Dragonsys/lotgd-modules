@@ -28,5 +28,5 @@ Updates `accounts` directly.
 ## Notes
 - The lock does not work: the query becomes `SET loggedin=0 AND locked=1`, which MySQL reads as `loggedin = (0 AND locked=1)`. That only logs the player out and never sets `locked`.
 - Setting `loggedin=0` does not end the player's session; it only marks them offline. They can keep playing until their session expires.
-- The run page does not re-check superuser rights and relies on the bio nav. `install()` uses `$session` without `global` (a harmless notice).
+- The run page has no superuser check of its own and depends on the bio nav. `install()` uses `$session` without `global` (a harmless notice).
 - The page ends with a village nav, even though it is reached from the bio.

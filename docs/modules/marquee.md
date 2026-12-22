@@ -7,7 +7,7 @@
 A holiday-town food tent where players buy one meal a day for a small random buff or penalty. Meals and waiter costumes are configurable, so it can be reused for any holiday village.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** The food tent belongs to a holiday town, and I'm not offering holiday or seasonal modules on Resurrection Enhanced.
 
 ## What it does
 Adds "The Marquee" to the market section of the village nav in the configured village. A random staff member (from `stafflist` rank > 0, otherwise the barkeep or "MightyE") is shown serving food.

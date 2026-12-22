@@ -30,5 +30,5 @@ Updates the core `accounts.donation` column.
 ## Notes
 - The UPDATE uses the literal table name `accounts` without `db_prefix()`, so it fails on installs with a table prefix. The mails are still sent.
 - There is no confirmation step. It applies to every account, including locked and staff accounts, and sends one mail per account in a single request.
-- `run()` does not re-check superuser flags; it relies on the Grotto nav.
+- `run()` does not check superuser flags itself and relies on the Grotto navigation.
 - The list selects `name as pos` but prints `$row['name']`, so the Name column is empty and the "Position" column shows the name.

@@ -42,5 +42,5 @@ Prefs only. Code in `modules/signet/signetd3.php` and `modules/signet/signetd3_f
 ## Notes
 - `implode($maze, ",")` uses the old reversed argument order, which throws a TypeError on PHP 8 when a player enters the dungeon.
 - On completion it reads `get_module_pref('allprefssale','signetsale')`, a pref that does not exist (should be `allprefs`), so the HoF status value ignores the completion count.
-- The allprefs editor (`op=superuser`) saves POSTed values without re-checking superuser flags; it relies on the link only being shown to editors.
+- The allprefs editor (`op=superuser`) saves POSTed values without checking superuser flags again, and only the link being shown to editors protects it.
 - Map images are loaded from `modules/signetimg/`.

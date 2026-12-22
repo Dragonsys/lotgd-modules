@@ -29,7 +29,7 @@ Reads and writes the `skills` table (created by the mana module). Page parts in 
 
 ## Notes
 - `skilleditor_install()` does not `return true`, so core may report the install as failed.
-- The run function does not re-check superuser flags, and the included file name comes from `httpget('what')`; both rely on forced navigation only offering the editor's own links.
+- The run function does not check superuser flags again, and the included file name comes from `httpget('what')`. Both are safe only because the game lets players follow just the links it offered, and those are the editor's own.
 - Save puts POSTed text into double-quoted SQL after `stripslashes` and numeric fields unquoted, so a `"` in any message breaks the query (admin-only SQL injection).
 - Blank modifier fields are saved as 0 rather than 1, which turns e.g. an empty `atkmod` into a zero attack multiplier.
 - The `name` field uses an invalid showform type (`Name`), and the cache keys it invalidates (`modules-skilleditor-*`) are leftovers from mysticalshop.

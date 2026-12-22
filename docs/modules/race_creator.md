@@ -8,7 +8,7 @@
 A database-driven replacement for individual race modules: staff create, edit, activate and delete races in the Grotto, including per-race newday buffs and optional raw PHP hook code. Companion add-ons (race_customisetext, race_minedeathchance, race_weaponarmour, race_prerequisites) extend it. Powerful, but it runs stored PHP with `eval()` and needs PHP 5-era `mysql_*` functions in places.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Creates new races from the Grotto; players of them cannot get a new day. Details: Its races write a new accounts.race; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It creates new races from the Grotto, and players of those races cannot get a new day. Each race writes a new `accounts.race`, and `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll.
 
 ## What it does
 - Grotto > Actions > Creators > **Race Creator** (users with `SU_EDIT_USERS`).

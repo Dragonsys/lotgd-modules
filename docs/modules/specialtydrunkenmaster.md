@@ -58,6 +58,6 @@ No tables. Helper code is in `modules/drunkenmaster/`: `apply-specialties.php`, 
 ## Notes
 - Needs `drinks` (and optionally `classhof`), both in this repo. Uninstall resets anyone with specialty `AW-DM` so they choose again.
 - The charstats helper caps drunk power by setting `drunkeness` to `200 + 10 × level`, forgetting to add `maxdrunk`, so the cap lowers drunkenness much more than intended.
-- The Major Alcohol Healing nav is enabled at 65 drunk power though it costs 95. The apply code itself does not check drunk power or cooldown; it relies on the nav only offering usable skills.
+- The Major Alcohol Healing nav is enabled at 65 drunk power though it costs 95. The apply code itself does not check drunk power or cooldown; it counts on the menu only offering usable skills.
 - `incrementspecialties.php` uses an undefined `$cccode` (typo) in the level-1 message, and the `set-specialty` hook calls `page_header()` again.
 - The helper files are pulled in with `require_once`, so if a hook fires twice in one request the second call does nothing.

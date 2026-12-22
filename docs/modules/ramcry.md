@@ -40,5 +40,5 @@ A gem-for-favour exchange: players give Ramius a gem and receive a random amount
 None.
 
 ## Notes
-- The gem count and daily limit are checked on the entry page only; the exchange step relies on nav flow rather than re-checking.
+- The gem count and daily limit are checked on the entry page only; the exchange step does not check them again and relies on the game's forced navigation.
 - With `take` on, turns or grave fights can go negative.

@@ -8,7 +8,7 @@
 An unfinished Legend of the Blue Dragon tool for defining new colour codes from the Superuser Grotto. It relies on a `color-codes` hook that stock 1.1.x does not have, and the CSS it writes is invalid, so it has no effect on 1.1.x.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Unfinished, with invalid CSS.
+**Not planned for conversion.** It is unfinished, and the CSS it writes is invalid.
 
 ## What it does
 - Grotto: "Edit Colors" under Editors. The page has a colour picker, a one-character code key and a CSS class name; Save stores `key => [class, colour]` as JSON in the `colors` setting.

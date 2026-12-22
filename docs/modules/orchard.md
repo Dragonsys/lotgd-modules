@@ -74,4 +74,4 @@ No tables. Code is split into `modules/lib/orchard.php` (run pages), `modules/li
 - The trailing `addnav("Back to HoF")`, `villagenav()` and `page_footer()` at the end of `lib/orchard.php` run for every op, so ops that already ended the page get extra navs; `elseif ($op="hof")` and `elseif ($subop="buy")` are assignments, so any unknown op shows the HoF.
 - The explore/HoF queries use unprefixed `module_userprefs.value` / `accounts.name` in the column list and break if a table prefix is configured.
 - Picking fruit can raise hitpoints above maximum.
-- Several steps (Cedrick purchase, Ramius favor, stables) do not re-check the seed or cost on the final page; they rely on core's nav checks.
+- Several steps (Cedrick purchase, Ramius favor, stables) do not check the seed or cost again on the final page and depend on the core's navigation checks.

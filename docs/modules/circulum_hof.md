@@ -8,7 +8,7 @@
 Adds two Hall of Fame lists for the Circulum Vitae (rebirth/"Kekkei Genkai") system: players who gave up the most dragon kills and the most gems by resetting.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The Circulum Vitae rebirth system and all its add-ons are left unconverted.
+**Not planned for conversion.** These Hall of Fame lists belong to Circulum Vitae, whose rebirth system and add-ons are all left unconverted.
 
 ## What it does
 - Before a Circulum reset (`circulum-prereset`), it reads the player's current dragon kills and gems and adds them to running totals, and appends them to per-reset lists.

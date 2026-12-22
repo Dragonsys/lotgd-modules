@@ -34,4 +34,4 @@ Reads `accounts`, writes and reads `debuglog`. II core item functions `load_inve
 - Needs II core (`lib/items` functions). The `biostat` hook exists in stock, but this module also reads `return_link` from it, which stock may not pass.
 - `itemcompare`, `qtyitemcompare` and `get_tradables` are global function names without a module prefix and could collide with other modules.
 - If a module sets `specialdesc` in `iitems_tradables-top`, the default transfer is skipped and that module must do the transfer.
-- The run function trusts `id` and `item` from the links offered on the previous page (forced navigation); the history op does not re-check `SU_EDIT_COMMENTS`.
+- The run function trusts `id` and `item` from the links offered on the previous page (forced navigation), and the history op does not check `SU_EDIT_COMMENTS` itself.

@@ -8,7 +8,7 @@
 A gun-themed player specialty (code `GS`) with four combat skills. It was built from a specialty template and still contains template placeholder text in what players see.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (GS); any player who picks it can no longer get a new day. Details: Specialty code `GS` (gunsmanship.php:54-58 offers newday.php?setspecialty=GS). lib/newday_daily.php:96-97 `resurrection_newday_validate()` throws "Invalid bundled identity" unless specialty is DA/MP/TS. Also forest.php:27-29 refuses `skill`/`l` and lib/fightnav.php:51-56 never fires `fightnav-specialties` in the forest. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not on my conversion list. A player who picks its specialty (`GS`) can no longer get a new day: `gunsmanship.php:54-58` offers `newday.php?setspecialty=GS`, and `resurrection_newday_validate()` in `lib/newday_daily.php:96-97` throws "Invalid bundled identity" unless the specialty is DA, MP or TS. In the forest, `forest.php:27-29` also refuses `skill` and `l`, and `lib/fightnav.php:51-56` never fires `fightnav-specialties`.
 
 ## What it does
 - Offered on the new-day specialty choice when the player has none. Choosing it prints "You were raised around guns."

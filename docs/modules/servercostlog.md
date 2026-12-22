@@ -29,7 +29,7 @@ None.
 Creates table `servercostlog` (servercostid, date, type, amount float(9,2), comment). Reads core `paylog`.
 
 ## Notes
-- **Security (admin-only):** the save form's POST fields go into the `INSERT` unescaped, so a quote in the details breaks the query and the fields are SQL-injectable by whoever can reach the form. The run page itself does not re-check superuser rights; it relies on the nav being offered only to megausers.
+- **Security (admin-only):** the save form's POST fields go into the `INSERT` unescaped, so a quote in the details breaks the query and the fields are SQL-injectable by whoever can reach the form. The run page does not check superuser rights again either; it counts on the link being offered only to megausers.
 - **PHP 8:** the balance page uses `each()`, which was removed in PHP 8.
 - The megauser check `superuser & SU_MEGAUSER == SU_MEGAUSER` has wrong operator precedence; it works only because `SU_MEGAUSER` is 1.
 - An entry with a type other than 1 or 2 leaves `$type` undefined in the view.

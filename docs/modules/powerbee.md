@@ -8,7 +8,7 @@
 A tiny random event: a bee stings the player and temporarily raises their current hit points.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A tiny event that only raises the player's current hitpoints.
+**Not planned for conversion.** This tiny event only raises the player's current hitpoints.
 
 ## What it does
 - Forest event (weight 25) and travel event (weight 20).

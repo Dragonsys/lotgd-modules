@@ -50,7 +50,7 @@ Clan members can forge custom-named weapons and armour for gems, equip them or p
 - **SQL injection:** the item name typed by the player (POST) is stored and then inserted into `clanshop` without escaping when sent to the shop; any clan member can inject SQL.
 - **Stored HTML injection:** shop listings print item names with `output_notl(..., true)` (raw HTML), so a crafted name is rendered as HTML for every clan member browsing the shop.
 - **Balance:** at forge level 0 no failed tries are required, so a player with 1 DK gets a 13–25 damage weapon or armour on the first 5-gem attempt (core equipment tops out at 15). Equipping sets the item's value to value × 690 gold, which can be sold back at the core shops for 75%, turning gems into gold.
-- The equip and buy steps rely on the nav flow (no re-check of a pending item or of the shop item's clan).
+- The equip and buy steps trust the links that lead to them, so a pending item and the shop item's clan are not checked again.
 - `biostat` looks the player up by `login` from the `char` parameter, unescaped; on versions where bio links use account ids it finds nobody, and since bio pages may be reachable outside normal navigation the value should not be trusted.
 - The fortune function has a duplicate `case 6`, so the "+15" result is unreachable.
 - Uninstall builds a `DROP TABLE` query but never runs it, so `clanshop` stays.

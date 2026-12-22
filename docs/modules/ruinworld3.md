@@ -42,4 +42,4 @@ No tables. Main code `modules/ruinworld3/ruinworld3.php`; map tiles in `modules/
 ## Notes
 - **PHP 8:** `implode($maze, ",")` uses the old reversed argument order, a fatal error on PHP 8 when any map is built.
 - A list of monster ops calls `ruinworld3_fight()`, which does not exist; no link leads there, so it is dead code.
-- Moving between tiles is done with `loc` in the URL and redirects; it relies on forced navigation.
+- Moving between tiles is done with `loc` in the URL and redirects, and it depends on the game letting players follow only the links it offered.

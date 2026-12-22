@@ -28,4 +28,4 @@ No tables. Uses II core item functions `has_item()` and `use_item()` (not in thi
 ## Notes
 - The `healmultiply` hook exists in stock `healer.php`, so with an item system providing `has_item`/`use_item` this would work on stock core with little change.
 - Race "Robot" is an Improbable Island race; Robots are healed by the normal (mechanic) flow instead.
-- The run page has no check that the player actually holds the item; it relies on only being reached through the redirect.
+- The run page does not check that the player really holds the item; it assumes it is only reached through the redirect.

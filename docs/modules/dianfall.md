@@ -45,5 +45,5 @@ Reads and updates `accounts` (name, login, deathpower). No tables of its own.
 ## Notes
 - **Security:** the typed name (POST `name`) is put into the `LIKE` query without escaping, so the search forms are SQL-injectable on PHP 5.4+.
 - The favor transfer writes `deathpower = amount + dp`, where `dp` is the target's favor at the time the list was shown, so any favor the target gained or lost in between is overwritten.
-- The gem cost is only checked on the first page; the gems are taken at the end without re-checking, relying on the nav flow.
+- The gem cost is only checked on the first page; the gems are taken at the end without a second check, on the assumption that the player got there through the links.
 - A commented-out hook for a `valhalla` module is left in the source.

@@ -8,7 +8,7 @@
 A flavour drinks stand in the Amusement Park's Refreshments street, plus a random "free drink" park event. Buying a drink only costs gold; the free-drink event has small random effects.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the drinks booth.
 
 ## What it does
 - **Drinks Booth** nav on park street 3. The player can buy one drink a day (soda, coco, lemonade or coffee) for `gold` (default 15). The drink is text only.

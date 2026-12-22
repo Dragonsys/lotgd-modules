@@ -36,5 +36,5 @@ None.
 
 ## Notes
 - The module file itself does `require_once("common.php")` at the top, which is unusual for a module (harmless because common.php is already loaded).
-- The enchant step does not re-check gold, gems or level; it relies on the nav flow from the entry page.
+- The enchant step doesn't check gold, gems or level again; it trusts that players only arrive through the entry page.
 - The jar value is set from `maxgold` at purchase time, so changing the setting later does not change existing jars.

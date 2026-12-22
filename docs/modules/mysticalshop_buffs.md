@@ -31,6 +31,6 @@ None (reads the `mysticalshop` prefs).
 ## Notes
 - Stripping on sale does not work: `mysticalshop` resets the slot's item id to 0 before calling `mysticalshop-sell-after`, so the lookup finds no buff and the sold item's buff stays until it wears off.
 - Uses `each()` in the save handler, which was removed in PHP 8, so saving buffs fails there.
-- The Buff Manager pages have no superuser check (nav flow only). The `id`/`buffid` values from the forms go unquoted into admin SQL (admin-only).
+- The Buff Manager pages have no superuser check (only the navigation guards them). The `id`/`buffid` values from the forms go unquoted into admin SQL (admin-only).
 - `buffid` is `tinyint unsigned`, so at most 255 buffs.
 - Includes `common.php` at file load.

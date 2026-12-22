@@ -28,7 +28,7 @@ None.
 Updates `creatures`; writes `module_objprefs` for objtype `creatures` under modules `creatureaddon` and `creaturetargets`.
 
 ## Notes
-- **Security:** the pasted POST text goes into the UPDATE unescaped, and `creatureid` is unquoted, so the form is SQL-injectable (on PHP 5.4+ without magic quotes any apostrophe in a creature message also breaks the query). The page itself does not re-check `access` or superuser flags; it relies on the grotto link being the only way in. Only staff with the pref should be trusted with it.
+- **Security:** the pasted POST text goes into the UPDATE unescaped, and `creatureid` is unquoted, so the form is SQL-injectable (on PHP 5.4+ without magic quotes any apostrophe in a creature message also breaks the query). The page itself never checks `access` or superuser flags; it depends on the grotto link being the only way in. Only staff with the pref should be trusted with it.
 - `debug()` prints the raw post and the split array.
 - The submit `<input>` tag is not closed (missing `>`).
 - `creatureadmin_run()` returns an undefined `$args`.

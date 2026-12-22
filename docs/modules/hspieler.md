@@ -8,7 +8,7 @@
 A German-language stall for the "Platz der Völker" festival square (wettkampf module): Trajan the shell-game hustler lets players bet gold on finding a pea under one of three cups and hires out henchmen for gems.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving Trajan's shell game out of the conversion.
 
 ## What it does
 - Appears as a stall ("Zwielichter Geselle") on the festival square while the wettkampf festival is running; each game day there is a `chance`% chance he is present.
@@ -52,5 +52,5 @@ None. Part of the "Fertigkeiten" (skills) system; German documentation in `modul
 
 ## Notes
 - All text is German. The hook name contains an umlaut, so the file's encoding (Latin-1) must match the wettkampf module's.
-- Henchman ops do not re-check that the player has 2 gems (they rely on the nav only being offered with 2+ gems).
+- The henchman ops never check for 2 gems themselves; they count on the nav only being offered to players who have them.
 - The troll text contains `%\"`, an invalid format specifier: a warning on PHP 7, an error (ValueError) on PHP 8.

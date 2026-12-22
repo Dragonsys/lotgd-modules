@@ -8,7 +8,7 @@
 Fills the House Rooms cellar with a once-a-day random encounter and an optional secret tunnel that teleports the player to admin-chosen module locations.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert the House System or its add-ons; the best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)). This one is an add-on for the House System.
+**Not planned for conversion.** The cellar belongs to the House System, and I decided not to convert that system or any of its add-ons. The best ideas are kept for Dwellings ([#277](https://github.com/Dragonsys/lotgd-modules/issues/277)).
 
 ## What it does
 - The cellar room shows a trapdoor with "Enter!". Once per day (superusers unlimited) one of four outcomes (equal odds):

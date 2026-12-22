@@ -8,7 +8,7 @@
 An unfinished (version 0.1) trader stall for the Platz der Voelker festival that sells items giving permanent bonuses to the Fertigkeiten skills. Texts and item names are German placeholders ("xyz, der Spezialitätenhändler", "klettern +1").
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm skipping this stall.
 
 ## What it does
 - While a festival is running (`fest` setting of wettkampf), each game day there is a `chance`% chance (default 40) that the stall is present. Wettkampf lists it through the `pdvstände` hook.
@@ -45,6 +45,6 @@ None.
 
 ## Notes
 - The gem price is shown but never charged; only gold is deducted.
-- The buy step does not re-check that the level is allowed for the player's DKs or that the stall is present; it relies on the nav flow (forced navigation only allows the offered links).
+- The buy step doesn't check again that the level is allowed for the player's DKs or that the stall is present. It trusts the navigation, since forced navigation only allows the links the game offered.
 - `appear` is only re-rolled while a festival runs, so the value from the last festival day stays set between festivals; whether that matters depends on wettkampf checking the festival itself.
 - The prefs array has an entry with an empty key ("viewonly" array placeholder), and `fertitemhaendler_runevent` is an empty stub.

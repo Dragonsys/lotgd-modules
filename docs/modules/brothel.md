@@ -8,7 +8,7 @@
 An adult-themed village shop where players pay gems for time with a staff member, with a random reward afterwards. Content is suggestive (no explicit text); consider your audience before enabling.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the brothel.
 
 ## What it does
 - Village nav (tavern section) in `brothloc`, for players with at least `mindk` dragon kills. Shop name is `shoppe`, owner `owner`.
@@ -48,5 +48,5 @@ None.
 
 ## Notes
 - The flat 500-gold find makes each visit worth far more than 2 gems at low levels.
-- The staff ops do not re-check gems or the daily limit; they rely on the entry page only offering the links when allowed.
+- The staff ops never check gems or the daily limit again; they trust the entry page to offer the links only when allowed.
 - The flavour text is written for a male player with female staff and vice versa; with `allow` on, same-sex choices get the same text.

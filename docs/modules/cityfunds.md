@@ -39,6 +39,6 @@ Module objprefs of type `city`; commentary sections `cityfunds-<cityid>`. Uses `
 
 ## Notes
 - The tax form accepts any value; only 1–100 is applied at new day. Tax is taken on bank plus hand gold every day, which can drain players quickly at high rates.
-- The `tax2` step does not re-check that the player is the leader; it relies on the nav flow from the leader chambers.
+- The `tax2` step does not check again that the player is the leader; it trusts that only the leader chambers link to it.
 - The Hall of Fame orders by the text `value` column, so the ranking is alphabetical rather than numeric (e.g. "900" ranks above "1000").
 - The treasury is only filled; nothing in this module spends it.

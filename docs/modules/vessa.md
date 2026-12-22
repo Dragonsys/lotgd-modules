@@ -8,7 +8,7 @@
 A village gem exchange where players buy gems for gold and sell gems back, with daily limits, a level range and a shared stock of gems.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not planning to convert this gem exchange.
 
 ## What it does
 - Nav **Vessa's Gem Shop** under the market heading in every village.

@@ -8,7 +8,7 @@
 A strongman booth on the Amusement Park's first street where players pay gold to swing a hammer for prizes, plus a small random park event.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this Amusement Park strength booth.
 
 ## What it does
 - Booth nav (name from `name`) on the amusement park's street 1. Each try costs `gold` (1000); up to `maxvisit` (3) tries a day.

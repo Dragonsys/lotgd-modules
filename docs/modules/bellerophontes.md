@@ -8,7 +8,7 @@
 A long German-language forest event: the player tries to reach the tower of the Greek hero Bellerophon and then chooses how to approach it. Rewards (stats, gold, gems, max HP) and frequent deaths. Text is German only.
 
 ## Resurrection compatibility
-**Works on Resurrection v1.1.0, with one part lost.** Its settings-validation hook never fires; the event itself is unaffected. Details: Registers `validatesettings`, which Resurrection no longer fires (`docs/MODULE-AUTHOR-GUIDE.md:599`, typed settings editor replaced it). (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** Its settings-validation hook never fires, though the event itself is unaffected. The module registers `validatesettings`, which Resurrection no longer fires because the typed settings editor replaced it (`docs/MODULE-AUTHOR-GUIDE.md:599`).
 
 ## What it does
 - Forest event, weight 100. Choose to follow the path or turn off.

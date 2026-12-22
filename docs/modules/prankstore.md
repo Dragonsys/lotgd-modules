@@ -5,7 +5,7 @@
 **Source:** prankstore.zip from dragonprime-reborn.ca
 
 ## Summary
-A village shop that sometimes appears and sells one prank per day against another player: a mass mail, a news line, a scrolling village banner, a silly weapon or title for a day, or fake "vital info". Gold sink with social humour; some of the default texts are crude.
+A village shop that sometimes appears and sells one prank per day against another player: a mass mail, a news line, a scrolling village banner, a silly weapon or title for a day, or fake "vital info". It is a gold sink with social humour, and some of the default texts are crude.
 
 ## What it does
 - **Appearance**: in the `storeloc` village only, with `chanceopen`% chance per village load (default 30) and at least `dks` dragon kills.

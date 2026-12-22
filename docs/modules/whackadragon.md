@@ -8,7 +8,7 @@
 A whack-a-mole style game stall on the Amusement Park midway. Players pay to swing at dragons until the game ends, win prize vouchers for the `parkprizes` stall, and compete on a high-score list.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting this Amusement Park game stall.
 
 ## What it does
 - **Midway stall** (amusement park street 1): the stall name (`name`) is shown with its keeper (`owner`). Playing costs `gold` (default 1000) and `gems` (default 0).

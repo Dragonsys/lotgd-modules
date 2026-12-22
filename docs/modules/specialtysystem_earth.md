@@ -8,7 +8,7 @@
 A Doton (earth) ninjutsu add-on for the Specialty Core System, choosable from 3 dragon kills with strength and constitution of at least 12. Mixes area damage and strong defensive walls.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It needs `specialtysystem`, which is not planned, so it has nothing to attach to.
 
 ## What it does
 - Registers "Doton Ninjutsu" (colour `` `q ``, "The great earth!") with minimum 3 dragon kills and stat requirements strength 12, constitution 12.

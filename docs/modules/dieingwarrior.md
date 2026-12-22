@@ -8,7 +8,7 @@
 A small graveyard special: a dying warrior begs for water, and the outcome randomly costs or gains the player some favor with the underworld lord.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A small graveyard event that only gives or takes some favor.
+**Not planned for conversion.** This small graveyard event only gives or takes some favor.
 
 ## What it does
 - Graveyard special event, weight 100. No player choice; the outcome is rolled 1–6:

@@ -9,7 +9,7 @@ Integration with the topwebgames.com voting site: shows the server's weekly vote
 ## Resurrection compatibility
 **Not planned for conversion.** Its vote callback lets anyone grant gems.
 
-**Works on Resurrection v1.1.0, with one part lost.** Vote reward works server-side; the remote TWG banner image in the stats panel is blocked by the CSP. The host can lift that block by turning the page security policy off (the `csp_mode` setting), but the policy is on by default. Details: src/Http/SecurityHeaders.php:19 sends img-src 'self' (and script-src 'self'), so the topwebgames.com banner image cannot load; the vote link, callback and gem reward are porting work (callback needs verification). (Core file paths are in the Resurrection v1.1.0 source.)
+**Works on Resurrection v1.1.0, with one part lost.** The vote reward works on the server side, but the remote TWG banner image in the stats panel is blocked by the CSP. The host can lift that block by turning the page security policy off (the `csp_mode` setting), though the policy is on by default. `src/Http/SecurityHeaders.php:19` sends `img-src 'self'` (and `script-src 'self'`), so the topwebgames.com banner image cannot load. The vote link, the callback and the gem reward still need porting work, and the callback needs verification. The core paths are in the Resurrection v1.1.0 source.
 
 ## What it does
 - Only active when `id` (your Top Web Games ID) is set.

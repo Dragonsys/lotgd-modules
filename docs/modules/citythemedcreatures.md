@@ -8,7 +8,7 @@
 Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. Creature locations are set per creature in the creature editor (or with citythemedcreatures_editor).
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
+**Not planned for conversion.** It only matters with Cities (`cities`), which is not planned because the Villages module replaces it.
 
 ## What it does
 - Every village visit records the player's location in `lastloc`.

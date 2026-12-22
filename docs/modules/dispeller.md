@@ -8,7 +8,7 @@
 A village shop where Retsac the Dispeller removes any active buff from the player (good or bad) for gold or a gem, and gives a rough verdict on how helpful or harmful each buff is.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting Retsac's dispeller shop.
 
 ## What it does
 - "Retsac the Dispeller" appears in the tavern section of the village in the city set by `city`. In other villages there is a 1 in 20 chance per village view of a sign advertising him.
@@ -37,6 +37,6 @@ None.
 - Uses `each()`, removed in PHP 8, so the shop page fails on PHP 8.
 - `buff_calc()` runs `eval()` on buff fields: the rounds field always, and any other field containing `<` or `>` (after replacing `<field>` / `<module|pref>` tokens). A buff whose text field (e.g. a message) contains those characters can cause a parse error. Buff data comes from modules, not directly from players.
 - The `tempstat-` case uses `case (strpos(...))`, which only matches by PHP 7 loose comparison of a string to 0; on PHP 8 temp stats are never assessed.
-- Price, buff key and round count travel in the nav URLs; this relies on nav flow rather than re-checking.
+- Price, buff key and round count travel in the nav URLs, and nothing checks them again.
 - The "you've paid" text ends with a dangling "You " sentence fragment.
 - Empty `download` field; mount buffs are recognised only when their schema is exactly `mounts`.

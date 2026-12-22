@@ -8,7 +8,7 @@
 A short village event that gives members of the Slayer Guild (themed as Akatsuki on Shinobi Legends) free souls. Other players just see a flavour message.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving Akatsuki Souls in the archive rather than converting it.
 
 ## What it does
 - Random village event. Weight is `max(1, dragonkills * 5)`, so it becomes more common the more dragon kills the player has (5 at 1 DK, 100 at 20 DK, and so on with no cap).

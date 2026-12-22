@@ -8,7 +8,7 @@
 A forest event in castle ruins where the player can fight the Keeper of the Keys to win one of seven coloured key items, or explore a side room for small rewards or a curse. Needs the inventory module and key items set up.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.
+**Not planned for conversion.** The key items it fights for need the Inventory system (`inventory`), which is not converted.
 
 ## What it does
 Forest event, weight 20. Choices:

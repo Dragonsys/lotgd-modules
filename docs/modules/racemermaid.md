@@ -8,7 +8,7 @@
 An undersea Mermaid race (a reskin of the core Human race) with its own city, Atlantis, and a Sea Witch stable. It is meant to trade forest fights for +15% experience, but the experience bonus never fires, so as written it only loses 2 forest fights a day.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The race it adds cannot be played here: once a player picks it, the new day stops working. The module puts a non-bundled race into `accounts.race` through `chooserace`/`setrace`, and the check at `lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source (`resurrection_newday_validate()`) throws "Invalid bundled identity" for any race other than Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Race choice:** always offered to both sexes (advertised as "EXP hounds only"). For non-male players, setrace shows the race text and sets the `cities` home city (brand-new characters are moved there); for male players setrace does nothing, though the race is still set.

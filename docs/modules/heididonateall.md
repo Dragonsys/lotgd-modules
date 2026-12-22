@@ -8,7 +8,7 @@
 Adds a "Donate all" option to Heidi's well (core `heidi` module): give away all gold on hand, in the bank, or both, for a longer "Unselfishness" defense buff. It also lets indebted players wipe out a negative bank balance.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this add-on out too.
 
 ## What it does
 - "Donate all" appears at Heidi's place when allowed by the DK settings.

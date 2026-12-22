@@ -8,7 +8,7 @@
 A specialty (code `WS`) themed on the Whitelighters from the TV show Charmed, with four combat skills. Unlocks at 10 dragon kills. Built with Lonny's Module Builder and fairly rough; the buffs are very strong.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code WS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code WS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and I am not planning a conversion. Only `DA`, `MP` and `TS` from the bundled modules are accepted as specialties, which rules out the code `WS`. Players are never offered it (`specialty_onboarding.php:14,98,111`), the fight code refuses its abilities (`specialty_combat.php:21-24`), and anyone who did end up with it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with at least `mindk` dragon kills and no specialty. Only a nav link is shown; the description text is printed without a link.

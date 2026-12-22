@@ -46,6 +46,6 @@ No tables. Hook code in `modules/treeguard/dohook/` (`allprefnavs.php`, `allpref
 ## Notes
 - **Bug:** paying gold toward the fence deducts the amount twice (`$session['user']['gold']-=$gold` appears twice in `payoffgold`), so players lose double the gold credited.
 - **Bug:** every time staff open the allprefs editor for a player, `tguard` is reset to 0 (the code tests a non-existent `fguard` key), cancelling an active guard.
-- The editor (`op=superuser`) does not re-check superuser rights; it relies on the nav link only being shown to staff.
+- The editor (`op=superuser`) does not test superuser rights itself. Its only protection is that the nav link is shown to staff alone.
 - POSTed amounts are not cast to integers, so fractional payments are accepted; negatives are clamped to 0.
 - Expiry happens when the counter reaches 1, so protection lasts one day less than the setting.

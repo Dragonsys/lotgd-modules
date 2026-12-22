@@ -35,4 +35,4 @@ A joke shop in the Shinobi Legends village Konohagakure where a shopkeeper sells
 ## Notes
 - The hook name is tied to a village called Konohagakure; on other servers the shop never appears unless the hook is changed.
 - The once-a-day limit uses the real date, not the game day.
-- The buy step does not re-check gold or the daily limit; it relies on the nav only being offered when allowed.
+- The buy step never looks at gold or the daily limit again; it counts on the link being offered only when buying is allowed.

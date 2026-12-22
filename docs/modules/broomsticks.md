@@ -8,7 +8,7 @@
 A paid ride for the Amusement Park package, plus a random park event where a runaway broomstick flies past the player.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm not converting the broomstick ride.
 
 ## What it does
 - **Ride:** listed on the park's "Rides N Stuff" street (`amusementpark-street2`) under the stall name. The owner (default Angela) charges `gold` gold (default 1000) per ride, up to `rides` rides per day (default 3). A 1–9 roll per ride:

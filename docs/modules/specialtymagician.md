@@ -8,7 +8,7 @@
 A stage-magician specialty (code `MA`) with rabbit-themed skills. Free to choose within a dragon-kill range (18–37 by default). The Lodge link and the uninstall routine were copied from other modules without being changed, so buying it in the Lodge does not work and uninstalling it damages another specialty.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty; core offers and runs only the three bundled specialty modules. Details: (S). Reuses code MP so newday_daily.php:96-97 passes, but specialty_onboarding.php:14 maps MP only to specialtymysticpower, so this module is never chosen nor used in combat (specialty_combat.php:21-24). (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Resurrection offers and runs only the three bundled specialty modules, and this one would be a fourth. Because it reuses the code `MP`, the new-day check lets it through (`newday_daily.php:96-97`). `specialty_onboarding.php:14` still maps `MP` only to `specialtymysticpower`, so nobody ever picks this module, and it is never used in combat (`specialty_combat.php:21-24`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen if the player has between `mindk` and `maxdk`-1 dragon kills, or has bought it.
@@ -57,4 +57,4 @@ No tables.
 - **Uninstall bug:** it resets players with specialty `MP` (core Mystical Powers) instead of `MA`, wiping Mystical Powers players and leaving Magicians with a dead code.
 - The Lodge link sells Arcane Runes; with specialtyarcanerunes also active, the Lodge shows two "Study Arcane Runes" links. Change the label and URL to `specialtymagician` to fix.
 - Fight nav labels use an undefined `$ccode2` (no colour, PHP notice).
-- `lodge` condition lacks parentheses; `op=yes` relies on nav flow rather than re-checking points.
+- The `lodge` condition lacks parentheses, and `op=yes` takes the points check on trust instead of repeating it.

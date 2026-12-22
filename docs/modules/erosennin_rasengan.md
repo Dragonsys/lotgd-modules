@@ -46,5 +46,5 @@ Extends the Ero Sennin (Jiraiya) forest encounter with a three-stage training qu
 - Expects the Shinobi Legends `modules/alignment/func.php` (`is_evil()`); the repo has a different file at that path.
 - The curse-seal check reads `get_module_pref('hasseal')` without a module name, so it reads this module's (non-existent) pref and never blocks anyone.
 - The `tries` pref and `httpget('tries')` are never really used; stage 1 always shows the intro text.
-- `go` does not re-check stage or items; it relies on the nav flow.
+- `go` doesn't check the stage or items again; it trusts the navigation links that lead to it.
 - Henge success prints the henge image and "surprised" line twice.

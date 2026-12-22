@@ -8,7 +8,7 @@
 A megauser tool that gives every regular player the same number of donation points in one go and sends each of them a system mail about it.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this donation-points tool.
 
 ## What it does
 - **Grotto:** megausers see "Donation Points for Everybody" under "Mechanics". The run page also checks the megauser flag itself.

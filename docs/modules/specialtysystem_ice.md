@@ -8,7 +8,7 @@
 An add-on specialty ("Hyouton Ninjutsu", ice) for the Shinobi Legends specialty system, adding ice attack jutsu to the fight menu paid from the daily chakra pool.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It requires `specialtysystem`, which is not planned.
 
 ## What it does
 - Registers as **Hyouton Ninjutsu** (colour `` `l ``, "The cold and merciless technique!"). Selectable with at least 8 dragon kills, intelligence 12, strength 12 and constitution 16.
@@ -44,4 +44,4 @@ Uses the core's `specialtysystem` table; uninstall removes this module's row.
 - Needs the Shinobi Legends `specialtysystem` core; a megauser must click **Refresh Specialty System Add-Ons** in the grotto after installing.
 - The repo also has `specialtysystem_kekkei_genkai_hyouton`, a separate ice bloodline specialty.
 - Registration uses the misspelt key `dragonkill-active` (harmless).
-- The charged cost comes from the fight link; the apply step does not re-check chakra and relies on the nav flow.
+- The charged cost comes from the fight link; the apply step never checks the chakra again, so it trusts what the menu showed.

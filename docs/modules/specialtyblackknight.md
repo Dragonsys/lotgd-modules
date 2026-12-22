@@ -8,7 +8,7 @@
 An evil-knight specialty (code `BK`) restricted to players with low alignment and 25+ dragon kills. Its skills are very strong (one makes the enemy harmless for 10 rounds), and it lowers the player's alignment every day. Part of a set with the White and Grey Knight specialties.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code BK); core accepts only DA/MP/TS from the bundled modules. Details: (S): code BK is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. The core accepts only the bundled Dark Arts, Mystical Powers and Thieving Skills (`DA`, `MP`, `TS`), and this module would add `BK` as a fourth. Nobody is ever offered it (`specialty_onboarding.php:14,98,111`), combat refuses its abilities (`specialty_combat.php:21-24`), and a player who held it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty whose `alignment` module pref is at or below `alignment` (33), with at least `mindk` dragon kills and `cost` unspent points.

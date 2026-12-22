@@ -8,7 +8,7 @@
 German festival stall run by the troll Phral: players buy free-text tattoos on 35 body locations, which then show in their bio. Purely cosmetic apart from the healing penalty. Text is German only.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert the tattoo stall.
 
 ## What it does
 - Appears on the Platz der Voelker during a festival when `appear` is on (see Notes).

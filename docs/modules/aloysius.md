@@ -8,7 +8,7 @@
 A village trader who takes forest fights in exchange for a chance at one extra PvP fight. Once per day.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** Aloysius' Market stays archived; I'm not converting it.
 
 ## What it does
 - **Village nav** "Aloysius' Market" (fight nav section) in `aloc`, for players with at least `mindk` DKs.

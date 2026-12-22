@@ -8,7 +8,7 @@
 A holy-warrior specialty (code `PL`, "Paladin Gifts") whose daily uses depend on good alignment. Free within a dragon-kill range (55–74 by default); outside it, it can be bought in the Hunter's Lodge for a limited number of dragon kills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code PL); core accepts only DA/MP/TS from the bundled modules. Details: (S): code PL is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Resurrection recognises only three specialties from the bundled modules, `DA`, `MP` and `TS`, so a new one with the code `PL` has nowhere to go. It is never offered (`specialty_onboarding.php:14,98,111`), its abilities are refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the check at new day (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered at new day if the player has `mindk` to `maxdk`-1 dragon kills, or has bought it. Choosing it adds `gain` alignment.
@@ -55,6 +55,6 @@ No tables. Uninstall clears `specialty` for accounts with `PL`.
 ## Notes
 - **Bug (free points):** `set-specialty` does `donationspent -= cost`, i.e. it refunds `cost` donation points every time the specialty is chosen at new day. A player in the free DK range can pick Paladin repeatedly and gain 100 points each time (and `donationspent` can go negative).
 - Each new-day choice also adds `gain` alignment again.
-- The `lodge` condition lacks parentheses, so players at or above `maxdk` see the link even after buying; the run page still refuses via the `bought` check. `op=yes` relies on the nav flow rather than re-checking points.
+- The `lodge` condition lacks parentheses, so players at or above `maxdk` see the link even after buying; the run page still refuses via the `bought` check. `op=yes` counts on the first check having passed and does not check points again.
 - On new day only Paladins have `uses` recalculated; other players' leftover Paladin uses are not reset (harmless).
 - Calls `tlschema("fightnav")` on every hook without restoring it.

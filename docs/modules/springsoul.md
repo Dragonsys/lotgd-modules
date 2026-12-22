@@ -39,5 +39,5 @@ Reads `accounts`, updates `accounts.deathpower`, sends system mail.
 - The WHERE clause is `name OR login LIKE ... AND ...`, so operator precedence makes the `name` term separate from the dead/locked/self filters; the results may include unintended accounts (in practice `name` usually evaluates false in MySQL).
 - Only `login` is matched, not the display name. The table header row is repeated for every result.
 - Players below `dkreq` see the "already paid" message instead of nothing.
-- The `done` step does not re-check gems; it relies on the nav flow.
+- The `done` step does not check gems again and counts on the menu having done so.
 - The module calls `require_once("common.php")` at the top, which is unusual for a module file.

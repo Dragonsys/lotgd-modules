@@ -8,7 +8,7 @@
 Seven small forest events about dwarves (or whoever `nameset` names), shown in a fixed rotation. Most give a little gold; one takes half the player's gold. Some outcomes depend on alignment.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Seven small forest events about dwarves in a fixed rotation, with little gameplay.
+**Not planned for conversion.** It has seven small forest events about dwarves in a fixed rotation, with little gameplay.
 
 ## What it does
 Forest event, chance 50. Each time it fires the player sees the next event in the cycle (stored in the `event` pref, 1→7 then back to 1):

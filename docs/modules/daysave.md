@@ -8,7 +8,7 @@
 Lets players bank the game days they miss while offline (up to a cap) and use them later for extra new days.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Banks missed game days to spend later as extra new days; core allows one new day per game day. Details: Its "New Day" link sends a player who already had today's new day to newday.php; resurrection_newday_eligible() (lib/newday_daily.php:126-131) is false once lastnewday is today, so the page only says "Your normal New Day is already complete" (lib/newday_daily.php:199). Saved days can never be spent. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. It banks missed game days to spend later as extra new days, but the core allows only one new day per game day. Its "New Day" link sends a player who already had today's new day to `newday.php`. There, `resurrection_newday_eligible()` (`lib/newday_daily.php:126-131` in the Resurrection v1.1.0 source) is false once `lastnewday` is today, so the page only says "Your normal New Day is already complete" (`lib/newday_daily.php:199`). Saved days can never be spent.
 
 ## What it does
 - At each new day the module compares the current game time with the day after the player's last logout/new day. Every full game day missed is added to the player's pool, up to `maxpool` (default 6). Brand-new players start with 0.

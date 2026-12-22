@@ -8,7 +8,7 @@
 Shows a line in the gardens listing which logged-in players are currently there ("Looking around the Gardens you see...").
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I don't plan to convert the roster line.
 
 ## What it does
 - Entering the gardens marks the player as in the gardens; visiting the village clears the mark.

@@ -8,7 +8,7 @@
 A one-time migration tool for upgrading the Lost Ruins module from a pre-5.0 version (separate prefs) to 5.x (a single serialized `allprefs` pref). Only needed on servers that ran an old Lost Ruins; uninstall it afterwards.
 
 ## Resurrection compatibility
-**Not planned for conversion.** A one-time migration tool for old installs; a fresh game has nothing to migrate.
+**Not planned for conversion.** This is a one-time upgrade tool for old Lost Ruins installs, which a fresh game doesn't have.
 
 ## What it does
 - **On install:** for every account it reads the old `lostruins` prefs `firstruin`, `usedexpts` and `sexcount` and stores them as a serialized array in its own `allprefs` pref, and copies most `lostruins` settings into its own settings. It then prints instructions to uninstall the old module, install the new one, and run the conversion.

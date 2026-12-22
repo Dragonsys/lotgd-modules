@@ -8,7 +8,7 @@
 A spirit in the village (and the Shades) who occasionally grants a stored "saved day" that a player can later spend on an immediate new day.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Banks "saved days" spent on an extra immediate new day; core allows one new day per game day. Details: Use Services sends the player to plain newday.php (temporal.php:138); lib/newday_daily.php:126-131 resurrection_newday_eligible() returns false when lastnewday is today, and :171 throws "Daily state changed." Banked/extra new days are the module's whole purpose (its Shades use as free resurrection also bypasses the 100-favor Ramius path, src/Game/RamiusState.php:57, lib/ramius_resurrection.php:105-110). (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, and not planned for conversion for that reason. The module stores "saved days" that a player spends on an extra new day right away, but the core allows only one new day per game day. "Use Services" sends the player to plain `newday.php` (`temporal.php:138`), and the core refuses it: `resurrection_newday_eligible()` in `lib/newday_daily.php` (lines 126-131) returns false once `lastnewday` is today, and line 171 throws "Daily state changed." Banked new days are the whole point of the module. Using a saved day in the Shades as a free resurrection would also get around the 100-favor Ramius path (`src/Game/RamiusState.php:57`, `lib/ramius_resurrection.php:105-110`). Those core paths are in the Resurrection v1.1.0 source.
 
 ## What it does
 - "The Temporal Mistress" in the market section of every village (or only `temploc` if `allvill` is off), and in the Shades.

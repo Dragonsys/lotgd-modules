@@ -8,7 +8,7 @@
 German-language add-on for the Stadttor (city gate) pack: an execution ground outside the gate with a chat area and two random-outcome searches, one of which can kill the player.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It is an add-on for the Stadttor pack, which is not planned either.
+**Not planned for conversion.** It is an add-on for the Stadttor pack, which is not planned either.
 
 ## What it does
 - The city gate gets a "Zum Richtplatz" (to the execution ground) link and a line in its description.

@@ -43,5 +43,5 @@ None.
 
 ## Notes
 - Results 5–6 are missing a `break`, so the junk find also runs the "lose a turn" text and turn loss; turn loss therefore happens 30% of the time.
-- The dig step does not re-check gold or tries; it relies on the nav only being offered when allowed.
+- The dig step never checks gold or tries itself; the nav only offers it when it is allowed.
 - Default location Iwagakure is a Shinobi Legends village; set it to one of your cities.

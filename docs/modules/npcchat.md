@@ -8,7 +8,7 @@
 Adds chat commands that let players speak or emote as their squire (Dycedarg's Academy), their pet (Pet Shop), or any named NPC. Generic NPC speech is off by default.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving these chat commands unconverted.
 
 ## What it does
 Commands typed into any commentary box:

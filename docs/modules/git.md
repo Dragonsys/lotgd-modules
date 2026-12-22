@@ -32,4 +32,4 @@ Writes to the `gamelog` table via `gamelog()`. Runs `git` through `shell_exec()`
 ## Notes
 - The commit links point to the original author's repositories; change them for your own.
 - `gamelog()` is called without `require_once('lib/gamelog.php')`; it works only if the core or another module has already loaded that file.
-- `git pull` output is discarded, so failures are silent. The pull is protected by the SU_MANAGE_MODULES check and nav flow.
+- `git pull` output is discarded, so failures are silent. The pull is protected by the SU_MANAGE_MODULES check and by the navigation links.

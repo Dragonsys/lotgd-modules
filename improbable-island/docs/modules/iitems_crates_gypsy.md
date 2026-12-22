@@ -29,4 +29,4 @@ None. Reads the `crates` setting of `iitemcrates`.
 ## Notes
 - The `gypsy` hook exists in stock `gypsy.php`, so this would work on a stock server running `iitemcrates` (which itself needs II's worldmapen).
 - If the `crates` setting is empty or not an array, `foreach` throws warnings.
-- The run page does not re-check that crates exist; it relies on the gypsy nav.
+- Once the player pays, the page does not confirm that any crates still exist; it assumes the gypsy only made the offer because some do.

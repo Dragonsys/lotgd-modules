@@ -8,7 +8,7 @@
 A referral and points shop linked from the village and the Hunter's Lodge: shows the player's referral link and referral rankings, a donation address, and lets players spend donation/referral points on charm, gold, gems and custom weapon/armor names. It has a serious points exploit and other problems; not recommended without fixes.
 
 ## Resurrection compatibility
-**Not started.** Would need a complete rewrite: it has a negative-number points exploit, and the core has its own referral page.
+**Not started.** It would need a complete rewrite, because it has a negative-number points exploit and the core has its own referral page.
 
 ## What it does
 - "Wolf Den" link in every village (Blades Boulevard section) and in the Hunter's Lodge.

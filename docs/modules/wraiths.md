@@ -8,7 +8,7 @@
 A risqué-humour village shop, "Wraiths House of Spanking": players pay gold once per day to spank (male characters) or be spanked by (female characters) one of five NPCs, for a small random bonus of forest fights, hitpoints or charm. Consider whether the theme suits your server.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert this village shop.
 
 ## What it does
 - "Wrongful Wraiths" link in the market section of the village set by `wraithloc`.
@@ -45,5 +45,5 @@ None.
 
 ## Notes
 - `totaldk` is set to today's count instead of being incremented, so it never shows a lifetime total.
-- The "pay" step does not re-check gold or the daily limit; it relies on the link only being offered when allowed.
+- The "pay" step skips its own check of gold and the daily limit; it counts on the link being offered only when payment is allowed.
 - Declares a global function named `spank()` without a module prefix, which could collide with another module.

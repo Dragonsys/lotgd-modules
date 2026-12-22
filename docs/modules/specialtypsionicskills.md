@@ -8,7 +8,7 @@
 A mind-power specialty (code `PS`) with four combat skills, optionally gated by dragon kills and donation points. Its code clashes with Profit Skills.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code PS); core accepts only DA/MP/TS from the bundled modules. Details: (S): code PS is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**; a conversion is not planned. This is a new specialty with the code `PS`, but the core knows only `DA`, `MP` and `TS` from the bundled modules. The game never offers it (`specialty_onboarding.php:14,98,111`) and refuses its abilities in combat (`specialty_combat.php:21-24`), and a player who held it would fail the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered at new day if the player has at least `mindk` dragon kills and at least `cost` unspent donation points. Choosing it adds `cost` to the player's spent donation points.

@@ -8,7 +8,7 @@
 Orochimaru's Curse Seal for evil characters: a risky procedure at the Vampire Lord grants a seal with two levels of combat power-ups. Level 1 doubles specialty uses; Level 2 doubles attack and defence but permanently erodes max HP. Level 2 is earned by sparring with the Sound Five in a forest event.
 
 ## Resurrection compatibility
-**Not planned for conversion.** Naruto or Bleach content for a system that is not converted or not planned.
+**Not planned for conversion.** This Naruto or Bleach content belongs to a system that is not converted or not planned.
 
 ## What it does
 - **Getting the seal** (inside the Vampire Lord event): players with at least `dk` dragon kills, no seal and (if the alignment module is active) evil alignment see "Offer N hitpoints for more power".

@@ -8,7 +8,7 @@
 Part of the Amusement Park package: the stall where players trade vouchers won at the park's games for toy prizes, kept or mailed to a friend, plus a "prizes won" ranking. It also owns the `entered` pref that the whole park uses to know whether a player has a ticket today, and a forest event that gives a free ticket.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I have no plans to convert the Prize Stall.
 
 ## What it does
 - **Midway nav** "Prize Stall": lists prizes and their voucher cost. Default prizes: Stuffed Penguin Small (1), Stuffed Penguin Large (5), Teddy Bear Small (1), Teddy Bear Large (5), Giant Panda (10).
@@ -48,7 +48,7 @@ An undeclared `item` pref holds the prize being chosen.
 Creates table `parkprizes` (prizeid, name, voucher) with five default prizes; dropped on uninstall.
 
 ## Notes
-- **Security:** the send step takes the voucher cost from a hidden POST field (`voucher`) and the recipient account id from another (`recip`), and does not re-check the player's vouchers. A player can post `voucher=0` (free prizes) or a negative number (gain vouchers), and can mail any account. The prize name is also taken from POST, so arbitrary text can be mailed as a "prize".
+- **Security:** the send step takes the voucher cost from a hidden POST field (`voucher`) and the recipient account id from another (`recip`), and never checks the player's vouchers afterwards. A player can post `voucher=0` (free prizes) or a negative number (gain vouchers), and can mail any account. The prize name is also taken from POST, so arbitrary text can be mailed as a "prize".
 - `each()` in the install code is removed in PHP 8 (install fails).
 - On the send confirmation page `$gift` is undefined (the assignment was glued into a comment), so the prize name is blank; `$prize` in the card check is also undefined.
 - The prize list page nests a second query loop inside the first, so the table is only printed once by accident.

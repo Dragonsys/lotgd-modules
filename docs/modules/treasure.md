@@ -5,7 +5,7 @@
 **Source:** lotgd-archivist/1.x_modules (shinobi_legends)
 
 ## Summary
-Forest event: the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it.
+A forest event in which the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it.
 
 ## Resurrection compatibility
 **Not planned for conversion.** Only matters with the Inventory system (`inventory`), which is not converted.

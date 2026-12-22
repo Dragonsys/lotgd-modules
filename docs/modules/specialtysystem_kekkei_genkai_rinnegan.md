@@ -8,7 +8,7 @@
 The Rinnegan bloodline (Pain's Six Paths) for the Shinobi Legends specialty system. Hidden and not selectable; players who earned it through `circulum_rinnegan` can summon path bodies as companions in combat and use each path's techniques.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** It depends on `circulum_rinnegan`, and the Circulum Vitae rebirth system and its add-ons are left unconverted.
 
 ## What it does
 - Registered as "Kekkei Genkai Rinnegan" with DK minimum -1 and `noaddskillpoints` (uses total chakra).

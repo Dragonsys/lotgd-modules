@@ -28,5 +28,5 @@ None.
 None.
 
 ## Notes
-- Gold is deducted without re-checking the balance; it relies on the bar menu (forced navigation) only offering affordable drinks.
+- The balance is not checked again before gold is deducted; the bar menu (with forced navigation) only offers affordable drinks.
 - Stock-compatible apart from needing `pub_squathole`.

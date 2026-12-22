@@ -8,7 +8,7 @@
 A rock-paper-scissors game against Casper the ghost in the Winter Castle cellar. Purely for fun: no stakes, but wins and draws are announced in the news.
 
 ## Resurrection compatibility
-**Not planned for conversion.** This is a holiday or seasonal module, and I decided not to offer these on Resurrection Enhanced.
+**Not planned for conversion.** It is part of the seasonal Winter Castle, and I'm not offering seasonal modules on Resurrection Enhanced.
 
 ## What it does
 - Reached from `wintercastle` (cellar, "The Left Room", "Speak To Casper", `op=playgame`).

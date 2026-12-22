@@ -8,7 +8,7 @@
 A water-wielding swamp race bought with donation points in the Hunter's Lodge. Searinoans get an attack bonus and a water-jet "minion" that hits enemies every round, and they defend with the same jet in PvP.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. `racesearinoa` is a new playable race, and Resurrection refuses to start a new day for anyone who has chosen it. The module sets `accounts.race` via `chooserace`/`setrace` to a race outside the bundled set, and `resurrection_newday_validate()` throws "Invalid bundled identity" at `lib/newday_daily.php:96-97` (Resurrection v1.1.0 source) unless the race is Human, Elf, Dwarf or Troll.
 
 ## What it does
 - **Hunter's Lodge:** players with at least `cost` (default 500) unspent donation points who have not yet bought it see "Acquire Searinoan Blood". Confirming spends the points, sets `bought`, and immediately changes the player's race to Searinoa (the change is described as completing on the next new day).

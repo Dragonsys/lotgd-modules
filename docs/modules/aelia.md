@@ -34,5 +34,5 @@ A village shop that sells donation (lodge) points for gems, with a cap on points
 None.
 
 ## Notes
-- The cap is enforced only by which buttons are shown; `op=pay` does not re-check it. Forced navigation keeps this safe.
+- The cap is enforced only by which buttons are shown; `op=pay` never checks it again. Forced navigation keeps this safe.
 - This turns in-game gems into donation points, which affects the lodge economy.

@@ -22,7 +22,7 @@ Twenty unique magic stones found at a forest/travel spring, each owned by one pl
   - Love +1 charm; Friendship +1 turn; King's +500 gold; Queen's +300–1000 gold; Imperator's +800–2000; Gold +1000–3200.
   - MightyE / Excalibur: ×1.5 attack buff (200 / 500 rounds); Pegasus ×1.5 defense (200); Aris ×1.3 attack and defense (300); Power ×1.5 both (200); Cedrik ×1.5 attack (150) and random drunkenness.
   - Luke: +1 specialty use; Ramius: +200 favor; Honour +3 turns; Purity +2; Light +1; Diamond +1 gem.
-  - Poker: 50/50 good or bad day with various turn, gem, charm and gold gains or losses.
+  - Poker: 50/50 good or bad day with turn, gem, charm and gold gains or losses.
 - **Dragon kill**: the stone is lost unless `dklose` is on (default off).
 - **Character stats**: shows the stone under Equipment Info (player can hide it with `user_stone`).
 - **Hall of Fame**: "Stone Owners" page lists every stone and its holder. Developers (`SU_DEVELOPER`) also get a dropdown there to set their stone for testing.

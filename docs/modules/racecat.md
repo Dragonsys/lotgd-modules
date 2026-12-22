@@ -7,7 +7,7 @@
 A cat-people player race that lives in the human city. Felynes get extra defence and are meant to find more gems, but find less gold and take slightly more damage.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Picking this race would lock a player out of the new day. `chooserace`/`setrace` store a race that is not one of the four bundled ones in `accounts.race`, and `resurrection_newday_validate()` (`lib/newday_daily.php:96-97` in the Resurrection v1.1.0 source) throws "Invalid bundled identity" for every race but Human, Elf, Dwarf and Troll.
 
 ## What it does
 - Offered on the race choice screen to players with at least `mindk` dragon kills (default 0). Home city is the `racehuman` village (or the main village without it); with `cities` active, new characters start there and are recorded as that city's newest player.

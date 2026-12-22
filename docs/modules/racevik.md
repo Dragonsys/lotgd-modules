@@ -8,7 +8,7 @@
 A Viking race that is free inside a dragon-kill window (default 28–47 DKs) and can otherwise be bought in the Hunter's Lodge for a limited number of dragon kills. Vikings get extra defence and gems but find less gold and take more damage.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new playable race; a player who picks it cannot get a new day. Details: Sets accounts.race to a non-bundled race via chooserace/setrace; lib/newday_daily.php:96-97 resurrection_newday_validate() throws "Invalid bundled identity" for any race other than Human/Elf/Dwarf/Troll. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. New day would fail for anyone who picked this race. `racevik` adds the race by setting `accounts.race` through `chooserace`/`setrace`, but Resurrection only accepts Human, Elf, Dwarf and Troll: `resurrection_newday_validate()` throws "Invalid bundled identity" for the rest (`lib/newday_daily.php:96-97`, Resurrection v1.1.0 source).
 
 ## What it does
 - **Race choice:** shown if the player's DKs are between `mindk` (default 28) and `maxdk`−1 (default 47), or if they bought it. Home city is the `racehuman` village.

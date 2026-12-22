@@ -8,7 +8,7 @@
 A Hall of Fame page ranking players of the Drunken Master specialty by their class level, shown as rank titles. A standalone variant of `classhof` hard-wired to `specialtydrunkenmaster`.
 
 ## Resurrection compatibility
-**Not planned for conversion.** `classhof` hard-wired to the drunken master specialty; `classhof` already covers it.
+**Not planned for conversion.** It is `classhof` hard-wired to the drunken master specialty, and `classhof` already covers it.
 
 ## What it does
 - Hall of Fame: "Drunkeness" nav under "Warrior Rankings".

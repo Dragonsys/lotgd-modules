@@ -37,4 +37,4 @@ None.
 
 ## Notes
 - The exploding can can take HP to 0 or below without killing the player.
-- The buy step does not recheck gold; it relies on the nav only being shown when affordable.
+- The buy step never looks at the player's gold again; the nav is shown only when the soda is affordable.

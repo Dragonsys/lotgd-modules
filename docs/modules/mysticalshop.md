@@ -86,7 +86,7 @@ Hooks it provides: `mysticalshop`, `mysticalshop-buy`, `mysticalshop-sell`, `mys
 ## Notes
 - **SQL injection**: the gift recipient search (`gift_what/search-done.php`) puts the POSTed `whom` field straight into `LIKE '%...%'`.
 - Editor save: on PHP 7+ (`mysql_real_escape_string` missing) the fallback branch escapes `$postname` etc. but the query uses `$name`, `$describe`, `$bigdesc`, which are then undefined, so items are saved with empty name and descriptions.
-- The editor (`op=editor`) does not re-check superuser rights; it relies on nav flow.
+- The editor (`op=editor`) does not check superuser rights again; it trusts the nav that leads to it.
 - Purchase and gift pages do not re-check price, stock or ownership; they rely on the preview/search page having checked them.
 - Gift purchases do not reduce rare stock until pickup, so a sold-out rare item can still be over-issued via pending gifts.
 - Item stat columns are `varchar(11)`; `align`, `odor` and `hunger` columns exist but are unused here.

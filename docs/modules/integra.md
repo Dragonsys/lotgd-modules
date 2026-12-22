@@ -8,7 +8,7 @@
 A village shop where players pay gems to rename their current weapon or armour. The name does not carry over when the item is replaced (by design).
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I chose not to bring the renaming shop over.
 
 ## What it does
 - **Village nav** "Integra's Tailoring" (market section) in `integraloc` for players with at least `mindk` dragon kills.
@@ -37,5 +37,5 @@ None.
 
 ## Notes
 - The fox gold theft and scratch have no floor, so gold can go negative and HP can drop to 0 or below without the player dying.
-- The rename step does not re-check gems; it relies on the nav only being offered with enough gems. The rename is not length-limited by the module (the database column truncates it).
+- The rename step does not check gems itself; the nav is only offered with enough gems. The rename is not length-limited by the module (the database column truncates it).
 - The confirmation texts mention the wrong item (weapon text says armour and vice versa).

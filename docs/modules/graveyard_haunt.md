@@ -37,4 +37,4 @@ None. Reads `accounts`.
 - On success it sets `hauntedby` on the **haunter**, not the target (no user id passed), so the wrong player loses turns.
 - The "already haunted" check reads `$row['hauntedby']`, a column that is not selected; the correct value is fetched into `$already_haunted` but never used.
 - The favour cost is subtracted using `get_module_pref('hauntcost')` (a pref that does not exist, so 0); any real cost must come from the overlord hook.
-- The stage 3 `name` value goes into SQL unescaped; it comes from links the module built, so it relies on the nav flow.
+- The stage 3 `name` value goes into SQL unescaped; it comes from links the module built itself, so it relies on players using those links.

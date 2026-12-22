@@ -5,7 +5,7 @@
 **Source:** lotgd-archivist/Improbable-Island
 
 ## Summary
-Shows graphical health bars for the player, companions and enemies during combat, with the hitpoint number drawn as "nixie tube" digit images.
+Shows graphical health bars for the player, companions and enemies during combat, with the hitpoint number shown as "nixie tube" digit images.
 
 ## What it does
 - During battle, adds an empty `combatbars` placeholder.

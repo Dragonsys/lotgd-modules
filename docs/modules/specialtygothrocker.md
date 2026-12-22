@@ -8,7 +8,7 @@
 A rock-music specialty (code `GR`) built from the Lunarian Powers template. Its buff values are extreme (e.g. x51 attack, x55 defence and +level+500 HP per round for 5 points), so it will trivialise combat if enabled unchanged.
 
 ## Resurrection compatibility
-**Incompatible with Resurrection v1.1.0**, so it is not planned for conversion. Adds a new specialty (code GR); core accepts only DA/MP/TS from the bundled modules. Details: (S): code GR is never offered (specialty_onboarding.php:14,98,111), its abilities are refused (specialty_combat.php:21-24), and a player holding it fails newday_daily.php:96-97. (File paths are in the Resurrection v1.1.0 source.)
+**Incompatible with Resurrection v1.1.0**, so I am leaving it unconverted. The bundled `DA`, `MP` and `TS` are the only specialties the core accepts, so `GR` never gets offered (`specialty_onboarding.php:14,98,111`). Its abilities would be refused in combat (`specialty_combat.php:21-24`), and a player holding it fails the new-day check (`newday_daily.php:96-97`).
 
 ## What it does
 - **Choosing:** offered on the new-day specialty screen to players with no specialty and at least `mindk` dragon kills. Only a nav link is shown (the description is printed without a link). Choosing it adds `cost` to `donationspent` (no points check).

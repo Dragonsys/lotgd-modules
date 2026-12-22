@@ -33,4 +33,4 @@ Reads and writes `accounts.bufflist`. Keeps the list being edited in `$session['
 - POST values are serialized straight into an UPDATE query without escaping; a value containing a single quote breaks the query (SQL injection by staff).
 - Editing an online player's buffs is unreliable: their session writes its own buff list back on their next page load.
 - Uses `each()`, removed in PHP 8.
-- The run function does not re-check the staff flag; it relies on the links only being offered to staff.
+- The run function does not check the staff flag itself; the links are only offered to staff.

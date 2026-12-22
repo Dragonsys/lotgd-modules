@@ -8,7 +8,7 @@
 An experimental AngularJS replacement for the commentary box: it loads the current section plus a global OOC section through an API endpoint and posts, edits and deletes comments without page reloads. Written for Legend of the Blue Dragon and unfinished; it will not run on stock 1.1.x.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I'm leaving this experimental chat box out of Resurrection Enhanced.
 
 ## What it does
 - Where a commentary area appears (except `moderate.php`), it outputs an Angular `commentary` controller block with the comment list, a textarea, Submit and Refresh buttons, and hides the core commentary output. Superusers with SU_EDIT_USERS get an [X] delete link per comment.

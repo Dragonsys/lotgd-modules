@@ -8,7 +8,7 @@
 A small add-on that moves the marriage FAQ out of Oliver Brendel's "overhauled" marriage module into its own module, linked from the petition FAQ page. It has a serious file-inclusion hole (see Notes) and should not be enabled as shipped.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one. It only plugs into a marriage module, and the marriage modules are not planned either.
+**Not planned for conversion.** I'm not converting this FAQ add-on. It only plugs into a marriage module, and none of the marriage modules are planned.
 
 ## What it does
 - Adds "Frequently Asked Questions on Marriage" to the FAQ table of contents (petition.php?op=faq).

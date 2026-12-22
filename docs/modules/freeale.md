@@ -42,5 +42,5 @@ Inserts a row into the `drinks` table (drinks module); inserts directly into `co
 - Uninstall builds `...drinks` + `"WHERE drinkid = ..."` without a space, so the DELETE fails and the Free Ale drink is left behind.
 - The install INSERT gives values for every column positionally; if the drinks table has a different column set, it fails and the module stores no drink id.
 - Charm is given only when more than (not at least) `minalecharm` ales are bought.
-- The `freeale` op does not re-check that ales are available or that the player has not had one today; it relies on the nav only being offered when allowed.
+- The `freeale` op doesn't check again that ales are available or that the player hasn't had one today. It counts on the link only being offered when it is allowed.
 - The buyer's name is passed to `addnews()` as the format string, so a name containing `%` breaks the news line.

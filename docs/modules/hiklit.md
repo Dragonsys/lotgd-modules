@@ -54,5 +54,5 @@ A village shop where players read comics for small daily boosts (forest fights, 
 None.
 
 ## Notes
-- The reading pages do not re-check the daily limit or whether an item was already read; they rely on nav flow.
+- The reading pages don't check the daily limit or whether an item was already read, and trust the links that lead to them.
 - The third book's default description contains a broken non-UTF-8 character.

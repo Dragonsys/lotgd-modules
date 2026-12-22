@@ -8,7 +8,7 @@
 Adds a "Grab checked as PDF" button to the mailbox (and the mail archive) that downloads the checked messages as a PDF file.
 
 ## Resurrection compatibility
-**Not planned for conversion.** I decided not to convert this one.
+**Not planned for conversion.** I decided not to convert the PDF download button.
 
 ## What it does
 - Inbox and mail archive forms get a "Grab checked as PDF" button.
