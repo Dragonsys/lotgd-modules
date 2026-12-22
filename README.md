@@ -1,6 +1,6 @@
 # lotgd-modules
 
-A collection of 1,793 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades, converted copies and new modules for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
+A collection of 1,794 modules for Legend of the Green Dragon (LotGD) 1.x, DragonPrime Edition, with a documentation page for every module, port-effort grades, converted copies and new modules for [Legend of the Green Dragon Resurrection Enhanced](https://github.com/Dragonsys/lotgd-resurrection-enhanced).
 
 The converted copies are made and tested for Resurrection Enhanced only. They are not updates for newer versions of LotGD, such as 1.1.2 DragonPrime Edition or later, NB-Core's +nb edition or other modernised LotGD cores, and they do not run on them: see [converted/README.md](converted/README.md#which-game-the-conversions-are-for).
 

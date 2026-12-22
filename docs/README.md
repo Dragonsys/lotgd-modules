@@ -6,13 +6,13 @@
 - ✅ **Converted** (294)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (435)
+- ➖ **Not Started** (436)
 - 📋 **Planned** (0)
 - ❌ **Not Planned** (1040)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1793 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1794 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -22,6 +22,7 @@ A further 236 modules came from the [lotgd-archivist/1.x_modules](https://github
 Another 79 came from other [lotgd-archivist](https://github.com/lotgd-archivist) repositories (lotgd_1.x, lotbd-modules, lotgd_avanae, smok, dragonprime_lotgd.de, logd_modules and a few single-module repos); their pages name the repo. The lotbd-modules ones were written for Legend of the Blue Dragon and the lotgd_avanae ones for Avanae, so several need that game's newer core.
 Another 21 came from [NB-Core/modules](https://github.com/NB-Core/modules), the module collection for Oliver Brendel's "+nb" core edition (some of them expect that core), and from the old DragonPrime download archives kept in that repo.
 Another 3, the quest pack by XChrisX (Christian Rutsch), came from the Wayback Machine's copy of the old lotgd.de download `questpack.zip`; their pages say so, and the pack's readme and German copies are in `classic-lotgd/questbasics/`.
+Another 1, the Poseidon Pool hub (`pool`) from Kevin Hatfield's `poseidon98.zip`, came from the Wayback Machine too. It has the same file name as the unrelated Pool of Water, so it sits in `classic-lotgd/poseidonpool/pool.php`.
 The 180 Improbable Island modules from the same archive are kept apart in [improbable-island/](../improbable-island/README.md), with their own pages, because they need Improbable Island's own core.
 
 See [SECURITY.md](SECURITY.md) for the most serious security and data-damage problems found, and which modules must not be deployed as they are.
@@ -1796,6 +1797,7 @@ Some modules with other grades are also marked ❌ Not Planned: unfinished stubs
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
+| ❌ | 🔴 | ➖ | [Poseidon Pool](modules/poseidonpool.md) (`poseidonpool`) | The hub of the Poseidon Pool pack: a foggy pool area in one chosen city with a commentary board, and the doorway to the Bait Shop and the Fishing Hole for players with 2 or more dragon kills. The file is `classic-lotgd/poseidonpool/pool.php` and it installs as `pool`, so it cannot sit beside Pool of Water. |
 | ❌ | 🔴 | ➖ | [Bait Shop](modules/bait.md) (`bait`) | Kerra's Baitshop at the Poseidon Pool: players buy worms and minnows for fishing, and it grants daily fishing turns to players with dragon kills. |
 | ❌ | 🔴 | ➖ | [Fishing Module](modules/fish.md) (`fish`) | The Fishing Hole at Poseidon Pool: players spend bait (worms or minnows) and fishing turns, both owned by the Bait Shop module, for random results ranging from gold and gems to permanent stat boosts, loss of all gold and gems, or death. |
 
