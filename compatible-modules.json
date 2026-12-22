@@ -4136,26 +4136,6 @@
         }
       }
     ],
-    "racedrachen": [
-      {
-        "version": "2.0.1",
-        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/racedrachen.php": "1f31b98e11b46de498c92c05fc12e48c49f05083004a395a87928ebb368e158a"
-        }
-      }
-    ],
-    "racedunkelelf": [
-      {
-        "version": "2.0.1",
-        "commit": "abf14d7256c7022bb347ba9485e025c58c4d1555",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/racedunkelelf.php": "134191624354346fdcd798681840362900aecd4f22f158f6808fdc585d68186c"
-        }
-      }
-    ],
     "ramcry": [
       {
         "version": "2.1.0",
