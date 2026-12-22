@@ -1110,6 +1110,15 @@
     ],
     "dragonhunt": [
       {
+        "version": "1.0.1",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/dragonhunt.php": "5423f4d41fec69c4cbfa02eb3e015f585db00f8902dea3db89d21b8297b8be4c",
+          "modules/lib/dragonhunt.php": "cad5474e8d0298c20245a937a44f03fc59ac2d07fbbae98911dcfaf80b4a4bd0"
+        }
+      },
+      {
         "version": "1.0.0",
         "commit": "8b5d64825a17f8db7945e4014cbb68677ba94a5e",
         "min_game": "1.8.0-dev",
@@ -1772,6 +1781,15 @@
       }
     ],
     "fountain": [
+      {
+        "version": "1.0.2",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/fountain.php": "bd7c4b776d15a83d2453b6156ed67b56ecee93b02cfb981a1dd126bbcfaa277b",
+          "modules/lib/fountain.php": "ee876398ef9b538fda9c06af3ac32b2463704e80959c33ea3bccde8fa6b82c10"
+        }
+      },
       {
         "version": "1.0.1",
         "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
@@ -2553,6 +2571,14 @@
     ],
     "lostbean": [
       {
+        "version": "1.0.1",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lostbean.php": "6cb7e490b0d53e71d70d297436a8a3246933d44920ec1e73ea2a2b57c867c839"
+        }
+      },
+      {
         "version": "1.0.0",
         "commit": "113550cc31fc28b97f9873183909edd8edc7d305",
         "min_game": "1.8.0-dev",
@@ -2652,6 +2678,15 @@
       }
     ],
     "mapmaker": [
+      {
+        "version": "1.0.1",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/mapmaker.php": "263509671b0315e671068daac8191cebcfdac38b2f3eab0e16b6354650586c03",
+          "modules/mapmaker.php": "93fb3859e908f3d3dc620eab4da5ac281b25ceffdefc94c08f02962fd4b8c5e1"
+        }
+      },
       {
         "version": "1.0.0",
         "commit": "d57efd797289430daf6c4f3ae963359aadd78b14",
@@ -2906,6 +2941,15 @@
       }
     ],
     "mountswap": [
+      {
+        "version": "1.0.1",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/mountswap.php": "d295f720e296b8fc583d5d3eab83a318b58923dc48e0aa95c90a6243157edb96",
+          "modules/mountswap.php": "a2d47f1817e67c3a04fd19e737e1bebc37ce3f4d37c58c51d27937a8509f9c85"
+        }
+      },
       {
         "version": "1.0.0",
         "commit": "8b5d64825a17f8db7945e4014cbb68677ba94a5e",
@@ -3414,6 +3458,15 @@
     ],
     "questhall": [
       {
+        "version": "1.2.1",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/questhall.php": "a6b7f1604c40e542df61cde3f9f23259815152e53659b63d7f7662f32e5207e2",
+          "modules/questhall.php": "b4c5d532dba0f49b7c5b1767fe01e225115f0cefd85c5d5b2a7630b69e4a6573"
+        }
+      },
+      {
         "version": "1.2.0",
         "commit": "113550cc31fc28b97f9873183909edd8edc7d305",
         "min_game": "1.8.0-dev",
@@ -3656,6 +3709,15 @@
       }
     ],
     "runestones": [
+      {
+        "version": "1.0.2",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/runestones.php": "f73cc49f942b1ea9286cec5571de1b268ff589a0d08188c9cdd0f006a786ee51",
+          "modules/runestones.php": "4124c2f6cb6c2503c04d8f49a47b87b5757c1c360162a920888bc937b60e54ed"
+        }
+      },
       {
         "version": "1.0.1",
         "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
@@ -4424,6 +4486,15 @@
       }
     ],
     "twinrats": [
+      {
+        "version": "1.0.2",
+        "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lib/twinrats.php": "eb01e949960030e7cd24153543eab96b87c966fa39d37667ecbf75225b05294f",
+          "modules/twinrats.php": "f336ac77fa7364443dd6af769f474ebdeb6c533047311b6ad367f7a395fbc52e"
+        }
+      },
       {
         "version": "1.0.1",
         "commit": "2daf3e687e58c94bae3af93abff845c13f1bbd0e",
