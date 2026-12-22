@@ -66,10 +66,10 @@ module list records it, and on Resurrection itself it must match the one added t
 Resurrection, ships a list of the modules here that are converted and tested (✅ in the Conversion column of
 [docs/README.md](../docs/README.md)): each one's tested version and the SHA-256 of every PHP file it ships. Its Modules
 page installs a module only while every one of those files is exactly the tested one (line ends aside), and it checks
-them before the module is loaded. Its `scripts/build-compatible-modules.py` makes the list from a clean checkout of
+them before the module is loaded. Its `scripts/build-compatible-modules.py` builds the list from a clean checkout of
 this repository.
 
-So when a tested module's PHP changes here, or a module is newly marked tested, the list there must be made again from
+So when a tested module's PHP changes here, or a module is newly marked tested, the list there must be rebuilt from
 the new commit; until then a server on the enhanced version refuses the changed module, or does not offer the new one.
 A change to a README, an image or another file that is not PHP does not affect the list.
 

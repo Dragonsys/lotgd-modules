@@ -17,51 +17,52 @@ the new days a player spends at level 15 or more without having faced the dragon
 the dragon on the village and forest pages, getting worse from day to day. When the signs are over, a forest or travel
 special event lets the dragon swoop down and carry the player to its cave, where the game's own Green Dragon fight begins.
 
-- **Counting:** at each new day a player at level 15 or more is one day further on (the preference `days`). A player below
-  level 15 starts again at 0, so a dragon kill (which sends the player back to level 1) clears it. Ramius's early
-  resurrection is not a new day and counts for nothing. The count also starts again from 0 whenever the player's Green
-  Dragon fight is made (the game's `buffdragon` hook, which fires when a player presses "Confront the Green Dragon", or
+- **Counting:** at each new day, a player at level 15 or more is one day further on (the preference `days`). A player
+  below level 15 starts again at 0, so a dragon kill, which sends the player back to level 1, clears it. Ramius's early
+  resurrection is not a new day and counts for nothing. The count also goes back to 0 when the player's Green Dragon
+  fight starts (the game's `buffdragon` hook, which fires when a player presses "Confront the Green Dragon", or
   "Restart encounter" for a developer) and when the dragon is slain (`dragonkill`). Standing at the cave's entrance or
-  running away from it (the game offers that once, from the forest's "Seek Out the Green Dragon") does not stop the count:
-  the player has not faced the dragon. The count is never above 1,000,000.
-- **Stages:** with `gracedays` (3) and `warndays` (5), days 1 to 3 are quiet, days 4 to 8 have the signs (one to five,
-  one for each day) and from day 9 the dragon hunts. The five steps are spread over the warning days when there are more
-  or fewer than five, so the first warning day always shows the first sign and the last one shows the last sign (with
-  one warning day only the first sign is shown). With `warndays` 0 there are no signs and the hunt starts on the day after the
-  grace days.
-- **The signs:** a vast shadow over the forest, scorched fields, rumours in the market, a burned farm, a roar that shakes
-  the village; each step has a paragraph under the village's description and another under the forest's, and, when
-  `news` is on, a line in the daily news that names the player. Once the signs are over, a last text says that the
-  player is hunted. They are shown only to the player they are about, alive and at level 15 or more.
+  running away from it (the game offers that once, from the forest's "Seek Out the Green Dragon") does not stop the
+  count, because the player has not faced the dragon. The count never goes above 1,000,000.
+- **Stages:** with `gracedays` (3) and `warndays` (5), days 1 to 3 are quiet, days 4 to 8 show the signs (one to five,
+  a new one each day) and from day 9 the dragon hunts. When there are more or fewer than five warning days, the five
+  steps are spread over them, so the first warning day always shows the first sign and the last one shows the last.
+  With one warning day only the first sign is shown. With `warndays` at 0 there are no signs, and the hunt starts on the
+  day after the grace days.
+- **The signs:** a vast shadow over the forest, scorched fields, rumours in the market, a burned farm, a roar that
+  shakes the village. Each step has a paragraph under the village's description and another under the forest's and,
+  when `news` is on, a line in the daily news that names the player. Once the signs are over, a last text says that the
+  player is hunted. Only the player a sign is about sees it, and only while alive and at level 15 or more.
 - **The swoop:** the module registers one special event for the forest and one for the road (the travel event of the
-  Villages module). Resurrection accepts only a plain number as an event chance, so both are registered with 100, and the
-  game's `collect-events` hook gives them their real share: while a player is hunted, the swoop is `swoopchance` percent
-  (30) of the special events drawn for him, and the other events share the rest in proportion to the chances they have
-  then; for any other player, or in any other place, the swoop is taken out and the others are shared out as if it did not
-  exist. The hook is registered with a late priority (90, the default is 50), so a module that works out a share of its
-  own event before it (The Lost Bean, for one) keeps its share in proportion and the swoop's is the setting's.
-  The swoop is also checked again when the event runs, so a state that changed between the draw and the event only shows
-  a harmless line. The event does not touch gold, gems, turns or hitpoints. It records the swoop (the preference
-  `swoops`, the debug log and, when `news` is on, a news line), tells the player that the dragon has carried him to its
-  cave, and offers one link, "Enter the cave", to `dragon.php?nointro=1`, the game's own Green Dragon page. The fight
-  is the game's: the module does not make or end it.
+  Villages module). Resurrection accepts only a plain number as an event chance, so both are registered with 100, and
+  the game's `collect-events` hook gives them their real share. While a player is hunted, the swoop takes
+  `swoopchance` percent (30) of the special events drawn for him, and the other events split the rest in proportion to
+  the chances they have then. For any other player, or in any other place, the swoop is taken out and the others are
+  shared out as if it did not exist. The hook runs late (priority 90, where the default is 50), so a module that works
+  out a share of its own event before it (The Lost Bean, for one) keeps its share in proportion, and the swoop gets
+  the percentage from the setting.
+- **When the swoop runs:** the swoop is checked again when the event starts, so a state that changed between the draw
+  and the event only shows a harmless line. The event does not touch gold, gems, turns or hitpoints. It records the
+  swoop (the preference `swoops`, the debug log and, when `news` is on, a news line), tells the player that the dragon
+  has carried him to its cave, and offers one link, "Enter the cave", to `dragon.php?nointro=1`, the game's own Green
+  Dragon page. The fight belongs to the game: the module neither starts nor ends it.
 - **No fleeing:** the game's Green Dragon page has no way out once the player is in the cave. The flight to the inn
   ("Run away like a baby") is offered only to a player who chose "Seek Out the Green Dragon" in the forest, never after
   a swoop, so nothing a swoop does leaves a way to avoid the fight.
-- **After a defeat:** the fight is made when the player presses "Confront the Green Dragon", which counts as facing the
-  dragon: the count goes back to 0. A player who loses (and is dead until the next new day) is therefore not hunted
-  again until the grace days and the signs have passed once more, and the swoop is never drawn for a dead player or in
-  a fight.
-- **F.A.Q.:** its own page in the game's F.A.Q., `petition.php?op=faqmodules&module=dragonhunt`, titled "The Dragon Hunts:
-  Frequently Asked Questions", with five questions: what happens when a player stays at level 15, what the signs are,
-  what happens in the swoop, what happens after a defeat and how to stop the hunt. The numbers are read from the
-  settings. The questions are not on the shared module page.
-- **Safety:** the module has no page and no form of its own. The only link it prints, "Enter the cave", is a plain link to the
-  game's Green Dragon page, whose "Confront the Green Dragon" button is the game's form with its one-use action token
-  and CSRF token (`resurrection_consume_action`, inside `resurrection_player_mutation`). What the module itself
-  changes, the count in the new day, in the dragon's fight and in the kill, is done inside the game's own player
-  mutations; the swoop's preference and news line are written by the event, whose draw was the game's own POST (the
-  forest search or the journey). No link, GET or stale form of the module changes anything.
+- **After a defeat:** pressing "Confront the Green Dragon" starts the fight and counts as facing the dragon, so the
+  count goes back to 0. A player who loses (and is dead until the next new day) is therefore not hunted again until
+  the grace days and the signs have passed once more, and the swoop is never drawn for a dead player or during a
+  fight.
+- **F.A.Q.:** the module has its own page in the game's F.A.Q., `petition.php?op=faqmodules&module=dragonhunt`, titled
+  "The Dragon Hunts: Frequently Asked Questions". It has five questions: what happens when a player stays at level 15,
+  what the signs are, what happens in the swoop, what happens after a defeat and how to stop the hunt. The numbers are
+  read from the settings. The questions are not on the shared module page.
+- **Safety:** the module has no page and no form of its own. Its only link, "Enter the cave", is a plain link to the
+  game's Green Dragon page, where the "Confront the Green Dragon" button is the game's own form with its one-use
+  action token and CSRF token (`resurrection_consume_action`, inside `resurrection_player_mutation`). The changes the
+  module makes itself, the count at the new day, in the dragon's fight and at the kill, all happen inside the game's
+  own player mutations. The swoop's preference and news line are written by the event, which the game's own POST
+  drew (the forest search or the journey). No link, GET request or stale form of the module changes anything.
 
 ## Pages
 The module has no pages of its own. It adds text to the village and forest pages (the hooks `village-desc` and
@@ -72,7 +73,7 @@ The module has no pages of its own. It adds text to the village and forest pages
 The game's `seendragon` field means "went to seek the dragon today" and is cleared at every new day, so it cannot say that
 a player has been avoiding the dragon for days. The module keeps its own count per player, raised at the new day. Facing the
 dragon is recognised by the game's `buffdragon` hook, which fires inside the game's own dragon-fight transaction when the
-fight is made, never by a plain visit to a page.
+fight starts, never by a plain visit to a page.
 
 ### Why the event chance is a share
 The game's event chances are normalised against the other events of the same place and are a fixed number. A swoop
@@ -102,7 +103,7 @@ to a player who was carried there.
 |---|---|---|---|
 | gracedays | New days at level 15 without facing the dragon before the first sign (0 to 365) | int | 3 |
 | warndays | New days the signs last before the hunt begins (0 to 60; 0 is no signs) | int | 5 |
-| swoopchance | Share in percent of the forest's and the road's special events that is the swoop once the signs are over (0 to 100; 0 is never) | int | 30 |
+| swoopchance | Percent of the forest's and the road's special events that become the swoop once the signs are over (0 to 100; 0 is never) | int | 30 |
 | news | Add a line to the daily news for each sign and for the swoop | bool | on |
 
 ## Preferences

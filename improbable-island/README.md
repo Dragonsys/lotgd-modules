@@ -2,7 +2,14 @@
 
 These 182 module pages cover the modules from [lotgd-archivist/Improbable-Island](https://github.com/lotgd-archivist/Improbable-Island), the source of the Improbable Island game by Dan Hall (CavemanJoe). They were not already in this repo, except for 2 dependencies; see below.
 
-Improbable Island is a heavily changed LotGD 1.x fork with its own core. Most of these modules need that core and each other: the Stamina system (`staminasystem` plus the core `lib/stamina/stamina.php`), the item systems (the older `iitems` module and the later core item functions `give_item`, `has_item` and so on), Improbable Housing, the world map (`worldmapen`), city prefs (core `lib/cityprefs.php`), medals, and core hooks that stock 1.1.x never fires. The Improbable Island core files are not in this repo, so **most of these modules will not run on a stock DragonPrime server without porting work**. They are kept here, apart from `modules/`, so they are not mixed up with modules meant for a stock server.
+Improbable Island is a heavily changed LotGD 1.x fork with its own core, and most of these modules need that core and each other. They lean on:
+
+- the Stamina system (`staminasystem` plus the core `lib/stamina/stamina.php`);
+- the item systems, meaning the older `iitems` module and the later core item functions `give_item`, `has_item` and so on;
+- Improbable Housing, the world map (`worldmapen`), city prefs (core `lib/cityprefs.php`) and medals;
+- core hooks that stock 1.1.x never fires.
+
+The Improbable Island core files are not in this repo, so **most of these modules will not run on a stock DragonPrime server without porting work**. I keep them here, apart from the main collection, so they do not get mixed up with modules meant for a stock server.
 
 ## Layout
 
@@ -16,7 +23,12 @@ Improbable Island is a heavily changed LotGD 1.x fork with its own core. Most of
 
 ## Closest to running on a stock server
 
-Going by their pages, these need little or no change to run without the rest of Improbable Island: [allhof](docs/modules/allhof.md), [bioextension](docs/modules/bioextension.md), [cakeordeath](docs/modules/cakeordeath.md), [clatter](docs/modules/clatter.md), [colourtest](docs/modules/colourtest.md), [combatbars](docs/modules/combatbars.md), [iitems](docs/modules/iitems.md), [iitems_buffs](docs/modules/iitems_buffs.md), [iitems_crates_gypsy](docs/modules/iitems_crates_gypsy.md), [iitems_moduleprefs](docs/modules/iitems_moduleprefs.md), [iitems_session_vars](docs/modules/iitems_session_vars.md), [implantchemicalpack](docs/modules/implantchemicalpack.md), [implantlaser](docs/modules/implantlaser.md), [implantservoarms](docs/modules/implantservoarms.md), [newhomemuseum](docs/modules/newhomemuseum.md), [nooblube](docs/modules/nooblube.md), [ranksystem](docs/modules/ranksystem.md), [ratemonster](docs/modules/ratemonster.md), [reqmultiplier](docs/modules/reqmultiplier.md), [rspmutant](docs/modules/rspmutant.md), [rulesreminder](docs/modules/rulesreminder.md), and the pub and drink modules ([pub_kittania](docs/modules/pub_kittania.md), [pub_kittania_drinks](docs/modules/pub_kittania_drinks.md), [pub_newpittsburgh](docs/modules/pub_newpittsburgh.md), [pub_newpittsburgh_drinks](docs/modules/pub_newpittsburgh_drinks.md), [pub_squathole](docs/modules/pub_squathole.md), [pub_squathole_drinks](docs/modules/pub_squathole_drinks.md)). Check each page's Notes first.
+Going by their pages, these modules need little or no change to run without the rest of Improbable Island. Check each page's Notes first.
+
+- Standalone modules: [allhof](docs/modules/allhof.md), [bioextension](docs/modules/bioextension.md), [cakeordeath](docs/modules/cakeordeath.md), [clatter](docs/modules/clatter.md), [colourtest](docs/modules/colourtest.md), [combatbars](docs/modules/combatbars.md), [newhomemuseum](docs/modules/newhomemuseum.md), [nooblube](docs/modules/nooblube.md), [ranksystem](docs/modules/ranksystem.md), [ratemonster](docs/modules/ratemonster.md), [reqmultiplier](docs/modules/reqmultiplier.md), [rspmutant](docs/modules/rspmutant.md) and [rulesreminder](docs/modules/rulesreminder.md).
+- Items: [iitems](docs/modules/iitems.md), [iitems_buffs](docs/modules/iitems_buffs.md), [iitems_crates_gypsy](docs/modules/iitems_crates_gypsy.md), [iitems_moduleprefs](docs/modules/iitems_moduleprefs.md) and [iitems_session_vars](docs/modules/iitems_session_vars.md).
+- Implants: [implantchemicalpack](docs/modules/implantchemicalpack.md), [implantlaser](docs/modules/implantlaser.md) and [implantservoarms](docs/modules/implantservoarms.md).
+- Pubs and their drinks: [pub_kittania](docs/modules/pub_kittania.md), [pub_kittania_drinks](docs/modules/pub_kittania_drinks.md), [pub_newpittsburgh](docs/modules/pub_newpittsburgh.md), [pub_newpittsburgh_drinks](docs/modules/pub_newpittsburgh_drinks.md), [pub_squathole](docs/modules/pub_squathole.md) and [pub_squathole_drinks](docs/modules/pub_squathole_drinks.md).
 
 ## Administrative
 

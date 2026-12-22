@@ -9,7 +9,7 @@ Needs Resurrection Enhanced 1.8.0 or later. It replaces the old Lady Erwin (`lad
 Download: <https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/twinrats/twinrats.zip>
 
 ## What it does
-A forest special event with two faces, linked by what the player did to the first. Pearl, a small white rat, sits by the path.
+This forest special event has two faces, linked by what the player did to the first. Pearl, a small white rat, sits by the path.
 Soot, her twin, a great black rat, comes by later and answers to how she was treated.
 
 - **The white rat (Pearl):** the page shows her and up to five buttons.
@@ -37,25 +37,28 @@ Soot, her twin, a great black rat, comes by later and answers to how she was tre
   A reward the settings switch off (`rewardgold` 0, or `blessrounds` or `blessbonus` 0) is not picked.
 - **The hunt:** the page shows Soot barring the track and two buttons.
   - "Stand and fight": a forest fight with Soot is stored in the player's account, in the game's own forest fight format
-    (type `forest`). The page offers the game's fight page, `forest.php?op=fight`, which runs the fight, with its rewards and its
-    losses, as for any forest fight. Soot starts from a forest creature of the player's level (with the game's own buff for dragon
-    kills), moves a share of the way up to the creature of the next level in attack, defense and hitpoints, and has some more
-    hitpoints on top; he has his own name and words and no gold. The setting `sootstrength` scales that extra: at 100 percent a
-    player whose weapon and armor are fit for their level wins about four fights in five, at 50 percent more, at 200 percent far
-    fewer. The fight page shows him with his own picture (`assets/twinrats/soot.webp`) on a game that supports pictures for a
-    module's foes (game issue #212; the module's `creatureportrait` hook names it in the `src` key), and with the game's beast picture otherwise;
-    it never shows the picture of the creature his strength was taken from (his fight carries an ID that no creature of the game
-    has). When the game has no forest creature to take the strength from, he curses the player instead. Beating him settles the
-    grudge (see below).
+    (type `forest`). The page then offers the game's fight page, `forest.php?op=fight`, which runs the fight, with its
+    rewards and its losses, as for any forest fight.
+    - Soot starts from a forest creature of the player's level (with the game's own buff for dragon kills) and moves a
+      share of the way up to the creature of the next level in attack, defense and hitpoints. He has some more hitpoints
+      on top, his own name and words, and no gold. The setting `sootstrength` scales that extra: at 100 percent a player
+      whose weapon and armor are fit for their level wins about four fights in five, at 50 percent more, at 200
+      percent far fewer.
+    - The fight page shows him with his own picture (`assets/twinrats/soot.webp`) on a game that supports pictures for a
+      module's foes (game issue #212; the module's `creatureportrait` hook names it in the `src` key), and with the
+      game's beast picture otherwise. It never shows the picture of the creature his strength was taken from (his fight
+      carries an ID that no creature of the game has).
+    - When the game has no forest creature to take the strength from, he curses the player instead. Beating him settles
+      the grudge (see below).
   - "Run for it": with the chance `escapechance` the player gets away. Otherwise Soot catches the player and lays "Soot's
-    Curse" on them: a buff that takes `cursepenalty` percent off attack and defense for `curserounds` rounds of fighting. With
-    `curserounds` or `cursepenalty` 0 there is no curse, and Soot only knocks the player down.
+    Curse" on them: a buff that takes `cursepenalty` percent off attack and defense for `curserounds` rounds of
+    fighting. With `curserounds` or `cursepenalty` 0 there is no curse, and Soot only knocks the player down.
 
-  Soot hunts a player at most once a day (the preference `hunted` is cleared by the new day), and he keeps coming back every day
-  until the dragon kill, unless the player beats him. The module's `battle-victory` hook knows Soot's fight (it is marked in the
-  stored fight) and, when the player wins, sets `treat` to `settled`: the grudge is over and neither rat has anything more to do
-  with the player until the next dragon kill. Losing the fight, or leaving it, settles nothing. A line goes into the daily news
-  when the fight starts and when the curse falls.
+  Soot hunts a player at most once a day (the preference `hunted` is cleared by the new day), and he keeps coming back
+  every day until the dragon kill, unless the player beats him. The module's `battle-victory` hook knows Soot's fight (it
+  is marked in the stored fight) and, when the player wins, sets `treat` to `settled`. The grudge is then over, and
+  neither rat has anything more to do with the player until the next dragon kill. Losing the fight, or leaving it,
+  settles nothing. A line goes into the daily news when the fight starts and when the curse falls.
 - **How long they remember:** until the player's next dragon kill. The hook `dragonkill` clears `treat`, the black rat's answer
   (`soot`) and the day's mark (`hunted`), so the white rat can be met again and any grudge is gone, settled or not.
 - **Who is drawn:** the module's one forest event is drawn for a player when at least one rat has something to do with them: the
@@ -72,29 +75,31 @@ fight page. There is no travel event: a fight with Soot is a forest fight, and t
 
 ## Design
 ### The chance
-The game takes only a plain number as a module's event chance, so the module registers its one forest event with the chance 10,
-which only marks it, and its `collect-events` hook gives the event, on every draw, the two rats' chances added up (the settings
-`whitechance` and `blackchance`, at most 100), counting a rat only while it has something to do with the player. When neither
-has, the event gets 0 and never takes the place of another event. The hook then shares the draw out among the events again, as
-the game does. The chance is a weight among the special events of the forest: `100` is as likely as most of the other events,
-`0` turns the rat off. When the event is drawn, the page chooses between the rats by the same two numbers.
+The game takes only a plain number as an event chance, so the module registers its one forest event with the chance 10,
+which just marks it. On every draw its `collect-events` hook sets the event's chance to the two rats' chances added up
+(the settings `whitechance` and `blackchance`, at most 100), counting a rat only while it has something to do with the
+player. When neither has, the event gets 0 and never takes the place of another event. The hook then shares the draw
+out among the events again, as the game does. The chance is a weight among the special events of the forest: `100` is
+about as likely as most of the others, and `0` turns the rat off. Once the event is drawn, the page chooses between the
+rats by the same two numbers.
 
 ### Safe against repeated and forged requests
-- The event only runs while the game has it open for the player (`specialinc`, set when a search draws it), so a request made
-  when no event is open does nothing.
-- The pages that offer a choice (Pearl's, and Soot's hunt) change nothing. A GET of a choice's address shows the offer again.
-- The choices are forms with a POST, the game's form token and a one-use action token of their own
-  (`resurrection_consume_action`). The token is bound to the player, the choice, the address the event runs under, the rat and
-  what the rats remember now (`treat`, `soot` and `hunted`), so a form of one choice does not carry out another, a form used once
-  is refused when it is sent again, and a form is refused when the memory changed after it was shown. A refused request changes
-  nothing and ends on the game's refusal page, with a way back.
-- Each change is made in the game's player mutation (`resurrection_player_mutation`): one transaction that locks the account,
-  refuses to run if the account changed since the page was loaded (two clicks at once), and checks everything again (the white
-  rat not met yet, the gold or forest fights a meal costs, the hunt still on) before it writes the payment, the memory, the buff
-  or the stored fight, and the cleared event state together.
-- Soot's answer to a player who was not unkind has no choice to make, so it needs no form: the event is closed before it runs,
-  the answer is recorded in the same transaction as the reward, and the black rat gives each answer once until what the player
-  did changes, so a reload or a second request has nothing to repeat.
+- The event runs only while the game has it open for the player (`specialinc`, set when a search draws it), so a request
+  sent with no event open does nothing.
+- The pages that offer a choice (Pearl's, and Soot's hunt) change nothing, and a GET of a choice's address shows the
+  offer again.
+- The choices are POST forms with the game's form token and a one-use action token of their own
+  (`resurrection_consume_action`). The action token is tied to the player, the choice, the address the event runs under,
+  the rat and what the rats remember now (`treat`, `soot` and `hunted`). A form for one choice therefore cannot carry
+  out another, a form is refused when it is sent a second time, and a form is refused when the memory changed after it
+  was shown. A refused request changes nothing and ends on the game's refusal page, with a way back.
+- Every change happens in the game's player mutation (`resurrection_player_mutation`), one transaction that locks the
+  account and refuses to go on if the account changed since the page loaded (two clicks at once). It checks everything
+  again (the white rat not met yet, the gold or forest fights a meal costs, the hunt still on) before it writes the
+  payment, the memory, the buff or the stored fight, and the cleared event state together.
+- Soot's answer to a player who was not unkind has no choice to make, so it needs no form. The event is closed before
+  it runs, the answer is recorded in the same transaction as the reward, and the black rat gives each answer once until
+  what the player did changes, so a reload or a second request has nothing to repeat.
 
 ## Installing on Resurrection
 1. Unzip `twinrats.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
@@ -116,7 +121,7 @@ I used the game's `collect-events` hook for the chance, `newday` and `dragonkill
 | blackchance | Chance of the black rat among the forest's special events (0 turns it off) | int 0 to 100 | 25 |
 | feedgold | Gold it costs to buy the white rat a meal (0 takes this choice away) | int 0 to 10000 | 10 |
 | feedturns | Forest fights it costs to share your own ration with the white rat (0 takes this choice away) | int 0 to 5 | 1 |
-| rewardgold | Gold of the black rat's gift for each level of the player (0 for no gold) | int 0 to 500 | 25 |
+| rewardgold | Gold of the black rat's gift per level of the player (0 for no gold) | int 0 to 500 | 25 |
 | blessrounds | Rounds of fighting his blessing lasts (0 for no blessing) | int 0 to 500 | 30 |
 | blessbonus | Percent his blessing adds to attack and defense | int 0 to 100 | 10 |
 | escapechance | Chance in percent that a player who runs from him gets away (0 for never) | int 0 to 100 | 50 |
@@ -140,7 +145,7 @@ None. The module keeps what the rats remember in the game's player preferences, 
 preferences with it.
 
 ## Changes in 1.0.1
-- The settings page no longer fails with "Invalid or stale settings." The texts of two settings and one preference had commas in them, and the game reads a comma in the text as the start of its type. I took the commas out of the texts of `sootstrength`, `news` and the preference `treat`; the settings, their limits and their defaults are the same, and nothing needs to be reinstalled.
+- The settings page no longer fails with "Invalid or stale settings." Two settings and one preference had commas in their texts, and the game reads a comma in the text as the start of its type. I removed the commas from the texts of `sootstrength`, `news` and the preference `treat`. The settings, their limits and their defaults are unchanged, and nothing needs to be reinstalled.
 
 ## Limits on Resurrection
 - Forest only. The module has no event on the roads between villages.

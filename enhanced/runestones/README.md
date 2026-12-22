@@ -13,10 +13,11 @@ Twenty unique rune stones lie in a spring that players find as a forest and trav
 time and gets a small gift from it on every new day. Two of the stones are cursed and cost their holder something instead. A Hall
 of Fame page lists all twenty stones and who holds each. Players never see a stone's name or what it does before they take it.
 
-- **Finding the spring:** a forest event and a road event (the Villages module's `travel` event). By default a player can find the
-  spring once in a new day (the setting `perday`). The spring shows one stone, drawn at random from the stones the player does not
-  hold, and every stone looks the same there: "a smooth grey stone with a rune cut into it", with no name and no look of its own. The stone is chosen when the page is first shown and kept while the event is open (in the player's `specialmisc`, as
-  `runestones:<number>`), so reloading the page does not change it.
+- **Finding the spring:** a forest event and a road event (the Villages module's `travel` event). By default a player can
+  find the spring once in a new day (the setting `perday`). The spring shows one stone, drawn at random from the stones
+  the player does not hold, and every stone looks the same there: "a smooth grey stone with a rune cut into it", with no
+  name and no look of its own. The stone is chosen when the page is first shown and kept while the event is open (in the
+  player's `specialmisc`, as `runestones:<number>`), so reloading the page does not change it.
 - **A stone nobody holds:** the page shows the shared description, and the player can take it or put it back. A player can hold only
   one stone. If they already hold another, the page says that taking this one puts the old one back and that they would be swapping
   blind. Only after taking it do they see the stone's name, what it looks like and what it does, with the amounts worked out for
@@ -24,15 +25,15 @@ of Fame page lists all twenty stones and who holds each. Players never see a sto
 - **A stone somebody holds:** the page says whose it is (a mark on its back) and ends the event, without naming the stone. A stone
   cannot be taken from its holder.
 - **The daily gift:** on every new day the stone's holder gets its bonus, with a line on the new day page. The settings
-  `giftstrength` and `cursestrength` scale the amounts (gold, experience, hitpoints, buff strength, extra fights) in percent, from 0
-  to 300 with 100 as normal. An amount that rounds to nothing gives nothing that day. The chance of a gift ("one new day in four") is
-  not scaled, only the amount. Ramius's early
-  resurrection is not a new day.
-- **Cursed stones:** two of the twenty cost their holder something every new day. A cursed stone cannot be put down or swapped for
-  another stone. It can end in one of two ways: the curse wears off after a number of new days (setting `cursedays`, 5 by
-  default), or the holder finds the spring again and casts the stone back for gold (the setting `curseprice` for each level, 25 by
-  default). The spring does not say which stones are cursed, so nobody can tell the two cursed stones from the rest until one has
-  been picked up. The setting `warncursed` makes the spring warn a finder, before they take a stone, when it is cursed.
+  `giftstrength` and `cursestrength` scale the amounts (gold, experience, hitpoints, buff strength, extra fights) in
+  percent, from 0 to 300 with 100 as normal. An amount that rounds to nothing gives nothing that day. The chance of a
+  gift ("one new day in four") is not scaled, only the amount. Ramius's early resurrection is not a new day.
+- **Cursed stones:** two of the twenty cost their holder something every new day. A cursed stone cannot be put down or
+  swapped for another stone. The curse ends in one of two ways: it wears off after a number of new days (setting
+  `cursedays`, 5 by default), or the holder finds the spring again and casts the stone back for gold (the setting
+  `curseprice` per level, 25 by default). The spring does not say which stones are cursed, so nobody can tell the two
+  cursed stones from the rest until one has been picked up. The setting `warncursed` makes the spring warn a finder,
+  before they take a stone, when it is cursed.
 - **Stones coming back:** a stone goes back to the spring when its holder is deleted, when its holder hasn't played for `idledays`
   days (30 by default, 0 for never), when its holder kills the Green Dragon (setting `dkreturn`, on by default), when a cursed
   stone's curse ends or is paid off, and at a game reset. A stone held by an account that no longer exists also goes back.
@@ -54,10 +55,10 @@ matters, and "one new day in N" means a draw on each new day.
 |---|---|---|
 | 1 | Rune of the Oak | One more forest fight |
 | 2 | Rune of the Hawk | One more player fight |
-| 3 | Rune of the Coin | Gold: 20, and 5 more for each level (70) |
+| 3 | Rune of the Coin | Gold: 20, and 5 more per level (70) |
 | 4 | Rune of the Glint | One new day in 8, a gem |
 | 5 | Rune of the Rose | One new day in 4, a point of charm |
-| 6 | Rune of the Scholar | Experience: 5, and 5 more for each level (55) |
+| 6 | Rune of the Scholar | Experience: 5, and 5 more per level (55) |
 | 7 | Rune of the Boar | A buff for the day's fights: attack 5% higher |
 | 8 | Rune of the Tortoise | A buff: defense 5% higher |
 | 9 | Rune of the Wolf | A buff: attack and defense 3% higher |
@@ -65,8 +66,8 @@ matters, and "one new day in N" means a draw on each new day.
 | 11 | Rune of the Bear | A tenth more hitpoints than the maximum, for the day |
 | 12 | Rune of the Raven | A buff: enemies' blows 5% weaker |
 | 13 | Rune of the Ember | A buff: a damage shield, a tenth of the damage taken goes back at the enemy |
-| 14 | Rune of the Dawn | 2 more hitpoints for each level, for the day (20) |
-| 15 | Rune of the Tide | One new day in 2, 10 gold for each level (100) |
+| 14 | Rune of the Dawn | 2 more hitpoints per level, for the day (20) |
+| 15 | Rune of the Tide | One new day in 2, 10 gold per level (100) |
 | 16 | Rune of the Lantern | One new day in 2, one more forest fight |
 | 17 | Rune of the Hearth | A buff: heal 3 hitpoints in each of the first 10 rounds |
 | 18 | Rune of the Gale | One new day in 3, two more forest fights |
@@ -78,9 +79,9 @@ new day or when the stone is put back. Extra hitpoints and fights are for the da
 numbers are the module's own. The amounts in this table are the normal ones (100%); `giftstrength` and `cursestrength` scale them.
 
 ## Who holds which stone
-The holder of each stone is kept in the game's object preferences of the module: the object type `stones`, one row for each stone
+The holder of each stone is kept in the game's object preferences of the module: the object type `stones`, one row per stone
 (number 1 to 20) with the setting `owner`, which holds the account ID of the holder, or 0 while the stone lies in the spring. No
-table is needed, and the game's daily clean-up of module settings does not touch object preferences. The rows are made when the
+table is needed, and the game's daily clean-up of module settings does not touch object preferences. The rows are added when the
 module is installed.
 
 A stone is taken with one conditional statement that changes the row only while its value is still 0, so two players who reach for
@@ -93,25 +94,27 @@ list: `runmodule.php?module=runestones`.
 
 ## Design
 ### The chance
-The game takes only a plain number as a module's event chance, so the module registers its two events with the chances 10
-(forest) and 20 (travel), which only tell them apart, and its `collect-events` hook gives the event the value of the setting
-`forestchance` or `travelchance` on every draw, and 0 when the player has already found the spring as often as `perday` allows
-today. The hook then shares the draw out among the events again, as the game does. The chance is a weight among the special events
-of the place: `100` is as likely as most of the other events, `0` turns the event off.
+The game takes a plain number and nothing else as an event chance. The module therefore registers the spring's forest
+and road events with the stand-in chances 10 and 20, only to tell them apart, and its `collect-events` hook replaces
+each one on every draw with `forestchance` or `travelchance`. The hook uses 0 instead when the player has already found
+the spring as often as `perday` allows today. It then shares the draw out among the events again, as the game does. The
+chance is a weight among the special events of the place: `100` is about as likely as most of the others, and `0` turns
+the event off.
 
 ### Safe against repeated and forged requests
-- The event only runs while the game has it open for the player (`specialinc`, set when a search or a journey draws it).
-- The page that shows a stone changes nothing but the open event. A GET of the take or put-back address shows the offer again.
-- "Take the stone", "Cast it into the spring" and "Put it back" are forms with a POST, the game's form token and a one-use action
-  token of their own (`resurrection_consume_action`). The token is bound to the player, the choice, the address the event runs
-  under (forest or road), the stone shown and the stone the player holds, so a form made for the forest does not work on a road, a
-  form of one choice does not carry out another, a form used once is refused when it is sent again, and a form is refused when the
-  player's stone changed after it was shown. A refused request changes nothing and ends on the game's refusal page, with a way
-  back.
-- The change itself is made in the game's player mutation (`resurrection_player_mutation`): one transaction that locks the account,
-  refuses to run if the account changed since the page was loaded (two clicks at once), and checks everything again (the player
-  holds the stone he thinks he does, a cursed stone is not swapped, the stone is still in the spring, the gold is there) before it
-  writes the stone, the gold and the cleared event state together.
+- The event runs only while the game has it open for the player (`specialinc`, set when a search or a journey draws it).
+- The page that shows a stone changes nothing but the open event, and a GET of the take or put-back address shows the
+  offer again.
+- "Take the stone", "Cast it into the spring" and "Put it back" are POST forms with the game's form token and their own
+  one-use action token (`resurrection_consume_action`). The token ties the form to the player, the choice, the address
+  the event runs under (forest or road), the stone shown and the stone the player holds. A form for the forest therefore
+  does not work on a road, and a form for one choice cannot do another. A form that has been used is refused when it is
+  sent again, and so is one whose stone changed after it was shown. A refused request changes nothing and ends on the
+  game's refusal page, with a way back.
+- The change itself runs in the game's player mutation (`resurrection_player_mutation`), one transaction that locks the
+  account and refuses to go on if the account changed since the page loaded (two clicks at once). It checks everything
+  again (the player holds the stone he thinks he does, a cursed stone is not swapped, the stone is still in the spring,
+  the gold is there) before it writes the stone, the gold and the cleared event state together.
 
 ## Installing on Resurrection
 1. Unzip `runestones.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts `runestones.php` in
@@ -136,7 +139,7 @@ I used the game's `collect-events` hook for the chance, `newday` for the gifts, 
 | idledays | Days a player may stay away before the stone goes back to the spring (0 never) | int 0 to 3650 | 30 |
 | dkreturn | A stone goes back to the spring when its holder kills the Green Dragon | bool | on |
 | cursedays | New days a cursed stone stays with its holder before it goes back to the spring (0 for no end) | int 0 to 365 | 5 |
-| curseprice | Gold for each level that casts a cursed stone back into the spring at once (0 so it cannot be bought off) | int 0 to 10000 | 25 |
+| curseprice | Gold per level that casts a cursed stone back into the spring at once (0 so it cannot be bought off) | int 0 to 10000 | 25 |
 | giftstrength | How strong the gifts are in percent (100 is the normal amount; 0 turns the gifts off) | int 0 to 300 | 100 |
 | cursestrength | How strong the curses are in percent (100 is the normal amount; 0 turns the curses off) | int 0 to 300 | 100 |
 | warncursed | The spring warns a finder, before they take a stone, that it is cursed | bool | off |
@@ -154,10 +157,10 @@ preferences, and the stone shown for an open event in the player's `specialmisc`
 removes the settings, the preferences and the stone rows with it, and every stone goes back to the spring.
 
 ## Changes in 1.0.1
-- The settings page no longer fails with "Invalid or stale settings." The text of two settings had commas in it, and the game reads a comma in a setting as the start of its type. I took the commas out of the texts of `giftstrength` and `cursestrength`; the settings, their limits and their defaults are the same, and nothing needs to be reinstalled.
+- The settings page no longer fails with "Invalid or stale settings." Two settings had commas in their text, and the game reads a comma in a setting as the start of its type. I removed the commas from the texts of `giftstrength` and `cursestrength`. The settings, their limits and their defaults are unchanged, and nothing needs to be reinstalled.
 
 ## Limits on Resurrection
-- A stone's gift is added when the new day is made. Hitpoints above the maximum last only for the day, as with other modules that add
+- A stone's gift is added at the new day. Hitpoints above the maximum last only for the day, as with other modules that add
   to them.
 - Gold, gems, experience and charm that a stone has already given are kept when it goes back.
 - The module needs nothing else: without the Villages module there are no travel events, and the forest event works alone.
