@@ -7,6 +7,9 @@
 ## Summary
 A Grotto tool for staff to post a custom entry into the Daily News, dated today or any other date.
 
+## Resurrection compatibility
+**Not planned for conversion.** It lets staff post a custom Daily News entry, as `admnews` also does, and neither is planned.
+
 ## What it does
 - "Add News Item" appears under Actions in the Grotto for any account with a non-zero `superuser` value.
 - The form takes the news text (color codes allowed, newlines converted), an optional date (any `strtotime()` format; empty = today) and a "Preview" checkbox. Preview shows the formatted text and the form again; otherwise the item is inserted into the `news` table.

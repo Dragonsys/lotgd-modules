@@ -7,6 +7,9 @@
 ## Summary
 Lets staff give selected players a "delete stick" for public chat areas without full superuser access. Each deletion is kept for review, and staff can validate it (move it to the moderated comments log) or restore the comment. Derived from the deputy moderator module.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is derived from the deputy moderator module, which is not planned either, so I'm leaving both out.
+
 ## What it does
 - To make someone a junior moderator, set their `isjrmod` pref in the user editor.
 - **Junior moderators** get "Jr. Moderator Duties > Moderate Public Areas" in the village and in the Shades (the nav is unblocked so it works even where navs are blocked). The page lists every commentary location from `commentarylocs()`, each with the last `numcomments` comments (oldest first), a Delete button per comment, and a talk form with a 500-post limit so they can speak there without post limits.

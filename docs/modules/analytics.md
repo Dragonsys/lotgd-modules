@@ -7,6 +7,9 @@
 ## Summary
 A simple player-retention report for admins: for each registration date, how many characters were created, how many still exist, and how much they donated. It only knows about deleted characters from the time it was installed.
 
+## Resurrection compatibility
+**Not planned for conversion.** It reports retention for admins, but it only knows about deleted characters from the time it was installed, so I'm leaving it out.
+
 ## What it does
 - Adds an **Analytics** nav to the superuser grotto (for anyone who can open the grotto).
 - The report lists, newest date first: characters created that day, characters still active, retention rate (%), and total donation points of both. Small bar images (`images/trans.gif`) show the counts.

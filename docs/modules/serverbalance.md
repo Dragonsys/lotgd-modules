@@ -7,6 +7,9 @@
 ## Summary
 Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. Small balancing aid; the "Clear Stats" function does not work.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its Clear Stats function does nothing, its wealth average is usually just the last player's gold, and any logged-in player can open its page, so it stays unconverted.
+
 ## What it does
 - On every dragon kill it records, keyed by the player's dragon-kill count: a running average of the player's age (days in this DK), a running average of gold, and a player counter. The "average" is `(old + new) / 2`, so it weights recent kills heavily (the code comments admit this).
 - Megausers (SU_MEGAUSER) get **Mechanics > Serverbalance** in the grotto: a table of DK number, average dragon age, average gold, and number of players.

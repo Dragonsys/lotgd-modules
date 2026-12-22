@@ -6,6 +6,9 @@
 ## Summary
 Companion to `changename`: locks out players who are still using a forced placeholder name (the changename "basename" plus a number) until they petition for a new name. Meant to be enabled only temporarily.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only works alongside `changename`, which is not planned, so it is left out too.
+
 ## What it does
 When a player reaches the village or forest, if their base name is exactly changename's `basename` followed by a number from 1 to `alertnum` (no leading zero), the page shows a bold warning asking them to Petition for Help (link opens in a new window), records that they saw it, blocks every nav, and ends the page. The player cannot play until staff rename them.
 

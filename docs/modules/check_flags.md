@@ -7,6 +7,9 @@
 ## Summary
 A small admin tool that lists every account holding a chosen superuser flag. Useful for auditing who has which staff permissions.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small megauser tool that lists who holds a given staff flag. I'm not planning to convert it.
+
 ## What it does
 - Megausers (SU_MEGAUSER) get a "Check SU Flags" link under Actions in the superuser grotto.
 - The page shows a drop-down of 25 core superuser flags (Megauser, Edit Users, Manage Modules, Run Raw SQL, Never Expires, etc.).

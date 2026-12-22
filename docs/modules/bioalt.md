@@ -6,6 +6,9 @@
 ## Summary
 Staff tool that adds "possible alts" lookups to character bios, matching other accounts by IP address or by unique (cookie) ID. Only shown to accounts given the `viewallowed` pref.
 
+## Resurrection compatibility
+**Not planned for conversion.** I'm leaving this one out. It adds possible-alt lookups by IP or cookie ID to bios, for accounts with the `viewallowed` pref.
+
 ## What it does
 - On any bio page, users with `viewallowed` get an "Alt Detection" nav with "View Possible Alts by IP" and "View Possible Alts by ID".
 - **By IP:** lists accounts whose last IP starts with the character's full last IP, then accounts that share the first three octets (excluding those already listed). Each table shows name, IP, unique ID, hits, last on, and the account's referrer.

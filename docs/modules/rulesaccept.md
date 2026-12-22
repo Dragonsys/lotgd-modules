@@ -7,6 +7,9 @@
 ## Summary
 Forces every player to click "Accept rules" before they can use the village.
 
+## Resurrection compatibility
+**Not planned for conversion.** It requires `creationaddon`, which the coreblocker rewrite ([#294](https://github.com/Dragonsys/lotgd-modules/issues/294)) replaces, so it is left out too.
+
 ## What it does
 - When `rulesaccept` is on and the player has not accepted, any village page redirects to a rules page with "Accept rules", "Read the Rules" (creationaddon's terms page in a popup) and "Preferences".
 - Accepting sets `accepted` and shows a village link.

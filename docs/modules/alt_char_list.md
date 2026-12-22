@@ -7,6 +7,9 @@
 ## Summary
 A staff tool for spotting alternate characters (multi-accounts) by matching last IP, unique ID (cookie) and email address.
 
+## Resurrection compatibility
+**Not planned for conversion.** A staff tool that lists possible alternate characters by shared IP, cookie ID and email address, left unconverted.
+
 ## What it does
 - Grotto link "Alternate Character List" and bio link "View Possible Alts" for Edit Comments staff and players with the `allowed` pref.
 - **List page:** every account, `pp` per page (or one account when opened from a bio), with columns listing the other accounts that share its last IP, unique ID or email.

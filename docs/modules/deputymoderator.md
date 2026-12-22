@@ -6,6 +6,9 @@
 ## Summary
 Lets staff deputize ordinary players to delete comments in one specific commentary area, without giving them grotto access. Every deletion goes into a review queue where moderators can validate or restore it.
 
+## Resurrection compatibility
+**Not planned for conversion.** The junior moderator module is derived from this one and is not planned either, so both stay unconverted.
+
 ## What it does
 - **Deputizing:** someone with user-editor access sets the player's `area` pref to a commentary section name (for example `gardens` or `village-Elf`). One area per deputy.
 - **Deputy screen:** deputies get "Deputy Duties > Moderate (<area>)" in every village and in the Shades (the nav is unblocked even if other modules block navs). The screen lists the last `numcomments` comments in that area, oldest first, each with a Delete button, plus a talk form that allows 500 posts so deputies can bypass post limits.

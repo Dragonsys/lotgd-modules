@@ -7,6 +7,9 @@
 ## Summary
 Adds one-click "fix navs" buttons to the petition viewer for the common "I'm stuck on a page" petition, plus "close and next" shortcuts.
 
+## Resurrection compatibility
+**Not planned for conversion.** It only adds fix-navs and close-and-next buttons to the petition viewer, so I'm leaving it out.
+
 ## What it does
 When staff view a petition (`viewpetition.php?op=view`), the Navigation section gets:
 - **Fix this users navs**: clears the petition author's `allowednavs` and `specialinc`, deletes their saved page output (`accounts_output`), posts "/me has fixed this users navs" in the petition's comments, mails the author, and returns to the petition.

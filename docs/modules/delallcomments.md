@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Delete All" link to the commentary moderation page that wipes every chat line in the game in one click.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its single link erases all chat history with no confirmation and no permission check of its own, so I'm leaving it out.
+
 ## What it does
 - On the moderation page (`moderate.php`), an "Other → Delete All" link appears.
 - Clicking it immediately runs `DELETE FROM commentary` (all sections, all time) and shows "All comments have been deleted!". There is no confirmation step and no undo.

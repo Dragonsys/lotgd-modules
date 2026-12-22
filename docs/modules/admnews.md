@@ -7,6 +7,9 @@
 ## Summary
 Lets moderators post a custom line to the Daily News.
 
+## Resurrection compatibility
+**Not planned for conversion.** I'm not converting this one, and `newnews`, which also posts staff-written news items, is not planned either.
+
 ## What it does
 - Players with the Audit Moderation flag see "Add News" on the news page.
 - The page has a one-line form. On submit, the news gets `"<text>" <player name> announces.`

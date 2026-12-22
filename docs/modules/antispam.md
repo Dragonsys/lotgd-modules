@@ -7,6 +7,9 @@
 ## Summary
 Lets staff "mail mute" players: a muted player can still use the mail window, but everything they send is silently redirected to a dummy account and deleted. Includes tools to delete a spammer's unread mail and an option to auto-mute new characters.
 
+## Resurrection compatibility
+**Not planned for conversion.** A setting-name typo makes every new-character mute permanent, and its notification mails carry a number instead of the message text, so I'm leaving it out.
+
 ## What it does
 - **Install** creates a dummy account (login `devnull`, or `devnull0`, `devnull1`… if taken; title "Farmboy") and stores its id and login. Uninstall deletes it.
 - **Muting**: while `muted` is set, any mail the player sends has its recipient replaced with the dummy account, and mail to the dummy account is deleted on the next popup page.

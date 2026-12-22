@@ -7,6 +7,9 @@
 ## Summary
 Lets staff issue warnings to players from their bio page, with an automatic ban after a set number of warnings. The warning counter and the ban are both broken, so it does not work as intended.
 
+## Resurrection compatibility
+**Not planned for conversion.** The warning counter reads the admin's own count instead of the player's, and the ban is written already expired, so the module never worked as described and I'm leaving it out.
+
 ## What it does
 - **Superuser grotto:** "Warning Editor" lists every player who has a warnings value and their count.
 - **Bio page:** staff with user-edit rights get **Warn Player**. After confirming:

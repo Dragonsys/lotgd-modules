@@ -7,6 +7,9 @@
 ## Summary
 An admin tool for finding multi-accounts and self-referrals by shared IP address or cookie ID, with one-click "derefer" and a whitelist. It has no access check on its pages and exposes every player's IP and email address; do not install as is.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its pages have no access check, so any logged-in player can read every account's IP address and email. It is left out.
+
 ## What it does
 - Megausers get "Multichecker" under "Mechanics" in the grotto.
 - Four reports, each a table of account pairs (login, acctid, referrer, IP or cookie ID, both email addresses):

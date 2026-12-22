@@ -7,6 +7,9 @@
 ## Summary
 A replacement for the core weapon and armor editors that shows both per dragon-kill level on one screen, with bulk delete and bulk rename.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its bulk edit is unreliable, because changing only an attack or defence value does nothing, so I'm not converting it.
+
 ## What it does
 - In the grotto, users with Edit Equipment **and** the `access` pref get "Weapon/Armor Editor". The core armor and weapon editor links are hidden for them.
 - **Main page:** one row per DK level in the weapons table, with weapon/armor counts and, if `dk` is on, the male/female DK title.
