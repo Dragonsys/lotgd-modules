@@ -1,0 +1,2 @@
+# Keep the archived Poseidon Pool hub byte for byte as downloaded (CRLF line endings), not normalised.
+classic-lotgd/poseidonpool/pool.php -text

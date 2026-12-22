@@ -1,7 +1,7 @@
 # Bait Shop
 
 `classic-lotgd/bait.php` · **Category:** Poseidon Pool · **Version:** 1.8 · **Author:** Arune - Kevin Hatfield
-**Requires:** None declared; needs the Poseidon Pool (`pool`) module and its fishing modules
+**Requires:** None declared; needs the [Poseidon Pool](poseidonpool.md) hub (installs as `pool`, archived at `classic-lotgd/poseidonpool/pool.php`) and its fishing modules
 **Source:** poseidon98.zip from dragonprime-reborn.ca
 
 ## Summary
