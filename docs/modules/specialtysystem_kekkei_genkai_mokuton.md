@@ -7,6 +7,9 @@
 ## Summary
 The Senju wood-release bloodline (Mokuton) for the Shinobi Legends specialty system. Hidden and not selectable; its fight skills appear for players who earned the Senju bloodline through `circulum_senju`.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Mokuton" with DK minimum -1 and `noaddskillpoints` (uses total chakra).
 - Shown when the player has chakra left and `circulum_senju`'s `stack` pref is above 0. While the Jukai Kotan forest is active, the four basic skills cost half (minimum 1); higher stack lowers some base costs by 1 (Henge at stack ≥3, the others at stack ≥4).

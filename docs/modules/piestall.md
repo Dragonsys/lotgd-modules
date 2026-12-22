@@ -7,6 +7,9 @@
 ## Summary
 Amusement Park midway stall where players pay to throw a cream pie at another player, who suffers (or enjoys) a random effect the next time they enter a village. Also a park random event where the player gets hit by a pie.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Midway nav** "Pie Toss". Each throw costs `gold` (default 100), at most `throwmax` throws per day (default 3).
 - The player searches for a victim by name and picks from the matches. The victim gets a mail and `hit` flag; a news line is posted.

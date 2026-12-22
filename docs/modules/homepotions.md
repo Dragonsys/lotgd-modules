@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Home Potion" to CortalUX's potion shop that teleports the player to a house they have a key to. Players can buy potions one at a time or subscribe to receive one every new day.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Potion shop listing** (`potionshop-list`): "Home Potions" at `pCost` gold (minimum 1), if `hombuy` is on. The shop page offers "Buy a Potion" (costs `pCost` gold from hand) and "Subscription Options" (subscribe/unsubscribe).
 - **Subscription:** each new day the price is taken from gold on hand, else the bank, else hand+bank combined; if the player cannot pay, the subscription is cancelled and a system mail is sent.

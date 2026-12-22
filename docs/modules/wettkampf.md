@@ -7,6 +7,9 @@
 ## Summary
 German-language "Square of the Peoples": the hub of the Fertigkeiten (skills) system. Between festivals, players pay instructors to raise their seven skills; during a periodic "Festival of the Peoples" they enter seven skill-based contests, and the winners receive rotating trophy items with daily bonuses. It is large, needs `fertigkeiten` and `lib/fert.php`, and has several fatal PHP-compatibility problems on modern PHP (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Location**: a "Platz der Völker" link in the village (tavern nav section) of the city set by `wettkampfloc`. The square has a chat area (commentary section `wettkampf`), a statue, a "Meine Werte" (my stats) page, and for SU_EDIT_COMMENTS staff a Moderation link.
 - **Festival cycle**: every game day `tage` counts down. When it reaches 0 the state flips: a festival (`dauer1` days, default 5) starts, or ends and the next one is scheduled in `dauer0` days (default 10). News entries announce the start, the last day and the end.

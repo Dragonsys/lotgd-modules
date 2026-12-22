@@ -7,6 +7,9 @@
 ## Summary
 A book for the Library module: the Grimm fairy tale "Brother and Sister", readable by players with a library card, with a chance of an experience bonus.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Library nav** ("Grimms Fairy Tales"): "Brother and Sister", shown if the player has a library card (`card` pref of the `library` module).
 - Shows the full story text. Each time the page is opened there is a 1-in-3 chance of +5% experience.

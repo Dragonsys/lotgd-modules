@@ -7,6 +7,9 @@
 ## Summary
 German weather-dependent forest event for the Fertigkeiten skill system ("The River"): a lost player finds a river and can swim (or, in cold weather, walk across the ice) to save time, using a series of swimming skill checks. Rewards are experience and forest fights; failure can mean losing gold, hitpoints or drowning.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Random forest event (weight 100), at most once per game day (`fluss_gehabt`; later triggers just show a safe bridge crossing).
 - The weather module's current `weather` text decides the variant: sunny/overcast/warm/hot = calm river; rainy = swollen river (-10); foggy (-5, 5 checks); "cool with blue skies" = frozen river (ice crossing, -35); high winds (-15); thundershowers (-25). The number of successful checks needed is 1–5 depending on weather.

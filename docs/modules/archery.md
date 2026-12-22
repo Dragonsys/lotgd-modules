@@ -7,6 +7,9 @@
 ## Summary
 An archery stall on the Amusement Park's Midway: pay to shoot arrows until the game ends, earn prize vouchers from the score, and compete on a high-score list. Also adds a "peek through the fence" park event.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Midway**: nav to the stall (name `name`, run by `owner`). Playing costs `gold` gold (default 100) and `gems` gems (default 0).
 - **Game**: each "Continue" shoots one arrow, rolled 1–60:

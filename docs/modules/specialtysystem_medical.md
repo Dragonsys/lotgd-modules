@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Medical Ninjutsu") for the Shinobi Legends specialty system. Its fight skills are mostly healing and enemy-weakening effects, paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Medical Ninjutsu** (colour `` `! ``, "The power to give life!"). Selectable with at least 4 dragon kills, intelligence 14 and wisdom 12.
 - In combat it adds a "Medical Ninjutsu" block. Usable chakra is the smaller of remaining chakra and the player's Medical skill points.

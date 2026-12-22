@@ -7,6 +7,9 @@
 ## Summary
 A paid dragon ride on the Amusement Park's "Rides N Stuff" street, plus a random park event. Rides randomly give or take hitpoints, forest fights, gold and charm.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Dragon Ride** nav on park street 2. A ride costs `gold` (default 1000) and is limited to `maxvisit` (default 3) per day. Each ride rolls 1–3:
   1. Air sickness: lose `hp` × current hitpoints (default 14%), 20% of forest fights and 20% of the remaining gold.

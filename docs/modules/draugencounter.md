@@ -7,6 +7,9 @@
 ## Summary
 A once-per-day event in Valhalla's Ancient Hall: a draug asks the dead player for a gem in exchange for a random boon.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Event in the `ancienthall` location (chance `draugchance`, default 50), at most once per day.
 - Players with no gems are ignored. Otherwise they may give a gem or decline.

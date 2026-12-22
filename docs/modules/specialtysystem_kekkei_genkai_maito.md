@@ -7,6 +7,9 @@
 ## Summary
 The "Hard Work" / Eight Gates (Hachimon Tonkō) bloodline for the Shinobi Legends specialty system. Hidden and not selectable; players who earned it through `circulum_maito` can open the gates one by one in combat for large attack/defence boosts paid with HP, and unlock powerful finishing moves.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Kekkei Genkai Hachimon Tonkou" with DK minimum -1 and `noaddskillpoints` (uses total chakra).
 - Shown when the player has chakra left and `circulum_maito`'s `stack` pref is above 0. Gates open in order; only the next gate is offered. Gates 6–8 need stack ≥2.

@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Hyouton Ninjutsu", ice) for the Shinobi Legends specialty system, adding ice attack jutsu to the fight menu paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Hyouton Ninjutsu** (colour `` `l ``, "The cold and merciless technique!"). Selectable with at least 8 dragon kills, intelligence 12, strength 12 and constitution 16.
 - In combat it adds a "Hyouton Ninjutsu (Ice)" block. Usable chakra is the smaller of remaining chakra and the player's Ice skill points.

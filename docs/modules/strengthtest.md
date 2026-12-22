@@ -7,6 +7,9 @@
 ## Summary
 A strongman booth on the Amusement Park's first street where players pay gold to swing a hammer for prizes, plus a small random park event.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Booth nav (name from `name`) on the amusement park's street 1. Each try costs `gold` (1000); up to `maxvisit` (3) tries a day.
 - Outcome (1 in 10 each unless noted): lose `charm`; lose `hp` x current hitpoints; **win** `goldwin` gold and `gems` gems (+ news); drop the hammer, nothing (5 in 10); gain `charm`; win a prize voucher (parkprizes).

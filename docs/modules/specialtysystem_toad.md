@@ -7,6 +7,9 @@
 ## Summary
 An unfinished, developer-only prototype of toad summoning for the Shinobi Legends specialty system. Its fight navs are only shown to account id 7, and only one summon is implemented. Not useful on another server; the later `specialtysystem_kekkei_genkai_sage` module covers toad summoning.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as hidden "Toad Contracts" (DK minimum -1, `noaddskillpoints`).
 - For account id 7 only, with more than 4 chakra, it shows "Animal Summonings": Gamakichi (1), Gamatatsu (1), Gamabushi (3), Gamabunta (15).

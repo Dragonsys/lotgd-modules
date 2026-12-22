@@ -7,6 +7,9 @@
 ## Summary
 A Library add-on book: a seven-page ballad by Enderandrew (T. J. Brumfield) about a fisherman, O'Connor/Erik, courting a dancer named Ione. Reading the last page has a 1-in-3 chance to raise charm by 1.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds "Courting Ione - A Love Ballad" under the "Book Shelf" nav heading, only for players whose `library` pref `card` is 1.
 - Opening the book (no `op`) shows only the title and byline; the "Chapters" navs "Page 1" to "Page 7" show the pages.

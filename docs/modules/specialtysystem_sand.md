@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Suna Ninjutsu", sand) for the Shinobi Legends specialty system, mixing sand attacks and strong defensive buffs, paid from the daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers as **Suna Ninjutsu** (colour `` `6 ``, "The sand that smells of blood!"). Selectable with at least 6 dragon kills and constitution 16.
 - In combat it adds a "Suna Ninjutsu (Sand)" block. Usable chakra is the smaller of remaining chakra and the player's Sand skill points. DK = dragon kills.

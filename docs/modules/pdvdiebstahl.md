@@ -7,6 +7,9 @@
 ## Summary
 German pickpocket system for the Platz der Voelker: a player "goes on a theft tour" and the next eligible player who walks onto the square is either robbed or catches the thief, who is fined from the bank. Includes a criminals' ranking and a donation-point immunity. Text is German only; the code is full of PHP 8-fatal bare array keys.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Nav** "Taschendiebstahl" on the Platz der Voelker. Once per day (and with more than 1 turn left) the player can start a theft tour, costing 1 turn. This removes their own theft immunity.
 - The thief's sneaking skill (`schleichen`) is rolled with modifiers: +15 during a festival or -15 otherwise, -0..15 random, minus 3 x their crime count (max -50). The result is stored; only one thief can be active - a new thief replaces the previous one, who gets a "gave up" mail.

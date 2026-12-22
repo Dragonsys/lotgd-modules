@@ -7,6 +7,9 @@
 ## Summary
 A staff-only "book" in the Library where the admin can write an introduction and up to eleven staff rules.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Adds **Staff Primer** under "Book Shelf" in the library, only for users with any superuser flag other than SU_DOESNT_GIVE_GROTTO.
 - Pages: Opening (the `begin` text) and Rule One to Rule Eleven, each showing the matching setting. Text is written in the module settings.

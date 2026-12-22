@@ -7,6 +7,9 @@
 ## Summary
 A Library add-on that puts Chaucer's "The Knight's Tale" (a modern verse rendering, about 2,250 lines) on the Library shelves. Reading it has a 1-in-3 chance to raise the reader's experience by 5%. Shipped with the Grimm book set and built from the same template.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds "The Knights Tale" under the "Grimms Fairy Tales" nav heading, only for players whose `library` pref `card` is 1.
 - Opening the book shows the whole poem on one page, credited "Written by Geoffrey Chaucer".

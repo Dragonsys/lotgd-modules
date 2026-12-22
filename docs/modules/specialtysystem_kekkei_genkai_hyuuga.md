@@ -7,6 +7,9 @@
 ## Summary
 The Hyuuga bloodline (Byakugan and Gentle Fist) for the Shinobi Legends specialty system. It is a hidden, non-selectable specialty whose fight skills appear only for players who earned the Hyuuga bloodline through `circulum_hyuuga`.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Kekkei Genkai Hyuuga" with DK minimum -1 (never on the choice page) and `noaddskillpoints` (uses the player's total chakra).
 - The fight block appears when the player has chakra left and `circulum_hyuuga`'s `stack` pref (bloodline level) is above 0. "stack" below means that level.

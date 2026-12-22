@@ -7,6 +7,9 @@
 ## Summary
 The Uchiha bloodline (Sharingan, Mangekyō, Susanoo) for the Shinobi Legends specialty system. Hidden and not selectable; its fight skills appear for players who earned the bloodline through `circulum_uchiha`, with the Susanoo forms unlocked by the `susanoo` module's seal level.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registered as "Kekkei Genkai Uchiha" with DK minimum -1 and `noaddskillpoints` (uses total chakra). "stack" = `circulum_uchiha`'s `stack` pref, DK = dragon kills. Many effects are scaled by a factor f = 1/(1+log10(stack)).
 - Skills:

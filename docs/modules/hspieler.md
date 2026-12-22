@@ -7,6 +7,9 @@
 ## Summary
 A German-language stall for the "Platz der Völker" festival square (wettkampf module): Trajan the shell-game hustler lets players bet gold on finding a pea under one of three cups and hires out henchmen for gems.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Appears as a stall ("Zwielichter Geselle") on the festival square while the wettkampf festival is running; each game day there is a `chance`% chance he is present.
 - **Shell game:** bet up to `maxeinsatz` × player level gold. The pea's position is random (1 in 3). A correct guess pays the bet × `gewinnfaktor` (default 3, so the game is break-even on average). After `winsprotag` wins in a day he refuses to play; losses are unlimited. A running house balance is kept in the `bilanz` setting.

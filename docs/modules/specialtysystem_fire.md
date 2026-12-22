@@ -7,6 +7,9 @@
 ## Summary
 An add-on specialty ("Katon Ninjutsu", fire) for the Shinobi Legends specialty system. It adds a set of fire attack jutsu to the fight menu, paid for from the player's daily chakra pool.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Registers itself with the specialty system as **Katon Ninjutsu** (colour `` `$ ``, "Flames of destruction!"). It can be chosen as the starting specialty only by players with at least 6 dragon kills and intelligence, strength and dexterity of 12 or more.
 - In combat it adds a "Katon Ninjutsu (Fire)" block to the specialty navs. Usable chakra for this specialty is the smaller of the player's remaining chakra and their skill points in Fire. Skills unlock as usable chakra rises:

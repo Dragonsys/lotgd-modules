@@ -7,6 +7,9 @@
 ## Summary
 A short children's picture-book style story about Jenny the dog, added to the Library under a "Children's Section" heading. Flavour text only; no rewards.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - In the Library's **Shelves** page, adds "No Food for Jenny" under "Children's Section" for every player (no library card check).
 - The book has a title page plus 14 pages, with "Next"/"Previous" navs and a "Table of Contents" listing every page.

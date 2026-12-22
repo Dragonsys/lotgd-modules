@@ -7,6 +7,9 @@
 ## Summary
 A joke "dance show" stall on the Amusement Park midway. The player pays gold to pick a curtain and usually regrets it; backing out gives a small chance of a permanent hitpoint.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Appears on the Amusement Park's first street (`amusementpark-street1`) under the stall name (default "The Tent").
 - **Choose a Curtain** costs `gold` (default 200) and counts as a visit; `maxvisit` (default 3) visits per day.

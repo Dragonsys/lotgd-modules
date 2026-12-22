@@ -7,6 +7,9 @@
 ## Summary
 A flavour ride in the Amusement Park. Married players ride with their spouse; single players are paired with a random living player, and a news line reports them kissing. No stat effects.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Rides street** (`amusementpark-street2`): link under the ride's name (default "Tunnel of Love").
 - **Get on the ride**: costs `gold` (default 1000), once per day.

@@ -7,6 +7,9 @@
 ## Summary
 Base module of the German "Fertigkeiten" (skills) system. It stores seven skill values per player and handles daily/DK resets; other modules (Platz der Voelker/wettkampf, fluss, bellerophontes, jagd, kutsche and others) read the values and roll skill checks against them. On its own it has no visible content.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - Seven skills per player, each from 5 to 95 (stored as prefs): archery (bogen), climbing (klettern), cooking/herbalism (kochen), music and singing (musik), riding (reiten), sneaking and hiding (schleichen), swimming and diving (schwimmen).
 - Race bonus/malus: a race named in a `bonus…` setting gets +5 on that skill, one named in a `malus…` setting gets -5 (the +/-5 is hard-coded in lib/fert.php). Other modules can add modifiers via the `fert-mod` hook (e.g. fertitemhaendler). Effective values are capped at 100.

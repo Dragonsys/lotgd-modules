@@ -7,6 +7,9 @@
 ## Summary
 A whack-a-mole style game stall on the Amusement Park midway. Players pay to swing at dragons until the game ends, win prize vouchers for the `parkprizes` stall, and compete on a high-score list.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Midway stall** (amusement park street 1): the stall name (`name`) is shown with its keeper (`owner`). Playing costs `gold` (default 1000) and `gems` (default 0).
 - **Game**: each "Continue" is a roll of 1–60: 37 in 60 a hit (+1 point), 7 a miss, 7 a near miss, and 9 in 60 end the game (5 plain game-over misses, 2 for hitting the silver dragon Cryshalsing, 2 for hitting Rommel). Average score is about 4.

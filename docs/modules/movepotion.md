@@ -7,6 +7,9 @@
 ## Summary
 Sells single-use "Motion Potions", each tied to a destination city; drinking one teleports the player there instantly from a village, skipping normal travel.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Buying**: listed in the potion shop (potionshop module) as "Motion Potions" for `pCost` gold (default 1000). The player picks a destination from all valid cities (excluding Newbie Island and any in `notAllowed`). Free potions (`freepot`) are used first if the player has any.
 - **Using**: potions appear in the stats bar as clickable icons under "Click and use Items". On village (and grotto) pages, clicking a potion for another city moves the player there and offers "Step into the Whirlwind" to the village. Elsewhere the icons are greyed out. On the world map (worldmap/worldmapen) a list of potion links is shown too, if `allowMap`.

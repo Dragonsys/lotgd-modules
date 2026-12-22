@@ -7,6 +7,9 @@
 ## Summary
 A dunk-tank game on the Amusement Park Midway, plus a random park event that can hand out a free throw.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Dunk <tank>** nav on park street 1 (Midway). A throw costs `gold` (default 1000). Rolls 1–10:
   - 1: total miss, lose `hp` × current hitpoints (default 14%) and 2 charm (can go negative).

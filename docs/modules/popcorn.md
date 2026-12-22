@@ -7,6 +7,9 @@
 ## Summary
 Amusement Park refreshment stall selling popcorn for small random bonuses, plus a park event where the player steps in spilled popcorn.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided not to convert this one.
+
 ## What it does
 - **Refreshments nav** (street 3). Popcorn costs `gold` (default 20); up to `maxvisit` (default 4) per day. Each box, 1 in 3 each: 12-round defense x1.05 buff, +1 gem, or +1 forest fight.
 - Visiting the stall after the daily limit: -2 charm, -1 turn, 15-round defense x0.95 "Greed" debuff and a news line (each visit).
