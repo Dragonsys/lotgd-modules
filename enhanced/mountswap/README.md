@@ -9,7 +9,7 @@ Needs Resurrection Enhanced 1.8.0 or later. It replaces the old Exhausted Travel
 Download: <https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/mountswap/mountswap.zip>
 
 ## What it does
-A forest and travel special event. A weary stranger leading a mount hidden under a blanket offers to swap it for the player's
+This is a forest and travel special event. A weary stranger leading a mount hidden under a blanket offers to swap it for the player's
 own, sight unseen. It is a pure gamble: no gold or gems change hands.
 
 - **Who is offered it:** only a player who has a mount, and only while at least one other mount is flagged swappable (see
@@ -21,7 +21,7 @@ own, sight unseen. It is a pure gamble: no gold or gems change hands.
   the stables replace it (the new mount's buff and name, the old ones gone), and the game's `stable-mount` and `boughtmount`
   hooks run, so modules that name or track mounts see the change. Gold, gems and the day's feeding are not touched. The page
   shows the new mount with its description and says whether it is better or worse than the old one: a mount counts as better
-  when it costs more (its gold price plus 100 gold for each gem). A debuglog line records the swap.
+  when it costs more (its gold price plus 100 gold per gem). A debuglog line records the swap.
 - **Decline:** the stranger shrugs and leaves, and the player keeps the mount. With the setting `reveal` on he lifts the
   blanket for a moment, so the player sees which mount was turned down (the one that was held).
 - **Which mounts he may offer:** a mount is a candidate when it is switched on, flagged swappable, not the player's own and,
@@ -45,25 +45,25 @@ The module has no page of its own. The event runs under the forest (`forest.php`
 
 ## Design
 ### The chance
-The game takes only a plain number as a module's event chance, so the module registers its two events with the chances 10
-(forest) and 20 (travel), which only tell them apart, and its `collect-events` hook gives the event the value of the setting
-`forestchance` or `travelchance` on every draw, and 0 when no swap is possible for that player. The hook then shares the draw
-out among the events again, as the game does. The chance is a weight among the special events of the place: `100` is as
-likely as most of the other events, `0` turns the event off.
+Resurrection takes a plain number as an event chance and nothing else, so the module registers its events with the
+placeholder chances 10 (forest) and 20 (travel), which only tell the two apart. The real value comes from the
+`collect-events` hook. On every draw it sets the event to `forestchance` or `travelchance`, or to 0 when no swap is
+possible for that player, and then divides the draw among the events again, as the game does. The chance works as a
+weight among the place's special events: `100` is about as likely as most of the others, and `0` turns the event off.
 
 ### Safe against repeated and forged requests
-- The event only runs while the game has it open for the player (`specialinc`, set when a search or a journey draws it), so a
-  request made when no event is open does nothing.
-- The offer's page changes nothing. A GET of the swap or decline address shows the offer again.
-- "Swap mounts" and "Decline" are forms with a POST, the game's form token and a one-use action token of their own
-  (`resurrection_consume_action`). The token is bound to the player, the choice, the address the event runs under (forest or
-  road), the player's mount and the mount held, so a form made for the forest does not work on a road, a form of one choice
-  does not carry out the other, a form used once is refused when it is sent again, and a form is refused when the player's mount
+- The event runs only while the game has it open for the player (`specialinc`, set when a search or a journey draws
+  it), so a request sent with no event open does nothing.
+- The offer's page changes nothing, and a GET of the swap or decline address just shows the offer again.
+- "Swap mounts" and "Decline" are POST forms that carry the game's form token and a one-use action token
+  (`resurrection_consume_action`). The action token is tied to the player, the choice, the address the event runs under
+  (forest or road), the player's mount and the mount held. A form made for the forest therefore fails on a road, and a
+  form for one choice cannot carry out the other. Sending a used form again is refused, and so is a form whose mount
   changed after it was shown. A refused request changes nothing and ends on the game's refusal page, with a way back.
-- The change itself is made in the game's player mutation (`resurrection_player_mutation`): one transaction that locks the
-  account and the mount's row, refuses to run if the account changed since the page was loaded (two clicks at once), and checks
-  everything again (the mount is switched on, flagged, not the player's own and allowed by the dragon kill rule) before it
-  writes the mount, the buff and the cleared event state together.
+- The swap itself happens in the game's player mutation (`resurrection_player_mutation`): one transaction that locks
+  the account and the mount's row, stops if the account changed since the page loaded (two clicks at once), and checks
+  everything again (the mount is switched on, flagged, not the player's own and allowed by the dragon kill rule) before
+  it writes the mount, the buff and the cleared event state together.
 
 ## Installing on Resurrection
 1. Unzip `mountswap.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts

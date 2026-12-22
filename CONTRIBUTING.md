@@ -41,7 +41,7 @@ A newer version **replaces** the archived copy: it does not sit beside it, so th
 one module. It replaces the old copy only once the maintainer has verified it, for example that it matches the
 download source you gave. Until then the old copy stays, and your pull request waits.
 
-You must state:
+The pull request has to say two things:
 
 - **The download source.** Give the URL, or say exactly where the module came from (a repository and folder, an
   archive or zip file name and the site it was downloaded from, or the Wayback Machine address). Each module page names
@@ -200,17 +200,17 @@ the module's README. The compatible list only names versions that were tested, s
   description and About text say what the module is, not who wrote it.
 - **No email addresses** in the docs, READMEs or module text you add. Use a name or a link to a repository or page.
 - **Images and banners.** Only add pictures you may share. A module's banner picture goes in
-  `assets/<module>/scene.webp` with a `LICENSE` file beside it that says who made the picture, under what licence, and
+  `assets/<module>/scene.webp` with a `LICENSE` file beside it that says who generated or supplied the picture, under what licence, and
   what credit to give (see [converted/abc/assets/abc/LICENSE](converted/abc/assets/abc/LICENSE)). If you generated the
   picture, say it was generated. Do not include the prompts used to generate it, in the files, the docs, the issue or
   the pull request. Pictures that came with an archived original are kept as they were.
 - **Do not edit the compatible list.** [compatible-modules.json](compatible-modules.json) and
-  `compatible-modules.json.sig` are made and signed by the maintainer, with
+  `compatible-modules.json.sig` are built and signed by the maintainer, with
   [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py), once the maintainer has verified a module
   and marked it ✅ or ✨. Do not edit them, and do not run the build in your pull request: it needs a secret key you do
   not have. The list names each tested module's version and the SHA-256 of every PHP file, so the game installs a
   module only while its files are exactly the tested ones. For that reason a change to a tested module's PHP means a new
-  version, and the maintainer makes the list again from the merged commit.
+  version, and the maintainer rebuilds the list from the merged commit.
 - **Security.** If you find a security problem in a module in `converted/` or `enhanced/`, report it privately: open the
   repository's **Security** tab and choose **Report a vulnerability**. Do not open a public issue or pull request for
   it until it is fixed. The archived originals in `classic-lotgd/` and `improbable-island/` are never patched, so their

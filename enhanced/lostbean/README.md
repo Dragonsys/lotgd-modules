@@ -13,14 +13,14 @@ A short beginner quest on the [Quest Hall](../questhall/README.md). A worried be
 
 The quest is taken and played in the Quest Hall; it adds nothing to the village menu.
 
-1. **The offer (two ways in).** The farmer's request is on the Quest Hall's quest board, under "Quests on offer", with an Accept button: "The Lost Bean: A bean farmer has lost the last bean of his seed." The same farmer can also stop the player in the village (a village event): "Offer to help" starts the quest; "Walk on" changes nothing, and the event can come again later. Both ways in only come to a player who may start the quest (see "Limits") and only in the quest's village, and both show the same request and the same thanks.
+1. **The offer (two ways in).** The farmer's request is on the Quest Hall's quest board, under "Quests on offer", with an Accept button: "The Lost Bean: A bean farmer has lost the last bean of his seed." The same farmer can also stop the player in the village (a village event). "Offer to help" starts the quest, and "Walk on" changes nothing, so the event can come again later. Both ways in come only to a player who may start the quest (see "Limits") and only in the quest's village, and both show the same request and the same thanks.
 2. **The peddler (Quest Hall).** While the quest is at step 1, the Quest Hall shows the button "Look for the peddler" under the quest. The peddler never took the bean, but a squirrel raided the sacks by his cart and ran off toward the forest. The quest log says "Learned that a squirrel took the bean".
-3. **The hoard (forest event).** Only at step 2. The player finds a squirrel's hoard in a hollow log, with the speckled bean among the acorns. "Take the bean" moves the quest on (the quest log says "Found the bean"); "Leave it" changes nothing, and the event can come again. When the bean is taken, the squirrel may bite (the `bitechance` setting): up to 5 percent of the player's maximum hit points, and never the last hit point.
+3. **The hoard (forest event).** This happens only at step 2. The player finds a squirrel's hoard in a hollow log, with the speckled bean among the acorns. "Take the bean" moves the quest on (the quest log says "Found the bean"), and "Leave it" changes nothing, so the event can come again. When the bean is taken, the squirrel may bite (the `bitechance` setting): up to 5 percent of the player's maximum hit points, and never the last hit point.
 4. **The return (Quest Hall).** At step 3 the Quest Hall shows the button "Return the bean to the farmer". The farmer is delighted and the quest is completed, which gives the rewards below. A reloaded page pays nothing again.
 
-Every page checks the step on the server again, so a button kept from an earlier page does nothing. The Quest Hall shows the text of the current step: 1, ask the peddler: in the Quest Hall, use "Look for the peddler"; 2, search the forest for the squirrel's hoard; 3, bring the bean back to the farmer: in the Quest Hall, use "Return the bean to the farmer". The buttons work only while the player is in the quest's village (the `village` setting).
+Every page checks the step on the server again, so a button kept from an earlier page does nothing. The Quest Hall shows the text of the current step: at step 1, ask the peddler (in the Quest Hall, use "Look for the peddler"); at step 2, search the forest for the squirrel's hoard; at step 3, bring the bean back to the farmer (in the Quest Hall, use "Return the bean to the farmer"). The buttons work only while the player is in the quest's village (the `village` setting).
 
-The default rewards are 100 experience plus 25 for each level, 100 gold plus 50 for each level, 1 gem and 3 quest points. They are settings, so an administrator can change them.
+The default rewards are 100 experience plus 25 per level, 100 gold plus 50 per level, 1 gem and 3 quest points. They are settings, so an administrator can change them.
 
 ## Installing on Resurrection
 Needs Resurrection Enhanced 1.8.0 or later.
@@ -49,13 +49,17 @@ The banner picture is shown through the game's `scene` hook.
 | repeatable | The quest can be done again after it is completed. Off: it is never offered again once completed | bool | off |
 | repeat_days | Real days after completing before it is offered again; used only when repeatable is on (0 is no wait) | int | 7 |
 | reward_exp | Experience | int | 100 |
-| reward_explevel | More experience for each level | int | 25 |
+| reward_explevel | More experience per level | int | 25 |
 | reward_gold | Gold | int | 100 |
-| reward_goldlevel | More gold for each level | int | 50 |
+| reward_goldlevel | More gold per level | int | 50 |
 | reward_gems | Gems | int | 1 |
 | reward_quest | Quest points | int | 3 |
 
-The two percentages are a share of the events, not a weight against them. The game first decides, with its own village and forest event settings, whether a special event happens at all. If one does, then while the quest's conditions hold the farmer (or the hoard) is that event in `startchance` (or `findchance`) percent of the cases, and the other events at that place share the rest in the proportions they had. At 50, half of the forest's events are the hoard for a player at step 2, however many other forest events there are; the player still has to meet a forest event first, so the game's own forest event chance applies on top. At 100 the quest's event is the only event; at 0 it never comes and the other events share the draw as if it were not there. When the conditions do not hold (the player is on no matching step, cannot start the quest, or is in another village), the quest's event is never drawn and the other events are unchanged.
+The two percentages are a share of the events, not a weight against them. The game first decides, with its own village and forest event settings, whether a special event happens at all. If one does, then while the quest's conditions hold, the farmer (or the hoard) is that event in `startchance` (or `findchance`) percent of the cases, and the other events at that place share the rest in the proportions they had.
+
+At 50, half of the forest's events are the hoard for a player at step 2, however many other forest events there are, though the player still has to meet a forest event first, so the game's own forest event chance applies on top. At 100 the quest's event is the only event. At 0 it never comes and the other events share the draw as if it were not there.
+
+When the conditions do not hold (the player is on no matching step, cannot start the quest, or is in another village), the quest's event is never drawn and the other events are unchanged.
 
 ## Preferences
 Kept by the module (administrators can see them on the Accounts page).
@@ -65,8 +69,8 @@ Kept by the module (administrators can see them on the Accounts page).
 | queststep | Step of the quest, kept by the Quest Hall (view only) |
 
 ## Limits
-- The Quest Hall decides who may start the quest: a player who is on fewer quests than the hall's `maxquests` setting allows (1 by default), who is not on it and has not finished it (unless `repeatable` is on and `repeat_days` days have passed since), within the level and dragon kill limits above, and who has finished the quest named in `req_quest` (if any). By default that is levels 1 to 3, with no limit on dragon kills (a limit of 0 means none). A superuser may skip the level, dragon kill and `req_quest` limits while `req_superuser` is on, to test it, but never the finished or waiting rule.
-- Once completed, the quest is not offered again unless `repeatable` is switched on; then it is offered again after `repeat_days` real days (7 by default, 0 for no wait), restarts at step 1 and pays its rewards each time. How many quests a player may be on at once is the Quest Hall's `maxquests` setting (1 by default).
+- The Quest Hall decides who may start the quest. The player must be on fewer quests than the hall's `maxquests` setting allows (1 by default), must not be on this one or have finished it (unless `repeatable` is on and `repeat_days` days have passed since), must be within the level and dragon kill limits above, and must have finished the quest named in `req_quest` (if any). By default that means levels 1 to 3, with no limit on dragon kills (a limit of 0 means none). A superuser may skip the level, dragon kill and `req_quest` limits while `req_superuser` is on, to test it, but never the finished or waiting rule.
+- Once completed, the quest is not offered again unless `repeatable` is switched on. Then it is offered again after `repeat_days` real days (7 by default, 0 for no wait), restarts at step 1 and pays its rewards each time. How many quests a player may be on at once is the Quest Hall's `maxquests` setting (1 by default).
 - The module does nothing at a dragon kill: the game and the Quest Hall keep the player's progress.
 
 ## Credits
