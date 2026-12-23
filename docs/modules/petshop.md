@@ -7,6 +7,9 @@
 ## Summary
 A village pet shop: players buy one pet (common or exotic), name it, pay daily upkeep, and get flavour text around the game; some pets can attack in battle and some give charm. Pets can be gifted to other players. It has a SQL injection in the gift search, a double payout on selling, and an install statement that fails on current MySQL.
 
+## Resurrection compatibility
+**Not planned for conversion.** A pet shop with daily upkeep, gifts and pets in battle is a lot to keep running for the little play it adds, so I'm not carrying it forward.
+
 ## What it does
 - **Village nav** (market section) in `petshoploc`.
 - **Shop**: list Common or Exotic pets the player qualifies for (by `petdk` dragon kills) with gold/gem prices and descriptions; view details; buy (choose gender and name); rename; sell back for half price.

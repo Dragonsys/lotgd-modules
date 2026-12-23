@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf for selling Witch Garden potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale). Inherits the Bazaar's exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shelf for Witch Garden potion ingredients that needs `bazaar`, which is not planned, and `witchgarden`.
+
 ## What it does
 - **Seller**: "Ingredient Shelf" add/remove; pick an ingredient, quantity and price. Ingredients move between the player's `witchgarden` prefs and the stall.
 - **Buyer**: one buy nav per stocked ingredient, one unit per purchase.

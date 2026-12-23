@@ -7,6 +7,9 @@
 ## Summary
 A large admin-stocked shop selling magical rings, amulets, weapons, armor, cloaks, helmets, gloves, boots and miscellaneous items that permanently change attack, defense, charm, max HP, turns and favor. Includes an item editor, gifts between players, rare (limited-stock) items, a charm discount and an optional donator-only mode.
 
+## Resurrection compatibility
+**Not planned for conversion.** A large admin-stocked shop of rings and gear with permanent stat boosts adds little to play, so I'm leaving it out.
+
 ## What it does
 - **Access**: a nav in the village market section, either in `shoploc` or in every village (`shopall`). With `shopappear` = Village the player needs `dkreq` dragon kills; with `shopappear` = Hunter's Lodge the player must buy a pass in the Lodge for `pointsreq` donation points (permanent).
 - **Shopping**: categories are listed if any item's DK requirement is met (weapons/armor hidden for specialty `MN`). Item lists are paged (`shownum` per page) with price, stock ("Many", count, or Sold Out) and optional short descriptions. Preview shows the long description and optionally stats (`showstats`).

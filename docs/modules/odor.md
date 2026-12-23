@@ -7,6 +7,9 @@
 ## Summary
 A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. Very smelly players get a title and a combat buff. Part of the text is German.
 
+## Resurrection compatibility
+**Not planned for conversion.** A hygiene system where players get smellier every day and must bathe, with part of its text in German. I'm leaving it out along with `usechow`.
+
 ## What it does
 - **Odor level** (pref `odor`) is shown as a 0-100% bar in Vital Info (20 = 100%).
 - Odor rises by `newday` each new day, by 1 after a won fight and by 2 after a lost fight (each with a 1 in 3 chance). Reset to 0 on dragon kill.

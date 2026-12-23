@@ -7,6 +7,9 @@
 ## Summary
 A forest event with a freshly killed animal by the trail. The player's choice shifts their alignment (good or evil) and gives a small reward or penalty: charm, a full heal, or a specialty level.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event about a dead animal by the trail, with a small reward or penalty, adds little to play.
+
 ## What it does
 - Forest event, chance 100 (always), no daily limit in practice (see notes).
 - Choices:

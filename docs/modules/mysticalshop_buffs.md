@@ -7,6 +7,9 @@
 ## Summary
 Add-on for the Equipment Shop (`mysticalshop`) that lets admins define combat buffs and attach one to each shop item. Owners of the item get the buff when they buy it and on every new day. The author warns it can be very unbalancing.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is an add-on for `mysticalshop`, which is not planned, and its author warns it can be very unbalancing.
+
 ## What it does
 - Adds "Go to Buff Manager" to the Equipment Editor. The manager offers: Create New Buff, Add Buff to Item (pick item and buff from drop-downs; "none" removes it), View List of Buffs (edit/delete), View List of Items with Buffs, and instructions.
 - The buff form covers name, round/wear-off/effect messages, rounds (-1 unlimited), attack/defense multipliers, invulnerable, regen, minions and min/max damage, lifetap, damage shield and badguy modifiers. Fields accept core dynamic-buff expressions such as `<charm>` or `round(<maxhitpoints>/10)`.

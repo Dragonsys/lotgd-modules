@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf for selling Ramius favor (deathpower) to other players for gold. Inherits the Bazaar's negative-quantity and negative-price exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shelf for selling Ramius favor through `bazaar`, which is not planned.
+
 ## What it does
 - **Seller**: "Favor Shelf" add/remove. Adding moves favor from the player's `deathpower` into the stall at a per-point gold price.
 - **Buyer**: buy 1, 5, 10 or 50 favor (5/10/50 shown only if stocked). Favor goes to the buyer; gold to the seller's revenue.

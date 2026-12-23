@@ -6,9 +6,9 @@
 - ✅ **Converted** (284)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (401)
+- ➖ **Not Started** (370)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1085)
+- ❌ **Not Planned** (1116)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -238,7 +238,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ➖ | [Schafweide](modules/schafweide.md) (`schafweide`) | German-language admin tool against players with unsuitable names. **Not started:** Would need a complete rewrite: it is German-only and broken on PHP 8. |
 | ❌ | 🔴 | ❌ | [Server Cost Log](modules/servercostlog.md) (`servercostlog`) | A grotto tool for the server owner to record hosting payments and compare them month by month against PayPal donations in the core `paylog`. Admin-only bookkeeping; no player impact. **Not planned:** Owner bookkeeping. |
 | ❌ | 🔴 | ❌ | [Server FAQ](modules/faq.md) (`faq`) | Replaces the core FAQ link with a popup FAQ whose articles are supplied by other modules (in this repo `superuserList` adds a "Superusers" article). **It lets anyone, including logged-out visitors, call any PHP function on the server; do not enable it.** **Not planned:** It lets anyone run any PHP function. The core may get its own FAQ hook that modules can use instead. |
-| ❌ | 🔴 | ➖ | [Server Mail](modules/servermail.md) (`servermail`) | An admin tool for sending a system mail to groups of players (everyone, admins, non-admins, clanless, a clan, or one account), from System, yourself or any account id. |
+| ❌ | 🔴 | ❌ | [Server Mail](modules/servermail.md) (`servermail`) | An admin tool for sending a system mail to groups of players (everyone, admins, non-admins, clanless, a clan, or one account), from System, yourself or any account id. **Not planned:** The game's own mail already covers staff bulk mail. |
 | ❌ | 🟡 | ✅ | [Server Maintenance Suspension](modules/serversuspend.md) (`serversuspend`) | A maintenance switch: while active, the game is closed to everyone except superusers with module-management or megauser rights. |
 | ❌ | 🔴 | ❌ | [Serverbalance](modules/serverbalance.md) (`serverbalance`) | Collects simple statistics at each dragon kill (average game days taken and gold on hand, and number of players, per dragon-kill count) and shows them as a table for megausers. **Not planned:** Its Clear Stats does not work and its averages are unreliable. |
 | ❌ | 🔴 | ❌ | [Serverdisclaimer](modules/serverdisclaimer.md) (`serverdisclaimer`) | A static disclaimer page linked from the login page and the village. The text is Shinobi Legends' own, including the original server holder's name and postal address, so it must be rewritten before use anywhere else. **Not planned:** It uses another server's operator address. |
@@ -259,7 +259,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟢 | ❌ | [Superuser Link](modules/sulink.md) (`sulink`) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. **Not planned:** The game already shows staff links on every page. |
 | ❌ | 🔴 | ❌ | [Superuser List](modules/superuserList.md) (`superuserList`) | Adds a "Superusers" article to the modular FAQ from Legend of the Blue Dragon, listing chosen staff members with their names and email addresses. It does nothing without the `faq` module. **Not planned:** `stafflist` does the same job and is not planned either. |
 | ❌ | 🟡 | ❌ | [Superuser Login](modules/sulogin.md) (`sulogin`) | Provides a separate login page at `index.php?op=backdoor` so staff can log in when the home page hides the login form because the server is full. **Not planned:** An older version of `visalogin`, the same staff login page with a visa preference and a hook added. |
-| ❌ | 🔴 | ➖ | [Superuser Messaging](modules/supermessage.md) (`supermessage`) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. |
+| ❌ | 🔴 | ❌ | [Superuser Messaging](modules/supermessage.md) (`supermessage`) | A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user. **Not planned:** The game's own mail covers staff bulletins. |
 | ❌ | 🟢 | ✅ | [Superuser: Create a Character from the Grotto](modules/sucreate.md) (`sucreate`) | Lets staff open the normal character creation page from the Grotto and create accounts for other people while logged in. |
 | ❌ | 🟢 | ❌ | [Suspension Announce](modules/suspendannounce.md) (`suspendannounce`) | Shows a large red "the server will be suspended for maintenance shortly, please log out" banner, with an admin-set reason, on every page. Activate it shortly before maintenance and deactivate it afterwards; it does not block anything itself. **Not planned:** The game is getting a maintenance closure of its own ([lotgd-resurrection-enhanced#230](https://github.com/Dragonsys/lotgd-resurrection-enhanced/issues/230)). |
 | ❌ | 🟢 | ❌ | [Thawte Seal on homepage](modules/thawteseal.md) (`thawteseal`) | Shows a Thawte SSL "site seal" on the login (index) page when the page is served over HTTPS. Only useful if your certificate is from Thawte and the seal service still exists. **Not planned:** Loads a script from Thawte, which Resurrection refuses (nothing from other sites), and Thawte's seal service is retired. |
@@ -338,14 +338,14 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Bazaar Alternate Currencies](modules/bazaarcurrency.md) (`bazaarcurrency`) | A Bazaar shelf that lets players sell their `altcurrency` balances to other players for gold. |
-| ❌ | 🔴 | ➖ | [Bazaar Deathpower](modules/bazaardeathpower.md) (`bazaardeathpower`) | A Bazaar shelf for selling Ramius favor (deathpower) to other players for gold. |
-| ❌ | 🔴 | ➖ | [Bazaar GC Prof](modules/bazaargcprof.md) (`bazaargcprof`) | A Bazaar shelf for selling raw and refined materials from a "GC" profession module (default `gcherblore`). |
-| ❌ | 🔴 | ➖ | [Bazaar Gems](modules/bazaargems.md) (`bazaargems`) | A Bazaar shelf for selling gems to other players for gold. |
-| ❌ | 🔴 | ➖ | [Bazaar GP Prof](modules/bazaargpprof.md) (`bazaargpprof`) | A Bazaar shelf for selling ores and bars from a "GP" profession module (default `gpmining`). |
-| ❌ | 🔴 | ➖ | [Bazaar Item System](modules/bazaaritemsystem.md) (`bazaaritemsystem`) | A Bazaar shelf ("General Shelf") for selling items from the inventory/item system to other players. |
-| ❌ | 🔴 | ➖ | [Bazaar Witch Garden](modules/bazaarwitch.md) (`bazaarwitch`) | A Bazaar shelf for selling Witch Garden potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale). |
-| ❌ | 🔴 | ➖ | [The Bazaar](modules/bazaar.md) (`bazaar`) | A player-run market: each player can open a named stall in a village and sell goods to other players for gold. |
+| ❌ | 🔴 | ❌ | [Bazaar Alternate Currencies](modules/bazaarcurrency.md) (`bazaarcurrency`) | A Bazaar shelf that lets players sell their `altcurrency` balances to other players for gold. **Not planned:** Needs `bazaar` and `altcurrency`; the bazaar set is not planned. |
+| ❌ | 🔴 | ❌ | [Bazaar Deathpower](modules/bazaardeathpower.md) (`bazaardeathpower`) | A Bazaar shelf for selling Ramius favor (deathpower) to other players for gold. **Not planned:** A favor shelf for `bazaar`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Bazaar GC Prof](modules/bazaargcprof.md) (`bazaargcprof`) | A Bazaar shelf for selling raw and refined materials from a "GC" profession module (default `gcherblore`). **Not planned:** A profession shelf for `bazaar`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Bazaar Gems](modules/bazaargems.md) (`bazaargems`) | A Bazaar shelf for selling gems to other players for gold. **Not planned:** A gem shelf for `bazaar`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Bazaar GP Prof](modules/bazaargpprof.md) (`bazaargpprof`) | A Bazaar shelf for selling ores and bars from a "GP" profession module (default `gpmining`). **Not planned:** A profession shelf for `bazaar`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Bazaar Item System](modules/bazaaritemsystem.md) (`bazaaritemsystem`) | A Bazaar shelf ("General Shelf") for selling items from the inventory/item system to other players. **Not planned:** Needs `bazaar`, which is not planned, and the inventory system. |
+| ❌ | 🔴 | ❌ | [Bazaar Witch Garden](modules/bazaarwitch.md) (`bazaarwitch`) | A Bazaar shelf for selling Witch Garden potion ingredients (monkhood, basilisk venom, hemlock, mandrake, obsidian dragon scale). **Not planned:** Needs `bazaar`, which is not planned, and `witchgarden`. |
+| ❌ | 🔴 | ❌ | [The Bazaar](modules/bazaar.md) (`bazaar`) | A player-run market: each player can open a named stall in a village and sell goods to other players for gold. **Not planned:** A large stall system with seven add-ons, open to negative-number exploits. |
 
 ## Bio
 
@@ -723,8 +723,8 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Equipment Buffs](modules/mysticalshop_buffs.md) (`mysticalshop_buffs`) | Add-on for the Equipment Shop (`mysticalshop`) that lets admins define combat buffs and attach one to each shop item. |
-| ❌ | 🔴 | ➖ | [Equipment Shop](modules/mysticalshop.md) (`mysticalshop`) | A large admin-stocked shop selling magical rings, amulets, weapons, armor, cloaks, helmets, gloves, boots and miscellaneous items that permanently change attack, defense, charm, max HP, turns and favor. |
+| ❌ | 🔴 | ❌ | [Equipment Buffs](modules/mysticalshop_buffs.md) (`mysticalshop_buffs`) | Add-on for the Equipment Shop (`mysticalshop`) that lets admins define combat buffs and attach one to each shop item. **Not planned:** Buffs for `mysticalshop`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Equipment Shop](modules/mysticalshop.md) (`mysticalshop`) | A large admin-stocked shop selling magical rings, amulets, weapons, armor, cloaks, helmets, gloves, boots and miscellaneous items that permanently change attack, defense, charm, max HP, turns and favor. **Not planned:** A big item shop that adds little. |
 
 ## Event
 
@@ -833,7 +833,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [12 year olds beat up players](modules/kids.md) (`kids`) | A forest event that punishes veteran players: once a player has `dks` dragon kills, a gang of 12-year-olds with bats takes away some permanent max hitpoints. |
 | ❌ | 🟡 | ✅ | [Adventures of 2 Warriors](modules/twowarriors.md) (`twowarriors`) | A joke forest event about two named warriors (by default the author's friends Lykidy and Nightsflame). |
-| ❌ | 🔴 | ➖ | [Alignment Events](modules/alignmentevents.md) (`alignmentevents`) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). |
+| ❌ | 🔴 | ❌ | [Alignment Events](modules/alignmentevents.md) (`alignmentevents`) | A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). **Not planned:** Twelve small forest choices that add little. |
 | ❌ | 🟡 | ✅ | [Altar](modules/altar.md) (`altar`) | A forest event with an altar holding six items. |
 | ❌ | 🟢 | ❌ | [Alter Mann im Wald](modules/strangeoldman.md) (`strangeoldman`) | A German-language version of the core "old man in the forest" event: a strange old man hits the player with a stick (charm up or down) or asks to be walked back to the village for a reward. **Not planned:** A one-screen event with one small effect and no real choice. |
 | ❌ | 🟢 | ❌ | [Annoying Kid](modules/annoyingkid.md) (`annoyingkid`) | A one-page joke event in the forest and on travel: a warrior shoves a whining kid, and the player either picks up a dropped gem or is knocked into a ditch. **Not planned:** A one-screen event with one small effect and no real choice. |
@@ -937,7 +937,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟢 | ❌ | [Guiniveres Smile](modules/smile.md) (`smile`) | A one-page forest event: a noble lady rides past and smiles at the player, who gains 1 charm. **Not planned:** A one-screen event with one small effect and no real choice. |
 | ❌ | 🟢 | ✅ | [Gypsy Camp](modules/gypsycamp.md) (`gypsycamp`) | A forest event where the player wanders into a gypsy camp and picks one of eight activities, each a 50/50 gamble on hitpoints, forest fights, charm, gold or a buff. |
 | ❌ | 🟢 | ✅ | [Hall of Myths](modules/hallofmyth.md) (`hallofmyth`) | A forest event at a temple altar where the player can pray, offer all their gold, or sacrifice themselves. |
-| ❌ | 🟡 | ➖ | [Heads Hunter](modules/headhunters.md) (`headhunters`) | An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. |
+| ❌ | 🟡 | ❌ | [Heads Hunter](modules/headhunters.md) (`headhunters`) | An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. **Not planned:** An Italian-only bounty hunter that depends on `jail`, which is not planned. |
 | ❌ | 🟢 | ✅ | [Hollow Tree Finds](modules/hollowtreefind.md) (`hollowtreefind`) | A short forest event: the player reaches into a hollow tree and finds gems or gold, or gets bitten by a snake and loses forest fights. |
 | ❌ | 🟢 | ❌ | [Hoodlems](modules/hoodlems.md) (`hoodlems`) | A tiny forest event: hoodlems either beat the player up (lose a forest fight) or the player avoids them and gains one. **Not planned:** A tiny forest event that only gives or takes a forest fight. |
 | ❌ | 🔴 | ❌ | [Jail Tease](modules/jailinator.md) (`jailinator`) | A joke forest event: a retired sheriff offers to jail any player for a day, but if the player names someone, the sheriff only reports the attempt in the news and the player loses alignment. **Not planned:** Needs the `jail` system, which is not converted. |
@@ -1025,7 +1025,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Tattoo Monster](modules/tatmonster.md) (`tatmonster`) | A forest fight against a three-headed beast whose strength depends on how many tattoos the player has bought from Petra: more tattoos make it weaker. **Not planned:** It builds on the tattoos from Petra's parlour, and Petra is not planned either. |
 | ❌ | 🟢 | ❌ | [Team Samui](modules/samui.md) (`samui`) | A Naruto-themed forest event: three Kumogakure ninja (Karui, Omoi, Samui) ask about Uchiha Sasuke. The player can help, refuse, flee or fight; the fight scales with the player's level and can involve all three. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
 | ❌ | 🟢 | ✅ | [The Balrog](modules/balrog.md) (`balrog`) | A rare, hard forest boss for veteran players: a Balrog attacks near the village. |
-| ❌ | 🔴 | ➖ | [The Corpse in the Forest](modules/forestcorpse.md) (`forestcorpse`) | A forest event with a freshly killed animal by the trail. |
+| ❌ | 🔴 | ❌ | [The Corpse in the Forest](modules/forestcorpse.md) (`forestcorpse`) | A forest event with a freshly killed animal by the trail. **Not planned:** A small forest event that adds little. |
 | ❌ | 🟡 | ❌ | [The Dragon Attacks](modules/dragonattack.md) (`dragonattack`) | Pushes players who linger at level 15 into fighting the Green Dragon: after a grace period, the dragon can swoop down in the forest or while travelling and carry them to its cave. **Not planned:** A clean-room rewrite replaces it, so the conversion is withdrawn. Replaced by [The Dragon Hunts](modules/dragonhunt.md) (`dragonhunt`), a new module that warns players first, with signs of the dragon in the village and the forest, and then has the dragon swoop down and carry them to its cave. |
 | ❌ | — | ✨ | [The Dragon Hunts](modules/dragonhunt.md) (`dragonhunt`) | A new module that takes its idea from The Dragon Attacks above: players who stay at level 15 without facing the Green Dragon are pushed into it. After a grace period the dragon shows signs of itself in the village and the forest, and when the signs are over a forest or travel special event has it swoop down and carry the player to its cave, where the normal Green Dragon fight begins and cannot be fled. |
 | ❌ | 🔴 | ❌ | [The Evil Punishers - Swifter and Sharper](modules/evil_punishers.md) (`evil_punishers`) | An "evil" counterpart to the Punishers forest event: in the village of Kirigakure a band of evil ninja (ANBU) attacks good-aligned players, ignores neutral ones and heals evil ones. Elsewhere it hands off to the normal `punishers` module if that is active. **Not planned:** The mirror of `punishers` that only runs in a village named "Kirigakure" (a Shinobi Legends village). |
@@ -1035,7 +1035,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟡 | ❌ | [The Mad Hatter](modules/madhatter.md) (`madhatter`) | A once-per-day forest event with a mad dwarf in a giant hat. **Not planned:** A once-per-day forest event with little to it; its hat enlargement needs `haberdasher`, which is not planned. |
 | ❌ | 🟡 | ✅ | [The Mad Monk](modules/madmonk.md) (`madmonk`) | A forest event where the player finds a monk in a ruined tower. |
 | ❌ | 🔴 | ❌ | [The penguin Lady](modules/penguinlady.md) (`penguinlady`) | A two-part daily event, a penguin reskin of CortalUX's Squirrel Lady. A madman in the village asks for help, and the player then meets the thread-stealing penguins in the forest, to fight them for a big gold reward or try to bribe them. **Not planned:** It is a penguin reskin of `squirrellady` with stronger monsters, and `squirrellady` already covers it. |
-| ❌ | 🔴 | ➖ | [The Punishers - Swift and Sharp](modules/punishers.md) (`punishers`) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. |
+| ❌ | 🔴 | ❌ | [The Punishers - Swift and Sharp](modules/punishers.md) (`punishers`) | A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed. **Not planned:** A vigilante punishment event, like the jail set. |
 | ❌ | 🟢 | ✅ | [The RSP gnome](modules/rspgnome.md) (`rspgnome`) | A forest special event where a three-armed gnome challenges the player to rock-paper-scissors for gold. |
 | ❌ | 🔴 | ➖ | [The Squirrel Lady](modules/squirrellady.md) (`squirrellady`) | A two-part event: in the village a mad lady (Lady Kate Grillet) complains that squirrels stole her bird feeder; later the same day the player may meet the squirrels in the forest and fight or bribe them. |
 | ❌ | 🟢 | ✅ | [The Strange Rock](modules/rock.md) (`rock`) | A small forest event: the player trips over a rock that may hold gold or bounce back and cost charm. |
@@ -1048,7 +1048,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Treasure Chest](modules/treasure.md) (`treasure`) | A forest event in which the player climbs a cliff to a treasure chest with a coloured lock and, if they carry a matching key item, opens it for a random reward (or death). Depends on the inventory system and on key/reward items existing in it. **Not planned:** Only matters with the Inventory system (`inventory`), which is not converted. |
 | ❌ | 🟡 | ✅ | [Trogdor the Burninator](modules/trogdor.md) (`trogdor`) | A joke forest event (Homestar Runner's Trogdor): investigating a strange light either gets the player burninated (killed) or gives them a gem. |
 | ❌ | 🟢 | ❌ | [Tsunade's Field Trip](modules/tsunade.md) (`tsunade`) | A Naruto-themed forest event with Tsunade and Sakura: gamble with Tsunade, help Sakura and test her elixir, or walk away. Outcomes range from gold and buffs to losing all gold or dying. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): a Naruto forest event with that series' characters. |
-| ❌ | 🔴 | ➖ | [Two Fighters](modules/twofighters.md) (`twofighters`) | A forest event where the player finds two men fighting, each claiming the other is a bandit. |
+| ❌ | 🔴 | ❌ | [Two Fighters](modules/twofighters.md) (`twofighters`) | A forest event where the player finds two men fighting, each claiming the other is a bandit. **Not planned:** A short forest event that adds little. |
 | ❌ | 🟡 | ❌ | [Valentine](modules/valentine.md) (`valentine`) | A Valentine's Day random event: a hooded figure asks the player to be their valentine, and saying yes earns 1–5 gems the next morning. Despite the theme, the event is not limited to February 14 (see Notes). **Not planned:** I'm not offering holiday modules on Resurrection Enhanced, and this one is built around Valentine's Day. |
 | ❌ | 🟢 | ✅ | [Vampire Lord](modules/vampirelord.md) (`vampirelord`) | A forest event where the player can visit a vampire lord's castle once and beg for strength, vitality or wealth, at the cost of permanent max hit points. |
 | ❌ | 🔴 | ❌ | [Vampire Lord's Bride](modules/vampirelord_bride.md) (`vampirelord_bride`) | A forest event in which the player stumbles onto the wedding scene of the Vampire Lord's bride. Depending on alignment and choices she rewards the player, resets their alignment with a kiss, or fights them with a scripted AI. Tied to Shinobi Legends (alignment, curse seal, inventory, Bleach/Naruto names). **Not planned:** Naruto or Bleach content for a system that is not converted or not planned. |
@@ -1095,11 +1095,11 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Mad Max](modules/madmax.md) (`madmax`) | "Mad Max - TwentyOne", a multi-player bluffing dice game (the German drinking game *Mäxchen*) played turn by turn inside the `playergames` parlor. |
+| ❌ | 🔴 | ❌ | [Mad Max](modules/madmax.md) (`madmax`) | "Mad Max - TwentyOne", a multi-player bluffing dice game (the German drinking game *Mäxchen*) played turn by turn inside the `playergames` parlor. **Not planned:** A dice minigame for `playergames`, which is not planned. |
 | ❌ | 🔴 | ➖ | [Minesweeper](modules/minesweeper.md) (`minesweeper`) | A classic Minesweeper game played in the village for forest turns, with gold rewards and best-time Hall of Fame lists. |
-| ❌ | 🔴 | ➖ | [Player Games](modules/playergames.md) (`playergames`) | A "Gameparlor" framework for turn-based multiplayer games between players. |
-| ❌ | 🔴 | ➖ | [UNO](modules/uno.md) (`uno`) | A multiplayer UNO card game played turn by turn through the playergames parlour. |
-| ❌ | 🔴 | ➖ | [Word Python](modules/wordpython.md) (`wordpython`) | A turn-based storytelling game for the `playergames` parlor: players take turns adding one sentence each to a shared story. |
+| ❌ | 🔴 | ❌ | [Player Games](modules/playergames.md) (`playergames`) | A "Gameparlor" framework for turn-based multiplayer games between players. **Not planned:** A parlor for thin minigames. |
+| ❌ | 🔴 | ❌ | [UNO](modules/uno.md) (`uno`) | A multiplayer UNO card game played turn by turn through the playergames parlour. **Not planned:** A card minigame for `playergames`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Word Python](modules/wordpython.md) (`wordpython`) | A turn-based storytelling game for the `playergames` parlor: players take turns adding one sentence each to a shared story. **Not planned:** A story minigame for `playergames`, which is not planned. |
 
 ## Garden
 
@@ -1482,9 +1482,9 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Jail Break](modules/jailbreak.md) (`jailbreak`) | Lets a jailed player dig an escape tunnel. |
-| ❌ | 🔴 | ➖ | [The Jail](modules/jail.md) (`jail`) | A jail and court system for wanted or evil characters. |
-| ❌ | 🔴 | ➖ | [Visit a foe](modules/jailvisit.md) (`jailvisit`) | Adds PvP inside the jail: players can attack sleeping characters who are in jail, optionally having to beat the sheriff first or afterwards. |
+| ❌ | 🔴 | ❌ | [Jail Break](modules/jailbreak.md) (`jailbreak`) | Lets a jailed player dig an escape tunnel. **Not planned:** Needs `jail`, and punishes uninvolved players. |
+| ❌ | 🔴 | ❌ | [The Jail](modules/jail.md) (`jail`) | A jail and court system for wanted or evil characters. **Not planned:** A player jail and court system that doesn't fit the game. |
+| ❌ | 🔴 | ❌ | [Visit a foe](modules/jailvisit.md) (`jailvisit`) | Adds PvP inside the jail: players can attack sleeping characters who are in jail, optionally having to beat the sheriff first or afterwards. **Not planned:** PvP against prisoners; needs `jail`, which is not planned. |
 
 ## Joke
 
@@ -1660,7 +1660,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Mailnotepad](modules/mailnotepad.md) (`mailnotepad`) | Adds a "Mail Notepad" tab to the mail popup with two free-text notepads the player can save. **Not planned:** Notepads that have nothing to do with mail. |
 | ❌ | 🟢 | ❌ | [mailrejecters](modules/mailrejecters.md) (`mailrejecters`) | Shows an admin-written text on the character creation form, used on Shinobi Legends to warn about mail providers that reject the game's mails. **Not planned:** Its text was written for Shinobi Legends, one other server. |
 | ❌ | 🟡 | ❌ | [Mailtimeoutcounter](modules/mailtimeoutcounter.md) (`mailtimeoutcounter`) | An unfinished experiment that shows a JavaScript countdown to the login timeout on the mail write page. As written, it only works for account id 7. **Not planned:** An unfinished JavaScript experiment that only works for account 7. |
-| ❌ | 🔴 | ➖ | [Mass Mail](modules/massmail.md) (`massmail`) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. |
+| ❌ | 🔴 | ❌ | [Mass Mail](modules/massmail.md) (`massmail`) | Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. **Not planned:** The game's own mail covers it, and its sending page has no permission check. |
 | ❌ | 🔴 | ➖ | [Outbox](modules/outbox.md) (`outbox`) | Adds an "Outbox" tab to Ye Olde Poste Office so players can see mail they have sent and, optionally, unsend it. |
 | ❌ | 🟡 | ✅ | [Staff YOM Blcok](modules/staffyomblock.md) (`staffyomblock`) | Stops ordinary players from sending in-game mail (Ye Olde Mail) to chosen staff accounts; they are told to use a petition instead. Staff can still mail them. |
 | ❌ | 🟢 | ✅ | [Welcome Mail](modules/welcomemail.md) (`welcomemail`) | Sends every newly created character a system mail welcoming them to the game. The text is hard-coded for Shinobi Legends and must be edited before use elsewhere. |
@@ -1786,11 +1786,11 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Extra Pets](modules/extrapets.md) (`extrapets`) | One-shot installer that adds 30 extra pets to Eth's Pet Shop and then uninstalls itself. |
+| ❌ | 🔴 | ❌ | [Extra Pets](modules/extrapets.md) (`extrapets`) | One-shot installer that adds 30 extra pets to Eth's Pet Shop and then uninstalls itself. **Not planned:** Only adds pets to the pet shop, which is not planned. |
 | ❌ | 🔴 | ➖ | [Fairy Dragon](modules/fairydragon.md) (`fairydragon`) | A rare forest find: a tiny "fairy dragon" companion that the player names. |
 | ❌ | 🔴 | ➖ | [Gargoyle](modules/gargoyle.md) (`gargoyle`) | A companion pet found in a forest event. |
-| ❌ | 🔴 | ➖ | [Pet Shop](modules/petshop.md) (`petshop`) | A village pet shop: players buy one pet (common or exotic), name it, pay daily upkeep, and get flavour text around the game; some pets can attack in battle and some give charm. |
-| ❌ | 🔴 | ➖ | [Wild Pets](modules/wildpets.md) (`wildpets`) | An add-on for Eth's pet shop: a forest event where the player meets a wild animal and may tame it as a free pet. |
+| ❌ | 🔴 | ❌ | [Pet Shop](modules/petshop.md) (`petshop`) | A village pet shop: players buy one pet (common or exotic), name it, pay daily upkeep, and get flavour text around the game; some pets can attack in battle and some give charm. **Not planned:** Daily upkeep and gifting for little play. |
+| ❌ | 🔴 | ❌ | [Wild Pets](modules/wildpets.md) (`wildpets`) | An add-on for Eth's pet shop: a forest event where the player meets a wild animal and may tame it as a free pet. **Not planned:** A taming event for the pet shop, which is not planned. |
 
 ## Pictures
 
@@ -1851,7 +1851,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ➖ | [Lonny's Castle](modules/lonnycastle.md) (`lonnycastle`) | A large explorable castle reached from one village. |
 | ❌ | 🔴 | ➖ | [Medallion Contest](modules/medcontest.md) (`medcontest`) | A server-wide scavenger hunt: players pay 2 gems to join, then randomly "find" medallions while clicking around the game and turn them in for points. |
 | ❌ | 🟡 | ✅ | [Morgue](modules/morgue.md) (`morgue`) | A German-language village morgue ("Leichenschauhaus") listing up to 50 currently dead players and how they died. |
-| ❌ | 🔴 | ➖ | [Odor](modules/odor.md) (`odor`) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. |
+| ❌ | 🔴 | ❌ | [Odor](modules/odor.md) (`odor`) | A hygiene system: players get smellier each day and from fights, lose charm while stinky, and must bathe at a village bath house or a forest river. **Not planned:** A daily hygiene system, left out with `usechow`. |
 | ❌ | 🔴 | ➖ | [Portable Potions](modules/potions.md) (`potions`) | Lets players carry up to 5 healing potions, bought from the Healer or found as random events, and drink one from the character stats bar to heal fully. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop](modules/pqgiftshop.md) (`pqgiftshop`) | A village gift shop where players buy one of twelve configurable gifts for another player. The recipient gets a system mail with an optional note. This is the Shinobi Legends copy of Lonny Luberts' PQ Gift Shop. **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gifts for Your Sweetie" shelf. |
 | ❌ | 🔴 | ❌ | [PQ Gift Shop 2](modules/pqgiftshop2.md) (`pqgiftshop2`) | A second, independently configured copy of Lonny Luberts' PQ Gift Shop: a village shop where a player buys one of twelve gifts for another player, who receives it as a system mail with an optional note. This copy ships with a "gifts for your enemies" theme (lump of coal, coffin, etc.). **Not planned:** The same shop as the converted `pqgiftshop3`, whose 3.1.0 has this shop's gifts as its "Gag Gifts for Your Enemies" shelf. |
@@ -1863,7 +1863,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟢 | ✅ | [Top Donators](modules/topdonators.md) (`topdonators`) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
 | ❌ | 🟡 | ✅ | [Trading](modules/trading.md) (`trading`) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ❌ | [Uploadavatars](modules/uploadavatars.md) (`uploadavatars`) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. **Not planned:** Anyone can upload PHP. |
-| ❌ | 🔴 | ➖ | [Use Chow](modules/usechow.md) (`usechow`) | Adds hunger and a small food pack. |
+| ❌ | 🔴 | ❌ | [Use Chow](modules/usechow.md) (`usechow`) | Adds hunger and a small food pack. **Not planned:** A hunger and food pack, left out with the hygiene modules. |
 | ❌ | 🟡 | ✅ | [Village News](modules/villagenews.md) (`villagenews`) | Shows the latest few news lines in the village description, and optionally on the login (home) page. |
 | ❌ | 🔴 | ➖ | [Voodoo Priestess](modules/voodoopriestess.md) (`voodoopriestess`) | A village hut where players pay gold to put a curse or a blessing on another player. |
 | ❌ | 🔴 | ➖ | [Who's Here](modules/whoshere.md) (`whoshere`) | Shows a "Who Else is here:" line listing other logged-in players who are on the same page (village, forest, inn, etc.) in the same city. |
@@ -2099,7 +2099,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ➖ | [Super Dragon Slots](modules/superslots.md) (`superslots`) | A 3x3 slot machine for the PQ Casino with eight paylines, a progressive jackpot, a progressive mini-jackpot and gem prizes. |
 | ❌ | ⚪ | ❌ | [Time Warp](modules/timewarp.md) (`timewarp`) | A forest event with a swirling time warp in a puddle; jumping in gives the player an extra new day, limited to a set number of uses per day. **Incompatible:** Resurrection allows one new day per game day; its extra new day works only by getting around that safeguard. |
 | ❌ | 🔴 | ❌ | [Turn Tavern](modules/turntavern.md) (`turntavern`) | A village tavern that sells extra forest turns for gold, with a daily limit. **Not planned:** I'm not planning to convert this tavern. |
-| ❌ | 🔴 | ➖ | [Usechow Bathroom Module](modules/usechow_bathroom.md) (`usechow_bathroom`) | Adds a paid bathroom to Draco's Diner (from usechow). |
+| ❌ | 🔴 | ❌ | [Usechow Bathroom Module](modules/usechow_bathroom.md) (`usechow_bathroom`) | Adds a paid bathroom to Draco's Diner (from usechow). **Not planned:** An add-on for `usechow`, which is not planned. |
 
 ## Rule Modules
 

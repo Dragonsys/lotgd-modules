@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf for selling ores and bars from a "GP" profession module (default `gpmining`). Same code as Bazaar GC Prof, with its own prefs. Inherits the Bazaar's exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shelf for ores and bars in `bazaar`, which is not planned, with the same code as `bazaargcprof`.
+
 ## What it does
 - The profession module named in `gpmod` must provide settings `skillname`, `metalname`, `barname`, `metal1`–`metal10`, `bar1`–`bar10` and prefs `metal1number`… `bar10number`.
 - **Seller**: "<skillname> Shelf" add/remove; ores listed if `enabledores`, bars if `enabledbars`. Items move from the profession prefs into the stall at a gold price.

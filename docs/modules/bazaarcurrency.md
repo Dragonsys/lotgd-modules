@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf that lets players sell their `altcurrency` balances to other players for gold. Inherits the Bazaar's negative-quantity and negative-price exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs `bazaar` and `altcurrency`, and the bazaar set is not planned.
+
 ## What it does
 - **Seller** (Set up your stall): "Currency Shelf" add/remove links. Add form lists every currency in the `altcurrency` table as radio buttons; the chosen amount moves from the player's altcurrency pref into the stall, with a per-unit gold price.
 - **Buyer**: the stall shows a currency shelf if any currency is stocked; buy 1, 10 or 100 units of each currency at the seller's price. Units move to the buyer's altcurrency pref; gold goes to the seller's Bazaar revenue.

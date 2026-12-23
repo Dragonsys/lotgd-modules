@@ -7,6 +7,9 @@
 ## Summary
 Lets a jailed player dig an escape tunnel. A few outcomes punish other, uninvolved players: draining up to 30% of their bank gold, or killing everyone sleeping in the inn. Admins should read the outcomes before enabling it.
 
+## Resurrection compatibility
+**Not planned for conversion.** It needs `jail`, which is not planned, and some of its outcomes punish uninvolved players by draining their bank gold or killing everyone sleeping in the inn.
+
 ## What it does
 - Adds "Examine the Cell" inside the jail. If the player has attempts left (`breaksallowed`), they can dig a tunnel for 3 turns.
 - With `breakpercent`% odds the escape works: the player is freed and gets the title "ExCon".

@@ -7,6 +7,9 @@
 ## Summary
 A jail and court system for wanted or evil characters. The sheriff arrests them in the forest, and in jail they can pay bond, wait it out, or get a barrister and two witnesses (other players) to take them to court. Other modules (jailbreak, jailvisit, jailinator) build on it.
 
+## Resurrection compatibility
+**Not planned for conversion.** A jail and court system built around arresting and punishing players doesn't fit the game, and its add-ons are left out with it.
+
 ## What it does
 - **Arrest (forest special event, chance 100):** the sheriff arrests the player if their `wantedlevel` pref is above 0 (and `usewanted` is on), or if their alignment is below `minevil` (and `useevil` is on). Otherwise he walks past. Arrested players get a "To jail" nav and a news line.
 - **Village:** a jailed player who enters the village is sent to the jail. Everyone else sees a Jail nav in the market section (only in `jailloc` if `oneloc` is set). The village description mentions prisoners.

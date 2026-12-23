@@ -7,6 +7,9 @@
 ## Summary
 Adds PvP inside the jail: players can attack sleeping characters who are in jail, optionally having to beat the sheriff first or afterwards. Needs Sixf00t4's jail module.
 
+## Resurrection compatibility
+**Not planned for conversion.** It adds PvP against sleeping prisoners and needs `jail`, which is not planned.
+
 ## What it does
 - Adds "Visit a foe" to the jail (via the `sheriff-jail` hook). Requires at least one PvP fight left (`playerfights`); otherwise visiting hours are over.
 - The target list is built from players whose `jail` module `playerloc` pref is set, using core's PvP rules (age > `pvpday` or DK/PK/exp > `pvpminexp`, level from yours -1 to +2, alive, logged out). Attacking uses a PvP fight and core `pvpvictory`/`pvpdefeat`, with a news line.
