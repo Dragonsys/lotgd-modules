@@ -6,6 +6,9 @@
 ## Summary
 Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page.
 
+## Resurrection compatibility
+**Not planned for conversion.** The player list is cheap for the game to serve, so there is little to protect, and flooding is better stopped at Cloudflare for every page at once. The original's counters also never reset, so a subnet that passes 20 hits stays blocked for good. I removed the converted copy.
+
 ## What it does
 - Each hit on `list.php` is counted against the visitor's class-C subnet (first three octets of the IP). Hits whose `c` parameter starts with `1-` (likely no session) count 5.
 - Once a subnet exceeds 20 counted hits, logged-out visitors from it get a "Too many accesses... try again tomorrow" page instead. Logged-in players are never blocked.

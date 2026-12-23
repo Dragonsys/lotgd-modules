@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (285)
+- ✅ **Converted** (284)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (401)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1084)
+- ❌ **Not Planned** (1085)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -247,7 +247,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Signature Server Stats Image](modules/sigsstats.md) (`sigsstats`) | Generates a 468x60 banner image with live server statistics (players, online count, day length, next new day, PvP/turns/travel per day, dragons killed, module/race/village/specialty counts) for use as a forum signature or link banner. **Not planned:** A forum signature banner. |
 | ❌ | 🔴 | ❌ | [Site FaQs](modules/sitefaq.md) (`sitefaq`) | Lets staff add up to five custom FAQ pages to the game's FAQ table of contents, edited from the grotto. **Not planned:** Its editor has no access control, so any logged-in player can replace the FAQ pages. |
 | ❌ | 🔴 | ❌ | [Small Petition Captcha](modules/smallcaptcha_111.md) (`smallcaptcha_111`) | Adds a simple 4-digit captcha to the petition (help request) form to stop spam bots. This version is written for PHP 7.4+; the check can be bypassed trivially. **Not planned:** I decided not to add captcha modules. |
-| ❌ | 🟢 | ✅ | [Spam blocker - list.php](modules/listspam_blocker.md) (`listspam_blocker`) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. |
+| ❌ | 🟢 | ❌ | [Spam blocker - list.php](modules/listspam_blocker.md) (`listspam_blocker`) | Rate-limits the public "List Warriors" page (`list.php`) for logged-out visitors by /24 subnet, to stop crawlers hammering an expensive page. **Not planned:** The player list is cheap to serve, and flooding is better stopped at Cloudflare for every page. |
 | ❌ | 🟡 | ❌ | [Spam blocker - petition.php](modules/petitionspam_blocker.md) (`petitionspam_blocker`) | Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form. **Not planned:** Only hidden honeypot fields on the petition form; its converted copy is removed. |
 | ❌ | 🟢 | ❌ | [Specialtyinclusion for v1.11](modules/specialtyinclusion.md) (`specialtyinclusion`) | An admin helper that adds every installed specialty's skill points and uses to the main user editor, so staff can view and change them without opening each module's prefs page. **Not planned:** A small staff helper for the user editor. |
 | ❌ | 🟡 | ❌ | [Staff List](modules/stafflist.md) (`stafflist`) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. **Not planned:** A public staff list by rank; its converted copy is removed. |
