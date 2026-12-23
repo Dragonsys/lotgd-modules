@@ -2441,24 +2441,6 @@
         }
       }
     ],
-    "listspam_blocker": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/listspam_blocker.php": "b078623c71ada814476394ed835e0575566b91bbb3313f8efcd2d8101b7bfea8"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/listspam_blocker.php": "0cf947a38e29179e3cf52d5390ab55455680be96120cae1e7ffa918079647df1"
-        }
-      }
-    ],
     "littleoldlady": [
       {
         "version": "2.0.1",
