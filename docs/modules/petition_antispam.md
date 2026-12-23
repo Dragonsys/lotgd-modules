@@ -7,6 +7,9 @@
 ## Summary
 Reduces spam petitions from people who are not logged in by requiring them to copy a random code, and can reject petitions containing listed spam words.
 
+## Resurrection compatibility
+**Not planned for conversion.** It asks logged-out petitioners to copy a random code and checks petitions against a spam word list. I removed the converted copy and am not carrying this one forward.
+
 ## What it does
 - **Petition form**: shows a random code (`length` characters, default 20) and an input box; the code is remembered in the session.
 - **On submit**, the petition is cancelled with a reason if:

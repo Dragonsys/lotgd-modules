@@ -7,6 +7,9 @@
 ## Summary
 A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. Also adds a "refresh" link in one village. Marked beta by its author.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German punishment tool set through player preferences, marked beta by its author. The converted copy is removed.
+
 ## What it does
 All punishments are set by an admin in the player's preferences in the user editor (labels are in German).
 - **Punishment on** (`on`): on each new day the player sees `txt` in large text.

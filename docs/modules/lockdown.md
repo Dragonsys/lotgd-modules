@@ -7,6 +7,9 @@
 ## Summary
 A prank/punishment tool: a player flagged by staff is sent to the Shades whenever they try to enter the village, the Grotto or the end of a bio. The author's description says it was "made to have fun with" a specific player.
 
+## Resurrection compatibility
+**Not planned for conversion.** A prank tool. In the original a typo in the alive flag leaves a flagged player in a redirect loop instead of the Shades. I removed its converted copy.
+
 ## What it does
 - Staff set the `lockdown` (permanent) or `templock` (until next new day) pref on a player in the user editor.
 - When that player triggers the `village`, `superuser` or `bioend` hook, the module sets their hitpoints to 0 and redirects them to `shades.php`.

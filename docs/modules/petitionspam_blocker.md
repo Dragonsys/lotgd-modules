@@ -6,6 +6,9 @@
 ## Summary
 Blocks spam bots from submitting petitions by adding hidden "honeypot" fields to the petition form.
 
+## Resurrection compatibility
+**Not planned for conversion.** All it does is add hidden honeypot fields to the petition form, which stops simple bots and nothing more. Its converted copy is gone.
+
 ## What it does
 Adds two hidden inputs to the petition form (in random order): one that must be submitted with a set value, and one disabled field that real browsers do not submit. When a petition arrives without the required field/value, or with the disabled field, the petition is cancelled and the `spambottext` message is shown. Players see nothing unless their browser ignores `display:none`.
 

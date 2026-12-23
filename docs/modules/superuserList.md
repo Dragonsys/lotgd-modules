@@ -8,7 +8,7 @@
 Adds a "Superusers" article to the modular FAQ from Legend of the Blue Dragon, listing chosen staff members with their names and email addresses. It does nothing without the `faq` module.
 
 ## Resurrection compatibility
-**Not planned for conversion.** The converted `stafflist` already does the same.
+**Not planned for conversion.** `stafflist` does the same job and is not planned either.
 
 ## What it does
 - Registers a "Superusers" entry in the FAQ article list (`faq-list` hook, priority 5).

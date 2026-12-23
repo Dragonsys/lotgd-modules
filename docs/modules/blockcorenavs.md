@@ -5,7 +5,7 @@
 **Source:** lotgd-archivist/lotbd-modules (src)
 
 ## Resurrection compatibility
-**Converted as `blockcorenavs`.** The converted copy is [`converted/blockcorenavs`](../../converted/blockcorenavs/). It is renamed to all lower case because Resurrection opens a module's settings page only for a lower-case module name (`resurrection_editor_module()` in `lib/typed_editor.php` accepts `[a-z][a-z0-9_]*`). This module's one setting, the list of links to block, could not be saved under its original name. This page keeps documenting the original `modules/blockCoreNavs.php`.
+**Not planned for conversion.** It only hides the core nav links listed in one setting. The converted copy is removed.
 
 ## Summary
 Lets the admin hide any core nav link on every page by listing its URL in a setting. Works on stock 1.1.x.
