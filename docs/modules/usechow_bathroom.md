@@ -7,6 +7,9 @@
 ## Summary
 Adds a paid bathroom to Draco's Diner (from usechow). Using it empties the bladder and has a small chance of granting extra forest turns.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is an add-on for the diner in `usechow`, which is not planned.
+
 ## What it does
 - On Draco's Diner pages a **Use the Bathroom (X gold)** nav appears while the player has used it fewer than `maxtimes` times today (default 2) and has the gold. Cost is `cost` x level (default 10 per level).
 - Using it charges the gold, counts a use and sets the bladder module's `bladder` pref to 0.

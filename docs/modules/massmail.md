@@ -7,6 +7,9 @@
 ## Summary
 Adds bulk-mail buttons to the mail popup: clan leaders/officers can mail all online clan members, and megausers can mail all online players or every account. Has no permission check on the sending page.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's own mail covers bulk mailing, and this module's sending page has no permission check, so I'm leaving it out.
+
 ## What it does
 - **Mail popup (`mailfunctions`):** clan leaders and officers see "ClanMail"; superusers with the Megauser flag see "All Online" and "All".
 - Each opens a textarea form in the mail popup. On submit:

@@ -7,6 +7,9 @@
 ## Summary
 A Grotto tool to send a system mail bulletin to staff members, grouped by a staff "position" pref the admin sets per user.
 
+## Resurrection compatibility
+**Not planned for conversion.** A staff bulletin by system mail is something the game's own mail handles, so this one stays unconverted.
+
 ## What it does
 - Grotto: "Message Superusers" under Module Configurations, for megausers (or, if `admins` is on, for anyone with `SU_EDIT_USERS`).
 - Three targets, each showing the recipient list and a message box:

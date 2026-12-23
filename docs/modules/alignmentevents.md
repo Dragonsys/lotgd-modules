@@ -7,6 +7,9 @@
 ## Summary
 A once-a-day forest event that presents one of 12 small moral choices (spiders, a sinking boat, a lion with a thorn, Red Riding Hood, Hansel and Gretel…). Helping raises alignment and hindering lowers it.
 
+## Resurrection compatibility
+**Not planned for conversion.** Twelve small moral choices in the forest that nudge alignment add little, so this one stays out.
+
 ## What it does
 - Forest event with chance 100 until the player has seen it that day.
 - One of 12 scenes is chosen at random. Options are Help, Hinder and Ignore.

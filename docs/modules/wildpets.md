@@ -7,6 +7,9 @@
 ## Summary
 An add-on for Eth's pet shop: a forest event where the player meets a wild animal and may tame it as a free pet. Installs seven wild animals into the pet table.
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest event for taming wild animals as pets. The pet shop it belongs to is not planned, so this one is left out too.
+
 ## What it does
 - Forest event with chance `petchance` (default 20). A random "wild" pet (breed 2) the player's dragon kills qualify for is described in one of four scenes. Choices: **Approach Animal** or **Leave Alone**.
 - Approaching when the player already has a pet: the animal runs off.

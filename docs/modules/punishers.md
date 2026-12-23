@@ -7,6 +7,9 @@
 ## Summary
 A forest event where a vigilante group (default "ANBU") stops the player and reacts to their alignment: evil players must fight, neutral ones are let go, good ones are healed.
 
+## Resurrection compatibility
+**Not planned for conversion.** A vigilante event that forces evil players into a fight is the same kind of punishment as the jail set, so I'm leaving it out.
+
 ## What it does
 - Forest event, weight 50. A voice orders the player to stop: **Stand and wait** or **Run away**.
 - **Running**: rolls 1–player level; the player escapes only if the roll equals the `level` setting exactly (default 10). Players below that level can never escape; at or above it the chance is 1 in level. An escape may cost one forest fight (50%). Failing to escape leads to the same outcome as standing.

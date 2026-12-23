@@ -7,6 +7,9 @@
 ## Summary
 An admin tool for sending a system mail to groups of players (everyone, admins, non-admins, clanless, a clan, or one account), from System, yourself or any account id.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game's own mail already covers sending to groups of players, so I'm leaving this bulk mailing tool out.
+
 ## What it does
 - Only players whose `su_mail` pref is set (by an admin in the user editor) get **Actions > Server Mail** in the grotto.
 - The form offers recipients: Everyone, Admins (superuser greater than a number), Non-admins, Clanless members, Members of a clan id, or a specific account id; a "send a copy to me" checkbox; sender System, Me, or Other (any account id); subject; and body (truncated to 4096 characters).

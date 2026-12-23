@@ -7,6 +7,9 @@
 ## Summary
 A forest event where the player finds two men fighting, each claiming the other is a bandit. Helping the right one rewards gold, gems and alignment; helping the wrong one costs alignment and may put a bounty on the player.
 
+## Resurrection compatibility
+**Not planned for conversion.** A short forest event about picking which of two fighters to help adds little, so I'm not converting it.
+
 ## What it does
 - Forest event, chance 100.
 - The player can help the far-left or far-right fighter. Which link leads to the bandit and which to the traveller is randomised (the "obfuscator" stored in pref `rnd`), so the choice is a 50/50 guess.

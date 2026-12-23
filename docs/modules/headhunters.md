@@ -7,6 +7,9 @@
 ## Summary
 An Italian-language forest event in which a masked bounty hunter confronts players with low (evil) alignment and either jails them or fights them. Good-aligned players get 10 gold. All player text is in Italian.
 
+## Resurrection compatibility
+**Not planned for conversion.** An Italian-only bounty hunter who jails or fights low-alignment players, and it depends on `jail`, which is not planned.
+
 ## What it does
 Forest special event (weight 100). The hunter's name defaults to "Cacciatore Oberon".
 - If the `alignment` module is active and the player's alignment is at or below `alignmin` (default 50):

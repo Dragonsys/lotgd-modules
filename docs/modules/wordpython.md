@@ -7,6 +7,9 @@
 ## Summary
 A turn-based storytelling game for the `playergames` parlor: players take turns adding one sentence each to a shared story. It also serves as the example game for writing other playergames modules.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shared-story minigame for the `playergames` parlor, which is not planned, and it is mostly an example for writing parlor games.
+
 ## What it does
 - Registers itself in the parlor game list ("Word Python - The friendly storytelling"). Creating, joining, fees and turn order are handled by `playergames`.
 - **New game**: the starting player (patron) writes the opening sentence (up to `length` characters, default 200).

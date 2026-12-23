@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf ("General Shelf") for selling items from the inventory/item system to other players. Inherits the Bazaar's exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** It sells items from the inventory system through `bazaar`, which is not planned, and so needs both.
+
 ## What it does
 - **Seller**: types an item name and quantity; the module checks `check_qty()` from `lib/itemhandler.php`, removes the items with `remove_item()` and stores them in serialized arrays of stock and prices. Removing gives them back with `add_item()`.
 - **Buyer**: one "Buy <item> (<price> gold)" nav per stocked item; buys one at a time.

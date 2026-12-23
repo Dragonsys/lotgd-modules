@@ -7,6 +7,9 @@
 ## Summary
 A Bazaar shelf for selling raw and refined materials from a "GC" profession module (default `gcherblore`). It is the same code as Bazaar GP Prof with a different default profession. Inherits the Bazaar's exploits.
 
+## Resurrection compatibility
+**Not planned for conversion.** A shelf for profession materials in `bazaar`, which is not planned, and it shares its code with `bazaargpprof`.
+
 ## What it does
 - The profession module named in `gpmod` must provide settings `skillname`, `metalname`, `barname`, `metal1`–`metal10`, `bar1`–`bar10` and prefs `metal1number`… `bar10number`.
 - **Seller**: "<skillname> Shelf" add/remove; the add form lists the profession's raw items (if `enabledores`) and refined items (if `enabledbars`). Items move from the profession's prefs into the stall at a gold price.

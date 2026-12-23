@@ -7,6 +7,9 @@
 ## Summary
 A player-run market: each player can open a named stall in a village and sell goods to other players for gold. The Bazaar itself only provides the stalls; what can be sold comes from "shelf" modules in the same pack (gems, favor, alternate currencies, profession materials, witch-garden ingredients, inventory items). Has serious duplication exploits; see Notes.
 
+## Resurrection compatibility
+**Not planned for conversion.** A large player-market system that its seven shelf modules build on, and its quantity and price fields can be abused with negative numbers. I'm leaving the whole set out.
+
 ## What it does
 - **Village nav** (market section): "The Bazaar", in every village.
 - **Peruse**: lists open stalls in the current village (not the player's own). Opening a stall shows the shelves that shelf modules add; a shelf lists items with buy links. On purchase the seller's gold goes into a `revenue` pref and the seller gets a system mail (if `user_mail` is on).

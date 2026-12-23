@@ -7,6 +7,9 @@
 ## Summary
 A "Gameparlor" framework for turn-based multiplayer games between players. It provides the parlor, game tables, invitations and turn handling; the actual games are separate modules that register through the `parlorgames` hook. Several helper files use short open tags and will not run on a default PHP setup.
 
+## Resurrection compatibility
+**Not planned for conversion.** A parlor framework for turn-based player games, and its three games are thin minigames, so the whole set stays unconverted.
+
 ## What it does
 - **Village nav** "<owner>'s Gameparlor" (market section), in all villages or only in `location`.
 - **Main hall**: lists the available games with their fee (`generalcost` + the game's own `fee`) and min/max players; shows free tables (`maxgames`).

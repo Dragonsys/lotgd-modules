@@ -7,6 +7,9 @@
 ## Summary
 Adds hunger and a small food pack. Players get hungrier each day and each fight, eat food from their pack by clicking icons in the stat bar, buy meals at Draco's Diner, and occasionally find food in the forest. Starving players lose hit points during fights.
 
+## Resurrection compatibility
+**Not planned for conversion.** Hunger, a food pack and a diner make players tend to meals every day, and I'm leaving the hunger and hygiene modules out together.
+
 ## What it does
 - **Hunger:** +`newday` (10) each new day and +`battle` (1) after each won or lost fight. Shown as a percentage bar in the stat panel (100% at hunger 160).
   - Above 160: "You are very Hungry!" on every combat round.

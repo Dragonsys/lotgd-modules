@@ -7,6 +7,9 @@
 ## Summary
 A multiplayer UNO card game played turn by turn through the playergames parlour. Players take turns by clicking their cards; the game ends when someone empties their hand.
 
+## Resurrection compatibility
+**Not planned for conversion.** A card game for the `playergames` parlor, which is not planned either.
+
 ## What it does
 - Registers itself as a game in the playergames parlour, with an entry fee of `fee` gold (default 50), and adds a "How to play" popup link.
 - Playergames handles creating games, inviting players and notifying whose turn it is; this module draws the table.

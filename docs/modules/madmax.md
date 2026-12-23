@@ -7,6 +7,9 @@
 ## Summary
 "Mad Max - TwentyOne", a multi-player bluffing dice game (the German drinking game *Mäxchen*) played turn by turn inside the `playergames` parlor. Players roll two dice in secret, announce a result (true or not) and the next player believes or calls the bluff.
 
+## Resurrection compatibility
+**Not planned for conversion.** A bluffing dice minigame that only runs inside the `playergames` parlor, which is not planned.
+
 ## What it does
 - Registers itself in the `playergames` game list. Game creation, joining and turn notifications are handled by `playergames`.
 - **Setup:** the patron (player one) sets everyone's life points (1 to `maxpoints`, default 5).
