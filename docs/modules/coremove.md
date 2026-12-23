@@ -7,6 +7,9 @@
 ## Summary
 Moves core village nav links (Forest, PvP, bank, inn, stables, etc.) into a different village nav section (City Gates, Blades Boulevard, Market Street or Tavern Street).
 
+## Resurrection compatibility
+**Not planned for conversion.** It moves core village links under another nav heading, and I took its converted copy out.
+
 ## What it does
 - For each location switched on, the module removes the original village link with `blocknav` and re-adds it under the chosen heading, linking to `<file>.php?1` (the `?1` keeps the new link from being caught by the block).
 - Locations covered: Forest, Slay Other Players, Mercenary Camp, Hunter's Lodge, Weaponry, Armor, Bank, Gypsy Tent, Clan Halls, Curious Looking Rock, Gardens, Inn and Stables. The inn's label uses the `innname` game setting when the install is the 1.1.1 Dragonprime Edition.

@@ -6,6 +6,9 @@
 ## Summary
 A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. Viewable without logging in.
 
+## Resurrection compatibility
+**Not planned for conversion.** A public page that lists staff by rank, with optional descriptions. I took its converted copy out.
+
 ## What it does
 - Adds "Staff List" to the village info nav and to the About page.
 - Shows a table of every account whose `rank` pref is above 0, highest rank first (ties by account id): name (linked to bio when the viewer is logged in and `biolink` is on), sex, optional description, optional online Yes/No.
