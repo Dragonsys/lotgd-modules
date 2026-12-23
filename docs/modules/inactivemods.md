@@ -7,6 +7,9 @@
 ## Summary
 A superuser grotto page listing staff accounts that have not logged in for a set number of days.
 
+## Resurrection compatibility
+**Not planned for conversion.** A grotto page that lists staff who have not logged in for a while. I'm not planning a conversion.
+
 ## What it does
 - Megausers get "Show inactive superusers" under "Mechanics" in the grotto.
 - Lists accounts with any superuser flag whose last login is older than `expiration` days: account id, name, last on, days gone, DKs and the `stafflist` module's position text.

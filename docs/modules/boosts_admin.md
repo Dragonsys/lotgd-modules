@@ -7,6 +7,9 @@
 ## Summary
 Superuser page for switching the server-wide "boost" modules (XP, Attack, Defence, Gold) on and off. It does nothing by itself; it is the control panel for boosts_xp, boosts_atk, boosts_def and boosts_gold. The save routine is buggy (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** It is only the control panel for the four boost modules (`boosts_xp`, `boosts_atk`, `boosts_def` and `boosts_gold`), none of which is planned, and its save routine is buggy, so I'm leaving it out.
+
 ## What it does
 - Grotto: staff with the Edit Mounts flag (`SU_EDIT_MOUNTS`) get a "Boost Control" link under Actions.
 - The page lists which boost modules are active and offers one nav per boost.

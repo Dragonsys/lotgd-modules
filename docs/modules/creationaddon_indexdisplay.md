@@ -7,6 +7,9 @@
 ## Summary
 Adds "Privacy Policy" and "Terms and Agreements" links to the login (index) page, showing the texts configured in the Creation Addon module.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is an add-on for `creationaddon`, which the coreblocker rewrite ([#294](https://github.com/Dragonsys/lotgd-modules/issues/294)) replaces, so I am not converting it.
+
 ## What it does
 - On `index.php`, under a "Legal" nav heading, adds **Privacy Policy** and/or **Terms and Agreements** when `creationaddon`'s `requireprivacy` / `requireterms` settings are on.
 - The links open a full page (with "Back to the index page") showing the `privacy` or `terms` text from `creationaddon`, with newlines converted to line breaks. Without `index=1` the same texts are shown in popup layout.

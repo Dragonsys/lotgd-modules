@@ -7,6 +7,9 @@
 ## Summary
 Moderator tool to look up every commentary post a given player has made, grouped by commentary section, and delete selected posts.
 
+## Resurrection compatibility
+**Not planned for conversion.** A moderator tool for finding and deleting one player's chat posts, left unconverted.
+
 ## What it does
 - Players with SU_EDIT_COMMENTS get "Find User Comments" under Actions in the Grotto, and under "Superuser" on any player's bio page (that link goes straight to the player).
 - Search: type a name; the module matches name or login with a loose pattern (each typed character separated by `%`), showing up to 25 matching players.

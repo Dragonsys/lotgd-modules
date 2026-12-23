@@ -6,6 +6,9 @@
 ## Summary
 Moderator tool for forcibly renaming players with inappropriate names to a numbered placeholder (e.g. "NewName12"), mailing them the reason, and reverting the rename later if needed. Access is granted per account with the `canchange` pref.
 
+## Resurrection compatibility
+**Not planned for conversion.** `changenamealert` needs this module and is not planned either, so both stay unconverted.
+
 ## What it does
 - **Entry points (only for accounts with `canchange`):** "Check Most Recent Names" in the comment moderation page's Other nav, and "Rename player" at the bottom of any character bio.
 - **Review list:** shows the 10 newest accounts (ending at the newest player id, or a range the moderator sets). Each row shows the name (linked to the bio) and a Rename button. Players with dragon kills or already renamed by this module show no button. Navs step back 10 accounts at a time.

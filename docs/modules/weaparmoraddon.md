@@ -7,6 +7,9 @@
 ## Summary
 Adds bulk "range" editing to the core weapon and armour editors, so an admin can create or rename the 15 items of a tier for many dragon-kill levels at once.
 
+## Resurrection compatibility
+**Not planned for conversion.** It adds range editing to the core weapon and armor editors, and a typo in its weapon editor hook would be a fatal error on PHP 8, so it is left out.
+
 ## What it does
 - In the Armor Editor and Weapon Editor footers it adds "Range Editing" navs: **Add a Range** and **Edit a Range**.
 - **Add a Range**: starts at the first unused dragon-kill level (current MAX(level)+1). The admin enters an ending level and up to 15 item names. For every level in the range, one row per non-empty name is inserted with defense/damage 1–15 and the standard prices (48, 225, 585 … 10350 gold).

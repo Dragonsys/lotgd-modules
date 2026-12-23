@@ -7,6 +7,9 @@
 ## Summary
 A server-wide boost that multiplies the gold forest creatures give while it is switched on. Meant for event weekends; the multiplication logic may apply twice (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** It requires `boosts_admin`, which is not planned, and its multiplier may be applied twice, so I'm leaving it out.
+
 ## What it does
 - While `booston` is enabled, every creature encounter has its `creaturegold` multiplied by `multip` (default 2). The extra amount is stored in the player's `xpbonus` pref.
 - On a battle victory the message `msga` is shown with the bonus amount.

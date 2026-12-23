@@ -7,6 +7,9 @@
 ## Summary
 An admin helper that counts players stuck on the "badnav" page and lets staff reset their navigation in bulk.
 
+## Resurrection compatibility
+**Not planned for conversion.** An admin helper that resets the navigation of players stuck on the badnav page, left unconverted.
+
 ## What it does
 - **Superuser grotto**: for staff with any of megauser, edit petitions, edit comments, edit users, edit config or developer flags, an "Actions > Badnaved Players (N)" nav, where N is the number of accounts whose `restorepage` contains `badnav.php` (shown in blinking red when above 0).
 - The page lists those players with a checkbox each; "Fix Them" clears `allowednavs`, `restorepage` and `specialinc` and deletes their saved page output, so their next page load works normally.

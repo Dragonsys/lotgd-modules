@@ -7,6 +7,9 @@
 ## Summary
 A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it.
 
+## Resurrection compatibility
+**Not planned for conversion.** A message of the day shown only to staff in the grotto. I'm not planning to convert it.
+
 ## What it does
 - In the Grotto nav ("*Check Often*") a **Staff MotD** link appears, marked "- NEW" until the viewer has opened the current message.
 - The page shows the message (newlines kept), who wrote it and when.

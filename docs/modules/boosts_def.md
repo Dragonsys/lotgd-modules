@@ -7,6 +7,9 @@
 ## Summary
 A server-wide "the gods have declared a boost" event: while switched on, every player gets a permanent Defence buff. Meant for weekend or holiday events.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its permanent Defence buff needs `boosts_admin`, which is not planned, so this one stays unconverted.
+
 ## What it does
 - When `booston` is enabled, the first time a player passes a new day, the village or the forest they receive the buff "Defence boost" (`defmod` = `multip`, default 2, i.e. double Defence), lasting until it is turned off (rounds -1, survives new days). The message `msgb` is shown when it is applied.
 - When `booston` is turned off, the buff is stripped on the player's next village/forest/new-day visit.

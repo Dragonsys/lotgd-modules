@@ -7,6 +7,9 @@
 ## Summary
 A grotto tool for wiping all commentary in a chosen section, or optionally the whole commentary table.
 
+## Resurrection compatibility
+**Not planned for conversion.** I decided to leave this out. It wipes one section's chat, or the whole commentary table, with no confirmation and no undo.
+
 ## What it does
 - "Adv. Commentary Functions" appears under "Mechanics" in the grotto for megausers, and for players with the `boo` pref when `access` is on.
 - The page lists every commentary section in a drop-down. Selecting one deletes all its comments at once.
