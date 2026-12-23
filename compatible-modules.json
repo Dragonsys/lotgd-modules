@@ -440,16 +440,6 @@
         }
       }
     ],
-    "blockcorenavs": [
-      {
-        "version": "2.0.1",
-        "commit": "41e57ea31b4a3527aa9a35e4364684564e64ad14",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/blockcorenavs.php": "e994057586f4f2fe0665dd5ecb6bebad51e4593419e55880d96c74ed9ddfc51b"
-        }
-      }
-    ],
     "blufffight": [
       {
         "version": "1.0.2",
@@ -746,24 +736,6 @@
         }
       }
     ],
-    "commentblock": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/commentblock.php": "2b19e0055ac4d897845ceaed88149826a4576cecbd7a8c240293755732a141f5"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/commentblock.php": "091931e73db7e1528faee225d2d0cdd257f53e6593b80b1e0763176fe060556b"
-        }
-      }
-    ],
     "comprarity": [
       {
         "version": "2.0.1",
@@ -845,24 +817,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/coreblocker.php": "d049afd9c960af74e7fcfca564ce3795bd05b94faeacacd2937a6cdeeadd7252"
-        }
-      }
-    ],
-    "coremove": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/coremove.php": "23d3d0249a9cc218e19dcf1d115fd0619d0471a9acff3935a8a4b21d86e47b11"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/coremove.php": "c1f95145d2b315ed1458e5e312dc9779e7cfc20600543f9848d6456d5357ad63"
         }
       }
     ],
@@ -2515,24 +2469,6 @@
         }
       }
     ],
-    "lockdown": [
-      {
-        "version": "1.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/lockdown.php": "8d805139efe427f5be73d56f4ea9c938b28f1e66f0917a37c29c021caf6cc92d"
-        }
-      },
-      {
-        "version": "1.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/lockdown.php": "95203f596830ac378b496ac930ccc9900fa8a390180d552651cfc7e435a00747"
-        }
-      }
-    ],
     "lodgedkpointreset": [
       {
         "version": "2.1.0",
@@ -3208,26 +3144,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/peerpressure.php": "e5f897ab33c5d22b3eb12d8f13bfe02ae6c3107b924236acd3147a2d94b7ca00"
-        }
-      }
-    ],
-    "petition_antispam": [
-      {
-        "version": "1.0.1",
-        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/petition_antispam.php": "75681f0ac96701a6a94ffc5388b96109b3211e49c239684990884bd8c0a9a919"
-        }
-      }
-    ],
-    "petitionspam_blocker": [
-      {
-        "version": "2.0.1",
-        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/petitionspam_blocker.php": "667431475765beb550e3257a21511e1f3a5f459816c39b36e6f8c150ecf74350"
         }
       }
     ],
@@ -4003,16 +3919,6 @@
         }
       }
     ],
-    "stafflist": [
-      {
-        "version": "2.0.1",
-        "commit": "d4ff40b1be62369efdacc44367d114aa6955a4f0",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/stafflist.php": "b1192cbe85262b615e41eba101d660cbcf4b35732d18c5f658a4426432ac4e9b"
-        }
-      }
-    ],
     "staffyomblock": [
       {
         "version": "2.0.1",
@@ -4138,16 +4044,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/sucreate.php": "9b430e6763a75cb5c6adcd44a2b518c8a1c068b0b74e825f2354c29ffe15bc5d"
-        }
-      }
-    ],
-    "suspendannounce": [
-      {
-        "version": "2.0.1",
-        "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/suspendannounce.php": "532bf57df4c83a2df33796549564d2ef4f4d0204e67a88d7cc9237beeea5e96f"
         }
       }
     ],
@@ -4539,16 +4435,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/unclean.php": "1ddbf07983fae7e4b2298ed721655a9174ea71c953a1c8b0cb148dace38dde5a"
-        }
-      }
-    ],
-    "user": [
-      {
-        "version": "1.0.1",
-        "commit": "8abfcbf59482d7e4c43894f45b74de08e548788d",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/user.php": "cd08c80e90c35bce128d692cd56176db8262dd2f1576d015b7f04d06e4d00f0d"
         }
       }
     ],
