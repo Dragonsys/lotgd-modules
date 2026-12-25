@@ -360,24 +360,6 @@
         }
       }
     ],
-    "bankeagle": [
-      {
-        "version": "2.1.0",
-        "commit": "5a28889f700396112a161fe10f1f32462a872408",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/bankeagle.php": "c37c11cfbf00d2bcdbaa03e421b944ab7ede26652746cc6d830bb0fb7348b68f"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/bankeagle.php": "36048f9d99ab02f167b06d851b14f5d197f044e62ff9eaaebf9acfb298f44adf"
-        }
-      }
-    ],
     "bankedgold": [
       {
         "version": "2.0.2",
@@ -401,24 +383,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/bankedgold.php": "ac4142964f0dacb96bf42fa75b70f6c9e1adef8308ea50a0587c1b4e84c5717f"
-        }
-      }
-    ],
-    "banknin": [
-      {
-        "version": "2.1.0",
-        "commit": "5a28889f700396112a161fe10f1f32462a872408",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/banknin.php": "0464a1f55f71dbc2ed93f51c65df0da37d6105fbf7124eef8c6e816c38c9b3b1"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "d8bd6ade45447a74a1e7575579323ed75d087c65",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/banknin.php": "0ee5faca11ab19df3e7e9a268239a946831ca458c745bc67e66ad5ac73a9f2bd"
         }
       }
     ],
@@ -1665,24 +1629,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/forest_ops.php": "09cad69e92b05df4400ddef18d9e41803a4d2ea0a104772f740ec27bea745ffa"
-        }
-      }
-    ],
-    "forestbankvulture": [
-      {
-        "version": "2.1.0",
-        "commit": "5a28889f700396112a161fe10f1f32462a872408",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/forestbankvulture.php": "168c55c0b1007437d585ba60190a3e843a23ad73473dfa2978d942887e8e8e43"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "6552ad9c1f608afd169a7e4df3d42ed16f3a9ce9",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/forestbankvulture.php": "074c665682ec106665789a3e368048cf407c081e17ac7642ba473b82951b6dd0"
         }
       }
     ],
@@ -4144,24 +4090,6 @@
         "files": {
           "modules/lib/thecell.php": "62046469a875aa5fa52cc4a1db7dc4a8ed8799939b739c43fad05ffc5243101d",
           "modules/thecell.php": "8390e323383b64922739054d4b825ae0694ffca5b51b19c583299f55725cf859"
-        }
-      }
-    ],
-    "thiefden": [
-      {
-        "version": "2.1.0",
-        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/thiefden.php": "d5049634a19984aade67dbb9d6c824be93d421cb200b9afa283653d005194347"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/thiefden.php": "19bcf3234c45d3a9ae2345469ec8b4b713e28660b76b5c1807a0e1fdacb1e063"
         }
       }
     ],
