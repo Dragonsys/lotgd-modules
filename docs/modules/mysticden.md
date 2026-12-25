@@ -7,6 +7,9 @@
 ## Summary
 A hidden shop for Mystical Powers users. A player who scries the forest at the gypsy learns a secret number; buying exactly that healing percentage at the healer opens a tunnel to Anyanka's shop, which sells specialty training, racial buffs, a cleansing spell and combat potions.
 
+## Resurrection compatibility
+**Not planned for conversion.** A hidden shop that only Mystical Powers players can reach, through a secret healer percentage, so it is tied to a single specialty.
+
 ## What it does
 - **Gypsy**: if the player's Mystical Powers skill is above a random 3-18 and they have a skill use left, "Scry the Forest (One Skill Use)" appears. Using it costs one use and rolls 1-10:
   - 1-4: if skill >= random 5-16, a vision sets a secret number 1-10 (pref `number`) and costs 10 HP (min 1); otherwise nothing.

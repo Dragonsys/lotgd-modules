@@ -7,6 +7,9 @@
 ## Summary
 Framework (German) that makes each player pick a "fighting specialization" (e.g. sword or axe fighting) at their first new day after each dragon kill. It does nothing on its own; the actual choices come from add-on modules such as `fightspec_base`.
 
+## Resurrection compatibility
+**Not planned for conversion.** A German-only framework that does nothing by itself, and its only add-on supplies two styles, sword and axe fighting. I'm leaving the pair out.
+
 ## What it does
 - On new day, once the player has spent dragon points and has a race and specialty, if their `fightspec` is "Unbekannt" (unknown) or empty, a "Wie kämpfst du?" ("How do you fight?") page is shown. Add-on modules add the choices via the `chosefightspec` hook; choosing one stores it and calls `setfightspec`.
 - If no add-on offers any choice, the player is told so and set to "Schwertkampf" (sword fighting).

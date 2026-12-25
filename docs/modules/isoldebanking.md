@@ -7,6 +7,9 @@
 ## Summary
 A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps.
 
+## Resurrection compatibility
+**Not planned for conversion.** Isolde carries your gold to the bank from the forest, skipping the trip that makes carrying gold risky, so the forest banking set stays out.
+
 ## What it does
 - **Forest nav** "Calling for Isolde" for players with at least `dklimit` dragon kills. The first call shows an introduction.
 - Each call (no daily limit), if the player has no bank debt:

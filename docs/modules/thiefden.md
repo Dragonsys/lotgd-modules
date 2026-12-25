@@ -7,6 +7,9 @@
 ## Summary
 Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training.
 
+## Resurrection compatibility
+**Not planned for conversion.** A hidden shop reached by prowling the inn's upstairs, tied to the thief specialty, and the prowling itself adds little. I removed the converted copy.
+
 ## What it does
 - **Prowl the Corridors** link appears at the bottom of the Inn when the player views the upstairs room list or the "room" page after buying a room, and after a successful `breakin` force (if they have forest fights left). Prowling costs 1 forest fight and rolls 1–10:
   - 1–5: a marked door. Players with Thief Skills (`specialtythiefskills` pref `skill`) roll 5–16; if their skill is at least that they pick the lock and can enter Randall's shop.

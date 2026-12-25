@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (284)
+- ✅ **Converted** (280)
 - ✨ **New or Rewritten** (8)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (370)
+- ➖ **Not Started** (365)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1116)
+- ❌ **Not Planned** (1125)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -709,7 +709,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 |:---:|:---:|:---:|---|---|
 | ❌ | 🔴 | ➖ | [Die Hoehle (Waldspecial) (The Cave, forest special)](modules/elis_special_hoehle.md) (`elis_special_hoehle`) | German forest special: the player finds a hollow in a rock, which is either a small treasure or a hidden cave with an altar of gold and rings where greed is often fatal. |
 | ❌ | 🟡 | ✅ | [Forestfindmount](modules/elis_forestfindmount.md) (`elis_forestfindmount`) | Forest special in which a player without a mount sees a young wild animal (a random entry from the mounts table) and can try to catch it with a rope. |
-| ❌ | 🟡 | ➖ | [Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)](modules/elis_fightspec.md) (`elis_fightspec`) | Framework (German) that makes each player pick a "fighting specialization" (e.g. |
+| ❌ | 🟡 | ❌ | [Kampfspezialisierung - Basismodul (Fighting Specialization - Base Module)](modules/elis_fightspec.md) (`elis_fightspec`) | Framework (German) that makes each player pick a "fighting specialization" (e.g. **Not planned:** German-only, does nothing alone, and has just two styles to offer. |
 | ❌ | 🟢 | ✅ | [Seltene Rüstungen (Rare Armours)](modules/elis_rarearmors.md) (`elis_rarearmors`) | On random "rare days" (default 1 in 20), Pegasus's armour shop sells a much stronger set of armors: every item gets defense 16–30 instead of 1–15, at high prices. |
 | ❌ | 🟢 | ✅ | [Seltene Waffen (Rare Weapons)](modules/elis_rareweapons.md) (`elis_rareweapons`) | On random "rare days" (default 1 in 20), MightyE's weapon shop sells a much stronger set of weapons: every item gets damage 16–30 instead of 1–15, at high prices. |
 
@@ -781,13 +781,13 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 |:---:|:---:|:---:|---|---|
 | ❌ | 🟢 | ✅ | [Auto Level Up](modules/autolevel.md) (`autolevel`) | An opt-in player preference that levels the character up automatically after a winning fight once they have enough experience, instead of challenging their master at the training ground. |
 | ❌ | 🟡 | ❌ | [Baluski](modules/baluski.md) (`baluski`) | A one-off favour for a single Shinobi Legends player: the account with login "Baluski" or account id 7 gets a forest link that summons the Ninja Merchant event up to 10 times. Not useful on other servers. **Not planned:** A favour for one Shinobi Legends player (login "Baluski" or account 7) that summons that server's Ninja Merchant. |
-| ❌ | 🟢 | ✅ | [Bank Ninja](modules/banknin.md) (`banknin`) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. |
-| ❌ | 🟡 | ✅ | [Banking Eagle](modules/bankeagle.md) (`bankeagle`) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. |
+| ❌ | 🟢 | ❌ | [Bank Ninja](modules/banknin.md) (`banknin`) | Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day. **Not planned:** Forest banking that skips the risk of carrying gold. |
+| ❌ | 🟡 | ❌ | [Banking Eagle](modules/bankeagle.md) (`bankeagle`) | An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. **Not planned:** Forest banking skips the trip to the bank, and its gem banking corrupts balances. |
 | ❌ | 🔴 | ❌ | [City Themed Creatures](modules/citythemedcreatures.md) (`citythemedcreatures`) | Lets admins tie forest creatures to a city so that, in that city's forest, location-specific monsters replace generic ones. **Not planned:** It only matters with Cities (`cities`), which is not planned because the Villages module replaces it. |
 | ❌ | 🟡 | ❌ | [Companion Heal](modules/companionheal.md) (`companionheal`) | Lets players heal their companions at the forest Healer's Hut, using the same pricing formula as the core mercenary camp. **Not planned:** The game's own Healer's Hut already heals companions with the same price formula and texts, so the module would only add a second copy of the same offer. |
 | ❌ | 🟡 | ✅ | [Creature Weapon and Armour Drop](modules/creature_weapondrop.md) (`creature_weapondrop`) | Lets admins give individual creatures a named weapon and/or armour that the player may pick up after defeating them. |
 | ❌ | 🔴 | ❌ | [Crying Fairy](modules/cryingfairy.md) (`cryingfairy`) | A long, multi-day quest for high-DK players: the fairy Lexa asks the player to gather materials for a magical machine across several other modules' locations, which turns out to be a trap. **Not planned:** It needs eight other modules that are not converted (Materials, Beach, Library and more). |
-| ❌ | 🟡 | ❌ | [Der Adlerfelsen](modules/adlerfelsen.md) (`adlerfelsen`) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. **Not planned:** It is a near copy of the converted `bankeagle` (send the gold you carry to the bank from the forest), adding only a flat fee. |
+| ❌ | 🟡 | ❌ | [Der Adlerfelsen](modules/adlerfelsen.md) (`adlerfelsen`) | A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town. **Not planned:** It is a near copy of `bankeagle` (send the gold you carry to the bank from the forest), which is not planned either, adding only a flat fee. |
 | ❌ | 🟢 | ❌ | [Donator Kills](modules/donatorkills.md) (`donatorkills`) | Gives players donation points for every fight they win. **Not planned:** I have no plans to convert donation points for won fights. |
 | ❌ | 🔴 | ➖ | [Door Arena](modules/doorarena.md) (`doorarena`) | A forest gold sink for high-level players: pay a fee to fight a shapeshifter copy of yourself behind one of three doors, winning gems if you survive. |
 | ❌ | ⚪ | ❌ | [Dragon AI Script](modules/dragon_aiscript.md) (`dragon_aiscript`) | Lets the admin give the Green Dragon a creature AI script, the same kind of PHP snippet the core supports for normal creatures. **Incompatible:** Resurrection runs no custom creature AI scripts, so a dragon script would break the dragon fight. |
@@ -799,15 +799,15 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟢 | ❌ | [Flawless Enemy Boost (forest_scaling)](modules/forest_scaling.md) (`forest_scaling`) | Meant to weaken forest creatures for players with very high dragon kill counts (1000+). As shipped it does nothing, because the hook it needs is never registered. Its display name is copied from `flawlessboost`. **Not planned:** Unfinished: it never registers the hook it needs, so it does nothing. |
 | ❌ | 🟢 | ✅ | [Flawless Enemy Pause](modules/flawlesspause.md) (`flawlesspause`) | Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely. |
 | ❌ | 🔴 | ➖ | [Flawless Fight Cap](modules/flawlesscap.md) (`flawlesscap`) | Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day. |
-| ❌ | 🟡 | ✅ | [Forest Banking Vulture](modules/forestbankvulture.md) (`forestbankvulture`) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. |
+| ❌ | 🟡 | ❌ | [Forest Banking Vulture](modules/forestbankvulture.md) (`forestbankvulture`) | A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. **Not planned:** A secret key that skips the trip to the bank. |
 | ❌ | 🔴 | ❌ | [Forest Nav for Golinda](modules/golinda_eznav.md) (`golinda_eznav`) | Convenience add-on for the core Golinda healer: once a player has paid Golinda for the day, the forest's normal healer link is replaced by a direct "Visit Golinda" link. **Not planned:** I'm not converting this add-on either. |
 | ❌ | 🟡 | ✅ | [Forest Special Ops(=call events)](modules/forest_ops.md) (`forest_ops`) | Gives players a daily "Special Mission" link in the forest that starts a chosen forest special event directly instead of waiting for it to come up at random. |
 | ❌ | 🔴 | ❌ | [Forst Modification inspired by XChrisX](modules/forestmod.md) (`forestmod`) | Convenience navs in the forest: a "Complete Healing" link that heals without visiting the healer, and "till the end" search links that fight a forest creature automatically to the finish. **Not planned:** The 1.1.0 version of `forestmod_new`, the same author's forest navs for 1.1.1 and later. |
 | ❌ | 🟡 | ✅ | [Forst Modification inspired by XChrisX for 1.1.1 DP Version](modules/forestmod_new.md) (`forestmod_new`) | 1.1.1+ version of forestmod: adds a "Complete Healing" link in the forest and "till the end" search links that use core forest.php's own `auto=full` support. |
 | ✅ | — | 📦 | [Gnomish Outhouse](modules/outhouse.md) (`outhouse`) | A joke forest location with a paid and a free toilet. |
 | ❌ | 🟢 | ❌ | [Healer removes bad buffs](modules/healer_buffremoval.md) (`healer_buffremoval`) | Lets the healer's hut remove listed harmful buffs (poisons and similar) for gold. The admin lists which buff names count as "bad". **Not planned:** I'm leaving this one unconverted. |
-| ❌ | 🟡 | ❌ | [Instant Banking](modules/instabank.md) (`instabank`) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. **Not planned:** The older version of `bankeagle`, which replaces it; keep `bankeagle`. |
-| ❌ | 🔴 | ➖ | [Isolde Banking](modules/isoldebanking.md) (`isoldebanking`) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. |
+| ❌ | 🟡 | ❌ | [Instant Banking](modules/instabank.md) (`instabank`) | Adds "Eagle Banking" links to the forest so players can deposit gold into the bank without walking back to the village. **Not planned:** The older version of `bankeagle`, and neither is planned. |
+| ❌ | 🔴 | ❌ | [Isolde Banking](modules/isoldebanking.md) (`isoldebanking`) | A forest nav to call Isolde, an Elwetritsche (a Palatinate folklore bird), who carries all the player's gold to the bank, with a small chance of mishaps. **Not planned:** Forest banking by bird, skipping the trip to the bank. |
 | ❌ | 🟢 | ✅ | [Item Drop Module](modules/itemdrop.md) (`itemdrop`) | Creatures killed by veteran players occasionally drop a rare weapon or armour that replaces the player's current one. |
 | ❌ | 🟡 | ❌ | [Jutsu-using forest creatures](modules/jutsucreatures.md) (`jutsucreatures`) | Lets specific named forest creatures use a Naruto jutsu against the player. Each supported creature has a small PHP file in `modules/jutsucreatures/` named after it; the jutsu is applied as a buff at the start of the fight. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): each of its files gives a Naruto-character creature that character's jutsu. |
 | ❌ | 🟡 | ✅ | [Keep Track of Monster Kills](modules/monsterkills.md) (`monsterkills`) | Counts each player's forest monster kills and adds a "Most Monster Kills" Hall of Fame page. |
@@ -1246,7 +1246,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟡 | ❌ | [Template Module](modules/TemplateModule.md) (`TemplateModule`) | A developer template sketching a proposed declarative module format for a "new core" of Legend of the Blue Dragon. It is not a working module and cannot be loaded: the file has a syntax error. **Not planned:** A developer template that is not a working module and does not even load (syntax error). |
 | ❌ | 🔴 | ❌ | [Text Talk - Test](modules/text_talk_demo.md) (`text_talk_demo`) | An example module showing how to add a speech style to Text Transformation (`text_talk`). **Not planned:** An example for developers. |
 | ❌ | 🟡 | ✅ | [Text Transformation](modules/text_talk.md) (`text_talk`) | A player preference that rewrites the player's chat lines in a mock "elvish" (thee/thy, "Greetings") or "trollish" (dialect spellings, grunts) style. |
-| ❌ | 🔴 | ➖ | [The Mystic's Den](modules/mysticden.md) (`mysticden`) | A hidden shop for Mystical Powers users. |
+| ❌ | 🔴 | ❌ | [The Mystic's Den](modules/mysticden.md) (`mysticden`) | A hidden shop for Mystical Powers users. **Not planned:** A hidden shop tied to the Mystical Powers specialty. |
 | ❌ | 🟡 | ✅ | [The Sky](modules/landsky.md) (`landsky`) | A decorative module that shows a small moving sky image (a window onto a wide sky picture, scrolled by game time of day) with a label such as "Morning" or "Night". |
 | ❌ | 🟡 | ❌ | [Time Played Counter](modules/timeplayed.md) (`timeplayed`) | Estimates how long each character has been played and shows it on their bio. **Not planned:** It only estimates and shows the time played in bios. |
 | ❌ | 🔴 | ❌ | [Total Inventory Module](modules/totalinventory.md) (`totalinventory`) | Adds a "View Contents" link to the character stats that opens a popup showing everything the player carries, gathered from the core and many popular add-on modules. **Not planned:** Only matters with the Inventory system (`inventory`), which is not converted. |
@@ -1279,7 +1279,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ➖ | [Ramius' Blessing](modules/gravebless.md) (`gravebless`) | A favor sink in the graveyard: for a large amount of favor (default 500), the death overlord blesses the player's armor or weapon for the rest of the dragon kill, with a small chance of a curse instead. |
 | ❌ | 🟡 | ✅ | [Ramius' Crystals](modules/ramcry.md) (`ramcry`) | A gem-for-favour exchange: players give Ramius a gem and receive a random amount of favour, a limited number of times per day. |
 | ❌ | 🔴 | ➖ | [Soul Doodads](modules/souldoodad.md) (`souldoodad`) | A graveyard "gem" equivalent: dead players sometimes find doodads when they win graveyard torments, and can trade them to the death overlord for extra torments. |
-| ❌ | 🔴 | ➖ | [The Dark Den](modules/darkden.md) (`darkden`) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. |
+| ❌ | 🔴 | ❌ | [The Dark Den](modules/darkden.md) (`darkden`) | A hidden Necromancer's shop for Dark Arts players: find a token at a sepulcher in the cemetery, then use it at the Dark Horse Tavern to reach a shop selling specialty training, Ramius favour, curses on other players, extra PvP fights, combat items and a permanent "Dark Pact" with Ramius. **Not planned:** Needs `cemetery`, which is not planned, and has a gem-duplication exploit. |
 | ❌ | 🟢 | ❌ | [The Graveyard Clock](modules/graveclock.md) (`graveclock`) | Meant to show dead players, in the graveyard description, how long until the next game day. **Not planned:** The game already shows the time to the next new day in the page footer. |
 | ❌ | 🔴 | ➖ | [Tunnel](modules/tunnel.md) (`tunnel`) | Gives dead players another way out of the Shades: pay torments to climb Hades' tunnel, with a random outcome that may resurrect them, send them back, cost them favor, or make them fight a monster for their freedom. |
 
@@ -1442,7 +1442,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟡 | ✅ | [Low Spirits](modules/lowspirits.md) (`lowspirits`) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
 | ✅ | — | 📦 | [Seth the Bard's Songs](modules/sethsong.md) (`sethsong`) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | ❌ | 🔴 | ❌ | [Six's Super Six](modules/supersix.md) (`supersix`) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. **Not planned:** I have no plans to convert this scratch-off card. |
-| ❌ | 🟡 | ✅ | [The Thieves Den and Upstairs](modules/thiefden.md) (`thiefden`) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. |
+| ❌ | 🟡 | ❌ | [The Thieves Den and Upstairs](modules/thiefden.md) (`thiefden`) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. **Not planned:** A hidden thieves' den whose prowling adds little. |
 | ✅ | — | 📦 | [Violet and Seth Lovers](modules/lovers.md) (`lovers`) | The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
 
 ## Inn Specials
@@ -1496,7 +1496,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Kampfspezialisierung - Grundkampfarten](modules/fightspec_base.md) (`fightspec_base`) | German add-on for Eliwood's fighting-specialisation system (elis_fightspec) that provides the two basic fighting styles, sword fighting (Schwertkampf) and axe fighting (Axtkampf). |
+| ❌ | 🔴 | ❌ | [Kampfspezialisierung - Grundkampfarten](modules/fightspec_base.md) (`fightspec_base`) | German add-on for Eliwood's fighting-specialisation system (elis_fightspec) that provides the two basic fighting styles, sword fighting (Schwertkampf) and axe fighting (Axtkampf). **Not planned:** Two flavour-only styles for `elis_fightspec`, which is not planned. |
 
 ## Lenny's Modules
 

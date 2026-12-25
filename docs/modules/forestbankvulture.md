@@ -7,6 +7,9 @@
 ## Summary
 A secret, keyboard-only shortcut in the forest (a port of the banking vulture from LoRD): pressing "B" in the forest deposits all gold on hand into the bank. Players have to be told about it.
 
+## Resurrection compatibility
+**Not planned for conversion.** A hidden "B" shortcut banks all the gold you carry from the forest, so there is no risk in carrying it. I took out the converted copy.
+
 ## What it does
 - On the forest page, if the player carries gold and the "b" hotkey is not already used by another nav, it registers an invisible hotkey "B" pointing to the module (no visible link).
 - Pressing B: "an ugly vulture grabs" the gold pouch; all gold on hand is moved to `goldinbank`, logged in the debug log, and the forest page is shown again.

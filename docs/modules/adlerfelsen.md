@@ -8,7 +8,7 @@
 A German-language forest location, "The Eagle Rock", where players can send all the gold they carry to the bank for a small fee, without going back to town.
 
 ## Resurrection compatibility
-**Not planned for conversion.** It is a near copy of the converted `bankeagle` (send the gold you carry to the bank from the forest), adding only a flat fee.
+**Not planned for conversion.** It is a near copy of `bankeagle` (send the gold you carry to the bank from the forest), which is not planned either, adding only a flat fee.
 
 ## What it does
 - Adds **A?Der Adlerfelsen** to the forest nav.

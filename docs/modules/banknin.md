@@ -7,6 +7,9 @@
 ## Summary
 Adds a forest nav to deposit all gold on hand into the bank for a percentage fee, a limited number of times per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It deposits gold from the forest for a fee, which skips the walk to the bank that makes carrying gold a risk. The converted copy is removed.
+
 ## What it does
 - In the forest, under **Banking**, shows "Deposit N gold (Fee F gold, U uses left)", where N is gold on hand minus the fee (`fee` %, default 5, rounded down) and U is `uses` (default 99) minus today's uses.
 - Clicking it adds N to the bank, sets gold on hand to 0, logs it, and counts one use. The forest page then shows "`name` takes your N gold pieces…".
