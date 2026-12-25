@@ -7,6 +7,9 @@
 ## Summary
 An "Instant Bank" link in the forest: an eagle carries all the player's gold (and optionally gems) to the bank without returning to the village. Replaces the older `instabank` module. The gem part corrupts bank balances (see Notes).
 
+## Resurrection compatibility
+**Not planned for conversion.** A forest link that carries gold to the bank skips the trip back to town, which is part of the risk of carrying gold. Its gem banking also corrupts balances, so I removed the converted copy.
+
 ## What it does
 - **Forest**: "Instant Bank" nav. If `dklimit` is set, only players with that many dragon kills **or fewer** may use it; others are told the eagle ignores them.
 - Using it returns to the forest and:

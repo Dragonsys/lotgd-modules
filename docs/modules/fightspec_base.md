@@ -7,6 +7,9 @@
 ## Summary
 German add-on for Eliwood's fighting-specialisation system (elis_fightspec) that provides the two basic fighting styles, sword fighting (Schwertkampf) and axe fighting (Axtkampf). Purely a choice plus flavour text; it has no combat effect itself.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its two styles, sword and axe fighting, are only a choice and some flavour text, and the framework they hang on, `elis_fightspec`, is German-only and not planned.
+
 ## What it does
 - When elis_fightspec asks a player to pick a fighting style on a new day (no style chosen yet, e.g. after a dragon kill), this module adds the choices "Schwertkampf" and "Axtkampf" (each can be turned off in settings) as links and navs.
 - After choosing, a short German description of the style is shown.
