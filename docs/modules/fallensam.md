@@ -7,6 +7,9 @@
 ## Summary
 Tiny forest special: the player finds a dead samurai and takes the gold in his pouch.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Ronin's Oath](roninoath.md) (`roninoath`), replaces it, together with [Fallen Samurai II](fallensam2.md): a new quest for Resurrection Enhanced on Quest Hall, in [enhanced/roninoath/](../../enhanced/roninoath/README.md).
+
 ## What it does
 - Forest special event (weight 100), no choices: gain a random level × `mingold` to level × `maxgold` gold (10–100 per level with the install defaults).
 
