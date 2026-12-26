@@ -2,7 +2,7 @@
 if (!\defined('RESURRECTION_ENTRY') && \PHP_SAPI !== 'cli') { \http_response_code(404); exit; }
 /*Name: Quest - The Lost Bean
 Author: Eric Baugh
-Version: 1.0.1
+Version: 1.0.2
 About: A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed.
 Translation Ready
 */
@@ -14,7 +14,7 @@ const LOSTBEAN_OFFER = 'farmer';
 function lostbean_getmoduleinfo(){
 	$info = array(
 		"name"=>"Quest - The Lost Bean",
-		"version"=>"1.0.1",
+		"version"=>"1.0.2",
 		"author"=>"Eric Baugh",
 		"category"=>"Quest",
 		"description"=>"A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed. Find out who took it, search the forest for it and bring it back.",
@@ -186,6 +186,9 @@ function lostbean_dohook($hookname, $args){
  * Gives the quest's event the share of the page's events that the setting asks for, and splits the rest among the other
  * events in proportion to the chances they have now. A share of 0 removes the event, and the others are shared out as the
  * game would without it. The chances are cut to three decimals downwards, so they never add up to more than 100.
+ * Another quest module may have pinned its own event to a share already (its raw and its normal chance are the same and
+ * above 0, which the game's own draw never gives while this event's raw chance of 100 is in the list). Such a share is
+ * left as it is, and only the events that are not pinned share what remains.
  */
 function lostbean_share_events(array $events, int $percent): array {
 	$percent = max(0, min(100, $percent));
@@ -201,29 +204,27 @@ function lostbean_share_events(array $events, int $percent): array {
 		$events[$index]['rawchance'] = 0;
 		$events[$index]['normchance'] = 0;
 	}
-	if ($percent === 0) {
-		$events[$first]['rawchance'] = 0;
-		$events[$first]['normchance'] = 0;
-		$sum = 0;
-		foreach ($events as $event) if (is_array($event)) $sum += max(0, $event['rawchance'] ?? 0);
-		foreach ($events as $index => $event) {
-			if (!is_array($event) || $index === $first) continue;
-			$raw = max(0, $event['rawchance'] ?? 0);
-			$events[$index]['normchance'] = $sum > 0 ? min($raw, $cut($raw / $sum * 100)) : 0;
+	$pinned = 0;
+	$free = 0;
+	$isfree = array();
+	foreach ($events as $index => $event) {
+		if (!is_array($event) || $index === $first) continue;
+		$raw = max(0, $event['rawchance'] ?? 0);
+		$now = max(0, $event['normchance'] ?? 0);
+		if ($raw > 0 && $raw === $now) {
+			$pinned += $now;
+		} else {
+			$free += $now;
+			$isfree[$index] = true;
 		}
-		return $events;
 	}
 	$events[$first]['rawchance'] = $percent;
 	$events[$first]['normchance'] = $percent;
-	$others = 0;
-	foreach ($events as $index => $event) {
-		if (is_array($event) && $index !== $first) $others += max(0, $event['normchance'] ?? 0);
-	}
-	foreach ($events as $index => $event) {
-		if (!is_array($event) || $index === $first) continue;
-		$now = max(0, $event['normchance'] ?? 0);
-		$raw = max(0, $event['rawchance'] ?? 0);
-		$events[$index]['normchance'] = $others > 0 ? min($raw, $cut($now * (100 - $percent) / $others)) : 0;
+	$budget = max(0, 100 - $pinned - $percent);
+	foreach ($isfree as $index => $unused) {
+		$now = max(0, $events[$index]['normchance'] ?? 0);
+		$raw = max(0, $events[$index]['rawchance'] ?? 0);
+		$events[$index]['normchance'] = $free > 0 ? min($raw, $cut($now * $budget / $free)) : 0;
 	}
 	return $events;
 }

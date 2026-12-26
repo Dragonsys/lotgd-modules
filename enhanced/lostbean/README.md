@@ -1,6 +1,6 @@
 # Quest - The Lost Bean
 
-`lostbean.php` · **Category:** Quest · **Version:** 1.0.1 · **Author:** Eric Baugh
+`lostbean.php` · **Category:** Quest · **Version:** 1.0.2 · **Author:** Eric Baugh
 
 **Status:** ✨ New for Resurrection Enhanced
 
@@ -28,7 +28,7 @@ Needs Resurrection Enhanced 1.8.0 or later.
 1. Unzip `lostbean.zip` into the game's folder (the folder that holds `modules/` and `assets/`). It puts
    `lostbean.php` in `modules/`, its banner and `LICENSE` in `assets/lostbean/` and this README in
    `docs/lostbean/`.
-2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.1'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
+2. Leave the files exactly as they are. On Dragonsys/lotgd-resurrection-enhanced, `lostbean` is on the game's compatible module list once it has been tested, and the Modules page installs it only while each of its PHP files is the tested one (line ends aside): an edited file is listed under Not installed with the reason, and is never loaded. On Resurrection itself, which installs only its bundled modules, add `'lostbean'` to `resurrection_bundled_modules()` and `'lostbean' => '1.0.2'` to `resurrection_bundled_module_versions()` in `lib/installer/bundled_modules.php` instead. That skips the check, and a Resurrection update replaces that file, so add them again after each update.
 3. In the game, open the Modules page and its Not installed list. Install and activate [Quest Hall](../questhall/README.md) 1.2.0 first, then install this module and activate it.
 
 The banner picture is shown through the game's `scene` hook.
@@ -67,6 +67,9 @@ Kept by the module (administrators can see them on the Accounts page).
 | Preference | Description |
 |---|---|
 | queststep | Step of the quest, kept by the Quest Hall (view only) |
+
+## Changes in 1.0.2
+- When the quest's share of the forest or village events is 0 (the usual case), the module no longer shares the chances out again from scratch, which could undo a share another quest module had already fixed for its own event in the same draw. A share fixed by another module is now left as it is, and only the other events share what is left. Nothing changes when no other module does this. Only the module file changes, so replacing it is all there is to do.
 
 ## Changes in 1.0.1
 - I went through the module's wording and fixed two run-on sentences in the farmer's lines, tidied the setting descriptions and cleaned up some code comments. Nothing else changed, so there is nothing to reinstall.
