@@ -4418,42 +4418,6 @@
         }
       }
     ],
-    "wannabe1": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wannabe1.php": "e2c67680c24ffbdc14e44ed97f87debe6cc4f1fa3f533da70c2c88343a496f82"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wannabe1.php": "4f13ad552252a7d9ec6ee6df91497e2fed00e8a8da40759fd7c07426b00866a3"
-        }
-      }
-    ],
-    "wannabe2": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wannabe2.php": "0362ac78d7a31ad31d4bd7d4c558a07ea67c01d81ca7b05e726f1731fb982e1e"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/wannabe2.php": "b0e5571c89d6c01ab16870c8b2129684afdd3f7eda41e69b8041a77b941b32db"
-        }
-      }
-    ],
     "waterfall": [
       {
         "version": "2.0.1",
@@ -4541,6 +4505,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/woodenhorse.php": "1027e6378ca02a49129bac8fd841377f4dce4776ee5414905169ae930930986c"
+        }
+      }
+    ],
+    "wouldbeknight": [
+      {
+        "version": "1.0.0",
+        "commit": "df35543dfb0f189d064681ba7fbdcfe269b71b76",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/wouldbeknight.php": "bbc28727f642c56e327c9ac705aba12caf654c1876d5f6183cffeddee1ffb4f3"
         }
       }
     ],
