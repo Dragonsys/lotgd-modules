@@ -2399,6 +2399,14 @@
     ],
     "lostbean": [
       {
+        "version": "1.0.2",
+        "commit": "6b46846c713f28cfdaf796d8559c300e72c4b819",
+        "min_game": "1.8.0-dev",
+        "files": {
+          "modules/lostbean.php": "9bdb685f9ecd49600d431d386ea059a34125cbefc1d0a4c4b8f0879442fffabc"
+        }
+      },
+      {
         "version": "1.0.1",
         "commit": "20c87cdd3d73cdb10c76bc9f5e2852b03f68f1ca",
         "min_game": "1.8.0-dev",
