@@ -7,6 +7,9 @@
 ## Summary
 Variant of Fallen Samurai where the player also reads the samurai's journal. Very generous: every occurrence gives permanent attack and defence and 1000 experience.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Ronin's Oath](roninoath.md) (`roninoath`), replaces it, together with [Fallen Samurai](fallensam.md): a new quest for Resurrection Enhanced on Quest Hall, in [enhanced/roninoath/](../../enhanced/roninoath/README.md).
+
 ## What it does
 - Forest special event (weight 100), no choices: gain level × `mingold` to level × `maxgold` gold, +2 attack, +2 defence and +1000 experience.
 
