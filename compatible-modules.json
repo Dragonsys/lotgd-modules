@@ -1340,42 +1340,6 @@
         }
       }
     ],
-    "fallensam": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/fallensam.php": "328e0a5cbaca2540b8ce4a812b6475ae041cbe0cea41528e4d89494d92e7de55"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/fallensam.php": "4cbcbe1092bd6a16310386321396e25925a6e5fb70bc9556c6095123c2b529a4"
-        }
-      }
-    ],
-    "fallensam2": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/fallensam2.php": "6270706d02b051045a98d09c60a2a78e08ddde4a0edaae3c79c8c6f9042616ed"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/fallensam2.php": "58ca11bd8bf4c9b05da5397b3d4a1e830c883c5ddb12e76edec32faadaaba57e"
-        }
-      }
-    ],
     "falls_of_truth": [
       {
         "version": "2.1.0",
@@ -3531,6 +3495,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/rock.php": "4ce431d4b79310e5437ca6c6df8940b1092503ee718db6fe2636dc00503662cc"
+        }
+      }
+    ],
+    "roninoath": [
+      {
+        "version": "1.0.0",
+        "commit": "41534ba8a869a467e668b93c58c96beb180b730c",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/roninoath.php": "000b13bc31f048f07080aaf124eff468aaaaee03742363e56221b60698968364"
         }
       }
     ],
