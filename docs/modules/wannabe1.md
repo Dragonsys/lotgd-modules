@@ -7,6 +7,9 @@
 ## Summary
 A one-screen forest event: a "Wannabe Knight" attacks, the player's armour protects them, he runs away, and the player gains 2% of their current experience.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [The Would-Be Knight](wouldbeknight.md) (`wouldbeknight`), replaces it, together with [Wannabe Knight II](wannabe2.md): a new quest for Resurrection Enhanced on Quest Hall, in [enhanced/wouldbeknight/](../../enhanced/wouldbeknight/README.md).
+
 ## What it does
 - Forest event, chance 100.
 - The player gains round(experience x 0.02). No choices.
