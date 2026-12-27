@@ -7,6 +7,9 @@
 ## Summary
 Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Stat Panel](statpanel.md) (`statpanel`), replaces it, together with the nine other stat display modules: a new module for Resurrection Enhanced, in [enhanced/statpanel/](../../enhanced/statpanel/README.md).
+
 ## What it does
 Adds "Sobriety" under Extra Info. The drinks module's `drunkeness` value is divided by 10 and rounded (0–10) to pick one of eleven configurable texts, coloured green (0–3), yellow (4–6) or red (7+). A value of -1 shows the `sober` text. Install refuses if the drinks module is not installed.
 

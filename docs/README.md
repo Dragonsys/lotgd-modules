@@ -3,16 +3,16 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (262)
-- ✨ **New or Rewritten** (11)
+- ✅ **Converted** (252)
+- ✨ **New or Rewritten** (12)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (355)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1153)
+- ❌ **Not Planned** (1163)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1794 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, The Ronin's Oath, The Would-Be Knight, Taproom Tales, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1794 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, The Ronin's Oath, The Would-Be Knight, Taproom Tales, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats, The Rune Stones and Stat Panel), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -2294,16 +2294,16 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ✅ | [Age](modules/age.md) (`age`) | Shows the character's age in the stat bar. |
+| ❌ | 🟢 | ❌ | [Age](modules/age.md) (`age`) | Shows the character's age in the stat bar. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
 | ❌ | 🟡 | ✅ | [Alignment Core](modules/alignment.md) (`alignment`) | Gives every player a numeric Good/Neutral/Evil alignment that other modules (and certain kills) raise or lower. |
-| ❌ | 🟢 | ✅ | [Banked Gold Display](modules/bankedgold.md) (`bankedgold`) | Shows the player's bank balance in the character stats panel. |
-| ❌ | 🟢 | ✅ | [Charm Display](modules/showcharm.md) (`showcharm`) | Adds the player's charm value to the character stats bar. |
-| ❌ | 🟢 | ✅ | [Charm Display](modules/charmdisplay.md) (`charmdisplay`) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. |
+| ❌ | 🟢 | ❌ | [Banked Gold Display](modules/bankedgold.md) (`bankedgold`) | Shows the player's bank balance in the character stats panel. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | 🟢 | ❌ | [Charm Display](modules/showcharm.md) (`showcharm`) | Adds the player's charm value to the character stats bar. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | 🟢 | ❌ | [Charm Display](modules/charmdisplay.md) (`charmdisplay`) | Lets players show their charm value, and an optional compliment based on it, in the character stats panel. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
 | ❌ | 🟡 | ➖ | [Collectibles HoF](modules/collecthof.md) (`collecthof`) | Adds a Hall of Fame page ranking players by how many collectibles they own. |
-| ❌ | 🟢 | ✅ | [Displays Gold in Bank Stat](modules/goldbank.md) (`goldbank`) | Shows the player's bank balance in brackets next to their gold in the character stats. |
-| ❌ | 🟢 | ✅ | [DragonKill Display](modules/dragonkills.md) (`dragonkills`) | Lets players show their dragon-kill count in the character stats panel. |
-| ❌ | 🟢 | ✅ | [Drunk Display](modules/drunkdisp.md) (`drunkdisp`) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. |
-| ❌ | 🟢 | ✅ | [Drunkness Bar](modules/drnknsbar.md) (`drnknsbar`) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. |
+| ❌ | 🟢 | ❌ | [Displays Gold in Bank Stat](modules/goldbank.md) (`goldbank`) | Shows the player's bank balance in brackets next to their gold in the character stats. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | 🟢 | ❌ | [DragonKill Display](modules/dragonkills.md) (`dragonkills`) | Lets players show their dragon-kill count in the character stats panel. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | 🟢 | ❌ | [Drunk Display](modules/drunkdisp.md) (`drunkdisp`) | Shows the player's drunkenness from the core drinks module as a coloured "Sobriety" description in the character stats. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | 🟢 | ❌ | [Drunkness Bar](modules/drnknsbar.md) (`drnknsbar`) | Shows the player's drunkenness level from the core drinks module as a word in the character stats. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
 | ❌ | 🔴 | ➖ | [Dwelling Stats Display](modules/dwellingstats.md) (`dwellingstats`) | Adds a "Dwellings" block to the character stats showing how many finished dwellings the player owns, the gold and gems in their coffers and their guards. |
 | ❌ | 🟡 | ❌ | [Experience Bar](modules/expbar.md) (`expbar`) | Replaces the Experience line in the character stats panel with a small progress bar toward the next level, optionally alongside the number and the target. **Not planned:** The game's character panel already has hitpoint and experience bars. |
 | ❌ | 🔴 | ❌ | [Fertigkeiten-Anzeige (Skill Display)](modules/statsfert.md) (`statsfert`) | Shows the seven "Fertigkeiten" skill values (archery, climbing, cooking, music, riding, sneaking, swimming) in the character stats sidebar, as numbers, coloured bars, or both. **Not planned:** It only displays skills from the German Fertigkeiten package, which is not planned either. |
@@ -2316,7 +2316,8 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟡 | ✅ | [PK Tracking](modules/pktrack.md) (`pktrack`) | Counts each player's PvP kills, shows the count in the stat bar and bio, and adds a "Player Kills" Hall of Fame ranking. |
 | ❌ | 🟡 | ✅ | [Skill Bar](modules/skillbar.md) (`skillbar`) | Shows each specialty the player has uses left in as a "current / max" line with a small coloured bar in the character stats. |
 | ❌ | 🟢 | ❌ | [Specialty Display](modules/specdisplay.md) (`specdisplay`) | Shows the player's specialty name in the character stats panel. **Not planned:** The game's character panel already shows level, race and specialty. |
-| ❌ | 🟡 | ✅ | [Stat Display Control Panel](modules/displaycp.md) (`displaycp`) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). |
+| ❌ | 🟡 | ❌ | [Stat Display Control Panel](modules/displaycp.md) (`displaycp`) | Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
+| ❌ | — | ✨ | [Stat Panel](modules/statpanel.md) (`statpanel`) | A new module with twelve optional extra lines for the character stats: age, gold in the bank (on its own line or beside gold on hand), charm with an optional compliment, dragon kills, days since the last dragon kill, seen master, favor, donation points, player fights left, weapon damage and armor strength (each on its own line or beside the item's name) and drunkenness (as a word or a bar). The admin picks which lines exist and each player picks which ones to see. A clean-room rewrite of ten stat display modules, in [enhanced/](../enhanced/statpanel/README.md). |
 | ❌ | 🔴 | ➖ | [Stat Tracker](modules/stattracker.md) (`stattracker`) | Records per-dragon-kill statistics for each player (fights, flawless rate, PvP results, base stats, days to kill) and shows them as a table from the player's bio. |
 
 ## Statistics
@@ -2432,7 +2433,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ✅ | [Extra Stats](modules/extrastats.md) (`extrastats`) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. |
+| ❌ | 🟡 | ❌ | [Extra Stats](modules/extrastats.md) (`extrastats`) | Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. **Not planned:** A clean-room rewrite replaces it. Replaced by [Stat Panel](modules/statpanel.md) (`statpanel`), which merges it with the other stat display modules in one panel. |
 
 ## Valhalla
 

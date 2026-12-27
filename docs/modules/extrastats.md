@@ -7,6 +7,9 @@
 ## Summary
 Adds three numbers to the character stats panel: weapon damage, armour strength and drunkenness. Will not run on PHP 8 without small fixes.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Stat Panel](statpanel.md) (`statpanel`), replaces it, together with the nine other stat display modules: a new module for Resurrection Enhanced, in [enhanced/statpanel/](../../enhanced/statpanel/README.md).
+
 ## What it does
 - In the stats sidebar: "Weapon Damage" and "Armor Strength" under Equipment Info, "Drunkenness" under Vital Info.
 

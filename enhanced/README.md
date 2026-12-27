@@ -16,6 +16,7 @@ original in `classic-lotgd/` goes in [converted/](../converted/README.md) instea
 - [The Wishing Fountain](fountain/README.md) (`fountain`) is a clean-room rewrite of `wishingwell` and `wellenutorf`. In this forest and travel special, a player may make a wish (one per game day by default) and throw in gems to improve the odds.
 - [The Twin Rats](twinrats/README.md) (`twinrats`) is a new module and a clean-room rewrite of `ladyerwin` and `mrblack`. It is a forest special in two linked parts: a small white rat the player may pet, feed, kick or leave alone, and her twin, a great black rat, who answers later with a blessing or a hunt.
 - [The Rune Stones](runestones/README.md) (`runestones`) is a clean-room rewrite of `aris_stones` and `stones_hof`. In this forest and travel special, twenty unique rune stones lie in a spring. Each is held by one player at a time and gives a small gift every new day, and two of them are cursed. There is also a Hall of Fame page.
+- [Stat Panel](statpanel/README.md) (`statpanel`) is a clean-room rewrite of ten stat display modules (`displaycp`, `age`, `bankedgold`, `goldbank`, `showcharm`, `charmdisplay`, `dragonkills`, `drunkdisp`, `drnknsbar` and `extrastats`). It adds optional lines to the character stats: age, gold in the bank, charm, dragon kills, drunkenness and more, which the admin allows and each player chooses.
 
 Each module has its own folder and the same layout as in `converted/`:
 
