@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Builds compatible-modules.json, the list of modules a Resurrection Enhanced game may install.
+"""Builds compatible-modules.json and compatible-modules-2.json, the lists of modules a Resurrection Enhanced game
+may install.
 
 The list takes every module docs/README.md marks as converted and tested for Resurrection (the Conversion column is a
 tick, and the module is in converted/) or as new or rewritten for it (the Conversion column is a sparkle, and the
@@ -18,25 +19,31 @@ A file is hashed with CRLF line ends read as LF, so a copy saved with either lin
 activates, reinstalls or uninstalls such a module only when every listed file of one listed version is in its game
 folder with that hash.
 
-Every version also says where its module comes from. "from" is "converted" or "enhanced", the folder the module lives
-in. For a module from enhanced/ a version may carry "zip" too: the path of the module's download in this repo (always
-enhanced/<m>/<m>.zip) and the SHA-256 of that file's bytes exactly as committed at the version's commit. The game
-installs an enhanced module by downloading the zip from GitHub at that commit and checking the hash, so the bytes are
-read straight from git, with no line-end changes. If the commit has no zip at that path, the version has no "zip" and
-the game does not offer it. A version listed before these fields existed gets them from its own commit.
+There are two lists, because a game before 2.0.0 refuses a list whose entries carry any key beyond version, commit,
+min_game and files. compatible-modules.json (format 1) is read by those games and holds only those four keys.
+compatible-modules-2.json (format 2) is read by game 2.0.0 and later and holds the same versions, each with one
+more key, or two.
+
+"from" says where the module comes from: "converted" or "enhanced", the folder the module lives in. For a module from
+enhanced/ a version may carry "zip" too: the path of the module's download in this repo (always enhanced/<m>/<m>.zip)
+and the SHA-256 of that file's bytes exactly as committed at the version's commit. The game installs an enhanced module
+by downloading the zip from GitHub at that commit and checking the hash, so the bytes are read straight from git, with
+no line-end changes. If the commit has no zip at that path, the version has no "zip" and the game does not offer it. A
+version listed before these fields existed gets them from its own commit, so the second list is always the first with
+those fields added.
 
 A version already in the list stays, with the commit it was tested at, while its module is still on the tested list,
 so a host running an earlier tested version can still install it. Modules are sorted by name and each module's
 versions newest first.
 
-    python3 scripts/build-compatible-modules.py            # rewrite compatible-modules.json
-    python3 scripts/build-compatible-modules.py --check    # fail if it is out of date
+    python3 scripts/build-compatible-modules.py            # rewrite both lists and sign them
+    python3 scripts/build-compatible-modules.py --check    # fail if either list is out of date
     python3 scripts/build-compatible-modules.py --previous old.json   # also keep the versions in old.json
 
 The checkout must be clean, so the commit named in each new entry is the code that was hashed. Run it on master right
-after the merge that changed the modules, and commit only compatible-modules.json and compatible-modules.json.sig on
-top. Each time it writes the list it signs it (scripts/sign-compatible-modules.py), so it needs the signing key; without
-the key it stops before writing anything.
+after the merge that changed the modules, and commit only the two lists and their .sig files on top. Each time it
+writes the lists it signs them (scripts/sign-compatible-modules.py), so it needs the signing key; without the key it
+stops before writing anything.
 """
 import argparse
 import hashlib
@@ -49,7 +56,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'compatible-modules.json'
-FORMAT = 1
+OUTPUT_2 = ROOT / 'compatible-modules-2.json'
+# The first list is format 1 and the second is format 2.
+FORMATS = {OUTPUT: 1, OUTPUT_2: 2}
 MIN_GAME = '1.5.0'
 # Modules that need a newer game than MIN_GAME, by module name. The Quest Hall needs Resurrection Enhanced 1.8.0 (its
 # scene, faq-entries and action-token features), The Lost Bean needs it through Quest Hall 1.2.0, and Cartographer, The
@@ -136,8 +145,9 @@ def load(path):
     if not path.exists():
         return {}
     data = json.loads(path.read_text(encoding='utf-8'))
-    if data.get('format') != FORMAT:
-        raise SystemExit(f'{path}: format {data.get("format")!r}, expected {FORMAT}')
+    # A list given with --previous may be of either format; the two lists here have their own.
+    if data.get('format') != FORMATS.get(path, data.get('format')) or data.get('format') not in FORMATS.values():
+        raise SystemExit(f'{path}: format {data.get("format")!r}, expected {FORMATS.get(path, "1 or 2")}')
     return data['modules']
 
 
@@ -177,14 +187,16 @@ def annotate(merged, modules):
     return result
 
 
-def validate(merged):
+def validate(merged, fmt):
+    """Checks every entry of a list of the given format: format 1 has four keys, format 2 adds "from" and maybe "zip"."""
     for module, entries in merged.items():
         for e in entries:
-            base = ['version', 'commit', 'min_game', 'files', 'from']
-            if list(e) not in (base, base + ['zip']) or not HEX40.match(e['commit']) \
+            base = ['version', 'commit', 'min_game', 'files']
+            allowed = [base] if fmt == 1 else [base + ['from'], base + ['from', 'zip']]
+            if list(e) not in allowed or not HEX40.match(e['commit']) \
                     or not e['files'] or not all(HEX64.match(h) for h in e['files'].values()) \
-                    or e['from'] not in FOLDERS.values():
-                raise SystemExit(f'{module} {e.get("version")}: malformed entry')
+                    or (fmt == 2 and e['from'] not in FOLDERS.values()):
+                raise SystemExit(f'{module} {e.get("version")}: malformed entry in format {fmt}')
             if 'zip' in e:
                 zip_entry = e['zip']
                 if e['from'] != 'enhanced' or list(zip_entry) != ['path', 'sha256'] \
@@ -192,8 +204,8 @@ def validate(merged):
                     raise SystemExit(f'{module} {e.get("version")}: malformed zip entry')
 
 
-def render(merged):
-    return json.dumps({'format': FORMAT, 'modules': merged}, indent=2, ensure_ascii=False) + '\n'
+def render(merged, fmt):
+    return json.dumps({'format': fmt, 'modules': merged}, indent=2, ensure_ascii=False) + '\n'
 
 
 def signer():
@@ -206,32 +218,44 @@ def signer():
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--check', action='store_true',
-                        help="fail unless each module's newest entry matches the checkout")
+                        help="fail unless each module's newest entry matches the checkout, and the second list is "
+                             "the first with its extra fields")
     parser.add_argument('--previous', type=Path, help='another list in this format whose versions are kept too')
     args = parser.parse_args()
     commit, modules = read_checkout(allow_dirty=args.check)
     current = load(OUTPUT)
     if args.check:
-        problems = [m for m in sorted(set(modules) | set(current))
-                    if m not in modules or m not in current
-                    or {k: current[m][0][k] for k in ('version', 'files')} != {k: modules[m][k] for k in ('version', 'files')}]
+        second = load(OUTPUT_2)
+        problems = [m for m in sorted(set(modules) | set(current) | set(second))
+                    if m not in modules or m not in current or m not in second
+                    or {k: current[m][0][k] for k in ('version', 'files')} != {k: modules[m][k] for k in ('version', 'files')}
+                    or {k: second[m][0][k] for k in ('version', 'files')} != {k: modules[m][k] for k in ('version', 'files')}]
         if problems:
-            raise SystemExit(f'{OUTPUT.name} is out of date for: ' + ', '.join(problems))
-        print(f'{OUTPUT.name} matches the checkout: {len(modules)} modules')
+            raise SystemExit(f'{OUTPUT.name} or {OUTPUT_2.name} is out of date for: ' + ', '.join(problems))
+        if render(annotate(current, modules), 2) != OUTPUT_2.read_text(encoding='utf-8'):
+            raise SystemExit(f'{OUTPUT_2.name} is not {OUTPUT.name} with its from and zip fields: rebuild both')
+        print(f'{OUTPUT.name} and {OUTPUT_2.name} match the checkout: {len(modules)} modules')
         return
     sign = signer()
     if not sign.key_path().is_file():
         raise SystemExit(f'No signing key at {sign.key_path()} (set LOTGD_MODULES_SIGNING_KEY to its file): '
-                         f'{OUTPUT.name} not written, so it is never published unsigned')
+                         f'{OUTPUT.name} and {OUTPUT_2.name} not written, so they are never published unsigned')
     previous = current
     if args.previous:
         for module, entries in load(args.previous).items():
             previous.setdefault(module, [])
             previous[module] += [e for e in entries if e['version'] not in {x['version'] for x in previous[module]}]
-    merged = annotate(merge(modules, previous), modules)
-    validate(merged)
-    OUTPUT.write_text(render(merged), encoding='utf-8', newline='\n')
-    print(f'Wrote {OUTPUT.name}: {len(merged)} modules, {sum(map(len, merged.values()))} versions, at {commit}')
+    merged = merge(modules, previous)
+    # The second list keeps every version of the first, with its source folder and zip hash.
+    second = annotate(merged, modules)
+    merged = {m: [{k: e[k] for k in ('version', 'commit', 'min_game', 'files')} for e in entries]
+              for m, entries in merged.items()}
+    validate(merged, 1)
+    validate(second, 2)
+    OUTPUT.write_text(render(merged, 1), encoding='utf-8', newline='\n')
+    OUTPUT_2.write_text(render(second, 2), encoding='utf-8', newline='\n')
+    count = sum(map(len, merged.values()))
+    print(f'Wrote {OUTPUT.name} and {OUTPUT_2.name}: {len(merged)} modules, {count} versions, at {commit}')
     sign.sign()
 
 

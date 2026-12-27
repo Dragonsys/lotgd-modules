@@ -209,8 +209,9 @@ the module's README. The compatible list only names versions that were tested, s
   what credit to give (see [converted/abc/assets/abc/LICENSE](converted/abc/assets/abc/LICENSE)). If you generated the
   picture, say it was generated. Do not include the prompts used to generate it, in the files, the docs, the issue or
   the pull request. Pictures that came with an archived original are kept as they were.
-- **Do not edit the compatible list.** [compatible-modules.json](compatible-modules.json) and
-  `compatible-modules.json.sig` are built and signed by the maintainer, with
+- **Do not edit the compatible lists.** [compatible-modules.json](compatible-modules.json) (read by games before 2.0.0),
+  [compatible-modules-2.json](compatible-modules-2.json) (read by games from 2.0.0 on, and also carrying each module's
+  source folder and the hash of its zip) and their `.sig` files are built and signed by the maintainer, with
   [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py), once the maintainer has verified a module
   and marked it ✅ or ✨. Do not edit them, and do not run the build in your pull request: it needs a secret key you do
   not have. The list names each tested module's version and the SHA-256 of every PHP file, so the game installs a
@@ -296,7 +297,7 @@ Copy this into your pull request and fill it in. Delete the sections for the fol
 ### For every pull request
 
 - [ ] One module in this pull request, branched from `master`
-- [ ] I did not edit `compatible-modules.json` or `compatible-modules.json.sig`
+- [ ] I did not edit `compatible-modules.json`, `compatible-modules-2.json` or their `.sig` files
 - [ ] I have the right to share everything I added, and I agree to the licence in `LICENSE`
 - [ ] No email addresses in anything I added
 - [ ] Any picture is one I may share; if generated, it is described as generated, with no prompts
