@@ -7,6 +7,9 @@
 ## Summary
 A shop in the Dark Alley where players buy an extra use/level of any specialty skill for gold and gems. Paying more lets them train a specialty other than their own.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is one of three versions of the same shop that sells extra specialty uses, and it sits in the Dark Alley (`darkalley`), which is not planned. I'm keeping none of the three.
+
 ## What it does
 - Adds "Myrrdin's House" under "Shady Houses" in the Dark Alley.
 - Lists every specialty (from the `specialtynames` hook) with a "Learn about ..." link.

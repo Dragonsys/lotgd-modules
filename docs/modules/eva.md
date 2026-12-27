@@ -7,6 +7,9 @@
 ## Summary
 A medium's house in the Dark Alley that replaces the core gypsy: pay gold to hold a seance and chat in the Shades commentary with dead players.
 
+## Resurrection compatibility
+**Not planned for conversion.** It repeats the Gypsy Tent, and the Dark Alley (`darkalley`) it sits in is not planned either. I removed the converted copy.
+
 ## What it does
 - Adds "Eva's House" under "Shady Houses" in the Dark Alley, and blocks the core gypsy (`gypsy.php`) in the alley's village (`darkalley` setting `alleyloc`).
 - Seance costs level × 20 gold; then you see and can post in the `shade` commentary section ("Project").

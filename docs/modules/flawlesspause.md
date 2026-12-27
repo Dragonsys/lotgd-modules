@@ -7,6 +7,9 @@
 ## Summary
 Denies the "perfect fight" bonus forest turn after a streak of 3–5 flawless victories, so players cannot chain extra turns indefinitely.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small tweak to the flawless-fight streak and its rewards, not worth a module of its own. I removed the converted copy.
+
 ## What it does
 - Counts consecutive flawless victories in the PHP session (`$session['done_flawless']`); a victory where the enemy did damage resets it.
 - At the start of each forest fight, if the streak is at least a random 3–5, the fight gets the `denyflawless` option with the message "Puh, you need some time to rest after all these fights and receive NO extra turn." and the counter resets. Core `forestvictory()` then gives no extra turn for a flawless win.

@@ -7,6 +7,9 @@
 ## Summary
 Lets a clan leader send one mail to every clan member for a gold fee.
 
+## Resurrection compatibility
+**Not planned for conversion.** A paid mass mail to every clan member. `clannews` and the clan hall already cover telling the clan things, so this adds little.
+
 ## What it does
 - **Clan hall**: leaders (rank Leader or higher) see "Clan Mail Access".
 - The start page shows the cost: `mailcostgold` × member count (applicants excluded, cached for 10 minutes), at least 10 gold. "Write a new mail" is only offered if the player has that much gold.

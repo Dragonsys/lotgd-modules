@@ -7,6 +7,9 @@
 ## Summary
 A single, server-wide magic map (based on the Harry Potter one) that one player at a time can own. The owner gets "secret tunnel" links between places that the admin sets up, plus an escape route out of the Shades. The map is found, lost and stolen through random events and PvP.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is based on the Harry Potter map, and a single owner at a time holds it for the whole server, which is a poor fit for this game.
+
 ## What it does
 - **Finding / losing the map:** random events in the forest, village, inn, gardens and optionally travel, beach, amusement park, cellar and dark alley (one chance setting each). When the event fires:
   - If the player owns the map, they lose it (forest/travel: also -2 turns if they have them; gardens: -1 turn; inn: only if `drinks` drunkenness > 50). The map is dropped in the player's current city and the loss goes in the news.
