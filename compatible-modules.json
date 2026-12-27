@@ -954,24 +954,6 @@
         }
       }
     ],
-    "dkstatreset": [
-      {
-        "version": "1.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/dkstatreset.php": "363a31b304a5154751ee29877c3e74f48de1b7cd2592593716766fc7a67a50ef"
-        }
-      },
-      {
-        "version": "1.0.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/dkstatreset.php": "88e8a947582743a6f91cd3c1b8a879caca61334670da9d6a165b65f7629c2aa8"
-        }
-      }
-    ],
     "doomgloom": [
       {
         "version": "2.0.2",
@@ -1853,16 +1835,6 @@
         }
       }
     ],
-    "globalhp": [
-      {
-        "version": "2.0.1",
-        "commit": "c84c8786e17352af3014c86d873e830d68c0d37c",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/globalhp.php": "2f429983fce37a684dc92717c361ea044c25a0261757712d004690e08db9c976"
-        }
-      }
-    ],
     "goblinchest": [
       {
         "version": "2.0.1",
@@ -2174,42 +2146,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/itemdrop.php": "ffb2af0ad3676a99b9909dafab480c04df466c1ddcbd0349f1f609660671a7e4"
-        }
-      }
-    ],
-    "keepfavor": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/keepfavor.php": "a73302588a9d1c6789e36a3fe149dfe0116e7947d54a3d842e5d735883baa87c"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/keepfavor.php": "735b2f33ce2d9a3b90c8c66dd9869f568dade98dffa977d2e05401f3d4c3a76a"
-        }
-      }
-    ],
-    "keepgold": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/keepgold.php": "6dcda35af2ed67a8a610cae358c6d018096eb8df037795576058ad9395d64fb0"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/keepgold.php": "df553f31485dac58aa50fb01a9a8bb954f7484d38750686533816627eb3d03ff"
         }
       }
     ],
@@ -3394,24 +3330,6 @@
         }
       }
     ],
-    "resets": [
-      {
-        "version": "4.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/resets.php": "5232b4e641ed1fb045ad653517ed1fad0e6996e1e5b1659a6c5ede2e62a95df6"
-        }
-      },
-      {
-        "version": "4.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/resets.php": "2d4174a53ac289fb25e3b8d3bdee1d2616b288501680d7f087bc83d4b8a0828f"
-        }
-      }
-    ],
     "ridingaccident": [
       {
         "version": "2.0.1",
@@ -3826,24 +3744,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/staggeringwarrior.php": "fb9b62c4523798c1f7cf58a9ff2698b7486007d1d7defbfabb4e141000aaaf37"
-        }
-      }
-    ],
-    "starting_hp": [
-      {
-        "version": "2.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/starting_hp.php": "f29ac2e626a68d1060aa30903282af0e00d9e07114c45ed58ccdd70c9f24c751"
-        }
-      },
-      {
-        "version": "2.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/starting_hp.php": "58b8a836fdbb9042aeaebd8f6f8213d37be89799e94f9d1b9dbbb0c897db3f7c"
         }
       }
     ],
