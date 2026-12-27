@@ -7,6 +7,9 @@
 ## Summary
 Lets players show their dragon-kill count in the character stats panel.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Stat Panel](statpanel.md) (`statpanel`), replaces it, together with the nine other stat display modules: a new module for Resurrection Enhanced, in [enhanced/statpanel/](../../enhanced/statpanel/README.md).
+
 ## What it does
 - Players who turn on the preference see "DragonKills" under Personal Info.
 

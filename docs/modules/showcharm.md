@@ -7,6 +7,9 @@
 ## Summary
 Adds the player's charm value to the character stats bar. Nothing else.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Stat Panel](statpanel.md) (`statpanel`), replaces it, together with the nine other stat display modules: a new module for Resurrection Enhanced, in [enhanced/statpanel/](../../enhanced/statpanel/README.md).
+
 ## What it does
 - Adds a "Charm" line (in yellow) under "Vital Info" in the stats sidebar, showing `$session['user']['charm']`.
 

@@ -7,6 +7,9 @@
 ## Summary
 Adds optional lines to the character stats panel (specialty, dragon kills, days since DK, charm, gold in bank, seen master, favor, donation points, drunkenness bar, PvPs). Each player chooses which to show; the admin can disable any of them.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Stat Panel](statpanel.md) (`statpanel`), replaces it, together with the nine other stat display modules: a new module for Resurrection Enhanced, in [enhanced/statpanel/](../../enhanced/statpanel/README.md).
+
 ## What it does
 - Each item is shown only if both the player's preference and the matching admin override are on:
   - Specialty (Vital Info), Dragonkills and Days Since DK (Extra Info), Charm, Gold in Bank and Seen Master (Personal Info).
