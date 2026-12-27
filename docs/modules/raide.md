@@ -7,6 +7,9 @@
 ## Summary
 A Dark Alley shop where players buy favour with Ramius (spelled "Raimus" in the module) for gold. There is no daily limit.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small shop that sells favour with Ramius for gold in the Dark Alley (`darkalley`), which is not planned.
+
 ## What it does
 - Adds "Raimus' Aide's House" under "Shady Houses" in the Dark Alley.
 - The house shows a comment based on the player's current favour (below 30, below 100, below 200, or 200+).

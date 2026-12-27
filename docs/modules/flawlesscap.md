@@ -6,6 +6,9 @@
 ## Summary
 Limits how many flawless forest fight rewards (the extra turn for taking no damage) a player can earn per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small tweak to the flawless-fight streak and its rewards, not worth a module of its own.
+
 ## What it does
 - After a forest fight won without taking damage, counts it for the day. Once the player has `maxflaw` flawless wins today, further flawless wins get no reward; the battle code shows "You have already received the maximum flawless fight rewards for today." (via `$options['denyflawless']`).
 - Counted once per fight even when fighting several monsters.

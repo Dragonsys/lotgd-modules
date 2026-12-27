@@ -7,6 +7,9 @@
 ## Summary
 Adds a "Dark Alley" location off the village with its own chat area and its own random-event slot (`darkalley`). It is a framework location: other modules add the "shady houses" and special events.
 
+## Resurrection compatibility
+**Not planned for conversion.** The alley's only converted user was Eva's House, which repeats the Gypsy Tent, and the other alley shops are small, so the location has little to hold. `orchard`, the other alley module, becomes a Quest Hall quest instead (#334). I removed the converted copy.
+
 ## What it does
 - A "Dark Alley" link appears in the Tavern Street section of the village set in `alleyloc`.
 - The alley page shows a description, a chat area ("You hear a muttering in the shadows", section `alley`, 25 lines) and a return-to-village link.

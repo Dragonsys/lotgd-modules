@@ -7,6 +7,9 @@
 ## Summary
 An elven fortune teller in the Dark Alley. Players offer any amount of gold; the bigger the offer, the better the range of possible fortunes, which change HP, gold, bank gold, gems, charm, turns or drunkenness.
 
+## Resurrection compatibility
+**Not planned for conversion.** A small fortune teller in the Dark Alley (`darkalley`), which is not planned.
+
 ## What it does
 - "Nerwen's House" under "Shady Houses" in the Dark Alley. The player types a gold offer.
 - Offers above the player's gold are refused. Otherwise the gold is taken and a fortune is rolled from `e_rand(min, max)` where max = offer/50 (rounded, capped at 15) and, for offers above about 800 gold, min rises (up to 14), so large offers only roll the good results.

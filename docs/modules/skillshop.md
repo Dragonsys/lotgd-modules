@@ -7,6 +7,9 @@
 ## Summary
 A village shop where the player pays gold to refresh the uses of their current specialty, normally once per day.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is one of three versions of the same shop that sells extra specialty uses, and I'm keeping none of them. I removed the converted copy.
+
 ## What it does
 - **Minzer's Skill Shop** appears in the market section of `shoploc` for players with at least `mindk` dragon kills.
 - Entering shows Minzer (race and description from settings) and the price: `cost` x level gold (default 1000 x level).

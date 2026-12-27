@@ -7,6 +7,9 @@
 ## Summary
 A village shop where a chained demon, Exodus, raises the player's specialty skill in exchange for gems and gold, a limited number of times per dragon kill.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is one of three versions of the same shop that sells extra specialty uses, and I'm keeping none of them. I removed the converted copy.
+
 ## What it does
 - "Exodus Specialty" under the market nav in the `exodusloc` village for players with at least `mindk` dragon kills.
 - Price: `gemcost` gems and `goldcost` × level gold. Usable `dktimes` times per dragon kill.

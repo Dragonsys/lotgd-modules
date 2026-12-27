@@ -7,6 +7,9 @@
 ## Summary
 A clan newsletter: clan leaders (and optionally officers) can send a mail to every clan member who joined the clan mailing list, and members can read the most recent bulletins.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clan newsletter mailed to members. `clannews` and the clan hall already cover telling the clan things, so this adds little.
+
 ## What it does
 - Clan hall: a "Clan Bulletin" nav for members (rank Member and up).
 - **Mailing List:** members join or unsubscribe, and see a paged list of subscribers with their clan rank.
