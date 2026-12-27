@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (274)
+- ✅ **Converted** (268)
 - ✨ **New or Rewritten** (11)
 - 🚧 **Converted - Not Tested** (0)
-- ➖ **Not Started** (365)
+- ➖ **Not Started** (362)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1131)
+- ❌ **Not Planned** (1140)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -148,8 +148,8 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Developer Test Module](modules/devtest.md) (`devtest`) | A testing page for developers that other modules can hook into, plus cheat tools for privileged testers to add or remove gold and gems. **Not planned:** It is a cheat page for developers. |
 | ❌ | 🟡 | ❌ | [Developers No Timeout Window](modules/devnotimeout.md) (`devnotimeout`) | Gives developers a small popup window that reloads itself shortly before the login timeout, so their session does not expire while they test. **Not planned:** The whole module is an inline-JavaScript page that reloads itself, which Resurrection refuses. |
 | ❌ | 🔴 | ➖ | [Disable Commentary](modules/commdisable.md) (`commdisable`) | A one-switch "mute everyone" for the whole game: comment moderators can turn off posting in all commentary areas for non-staff players. |
-| ❌ | 🟢 | ✅ | [DK Resets: Align/Gems](modules/resets.md) (`resets`) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. |
-| ❌ | 🟢 | ✅ | [DK Stats Reset](modules/dkstatreset.md) (`dkstatreset`) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). |
+| ❌ | 🟢 | ❌ | [DK Resets: Align/Gems](modules/resets.md) (`resets`) | On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral. **Not planned:** The game already decides what a dragon kill keeps. The gem share is one more rule on top of that, and the pull toward neutral is part of the planned alignment module. |
+| ❌ | 🟢 | ❌ | [DK Stats Reset](modules/dkstatreset.md) (`dkstatreset`) | Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm). **Not planned:** The game already decides what a dragon kill keeps, in `lib/dragon_outcomes.php`, so a second page for it would only get in the way. |
 | ❌ | 🟡 | ❌ | [Domain Has Moved Notifier](modules/domain_move.md) (`domain_move`) | Shows a "This website has moved" page instead of the home page when visitors arrive through an old or wrong domain, with a link to the real address. **Not planned:** It was written for one other server's domain move. |
 | ❌ | ⚪ | ❌ | [Donation Bar](modules/donation.md) (`donation`) | Shows a monthly donation goal progress bar under the PayPal buttons, and gives every player perks (healing discount, extra forest fights, a defence buff) once this month's donations reach the goal. **Incompatible:** Donation-goal bar and perks read PayPal income, which Resurrection never records. |
 | ❌ | 🟢 | ❌ | [Donation Bar](modules/donationBar.md) (`donationBar`) | Shows a fund-raising progress bar next to the PayPal button on every page, filled according to the donations recorded since install against a goal you set. **Not planned:** Its bar goes into the `{paypal}` footer area, which Resurrection always empties because payments are removed, and it needs the `css` module, which is not planned. |
@@ -175,7 +175,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | ⚪ | ❌ | [Fund Drive Rewards](modules/funddriverewards.md) (`funddriverewards`) | Rewards all players when the monthly fund drive (from `funddrive`) passes a target: extra forest fights each new day and/or cheaper healing. **Incompatible:** Rewards depend on funddrive's donation percentage, which can never rise without payments. |
 | ❌ | 🔴 | ➖ | [Game Events](modules/gameevents.md) (`gameevents`) | A simple notice board for up to four admin-written upcoming events (title, date, description), linked from the village, the login page, or both. |
 | ❌ | 🔴 | ❌ | [Git Management](modules/git.md) (`git`) | For servers whose game folder is a git checkout: adds a "Pull LotGD Source" button to the Superuser Grotto and posts the latest core and modules commit messages to the changelog. Hard-wired to the author's GitHub repositories. **Not planned:** The game's own update check and compatible module list already cover it. |
-| ❌ | 🟡 | ✅ | [Global Hitpoint Limits](modules/globalhp.md) (`globalhp`) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. |
+| ❌ | 🟡 | ❌ | [Global Hitpoint Limits](modules/globalhp.md) (`globalhp`) | Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. **Not planned:** The game already decides which hit points survive a dragon kill, and `starting_hp` does nearly the same job. |
 | ❌ | 🔴 | ❌ | [GM Log (ban-based)](modules/gmlog.md) (`gmlog`) | Keeps a permanent per-account log of bans, so staff can see a character's ban history from its bio even after the ban itself has expired. **Not planned:** A staff-only ban history that stays unconverted. |
 | ❌ | 🔴 | ❌ | [Google ReCaptcha Plugin](modules/recaptcha.md) (`recaptcha`) | Puts a Google reCAPTCHA (v2 checkbox) on the character creation form and the petition form, and rejects submissions whose captcha does not verify. Useful against bot sign-ups and petition spam if you have Google site keys. **Not planned:** I'm not adding captcha modules. |
 | ❌ | 🔴 | ➖ | [Greet the n00bs](modules/newbiegreeting.md) (`newbiegreeting`) | Shows a one-time Shinobi Legends welcome page to brand-new characters before their first new day and gives them a starter pack of items. **Not started:** Would need a complete rewrite: it is a Shinobi Legends welcome page with starter items. |
@@ -253,7 +253,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🟡 | ❌ | [Staff List](modules/stafflist.md) (`stafflist`) | A public page listing the server's staff, ordered by a rank number you set per player, with optional description and online status. **Not planned:** A public staff list by rank; its converted copy is removed. |
 | ❌ | 🔴 | ❌ | [Staff MotD/To-Do List](modules/gmotd.md) (`gmotd`) | A message of the day for staff, shown from the Superuser Grotto, with a "NEW" marker until each staff member has read it. **Not planned:** A message of the day shown only to staff. |
 | ❌ | 🔴 | ❌ | [Staff Notes](modules/staffnote.md) (`staffnote`) | Lets staff attach a private note to a player that is shown at the top of that player's bio page to staff only. **Not planned:** It only shows a private staff note at the top of a player's bio. |
-| ❌ | 🟢 | ✅ | [Starting HP](modules/starting_hp.md) (`starting_hp`) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. |
+| ❌ | 🟢 | ❌ | [Starting HP](modules/starting_hp.md) (`starting_hp`) | Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit. **Not planned:** A near copy of `globalhp`, and the game already sets a player's hit points after a dragon kill. |
 | ❌ | 🔴 | ❌ | [SU-Priv Module](modules/supriv.md) (`supriv`) | Meant to spare superusers from the hunger, bladder and odor needs added by other modules, by resetting them each new day. **Not planned:** It resets hunger and hygiene for staff. |
 | ❌ | 🔴 | ➖ | [Superuser IP Access Control](modules/suipcontrol.md) (`suipcontrol`) | Restricts each superuser's admin powers to a list of IP addresses or subnets they set in their module prefs. |
 | ❌ | 🟢 | ❌ | [Superuser Link](modules/sulink.md) (`sulink`) | Adds a "Superuser Grotto" link to the nav bar of most pages for staff, and clears a stuck forest special when entering the Grotto. **Not planned:** The game already shows staff links on every page. |
@@ -652,16 +652,16 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟢 | ✅ | [Keep Favor](modules/keepfavor.md) (`keepfavor`) | A tiny module that lets players keep their favor with Ramius (`deathpower`) through a dragon kill instead of having it reset. |
-| ❌ | 🟢 | ✅ | [Keep Money](modules/keepgold.md) (`keepgold`) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. |
+| ❌ | 🟢 | ❌ | [Keep Favor](modules/keepfavor.md) (`keepfavor`) | A tiny module that lets players keep their favor with Ramius (`deathpower`) through a dragon kill instead of having it reset. **Not planned:** The game already decides what a dragon kill keeps, and this is one more switch for the same choice. |
+| ❌ | 🟢 | ❌ | [Keep Money](modules/keepgold.md) (`keepgold`) | Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill. **Not planned:** The game already decides what a dragon kill keeps, and this is one more switch for the same choice. |
 
 ## Dragonpoint Spending
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🔴 | ➖ | [Forest Fight value for dragonpoints](modules/dkspent_ffsvalue.md) (`dkspent_ffsvalue`) | Changes how dragon points buy forest fights: instead of the core "+1 forest fight per point", a forest-fight purchase costs several dragon points (using saved points from the Save Points module). |
-| ❌ | 🔴 | ➖ | [Save dragonpoints](modules/dkspent_savepoints.md) (`dkspent_savepoints`) | Adds a "Save Points" option to the dragon-point spending page so players can bank dragon points for later. |
-| ❌ | 🔴 | ➖ | [Site points for dragonpoints](modules/dkspent_sitepoints.md) (`dkspent_sitepoints`) | Lets players spend dragon points on donation ("site") points on the new-day dragon-point page. |
+| ❌ | 🔴 | ❌ | [Forest Fight value for dragonpoints](modules/dkspent_ffsvalue.md) (`dkspent_ffsvalue`) | Changes how dragon points buy forest fights: instead of the core "+1 forest fight per point", a forest-fight purchase costs several dragon points (using saved points from the Save Points module). **Not planned:** It changes what a dragon point buys and needs `dkspent_savepoints`, which is not planned. |
+| ❌ | 🔴 | ❌ | [Save dragonpoints](modules/dkspent_savepoints.md) (`dkspent_savepoints`) | Adds a "Save Points" option to the dragon-point spending page so players can bank dragon points for later. **Not planned:** Banking dragon points changes how every dragon point module works, and the two modules that use the saved points are not planned either. |
+| ❌ | 🔴 | ❌ | [Site points for dragonpoints](modules/dkspent_sitepoints.md) (`dkspent_sitepoints`) | Lets players spend dragon points on donation ("site") points on the new-day dragon-point page. **Not planned:** Turning dragon points into Lodge points would undercut the Lodge's own economy. |
 
 ## Dwellings
 

@@ -7,6 +7,9 @@
 ## Summary
 On each dragon kill it takes away a share of the player's gems and can reset or pull back the player's alignment toward neutral.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already decides what a dragon kill keeps and what it resets. Taking a share of the gems is one more rule on top of that, and the pull of alignment toward neutral belongs to the planned alignment module. I removed the converted copy.
+
 ## What it does
 On the `dragonkill` hook:
 - **Gems:** the player keeps `percentgems` percent of their gems (default 50, rounded); if any are lost they are told how many.

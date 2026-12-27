@@ -7,6 +7,9 @@
 ## Summary
 Caps a player's maximum hit points after a dragon kill, either per dragon kill or as a fixed overall limit.
 
+## Resurrection compatibility
+**Not planned for conversion.** It is a near copy of `globalhp`, and the game already sets a player's hit points after a dragon kill. I removed the converted copy.
+
 ## What it does
 On each dragon kill (after the core has reset the character):
 - If `perdk` > 0 and max HP exceeds `perdk` x dragon kills, max HP and current HP are set to that cap.

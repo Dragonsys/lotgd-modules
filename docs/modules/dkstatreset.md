@@ -7,6 +7,9 @@
 ## Summary
 Lets the admin choose which character fields are kept instead of reset when a player kills the dragon (for example keep the mount or charm).
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already decides what a dragon kill keeps and what it resets, so a second admin page for the same choice would only get in its way. I removed the converted copy.
+
 ## What it does
 - On a dragon kill, each listed field set to "No" (do not reset) is marked to be preserved; fields set to "Yes" are reset as normal. The readme note says gold, gems and hitpoints are always reset by the core.
 
