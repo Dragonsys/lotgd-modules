@@ -62,6 +62,12 @@ Conversion column, reads its files from `enhanced/<module>/` and gives them the 
 converted module's: `<module>.php` is `modules/<module>.php`, `lib/<file>.php` is `modules/lib/<file>.php` and
 `<module>/...` is `modules/<module>/...`.
 
+The game does not copy the files from a checkout. It installs one of these modules by downloading the module's zip
+from GitHub at the commit the list names for that version, then checking the zip against the hash the list holds for it
+before it unpacks anything. That is why a module's zip has to match its files at that commit exactly: rebuild it with
+`rezip.py` whenever the files change, and commit the new zip together with them. A version whose zip is missing is not offered, and one whose zip does
+not match is refused.
+
 ## Downloading one
 
 Each module's zip is at
