@@ -18,6 +18,13 @@ A file is hashed with CRLF line ends read as LF, so a copy saved with either lin
 activates, reinstalls or uninstalls such a module only when every listed file of one listed version is in its game
 folder with that hash.
 
+Every version also says where its module comes from. "from" is "converted" or "enhanced", the folder the module lives
+in. For a module from enhanced/ a version may carry "zip" too: the path of the module's download in this repo (always
+enhanced/<m>/<m>.zip) and the SHA-256 of that file's bytes exactly as committed at the version's commit. The game
+installs an enhanced module by downloading the zip from GitHub at that commit and checking the hash, so the bytes are
+read straight from git, with no line-end changes. If the commit has no zip at that path, the version has no "zip" and
+the game does not offer it. A version listed before these fields existed gets them from its own commit.
+
 A version already in the list stays, with the commit it was tested at, while its module is still on the tested list,
 so a host running an earlier tested version can still install it. Modules are sorted by name and each module's
 versions newest first.
@@ -62,6 +69,12 @@ HEX64 = re.compile(r'\A[0-9a-f]{64}\Z')
 
 def git(*args):
     return subprocess.run(['git', '-C', str(ROOT), *args], capture_output=True, text=True, check=True).stdout
+
+
+def git_bytes(*args):
+    """The raw bytes git prints, or None when git fails (for example, the path is not in that commit)."""
+    result = subprocess.run(['git', '-C', str(ROOT), *args], capture_output=True)
+    return result.stdout if result.returncode == 0 else None
 
 
 def fingerprint(path):
@@ -115,7 +128,7 @@ def read_checkout(allow_dirty):
         if len(versions) != 1:
             raise SystemExit(f'{module}: expected one declared version, found {sorted(versions)}')
         modules[module] = {'version': versions.pop(), 'commit': commit,
-                           'min_game': MIN_GAME_BY_MODULE.get(module, MIN_GAME), 'files': files}
+                           'min_game': MIN_GAME_BY_MODULE.get(module, MIN_GAME), 'files': files, 'from': folder}
     return commit, modules
 
 
@@ -146,12 +159,37 @@ def merge(modules, previous):
     return merged
 
 
+def annotate(merged, modules):
+    """Adds "from" to every version, and "zip" to each version of an enhanced module that has its zip at its commit."""
+    result = {}
+    for module, entries in merged.items():
+        folder = modules[module]['from']
+        result[module] = []
+        for e in entries:
+            entry = {k: e[k] for k in ('version', 'commit', 'min_game', 'files')}
+            entry['from'] = folder
+            if folder == 'enhanced':
+                path = f'enhanced/{module}/{module}.zip'
+                data = git_bytes('show', f'{e["commit"]}:{path}')
+                if data is not None:
+                    entry['zip'] = {'path': path, 'sha256': hashlib.sha256(data).hexdigest()}
+            result[module].append(entry)
+    return result
+
+
 def validate(merged):
     for module, entries in merged.items():
         for e in entries:
-            if list(e) != ['version', 'commit', 'min_game', 'files'] or not HEX40.match(e['commit']) \
-                    or not e['files'] or not all(HEX64.match(h) for h in e['files'].values()):
+            base = ['version', 'commit', 'min_game', 'files', 'from']
+            if list(e) not in (base, base + ['zip']) or not HEX40.match(e['commit']) \
+                    or not e['files'] or not all(HEX64.match(h) for h in e['files'].values()) \
+                    or e['from'] not in FOLDERS.values():
                 raise SystemExit(f'{module} {e.get("version")}: malformed entry')
+            if 'zip' in e:
+                zip_entry = e['zip']
+                if e['from'] != 'enhanced' or list(zip_entry) != ['path', 'sha256'] \
+                        or zip_entry['path'] != f'enhanced/{module}/{module}.zip' or not HEX64.match(zip_entry['sha256']):
+                    raise SystemExit(f'{module} {e.get("version")}: malformed zip entry')
 
 
 def render(merged):
@@ -190,7 +228,7 @@ def main():
         for module, entries in load(args.previous).items():
             previous.setdefault(module, [])
             previous[module] += [e for e in entries if e['version'] not in {x['version'] for x in previous[module]}]
-    merged = merge(modules, previous)
+    merged = annotate(merge(modules, previous), modules)
     validate(merged)
     OUTPUT.write_text(render(merged), encoding='utf-8', newline='\n')
     print(f'Wrote {OUTPUT.name}: {len(merged)} modules, {sum(map(len, merged.values()))} versions, at {commit}')

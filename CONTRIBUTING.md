@@ -164,6 +164,11 @@ above). [enhanced/questhall/](enhanced/questhall/) is the model. Its README says
 it, its settings and preferences, and what does not work on Resurrection, and its download link is
 `https://github.com/Dragonsys/lotgd-modules/raw/master/enhanced/<module>/<module>.zip`.
 
+The zip matters more here than for a converted module. The game installs an enhanced module by downloading this zip
+from GitHub at the commit the compatible list names, and it checks the file against the hash the list holds for it.
+So the zip has to hold exactly the module's files as they are at that commit. Whenever you change anything in
+`enhanced/<module>/`, rebuild the zip with `rezip.py` in the same commit, or the game will refuse that version.
+
 Also in the same pull request:
 
 - Add the page `docs/modules/<module>.md` and a row in the table in [docs/README.md](docs/README.md) with 🚧 (not yet
