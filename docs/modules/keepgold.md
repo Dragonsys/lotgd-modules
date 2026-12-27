@@ -7,6 +7,9 @@
 ## Summary
 Lets players keep a percentage of their gold on hand and/or in the bank through a dragon kill.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already decides what a dragon kill keeps, so a second setting for gold would only overlap with it. I removed the converted copy.
+
 ## What it does
 - At the dragon kill, before core resets the account, it saves `howmuch`% of gold on hand (if `gold` is on) and of bank gold (if `bank` is on).
 - After the reset it sets the player's gold and bank to the saved amounts and clears the saved values.

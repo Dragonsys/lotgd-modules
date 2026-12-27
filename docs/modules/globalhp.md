@@ -6,6 +6,9 @@
 ## Summary
 Controls whether extra max hitpoints survive a dragon kill, and gives megausers a one-shot tool to reset everyone's max HP with a gem refund. The reset tool is destructive.
 
+## Resurrection compatibility
+**Not planned for conversion.** The game already decides which hit points survive a dragon kill, and `starting_hp` does nearly the same job, so the two would only overlap. I removed the converted copy.
+
 ## What it does
 - On DK hitpoint recalculation (runs at priority 100, after other modules), either drops all extra HP (`carrydk` off) or drops only HP not accounted for by other modules (`othercarry` off).
 - Megausers get "Reset Hitpoints" under Mechanics in the grotto.

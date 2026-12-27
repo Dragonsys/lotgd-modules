@@ -7,6 +7,9 @@
 ## Summary
 Lets players spend dragon points on donation ("site") points on the new-day dragon-point page.
 
+## Resurrection compatibility
+**Not planned for conversion.** Turning dragon points into Lodge points would undercut the Lodge's own economy.
+
 ## What it does
 - Adds "Site Points + `sitepnts` (`dkpoints` dkpoints)" to the dragon-point choices (default 1 point for 5 donation points). If the cost is above 1, it needs saved points from `dkspent_savepoints`.
 - Buying it adds `sitepnts` to the player's total donation points and relabels the needed saved points as "spnt".
