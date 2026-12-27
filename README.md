@@ -25,6 +25,10 @@ has been tested and is not bundled with Resurrection, for [Legend of the Green D
 The game installs a module from `converted/` or `enhanced/` only when its files match one of the versions listed here, so an edited
 copy is never loaded. A game release carries a copy of the list.
 
+There are two lists. Games before 2.0.0 read `compatible-modules.json`; games from 2.0.0 on read
+[compatible-modules-2.json](compatible-modules-2.json), which names the same versions and also says which folder each
+module comes from and, for a module in `enhanced/`, the SHA-256 of its download zip. The examples below show the first.
+
 ```json
 {
   "format": 1,
@@ -51,16 +55,16 @@ copy is never loaded. A game release carries a copy of the list.
 
 [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py) builds the list from the tested modules in
 the [docs/](docs/README.md) table, reading each module from `converted/` (✅ in the Conversion column) or `enhanced/` (✨). It is run on a clean master right after each merge that marks modules tested, and
-the list is committed on its own on top; `--check` says whether it is up to date.
+the lists are committed on their own on top; `--check` says whether they are up to date.
 
-The list is signed. Each time the build writes it, [scripts/sign-compatible-modules.py](scripts/sign-compatible-modules.py)
-writes `compatible-modules.json.sig` beside it: a detached Ed25519 signature over
-`Dragonsys/lotgd-modules compatible-modules.json` and a line feed, followed by the list's exact bytes, in base64. A
-Resurrection Enhanced game that turns on the compatible list update downloads both files from `master` and uses the
+Both lists are signed. Each time the build writes them, [scripts/sign-compatible-modules.py](scripts/sign-compatible-modules.py)
+writes `compatible-modules.json.sig` and `compatible-modules-2.json.sig` beside them: a detached Ed25519 signature over
+`Dragonsys/lotgd-modules ` and the list's file name and a line feed, followed by the list's exact bytes, in base64. A
+Resurrection Enhanced game that turns on the compatible list update downloads the list it reads and its `.sig` from `master` and uses the
 list only when the signature verifies against the public key it ships, `DoBES9JqGFXLzCeWy717wZ7RvxsMXtD/zhgr/qccupY=`.
 The secret key is kept outside this repository (`~/.lotgd-modules-signing/compatible-list.secret`, or the file
 `LOTGD_MODULES_SIGNING_KEY` names); without it the build stops before writing the list. Signing and verifying use PHP's
-sodium extension. Commit the `.sig` with the list; the checks fail when it does not verify
+sodium extension. Commit the `.sig` files with the lists; the checks fail when one does not verify
 (`python3 scripts/sign-compatible-modules.py --verify`).
 
 ## Where the modules come from

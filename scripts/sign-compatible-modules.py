@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Signs compatible-modules.json, so a Resurrection Enhanced game can trust a list it downloads from this repo.
+"""Signs the compatible lists, so a Resurrection Enhanced game can trust a list it downloads from this repo.
 
-A game that turns on the compatible list update (lotgd-resurrection-enhanced issue #20) downloads
-compatible-modules.json and compatible-modules.json.sig from master, and uses the list only when the signature
-verifies against the public key it ships (PUBLIC_KEY, below). The signature is Ed25519, detached, over PREFIX followed
-by the list file's exact bytes; the .sig file holds it as standard base64 (88 characters) and a line feed.
+There are two lists, one for each generation of game: compatible-modules.json for games before 2.0.0, and
+compatible-modules-2.json for 2.0.0 and later. A game that turns on the compatible list update
+(lotgd-resurrection-enhanced issue #20) downloads the list it reads and its .sig from master, and uses the list only
+when the signature verifies against the public key it ships (PUBLIC_KEY, below). The signature is Ed25519, detached,
+over a prefix followed by the list file's exact bytes; the prefix is the repo name, a space, the list's file name and a
+line feed, so a signature for one list never verifies for the other. The .sig file holds the signature as standard
+base64 (88 characters) and a line feed.
 
-    python3 scripts/sign-compatible-modules.py            # write compatible-modules.json.sig for the current list
-    python3 scripts/sign-compatible-modules.py --verify   # fail unless the .sig verifies (CI runs this)
+    python3 scripts/sign-compatible-modules.py            # write the .sig of both lists for the current lists
+    python3 scripts/sign-compatible-modules.py --verify   # fail unless both .sig files verify (CI runs this)
 
 Signing needs the secret key, which is never in this repo: the file LOTGD_MODULES_SIGNING_KEY names, else
 ~/.lotgd-modules-signing/compatible-list.secret (base64 of libsodium's 64-byte secret key). Without it the script
-fails and writes nothing. scripts/build-compatible-modules.py calls it each time it writes the list. Both signing and
+fails and writes nothing. scripts/build-compatible-modules.py calls it each time it writes the lists. Both signing and
 verifying use PHP's sodium extension (`php` on the PATH); the key reaches PHP on its standard input, never on a
 command line.
 """
@@ -24,9 +27,8 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-LIST = ROOT / 'compatible-modules.json'
-SIG = ROOT / 'compatible-modules.json.sig'
-PREFIX = b'Dragonsys/lotgd-modules compatible-modules.json\n'
+# The lists this script signs, by file name; each has its own .sig beside it.
+LISTS = ('compatible-modules.json', 'compatible-modules-2.json')
 PUBLIC_KEY = 'DoBES9JqGFXLzCeWy717wZ7RvxsMXtD/zhgr/qccupY='
 SIG_TEXT = re.compile(r'\A[A-Za-z0-9+/]{86}==\n?\Z')
 
@@ -52,10 +54,14 @@ def php(code, stdin):
         raise SystemExit('php is not on the PATH: signing and verifying need PHP with the sodium extension')
 
 
-def verifies(signature_text, list_bytes):
+def prefix(name):
+    return f'Dragonsys/lotgd-modules {name}\n'.encode()
+
+
+def verifies(name, signature_text, list_bytes):
     if not SIG_TEXT.match(signature_text):
         return False
-    stdin = (signature_text.strip() + '\n' + PUBLIC_KEY + '\n').encode() + base64.b64encode(PREFIX + list_bytes)
+    stdin = (signature_text.strip() + '\n' + PUBLIC_KEY + '\n').encode() + base64.b64encode(prefix(name) + list_bytes)
     return php(PHP_VERIFY, stdin).returncode == 0
 
 
@@ -68,24 +74,27 @@ def sign():
     path = key_path()
     if not path.is_file():
         raise SystemExit(f'No signing key at {path} (set LOTGD_MODULES_SIGNING_KEY to its file): '
-                         f'{LIST.name} is not signed, so do not commit it')
-    list_bytes = LIST.read_bytes()
-    result = php(PHP_SIGN, path.read_text(encoding='ascii').strip().encode() + b'\n'
-                 + base64.b64encode(PREFIX + list_bytes))
-    signature_text = result.stdout.decode('ascii', errors='replace').strip() + '\n'
-    if result.returncode != 0 or not verifies(signature_text, list_bytes):
-        raise SystemExit(f'Signing failed, or the signature does not verify against the public key: {SIG.name} '
-                         f'not written. ' + result.stderr.decode(errors='replace').strip())
-    SIG.write_text(signature_text, encoding='ascii', newline='\n')
-    print(f'Wrote {SIG.name}: verifies against {PUBLIC_KEY}')
+                         f'the lists are not signed, so do not commit them')
+    secret = path.read_text(encoding='ascii').strip().encode()
+    for name in LISTS:
+        list_bytes = (ROOT / name).read_bytes()
+        result = php(PHP_SIGN, secret + b'\n' + base64.b64encode(prefix(name) + list_bytes))
+        signature_text = result.stdout.decode('ascii', errors='replace').strip() + '\n'
+        if result.returncode != 0 or not verifies(name, signature_text, list_bytes):
+            raise SystemExit(f'Signing failed, or the signature does not verify against the public key: {name}.sig '
+                             f'not written. ' + result.stderr.decode(errors='replace').strip())
+        (ROOT / (name + '.sig')).write_text(signature_text, encoding='ascii', newline='\n')
+        print(f'Wrote {name}.sig: verifies against {PUBLIC_KEY}')
 
 
 def verify():
-    if not SIG.is_file():
-        raise SystemExit(f'{SIG.name} is missing: run scripts/sign-compatible-modules.py')
-    if not verifies(SIG.read_text(encoding='ascii', errors='replace'), LIST.read_bytes()):
-        raise SystemExit(f'{SIG.name} does not sign {LIST.name} for {PUBLIC_KEY}: run scripts/sign-compatible-modules.py')
-    print(f'{SIG.name} verifies: {LIST.name} is signed')
+    for name in LISTS:
+        sig = ROOT / (name + '.sig')
+        if not sig.is_file():
+            raise SystemExit(f'{sig.name} is missing: run scripts/sign-compatible-modules.py')
+        if not verifies(name, sig.read_text(encoding='ascii', errors='replace'), (ROOT / name).read_bytes()):
+            raise SystemExit(f'{sig.name} does not sign {name} for {PUBLIC_KEY}: run scripts/sign-compatible-modules.py')
+        print(f'{sig.name} verifies: {name} is signed')
 
 
 def main():

@@ -20,7 +20,7 @@ For the docs:
 - a module in enhanced/ has a name that no module in classic-lotgd/, converted/ or improbable-island/ has;
 - the legend counts in docs/README.md match the table;
 - the count in README.md ("N modules converted for") matches the folders in converted/;
-- compatible-modules.json is valid JSON.
+- compatible-modules.json and compatible-modules-2.json are valid JSON.
 
     python3 scripts/check-converted.py     # prints each problem; exit status 1 if there is any
 """
@@ -198,10 +198,11 @@ def check_docs():
     elif int(m.group(1)) != len(folders):
         problem("README.md", f"says {m.group(1)} modules converted, converted/ has {len(folders)} folders")
 
-    try:
-        json.loads((ROOT / "compatible-modules.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError) as error:
-        problem("compatible-modules.json", f"is not valid JSON ({error})")
+    for name in ("compatible-modules.json", "compatible-modules-2.json"):
+        try:
+            json.loads((ROOT / name).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            problem(name, f"is not valid JSON ({error})")
 
 
 def main():
