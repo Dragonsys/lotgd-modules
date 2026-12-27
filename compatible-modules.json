@@ -316,24 +316,6 @@
         }
       }
     ],
-    "backdoor": [
-      {
-        "version": "2.1.0",
-        "commit": "80e547142d0c6be6586b756dc89c646d3af0b4c4",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/backdoor.php": "5c7c3a6a6a21347469ad31b06c4109b7966854738eed323911c081e5c60b81e7"
-        }
-      },
-      {
-        "version": "2.0.1",
-        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/backdoor.php": "9eb3c953d6cb5686e07a6c402ee6210e43ccd4477103e9b49169112939d3be41"
-        }
-      }
-    ],
     "balrog": [
       {
         "version": "2.0.2",
@@ -2156,16 +2138,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/inclandesc.php": "7f8e6ca970fb1e9c63a3e6e9b0e023b890df39bb68ab1e31f4f0c87739a4e511"
-        }
-      }
-    ],
-    "innchat": [
-      {
-        "version": "2.0.1",
-        "commit": "e45db48c081f0959e6e6f090c9957e156a6d3cc6",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/innchat.php": "edb7140b15849b3f2e1131aee6214cf4497f818a80d550b40253e89b91f062ae"
         }
       }
     ],
@@ -4024,6 +3996,16 @@
         "min_game": "1.5.0",
         "files": {
           "modules/taleteller.php": "338a0c67e0a73bf730a619d3272e50c91dd7cdd41cc4e11281265a42abdead80"
+        }
+      }
+    ],
+    "taproomtales": [
+      {
+        "version": "1.0.0",
+        "commit": "ef74faa6461cdcae8d840d52144c194d7ac42cdc",
+        "min_game": "1.5.0",
+        "files": {
+          "modules/taproomtales.php": "23f9026e4868d72c9702ba1a6d28fda9a98323963c9a43989bb137f8b34a5160"
         }
       }
     ],
