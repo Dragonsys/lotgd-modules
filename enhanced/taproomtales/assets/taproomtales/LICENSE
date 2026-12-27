@@ -1,4 +1,4 @@
-Legend of the Green Dragon - Inn Backdoor (backdoor): art by Dragonsys
+Legend of the Green Dragon - Taproom Tales (taproomtales): art by Dragonsys
 
 Copyright (c) 2026 Dragonsys
 
@@ -10,5 +10,5 @@ Credit to use wherever this picture is shown or shared outside the game:
 
     Art by Dragonsys, CC BY-SA 4.0
 
-The game shows it above the text of the module's own page, through the module's `scene` hook (the `file` key).
-This license covers this folder (assets/backdoor/) only.
+The game shows scene.webp above the text of the module's back-door pages, through the module's `scene` hook (the `file` key).
+This license covers this folder (assets/taproomtales/) only.

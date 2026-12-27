@@ -7,6 +7,9 @@
 ## Summary
 A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle.
 
+## Resurrection compatibility
+**Not planned for conversion.** A clean-room rewrite, [Taproom Tales](taproomtales.md) (`taproomtales`), replaces it, together with [Additional Inn Chat topics](innchat.md): a new inn module for Resurrection Enhanced, in [enhanced/taproomtales/](../../enhanced/taproomtales/README.md).
+
 ## What it does
 - **Inn**: "Open the Backdoor" under "Things to do". It can be used any number of times.
 - Each visit rolls 1–15:

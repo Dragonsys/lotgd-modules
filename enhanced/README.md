@@ -9,6 +9,7 @@ original in `classic-lotgd/` goes in [converted/](../converted/README.md) instea
 - [The Lost Bean](lostbean/README.md) (`lostbean`) is a rewrite of `quest_beanquest`, a quest that runs on Quest Hall.
 - [The Ronin's Oath](roninoath/README.md) (`roninoath`) is a clean-room rewrite of `fallensam` and `fallensam2`, a quest on Quest Hall that starts with a dead swordsman in the forest and ends with a choice about his sword.
 - [The Would-Be Knight](wouldbeknight/README.md) (`wouldbeknight`) is a clean-room rewrite of `wannabe1` and `wannabe2`, a quest on Quest Hall about a young man who calls himself a knight, ambushes players in the forest and ends up in a duel at his camp.
+- [Taproom Tales](taproomtales/README.md) (`taproomtales`) is a clean-room rewrite of `innchat` and `backdoor`, new things for the inn's patrons to gossip about and a back door to the yard with sixteen small scenes.
 - [Cartographer](mapmaker/README.md) (`mapmaker`) is a new module that lets players find villages and roads and see them on a map.
 - [The Mount Swap](mountswap/README.md) (`mountswap`) is a clean-room rewrite of `extrav`. In this forest and travel special, a stranger offers to swap a mount hidden under a blanket for the player's own.
 - [The Dragon Hunts](dragonhunt/README.md) (`dragonhunt`) is a new module and a rewrite of `dragonattack`. It warns players who linger at level 15, then has the Green Dragon carry them to its cave.

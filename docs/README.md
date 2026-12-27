@@ -3,16 +3,16 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (276)
-- ✨ **New or Rewritten** (10)
+- ✅ **Converted** (274)
+- ✨ **New or Rewritten** (11)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (365)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1129)
+- ❌ **Not Planned** (1131)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
-One page per module in `classic-lotgd/` (1794 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, The Ronin's Oath, The Would-Be Knight, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
+One page per module in `classic-lotgd/` (1794 modules), plus pages for the modules Resurrection Enhanced bundles that are not from 1.1.2 (Daily Contracts and Villages) and for the new modules in [enhanced/](../enhanced/README.md) (Quest Hall, The Lost Bean, The Ronin's Oath, The Would-Be Knight, Taproom Tales, Cartographer, The Mount Swap, The Dragon Hunts, The Wishing Fountain, The Twin Rats and The Rune Stones), grouped by the category each module declares in `getmoduleinfo()`.
 Each page covers what the module does, its settings and player preferences, the hooks it uses, any tables or files, and notes on bugs or PHP-version problems found in the source.
 
 The Module column gives each module's display name, then its slug in brackets, for example [Multiple Cities](modules/cities.md) (`cities`). The slug is the module's own name: its file name in `classic-lotgd/` and `converted/`, its page name here, and the name the game and the compatible module list use.
@@ -1423,7 +1423,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 
 | Resurrection | Port effort | Conversion | Module | Summary |
 |:---:|:---:|:---:|---|---|
-| ❌ | 🟡 | ✅ | [Additional Inn Chat topics](modules/innchat.md) (`innchat`) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. |
+| ❌ | 🟡 | ❌ | [Additional Inn Chat topics](modules/innchat.md) (`innchat`) | Adds extra topics to the inn's "people are talking about..." chatter, including a random player or training master. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [Taproom Tales](modules/taproomtales.md) (`taproomtales`), a new inn module that merges it with the inn's back door and gives the patrons more to say. |
 | ❌ | 🔴 | ➖ | [Arcade Game](modules/arcadegame.md) (`arcadegame`) | An arcade machine in the inn. |
 | ❌ | 🔴 | ➖ | [Billboard](modules/billboard.md) (`billboard`) | A notice board in the inn where each player can pin one short offer per game day. Posts expire after a set number of days, and there is a chat area under the board. |
 | ❌ | 🔴 | ➖ | [Breakin Module](modules/breakin.md) (`breakin`) | Adds a hidden back door to the inn, reached from the capital's stables, letting players with PvP fights left try to sneak in and attack sleeping inn guests. |
@@ -1436,12 +1436,13 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ✅ | — | 📦 | [Exotic Drinks](modules/drinks.md) (`drinks`) | Core drinks and drunkenness system for the inn bar. |
 | ❌ | 🔴 | ❌ | [Flirt with Others](modules/flirt.md) (`flirt`) | Player-to-player flirting at the Inn: send one flirt a day to an unmarried player of the opposite sex, who can accept or ignore it for an experience gain or loss. **Not planned:** I'm leaving this one out. It only plugs into a marriage module, and the marriage modules are not planned either. |
 | ❌ | 🔴 | ➖ | [Free Ale](modules/freeale.md) (`freeale`) | Players can pay for a round of ale at the Inn bar; the paid ales are then free for other players (one free ale per player per day). |
-| ❌ | 🟡 | ✅ | [Inn Backdoor](modules/backdoor.md) (`backdoor`) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. |
+| ❌ | 🟡 | ❌ | [Inn Backdoor](modules/backdoor.md) (`backdoor`) | A flavour link in the inn: open the back door and see one of fifteen small random scenes, a few of which give or take a trifle. **Not planned:** It is not planned as a conversion, because a clean-room rewrite replaces it. Replaced by [Taproom Tales](modules/taproomtales.md) (`taproomtales`), a new inn module that merges it with the extra inn chatter and has sixteen new scenes behind the door. |
 | ❌ | 🔴 | ➖ | [Inn Cellar](modules/cellar.md) (`cellar`) | Adds an explorable cellar to the inn with a daily number of "cellar moves". |
 | ❌ | 🔴 | ❌ | [Kneipenerweiterungen (Inn Extensions)](modules/kneipenerweiterung.md) (`kneipenerweiterung`) | German-language additions to the inn: buy a round of free ale for everyone, die of alcohol poisoning when too drunk, and a paid bulletin board ("Schwarzes Brett") shown in the inn description. **Not planned:** I decided against converting these inn additions. |
 | ❌ | 🟡 | ✅ | [Low Spirits](modules/lowspirits.md) (`lowspirits`) | An inn option where players pay gems to go upstairs with a named companion to raise their daily spirits, which also gives extra forest fights. |
 | ✅ | — | 📦 | [Seth the Bard's Songs](modules/sethsong.md) (`sethsong`) | The classic "Listen to Seth the Bard" option at the inn, moved into a module. |
 | ❌ | 🔴 | ❌ | [Six's Super Six](modules/supersix.md) (`supersix`) | A scratch-off lottery card sold at the inn: six numbers 1–6 are compared with six scratched numbers and matches pay out gold. **Not planned:** I have no plans to convert this scratch-off card. |
+| ❌ | — | ✨ | [Taproom Tales](modules/taproomtales.md) (`taproomtales`) | A new inn module with two parts: the patrons gossip about two dozen new things, among them the village, a training master, the weather and now and then another player, and a back door in the inn opens on one of sixteen small scenes in the yard, four of which give or take a trifle a few times a day. A clean-room rewrite of `innchat` and `backdoor`, in [enhanced/](../enhanced/taproomtales/README.md). |
 | ❌ | 🟡 | ❌ | [The Thieves Den and Upstairs](modules/thiefden.md) (`thiefden`) | Lets players prowl the Inn's upstairs corridors for random good and bad outcomes, including Cedrik's storeroom and a hidden thieves' shop run by Randall that sells combat items, a gold-boosting gem, extra PvP fights and Thief Skills training. **Not planned:** A hidden thieves' den whose prowling adds little. |
 | ✅ | — | 📦 | [Violet and Seth Lovers](modules/lovers.md) (`lovers`) | The core inn romance system: male players flirt with Violet (the barmaid), female players with Seth (the bard), gaining or losing charm and eventually marrying them. |
 
