@@ -64,7 +64,10 @@ converted module's: `<module>.php` is `modules/<module>.php`, `lib/<file>.php` i
 `<module>/...` is `modules/<module>/...`.
 
 Games before 2.0.0 read `compatible-modules.json`. Games from 2.0.0 on read `compatible-modules-2.json`, which lists the
-same versions and adds the folder each module comes from and, for a module here, the path and SHA-256 of its zip.
+same versions and adds the folder each module comes from and, for a module here, the path and SHA-256 of its zip. A
+version with a zip also carries the module's `name`, `author`, `category` and `description`, read from its
+`getmoduleinfo()` array as plain text (colour codes and HTML tags removed, a description of at most 1000 characters), so
+keep those four short and plain. A module whose description is too long stops the list build.
 
 The game does not copy the files from a checkout. It installs one of these modules by downloading the module's zip
 from GitHub at the commit the list names for that version, then checking the zip against the hash the list holds for it
