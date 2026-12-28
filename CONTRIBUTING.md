@@ -211,7 +211,8 @@ the module's README. The compatible list only names versions that were tested, s
   the pull request. Pictures that came with an archived original are kept as they were.
 - **Do not edit the compatible lists.** [compatible-modules.json](compatible-modules.json) (read by games before 2.0.0),
   [compatible-modules-2.json](compatible-modules-2.json) (read by games from 2.0.0 on, and also carrying each module's
-  source folder and the hash of its zip) and their `.sig` files are built and signed by the maintainer, with
+  source folder, the hash of its zip and, for enhanced modules, the name, author, category and description from its
+  `getmoduleinfo()`) and their `.sig` files are built and signed by the maintainer, with
   [scripts/build-compatible-modules.py](scripts/build-compatible-modules.py), once the maintainer has verified a module
   and marked it ✅ or ✨. Do not edit them, and do not run the build in your pull request: it needs a secret key you do
   not have. The list names each tested module's version and the SHA-256 of every PHP file, so the game installs a

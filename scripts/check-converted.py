@@ -20,7 +20,10 @@ For the docs:
 - a module in enhanced/ has a name that no module in classic-lotgd/, converted/ or improbable-island/ has;
 - the legend counts in docs/README.md match the table;
 - the count in README.md ("N modules converted for") matches the folders in converted/;
-- compatible-modules.json and compatible-modules-2.json are valid JSON.
+- compatible-modules.json and compatible-modules-2.json are valid JSON, and each entry has the keys of its list's format:
+  format 1 has version, commit, min_game and files; format 2 has the same, then "from", and for an enhanced version with
+  a zip, "zip" followed by up to four plain-text keys (name 1-80 characters, author 1-80, category 1-60, description
+  0-1000, in that order). The second list is the first with those keys added, version for version.
 
     python3 scripts/check-converted.py     # prints each problem; exit status 1 if there is any
 """
@@ -198,11 +201,69 @@ def check_docs():
     elif int(m.group(1)) != len(folders):
         problem("README.md", f"says {m.group(1)} modules converted, converted/ has {len(folders)} folders")
 
-    for name in ("compatible-modules.json", "compatible-modules-2.json"):
+    lists = {}
+    for name, fmt in (("compatible-modules.json", 1), ("compatible-modules-2.json", 2)):
         try:
-            json.loads((ROOT / name).read_text(encoding="utf-8"))
+            lists[fmt] = json.loads((ROOT / name).read_text(encoding="utf-8"))
         except (OSError, ValueError) as error:
             problem(name, f"is not valid JSON ({error})")
+            continue
+        check_list(name, fmt, lists[fmt])
+    if len(lists) == 2:
+        check_lists_agree(lists[1], lists[2])
+
+
+BASE_KEYS = ["version", "commit", "min_game", "files"]
+# The plain-text keys a version with a zip may carry in the second list, in order: (shortest, longest).
+INFO_LIMITS = {"name": (1, 80), "author": (1, 80), "category": (1, 60), "description": (0, 1000)}
+
+
+def check_list(name, fmt, data):
+    """Checks the keys of every entry in a compatible list against the layout of its format."""
+    if not isinstance(data, dict) or data.get("format") != fmt or not isinstance(data.get("modules"), dict):
+        problem(name, f"is not a format {fmt} list")
+        return
+    for module, entries in data["modules"].items():
+        for e in entries:
+            where = f"{name} {module} {e.get('version')}"
+            keys = list(e)
+            if fmt == 1:
+                if keys != BASE_KEYS:
+                    problem(where, f"has the keys {keys}, format 1 has {BASE_KEYS}")
+                continue
+            if keys[:5] != BASE_KEYS + ["from"]:
+                problem(where, f"has the keys {keys}, format 2 starts with {BASE_KEYS + ['from']}")
+                continue
+            rest = keys[5:]
+            if rest[:1] == ["zip"]:
+                rest = rest[1:]
+                if e["from"] != "enhanced":
+                    problem(where, "has a zip but does not come from enhanced")
+            elif rest:
+                problem(where, f"has {rest} without a zip")
+                continue
+            if rest != [k for k in INFO_LIMITS if k in rest]:
+                problem(where, f"has the module info keys {rest}, which must be some of {list(INFO_LIMITS)} in that order")
+                continue
+            for key in rest:
+                low, high = INFO_LIMITS[key]
+                value = e[key]
+                if not isinstance(value, str) or not low <= len(value) <= high:
+                    problem(where, f'"{key}" must be a string of {low} to {high} characters')
+                elif value != " ".join(value.split()) or "`" in value or re.search(r"<[^>]*>|[\x00-\x1f\x7f]", value):
+                    problem(where, f'"{key}" is not plain text (colour code, HTML tag, control character or extra space)')
+
+
+def check_lists_agree(first, second):
+    """The second list names the same modules and versions as the first, with the same four base values."""
+    one, two = first.get("modules", {}), second.get("modules", {})
+    if set(one) != set(two):
+        problem("compatible-modules-2.json", "does not list the same modules as compatible-modules.json")
+    for module in sorted(set(one) & set(two)):
+        left = [{k: e.get(k) for k in BASE_KEYS} for e in one[module]]
+        right = [{k: e.get(k) for k in BASE_KEYS} for e in two[module]]
+        if left != right:
+            problem(f"compatible-modules-2.json {module}", "does not have the versions and files of compatible-modules.json")
 
 
 def main():

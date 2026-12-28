@@ -27,7 +27,9 @@ copy is never loaded. A game release carries a copy of the list.
 
 There are two lists. Games before 2.0.0 read `compatible-modules.json`; games from 2.0.0 on read
 [compatible-modules-2.json](compatible-modules-2.json), which names the same versions and also says which folder each
-module comes from and, for a module in `enhanced/`, the SHA-256 of its download zip. The examples below show the first.
+module comes from and, for a module in `enhanced/`, the SHA-256 of its download zip. For those modules it also holds the
+module's name, author, category and a short description, taken from the module itself, so a game can show them before the
+module is installed. The examples below show the first.
 
 ```json
 {

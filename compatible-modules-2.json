@@ -1019,7 +1019,11 @@
         "zip": {
           "path": "enhanced/dragonhunt/dragonhunt.zip",
           "sha256": "974b83545158fd60142aeb1d7f0584a95e2a54f81a0564430c6ec78e478a3611"
-        }
+        },
+        "name": "The Dragon Hunts",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Players who stay at level 15 without facing the Green Dragon are pushed into it. After a grace period the dragon shows signs of itself in the village and the forest (a vast shadow, scorched fields, rumours, burned farms), and when the signs are over a forest or travel special event has it swoop down and carry the player to its cave, where the normal Green Dragon fight begins and cannot be fled."
       },
       {
         "version": "1.0.0",
@@ -1033,7 +1037,11 @@
         "zip": {
           "path": "enhanced/dragonhunt/dragonhunt.zip",
           "sha256": "d0f9d740ddb61fd26f067f74f9660eb7af095f8a78810ccac543569222ce11d0"
-        }
+        },
+        "name": "The Dragon Hunts",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Players who stay at level 15 without facing the Green Dragon are pushed into it. After a grace period the dragon shows signs of itself in the village and the forest (a vast shadow, scorched fields, rumours, burned farms), and when the signs are over a forest or travel special event has it swoop down and carry the player to its cave, where the normal Green Dragon fight begins and cannot be fled."
       }
     ],
     "dragonup": [
@@ -1579,7 +1587,11 @@
         "zip": {
           "path": "enhanced/fountain/fountain.zip",
           "sha256": "dd1403290d18e7cfde244017f16ef62675f1ce72bf2a93bc7b2852cba359a446"
-        }
+        },
+        "name": "The Wishing Fountain",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "A forest and travel special event. The player finds an old wishing fountain and may make a wish (one per game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed."
       },
       {
         "version": "1.0.1",
@@ -1593,7 +1605,11 @@
         "zip": {
           "path": "enhanced/fountain/fountain.zip",
           "sha256": "ab2c6e31ae07a1cd1c28bc10e50b0bfeb18b2589fab0c9e5e93282de1d7868c4"
-        }
+        },
+        "name": "The Wishing Fountain",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "A forest and travel special event. The player finds an old wishing fountain and may make a wish (one for each game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed."
       },
       {
         "version": "1.0.0",
@@ -1607,7 +1623,11 @@
         "zip": {
           "path": "enhanced/fountain/fountain.zip",
           "sha256": "2c04eb4d6dfb7f034d6c62662708d3476c06ef0b23ece813bd99e25842813a82"
-        }
+        },
+        "name": "The Wishing Fountain",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "A forest and travel special event. The player finds an old wishing fountain and may make a wish (one for each game day, or one every few game days as the staff set): for power (a fighting buff), speed (forest fights), experience or wealth (gold). Throwing in one, two or three gems first makes a good result likelier and a bad one rarer, but nothing is ever certain. The rewards and the penalties grow with the player's level. A player who has wished is not offered the fountain again until the set number of new game days has passed."
       }
     ],
     "frogpond": [
@@ -2352,7 +2372,11 @@
         "zip": {
           "path": "enhanced/lostbean/lostbean.zip",
           "sha256": "8f0e9884f438a08496933e3f51df38a006f507a0be0a92435a92f1355017988f"
-        }
+        },
+        "name": "Quest - The Lost Bean",
+        "author": "Eric Baugh",
+        "category": "Quest",
+        "description": "A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed. Find out who took it, search the forest for it and bring it back."
       },
       {
         "version": "1.0.1",
@@ -2365,7 +2389,11 @@
         "zip": {
           "path": "enhanced/lostbean/lostbean.zip",
           "sha256": "aadd2a08e99394205ae7c427233c10332c29d3b30cac782835b2decb9a6c017c"
-        }
+        },
+        "name": "Quest - The Lost Bean",
+        "author": "Eric Baugh",
+        "category": "Quest",
+        "description": "A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed. Find out who took it, search the forest for it and bring it back."
       },
       {
         "version": "1.0.0",
@@ -2378,7 +2406,11 @@
         "zip": {
           "path": "enhanced/lostbean/lostbean.zip",
           "sha256": "2bbaf3920283ba0c3b6374fc7e605485975b36a00f7d450496bca682025f8fd5"
-        }
+        },
+        "name": "Quest - The Lost Bean",
+        "author": "Eric Baugh",
+        "category": "Quest",
+        "description": "A short beginner quest on the Quest Hall: a bean farmer has lost the last bean of his seed. Find out who took it, search the forest for it and bring it back."
       }
     ],
     "lostsorceress": [
@@ -2494,7 +2526,11 @@
         "zip": {
           "path": "enhanced/mapmaker/mapmaker.zip",
           "sha256": "073270a5007fc221af8a69ea3a1dd28a2a6ebed5a61d451d728fad29cae47ec8"
-        }
+        },
+        "name": "Cartographer",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A map shop in every village. Each player has a map that fills in as they visit villages and travel the roads between them, drawn automatically from the villages the game has. The cartographer sells maps of places a player has not found and buys the first notes on places he has no map of. It needs the Villages module."
       },
       {
         "version": "1.0.0",
@@ -2508,7 +2544,11 @@
         "zip": {
           "path": "enhanced/mapmaker/mapmaker.zip",
           "sha256": "42b74d03a89b2ccdbaa2f517fed8e4940bd89df5bb095211e40f8eb731f84a83"
-        }
+        },
+        "name": "Cartographer",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A map shop in every village. Each player has a map that fills in as they visit villages and travel the roads between them, drawn automatically from the villages the game has. The cartographer sells maps of places a player has not found and buys the first notes on places he has no map of. It needs the Villages module."
       }
     ],
     "mapmodule": [
@@ -2793,7 +2833,11 @@
         "zip": {
           "path": "enhanced/mountswap/mountswap.zip",
           "sha256": "cf896f580748b96f677302701d87748c848f66bb7258ecde925b47f3c4ff1e9c"
-        }
+        },
+        "name": "The Mount Swap",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "A forest and travel special event. A weary stranger leading a mount hidden under a blanket offers to swap it for the player's own, sight unseen. It is a pure gamble, and no gold or gems change hands. He picks at random from the mounts the staff have flagged swappable in the Mount Editor, and he only stops for a player who has a mount and for whom at least one other mount is flagged."
       },
       {
         "version": "1.0.0",
@@ -2807,7 +2851,11 @@
         "zip": {
           "path": "enhanced/mountswap/mountswap.zip",
           "sha256": "e12462a803bb7e7ca10194e7931f5c1511789adcb322a4a987eb7d0916edeb47"
-        }
+        },
+        "name": "The Mount Swap",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "A forest and travel special event. A weary stranger leading a mount hidden under a blanket offers to swap it for the player's own, sight unseen: a pure gamble, with no gold or gems changing hands. He picks at random among the mounts the staff have flagged swappable in the Mount Editor, and only stops for a player who has a mount and for whom at least one other mount is flagged."
       }
     ],
     "mouseover": [
@@ -3350,7 +3398,11 @@
         "zip": {
           "path": "enhanced/questhall/questhall.zip",
           "sha256": "cb68c200e594d384ed1d68477d425421b1a84b44bbc9c666afd1eb601bec37ff"
-        }
+        },
+        "name": "Quest Hall",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A hall in the village where players pick up quests, take each step, read their quest log and spend the quest points they earn on rewards. Also the shared base that quest modules are built on."
       },
       {
         "version": "1.2.0",
@@ -3364,7 +3416,11 @@
         "zip": {
           "path": "enhanced/questhall/questhall.zip",
           "sha256": "df2fb858ed42f49e6d69915f91a0da3ab7606cca81f017f1d5436aa478fdf1a1"
-        }
+        },
+        "name": "Quest Hall",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A hall in the village where players pick up quests, take each step, read their quest log and spend the quest points they earn on rewards. Also the shared base that quest modules are built on."
       },
       {
         "version": "1.1.0",
@@ -3378,7 +3434,11 @@
         "zip": {
           "path": "enhanced/questhall/questhall.zip",
           "sha256": "0d0e12131656bf0dba6b2839d28625fe6417f2859de6440790075a57bdd34354"
-        }
+        },
+        "name": "Quest Hall",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A clean-room rewrite of the quest pack's questbasics. The ideas come from the quest pack by XChrisX (Christian Rutsch); no code or text from it is used."
       },
       {
         "version": "1.0.0",
@@ -3392,7 +3452,11 @@
         "zip": {
           "path": "enhanced/questhall/questhall.zip",
           "sha256": "d24034456c55d23b0d747c9de4667d539902f8e23e86de2f0f7ee20d14d35df9"
-        }
+        },
+        "name": "Quest Hall",
+        "author": "Eric Baugh",
+        "category": "Village",
+        "description": "A clean-room rewrite of the quest pack's questbasics. The ideas come from the quest pack by XChrisX (Christian Rutsch); no code or text from it is used."
       }
     ],
     "quicksand": [
@@ -3604,7 +3668,11 @@
         "zip": {
           "path": "enhanced/roninoath/roninoath.zip",
           "sha256": "9bd73f3674372b6aaf8ebef2ae44853d70a8ae36c8989c1f28cbd1a97c5cae15"
-        }
+        },
+        "name": "Quest - The Ronin's Oath",
+        "author": "Eric Baugh",
+        "category": "Quest",
+        "description": "A Quest Hall quest: a swordsman lies dead by the forest road, and the bandit leader who killed him has his sword. Bury him, find the bandit, win the blade back, and decide whether it rests on the grave or is sold."
       }
     ],
     "rspgnome": [
@@ -3640,7 +3708,11 @@
         "zip": {
           "path": "enhanced/runestones/runestones.zip",
           "sha256": "87345c14854e366adf935ff0b17afd44dfb910efa35a1b686660a8de4a9c3574"
-        }
+        },
+        "name": "The Rune Stones",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Twenty unique rune stones lie in a spring that players find as a forest and travel special event. Each stone belongs to one player at a time and gives its holder a small gift on every new day (an extra fight, gold, a gem, a buff and so on); a player holds only one, and taking another puts the first back. Two of the stones are cursed and cost their holder something each day until the curse runs out or is paid off at the spring. A stone goes back to the spring when its holder is deleted, stays away too long or kills the Green Dragon. A Hall of Fame page lists the twenty stones and who holds them."
       },
       {
         "version": "1.0.1",
@@ -3654,7 +3726,11 @@
         "zip": {
           "path": "enhanced/runestones/runestones.zip",
           "sha256": "17a89eb3eaeee98f3c682c9e5b80f85a456e923ecef42022aea02f42599602d3"
-        }
+        },
+        "name": "The Rune Stones",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Twenty unique rune stones lie in a spring that players find as a forest and travel special event. Each stone belongs to one player at a time and gives its holder a small gift on every new day (an extra fight, gold, a gem, a buff and so on); a player holds only one, and taking another puts the first back. Two of the stones are cursed and cost their holder something each day until the curse runs out or is paid off at the spring. A stone goes back to the spring when its holder is deleted, stays away too long or kills the Green Dragon. A Hall of Fame page lists the twenty stones and who holds them."
       },
       {
         "version": "1.0.0",
@@ -3668,7 +3744,11 @@
         "zip": {
           "path": "enhanced/runestones/runestones.zip",
           "sha256": "c98915b15d5da5ad990cb4b5e325c7667f31ba7e1b233ff413a6fc8b0c532205"
-        }
+        },
+        "name": "The Rune Stones",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Twenty unique rune stones lie in a spring that players find as a forest and travel special event. Each stone belongs to one player at a time and gives its holder a small gift on every new day (an extra fight, gold, a gem, a buff and so on); a player holds only one, and taking another puts the first back. Two of the stones are cursed and cost their holder something each day until the curse runs out or is paid off at the spring. A stone goes back to the spring when its holder is deleted, stays away too long or kills the Green Dragon. A Hall of Fame page lists the twenty stones and who holds them."
       }
     ],
     "salesman": [
@@ -3968,7 +4048,11 @@
         "zip": {
           "path": "enhanced/statpanel/statpanel.zip",
           "sha256": "9dc6d3b24d78fd0156cae419284f1a111996e34b880a143265f970694eb29879"
-        }
+        },
+        "name": "Stat Panel",
+        "author": "Eric Baugh",
+        "category": "Stat Display",
+        "description": "One panel of optional extra lines for the character stats. The admin picks which lines exist and each player picks which ones to see."
       }
     ],
     "strangebox": [
@@ -4152,7 +4236,11 @@
         "zip": {
           "path": "enhanced/taproomtales/taproomtales.zip",
           "sha256": "ad3e3adf6c0029fd126feb76c7996e8e74b00d8cfe708edecf0c1b39a4d96d43"
-        }
+        },
+        "name": "Taproom Tales",
+        "author": "Eric Baugh",
+        "category": "Inn",
+        "description": "Inn flavour: more things for the patrons to gossip about, and a back door to the inn's yard where a small, odd scene is always going on. A few of the scenes change something small, a few times a day."
       }
     ],
     "taxation": [
@@ -4441,7 +4529,11 @@
         "zip": {
           "path": "enhanced/twinrats/twinrats.zip",
           "sha256": "a6c9957d0c44f97433017264a3e15bb597e7a85fa9ae5fdc0eaf57e9c83b4937"
-        }
+        },
+        "name": "The Twin Rats",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Two linked forest events. In the first a small white rat sits by the path, and the player may pet it, feed it, kick it or walk away. In the second, some time later, the great black rat that guards her comes by and acts on how she was treated: a blessing, some gold or a gem for kindness, a long look for indifference, and for cruelty a hunt, where he forces a fight or curses the player; beating him in the fight settles the grudge. The game remembers the treatment until the player's next dragon kill."
       },
       {
         "version": "1.0.1",
@@ -4455,7 +4547,11 @@
         "zip": {
           "path": "enhanced/twinrats/twinrats.zip",
           "sha256": "778dc872db907246144855a9760a6aa373e30d489c4bd6f0813e348921586e61"
-        }
+        },
+        "name": "The Twin Rats",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Two linked forest events. In the first a small white rat sits by the path, and the player may pet it, feed it, kick it or walk away. In the second, some time later, the great black rat that guards her comes by and acts on how she was treated: a blessing, some gold or a gem for kindness, a long look for indifference, and for cruelty a hunt, where he forces a fight or curses the player; beating him in the fight settles the grudge. The game remembers the treatment until the player's next dragon kill."
       },
       {
         "version": "1.0.0",
@@ -4469,7 +4565,11 @@
         "zip": {
           "path": "enhanced/twinrats/twinrats.zip",
           "sha256": "fd8d91bc86a0b6d0414639676358420ac29748cdf69a6520d2582bdf7decf7db"
-        }
+        },
+        "name": "The Twin Rats",
+        "author": "Eric Baugh",
+        "category": "Forest Specials",
+        "description": "Two linked forest events. In the first a small white rat sits by the path, and the player may pet it, feed it, kick it or walk away. In the second, some time later, the great black rat that guards her comes by and acts on how she was treated: a blessing, some gold or a gem for kindness, a long look for indifference, and for cruelty a hunt, where he forces a fight or curses the player; beating him in the fight settles the grudge. The game remembers the treatment until the player's next dragon kill."
       }
     ],
     "twowarriors": [
@@ -4712,7 +4812,11 @@
         "zip": {
           "path": "enhanced/wouldbeknight/wouldbeknight.zip",
           "sha256": "8ea6ffb37ece774b52514fcc0d0e900007d0920fdbc934faa78fe5bb99f4b9d5"
-        }
+        },
+        "name": "Quest - The Would-Be Knight",
+        "author": "Eric Baugh",
+        "category": "Quest",
+        "description": "A Quest Hall quest: a young man in mismatched armour charges out of the forest as Sir Pellam of the Low Road and is knocked down. Track him to his camp, beat him in a duel, and then teach him properly or take his savings."
       }
     ],
     "yggdrasil": [
