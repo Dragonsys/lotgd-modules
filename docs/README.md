@@ -3,12 +3,12 @@
 **Conversion status** (the Conversion column in the tables below):
 
 - 📦 **Resurrection Enhanced** (26)
-- ✅ **Converted** (252)
+- ✅ **Converted** (249)
 - ✨ **New or Rewritten** (12)
 - 🚧 **Converted - Not Tested** (0)
 - ➖ **Not Started** (355)
 - 📋 **Planned** (0)
-- ❌ **Not Planned** (1163)
+- ❌ **Not Planned** (1166)
 
 ✨ New or Rewritten is a new module, or a clean-room rewrite of an old one, made for Resurrection Enhanced and kept in [enhanced/](../enhanced/README.md) instead of `converted/`. It is tested and listed like a converted module. An original that a rewrite replaces stays ❌ Not Planned, and its Summary points to the new module.
 
@@ -232,7 +232,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Proxy Blocker](modules/proxyblock.md) (`proxyblock`) | Tries to stop logins from behind proxies by checking the `X-Forwarded-For` header and, on old setups, DNS blacklists. **Not planned:** Its proxy detection is weak and outdated. |
 | ❌ | ⚪ | ❌ | [Race Editor](modules/race.md) (`race`) | A beta in-game editor for creating simple races stored in a database table, without writing a race module per race. **Incompatible:** Race Editor exists to create new database races; any player of one cannot get a new day. |
 | ❌ | ⚪ | ❌ | [Recent SQL/PHP history](modules/recentsql.md) (`recentsql`) | An admin convenience for the core Raw SQL / Raw PHP page: remembers each admin's recently run statements and lets them save named favourites. **Incompatible:** Adds history/favourites to the Raw SQL page, which Resurrection removed. |
-| ❌ | 🟡 | ✅ | [Remove News](modules/rmvnews.md) (`rmvnews`) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. |
+| ❌ | 🟡 | ❌ | [Remove News](modules/rmvnews.md) (`rmvnews`) | Admin tool: adds a "Remove News" link to player bios that deletes every news entry belonging to that character. **Not planned:** Its staff link goes to `superuser.php`, which moves into `staff/` in game 2.0.0 with no redirect from the old address, and I'm not keeping the module going. |
 | ❌ | 🔴 | ❌ | [Rules Accept](modules/rulesaccept.md) (`rulesaccept`) | Forces every player to click "Accept rules" before they can use the village. **Not planned:** Requires `creationaddon`, which the coreblocker rewrite ([#294](https://github.com/Dragonsys/lotgd-modules/issues/294)) replaces. |
 | ❌ | 🟢 | ❌ | [Rules of this Server](modules/rulesofthisgame.md) (`rulesofthisgame`) | A static "Rules of this Game" page linked from the login page and the village. The rules text is Shinobi Legends' own and hard-coded, so you must edit the PHP to use it on another server. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): its rules text is that server's own and hard-coded. |
 | ❌ | 🔴 | ➖ | [Schafweide](modules/schafweide.md) (`schafweide`) | German-language admin tool against players with unsuitable names. **Not started:** Would need a complete rewrite: it is German-only and broken on PHP 8. |
@@ -271,7 +271,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | 🔴 | ❌ | [Top Web Games](modules/topwebgames.md) (`topwebgames`) | Integration with the topwebgames.com voting site: shows the server's weekly votes and rank in the character stats, a vote button that rewards a gem, and a comment link in the Lodge. **Not planned:** Its vote callback lets anyone grant gems. |
 | ❌ | 🔴 | ➖ | [Tourney Lock Module](modules/tourneylock.md) (`tourneylock`) | Runs a whole server as a timed race: players can level up before the start date but the dragon is hidden until then; at the first dragon kill everyone is evened out, slow starters get catch-up buttons, and when the set number of days is over everyone is sent to the Shades. |
 | ❌ | 🟡 | ❌ | [Twitter Display](modules/twitter.md) (`twitter`) | Embeds the Shinobi Legends Twitter timeline (@NejiSL) in the navigation area of the login page. Hard-coded to that account, so it is only useful after editing the source. **Not planned:** Only useful on Shinobi Legends (a Naruto-themed server): it embeds that server's Twitter timeline, and the embed loads a script from another site, which Resurrection refuses. |
-| ❌ | 🟢 | ✅ | [Unclean Commentary Tracker](modules/unclean.md) (`unclean`) | A moderation aid that records text caught by the bad-word filter. |
+| ❌ | 🟢 | ❌ | [Unclean Commentary Tracker](modules/unclean.md) (`unclean`) | A moderation aid that records text caught by the bad-word filter. **Not planned:** It sends staff to the bad-word editor (`badword.php`), which moves into `staff/` in game 2.0.0 with no redirect from the old address, and I'm not keeping the module going. |
 | ❌ | 🟡 | ❌ | [Useless Pref Removal](modules/pref_remove.md) (`pref_remove`) | A one-click cleanup tool that deletes `module_userprefs` rows whose module name is a number, which some buggy modules create. **Not planned:** It is a one-off repair tool. |
 | ❌ | 🟢 | ❌ | [User](modules/user.md) (`user`) | A German admin tool for punishing individual players through their module preferences: a big message on login, reduced turns for a number of days, banishment to the shades, and removal of donation points. **Not planned:** A German punishment tool set through player preferences; its converted copy is removed. |
 | ❌ | 🔴 | ➖ | [Varied Villages](modules/variedvillage.md) (`variedvillage`) | Intended to change the world's names and monsters as players gain dragon kills: two DK tiers, each with its own forest name and description and its own pool of creatures. **Not started:** Would need a complete rewrite: it is mostly broken. |
@@ -1860,7 +1860,7 @@ Modules whose Summary says **Needs game core changes:** stay ➖ Not Started unt
 | ❌ | ⚪ | ❌ | [Secondaryweapon](modules/secondweapon.md) (`secondweapon`) | Adds a ranged second weapon (bow, crossbow or sling) bought with gems. **Incompatible:** Firing the ranged weapon is a fight action; core fights accept no module actions. |
 | ❌ | 🟢 | ✅ | [Secret Laboratory](modules/secretlab.md) (`secretlab`) | A forest special where the player mixes three of six coloured chemicals into a potion and drinks it. |
 | ❌ | 🔴 | ➖ | [Stones](modules/stonesgame.md) (`stonesgame`) | A gem gambling game for Lonny's PQ Casino: an old woman draws three stones and pays out in gems depending on the combination. |
-| ❌ | 🟢 | ✅ | [The Cell](modules/thecell.md) (`thecell`) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. |
+| ❌ | 🟢 | ❌ | [The Cell](modules/thecell.md) (`thecell`) | A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. **Not planned:** Its staff link goes to `superuser.php`, which moves into `staff/` in game 2.0.0 with no redirect from the old address, and I'm not keeping the module going. |
 | ❌ | 🟢 | ✅ | [Top Donators](modules/topdonators.md) (`topdonators`) | Adds a "Top Donators" page to the Hall of Fame listing the ten players with the most donation points. |
 | ❌ | 🟡 | ✅ | [Trading](modules/trading.md) (`trading`) | A trading post in every village where players buy and sell twelve trade goods at prices that re-roll per town, carrying up to 50 items in a pack. |
 | ❌ | 🔴 | ❌ | [Uploadavatars](modules/uploadavatars.md) (`uploadavatars`) | Adds "Upload Avatar" links to the preferences page that open standalone upload scripts placed in a web folder. **Not planned:** Anyone can upload PHP. |
