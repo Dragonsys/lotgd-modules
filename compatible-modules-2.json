@@ -3594,17 +3594,6 @@
         "from": "converted"
       }
     ],
-    "rmvnews": [
-      {
-        "version": "1.0.1",
-        "commit": "94186be13a3f2c687c350ac1d151c8aa4e8738a1",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/rmvnews.php": "0e0a30bdd6bb06be9909fb2e9ed1962c1e3dc41ea10ae94c9108aa2f8762c31b"
-        },
-        "from": "converted"
-      }
-    ],
     "rndbounty": [
       {
         "version": "2.0.1",
@@ -4274,28 +4263,6 @@
         "from": "converted"
       }
     ],
-    "thecell": [
-      {
-        "version": "3.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/lib/thecell.php": "62046469a875aa5fa52cc4a1db7dc4a8ed8799939b739c43fad05ffc5243101d",
-          "modules/thecell.php": "e3b81bc2f0261a0181dc6ecb29133093a09d6f8353b98c7eb75577bb762cc5e7"
-        },
-        "from": "converted"
-      },
-      {
-        "version": "3.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/lib/thecell.php": "62046469a875aa5fa52cc4a1db7dc4a8ed8799939b739c43fad05ffc5243101d",
-          "modules/thecell.php": "8390e323383b64922739054d4b825ae0694ffca5b51b19c583299f55725cf859"
-        },
-        "from": "converted"
-      }
-    ],
     "thunderstorm": [
       {
         "version": "2.0.1",
@@ -4579,26 +4546,6 @@
         "min_game": "1.5.0",
         "files": {
           "modules/twowarriors.php": "a54bb9f13afe07e69f579976f285ba1ddd154e7926395522dfff44e064173726"
-        },
-        "from": "converted"
-      }
-    ],
-    "unclean": [
-      {
-        "version": "1.0.1",
-        "commit": "92e1931c7ba0cf04db80d410c6ab462b5dfecc2a",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/unclean.php": "16ced2fc7b77045d2ab40726401b989410a417dff546f2496c7ed4d33d02490e"
-        },
-        "from": "converted"
-      },
-      {
-        "version": "1.0",
-        "commit": "1692f0b7f5ff519dd4b30aa46a57afd497226a40",
-        "min_game": "1.5.0",
-        "files": {
-          "modules/unclean.php": "1ddbf07983fae7e4b2298ed721655a9174ea71c953a1c8b0cb148dace38dde5a"
         },
         "from": "converted"
       }
