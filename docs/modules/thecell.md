@@ -7,6 +7,9 @@
 ## Summary
 A moderation "jail": staff with access can lock a player into an interrogation room where the only thing they can do is talk with staff. Useful for dealing with troublemakers privately.
 
+## Resurrection compatibility
+**Not planned for conversion.** Its staff link goes back to `superuser.php`, which moves into `staff/` in game 2.0.0 with no redirect from the old address, so the link would break. I'm not keeping it going, and I removed the converted copy.
+
 ## What it does
 - Staff whose `thecell` preference is set (set it per user in the user editor) get a **The Cell** link in the superuser grotto.
 - The room ("Interrogation Room") has a commentary area (section `thecell`) and a Refresh link. Staff also see a list of online players who are in the cell or are currently viewing it, with a **Let Out** link next to jailed players, and a name search form to pick a player to lock up.

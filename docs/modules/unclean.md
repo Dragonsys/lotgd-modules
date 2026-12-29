@@ -6,6 +6,9 @@
 ## Summary
 A moderation aid that records text caught by the bad-word filter. Recent hits are listed on the bad-word editor page, and each player's count and last filtered text are shown on their bio to comment moderators.
 
+## Resurrection compatibility
+**Not planned for conversion.** It sends staff to the bad-word editor (`badword.php`), which moves into `staff/` in game 2.0.0 with no redirect from the old address, so its link would break. I'm not keeping it going, and I removed the converted copy.
+
 ## What it does
 - Whenever the core censor runs on input that trips the filter (except on `logdnet.php`), the module:
   - adds an entry "[player name] (page) {village} text" to a shared history of the last `maxhistory` items;
